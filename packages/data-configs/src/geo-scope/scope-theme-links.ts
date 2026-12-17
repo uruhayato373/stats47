@@ -1,3 +1,4 @@
+import themesData from '../../../../data/municipalities/catalog/themes.json';
 import { isJapanThemeMovedToTheme, JAPAN_CATALOGS } from './japan-catalog';
 import { THEME_CATALOGS } from '../theme-catalog';
 import { KNOWN_MUNICIPALITY_THEME_SLUGS, MUNICIPALITY_THEME_CATALOGS } from './municipality-catalog';
@@ -27,8 +28,19 @@ export function municipalityThemesForPrefectureTheme(themeKey: string) {
     .filter((theme) => theme !== undefined && theme.status === 'active');
 }
 
+const selections: Readonly<Record<string, { title: string; description: string; metricKeys?: string[] }>> =
+  themesData.pageSelections;
+
+/** 地域の粒度によって利用できる指標が違うため、市区町村で実際に比較できる題と説明を使う。 */
+export function forMunicipalityTheme<T extends { themeKey: string; title: string; description: string }>(theme: T) {
+  const selection = selections[theme.themeKey];
+  return selection ? { ...theme, title: selection.title, description: selection.description } : theme;
+}
+
 /** 都道府県のテーマで見せる市区町村の指標 (対応する市区町村テーマの指標をまとめ、重複を除く) */
 export function municipalityMetricKeysForPrefectureTheme(themeKey: string): string[] {
+  const keys = selections[themeKey]?.metricKeys;
+  if (keys) return [...keys];
   return [...new Set(municipalityThemesForPrefectureTheme(themeKey).flatMap((theme) => theme.metricKeys))];
 }
 
@@ -56,7 +68,10 @@ export function scopeHrefsForPrefectureTheme(themeKey: string): StatisticsScopeH
 
 /** 市区町村テーマのページから、都道府県・日本の同じ主題へのリンク先。 */
 export function scopeHrefsForMunicipalityTheme(themeSlug: string): StatisticsScopeHrefs {
-  const prefectureTheme = PREFECTURE_THEME_FOR_MUNICIPALITY_THEME[themeSlug];
+  return hrefsFromMunicipality(PREFECTURE_THEME_FOR_MUNICIPALITY_THEME[themeSlug]);
+}
+
+function hrefsFromMunicipality(prefectureTheme?: string): StatisticsScopeHrefs {
   if (!prefectureTheme) return {};
   return {
     prefectures: `/themes/${prefectureTheme}`,
@@ -86,7 +101,11 @@ export function scopeHrefsForMunicipalityRanking(
   const theme = Object.values(MUNICIPALITY_THEME_CATALOGS).find(
     (candidate) => candidate.status === 'active' && candidate.metricKeys.includes(rankingKey)
   );
-  const themeHrefs = theme ? scopeHrefsForMunicipalityTheme(theme.slug) : {};
+  // 福祉施設など一つの分類から複数のページに分かれた指標は、掲載された主題へ戻す。
+  const selected = MUNICIPALITY_THEME_PAGE_SLUGS.find((slug) => selections[slug]?.metricKeys?.includes(rankingKey));
+  const themeHrefs = hrefsFromMunicipality(
+    selected ?? (theme && PREFECTURE_THEME_FOR_MUNICIPALITY_THEME[theme.slug])
+  );
   return isPublishedPrefectureRanking(rankingKey)
     ? { ...themeHrefs, prefectures: `/ranking/${rankingKey}` }
     : themeHrefs;

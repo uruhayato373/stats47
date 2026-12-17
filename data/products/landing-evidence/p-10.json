@@ -87,7 +87,7 @@
           2020,
           2023
         ],
-        "retrievedAt": "2026-11-14T10:09:36.369Z",
+        "retrievedAt": "2026-12-15T22:49:50.921Z",
         "tableTitle": "Ｈ　居住",
         "rows": 5223,
         "areas": 1741,
@@ -127,7 +127,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "90c5e7bc46132d3a03f12e5b70bf82eeb4605a1b1d4966df0a27bb7c002150c3"
+        "inputSha256": "142952ec630181befb03f428f8f909eab636f8d9ae53dc4ff78798faf2a1c06c"
       }
     ],
     "results": 1747,
@@ -144,12 +144,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "cbc939a9ac436db5a13fb83181886e53cb19b9c725a5f6cb24f51f547a10b7ba",
-        "bytes": 258037
+        "sha256": "0e697fac2c7dc54e7c823c5292c21f2c4abe29a28df8f21b561ccba3666dba78",
+        "bytes": 258038
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "fead29fb2efe9474c8bdc883c04d9aad49131202f6a0390b532953b34baaf287",
+        "sha256": "72fae338ea1d07d8196ddddacbb23f1e8f9632e61960574d5b67c144d99c88b3",
         "bytes": 829
       },
       {
@@ -179,8 +179,8 @@
       },
       {
         "file": "images/national-garbage-collection-population.png",
-        "sha256": "4150e113c6787f11dc89d76a786171f45020183942bd88fab511392a8c921c05",
-        "bytes": 177829
+        "sha256": "1196034a9076f301b6960906b07506351fd0921844e74ff043fe70c9f9aecb97",
+        "bytes": 175771
       },
       {
         "file": "images/municipal-garbage-collection-trend.png",
@@ -189,12 +189,12 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "82e675b3fcf3933586bba3596cf9de4472db3ac37af2c88e21fdf883622bc0c9",
-        "bytes": 126709
+        "sha256": "31cbd0a7f13b25f5ead19ce3c91aa647560ed08da2acbf72ab8bf3a216e190be",
+        "bytes": 135832
       },
       {
         "file": "inputs/municipal-garbage-collection.json",
-        "sha256": "90c5e7bc46132d3a03f12e5b70bf82eeb4605a1b1d4966df0a27bb7c002150c3",
+        "sha256": "142952ec630181befb03f428f8f909eab636f8d9ae53dc4ff78798faf2a1c06c",
         "bytes": 15314103
       },
       {
@@ -204,8 +204,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "a7aab7fd2c99c7b8a166e90f194b32563666455809ada3f87bfb24ce95c8dd39",
-        "bytes": 1099902
+        "sha256": "bc43685d479d4603af4619a4c76e847ff007ec8154700798499f74c37f264498",
+        "bytes": 1106370
       }
     ]
   },

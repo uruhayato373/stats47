@@ -9,7 +9,7 @@ export type ContentType = "blog" | "ranking" | "municipality-ranking";
 
 /**
  * MiniSearch インデックス用ドキュメント型
- * インデックス生成スクリプトと search-client で共通利用する
+ * インデックス生成スクリプトと search-server で共通利用する
  */
 export interface SearchDocument {
   id: string;

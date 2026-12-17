@@ -4,7 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const movingInRate: MetricConfig = {
   "key": "moving-in-rate",
   "title": "転入率",
-  "subtitle": "外国人移動者",
+  "subtitle": "外国人移動者を含む",
   "unit": "％",
   "category": "population",
   "source": {

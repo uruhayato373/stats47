@@ -107,7 +107,9 @@ const LINK_LABEL_CLASS = 'line-clamp-2 text-pretty [word-break:auto-phrase]';
 export const RAIL_CHIP_CLASS =
   'inline-flex min-h-11 shrink-0 snap-start items-center gap-1 rounded-full border border-muted-foreground/40 bg-muted px-2 text-[11px] font-medium leading-none text-foreground transition-colors hover:border-primary/50 hover:bg-accent focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring sm:min-h-7';
 
+/** label は支援技術に読ませる一覧の名前。同じページに何枚も並ぶので、どのカードのリンクか分かるようカードの題を使う */
 function RailLinks({
+  label,
   items,
   layout,
   trackingSurface,
@@ -116,7 +118,7 @@ function RailLinks({
 }: Pick<
   RailLinksCardProps,
   'items' | 'layout' | 'trackingSurface' | 'horizontalOnMobile' | 'columns'
->) {
+> & { label: string }) {
   if (layout === 'media') {
     return (
       <nav
@@ -128,7 +130,7 @@ function RailLinks({
               'grid grid-cols-[repeat(auto-fit,minmax(min(100%,20rem),1fr))] gap-x-6'
             : 'flex flex-col'
         }
-        aria-label="カード内リンク"
+        aria-label={label}
       >
         {items.map((item) => (
           <Link
@@ -175,7 +177,7 @@ function RailLinks({
 
   if (layout === 'ranked') {
     return (
-      <ol aria-label="カード内リンク">
+      <ol aria-label={label}>
         {items.map((item, index) => (
           <li key={item.id} className="border-b border-border last:border-b-0">
             <Link
@@ -221,7 +223,7 @@ function RailLinks({
   if (layout === 'list') {
     return (
       // 行はカードの本文余白 (16px) の中に区切り線で並べる。行の寸法は RailNavRow が持つ (ここで上書きしない)
-      <nav className="flex flex-col divide-y divide-border" aria-label="カード内リンク">
+      <nav className="flex flex-col divide-y divide-border" aria-label={label}>
         {items.map((item) => (
           <RailNavRow
             key={item.id}
@@ -251,7 +253,7 @@ function RailLinks({
           // 右端を薄くして「続きがある」ことを示す (スクロールバーを隠すため。2026-10-04 週次 UI 検査)
           '-mx-1 flex-nowrap snap-x overflow-x-auto overscroll-x-contain px-1 pb-1 scrollbar-none [&::-webkit-scrollbar]:hidden [mask-image:linear-gradient(to_right,black_85%,transparent)]'
       )}
-      aria-label="カード内リンク"
+      aria-label={label}
     >
       {items.map((item) => (
         <Link
@@ -292,6 +294,7 @@ export function RailLinksCard({
   const content = (
     <>
       <RailLinks
+        label={title}
         items={items}
         layout={layout}
         trackingSurface={trackingSurface}

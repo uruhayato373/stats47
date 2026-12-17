@@ -36,12 +36,12 @@ export const healthCenterExpensesPrefecture: MetricConfig = {
     "normalizationOptions": [
       {
         "denominator": { "kind": "population", "per": 100000 },
-        "unit": "件/10万人",
+        "unit": "千円/10万人",
         "decimalPlaces": 1,
       },
       {
         "denominator": { "kind": "area", "per": 100 },
-        "unit": "件/100km²",
+        "unit": "千円/100km²",
         "decimalPlaces": 2,
       },
     ],

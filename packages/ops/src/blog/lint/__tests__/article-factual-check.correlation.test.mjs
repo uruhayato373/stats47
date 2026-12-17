@@ -107,3 +107,11 @@ test("checkArticleFactual が data/ の散布図接地物を読んで照合す�
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("順位相関係数は散布図の相関 (ピアソン) と照合しない", () => {
+  const facts = [{ pearsonR: -0.42, pointCount: 47 }];
+  const r = checkCorrelationClaims("スピアマンの順位相関係数はマイナス0.27です。相関係数はマイナス0.42です。", facts);
+  assert.deepEqual(r.warnings, []);
+  const bad = checkCorrelationClaims("相関係数はマイナス0.27です。", facts);
+  assert.match(bad.warnings[0], /CORRELATION_MISMATCH/);
+});

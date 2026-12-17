@@ -1,0 +1,172 @@
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from '@stats47/components';
+import Link from 'next/link';
+import { PilotProfileLink } from './pilot-profile-link';
+import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
+import { snsContext } from '@/lib/server/sns-referrals';
+import { hasError } from '@/lib/server/state-io';
+import type { snsExperiments } from '@/lib/server/sns-experiments';
+
+type Trials = Extract<ReturnType<typeof snsExperiments>, unknown[]>;
+function rate(count: number | null, views: number | null) {
+  return count != null && views
+    ? ((100 * count) / views).toFixed(1) + '%'
+    : '—';
+}
+const date = new Intl.DateTimeFormat('ja-JP', {
+  timeZone: 'Asia/Tokyo',
+  year: 'numeric',
+  month: 'numeric',
+  day: 'numeric',
+  weekday: 'short',
+  hour: '2-digit',
+  minute: '2-digit',
+});
+
+export function SnsPilot({ trials }: { trials: Trials }) {
+  const plans = trials
+    .flatMap((t) =>
+      t.variants.flatMap((v) => (v.plan ? [{ t, v, plan: v.plan }] : []))
+    )
+    .sort((a, b) => a.plan.proposedAt.localeCompare(b.plan.proposedAt));
+  if (!plans.length) return null;
+  const context = snsContext();
+  const instagram = hasError(context)
+    ? null
+    : context.measurements.find((row) => row.name === 'Instagram');
+  const link = plans[0].t.links[0];
+  return (
+    <section
+      id="pilot"
+      aria-label="小規模配信実験"
+      className="min-w-0 scroll-mt-14 border-t pt-4"
+    >
+      <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
+      <p className="my-2 text-sm leading-relaxed">
+        日時は日本時間です。配信はこの４本に限定します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
+      </p>
+      <p className="mb-3 text-sm leading-relaxed">
+        事前確認　国内GA4のリンク別集計　{link.reportStatus}　
+        Instagramの最終保存　{instagram?.date ?? '未確認'}　
+        <Link href="/channel#referrals" className="underline">
+          計測状況を見る
+        </Link>
+      </p>
+      <div className="grid min-w-0 grid-cols-1 gap-3 md:grid-cols-2">
+        {plans.map(({ t, v, plan: p }) => {
+          const x = t.channel === 'x';
+          const { social: s, traffic: m } = p;
+          const posted = 'postedAt' in p && p.postedAt;
+          const views = (x ? s?.impressions : s?.views) ?? null;
+          return (
+            <article
+              key={t.revision + v.id}
+              className="grid min-w-0 grid-cols-1 content-start gap-2 rounded-lg border p-3 text-sm"
+            >
+              <p className="font-medium">
+                {x ? 'X 地図' : 'Instagram リール'}　
+                {posted ? '公開' : p.scheduled ? '予約' : '候補'}{' '}
+                {date.format(new Date(posted || p.proposedAt))}
+              </p>
+              <a
+                className="font-semibold underline"
+                href={'#trial-' + t.ideaId + '-' + t.inputHash.slice(0, 12)}
+              >
+                {v.headline}　{v.label}
+              </a>
+              <p>
+                {p.postId && (
+                  <Link href={'/channel/' + p.postId} className="underline">
+                    投稿 #{p.postId}
+                  </Link>
+                )}
+                　{p.status}
+                {!posted &&
+                  !p.scheduled &&
+                  Date.parse(p.proposedAt) <= Date.now() &&
+                  '　候補日を再選定'}
+                {p.scheduled &&
+                  Date.parse(p.proposedAt) <= Date.now() &&
+                  '　公開結果を照合'}
+                {!posted &&
+                  (v.stale ||
+                    v.assessment?.result !== 'keep' ||
+                    t.review === 'hold' ||
+                    t.review === 'retired') &&
+                  '　要再審査'}
+              </p>
+              <Collapsible className="min-w-0">
+                <CollapsibleTrigger className="cursor-pointer py-3 underline">
+                  本文と計測リンク
+                </CollapsibleTrigger>
+                <CollapsibleContent>
+                  <p className="whitespace-pre-line break-all leading-relaxed">
+                    {p.text}
+                  </p>
+                  {p.profileLabel && (
+                    <PilotProfileLink label={p.profileLabel} url={p.url} />
+                  )}
+                </CollapsibleContent>
+              </Collapsible>
+              <p>
+                累積値の確認　{date.format(p.checkAt)} から{' '}
+                {date.format(p.checkAt + 86400000)} 未満
+                <br />
+                {x ? 'Xの表示・リポストを手動確認' : '金曜朝の自動取得を照合'}
+              </p>
+              {posted && (
+                <p>
+                  {s ? (
+                    <>
+                      {x ? '表示' : '再生'} {views ?? '—'}　共有{' '}
+                      {s.shares ?? '—'}（{rate(s.shares, views)}）
+                      {!x && (
+                        <>
+                          　保存 {s.saves ?? '—'}（{rate(s.saves, views)}）
+                        </>
+                      )}
+                      　取得 {jstDateOf(s.fetched)}
+                    </>
+                  ) : Date.now() < p.checkAt ? (
+                    '公開７日後に確認'
+                  ) : Date.now() < p.checkAt + 86400000 ? (
+                    '確認期間内・累積値の記録待ち'
+                  ) : (
+                    '確認期間終了・欠測（後日の値は使用しません）'
+                  )}
+                </p>
+              )}
+              <p>
+                判定日目安　{p.reviewDay}
+                <br />
+                国内28日　{p.periodStart} 〜 {p.periodEnd}
+              </p>
+              {m && (
+                <p>
+                  {x ? '案別' : '共用'}リンク　訪問 {m.sessions}　関与あり{' '}
+                  {m.engaged}　PV {m.views}
+                  {x && (
+                    <>
+                      　PV/作業１時間{' '}
+                      {v.minutes
+                        ? ((60 * m.views) / v.minutes).toFixed(1)
+                        : '—'}
+                    </>
+                  )}
+                </p>
+              )}
+            </article>
+          );
+        })}
+      </div>
+      <p className="mt-3 text-sm leading-relaxed">
+        公開７日後の累積を使います。共有率・保存率の分母はXの表示数、Instagramの再生数です。Xの自動取得はありません。未取得は「—」です。
+        <br />
+        国内28日は公開前を含み、期間同士が重なるため合算しません。共用リンクはリール別に配分せず、リンク経由で関与のある訪問があれば再検証します。４本で増量は決めません。
+      </p>
+    </section>
+  );
+}

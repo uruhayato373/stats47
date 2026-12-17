@@ -38,6 +38,11 @@ function decodeEntities(text) {
   return text.replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 }
 
+/** タグとタグの間の文字だけをつなぐ。結果は符号や調査名の照合に使う文字列で、HTML としては出力しない */
+function textBetweenTags(html) {
+  return html.split(/<[^>]+>/).join("");
+}
+
 /** 全角の数字と空白を半角にそろえ、前後と連続の空白を詰める */
 export function normalizeText(text) {
   return String(text ?? "")
@@ -49,7 +54,7 @@ export function normalizeText(text) {
 /** セルの HTML を、段落 (<p>) と改行 (<br>) ごとの行にする。末尾の空行は落とす */
 function cellLines(cellHtml) {
   const lines = decodeEntities(
-    cellHtml.replace(/<!--[\s\S]*?-->/g, "").replace(/<\/p>|<br\s*\/?>/gi, "\u0001").replace(/<[^>]+>/g, ""),
+    textBetweenTags(cellHtml.split(/<!--[\s\S]*?-->/).join("").replace(/<\/p>|<br\s*\/?>/gi, "\u0001")),
   ).split("\u0001").map(normalizeText);
   while (lines.length && lines[lines.length - 1] === "") lines.pop();
   return lines;
@@ -98,7 +103,7 @@ export function parseItemDefinitions(html) {
   const ranges = [];
   for (const section of html.split(/<hr\b[^>]*>/i)) {
     const surveyMatch = section.match(/調査名又は報告書名\s*(?:<\/b>)?([\s\S]*?)(?:<br|<\/p>|<b>)/);
-    const survey = surveyMatch ? normalizeText(decodeEntities(surveyMatch[1].replace(/<[^>]+>/g, ""))) || null : null;
+    const survey = surveyMatch ? normalizeText(decodeEntities(textBetweenTags(surveyMatch[1]))) || null : null;
     const sectionItems = [];
     for (const table of section.match(/<table\b[\s\S]*?<\/table>/gi) ?? []) {
       if (!table.includes("時点又は期間")) continue;
@@ -313,7 +318,7 @@ export function decideYearFormat(source, index, rules = buildRules()) {
  * 生成器は判定できない指標を書かないので、増えるのは人が手で指標を足したときだけ。そのときは一覧へ足す前に、
  * 調査の呼び方 (surveyNaming) を一次資料で確かめて決められないかを先に調べる。
  */
-export const UNDETERMINED_CEILING = 53;
+export const UNDETERMINED_CEILING = 18;
 
 /**
  * 指標の定義の yearFormat を、定義から決めた区切りと突き合わせる (pure)。

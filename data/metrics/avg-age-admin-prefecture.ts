@@ -38,18 +38,6 @@ export const avgAgeAdminPrefecture: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "歳/10万人",
-        "decimalPlaces": 2,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "歳/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "isActive": true,
 };

@@ -41,7 +41,7 @@ import { fileURLToPath } from "node:url";
 import { parse as parseCsv } from "csv-parse/sync";
 import { parseCoverageDrilldown } from '../../../packages/ops/src/gsc/lib/coverage-csv.mjs';
 import { probeCoverageUrls } from "../../../packages/ops/src/gsc/lib/coverage-probe.mjs";
-import { extractLocs } from "../../../packages/ops/src/search-growth/lib/live-sitemap.mjs";
+import { fetchSitemapKeys, GOOGLEBOT_UA } from "../../../packages/ops/src/gsc/lib/coverage-sitemap.mjs";
 
 import {
   isIntentionallyNonIndexableResource,
@@ -65,7 +65,6 @@ import {
   summarizeCoverageQueue,
   upsertTotalsHistoryRow,
 } from "../../../packages/ops/src/gsc/lib/coverage-queue-state.mjs";
-import { SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { assertDatasetShape } from "../../../packages/ops/src/datasets/dataset-shape.mjs";
 
@@ -97,8 +96,6 @@ const TOTALS_HISTORY = path.join(PROJECT_ROOT, datasetPath("gsc.coverage-totals"
 const INSPECTION_DIR = path.join(PROJECT_ROOT, datasetDir("gsc.url-inspection"));
 const INSPECTION_WINDOW_DAYS = 14;
 
-const GOOGLEBOT_UA =
-  "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const TODAY = getArg("--date", todayInTokyo());
 
 // ── カテゴリ定義 ───────────────────────────────────────────────
@@ -154,6 +151,9 @@ const saveQueue = (q) => {
 
 function refreshQueueDerivedState(q) {
   q.generated_at = TODAY;
+  q.source_age_weeks = getCoverageSourceFreshness({
+    sourceWeek: q.week, sourceObservedAt: q.source_observed_at, today: TODAY,
+  }).ageWeeks;
   q.summary = summarizeCoverageQueue(q.queue);
   const observe = getObserveAfterFixEntries(q.queue);
   const outputDir = path.join(DRILLDOWN_DIR, q.week);
@@ -475,41 +475,6 @@ async function reprobeFailures(results) {
   }
 }
 
-// 本番 sitemap の掲載 URL。子 sitemap を 1 つでも取れなければ null を返す
-// (一部だけの集合で「未掲載」と判定すると、生きている URL を放置側へ倒してしまう)。
-async function fetchSitemapKeys() {
-  const dispatcher = await getProxyDispatcher();
-  const get = async (url) => {
-    const ctrl = new AbortController();
-    const t = setTimeout(() => ctrl.abort(), 20000);
-    try {
-      const res = await fetch(url, {
-        headers: { "User-Agent": GOOGLEBOT_UA },
-        signal: ctrl.signal,
-        ...(dispatcher ? { dispatcher } : {}),
-      });
-      return res.ok ? await res.text() : null;
-    } catch {
-      return null;
-    } finally {
-      clearTimeout(t);
-    }
-  };
-  const root = await get(`${SITE_ORIGIN}/sitemap.xml`);
-  if (root === null) return null;
-  const pages = /<sitemapindex/i.test(root) ? [] : [root];
-  if (!pages.length) {
-    for (const child of extractLocs(root)) {
-      const xml = await get(child);
-      if (xml === null) return null;
-      pages.push(xml);
-    }
-  }
-  const keys = new Set();
-  for (const xml of pages) for (const loc of extractLocs(xml)) keys.add(sitemapKey(loc));
-  return keys.size ? keys : null;
-}
-
 // ── ranking キーの GONE 誤登録検出 (2026-07-03 の 56件 410 誤配信の再発防止) ──
 // 「410 = 削除済 → 放置 (resolved-by-design)」と即断せず、KNOWN_RANKING_KEYS +
 // metric config isActive:true と突合する。両方に該当する 410 は「誤って GONE 化された
@@ -628,7 +593,7 @@ async function build() {
     htmlSignalsByUrl = new Map([...results].map(([url, result]) => [url, result.signals]));
   }
   // --no-probe では本番を叩かず、前回の in_sitemap を使う
-  const sitemapKeys = noProbe ? null : await fetchSitemapKeys();
+  const sitemapKeys = noProbe ? null : await fetchSitemapKeys({ dispatcher: await getProxyDispatcher() });
   console.error(
     sitemapKeys
       ? `[sitemap] 本番 sitemap ${sitemapKeys.size} URL と照合`
@@ -847,6 +812,7 @@ function writeLatest(out, observeCount) {
   L.push(`# GSC カバレッジ是正 — ${out.week} (${out.generated_at})`);
   L.push("");
   L.push(`> SSOT: \`${datasetPath("gsc.coverage-queue")}\` / 正典: \`.claude/skills/analytics/gsc-coverage-remediation/SKILL.md\``);
+  if (out.source_age_weeks > 1) L.push("> 元の集計は更新待ちです。URL検査との同期日を集計の取得日として使わないでください。");
   L.push(`> 入力観測日: ${out.source_observed_at} / 入力週齢: ${out.source_age_weeks} 週`);
   L.push("");
   if (t) {
@@ -855,11 +821,11 @@ function writeLatest(out, observeCount) {
     L.push("| カテゴリ | 件数 | 扱い |");
     L.push("|---|---:|---|");
     const label = {
-      "not-found-404": ["見つからない(404)", "大半=意図的削除/旧URL。放置"],
+      "not-found-404": ["見つからない(404)", "現行サイトマップ・内部リンク・過去の流入を確認。代替のない廃止は404/410を維持"],
       "crawled-not-indexed": ["クロール済-未登録", "Google判断。live は observe-after-fix"],
-      "robots-blocked": ["robots ブロック", "意図的(OGP/CSV)。放置"],
-      "noindex-excluded": ["noindex 除外", "意図的。放置"],
-      "redirect": ["リダイレクト", "意図的301。放置"],
+      "robots-blocked": ["robots ブロック", "配信資産と公開ページを分け、現行ページの遮断を確認"],
+      "noindex-excluded": ["noindex 除外", "送信済みの対象は現在の指定と最終クロール日を照合"],
+      "redirect": ["リダイレクト", "転送元の掲載・リンクと転送先を確認"],
       "discovered-not-indexed": ["検出-未登録", "クロール待ち"],
       "soft-404": ["ソフト404", "live は content-check"],
       "server-error-5xx": ["サーバーエラー5xx", "実測で fix/解消判定"],

@@ -23,11 +23,12 @@ export function SearchInput({
     const [value, setValue] = useState(defaultValue);
 
     const handleSubmit = useCallback(
-        (e: React.FormEvent) => {
+        (e: React.FormEvent<HTMLFormElement>) => {
             e.preventDefault();
-            onSearch(value.trim());
+            // 画面の起動前に打った文字は state に入らないので、入力欄の実際の値を読む
+            onSearch(String(new FormData(e.currentTarget).get("q") ?? "").trim());
         },
-        [value, onSearch]
+        [onSearch]
     );
 
     const handleClear = useCallback(() => {
@@ -36,11 +37,13 @@ export function SearchInput({
     }, [onSearch]);
 
     return (
-        <form onSubmit={handleSubmit} className="relative">
+        // action と name: 画面の起動前に送信しても、ブラウザの通常の送信で検索結果へ進む
+        <form action="/search" method="get" onSubmit={handleSubmit} className="relative">
             <div className="relative flex items-center">
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                 <Input
                     type="text"
+                    name="q"
                     value={value}
                     onChange={(e) => setValue(e.target.value)}
                     placeholder={placeholder}

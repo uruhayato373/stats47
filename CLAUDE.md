@@ -23,6 +23,8 @@
 
 ## 運用規約
 
+- **対象指定のない「次」「優先順で進めて」** は毎回 `npm run backlog:next` で現在の最上位を選ぶ。前のセッションや引継ぎの有無は優先理由にしない。質問なら候補を報告し、実行依頼なら原票を確認して着手する。複数件は1件ごとに再選定する → `.claude/rules/todo-standards.md` §5
+
 - **rules は `paths:` 条件付き読み込み**: 常時は `agent-output-contract.md` / `evidence-based-judgment.md` の 2 本のみ (CLAUDE.md 込み 600 行上限・DG070)。新規 rule は必ず `paths:` を付ける。チャット直打ちの git push / R2 push / SNS 投稿は `pre-bash-safety.js` の advisory が要約を返す → `docs-vs-issues.md`「rules の読み込み条件」
 - **モデル別 prompt の SSOT**: task capsule・effort・委譲上限は `.claude/rules/model-prompting.md`
 - **Agent prompt 冒頭に task capsule + Output Format を指定** → `.claude/rules/agent-output-contract.md`

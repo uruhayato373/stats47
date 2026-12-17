@@ -38,10 +38,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "product:data-p-01",
           "kind": "product-analysis"
         },
@@ -3200,10 +3196,7 @@
         "configHash": "6c2e37b41d65f66f"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:sole-proprietor-operating-profit",
@@ -3240,10 +3233,7 @@
         "configHash": "bef3b9fb05bfab14"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:sole-proprietor-sales-prefecture-gap",
@@ -3755,14 +3745,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
@@ -3808,14 +3790,6 @@
         {
           "pageId": "municipality-ranking:special-nursing-home-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:long-term-care",
@@ -4484,10 +4458,6 @@
         {
           "pageId": "municipality-ranking:specified-small-moped-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",

@@ -125,7 +125,7 @@ export function BlogListToolbar({ tags }: { tags: readonly BlogNavigationTag[] }
   const popularTags = selectPopularBlogTags(tags);
   return (
     <div className="mb-4 flex flex-col gap-3">
-      <form action="/search" method="get" role="search" className="flex max-w-md gap-2">
+      <form action="/search" method="get" role="search" aria-label="記事の検索" className="flex max-w-md gap-2">
         <input type="hidden" name="type" value="blog" />
         <Input
           type="search"

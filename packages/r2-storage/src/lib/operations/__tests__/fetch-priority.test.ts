@@ -50,6 +50,22 @@ describe("fetchFromR2 read tier priority", () => {
     expect(mocks.bindingGet).not.toHaveBeenCalled();
   });
 
+  it("S3 の一時的な 409 は読み直し、続くときは例外にする", async () => {
+    vi.useFakeTimers();
+    const conflict = Object.assign(new Error("XML parse error"), { $metadata: { httpStatusCode: 409 } });
+    mocks.s3Send.mockRejectedValueOnce(conflict);
+    const recovered = fetchFromR2("app/test/snapshot.json");
+    await vi.runAllTimersAsync();
+    expect((await recovered)?.toString("utf8")).toBe("fresh-from-s3");
+    expect(mocks.s3Send).toHaveBeenCalledTimes(2);
+
+    mocks.s3Send.mockReset().mockRejectedValue(conflict);
+    const failed = expect(fetchFromR2("app/test/snapshot.json")).rejects.toThrow("XML parse error");
+    await vi.runAllTimersAsync();
+    await failed;
+    expect(mocks.s3Send).toHaveBeenCalledTimes(4);
+  });
+
   it("S3資格情報が無いbuildでは明示された公開URLを読む", async () => {
     delete process.env.R2_ACCESS_KEY_ID;
     delete process.env.R2_SECRET_ACCESS_KEY;

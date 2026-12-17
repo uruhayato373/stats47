@@ -2466,10 +2466,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:waste-recycling",
           "kind": "municipality-theme"
         },
@@ -2711,10 +2707,6 @@
         {
           "pageId": "municipality-ranking:garbage-final-disposal",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:waste-recycling",
@@ -2992,10 +2984,6 @@
         {
           "pageId": "municipality-ranking:garbage-total-output",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:waste-recycling",
@@ -8329,14 +8317,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
@@ -8375,14 +8355,6 @@
         {
           "pageId": "municipality-ranking:geriatric-health-facility-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:long-term-care",
@@ -9911,10 +9883,7 @@
         "configHash": "eb96632751df9750"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:governor-salary-prefecture",
@@ -10362,10 +10331,6 @@
         },
         {
           "pageId": "municipality-theme:agriculture-production",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:forestry-timber",
           "kind": "municipality-theme"
         },
         {

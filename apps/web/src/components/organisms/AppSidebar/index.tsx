@@ -180,6 +180,8 @@ export function AppSidebar() {
   return (
     // テンプレートの app-sidebar と同じ inset。内側の面は白地 + 線 (SidebarInset の outline と同じく場所を取らない outline)
     <Sidebar
+      role="navigation"
+      aria-label="サイト内のメニュー"
       variant="inset"
       className={`**:data-[slot=sidebar-inner]:bg-background **:data-[slot=sidebar-inner]:outline **:data-[slot=sidebar-inner]:outline-border ${GROUP_LABEL_EMPHASIS_CLASS}`}
     >

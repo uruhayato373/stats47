@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Suspense } from "react";
 import { ChartNoAxesCombinedIcon } from "lucide-react";
 
 import { Sidebar, SidebarContent, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem, Badge } from "@stats47/components";
@@ -26,9 +25,7 @@ export function ConsoleSidebar() {
         <Badge variant="secondary">local</Badge>
       </SidebarHeader>
       <SidebarContent>
-        <Suspense fallback={<div className="h-64" aria-hidden="true" />}>
-          <ConsoleNavLinks groups={NAV_GROUPS} />
-        </Suspense>
+        <ConsoleNavLinks groups={NAV_GROUPS} />
       </SidebarContent>
     </Sidebar>
   );

@@ -19,6 +19,7 @@ import { prefectureShortName } from '@stats47/area/short-name';
 import { to2DigitPrefCode, PREFECTURE_COUNT } from '@stats47/area/area-code';
 import { statsR2Key } from '@stats47/r2-storage/keys';
 import { SITE } from '@stats47/types';
+import { findTemplateFontFloorDefects } from '@stats47/svg-builder/lint/svg-lint.mjs';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 import { computeBuzzMapGeo } from '../../src/features/buzz-map/geo';
 import { BUZZ_MAP_THEMES } from '../../src/features/buzz-map/tokens';
@@ -32,10 +33,22 @@ import {
   ramp,
   type StoryData,
 } from '../../src/features/sns-review/Story';
+import {
+  races,
+  mapTopics,
+  mapFacts,
+  validateRace,
+  type MapTopic,
+  type CountRace,
+} from '../../src/features/sns-review/topics';
 import { trials } from '../../../../data/sns/experiments.json';
 
 const root = path.resolve(__dirname, '../../../..');
-const out = path.join(root, '.local/video-review');
+const pilot = process.argv.includes('--pilot');
+const out = path.join(
+  root,
+  pilot ? '.local/r2/sns/pilot-2027-01' : '.local/video-review'
+);
 const read = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   const { series, metricKeys, year, question } = trial;
@@ -58,8 +71,19 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       return res.json();
     })
   );
+  const key = metricKeys[0];
+  const countRace = key in races ? (key as CountRace) : undefined;
+  const topic = key in mapTopics ? (key as MapTopic) : undefined;
   const datasets = years
-    ? years.map((y) => observations(raw[0], metricKeys[0], y, false, '％'))
+    ? years.map((y) =>
+        observations(
+          raw[0],
+          key,
+          y,
+          false,
+          countRace ? races[countRace].unit : '％'
+        )
+      )
     : raw.map((d, i) =>
         observations(d, metricKeys[i], year, map, life ? '円' : '％')
       );
@@ -80,6 +104,8 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   const [rows] = datasets;
   const story: StoryData = {
     series,
+    countRace,
+    topic,
     question,
     year,
     values: [],
@@ -90,11 +116,30 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   if (years) {
     story.history = years.map((y, i) => {
       const values = datasets[i];
-      if (Object.values(values).some((v) => v == null || v < 0 || v > 100))
+      if (
+        Object.values(values).some(
+          (v) =>
+            v == null ||
+            v < 0 ||
+            (countRace ? !Number.isSafeInteger(v) : v > 100)
+        )
+      )
         throw Error('割合を確認');
       return { year: y, values: values as Record<string, number> };
     });
-    if (series === 'race') return story;
+    if (series === 'race') {
+      if (countRace) {
+        validateRace(countRace, story.history);
+        return story;
+      }
+      const initial = story.history[0].values;
+      if (
+        year - years[0] !== 48 ||
+        initial['13'] !== Math.max(...Object.values(initial))
+      )
+        throw Error('東京の起点順位と比較年数を確認');
+      return story;
+    }
     story.names = Object.fromEntries(
       raw[0].rows
         .filter((r: { yearCode: string }) => r.yearCode === String(year))
@@ -138,6 +183,13 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       type: 'A',
       includeOffshore: true,
     });
+    if (
+      topic === 'young-population-ratio' &&
+      [...wards].some(
+        (code) => rows[code] != null && mapTopics[topic].matches(rows[code]!)
+      )
+    )
+      throw Error('該当に特別区を含むため市町村の表記を再確認');
     const wardPaths = split.mainland.filter((p) => wards.has(p.code));
     if (new Set(wardPaths.map((p) => p.code)).size !== wards.size)
       throw Error('特別区の境界を確認');
@@ -160,7 +212,11 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       }
       const fill = map
         ? { up: dark.accentSocial, other: dark.land, missing: dark.ink2 }[
-            growth(v)
+            topic && v != null
+              ? mapTopics[topic].matches(v)
+                ? 'up'
+                : 'other'
+              : growth(v)
           ]
         : ramp[v! < 70 ? 0 : v! < 80 ? 1 : v! < 90 ? 2 : 3];
       if (!groups.has(fill)) groups.set(fill, []);
@@ -175,6 +231,11 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
     return story;
   }
   if (map) {
+    if (topic) {
+      if (seen.size !== expected.size)
+        throw Error('対象地域に境界の欠測があります');
+      return { ...story, ...mapFacts(topic, rows, seen) };
+    }
     story.count = [...seen].filter((c) => growth(rows[c]) === 'up').length;
     story.values = ['08220', '12220'].map((c) => rows[c]!);
     if (
@@ -195,7 +256,10 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
 }
 
 async function main() {
-  const active = trials.filter((t) => t.review !== 'retired');
+  const active = trials.filter(
+    (t) =>
+      t.review !== 'retired' && (!pilot || t.variants.some((v) => 'pilot' in v))
+  );
   if (!active.length) throw Error('対象の比較企画がありません');
   const names = active.map((t) => t.series + '-' + t.inputHash.slice(0, 12));
   if (new Set(names).size !== names.length)
@@ -205,20 +269,49 @@ async function main() {
     const { ideaId, inputHash, variants } = active[i];
     if (new Set(variants.map((v) => v.id)).size !== variants.length)
       throw Error('見本ID重複');
-    return variants.map((v) => ({
-      data: { ...data, design: v.id },
-      ideaId,
-      inputHash,
-      video: v.format === 'video',
-      id: v.id,
-    }));
+    return variants
+      .filter((v) => !pilot || 'pilot' in v)
+      .map((v) => {
+        if (
+          pilot &&
+          (!('assessment' in v) ||
+            v.assessment?.result !== 'keep' ||
+            active[i].review !== v.format)
+        )
+          throw Error('採用と審査を確認 ' + ideaId);
+        return {
+          data: {
+            ...data,
+            publication: pilot,
+            design: v.id,
+            revised: 'revisionOf' in v,
+            headline: 'headline' in v ? v.headline : undefined,
+          },
+          ideaId,
+          inputHash,
+          video: v.format === 'video',
+          id: v.id,
+        };
+      });
   });
+  if (
+    pilot &&
+    (samples.length !== 4 ||
+      active.length !== 4 ||
+      samples.filter((s) => s.video).length !== 2)
+  )
+    throw Error('配信対象は地図２件と動画２件のみ');
   for (const { data, video } of samples) {
     console.log(data.series, data.values, data.count, data.total);
-    for (const t of video ? [0, 2.5, 6, 10] : [10])
-      assertMinimalChartCopy(
-        renderToStaticMarkup(<Frame data={data} t={t} video={video} />)
+    for (const t of video ? [0, 1.32, 2.5, 4.9, 6, 8, 9.95] : [10]) {
+      const svg = renderToStaticMarkup(
+        <Frame data={data} t={t} video={video} />
       );
+      assertMinimalChartCopy(svg);
+      const issues = findTemplateFontFloorDefects(svg);
+      if (issues.length)
+        throw Error(data.series + ' 文字サイズを確認 ' + issues.join(', '));
+    }
   }
   fs.mkdirSync(out, { recursive: true });
   const serveUrl = await bundle({
@@ -237,7 +330,7 @@ async function main() {
     for (const { data, video, id, ideaId, inputHash } of samples) {
       const start = performance.now();
       const file =
-        'trial-' +
+        (pilot ? 'pilot-' : 'trial-') +
         data.series +
         '-' +
         inputHash.slice(0, 12) +
@@ -253,6 +346,10 @@ async function main() {
         ...options,
         id: video ? 'ReviewVideo' : 'ReviewStill',
       });
+      if (pilot && video) {
+        composition.fps = 30;
+        composition.durationInFrames = 300;
+      }
       const output = path.join(stage, file);
       if (video)
         await renderMedia({
@@ -280,9 +377,20 @@ async function main() {
         ideaId,
         inputHash,
         question: data.question,
+        headline: data.headline,
         file,
         seconds,
       });
+    }
+    for (const { file, sha256 } of items) {
+      const current = path.join(out, file);
+      if (
+        pilot &&
+        fs.existsSync(current) &&
+        createHash('sha256').update(fs.readFileSync(current)).digest('hex') !==
+          sha256
+      )
+        throw Error('既存の配信版と異なります ' + file);
     }
     for (const { file } of items)
       fs.renameSync(path.join(stage, file), path.join(out, file));

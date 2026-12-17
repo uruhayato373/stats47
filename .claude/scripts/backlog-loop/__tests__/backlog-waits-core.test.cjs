@@ -232,3 +232,31 @@ test('対話候補は凍結領域の通常作業を保留し、待ちなしの�
   assert.deepEqual(ordered[2].blocked,['領域凍結']);
   assert.ok(ordered[0].aged);
 });
+
+test('対話の選定は履歴と引継ぎの有無に依存せず、稼働中ID・待ち・閉じたIDを除く', () => {
+  const { reviewHandoffs } = require('../../../../packages/ops/src/management/backlog-lib.cjs');
+  const card = (id, extra = '', kind = '不具合', label = '担当工程') => [
+    `### [${id}] ${id}の作業`,
+    `タグ: [UI・UX] [種類:${kind}] [実行:対話] [領域:サイト] ${extra}`,
+    '- **' + label + '** [S] `theme-designer` 1件を照合',
+  ].join('\n');
+  const cards = parseBacklog([
+    '## 🔴 高', card('WAIT-01','[待ち:ログイン]'), card('OLD-01','','改善','引継ぎ'),
+    card('MERGED-01'), card('DROPPED-01'), card('HIGH-01'), '## 🟡 中', card('MID-01'),
+  ].join('\n'));
+  function select(sessions) {
+    const rows = reviewHandoffs(cards, {
+      all:true, agents:new Set(['theme-designer']), quarantined:new Set(),
+      ledgerItems:{'MERGED-01':{status:'merged'}, 'DROPPED-01':{status:'dropped'}},
+    });
+    return core.prioritize(cards,rows,{today:'2026-12-15',sessions})
+      .filter(r=>!r.blocked.length).map(r=>r.id);
+  }
+  assert.deepEqual(select([]),['HIGH-01','MID-01','OLD-01']);
+  assert.deepEqual(select([{active:false,task:'OLD-01',note:'最優先'}]),select([]));
+  assert.deepEqual(select([{active:true,task:'HIGH-01'}]),['MID-01','OLD-01']);
+});
+
+test('着手候補ゼロなら待ちのカードを繰り上げない', () => {
+  assert.match(core.formatNext([], {ready:0,total:2}, '2026-12-15', 'backlog.md'), /着手できる原票はありません/);
+});

@@ -85,18 +85,34 @@ describe("ArticleService", () => {
       );
     });
 
-    it("should handle missing file gracefully", async () => {
-      const mockArticle = {
-        slug: "slug",
-        format: "md",
-        frontmatter: {},
-      };
-      mockFindArticle.mockResolvedValue(mockArticle);
-
+    // 空の本文を返すと、その描画がキャッシュに残る (PUBLIC-READ-FAILURE-01)
+    it("索引にある記事の本文が R2 に無いときは、空の本文ではなく例外にする", async () => {
+      mockFindArticle.mockResolvedValue({ slug: "slug", format: "md", frontmatter: {} });
       mockExistsSync.mockReturnValue(false);
 
-      const result = await service.getArticle("slug");
-      expect(result?.content).toBe("");
+      await expect(service.getArticle("slug")).rejects.toThrow("app/blog/slug/article.md");
+    });
+
+    it("本文の取得の失敗をそのまま投げる", async () => {
+      mockFindArticle.mockResolvedValue({ slug: "slug", format: "md", frontmatter: {} });
+      const failing = new ArticleService(async () => {
+        throw new Error("R2 timeout");
+      });
+
+      await expect(failing.getArticle("slug")).rejects.toThrow("R2 timeout");
+    });
+
+    it("索引の取得の失敗を、未知の slug (null) と区別して投げる", async () => {
+      mockFindArticle.mockRejectedValue(new Error("index unavailable"));
+
+      await expect(service.getArticle("slug")).rejects.toThrow("index unavailable");
+    });
+
+    it("R2 の本文からフロントマターを除いて返す", async () => {
+      mockFindArticle.mockResolvedValue({ slug: "slug", format: "md", frontmatter: {} });
+      const ok = new ArticleService(async () => "---\ntitle: a\n---\n# 本文");
+
+      expect((await ok.getArticle("slug"))?.content).toBe("# 本文");
     });
   });
 });

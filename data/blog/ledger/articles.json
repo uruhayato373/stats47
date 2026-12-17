@@ -1120,7 +1120,7 @@
       "title": "ビールと発泡酒、県で首位はなぜ違う",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "beer-consumption-expenditure",
         "happoshu-consumption-expenditure",
@@ -2530,10 +2530,10 @@
     },
     {
       "slug": "communication-cost-burden",
-      "title": "家計の交通・通信費は車社会で増える──群馬19.9%と大阪10.7%を分ける公共交通",
+      "title": "家計の交通・通信費の地域差は車の費用の差──群馬19.9%と大阪10.7%",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "mobile-phone-contract-count-per-1000",
         "transport-communication-expenditure-ratio-multi-person-households"
@@ -4202,14 +4202,13 @@
     },
     {
       "slug": "engel-coefficient-prefecture-ranking",
-      "title": "食費が最も重いのは兵庫、なぜ？",
+      "title": "エンゲル係数は大阪と長崎が33.6%で最高、愛知が27.5%で最低",
       "status": "published",
       "publishedAt": "2026-03-16",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
-        "consumption-expenditure-multi-person-households-per-month",
-        "food-expenditure-ratio-multi-person-households",
-        "information-communication-coefficient"
+        "engel-coefficient",
+        "food-expenditure-ratio-multi-person-households"
       ],
       "tagIds": [
         "tag:t-ba8e4beb69bf",
@@ -4243,7 +4242,7 @@
       "title": "エンゲル係数で県の豊かさは測れない",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-10-07",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "engel-coefficient",
         "information-communication-coefficient",
@@ -4351,10 +4350,10 @@
     },
     {
       "slug": "expenditure-structure-comparison",
-      "title": "なぜ福島は土木費が断トツなのか──復興財政が10年後もインフラ予算を縛る構造",
+      "title": "土木費1位の福島、民生費1位の神奈川──都道府県の歳出はどう違うか",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "commerce-industry-expenditure-ratio-pref-finance",
         "personnel-expenditure-ratio-pref-finance",
@@ -6184,7 +6183,7 @@
       "title": "秋田の手取りはなぜ目減りする？",
       "status": "published",
       "publishedAt": "2026-07-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "city-gas-consumption-expenditure",
         "electricity-consumption-expenditure",
@@ -6685,7 +6684,7 @@
       "title": "アイス+27%、ぎょうざは-4%──物価高の5年で品目の支出はどう分かれたか",
       "status": "published",
       "publishedAt": "2026-03-16",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "avg-propensity-to-consume-worker-households",
         "consumption-expenditure-multi-person-households-per-month",
@@ -6701,10 +6700,10 @@
     },
     {
       "slug": "household-spending-prefecture-gap",
-      "title": "月の生活費は県で1.4倍違う",
+      "title": "月の消費支出は県庁所在市の家計で1.4倍違う",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-07",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "clothing-footwear-expenditure-ratio-multi-person-households",
         "consumption-expenditure-multi-person-households-per-month",
@@ -6714,9 +6713,8 @@
       "tagIds": [
         "tag:household-finance",
         "tag:consumption-expenditure",
-        "tag:engel-coefficient",
         "tag:food-expenditure",
-        "tag:living-expenses"
+        "tag:t-f5e3bc62fa7c"
       ],
       "r2Path": "blog/household-spending-prefecture-gap/article.md"
     },
@@ -7478,7 +7476,7 @@
       "title": "通信費の家計負担、なぜ地方が重い",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "information-communication-coefficient",
         "information-communication-expenditure"
@@ -7603,13 +7601,12 @@
     },
     {
       "slug": "international-cooperation-volunteer-map",
-      "title": "海外旅行に熱心な県が国際協力に冷たい理由",
+      "title": "国際協力ボランティア率は、海外旅行率の高い県ほど高いか",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "foreign-resident-count-per-100k",
-        "foreign-resident-population",
         "overseas-travel-annual-participation-rate-15plus",
         "volunteer-activity-international-cooperation-15plus"
       ],
@@ -7618,7 +7615,7 @@
         "tag:volunteering",
         "tag:activity-participation-rate",
         "tag:global-awareness",
-        "tag:multicultural-coexistence"
+        "tag:t-5dd7af9d19a3"
       ],
       "r2Path": "blog/international-cooperation-volunteer-map/article.md"
     },
@@ -8986,7 +8983,7 @@
       "title": "製造業の王者は愛知58兆円、1人当たりは大分が首位",
       "status": "published",
       "publishedAt": "2026-03-03",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "manufacturing-employees",
         "manufacturing-shipment-amount",
@@ -11490,19 +11487,17 @@
     },
     {
       "slug": "pharma-medical-device-production-map",
-      "title": "医薬品・医療機器の生産地図",
+      "title": "「薬の富山」は、製剤の出荷額で何位?",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
-      "rankingKeys": [
-        "manufacturing-shipment-amount"
-      ],
+      "updatedAt": "2026-12-16",
+      "rankingKeys": [],
       "tagIds": [
         "tag:pharmaceuticals",
-        "tag:medical-devices",
         "tag:pharmaceutical-industry",
         "tag:chemical-industry",
-        "tag:healthcare"
+        "tag:medical-devices",
+        "tag:manufacturing"
       ],
       "r2Path": "blog/pharma-medical-device-production-map/article.md"
     },
@@ -12437,7 +12432,7 @@
       "title": "物価補正で東京が首位を落とすのはなぜ",
       "status": "published",
       "publishedAt": "2026-07-20",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "consumer-price-difference-index-overall",
         "disposable-income-after-rent",
@@ -13102,19 +13097,17 @@
       "title": "あなたの県の貯蓄額は全国何位？",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-16",
       "rankingKeys": [
         "avg-savings-rate-worker-households",
         "consumption-expenditure-multi-person-households-per-month",
-        "current-savings-balance-multi-person-households",
         "financial-assets-balance-multi-person-households",
         "household-head-income-worker-households-per-month"
       ],
       "tagIds": [
         "tag:savings",
         "tag:consumption-expenditure",
-        "tag:household-finance",
-        "tag:prefectural-character"
+        "tag:household-finance"
       ],
       "r2Path": "blog/savings-balance-gap/article.md"
     },

@@ -111,7 +111,7 @@ async function fetchOne(
   }
 }
 
-/** 並列プールで keys を取得する (順序保持)。 */
+/** 並列プールで keys を取得する (順序保持)。stopOnFetchError なら、取得の失敗が出た時点で残りを始めない。 */
 async function fetchAll(
   keys: readonly string[],
   registry: Record<string, Record<string, unknown>>,
@@ -119,18 +119,21 @@ async function fetchAll(
   concurrency: number,
   fetchValues: FetchValues,
   onEach?: (done: number, total: number) => void,
+  stopOnFetchError = false,
 ): Promise<Map<string, FetchOutcome>> {
   const results = new Map<string, FetchOutcome>();
   let idx = 0;
   let done = 0;
+  let stopped = false;
   const total = keys.length;
   async function worker(): Promise<void> {
     for (;;) {
       const i = idx++;
-      if (i >= total) return;
+      if (stopped || i >= total) return;
       const key = keys[i];
       const out = await fetchOne(key, registry, retrievedAt, fetchValues);
       results.set(key, out);
+      if (stopOnFetchError && out.kind === "fetch") stopped = true;
       done += 1;
       onEach?.(done, total);
     }
@@ -151,7 +154,7 @@ export interface PackSnapshotResult {
 export class PackSnapshotFetchError extends Error {
   constructor(readonly failures: readonly { key: string; reason: string }[]) {
     super(
-      `公開 R2 から ${failures.length} 指標を取得できなかった (固定データは書いていない): ` +
+      `公開 R2 から ${failures.length} 指標を取得できず、残りの取得をやめた (固定データは書いていない): ` +
         failures.slice(0, 5).map((f) => `${f.key}(${f.reason})`).join(", ") +
         (failures.length > 5 ? " …" : ""),
     );
@@ -187,7 +190,7 @@ export async function buildPackSnapshots(
   const fetchValues = opts.fetchValues ?? ((key: string) => fetchRankingValues(key));
 
   const uniqueKeys = [...new Set(packs.flatMap((p) => p.rankingKeys))];
-  const outcomes = await fetchAll(uniqueKeys, registry, retrievedAt, concurrency, fetchValues, opts.onProgress);
+  const outcomes = await fetchAll(uniqueKeys, registry, retrievedAt, concurrency, fetchValues, opts.onProgress, opts.failOnFetchError);
   if (opts.failOnFetchError) {
     const failures = [...outcomes.values()]
       .filter((o) => !o.ok && o.kind === "fetch")

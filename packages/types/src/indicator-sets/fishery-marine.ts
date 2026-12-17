@@ -38,12 +38,12 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
     {
       "rankingKey": "marine-aquaculture-harvest",
       "shortLabel": "海面養殖",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "inland-aquaculture-harvest",
       "shortLabel": "内水面養殖",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "marine-fishery-aquaculture-output-value",
@@ -103,12 +103,12 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
     {
       "rankingKey": "fishery-species-catch-sardine",
       "shortLabel": "イワシ類",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "fishery-species-catch-pollock",
       "shortLabel": "スケトウダラ",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "fishery-species-catch-kelp",
@@ -118,12 +118,32 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
     {
       "rankingKey": "fishery-species-catch-snow-crab",
       "shortLabel": "ズワイガニ",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "fishery-species-catch-sea-bream",
       "shortLabel": "タイ類",
       "role": "context"
+    },
+    {
+      "rankingKey": "fresh-seafood-consumption-quantity",
+      "shortLabel": "生鮮魚介の購入量（県庁所在市）",
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "tuna-consumption-quantity",
+      "shortLabel": "まぐろの購入量（県庁所在市）",
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "bonito-consumption-quantity",
+      "shortLabel": "かつおの購入量（県庁所在市・鰹節ではない）",
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "grilled-eel-consumption-expenditure",
+      "shortLabel": "うなぎのかば焼きの支出額（県庁所在市・量ではない）",
+      "role": "secondary"
     }
   ],
   "keywords": [

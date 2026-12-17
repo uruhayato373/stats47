@@ -14,6 +14,149 @@ updated: 2026-11-25
 
 ## 2026-12
 
+### [UI-FOLLOWUP-02] 画面と図に残る表示の不具合 (第 4 波の実行で見つけた分)
+タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-14] [領域:サイト] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [S] `site-ux-manager` 未解消の先頭1件をスマホ幅で再現し該当部品を特定。
+- **済み (2026-11-14・22076b73a)**: Items 1, 2, 3 and 6 are fixed with tests. These are the admin table cell nowrap and the freshness badge's Japan-time date, the Geo check values (populations as whole people, and 対象外 with the reason as a note), the 44px link height on touch devices, and the ranking map's decimal places now matching the table.
+- **済み (2026-12-06・本番で確認)**: Item 4 (全国の合計特殊出生率の系列を R2 に足し、`/themes/aging-society` の章に 1.20 のタイル)・Item 5 (単位なしにして県データブックを作り直し、`/areas/13000/population-dynamics` のカードから「人」が消え、図が左右 2 本の軸)・Item 7 (CLS はチャート起因なし。performance の improvement-log `UI-FOLLOWUP-02-CLS`)。どれも 375px と 1280px で確かめた
+- **完了条件 (残り)**: 下の追補・追加 (地図の章の注記・`SourcesSheet` の文言・本番での axe の再確認・`/geo/layers` の線の 2 重・スモークテストの不安定・管理画面のハイドレーションの不一致) をそれぞれ直すか、不要と判断して消す
+- **追補 (2026-11-22・THEME-DASHBOARD-TEXT-TRIM-01 を閉じたときの残り)**: テーマの埋め込み章の説明は出典の Sheet へ寄せ終えた (24 章)。地図が主役で形の違う `apps/web/src/features/geo-analysis/components/` の土砂災害・公共施設・駅アクセスの章に、注記の段落と箇条書きが図の周りに残る。同じ形 (`ChartFooter placement="header"`) に寄せられるかを確かめる。
+- **追補 (2026-11-24・UI-FIX-SURVEY-POLICE-20261121 の処理から)**: 出典の Sheet を開くボタン (`SourcesSheet`) は、読むときの注意があると右上の点だけで示し、見える文言は「出典・指標の定義」のまま。週次の UI 確認が点を「意図の分からない黒い丸」と再び指摘する恐れがある。文言に「・読むときの注意」を足すかは見た目の判断 (今回は by-design で記録した)。
+- **追加 (2026-11-24・本番の /ranking/total-population で広告を止めて axe を実測)**: 自前の要素の違反が 2 つある。文字色 `text-amber-600` の「1位」の color-contrast と、推移の svg の nested-interactive。
+- **進捗 (2026-11-24・57dea1359)**: ランキングの「1位」の文字色 (color-contrast) と推移の図の役割 (nested-interactive) を直した。残り: 4・5 は R2 への書き込みと合計特殊出生率の単位の変更、7 は PSI の計測が要る。本番での axe の再確認と見た目の確認は反映後。
+- **追加 (2026-11-25・線の 2 重の全ページ計測から)**: `/geo/layers` の本文は、検索欄 (データ名・分野の選択) と件数とカードの格子を 1 つの段に直に持ち、入力欄の左の線が外枠の線と、選択の右の線が右レールの線と 1px で並ぶ (dev・1440px で実測)。検索欄と件数をカードと別のセル (余白 16px) に分ける。ブログ詳細のタグの丸いピルの下端が区切り線に 1px で接する箇所も同じ計測で 1 件出た (`/blog/sme-business-sentiment-regional-gap`・y=1954)。
+- **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
+- **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
+- **観測 (2026-12-12・W49 週次監査 internal-links)**: 記事本文の壊れリンクは 0 だが、ページ側の生成リンクが 4/6665 件壊れている (`.local/weekly-audits/2026-12-12/internal-links.log`)。参照元の route から生成元 (タグ・県ページ・テーマの台帳) を直す。
+- **観測 (2026-12-16)** 2026-12-16: /geo/layers の検索欄・件数とカードを線の格子の別のセルに分けた (GeoSourceDirectory.tsx・geo/layers/page.tsx)。1440px と 375px の開発サーバーで、入力欄の線が外枠・右レールの線と離れたことを画面で確認し、下の登録カタログの一覧も同じ格子になった。12-12 の監査で壊れていた内部リンク 4 件 (local-bond-balance-municipal・single-mother-households-1-child・total-expenditure-municipal・waste-per-capita-per-day) は、その後の公開で 4 件とも本番 200。残り: 地図の章の注記の置き場・SourcesSheet の文言・本番での axe の再確認・ブログのタグのピルと区切り線・管理画面のハイドレーションの不一致
+- **観測 (2026-12-16)** 2026-12-16 (e2b99bd36・dcfba7834): 残りをすべて片付けた。① 管理画面のハイドレーションの不一致は、上部バーだけを Suspense で包んでいて組み立てが後回しになり、その間に画面を移ると移動先の現在地で描かれるのが原因だった。全画面を動的にして境界を外し、e2e を 2 回通して不一致 0 行・150 件通過。同じ実行で、領域の台帳が閉じた施策 ADSENSE-DESKTOP-YIELD-01 を指していて e2e 2 件が落ちていたのも直した。② 本番の axe では、前に直した色のコントラストと入れ子の違反は 0 だった。残っていた中程度の違反 (見出しの h1 から h3 への飛び・同じ名前の一覧・サイドメニューが名前の無い領域) を直し、localhost の 10 画面を 1280px と 375px で測って 0 件。③ 土砂災害と駅アクセスの章の注記と出典を見出しの右の Sheet へ寄せた。公共施設の章も同じ形にしたが、使っているテーマが無いので画面では見ていない。④ SourcesSheet の文言は変えない (点は読むときの注意がある印で、11-24 に意図どおりと記録済み)。⑤ ブログのタグと区切り線の接触は再現しない。残りは本番反映後の確認だけ
+- **変更 (2026-12-16)** 直しは develop まで済み。本番反映後に axe と 2 つの章の表示を確かめる
+
+### [CI-LIVE-R2-TEST-FLAKE-01] 単体テストと PR のビルドが公開 R2 の一時的な不調で落ちる
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-29] [領域:サイト] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [S] `tdd-guide` 案(b)に沿い固定データ読込の1テストを模擬障害で確認。skipは加えない。
+- **判断待ち (2026-11-14)**: 公開 R2 が不調のとき、固定データを読む 2 テスト (`license-exclusion`・`delivery-integrity`) をどう扱うかをオーナーが決める。(a) skip を許す (品質の例外台帳に test-skip 2 件を足す。定期監査は `PACK_SNAPSHOTS_STRICT=1` で従来どおり止める) / (b) skip を許さず、CI の固定データを `actions/cache` で持ち越す / (c) 2 テストを別ジョブへ分けて必須チェックから外す。
+- **なぜ手元で決められないか**: (a) は `quality-exceptions` の検査が例外の追加を禁じており、「固定データが取れなければ止まる」という現在の方針 (`0f754efda`) を緩める判断になる。固定データを fixture にする案は、テストが実データの件数 (P-12 は 2,491 指標など) を固定していて、13 パックで数千指標になるので採れない。
+- **観測 (2026-11-14)**: `R2_PUBLIC_FETCH_URL=http://127.0.0.1:9` で、Unit Tests の前処理が `packages/product-factory` の全 55 テストファイルを巻き込んで落ちることを再現した。
+- **再観測 (2026-11-15・別の原因)**: 公開 R2 の中身が変わっても同じ 2 テストが落ちる。 (参照: run 43685432330・ff44de49e)
+- **次**: 判断の後、前処理に取得失敗の許容を足し、2 テストに固定データの有無の判定を入れる (約 1 時間)。Build Check の R2 読み取り件数と所要の測定は未着手。
+- **完了条件**: 公開 R2 が不調でも、関係の無い PR の必須チェックが落ちない。
+- **2026-11-30 オーナー判断 (判断表)**: (b)。理由: (a) は例外の追加が禁止
+- **観測 (2026-12-16)** 2026-12-16: オーナー判断 (b) を実装した。パックの固定データの前処理は、成功したら PACK_SNAPSHOT_FALLBACK_DIR に写しを置き、公開 R2 の取得に失敗したときだけ全パックそろった前回分で続ける (そろっていなければ従来どおり止まる。skip と例外は足していない)。取得は最初の失敗で打ち切る。PR の検査・develop の検査・週次の全検査の 3 つに actions/cache を配線した (main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次が要る)。手元で R2_PUBLIC_FETCH_URL=http://127.0.0.1:9 を再現し、packages/product-factory の 61 ファイル 615 件が 14 秒で通過。残り: ① develop の run でキャッシュの保存と復元を確かめる ② 週次が main で 1 回走るまで main 向けの PR には前回分が無い ③ Build Check の R2 読み取り件数と所要の測定は未着手
+- **観測 (2026-12-16)** 2026-12-16: ① 済み。develop の run 49665719214 が保存したキャッシュを次の run 49668004692 が復元し、単体テストまで全段成功した。残りは ② main で週次が 1 回走ること ③ Build Check が公開 R2 の不調で落ちるかの確認
+- **観測 (2026-12-16)** 2026-12-16 (90219a192): ③ PR の本番ビルドと E2E が通る R2 の中継 (r2-overlay-server.mjs) にやり直しが無かったので、5xx と接続の失敗だけ 0.5 秒・2 秒あけて 2 回やり直すようにした (404 はやり直さない。テスト 8 件通過)。読み取りの失敗を投げる変更の後の本番ビルドも手元で通した (1,943 ページ、終了コード 0)。残りは ② main での週次の実行が 1 回済むこと
+- **変更 (2026-12-16)** 残りは main での週次の実行が 1 回済み、main 向けの PR が控えを引けることの確認だけ
+
+### [MUNI-WARD-MODE-READERS-01] 自前の統合版の地図 (`_city_dc`) を読む残り 2 か所を、データの単位を確かめてから WardMode の地図へ移す
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [M] `gis-pipeline-runner` 残る読取元の1か所で政令市と区の重複をfixtureで確認。
+- **2026-11-30 の棚卸し**: 次の 1 段: README とテストの案内を `_city` へ直す
+
+- **背景**: `<県>_city_dc.topojson` は 23 区を特別区部 13100 の 1 つにまとめる。
+- **未検証**: Remotion の人口コロプレスは値のファイル (`blog/population-choropleth/data/population-ratio-tokyo.json`) が R2 に無いため描画を確かめていない。移動フローの地図は localhost で見ていない (データの結び付きはスクリプトで確認済み)。
+- **次**: ① 本番反映後、`/api/mf-topo/13` が 23 区を返し、移動フローの東京の地図で区ごとに色が付くかを確かめる ② 読み手が 0 になったので `_city_dc` の R2 からの削除を承認制で行う (`.claude/rules/r2-storage-design.md`「市区町村の境界」)。
+- **完了条件**: `_city_dc` を読むコードが 0 件で、2 か所の地図で地域と形が対応している。
+- **確認が要る (11-03 の棚卸し)**: 「`_city_dc` を読むコードは 0 件」とあるが、`git grep -l _city_dc` で `apps/web/src/app/api/mf-topo/[code]/route.ts` と `apps/remotion/src/features/population-choropleth/usePopulationData.ts` が出る。コメントだけか実際に読むかを確かめる
+- **削除の前に直す案内 (2026-11-24 の棚卸し)**: `packages/gis/src/geoshape/README.md` (32・44・47・74 行目) とジオシェイプの URL ビルダーのテストが、今も `_city_dc` の統合版を正規の形として案内している。R2 から消す前にこの案内を分割版 (`_city`) へ直す
+- **本番の確認 (2026-11-25)**: `https://stats47.jp/api/mf-topo/13` は 200 で、23 区 (13101〜13123) が個別に入り 13100 は無い。`_city_dc` の path を組み立てるコードが `packages/gis/src/mlit/utils/mlit-r2-path.ts` (wardMode が merged のとき)・`geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`build-national-city-topology.mjs` に残るので、「読むコードが 0 件」はまだ成り立たない。移動フローの地図の色と Remotion の描画は未確認。
+- **進捗 (2026-11-25・d76f853af)**: 呼び手の無い `fetchAllCitiesTopology` と全国の統合版 (jp_city_dc) の path を消した。残る読み手: `build-national-city-topology.mjs` (`npm run gis:national-city-topology` が R2 の jp_city_dc.topojson を取得し、`apps/web/public/municipalities.topojson` の生成元になっている)。これがある限り R2 の `_city_dc` は消せない。`fetchMunicipalityTopology` の既定値 merged は公開 API なので変えていない。
+- **2026-11-30 の 1 段 (8232ee8b0)**: `packages/gis/src/geoshape/README.md` の案内を分割版 `_city` を正規に直し、テストのコメントで統合版の URL を固定するだけと明記した (vitest 19 件通過)。残りは実行時の経路: `geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`mlit-r2-path.ts` の merged 経路と `.claude/scripts/gis/build-national-city-topology.mjs` の `jp_city_dc` の取得。これが済むまで R2 の `_city_dc` は消せない
+- **変更 (2026-12-16)** 全国地図の直しは develop まで。本番反映後に 23 区の色と市の名前を確かめる
+- **観測 (2026-12-16)** 2026-12-16 (400910eb1): 最後の実行時の読み手だった全国地図の生成スクリプトを、共通の部品 (fetchMunicipalityTopologyForWardMode) から作る形へ移した。実害があった: 本番の全国の市区町村の地図は 23 区が「特別区部」1 つに潰れ、区ごとの値がある指標でも灰色だった (製造品出荷額等・一般行政職員数の 2 指標で、値があるのに地図に無いコードは 23 区の 23 件)。あわせて、まとめた市の名前が「14100」のようにコードで出ていた誤り (本番の /api/mf-topo/14 で確認) と、行政区の内訳の地図でどの区も「横浜市」と出る誤りを直した。localhost で 23 区すべてに色・横浜市/川崎市/相模原市の名前・鶴見区/港北区/青葉区の名前を確認。形データは 1,731 から 1,753 地域 (13100 が 23 区へ)、圧縮後 180KB。残り: 本番反映後の確認、URL を組み立てる関数の merged の枝 (呼び手なし) の削除、R2 の _city_dc の削除 (オーナー承認)
+
+### [SSDS-TITLE-COLLISION-01] 義務教育学校数などで総数と人口当たりが同名のため候補から落ちる条件を直す
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node --test packages/ops/src/estat/__tests__/expansion-tracking.test.mjs] [起票:2026-12-15] [領域:データ] [期日:2026-12-20] [待ち:観測]
+
+- **担当工程** [S] `ranking-expander` が E3901 の除外箇所を特定し、総数と率、同一定義の重複の2例で失敗するテストを先に置く。
+- **再現** 12-15 の `data/estat/ssds-candidates.json` に 0000010105|E3901 義務教育学校数があり、`data/estat/expansion-queue.json` にない。既存 `compulsory-education-school-count-per-100k-6-14` は 0000010205 の #E0110107、6～14歳人口10万人当たり。名称だけで代替とみなせない。
+- **次** `.claude/scripts/estat/build-expansion-queue.mjs` の exactTitles・正規化・同一表項目の判定順を追い、同名で落ちる全件を分類。分母、地域、対象年、定義が違うものだけ区別できる候補として残す。生成器側でも同じ例を検証し、元の率の表示・URLを維持。
+- **停止条件** 単位だけで別指標と判定しない。判断不能なら根拠付きで保留。候補JSONの直編集、同一指標の再登録、未計測分の公開はしない。
+- **完了条件** 回帰テストと `node .claude/scripts/estat/build-expansion-queue.mjs` の再実行で総数を追跡でき、既存率・公開追跡中の組を維持、同一定義の重複0。2回目のID集合も一致し、`npm run estat:expansion-audit` で増減理由を説明できる。
+- **観測 (2026-12-16)** 2026-12-16: 原因はキューの構築が題名の完全一致と括弧を外した一致だけで候補を落とし、相手が人口当たりの率でも重複とみなしていたこと。落ちていたのは 128 件。相手が e-Stat の公式の項目名で「…当たり」を名乗る率だけなら総数として残す判定を共通部品 (packages/ops/src/estat/title-collision.mjs) にし、キューの構築と指標の生成器の両方で使うようにした。入れ子の括弧 (「（サービス業（他に分類されないもの））」) を区別子と読めていない誤りも直した。77 件が候補へ戻り (うち総数 43 件、E3901 を含む)、消えた候補は 0 件、公開追跡中の 30 件の状態・計測は不変、2 回目の再構築で ID の並びが一致。率でない同名がある 51 件は相手の指標名と理由をキューの excluded に残した (交通事故死傷者数のように相手が 65歳以上だけの内訳のものも、機械では決められないので保留)。生成器の試し実行で E3901 が「義務教育学校数 / 総数」になり、県民所得の重複は止まる。残り: 週次の拡充の監査 (estat:expansion-audit) が新しい 77 件を検査した結果の確認
+- **変更 (2026-12-16)** 12-19 の週次の拡充の監査が新しい候補 77 件を検査した結果を見て閉じる
+
+### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [M] `data-ingester` 地方債残高の1年度で原典の控除と許容単位の差分を確定。
+- **事象 (2026-12-01・地方債の記事の再審査)**: ① `data/metrics/local-debt-current.ts` の normalizationOptions の単位が、金額 (千円) の指標なのに「件/10万人」「件/100km²」② 同ファイルと `local-debt-current-ratio.ts` に、満期一括償還の返済用の積立分を残高から除く扱いの description・note が無く、ランキングページに注意が出ない (県の公表残高より小さくなることがある。根拠 [令和6年版地方財政白書](https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r06data/2024data/r06czb01-02.html))。
+- **併せて直す (2026-12-01・審査の残り)**: 記事の確認項目 1 つ目に主語が無く、将来負担比率などにも積立分の扱いが当てはまるように読める (「地方債現在高とその歳出比には」を足す。次の改稿で)。指標定義シート (`packages/ops/src/blog/build-metric-definition-sheet.ts`) が将来負担比率・実質公債費比率の対象・分母を「企業 / 割合」と出す。
+- **完了条件**: 単位が金額の単位になり、2 指標に積立分の注意が入って、指標の分母・期間の判定が前後で変わらないことを確かめて本番に出ている。
+- **観測 (2026-12-16)** 2026-12-16: 同じ型の誤りが地方債以外にもあったので型ごと直した。① 換算の単位が元の単位と違う 73 指標 (千円の指標が「件/10万人」など) を元の単位に合わせた ② 平均年収・平均身長・平均余命・所定内給与額など、人口や面積で割っても意味のない 94 指標から換算の選択肢を外した ③ 地方債現在高とその歳出比に、満期一括償還の積立額を残高から除く扱いの注意を足した (令和6年版地方財政白書の本文で確認。https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r06data/2024data/r06czb01-02.html 2026-12-16 閲覧) ④ 定義シートが将来負担比率・実質公債費比率の対象を「企業」と出す誤りを直した (標準財政規模 / 割合と出る)。①②はテストが再発を止める。分母・期間の指定は変えていない。残り: 本番のランキングページで単位と注意が変わったことの確認 (次のリリースと指標の定義の配信の後) と、公開記事の確認項目 1 つ目の主語 (次の改稿)
+- **変更 (2026-12-16)** 直しは次のリリースで本番に出る。出た後に /ranking/local-debt-current の単位と注意を確かめる
+- **観測 (2026-12-16)** 2026-12-16 (4803ded2e): 換算を外したことで、取り直しの workflow のテスト (data-refresh-scoped-workflow) が落ちていた。換算を持つ前提で annual-clear-days を使っていたため。この検査は workflow が変わった PR と週次でしか走らず、push 時の CI では見えなかった。換算を持つ件数の指標に替え、前提が崩れたら最初に落ちるようにした (152 件通過)
+
+### [SURVEY-PAGES-01] 統計調査のページで、調査と関係のない指標が並び、最新年が誤って見える
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-09-25] [領域:データ] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [S] `survey-curator` 調査1件の最新年を紐付いた指標の収録年と照合。
+- **一覧と詳細の件数 (12-15)** `rg -n 'countMap|Set|retired|dedup' apps/web/src/app/survey/page.tsx 'apps/web/src/app/survey/[surveyKey]/page.tsx'`。家計調査は公開キーと調査紐付けのローカル集計で単純和878件、終了9件・重複1件を除くと868件。12-26 に同じ配信版で再照合し、一致なら改修不要。不一致なら生成時に公開中の指標をハブ単位で一意に数え、全調査で一覧と詳細の件数一致を検査。
+
+- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 調査ページの注目欄を見せ方 (?norm=) の値で出す案を実装する。agent が足した問い「住民1人当たりの固定資産税が多い都道府県は?」の文面は承認。
+- **済み (2026-12-13)**: 残り (a) を実装した。見せ方付きの問いも注目欄に出し、値はランキングのページと同じ読み方 (`fetchRankingValuesAction`)、単位・桁・題は `resolveRankingPresentation` の見せ方のもの、カードのリンクは `?norm=` 付き (`FeaturedRankingCard` の `norm`)。注目欄に出した問い (キーと見せ方) は「ほかのランキング」に重ねない。localhost の `/survey/medical-facility-survey` で一般病院数が「高知県 16.3施設/10万人」と出て `?norm=per_population` へ飛ぶことを確かめた。そのとき問いの文面が値と食い違う 3 件 (刑法犯・窃盗犯・生活保護受給者の「人口千人当たり」。値は 10 万人当たり) を見つけ、文面を「人口10万人当たり」に直した。本番に出るのは次のリリースのとき。残り: (b) の転送先と文面の確認のうち、この 3 件以外 (見せ方付きの問い 24 件の残り) は人の目で確かめていない。
+
+- **済み (2026-11-14・7d417cfbc)**: 調査のページへ並べる指標を、指標計算式の分子の原典の調査だけにした (分母の人口・面積の調査へは紐付けない。)
+- **残り 1 (オーナー判断)**: 分子の原典が調査マスタに無い公開中の 17 指標は、全原典での紐付けを残している (一覧は `packages/ranking/src/builders/__tests__/build-ranking-item-from-metric.test.ts` の `ALL_SOURCES_FALLBACK_KEYS`)。このうち 12 指標 (消防年報 5・救急・救助の現況 2・都道府県別の認定こども園の数の推移 1・事業年報 1・公害苦情調査結果報告書 1・通信量からみた我が国の音声通信利用状況 1・旅券統計 1) が `/survey/census` に並んだままである。原典を調査マスタ (`surveys.master`) と対応表 (`surveys.source-names`) へ登録して新しい調査ページを作るか、未分類にして `.claude/config/survey-taxonomy-ratchet.json` の公開中の解決件数 2508 と網羅率 100% を対象キー付きで訂正するかを決める。残り 5 指標 (公立学校のプール・体育館設置率) は原典「公共施設状況調」を既存の `public-facilities-status-survey` へ結ぶ対応表の追記で解ける見込みで、同じ調査であることを e-Stat で確かめてから足す。
+- **残り 2 (本番の確認)**: このコミットをデプロイした後、本番の `/survey/census` で件数と一覧を確かめる (デプロイが指標の metadata と `app/survey/<id>/items.json` を生成し直して送る)。
+- **残り (追補・2026-11-14)**: 国勢調査以外の毎年でない調査 (住宅・土地統計調査・経済センサス活動調査など) の編集情報に `surveyCycle` が無く、見出しの最新年が掲載データの最新年のままである。`apps/web/src/app/survey/[surveyKey]/page.tsx` の `parseLatestYear` は年が読めないとき固定値 '2024' を返し、その年で観測値を読みにいく。調査ページの関連テーマは全原典で解くので、分母の調査だけで結ばれたテーマが残りうる。`.github/scripts/metric-release-paths.mjs` の survey の種類が `overlay: false` で、手元で生成した `app/survey/<id>/items.json` を `r2-overlay-server.mjs` で重ねられない。`data/metrics/road-length-per-km2.ts` の unit が km のままである。
+- **完了条件**: 本番の `/survey/census` の一覧に、分子の原典が国勢調査でない指標 (消防ポンプ自動車等現有数・携帯電話契約数・一般旅券発行件数など) が 1 件も無く、`ALL_SOURCES_FALLBACK_KEYS` が空になっている。見出しの最新年は取り込み済みの国勢調査の最新回 (現在は 2025 年) を表示している。
+- **進捗 (2026-11-24・51dd391b1)**: 調査のページで年が読めない指標に固定の 2024 年を当てないようにした (年の列は「—」、代表カードから外す)。残り: ① 公共施設状況調の 5 指標の対応表の追記は、packages/data-configs の生成物の作り直しと `survey-master-consistency.test` の上限 (55→54) の更新を同じ差分で行う ② `apps/web/src/app/category/[categoryKey]/page.tsx` の parseLatestYear にも固定の 2024 の戻り値が残っている ③ 17 指標の扱いは判断待ち。
+- **2026-11-30 オーナー判断 (判断表)**: 未分類にして基準を直す。理由: 12 指標が国勢調査のページに並んだまま
+- **残り (追補・2026-12-12)**: 調査の編集情報 (`data/surveys/editorial/editorial.json`) の読者の問い 27 件が、転送済みのランキングのキー (`data/site/url-history/ranking-redirects.json` の `from`) を指していて、調査のページの「ほかのランキング」と代表カードから落ちている (`apps/web/src/app/survey/[surveyKey]/page.tsx` が実在キーだけに絞るため)。転送先のほとんどは `norm` 付きの親のページで、問いの文 (「人口10万人当たり〜」) が親の既定の見せ方と食い違う。次: survey-curator が 27 件ごとに、転送先のキーへ差し替えるか (`?norm=` を問いのリンクに持たせる型の追加が要るか) を決める。再現: 編集情報の各 `readerQuestions[].rankingKey` を転送の `from` と突き合わせる。完了条件: 突き合わせが 0 件。
+- **27 件の対応 (2026-12-12)**: 24 件を転送先と見せ方 (`?norm=`) に繋ぎ直し、3 件 (転送先が同じ調査のランキングに無い) を外した。municipal-settlement-survey は 3 件を割ったので「住民1人当たりの固定資産税が多い都道府県は？」を足した (文面は agent が書いたので、オーナーか survey-curator の確認が要る)。見せ方付きの問いは注目欄に出さない (注目欄の値は実数で読むため)。**残り**: (a) 注目欄を見せ方の値で出す案 (`readRankingValuesFromR2` に norm を渡す) は未実装。(b) ranking-redirects の転送先が問いの文面と合わない例 (traffic-accident-deaths-per-100k → traffic-accident-deaths-per-100-accidents の series など) を人が確かめる
+- **観測 (2026-12-16)** 2026-12-16: 17 指標の扱いを実装した (11-30 オーナー判断「未分類にして基準を直す」)。公共施設状況調の 5 指標は登録済みの公共施設状況調査へ結び、ページの読者の問いを 1→4 件にした (設置率は2006年度が最新という注意付き)。残り 12 指標 (消防年報・救急・救助の現況・旅券統計など) は原典が行政業務の集計なので surveyScope: not-applicable と理由を書き、分母の国勢調査などへ結ばない。ランキング・テーマ・ブログの網羅率は 3 つとも 100% のまま、解決件数の下限だけを対象キー付きで下げた (ランキング 2556→2544・テーマの指標カード 297→294・ブログの図 2353→2342。.claude/config/survey-taxonomy-ratchet.json の surveyScopeCorrection)。主出典が未登録で理由も無い指標はテストが止める。カテゴリのページの固定の 2024 年も外した。残り: リリース後に本番の /survey/census から消防ポンプ自動車等現有数・携帯電話契約数・一般旅券発行件数が消えたことの確認 (2026-12-16 時点の本番には残っている)・毎年でない調査の surveyCycle・問いの文面 24 件の人の確認
+- **変更 (2026-12-16)** 直しは次のリリースで本番に出る。出た後に /survey/census の一覧と、家計調査の一覧と詳細の件数を確かめる
+
+### [PAGE-QUALITY-ERRORS-01] ページ品質の週次監査の error 164 件を種類ごとに減らす
+タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-08] [領域:サイト] [期日:2026-12-19] [待ち:観測]
+
+- **担当工程** [M] `ui-reviewer` 最新監査を型別に集計し最多の残存エラー1件を再現。
+- **2026-11-30 の棚卸し**: 次の 1 段: 件数最大の 503 (94 件) の原因の特定
+
+- **観測 (2026-11-06 の監査・Issue #1014)**: 対象 9,400 URL で error 164・warning 4,303 (HTML/RSC 肥大化・DOM 過剰・リンク重複・広告重複・構造化データ・画像切れ)。前の受け皿カード `PAGE-QUALITY-ERROR-BACKLOG-01` は既に無い。
+- **次**: 管理画面 `/site/page-audit` で error を種類別に数え、件数の多い 1 種類から原因を直す。
+- **進捗 (2026-11-25・5014b5b91)**: 2026-11-20 の全件で error 248 (http_status 96 うち 503 が 94・broken_images 90・duplicate_link_ratio 54・console_errors 6・page_errors 2)。`/geo/datasets/*` 50 件のリンク重複 (モバイルの開閉と右レールが同じ一覧を二重に描画) を直した。デプロイ後の監査で減ったかを確かめる。残り: 503 の 94 件 (`/areas/*/household-food-spending` と `/ranking/*`。再取得は 200 だが 7〜14 秒かかる)、画像切れ 90 件、`/themes`・`/japan`・`/category/energy`・`/category/ict` のリンク重複率 0.3 超 (原因未調査)。`geo-analysis-standards.md` の「狭い画面は本文上部の開閉式一覧」の記述が今回の変更と食い違うので直す。
+- **完了条件**: error が 0 になり、Issue #1014 が自動で閉じる。
+- **内訳 (2026-11-30・R2 `state/page-quality/latest.json` の 11-28 の監査)**: error 129 (11-20 の 248 から減少)。broken_images 90 (すべて blog-article)・html_bytes 14・503 は 11 (94 から減少。県の household-food-spending 10 と themes/education-culture)・console_errors 4・duplicate_link_ratio 4・page_errors 2・dom_nodes 2・-1 1・rsc_bytes 1。**画像切れ 90 件の原因**: 図ごとに暗い表示用の `-dark.svg` を併せて出し (`ResponsiveArticleImage.tsx`・`resolveDarkChartSource`)、暗い版の無い図は読み込みに失敗してから明るい版へ戻す設計。R2 に暗い版の無い図で 404 が出る (例: sme-business-sentiment-regional-gap の 3 枚、rice-spending-quantity-gap-2025 の 1 枚。明るい版は 200)。**次 (判断)**: (a) 暗い版の無い図を作り直して R2 へ出す、(b) 暗い版の有無を記事の図の台帳から引き、無い図では暗い用の img を出さない。(b) なら R2 を触らずに 404 を 0 にできる
+- **2026-11-30 の是正 (オーナー判断 (a)・run 46345326627)**: 画像切れの 90 記事のうち 85 記事の図を `regenerate-blog-svgs.yml` で描き直して R2 へ出した (候補 1,354・上げた 1,154・Workers のキャッシュを purge)。本番で 85 記事の SVG を全件 GET すると、残る 404 は 13 記事の 24 枚 (depopulation-area-medical-facilities household-spending-before-after-inflation international-cooperation-volunteer-map population-migration-tokyo-concentration precipitation-snow-regional-gap prefecture-salary-gap-career prefecture-salary-remote-gap public-phone-count-gap purchasing-power-adjusted retail-establishments-by-prefecture temperature-extremes-map vacant-house-crisis)。どれも data JSON が旧い形 (`上位5・下位5` の手書きの data。例: prefecture-salary-gap-career/software-engineer-rankings.json) で、型の生成器が暗い版・mobile 版を作らない。**外した 5 記事**: Kindle の図の校訂 (`figure-corrections.json`) と重なる 4 記事 (industrial-water-manufacturing-nexus・fiscal-health-50years-trend・per-capita-income-gap・inbound-by-nationality-regional-preference) は BLOG-FIGURE-REDRAW-REGRESSION-01 で校訂を外すのと同時に描き直す。manufacturing-aichi-dominance は散布図 `fetched-employees-scatter.json` に source.json が無く描き直しが失敗する。**次**: 13 記事の data JSON を統一 schema (`blog-data-schema.md`) へ移して描き直すか、暗い版の無い図では暗い用の img を出さない (案 b) を併用するかを決める
+- **統合 (2026-11-30・SITEWIDE-DUPLICATE-LINK-RATIO-01)**: duplicate_link_ratio の error 4 件は 11-30 に直した (66882b5fc・本番反映待ち)。設計どおりの重複 (共通ナビ・狭幅の代替 UI・図ごとの出典) を指標から分けるかは未判断。県のナビ (PrefectureNavigator) の地図と一覧の二重リンクが warning を押し上げる
+- **(SITEWIDE-DUPLICATE-LINK-RATIO-01) 2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 指標は変えず error 4 件だけ直す / なし
+- **観測 (2026-12-05・W48 週次レビュー)**: `data/page-quality/metrics/ui-review-latest.json` が 2026-11-20 のまま更新されず、読んだ切り出しは 8/208。ページ UI の週次確認は W48 で判定不能。
+- **観測 (2026-12-16)** 2026-12-16: 12-12 の監査の error は 857 件。うち 830 件 (html_bytes 682・dom_nodes 146・rsc_bytes 2) は前週比 30% 超の判定で、12-12 のリリースでテーマの構成を作り直し、ランキングの表を 47 行とも HTML に出した (オーナー決定) 段差。前週が新しい値になる次回は出ない見込みで、12-19 の監査で確かめる。画像切れ 13 件はすべて暗い版の図で、代替表示があるものを warning に数える変更 (fc0076e64・12-13) が効く。/geo の実行時・コンソールのエラー 3 件は、同じ計測器で測ると外部の広告の通信の切断 (odr.mookie1.com) だった。監査が本番の広告と GA4 を読み込んでいたので、共通の遮断 (ad-traffic-block) を計測と撮影の両方に入れ、エラーの文面も指摘に残すようにした (入れた後は 3 回とも 0 件)。残り: /areas/<県>/household-food-spending の 503 が 11 件。原因と見ている R2 の同時取得は THEME-R2-FETCH-FANOUT-01 で減らし、本番反映待ち。12-19 の監査で 503 が残れば Workers のログの終了理由を調べる
+- **変更 (2026-12-16)** 12-19 の週次監査で error の内訳 (前週比の段差・画像切れ・503) を見て次を決める
+
+### [THEME-R2-FETCH-FANOUT-01] 指標の多いテーマの読み込みで R2 の取得がときどき落ちる
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-03] [領域:サイト] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [M] `tdd-guide` 家計テーマ1件で全国系列の取得数を調べ、全国カタログ外の取得を特定。
+- **県内比較と市別も検査 (12-15)** `node --import tsx --input-type=module -e 'import {municipalityMetricKeysForPrefectureTheme as m} from "./packages/data-configs/src/geo-scope/scope-theme-links.ts";console.log(m("living-housing").length)'` は141。readMunicipalityRanking は各2読取で最大282呼び出し（実通信数は未測定）。12-26 に両ページの初回の読取数・転送量・応答時間を測り、負荷が小さければ事前集計は見送る。全取得失敗を「準備しています」で正常保存しないことを模擬試験する。
+
+- **済み (2026-11-14・ef33165c6)**: `loadThemeData` の R2 への取得を、定義・値・全国の系列を通して同時に 24 本までに絞り、失敗した定義と値を 1 回だけ取り直すようにした。
+- **残り**: 本番 (Workers の R2 バインディング) のテーマページのログで、`readRankingItemFromR2: failed` と `readAllYearsRankingValuesFromR2: failed` が出ているかを確かめ、結果を記録する。Cloudflare のログを見るにはログインが要るので、週次の計測の記録か、オーナーが開いたログから読む。2026-11-03 の `fetch failed` は直す前のコードでも 2026-11-14 のローカルでは再現しなかった (単独 5 回、5 ページ同時 2 回とも 189 指標がそろった) ので、ローカルで再び起きたら、そのときの開発ログの失敗件数と、同時に開いていたページの数を記録する。
+- **残り (性能の切り分け)**: 同じページの描画 1 回ごとに `app/japan/<metric>/series.json` 不在の警告が 131 件出る。5 ページを同時に開くと 1 ページあたり 42〜47 秒かかり、これは同時数の上限を入れた後も変わらなかった。R2 に無い全国の系列を取りに行かない方法 (全国の系列がある指標の一覧を先に引く、など) を決める。
+- **残り (追補・2026-11-14)**: テーマ household-food-spending は描画 1 回ごとに `app/japan/<metric>/series.json` 不在の警告が 131 件出る (189 指標のうち 131 指標が R2 に無い全国の系列を毎回取りに行く)。5 ページを同時に開くと同時数の上限に関係なく 1 ページ 42〜47 秒かかるので、開発サーバーの遅さの主因は取得の同時数ではない。`loadThemeData` の説明コメントに「TopoJSON を並列取得」が残っていて、同じ関数の中のコメントと食い違う。
+- **完了条件**: 本番のログで上の 2 種類の失敗の有無を確かめた結果を、このカードか improvement-log に日付つきで記録した。
+- **棚卸し (2026-11-24)**: 全国の系列を持つ指標の一覧が git にも R2 にも無いので、取りに行かない仕組みを作るには一覧の置き場 (packages/stats-r2 の生成・CI・R2) を決める必要がある。メモリに覚える方式は `r2-storage-design.md` のキャッシュの禁止に当たる。方式を決める。
+- **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: git の data/themes/japan/catalogs.json を一覧の正本にする / なし
+- **観測 (2026-12-16)** 2026-12-16: 全国のテーマの台帳に無い指標は、公式の全国の系列を取りに行かないようにした (load-theme-data.ts)。台帳は catalogs.json と kakei-catalogs.json を束ねる JAPAN_CATALOGS を読む (catalogs.json だけだと家計の指標が落ちる)。テーマの全 1,657 指標を公開 R2 と突き合わせ、系列がある 372 指標のうち台帳に無いのは day-time-population-ratio の 1 つだけだった (全国では常に 100 なので f74008e19 で意図して外した指標)。逆に台帳にあって系列が無いのは railway-passengers と railway-station-count。手元の /themes/household-food-spending は 200 で、開発ログに不在の警告は無い。テスト 400 件と web の型検査が通過。未デプロイ。残りは本番のログで読み取りの失敗の有無を確かめること (12-26 の県内比較の測定と合わせる)
+- **変更 (2026-12-16)** develop で実装済み・未デプロイ。残りは本番反映後のログで読み取りの失敗の有無を見るだけ
+
+### [METRIC-DISPLAY-UNIT-WIRING-01] 指標の定義の表示単位 (display) を全画面で効かせる前に、71 指標の換算を監査する
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-02] [領域:サイト] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [S] `data-ingester` CSVの1指標で元単位・精度を検証。画面の整形はUNIT-NOTATION-FORMAT-01へ。
+- **済み (2026-11-14・2f232a070)**: 表示単位を決める入口を単位の正典に 1 つ置き (`resolveMetricDisplayScale`: 指標の定義が displayUnit を書いていれば定義、無ければ図の規則で、どちらか 1 つだけを掛ける)、ランキングのページ (都道府県・元の計算方法) の上位と下位・推移・地図のホバー・表・県の詳細と、ブログ本文のランキングカード (`/api/ranking-card`) が同じ単位・倍率・小数桁で出るようにした。
+- **残り (R2 の作り直しが要る)**: 定義を直した 22 指標の item.json を作り直す (作り直すまで、入港船舶総トン数は小数 1 桁、年金総額は万円 9 桁で出る)。値を整形済みの文字で R2 に焼いている面 (ホームの注目カード、サイドバー、関連ランキング、カテゴリと調査の一覧の「1 位」) は、`generate-ranking-items.ts` の `deriveFeaturedTop` に `applyRankingValueDisplay` を通して値を表示単位で焼き、読む側 (`rankingTop1Label`・`RankingSidebarClient`・`RelatedRankingsGrid`・`FeaturedRankings`) の単位を同じリリースで表示単位へ切り替える。片方だけ先に出すと「637,958 万円」のように値と単位が食い違うので、R2 の作り直しと画面の切り替えを同時に行う。
+- **残り (実装)**: テーマのページの地図と表の節 (`RankingVisualizationSection` に `valueDisplay` を渡す) と指標のタイル、title・seoTitle・seoDescription・FAQ・構造化データを表示単位で書く。seoTitle と seoDescription は指標の定義に実数を書いた文字列なので、`seo-meta-facts` の照合と合わせて作り直す。
+- **残り (判断)**: ① CSV の値を表示単位へ直すか。推奨は元の単位のまま (ダウンロードは再利用が目的で、丸めると桁が落ちる。単位の列が元の単位を名乗るので値と単位は食い違わない)。② 型の画像 (`chartValueLabels`) が定義の表示単位を読むか。定義が図の規則と違う単位を選んだ 7 指標 (再エネ設備容量 4 指標の MW と 万kW、水道年間給水量の 百万m³ と 億m³、水道の施設能力と工業用水量の 万m³/日 と m³/日) で、ページと画像の単位が違う。推奨は型の画像も `resolveMetricDisplayScale` を読む (入口が 1 つになり、ブログの図の前後の画像で確かめる)。③ 市区町村の表示を換算するか。推奨は換算しない (都道府県向けの表示単位では小さい町村が 0 に丸まる)。④ 指標の定義の unit の文字列「ｍ3」14 件と「m3」6 件を 1 つに直すか。推奨は直さない (表示は `formatUnitForDisplay` で m³ にそろっており、文字列を直すと再取り込みが要る)。
+- **完了条件**: 監査済みの表示単位が、ランキングの表・カード (注目・サイドバー・関連・一覧の 1 位)・title・テーマで同じ値と単位で出て、型の画像とも単位と小数桁が一致し、`check:display-units` と `validate:config` が誤った換算を止める。CSV と市区町村は上の判断の結果に従う。
+- **2026-11-30 オーナー判断 (判断表)**: 進める。理由: 4 点とも推奨が書かれている
+- **観測 (2026-12-16)** 2026-12-16: 実測すると、残りのうち item.json の作り直し (定義に表示単位がある 62 指標で R2 との食い違い 0)、注目・サイドバー・関連・一覧の 1 位、テーマのタイル・表・説明文、title と要約の構造化データは develop で済んでいた。この日に足したのは 3 つ。(1) 解説の生成と審査に表示単位の値を渡す (事業税は 15,450億円)。(2) 既に R2 にある解説は元の単位の大きい値が 440 件に残っていたので、ランキングのページが読む所で表と同じ単位に書き直す (本文・FAQ・FAQPage。440 件に通して 424 件が変わり、残りは表も元の単位の指標か、平均の上下 5,000円 のような表に無い幅)。(3) 型の画像 (chartValueLabels と散布図の軸) が定義の表示単位を読む (FIP の設備容量は 万kW でなく MW)。判断 1・3・4 は推奨どおり変えない。確認は web のランキング 216 件・管理画面 708 件・解説 142 件のテスト、localhost の 3 ページ。残り: main への反映後に、本番の /ranking/business-tax から「千円」の大きい値が消えたことを確かめて閉じる
+- **変更 (2026-12-16)** develop で実装と検査が済み。残りは次のリリース後に本番の事業税と再エネ設備容量のページで、表・解説・画像の単位がそろうことを見るだけ
+
 ### [GOOGLE-ADMIN-PROFILE-WIPE-01] Google 用の専用プロファイルを開いてもログインの cookie が消えないことを、12-12 の週次の取得で確かめる
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト] [待ち:観測] [期日:2026-12-19]
 
@@ -436,6 +579,7 @@ updated: 2026-11-25
 - **停止条件**: 被リンク情報の欠測を0と扱わない。無関係なページへの転送や廃止ページの大量復活をしない。公開は別途指示で行う。
 - **完了条件**: 調べたURL群の優先度・処置・移転先根拠・既存カードへの対応が残り、採用した修正が検証可能な単位になっている。
 - **変更 (2026-12-15)** 2026-12-15 の実測 (ログインが要る): 是正キューの入力 source_observed_at は 2026-11-21 のまま (generated 12-12)。/geo/datasets/ の 22 件は status resolved-by-design・current_http 404 (last_checked 11-28)。ad-free-paths.ts の修正は 9c7e51f06 (11-23 release) 経由で main に入っており、本番の /ranking/natto…・/ranking/agricultural-output の HTML に geo/datasets/ の文字列は 0 件 (修正が効いている)。/geo/datasets/W01 は 404。 / 残り: 『リリースの 2 週後 (12-07 以降) の GSC の 404 例示に /geo/datasets/ が増えていない』の確認。GSC の 404 例示の新しい export が 11-21 以降無い (gsc は auth_required、submitted-view は 12-02 が最終)。被リンクの照合は未着手。 / 次に見る日: 2026-12-19 (オーナーの Mac での weekly:collect (土曜) で GSC の再ログインと export が入った後に読む)
+- **観測 (2026-12-16)** 11-21 の404標本1,000件のうち現行サイトマップの25件は12-16にすべて200・自己canonical・noindexなし。過去のpages.csvのURL完全一致は50件。410で最後に記録のあった28日窓にクリックがある4件（noise-regulation-rate、nuclear-power-plant-count、biomass-power-station-count、construction-contract-sewerage）はいずれもisActive:false。12-19 に新しい404例示でGeoの再流入と被リンクを優先照合。移転先の同一性が確認できる場合だけ個別転送。週次URL検査の旧ランキング25件枠がタグで埋まる問題を是正し、初回CIで実採用を確認する。
 
 ### [OPENDATA-DEMAND-WAVE-01] 検索の需要の手がかりがある未展開の題材を、公的統計から波で足す
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-17] [領域:データ] [期日:2026-12-15] [待ち:時期]
@@ -516,6 +660,7 @@ updated: 2026-11-25
 - **追補 (2026-11-30)**: `data/gsc/history-finalized7d.csv` の W47 は表示 99,473 件で W46 の 208,092 件の半分以下 (`missing_days` は 0)。収益化ゲートの判定はこの行を読むので、欠けでないかを確かめる
 - **期日の引き直し (2026-12-06)**: URL Inspection の段の失敗は、記録の書き戻しの rebase が backlog.md で衝突して止まるのが原因 (fetch-metrics-weekly.yml の書き戻しの段)。57f25c2f9 (12-06・develop) がカード単位の 3 方向マージ (resolve-backlog-conflict.mjs) で解くようにした。定期実行は main の定義で動くので、main 反映後の週次の run で URL Inspection の記録が進むかを見る。それまで url-inspection-freshness は合格にならない
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): operations-cycle (12-14): url-inspection-freshness PASS (latest 12-12・age 2d)、submitted-view-freshness FAIL (latest captured 12-02・12 日)、snapshot-freshness FAIL (W49 が最新・期待 W50)、search-growth-sources FAIL (coverage が古い)。KPI『インデックス登録率』は measurement-cycle に 86.8% (W49・登録 8,189・未登録 1,249) で出ている。history-finalized7d.csv の W47 は表示 99,473・missing_days 0 で、日次 daily.csv (11-13〜19 が 1 日 1.0〜1.4 万) と整合し、欠けではなく実際の段差。 / 残り: 手順 3 (『確認』列の取り込み) と 5 (理由別ドリルダウンの週次取得) の実測。submitted-view-freshness が合格すること (gsc 再ログインと weekly:collect)。修正版の main 週次 CI で新 queue と取得範囲を照合した記録。 / 次に見る日: 2026-12-19 (12-19 (土) の weekly:collect と W50 snapshot の後に freshness 検査が合格するか読める)
+- **観測 (2026-12-16)** 管理画面「品質と検索 → 検索インデックス」に母集団別の日付、認証失敗、未登録内訳の差を表示。是正キューの入力は11-21、12-16の同期時点で4週前（同期時に週齢が更新されない不具合を修正）。12-19 に gsc-analyst が送信済みビューと全体を別々に照合し、12-02 の未登録1,249に対して既知の9理由が1,247だった差2の理由・未対応の列とドリルダウン取得を確認。取得失敗なら前回値を維持し、原因不明の差を既存理由に割り当てない。
 
 ### [GSC-INTERNAL-DISCOVERY-01] 未登録候補の孤立ページとHTMLリンクの到達経路を是正する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-16] [領域:サイト] [待ち:観測] [期日:2026-12-25]
@@ -555,6 +700,7 @@ updated: 2026-11-25
 - **2026-12-10 実測**: 送信済みビューの noindex は 578 (11-06)・579 (11-21)・558 (12-02) で、Google の再クロールが進まず減りが遅い。現行サイトマップ 13,782 URL のうち、県・県×テーマ・市区町村の全 4,279 件と、その他の 816 件 (小さい種類は全件・ランキング・ブログ・市区町村ランキングは各 60 件) を Googlebot UA で取得し、全件 200・`index, follow`・X-Robots-Tag 無し。サイトマップ側に noindex の混入は無く、直す対象は無い。**次**: 12-12 の取得で 558 の減りと検証結果を読む。12-26 になっても 500 件超が残り検証も未完了なら、送信済みビューの noindex の例を書き出してクロール日を見る (10-21 以後のクロールで noindex なら実装を疑う)。
 - **2026-12-10 実測 (続き)**: サイトマップの残り 9,503 件も Googlebot UA の HEAD で全件 200 (合計 13,782 件・404 とリダイレクトの混入なし)。送信済みビューの 404 39・リダイレクト 39 も古いクロールの状態で、サイトマップ側に直す対象は無い。同日に URL 検査を手動で起動し (run 48515789366・success)、500 件中 269 件が登録済み、是正キューの pending 682 件のうちランキング 48 件が done に移った。
 - **変更 (2026-12-15)** 2026-12-15 の実測 (ログインが要る): 送信済みビューの noindex は W47 (11-21) 579 → W49 (12-02) 558 で、12-12 の取得は入っていない (operations-cycle: submitted-view-freshness FAIL・latest captured 12-02・age 12d>8d。measurement-cycle: gsc(auth_required))。URL 検査 12-12 は noindex タグ除外 1 件 (前日比 -3)。市区町村ページの検証結果の通知は読めていない。 / 残り: 検証結果の通知と送信済みビューの 2 件数の更新値 (GSC のログインが要る)。12-26 の時点で 500 件超が残り検証が未完了なら noindex の例の書き出しに進む。 / 次に見る日: 2026-12-19 (オーナーの GSC 再ログイン後の weekly:collect (土曜) の次に読む。12-26 が判断の期日)
+- **観測 (2026-12-16)** 12-19 の更新後に検証通知と送信済みnoindex（前回558）を照合。12-26 に500件超かつ未完了なら例示を取得し、市区町村の10-21変更より後の再クロール有無、現在のrobotsとcanonical、サイトマップ掲載有無で分ける。再クロール後も除外の現行URLだけ修正対象。
 
 ### [GSC-DATASET-NESTED-SCHEMA-01] DatasetのGSC再検証結果を確認し、出典メタデータを是正する
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-16] [領域:サイト] [期日:2026-12-19] [待ち:観測] [待ち:ログイン]
@@ -603,6 +749,7 @@ updated: 2026-11-25
 - **県×テーマ 2,491 ページの比較 (2026-11-11・案09 の入力)**: 入力は GSC 送信済みビュー (最終更新 11-06) の「検出 - 未登録」239 件・「クロール済み - 未登録」70 件の全 URL と、W44 の検索実績 (28 日)。① 2,491 ページ中 1,836 ページ (74%) に検索の表示があり、合計は 28 日で 44,401 表示・1,063 クリック (1 ページ 0.43 クリック)。② 未クロール 239 件は新しいテーマに偏る: 2026-07-04 追加の 11 テーマ (517 ページ) は 7 件 (1.4%・全て tourism)、09-09 以降に追加した 42 テーマ (1,974 ページ) は 232 件 (11.8%)。③ クロール済み未登録 70 件は古いテーマの方が率が高い (07-04 追加 6.0%・09-09 以降 2.0%)。最多は aging-society の 8 件 (指標 25・図 5) で、指標の少ないテーマに偏らない。④ 指標の数と登録の関係: 新テーマのうち指標 6 以下の 16 テーマは表示あり 73%・1 ページ 0.35 クリック、指標 20 以上の 9 テーマは 69%・0.40 で、薄いテーマほど登録されないという差は無い。未クロール率だけは指標 6 以下 14.8%・20 以上 5.9% と差がある。⑤ 同じテーマの未登録ページと表示のあるページ 3 組 (public-assistance 31000/13000・retail-commerce 07000/14000・aging-society 05000/14000) は、指標カードの数が同じで HTML の大きさの差は 0.3% 以内 (本文の文字数は測れていない)。⑥ `/areas/<県>/tourism` は表示ありが 47 中 9 ページと最少で、7〜8 月のリダイレクトエラー 10 件・404 3 件の履歴がある (現在は 200)。**判断材料としての結論**: テーマ単位・指標の数・県単位のどれで切っても、noindex にする根拠になる偏りは無い。未クロールは公開から 5 週間のページへの到達待ちの形で、クロール済み未登録は全体の 2.8%。**次**: noindex は行わない。11-11 に始めた検証と内部リンクの追加 (`GSC-INTERNAL-DISCOVERY-01`) の後、次の送信済みビューの記録 (11-14 以降) で 239・70 の増減を見る。tourism の 38 ページが表示を得るかを同じ記録で追う。
 - **期日の引き直し (2026-12-06)**: GSC の記録待ち。12-12 の土曜の取得の後に記録を読む
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): 送信済みビュー W49 (12-02): 登録 8,189・未登録 1,249 (登録率 86.8%)・検出 - 未登録 484 (11-21 は 692)・クロール済 - 未登録 115 (110)・ソフト 404 0・noindex 558・5xx 4・robots 0。URL 検査 12-12 は 500 件中 261 が登録済み (12-10 は 269、11-21 は 370)・検出 - 未登録 173・クロール済 - 未登録 19。是正キュー: 追跡 2,914・pending 616 (入力 11-21・source_age 1 週)。 / 残り: 12-12 以降の送信済みビュー (未取得)。ソフト 404 15 件の再クロール後の登録確認。coverage-alert の失敗起票と回復 close の Actions 実測、develop→main CI green の確認。案 09・15 の小規模補強案。 / 次に見る日: 2026-12-19 (オーナーの GSC 再ログイン後の土曜の取得で送信済みビューを更新する)
+- **観測 (2026-12-16)** 12-16 公開検査279件合格。12-12 未登録ランキング235件・10-16ソフト404修正15件・11-21標本のうち掲載中の404が25件、5xxが4件。12-10→12-12の共通432件で登録へ27・逆0。管理画面 /site/index-coverage と data/gsc/coverage-remediation/index-watch.json で追跡。12-19 は取得状況を確認。本変更が入った初回の週次CIで gsc-analyst が ①固定50件と未確認の修正15件の検査 ②公開検査と結果の保存 ③変更後のクロールとPASSの両方を検証。欠測週は比較せず、実際の再クロール後も未登録なら県×テーマと記事の本文・意図・内部リンクを同種の登録済みURLと比較。次の確定28日窓で表示とクリックも照合し、HTTP成功だけでは閉じない。
 
 ### [MUNI-RANKING-EXPANSION-01] 市区町村ランキング拡充 (全量公開 2026-09-01 実施済み・残は SSDS 未使用分)
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-09-01] [領域:データ] [待ち:観測] [期日:2026-12-19]
@@ -615,6 +762,7 @@ updated: 2026-11-25
 - **計測**: 公開後に GSC/GA4 で市区町村面を実測する。pilot の 9/21 判定は confounded (doc 44 記録済み)。
 - **関連**: doc 44 WP8 / `MUNI-AI-CONTENT-01` (trigger 1 は成立。trigger 2=解説スロット・3=オーナー承認 は未成立)
 - **期日の引き直し (2026-12-06)**: 計測待ち。市区町村ページの検索の実績を 12-19 の週次の記録で読む
+- **観測 (2026-12-15)** 12-19 は保存済み検索実績を確認。SSDS 22表の未対応197件の査定は SSDS-CITY-COVERAGE-01 で行い、ここでは採用可能な組だけを受け取る。非SSDSは `npm run estat:catalog:pull` → `npm run estat:catalog:search -- 国勢調査 --collect-area 3` で表ID・地域粒度・総数軸を照合する。県庁所在市限定、母集団不一致、定義重複、写し不足では止める。完了条件は採用分の citySource・対象年・対象自治体数・テーマと調査の導線が一致し、承認後に正規URLの到達と公開後4週の実績を確認できること。
 
 ### [MUNI-PREF-RANKING-EXPAND-01] 県×指標の市区町村ランキングを (指標, 県) の組単位で広げる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-13] [領域:サイト] [期日:2026-12-19] [待ち:観測]
@@ -710,6 +858,7 @@ updated: 2026-11-25
 - **再実行 (2026-12-06・47619855883・main 250ce25c1)**: 10 job 中 9 job が success で、前回落ちた Theme quality audit と OGP image audit も通った。Page quality audit だけが job の上限 120 分で取り消された (run の結論は cancelled)。ログの最後は 08:23 の「ブラウザ検査: other--search /search?q=人口」で、その後 39 分は出力が無い。前回 (47604255224) は同じ job が 88 分で success。止まった箇所は未特定。次: `page-quality` の全ページ検査で、検索ページの検査の後に何を実行するかを読み、1 ページごとの時間の上限が無ければ足す。再現: `gh run view 47619855883 --log --job <Page quality audit の job id> | tail`。完了条件 (main で 1 回 success) はまだ満たしていない。
 - **観測 (2026-12-15)** 12-12 の run 48950044659 は「Theme quality audit」の job だけが失敗。監査そのものは errors 0 で、後段の Claude による確認が `.local/ci/theme-followup/plan.json` を作らずに終わり、check-theme-review.mjs が「Missing evidence」で落ちた。再現: `gh run view 48950044659 --log-failed`
 - **変更 (2026-12-15)** 2026-12-15 の実測 (目標に届いていない): 12-12 の schedule run 48950044659 (main) は 10 job 中 9 job success、Page quality audit も success (前回 cancelled を解消)。失敗は Theme quality audit の 1 job のみで『AssertionError [ERR_ASSERTION]: Missing evidence: .local/ci/theme-followup/plan.json』(08:11:49Z、artifact theme-followup-evidence から plan.json が取れていない)。run の結論は failure。12-07 の workflow_dispatch run 47922422613 は success だったが schedule の main は 5 週連続で success なし。 / 残り: Theme quality audit の plan.json 欠落の原因調査と修正、その後に main で 1 回 success (Issue #1202 自動クローズ) / 次に見る日: 2026-12-19 (次の土曜の schedule run。修正後は dispatch でも確認可)
+- **観測 (2026-12-16)** 2026-12-16: 「Missing evidence: …/plan.json」の原因は欠落ではなかった。run 48950044659 の artifact に plan.json は有り、モデルが証拠を絶対パスで返したため、検査がリポジトリのルートを二重に付けて「無い」と判定していた。record-theme-review.mjs が記録するときにリポジトリ内の絶対パスを相対へ直すようにした (テスト 1 件を追加)。週次は main で走るので、効くのは次の本番反映の後。反映後の週次が success になるかで確かめる。
 
 ### [CI-SPEED-STATIC-GATES-HEAVY-STEPS-01] Static Gates の重い step (Commit-back Contract 115 秒 / SEO Meta Factual 46 秒) を軽くするか scheduled へ寄せる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node .claude/scripts/lib/check-runtime-budget.cjs] [起票:2026-09-18] [期日:2026-12-19] [領域:管理] [待ち:観測]
@@ -779,6 +928,29 @@ updated: 2026-11-25
 - **観測 (2026-12-15)** 2026-12-15: 百貨店・スーパー販売額 (department-supermarket-sales) は、配信中の values.json の 2025 年が 20 都道府県分しか無く、表示単位の台帳では値なし (no-values) になっている。ページは 200 で 1 位東京都 1,371 億円と出る。コンビニと同じ月間値の混同かは未確認。年計の表と値の範囲を e-Stat で照合する
 
 ## 2027-01
+
+### [RANKING-PREF-LEVEL-GAP-01] 市区町村だけの指標 538 件に都道府県ランキングを作る
+タグ: [指標拡充] [種類:不具合] [実行:対話] [検証:node .claude/scripts/estat/check-ssds-level-coverage.mjs --summary] [起票:2026-12-08] [領域:データ] [期日:2027-01-16] [待ち:観測]
+
+- **担当工程** [M] `ranking-expander` が先行30件の確定28日を確認し、表示実績のあるカテゴリから県版の追加分を選定。
+- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 試行の 30 件を公開して様子を見てから、残りへ広げる。538 件を一度に直さない。公開は次のリリース。
+
+- **証拠 (2026-12-08)**: 2026-10-22 のコミット 73219e0f8 が社会・人口統計体系の市区町村の表だけを出典に指標を作ったため、同じ項目が都道府県の表にあるのに都道府県ランキングが無い指標が 538 件ある (`node .claude/scripts/estat/check-ssds-level-coverage.mjs --list`)。うち 13 件は都道府県の同じ項目を別の指標がすでに使っており、統合の対象。5 項目を e-Stat から引いて 47 都道府県の値が返ることを確かめた。
+- **済み (2026-12-08)**: 両方の表の項目の対応表 `data/estat/ssds-level-links.json` (878 件) を週次の候補の列挙が作る。新しい取りこぼしは PR の検査とコミット前の検査 (`npm run estat:ssds-level:check`) が止める。拡充の順番待ちは該当の 525 件を先頭に並べ (`build-expansion-queue.mjs --next`、`cityMetricKey` が直す指標)、週次の監査が残りの件数と順番待ちの停滞を出す。
+- **済み (2026-12-08・試行 30 件)**: 市区町村のページの表示回数が多い 30 件の出典を都道府県の表にし、市区町村の出典は `citySource` で元の表・項目のまま明示した (市区町村の値は変わらない)。e-Stat の API で 30 件とも同じ県の重複 0・定義の最新年まで 47 県がそろうことを確かめ、公開中の市区町村の値の県ごとの合計と比べて同じ項目であることを確かめた (比の中央値 1.000。ずれは政令指定都市の市と区の二重計上・調べていない町村・秘匿で説明がつく)。基準は 508 件。`projected-population-2050-city` は都道府県の `projected-population-2050` (別の推計) と同じ内容なので外した。
+- **済み (12-15)** 先行30件の本番は全件200・canonical一致・noindexなし。週次候補再生成で消えた30件を Git の旧キューと照合し published に復元。県と市の同名URLを計測時に分離。保存済み W49 の pages.csv では市30件・県0件が一致し、公開後の評価はまだできない。
+- **実測 (12-15)** 県候補3,908件中、県版を足す495件は最終年47県・単位・年区分などで480件通過（単位の全半角等で落ちた13件を再検査）。推計人口6件は同名定義、財政53件は純計等を確認。残る421件の変更案は市の出典・調査IDを維持。市の22表901項目中、公開指標と直接対応しない197項目は195項目に数値、5項目は同値のみ、2項目は写しなし。別表・別単位の重複を確認する。義務教育学校数 E3901 は人口当たりの既存題と重なり、総数が候補に残らない例。
+- **検証 (12-15)** 管理画面 `/data/expansion` と週次の `npm run estat:expansion-audit` が検査結果を共有。県版追加495件中384件は現設定、37件は終年を延長して最新年47県・市の既存行不変と追加0行を確認。74件は保留（市町村財政53、既存同名6、年区分10、単位4、最新年欠測1）。検証済みの変更案は `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` で出す。古い差分を使わない。
+- **次** [M] 先行30件は12月15日を追跡開始日とし、12月16日以降の確定28日間（最短2027年1月12日終了）で県版の実績を市版と分けて判定。`build-expansion-queue.mjs --next 30` が0件なら追加を止める。未観測はゼロ扱いせず継続観測。市街化区域面積・大型小売店数・公営保育所等数など市版に検索流入があるものから、年別の欠測・集計定義・重複・誘導先を検査。公開後は実URL・正規URL・計測を再確認。再集計は `npm run estat:catalog:pull` → `npm run estat:ssds-observations -- --out /tmp/ssds.json` → `npm run estat:coverage -- --observations /tmp/ssds.json --out /tmp/coverage` と `npm run estat:ssds-cities -- --out /tmp/coverage/cities.csv`。この集計だけで出る proposals.json は年範囲検証前のため投入しない。
+- **年**: 都道府県の表は多くの指標で今の `years` (市区町村の範囲) より古い年まで 47 県がそろう (例: 地方税 1975〜、小売業年間商品販売額は 2023 年まで)。今回は市区町村の値を変えないため `years` を据え置いた。週次の `sync:estat-years` が都道府県の台帳から足す。
+- **やり方**: 新しい指標を作らず、既存の指標の出典を都道府県の表の項目に替えて `entities` を `["prefecture", "city"]` にする (市区町村の値は `packages/data-configs/src/ingest/city-source.ts` が同じ項目名で引く)。取り込みは `data-ingester`、公開は `ranking-publisher`。直したら `check-ssds-level-coverage.mjs --shrink` で基準を縮める。
+- **未確認**: 市町村財政の一部 (歳出決算総額・自主財源額) で、都道府県の表の値が市区町村の単純な合計より 3〜7% 小さい理由 (市町村間の重複を除いた純計か)。e-Stat の定義ページで確かめ、ページの注記 (`note`) に書くかを決める。キー名の末尾が `-city` / `-municipal` の指標は、都道府県のランキングの URL にもその名前が残る。
+- **完了条件**: `check-ssds-level-coverage.mjs --summary` が 0 件 (都道府県版を出さないと決めた指標は、理由を付けて対象から外す仕組みを足してから外す)。
+- **観測 (2026-12-15)** 538件は当初値。12-15 の県版未作成495件だけを本件で追跡。74件の調査は SSDS-FINANCE-BASIS-01（53）、SSDS-YEARFORMAT-SOURCE-01（10）、SSDS-PREF-EXCEPTIONS-01（11）へ分離。E3901 は SSDS-TITLE-COLLISION-01、市の未対応197件は SSDS-CITY-COVERAGE-01。先行30件の追跡が消えたら選定を止める。
+- **再開時の確認** 1-16 の週次取得後、`data/gsc/snapshots/<最新週>/summary.json` の rolling28d が確定・欠測なし・開始日が2026-12-16以降かを確認。保存済み pages.csv の /ranking/ と /municipalities/ranking/ を同じキーで別集計。記録なしはゼロに変えず、条件未達なら次の週次に再確認日を更新。
+- **実行順** `node .claude/scripts/estat/measure-expansion-impact.mjs` → `node .claude/scripts/estat/build-expansion-queue.mjs` → `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` → `node .claude/scripts/estat/build-expansion-queue.mjs --next 20`。公開追跡、検査の版、候補の件数を管理画面で照合。対象は levelGap が真かつ検証済み変更案と一致する既存キーだけ。--preview の結果は投入しない。
+- **実装条件** 県版に表示のあるカテゴリで、対象となる候補が出たら `npm run backlog -- update --id RANKING-PREF-LEVEL-GAP-01 --waits none --reason "確定週と採用根拠を記載"` で着手可能に戻す。年延長37件は changes.years を確認し、市の全行不変、最新年47県、調査と単位の一致を再検査。公開・isActive変更・R2正本上書きは承認範囲を確認する。公開後は実URL・内部リンク・canonical・インデックス方針と次の確定28日を照合。
+- **変更 (2026-12-15)** 先行30件は12月15日に公開を確認。最短の28日間が終了する2027年1月12日以降、最初の土曜に確定週の有無を確認。待たずにできる検証は別IDへ分けた。
 
 ### [CYCLE-HEALTH-01] 「検出 → 起票 → 計画 → 実行 → 完了 → 振り返り」のサイクルを各段の停滞信号つきで確実に回す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:管理] [待ち:観測] [期日:2027-01-16]
@@ -883,6 +1055,8 @@ updated: 2026-11-25
 - **制約**: 約4,000件の未使用項目や約17万metric相当を一括投入しない。1バッチ最大20件、公開後4週の実測を次バッチのgateにする。
 - **棚卸し (2026-11-25)**: 着手の条件は、検索需要が確認できたとき。12 月の月次計画で需要の有無を再確認する。
 - **期日の引き直し (2026-12-06)**: 着手の条件 (検索需要の確認) はまだ無い。1 月の月次計画で再確認する
+- **観測 (2026-12-15)** 1-05 は需要調査。12-15 の新規2,049件・細分1,364件だけを対象に `/data/expansion?group=fresh` と fine、既存記事・テーマ・地域ページを照合。県版追加495件は RANKING-PREF-LEVEL-GAP-01 に限定。全表の再集計は `npm run estat:catalog:pull` → `npm run estat:ssds-observations -- --out /tmp/ssds.json` → `npm run estat:coverage -- --observations /tmp/ssds.json --out /tmp/coverage`。tables.csv の未参照は未採用の証明にならないため、metrics.csv・surveys.csv で別表・別名・派生指標を除く。細分は既存ページの内訳で足りるか先に確認。
+- **停止・完了** `node .claude/scripts/estat/build-expansion-queue.mjs --next 20` が空なら生成せず、次の確定週に再確認。採用時は検索意図ごとの正規URL、出典・比較年、誘導元と戻り先を確認し、実測候補と見送り理由を同じ台帳に記録する。
 
 ## 2027-03
 

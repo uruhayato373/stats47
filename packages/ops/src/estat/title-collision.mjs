@@ -1,0 +1,54 @@
+/**
+ * SSDS の候補が、既にある指標と題名だけで重なったときに、残すか除くかを決める (SSDS-TITLE-COLLISION-01)。
+ * キューの構築 (build-expansion-queue.mjs) と指標の生成 (gen-ssds-configs.mjs) が同じ判定を使う。
+ *
+ * 題名が同じでも、相手が e-Stat の公式の項目名で「…当たり」を名乗る率だけなら、総数は別の指標である
+ * (義務教育学校数の総数 E3901 と、6～14歳人口10万人当たり #E0110107)。単位の違いだけでは別の指標と決めない。
+ */
+
+/** 総数の指標に付ける区別子。同名の率が区別子を持つので、総数にも要る (validate:config の dup-title) */
+export const TOTAL_SUBTITLE = "総数";
+
+/** 題の末尾の括弧を、入れ子 (「（サービス業（他に分類されないもの））」) でも 1 つとして分ける */
+export function splitQualifier(title) {
+  const text = title.trim();
+  if (!/[）)]$/.test(text)) return { base: text, qualifier: null };
+  let depth = 0;
+  for (let i = text.length - 1; i >= 0; i--) {
+    if (/[）)]/.test(text[i])) depth++;
+    else if (/[（(]/.test(text[i]) && --depth === 0) {
+      const base = text.slice(0, i).trim();
+      return base.length >= 2 ? { base, qualifier: text.slice(i + 1, -1).trim() } : { base: text, qualifier: null };
+    }
+  }
+  return { base: text, qualifier: null };
+}
+
+/** 括弧の中と空白を除いた題。入れ子の括弧も残さない */
+export function normalizeTitle(title) {
+  let depth = 0;
+  let out = "";
+  for (const ch of title) {
+    if (/[（(]/.test(ch)) depth++;
+    else if (/[）)]/.test(ch)) depth = Math.max(0, depth - 1);
+    else if (depth === 0 && !/\s/.test(ch)) out += ch;
+  }
+  return out;
+}
+
+/**
+ * @param {string} title 候補の題 (項目コードを除いたもの)
+ * @param {{key: string, title: string, isRate: boolean}[]} metrics 既にある指標。isRate は isOfficialRate の結果
+ * @param {Set<string>} seenTitles 先に残した候補の題
+ * @returns {{keep: true, subtitle: string|null} | {keep: false, reason: string, against: string[]}}
+ */
+export function judgeTitle(title, metrics, seenTitles = new Set()) {
+  const { qualifier } = splitQualifier(title);
+  const same = metrics.filter((m) => (qualifier ? m.title === title : normalizeTitle(m.title) === normalizeTitle(title)));
+  if (same.some((m) => !m.isRate)) {
+    return { keep: false, reason: "率でない同名の指標がある", against: same.filter((m) => !m.isRate).map((m) => m.key) };
+  }
+  // 区別子のある候補の同名は、基準年などが違う別の系列なので残す (題の「平成○年基準」は呼び手が外している)
+  if (!qualifier && seenTitles.has(title)) return { keep: false, reason: "同名の候補が先にある", against: [] };
+  return { keep: true, subtitle: qualifier ?? (same.length > 0 ? TOTAL_SUBTITLE : null) };
+}

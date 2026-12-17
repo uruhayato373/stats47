@@ -7,6 +7,12 @@ name: 🧹 Purge CDN Cache
 # 使い方:
 #   gh workflow run purge-cdn.yml                        # 全パージ (purge_everything)
 #   gh workflow run purge-cdn.yml -f prefix=app/ranking  # prefix 配下のみ
+#   gh workflow run purge-cdn.yml -f urls="https://stats47.jp/blog/foo" -f delay_minutes=31  # ページだけを、待ってから
+#
+# delay_minutes は記事の公開 (blog-auto-publish / publish-blog) が「2 回目の消去」に使う。1 回目の消去の直後は、
+# 各データセンターの手元の控え (open-next.config.ts の regional cache。最大 30 分) が旧版を返し、それを Workers Cache が
+# 24 時間持ってしまう (2026-12-16 に公開後 30 分を過ぎても旧い題のまま。BLOG-KAKEI-PUBLISHED-FACT-FIX-01)。
+# 控えの寿命を過ぎてからもう一度消すと、どのデータセンターも新しい版を取り直す。
 #
 # 元スクリプト: packages/r2-storage/src/scripts/purge-cache.ts
 
@@ -17,12 +23,21 @@ on:
         description: "パージ対象の R2 prefix (空なら purge_everything)"
         required: false
         default: ""
+      urls:
+        description: "パージ対象のページの URL (空白区切り。指定すると prefix は見ない)"
+        required: false
+        default: ""
+      delay_minutes:
+        description: "消す前に待つ分数 (0〜45)"
+        required: false
+        default: "0"
 
 permissions:
   contents: read
 
 concurrency:
-  group: purge-cdn
+  # URL 指定の消去は実行ごとに別の組にする (待っている間に次の公開の消去が来ても取り消されないように)
+  group: ${{ github.event.inputs.urls != '' && format('purge-cdn-{0}', github.run_id) || 'purge-cdn' }}
   cancel-in-progress: false
 
 env:
@@ -39,8 +54,16 @@ env:
 jobs:
   purge:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
+      - name: ⏳ Wait before purge
+        if: ${{ github.event.inputs.delay_minutes != '0' && github.event.inputs.delay_minutes != '' }}
+        env:
+          DELAY_MINUTES: ${{ github.event.inputs.delay_minutes }}
+        run: |
+          [[ "$DELAY_MINUTES" =~ ^[0-9]+$ ]] && [ "$DELAY_MINUTES" -le 45 ] || { echo "::error::delay_minutes は 0〜45"; exit 1; }
+          sleep "$((DELAY_MINUTES * 60))"
+
       - name: 🧰 Checkout main
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -59,8 +82,12 @@ jobs:
       - name: 🧹 Purge CDN cache
         env:
           PURGE_PREFIX: ${{ github.event.inputs.prefix }}
+          PURGE_URLS: ${{ github.event.inputs.urls }}
         run: |
-          if [ -n "$PURGE_PREFIX" ]; then
+          if [ -n "$PURGE_URLS" ]; then
+            read -r -a URLS <<< "$PURGE_URLS"
+            npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}"
+          elif [ -n "$PURGE_PREFIX" ]; then
             echo "Purging prefix: $PURGE_PREFIX"
             npx tsx packages/r2-storage/src/scripts/purge-cache.ts --prefix "$PURGE_PREFIX"
           else
@@ -71,8 +98,12 @@ jobs:
       - name: 🧹 Purge Workers Cache
         env:
           PURGE_PREFIX: ${{ github.event.inputs.prefix }}
+          PURGE_URLS: ${{ github.event.inputs.urls }}
         run: |
-          if [ -n "$PURGE_PREFIX" ]; then
+          if [ -n "$PURGE_URLS" ]; then
+            read -r -a URLS <<< "$PURGE_URLS"
+            npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+          elif [ -n "$PURGE_PREFIX" ]; then
             echo "Purging data-backed pages (stats47.jp)"
             npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --data
           else

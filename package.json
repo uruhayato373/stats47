@@ -77,7 +77,11 @@
     "estat:ssds-year-format:check": "tsx .claude/scripts/estat/check-ssds-year-format.ts",
     "estat:ssds-year-format:test": "node --test packages/ops/src/estat/__tests__/ssds-year-format.test.mjs",
     "estat:ssds-level:check": "node .claude/scripts/estat/check-ssds-level-coverage.mjs",
-    "estat:ssds-level:test": "node --test packages/ops/src/estat/__tests__/ssds-level-coverage.test.mjs",
+    "estat:expansion-audit": "node --env-file-if-exists=.env.local .claude/scripts/estat/refresh-expansion-audit.mjs",
+    "estat:coverage": "node --import tsx .claude/scripts/estat/audit-indicator-expansion.mjs",
+    "estat:ssds-cities": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-cities.mjs",
+    "estat:ssds-observations": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-observations.mjs",
+    "estat:ssds-level:test": "node --test packages/ops/src/estat/__tests__/ssds-level-coverage.test.mjs packages/ops/src/estat/__tests__/ssds-observations.test.mjs packages/ops/src/estat/__tests__/expansion-tracking.test.mjs packages/ops/src/estat/__tests__/title-collision.test.mjs",
     "muni:pref-waves": "node .claude/scripts/municipalities/prefecture-ranking-waves.mjs",
     "muni:pref-waves:test": "node --test packages/ops/src/ranking/__tests__/municipality-prefecture-waves.test.mjs",
     "estat:kakei-ledger:build": "tsx .claude/scripts/estat/kakei-ledger.ts build",
@@ -129,6 +133,7 @@
     "note:cover-production:test": "node --test packages/ops/src/note/__tests__/cover-production.test.mjs packages/ops/src/note/__tests__/cover-category-contract.test.mjs",
     "note:assets:validate": "node .claude/scripts/note/cover-assets.mjs validate && npm run note:cover-production -- validate",
     "sns:test": "node --import tsx --test .claude/scripts/lib/__tests__/buzz-map-publish-policy.test.mjs apps/remotion/scripts/__tests__/*.test.ts packages/ops/src/sns/__tests__/*.test.ts packages/ops/src/sns/__tests__/*.test.mjs packages/ops/src/sns/__tests__/*.test.cjs packages/ops/src/sns/lib/__tests__/*.test.mjs .claude/scripts/sns/lib/__tests__/*.test.mjs",
+    "sns:pilot:check": "node .claude/scripts/sns/check-pilot.mjs",
     "sns:trace:check": "node .claude/scripts/sns/check-post-trace.mjs",
     "sns:trace:test": "node --test packages/ops/src/sns/__tests__/post-trace-core.test.mjs packages/ops/src/sns/__tests__/sns-posts-store.test.cjs",
     "note:assets:test": "node --test packages/ops/src/note/__tests__/cover-assets.test.mjs packages/ops/src/note/__tests__/question-cover-data.test.mjs packages/ops/src/note/__tests__/cover-production.test.mjs packages/ops/src/note/__tests__/cover-category-contract.test.mjs .claude/scripts/lib/__tests__/cover-generation-guards.test.mjs",
@@ -152,7 +157,7 @@
     "note:navigation:products:check": "node .claude/scripts/note/update-published-navigation.mjs --products --check",
     "note:referrals:fetch": "node .claude/scripts/note/fetch-note-referrals.mjs",
     "type-check:image-pipeline": "node .claude/scripts/lib/type-check-scripts.mjs apps/web/scripts/tsconfig.ogp.json packages/r2-storage/tsconfig.json packages/types/tsconfig.json",
-    "test:image-pipeline": "vitest run apps/web/scripts/lib/__tests__/blog-snapshot-frontmatter.test.ts apps/web/scripts/lib/__tests__/blog-link-card-copy.test.ts apps/web/scripts/lib/__tests__/public-image-input.test.ts apps/web/scripts/lib/__tests__/image-generation-manifest.test.ts apps/web/scripts/lib/__tests__/ranking-image-year.test.ts apps/web/scripts/lib/__tests__/image-entity-policy.test.ts apps/web/scripts/lib/__tests__/image-pipeline-source-policy.test.ts apps/web/scripts/lib/__tests__/blog-ogp-visual.test.ts apps/web/scripts/lib/__tests__/blog-ai-background-cache.test.ts apps/web/scripts/lib/__tests__/blog-codex-background-catalog.test.ts apps/web/scripts/lib/__tests__/blog-image-render.test.ts apps/web/scripts/lib/__tests__/blog-image-noop-plan.test.ts apps/web/scripts/lib/__tests__/blog-background-status.test.ts apps/web/scripts/lib/__tests__/blog-fullbleed-background.test.ts packages/r2-storage/src/scripts/__tests__/push-generated-image-set.test.ts packages/r2-storage/src/scripts/__tests__/push-exact-r2-assets.test.ts && node --test .claude/scripts/lib/__tests__/audit-workflow-policy.test.cjs .claude/scripts/lib/__tests__/pre-commit-guard-paths.test.cjs packages/ops/src/media/__tests__/gallery-collectors.test.mjs packages/ops/src/ogp/__tests__/link-card-ledger.test.mjs packages/ops/src/note/__tests__/card-image-refresh.test.mjs packages/ops/src/note/__tests__/navigation-footer.test.mjs packages/ops/src/note/__tests__/native-cards.test.mjs packages/ops/src/note/__tests__/product-cards.test.mjs",
+    "test:image-pipeline": "vitest run apps/web/scripts/lib/__tests__/blog-snapshot-frontmatter.test.ts apps/web/scripts/lib/__tests__/blog-link-card-copy.test.ts apps/web/scripts/lib/__tests__/public-image-input.test.ts apps/web/scripts/lib/__tests__/image-generation-manifest.test.ts apps/web/scripts/lib/__tests__/ranking-image-year.test.ts apps/web/scripts/lib/__tests__/image-entity-policy.test.ts apps/web/scripts/lib/__tests__/image-pipeline-source-policy.test.ts apps/web/scripts/lib/__tests__/blog-ogp-visual.test.ts apps/web/scripts/lib/__tests__/blog-ai-background-cache.test.ts apps/web/scripts/lib/__tests__/blog-codex-background-catalog.test.ts apps/web/scripts/lib/__tests__/blog-image-render.test.ts apps/web/scripts/lib/__tests__/blog-image-noop-plan.test.ts apps/web/scripts/lib/__tests__/blog-background-status.test.ts apps/web/scripts/lib/__tests__/blog-fullbleed-background.test.ts packages/r2-storage/src/scripts/__tests__/push-generated-image-set.test.ts packages/r2-storage/src/scripts/__tests__/push-exact-r2-assets.test.ts && node --test .claude/scripts/lib/__tests__/audit-workflow-policy.test.cjs .claude/scripts/lib/__tests__/pre-commit-guard-paths.test.cjs packages/ops/src/media/__tests__/gallery-collectors.test.mjs packages/ops/src/ogp/__tests__/link-card-ledger.test.mjs packages/ops/src/ogp/__tests__/site-card-resync.test.mjs packages/ops/src/note/__tests__/card-image-refresh.test.mjs packages/ops/src/note/__tests__/navigation-footer.test.mjs packages/ops/src/note/__tests__/native-cards.test.mjs packages/ops/src/note/__tests__/product-cards.test.mjs",
     "test:packages:ci": "node .claude/scripts/lib/test-packages-ci.mjs",
     "test:packages": "vitest run --project '@stats47/*'",
     "check-domains": "node packages/ops/src/management/check-domains.cjs",
@@ -183,6 +188,7 @@
     "test:workflow-commit-back": "node --test .claude/scripts/lib/__tests__/workflow-commit-back.test.cjs .claude/scripts/lib/__tests__/sync-snapshots-run-contract.test.mjs .claude/scripts/lib/__tests__/pr-skip-ci-head-guard.test.cjs",
     "test:scoped-workflow-contracts": "node --test .claude/scripts/lib/__tests__/ranking-scoped-workflow.test.mjs .claude/scripts/lib/__tests__/data-refresh-scoped-workflow.test.mjs .claude/scripts/lib/__tests__/r2-overlay-server.test.mjs",
     "backlog": "node .claude/scripts/backlog-loop/backlog-file.mjs",
+    "backlog:next": "node .claude/scripts/backlog-loop/backlog-waits.mjs next",
     "backlog:waits": "node .claude/scripts/backlog-loop/backlog-waits.mjs",
     "test:backlog-loop": "node --test .claude/scripts/backlog-loop/__tests__/*.test.cjs .claude/scripts/backlog-loop/__tests__/*.test.mjs packages/ops/src/management/__tests__/backlog-lib.test.cjs packages/ops/src/management/__tests__/backlog-intake.test.cjs packages/ops/src/management/__tests__/backlog-kpi.test.cjs packages/ops/src/management/__tests__/backlog-notify.test.mjs",
     "test:audit-scripts": "node --test .claude/scripts/lib/__tests__/client-graph-audit-wiring.test.mjs packages/ops/src/audit/__tests__/*.test.mjs",
@@ -270,7 +276,7 @@
     "note:paid-landing:test": "node --test packages/ops/src/note/__tests__/paid-landing-patch.test.mjs packages/ops/src/note/__tests__/update-note-body-figures.test.mjs packages/ops/src/note/__tests__/recovered-figure-plan.test.mjs",
     "content:sync": "tsx apps/web/scripts/sync-content-catalog.ts",
     "content:check": "tsx apps/web/scripts/sync-content-catalog.ts --check && tsx apps/web/scripts/validate-content-catalog.ts && npm run issues:check && npm run analysis:check && npm run content-types:check",
-    "gis:national-city-topology": "node .claude/scripts/gis/build-national-city-topology.mjs",
+    "gis:national-city-topology": "tsx .claude/scripts/gis/build-national-city-topology.ts",
     "gis:prefecture-svg-topology": "node .claude/scripts/gis/build-prefecture-svg-topology.mjs",
     "issues:triage-local": "node .claude/scripts/local-ai/guard.mjs -- node .claude/scripts/local-ai/triage-github-issues.mjs",
     "issues:check": "node .claude/scripts/issues/check-issue-graph.mjs",
@@ -333,7 +339,7 @@
     "prettier": "^3.4.2",
     "tsx": "^4.21.0",
     "turbo": "^2.10.12",
-    "vite": "^8.2.4",
+    "vite": "^8.2.6",
     "wrangler": "4.152.0"
   },
   "workspaces": [
@@ -383,6 +389,7 @@
       "rimraf": "6.1.4"
     },
     "minimatch@^10": "11.0.9",
+    "semver@^7": "7.8.6",
     "archiver-utils": {
       "glob": "14.0.7"
     },

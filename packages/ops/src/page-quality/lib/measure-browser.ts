@@ -1,5 +1,12 @@
 import { chromium } from "playwright";
 
+import {
+  AD_TRAFFIC_CONTEXT_OPTIONS,
+  classifyAdTraffic,
+  createAdTrafficTally,
+  installAdTrafficBlock,
+  requiresAdTrafficBlock,
+} from "../../ads/lib/ad-traffic-block.mjs";
 import type { MetricValue } from "../types";
 import { evaluateTypography, probeUi, type TypographyMetrics } from "./ui-probe";
 
@@ -108,12 +115,22 @@ function typographyFindings(t: TypographyMetrics | null): string[] {
   return (t?.samples ?? []).map((s) => `small_text: ${s}`);
 }
 
+const MAX_ERROR_FINDINGS = 5;
+const MAX_ERROR_TEXT = 200;
+
+/** コンソールと実行時のエラーを 1 行の指摘にする (改行を詰め、長い文面は切る) */
+export function errorFinding(kind: "console_error" | "page_error", message: string, source?: string): string {
+  const text = message.replace(/\s+/g, " ").trim().slice(0, MAX_ERROR_TEXT);
+  return `${kind}: ${text}${source ? ` (${source.split("?")[0]})` : ""}`;
+}
+
 async function measureWithBrowser(
   browser: BrowserInstance,
   url: string,
   { runs = 3, timeoutMs = 20000 }: BrowserMeasurementOptions = {}
 ): Promise<BrowserMeasurement> {
   const context = await browser.newContext({
+    ...AD_TRAFFIC_CONTEXT_OPTIONS,
     viewport: VIEWPORT,
     deviceScaleFactor: DEVICE_SCALE_FACTOR,
     isMobile: true,
@@ -122,8 +139,12 @@ async function measureWithBrowser(
       "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) stats47-page-quality-audit",
   });
   try {
+    // 監査の閲覧を広告の表示と GA4 に混ぜない。外部の広告の通信エラーと広告枠の a11y を自サイトの不具合に数えないためでもある
+    if (requiresAdTrafficBlock(url)) await installAdTrafficBlock(context, createAdTrafficTally(url));
     let consoleErrors = 0;
     let pageErrors = 0;
+    // 件数だけでは次に出たときに原因を追えないので、文面も残す (同じ文面は 1 回)
+    const errorFindings = new Set<string>();
     const lcpSamples: number[] = [];
     const clsSamples: number[] = [];
     const inpSamples: number[] = [];
@@ -139,10 +160,14 @@ async function measureWithBrowser(
     for (let i = 0; i < runs; i++) {
       const page = await context.newPage();
       page.on("console", (msg) => {
-        if (msg.type() === "error") consoleErrors += 1;
+        // 遮断した通信そのものが出す「Failed to load resource」は数えない
+        if (msg.type() !== "error" || classifyAdTraffic(msg.location().url)) return;
+        consoleErrors += 1;
+        errorFindings.add(errorFinding("console_error", msg.text(), msg.location().url));
       });
-      page.on("pageerror", () => {
+      page.on("pageerror", (error) => {
         pageErrors += 1;
+        errorFindings.add(errorFinding("page_error", error.message));
       });
       // リクエスト数・転送量は初回のnavigationだけ実測する (毎回集計してもキャッシュ挙動でぶれるだけ)。
       let requestCounter = 0;
@@ -222,7 +247,7 @@ async function measureWithBrowser(
         a11y_violations: ui?.a11y_violations ?? unmeasured(reason),
         small_text_count: typography?.small_text_count ?? unmeasured(reason),
         mobile_page_height: typography?.page_height ?? unmeasured(reason),
-        ui_findings: [...(ui?.ui_findings ?? []), ...typographyFindings(typography)],
+        ui_findings: [...(ui?.ui_findings ?? []), ...typographyFindings(typography), ...[...errorFindings].slice(0, MAX_ERROR_FINDINGS)],
       };
     }
 
@@ -249,7 +274,7 @@ async function measureWithBrowser(
       a11y_violations: ui?.a11y_violations ?? unmeasured("first navigation failed before UI probe"),
       small_text_count: typography?.small_text_count ?? unmeasured("first navigation failed before UI probe"),
       mobile_page_height: typography?.page_height ?? unmeasured("first navigation failed before UI probe"),
-      ui_findings: [...(ui?.ui_findings ?? []), ...typographyFindings(typography)],
+      ui_findings: [...(ui?.ui_findings ?? []), ...typographyFindings(typography), ...[...errorFindings].slice(0, MAX_ERROR_FINDINGS)],
     };
   } finally {
     await context.close();

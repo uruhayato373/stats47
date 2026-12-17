@@ -15,6 +15,7 @@ import {
   trackYearChange,
   trackAreaTypeChange,
   trackSearch,
+  trackSearchNoResults,
   trackShare,
   trackNotFound,
   trackCtaClick,
@@ -174,6 +175,14 @@ describe("GA4 カスタムイベント", () => {
 
     expect(mockGtag).toHaveBeenCalledWith("event", "search", expect.objectContaining({
       search_term: "人口",
+    }));
+  });
+
+  it("trackSearchNoResults が検索語を送信する", () => {
+    trackSearchNoResults({ searchTerm: "該当なし" });
+
+    expect(mockGtag).toHaveBeenCalledWith("event", "search_no_results", expect.objectContaining({
+      search_term: "該当なし",
     }));
   });
 

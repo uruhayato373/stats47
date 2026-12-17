@@ -70,7 +70,28 @@ export function localMetricSnapshotFile(urlPath, snapshotDir = LOCAL_SNAPSHOT_DI
 /** 本番に取り次ぐときに返すヘッダー。fetch が展開した本文を返すので content-encoding / length は返さない。 */
 const PASS_HEADERS = ["content-type", "etag", "last-modified", "cache-control"];
 
-export function createOverlayServer({ upstream, localDir = LOCAL_DIR, snapshotDir = LOCAL_SNAPSHOT_DIR, log = () => {} }) {
+/** 本番 R2 の一時的な不調 (接続失敗・5xx) で PR のビルドと E2E を落とさないための再試行の待ち時間 (CI-LIVE-R2-TEST-FLAKE-01) */
+const RETRY_DELAYS_MS = [500, 2000];
+
+/** 読み取りだけを再試行する。404 などの 4xx は本番の答えなので、そのまま返す。最後の失敗は隠さず呼び手へ渡す */
+async function fetchUpstream(url, method, { retryDelays, log }) {
+  const delays = method === "GET" || method === "HEAD" ? retryDelays : [];
+  for (let attempt = 0; ; attempt++) {
+    const last = attempt >= delays.length;
+    try {
+      const res = await fetch(url, { method, redirect: "manual" });
+      const body = method === "HEAD" ? undefined : Buffer.from(await res.arrayBuffer());
+      if (res.status < 500 || last) return { res, body };
+      log(`retry ${attempt + 1} upstream ${res.status} ${new URL(url).pathname}`);
+    } catch (error) {
+      if (last) throw error;
+      log(`retry ${attempt + 1} upstream error ${new URL(url).pathname}: ${String(error)}`);
+    }
+    await new Promise((resolve) => setTimeout(resolve, delays[attempt]));
+  }
+}
+
+export function createOverlayServer({ upstream, localDir = LOCAL_DIR, snapshotDir = LOCAL_SNAPSHOT_DIR, log = () => {}, retryDelays = RETRY_DELAYS_MS }) {
   const base = upstream.replace(/\/+$/, "");
   return http.createServer(async (req, res) => {
     const urlPath = new URL(req.url ?? "/", "http://overlay").pathname;
@@ -82,7 +103,7 @@ export function createOverlayServer({ upstream, localDir = LOCAL_DIR, snapshotDi
       return;
     }
     try {
-      const upstreamRes = await fetch(base + (req.url ?? "/"), { method: req.method, redirect: "manual" });
+      const { res: upstreamRes, body } = await fetchUpstream(base + (req.url ?? "/"), req.method, { retryDelays, log });
       const headers = {};
       for (const name of PASS_HEADERS) {
         const value = upstreamRes.headers.get(name);
@@ -91,7 +112,7 @@ export function createOverlayServer({ upstream, localDir = LOCAL_DIR, snapshotDi
       // 接続失敗 (下の catch) だけでなく、R2 が 5xx を返した取り次ぎも残す。E2E が落ちた原因の調査で読む (E2E-FAILURE-EVIDENCE-01)
       if (upstreamRes.status >= 500) log(`upstream ${upstreamRes.status} ${urlPath}`);
       res.writeHead(upstreamRes.status, headers);
-      res.end(req.method === "HEAD" ? undefined : Buffer.from(await upstreamRes.arrayBuffer()));
+      res.end(body);
     } catch (error) {
       log(`upstream error ${urlPath}: ${String(error)}`);
       res.writeHead(502);

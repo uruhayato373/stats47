@@ -8,6 +8,7 @@ cd "$(dirname "$0")/../../../.."
 export NEXT_PUBLIC_ESTAT_APP_ID="$(node --input-type=module -e 'import { getAppId } from "./packages/ops/src/estat/catalog-api.mjs"; process.stdout.write(getAppId(process.env, "apps/web/.env.development"))')"
 node .claude/scripts/estat/enumerate-ssds-indicators.mjs || exit 1
 node .claude/scripts/estat/build-expansion-queue.mjs >/dev/null || exit 1
+npm run --silent estat:expansion-audit || exit 1
 node .claude/scripts/estat/check-ssds-level-coverage.mjs --summary
 node .claude/scripts/estat/build-expansion-queue.mjs --summary | node -e '
 const s = JSON.parse(require("fs").readFileSync(0, "utf8"));

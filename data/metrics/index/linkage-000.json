@@ -42,10 +42,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:forestry-timber",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:abandoned-cultivated-land-area",
           "kind": "ranking"
         }
@@ -1058,10 +1054,7 @@
         "configHash": "bfec839338f70546"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -4412,10 +4405,6 @@
         },
         {
           "pageId": "municipality-theme:agriculture-production",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:forestry-timber",
           "kind": "municipality-theme"
         },
         {
@@ -10952,10 +10941,7 @@
         "configHash": "b9b6c8f64d5137c9"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:climate",
@@ -11185,10 +11171,7 @@
         "configHash": "18c6641f7d3453f8"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:annual-cloudy-days",
@@ -12640,10 +12623,7 @@
         "configHash": "baa28680ee139adb"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:climate",
@@ -14928,10 +14908,7 @@
         "configHash": "bc7ab0e186e3455c"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:construction-industry",

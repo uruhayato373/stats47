@@ -102,3 +102,109 @@ it('期間が異なるときにUTM集計だけを無効にする',async()=>{
     tagged:{error:expect.stringContaining('期間')},current:{periodStart:'2026-11-08'},
   });
 });
+
+it('UTMの同一組を二重集計せず、媒体集計だけを残す', async()=>{
+ const files=taggedFiles({rowCount:2});
+ const name=taggedBase+'.csv';
+ files[name]+='\nx,social,buzz-map-test,overview,3,0,5';
+ expect((await load(files)).snsReferrals()).toMatchObject({tagged:{error:expect.stringContaining('重複')},current:{periodEnd:'2026-12-05'}});
+});
+
+it('実際の4企画から6本を生成し、Xの2案とInstagram共用リンクを国内集計と照合する',async()=>{
+ const {trials}=await import('../../../../data/sns/experiments.json');
+ const {MEASUREMENT_REPORTS,measurementRow}=await import('@stats47/ops/metrics/lib/journey-ga4-reports.mjs');
+ const schema=MEASUREMENT_REPORTS['sns-inbound'];
+ const test=trials.filter(t=>t.channel) as import('@/lib/server/sns-experiments').Trial[];
+ const {trialLinks}=await import('@/lib/server/sns-experiments');
+ const links=test.flatMap(t=>trialLinks(t,{error:'no data'}));
+ expect(links).toHaveLength(6);
+ expect(new Set(links.map(l=>l.url)).size).toBe(6);
+ const rows=links.map(({url},i)=>{
+   const {pathname,searchParams:q}=new URL(url);
+   const source=q.get('utm_source');
+   expect(q.get('utm_medium')).toBe('social');
+   if(source==='x'){
+      expect(pathname).toMatch(/^\/municipalities\/ranking\//);
+      expect(q.get('utm_content')).toMatch(/^edit-[ab]-[a-f0-9]{12}$/);
+      expect(q.get('utm_campaign')).toMatch(/^buzz-map-/);
+   }else{
+      expect(source).toBe('instagram');
+      expect(q.get('utm_content')).toBe('profile');
+      expect(pathname).toBe('/ranking/'+q.get('utm_campaign'));
+   }
+   const row=measurementRow({sessionSource:source,sessionMedium:'social',sessionCampaignName:q.get('utm_campaign'),sessionManualAdContent:q.get('utm_content'),sessions:i,engagedSessions:0,screenPageViews:i*2},schema);
+   const cells=new Map(Object.entries(row));
+   return schema.columns.map((c:string)=>cells.get(c)).join(',');
+ });
+ const files=taggedFiles({rowCount:rows.length});
+ files[taggedBase+'.csv']=[schema.columns.join(','),...rows].join('\n');
+ const report=(await load(files)).snsReferrals();
+ const measured=test.flatMap(t=>trialLinks(t,report));
+ expect(measured.map(l=>l.metrics?.views)).toEqual([0,2,4,6,8,10]);
+ if('error' in report)throw Error(report.error);
+ expect(trialLinks(test[0],{...report,tagged:null})[0]).toMatchObject({metrics:null,status:expect.stringContaining('未取得')});
+ expect(trialLinks(test[0],{...report,tagged:[]})[0]).toMatchObject({metrics:null,status:expect.stringContaining('該当行なし')});
+});
+
+it('第一候補だけに４枠を割り付け、未公開の共用リンクに過去の成果を付けない',async()=>{
+  await load(taggedFiles());
+  const {trials}=await import('../../../../data/sns/experiments.json');
+  const {trialLinks,pilotPlan}=await import('@/lib/server/sns-experiments');
+  const {weightedLength,MAX_WEIGHTED_LENGTH}=await import('@stats47/ops/sns/x-weighted-length.cjs');
+  const slots=[];
+  for(const trial of trials.filter(t=>t.channel) as import('@/lib/server/sns-experiments').Trial[]){
+    const designs=trial.variants.filter(v=>v.pilot);
+    expect(designs).toHaveLength(1);
+    const [v]=designs;
+    const plan=pilotPlan(trial,v,trialLinks(trial,{error:'offline'}),[],[]);
+    expect(plan.traffic).toBeNull();
+    expect(plan.text).not.toContain('{{url}}');
+    if(trial.channel==='x'){
+      expect(plan.text).toContain(plan.url);
+      expect(weightedLength(plan.text)).toBeLessThanOrEqual(MAX_WEIGHTED_LENGTH);
+    }else{
+      expect(plan.text).toContain('「'+plan.profileLabel+'」');
+      expect(plan.text).not.toContain('https://');
+    }
+    slots.push(plan.proposedAt);
+  }
+  expect(new Set(slots).size).toBe(4);
+});
+
+it('実公開日と一致する判定週だけを参照し、異なる案や欠損を訪問ゼロ扱いしない',async()=>{
+  const files=taggedFiles();
+  files[taggedBase+'.csv']=files[taggedBase+'.csv'].replace('buzz-map-test,overview,3,0,5','buzz-map-test,edit-a-aaaaaaaaaaaa,0,0,0');
+  await load({...files,...windowFiles('W50','2026-11-15','2026-12-12',[])});
+  const {trialLinks,pilotPlan}=await import('@/lib/server/sns-experiments');
+  const {trials}=await import('../../../../data/sns/experiments.json');
+  const t={...trials[0],ideaId:'test',inputHash:'a'.repeat(64)} as import('@/lib/server/sns-experiments').Trial;
+  const v={...t.variants.find(v=>v.pilot)!,postIds:[11]};
+  const links=trialLinks(t,{error:'offline'});
+  const url=links.find(l=>l.design===v.id)!.url;
+  const post={id:11,platform:'x',domain:'buzz-map',content_key:'test',utm_url:url,caption:'地元は？ '+url,status:'posted',posted_at:'2026-11-25T23:10:00Z'} as import('@/lib/server/posts-store').Post;
+  const read=(patch={})=>pilotPlan(t,v,links,[{...post,...patch}],[]);
+  expect(read()).toMatchObject({periodEnd:'2026-12-05', reviewDay:'2026-12-12',traffic:{sessions:0}, status:expect.stringContaining('訪問ゼロ')});
+  const reservation={status:'scheduled',posted_at:null,scheduled_at:v.pilot!.proposedAt};
+  expect(read(reservation)).toMatchObject({postId:11,scheduled:true,traffic:null,social:null});
+  expect(read({...reservation,scheduled_at:'2026-11-25'}).scheduled).toBe(false);
+  expect(read({...reservation,deleted_at:'2026-11-25'}).postId).toBeNull();
+  for(const patch of [{utm_url:links[1].url},{status:'scheduled'},{deleted_at:'2026-11-27'},{caption:'別のリンク'},{content_key:'other'},{posted_at:'2026-12-03T10:00:00Z'}])
+    expect(read(patch).traffic).toBeNull();
+});
+
+it('Instagramは外部IDとリールを照合し、同じランキングの別形式に流入を誤って付けない',async()=>{
+  const files=taggedFiles();
+  files[taggedBase+'.csv']=files[taggedBase+'.csv'].replace('x,social,buzz-map-test,overview','instagram,social,public-bath-count,profile');
+  await load(files);
+  const {trialLinks,pilotPlan}=await import('@/lib/server/sns-experiments');
+  const {trials}=await import('../../../../data/sns/experiments.json');
+  const t=trials.find(t=>t.ideaId==='bathhouse-lead-changes') as import('@/lib/server/sns-experiments').Trial;
+  const v={...t.variants.find(v=>v.pilot)!,postIds:[12]};
+  const post={id:12,platform:'instagram',domain:'ranking',content_key:'public-bath-count',post_type:'reel',external_id:'123',status:'posted',posted_at:'2026-11-26T10:03:00Z'} as import('@/lib/server/posts-store').Post;
+  const read=(patch={})=>pilotPlan(t,v,trialLinks(t,{error:'offline'}),[{...post,...patch}],[]);
+  expect(read()).toMatchObject({traffic:{sessions:3,engaged:0,views:5},status:expect.stringContaining('関与なし')});
+  expect(read({status:'draft',posted_at:null,external_id:null,scheduled_at:v.pilot!.proposedAt,approval:{state:'approved'}}))
+    .toMatchObject({postId:12,scheduled:false,status:expect.stringContaining('未予約'),traffic:null,social:null});
+  expect(read({external_id:null}).traffic).toBeNull();
+  expect(read({post_type:'carousel'}).traffic).toBeNull();
+});

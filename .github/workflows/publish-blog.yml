@@ -31,6 +31,7 @@ on:
 
 permissions:
   contents: write # 本番公開後に contents/blog ドラフトを自動削除 (ephemeral outbox) して commit-back するため
+  actions: write # 31 分後の 2 回目の消去 (purge-cdn.yml) を起動するため
 
 concurrency:
   group: r2-write
@@ -161,15 +162,17 @@ jobs:
 
       - name: 🧹 Purge Workers Cache (本番公開時のみ)
         if: ${{ github.event.inputs.dry_run == 'false' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           SLUG="$INPUT_SLUG"
           # 改稿版の公開で旧版の ISR のエントリが残らないよう、先に記事のエントリを消す (BLOG-ISR-STALE-ON-REVISE-01)
           npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "/blog/$SLUG" --apply
-          npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls \
-            "https://stats47.jp/blog/$SLUG" \
-            "https://stats47.jp/blog" \
-            "https://stats47.jp/" \
-            "https://stats47.jp/sitemap.xml"
+          URLS=("https://stats47.jp/blog/$SLUG" https://stats47.jp/blog https://stats47.jp/ https://stats47.jp/sitemap.xml)
+          npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+          # 各データセンターの手元の控え (最大 30 分) が旧版を返して Workers Cache に 24 時間残るので、寿命を過ぎてからもう一度消す
+          gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
+            || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
 
       - name: 🌐 Audit public data contracts after blog publish
         if: ${{ github.event.inputs.dry_run == 'false' }}

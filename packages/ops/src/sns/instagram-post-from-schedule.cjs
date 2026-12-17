@@ -3,10 +3,10 @@
  * GitHub Actions 用 IG 予約投稿スクリプト
  *
  * `data/sns/instagram-w*-schedule.json` を読み、前日・今日 (JST) の未投稿
- * エントリがあれば Instagram Graph API で投稿する。
+ * エントリを検索する。2026-12-15 の限定配信中、実投稿は当日予約済みの対象リールのみ。
  *
  * 設計:
- * - ローカルファイル依存なし (caption / media は R2 公開 URL から取得)
+ * - 限定リールは台帳の本文とSHA-256で照合したR2の動画を使用
  * - D1 への書き込みなし (CI に D1 環境なし)
  * - 投稿成功 / 該当なし は exit 0、API エラーのみ exit 1
  *
@@ -41,6 +41,7 @@ const path = require("node:path");
 const { R2_PUBLIC_BASE_URL } = require("../../../types/mirror/site-config.cjs");
 const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 const store = require("./sns-posts-store.cjs");
+const { pilotSlots, matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
 
 const TOKEN = process.env.INSTAGRAM_ACCESS_TOKEN;
 const IG_USER_ID = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
@@ -245,7 +246,7 @@ function carouselUrlsFor(entry) {
 
 /** 投稿台帳 (posts.json) の post_type。カルーセルと単枚画像の成績を分けて測るために区別する */
 function ledgerPostTypeFor(entry) {
-  return entry.type === "carousel" ? "carousel" : "original";
+  return entry.type === "carousel" ? "carousel" : entry.type === "reels" ? "reel" : "original";
 }
 
 function mediaUrlFor(type, domain, contentKey) {
@@ -256,16 +257,17 @@ function mediaUrlFor(type, domain, contentKey) {
   return `${PUBLIC_R2_BASE}/sns/${domain}/${contentKey}/instagram/stills/slide-1-cover-1080x1350.png`;
 }
 
-async function postReels({ contentKey, caption, videoUrl, domain }) {
+async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame = false }) {
   // カバー画像が R2 に存在するか確認（存在すれば cover_url で指定）
   const coverUrl = `${PUBLIC_R2_BASE}/sns/${domain}/${contentKey}/instagram/stills/cover.png`;
   let useCoverUrl = false;
-  try {
-    const headRes = await fetch(coverUrl, { method: "HEAD" });
-    useCoverUrl = headRes.ok;
-    console.log(`🖼️  cover_url: ${useCoverUrl ? coverUrl : "なし（先頭フレーム使用）"}`);
-  } catch {
-    // cover なしで続行
+  if (!useFirstFrame) {
+    try {
+      const headRes = await fetch(coverUrl, { method: "HEAD" });
+      useCoverUrl = headRes.ok;
+    } catch {
+      // cover なしで続行
+    }
   }
 
   console.log(`📦 reels container 作成...`);
@@ -335,9 +337,9 @@ async function fetchPermalink(mediaId) {
       `https://graph.instagram.com/v21.0/${mediaId}?fields=permalink&access_token=${TOKEN}`,
     );
     const json = await res.json();
-    return json.permalink || `https://www.instagram.com/p/${mediaId}/`;
+    return json.permalink || "";
   } catch {
-    return `https://www.instagram.com/p/${mediaId}/`;
+    return "";
   }
 }
 
@@ -464,6 +466,14 @@ async function postCarousel({ caption, imageUrls }) {
   return { mediaId: publishJson.id, permalink };
 }
 
+// 限定配信中。旧素材と同じ指標でも本文は投稿台帳、動画は公開版のハッシュで固定する。
+async function checkPilotVideo(slot, url) {
+  const res = await fetch(url, {redirect:"error"});
+  if (!res.ok || res.headers.get("content-type")?.split(";")[0] !== "video/mp4")
+    throw Error("公開用MP4を取得できません #" + slot.post.id);
+  verifyBytes(slot.asset, Buffer.from(await res.arrayBuffer()));
+}
+
 async function main() {
   const entry = await findTodayEntry();
   if (!entry) {
@@ -472,8 +482,17 @@ async function main() {
   }
 
   console.log(`[post-from-schedule] 投稿対象: ${JSON.stringify(entry)}`);
+  const trials = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("sns.experiments")))).trials;
+  const slots = pilotSlots(trials, store.loadAll());
+  const pilot = slots.some(s => s.entry && s.post.id === entry.post_id) ? matchReel(slots,entry) : null;
   if (!process.env.IG_DRY_RUN) {
-    assertToken(); // 投稿実行が確定してからトークン検証 (エントリ無し日はトークン不要)
+    scheduledReel(slots, entry, Date.now());
+    if (FORCE_DATE || process.env.IG_FORCE_TIME || process.env.IG_SCHEDULE_FILE)
+      throw Error("限定配信の日時・予約表の強制指定はできません");
+    assertToken();
+    const account = await fetch(`https://graph.instagram.com/v21.0/${IG_USER_ID}?fields=username&access_token=${TOKEN}`);
+    if (!account.ok || (await account.json()).username !== "stats47jp")
+      throw Error("Instagram対象アカウントの照合に失敗しました");
   }
   // GHA が grep で取得できるよう構造化ログを出力
   // POST_DATE はエントリの予約日。前日分を繰り越したとき実行日で記録すると、次の実行が
@@ -482,15 +501,20 @@ async function main() {
   console.log(`DOMAIN=${entry.domain}`);
   console.log(`POST_TYPE=${ledgerPostTypeFor(entry)}`);
 
-  const caption = await fetchCaption(entry.domain, entry.content_key);
+  const caption = pilot ? pilot.post.caption : await fetchCaption(entry.domain, entry.content_key);
   console.log(`📝 caption (先頭 80): ${caption.slice(0, 80)}...`);
 
-  const mediaUrls =
-    entry.type === "carousel"
+  const mediaUrls = pilot
+    ? [PUBLIC_R2_BASE + "/" + pilot.videoPath]
+    : entry.type === "carousel"
       ? carouselUrlsFor(entry)
       : [mediaUrlFor(entry.type, entry.domain, entry.content_key)];
   // 公開 URL の到達確認 (カルーセルは全枚。1 枚でも欠けたらコンテナを作る前に止める)
   for (const url of mediaUrls) {
+    if (pilot) {
+      await checkPilotVideo(pilot, url);
+      continue;
+    }
     const headRes = await fetch(url, { method: "HEAD" });
     if (!headRes.ok) {
       throw new Error(`media URL 到達不能 (${headRes.status}): ${url}`);
@@ -508,12 +532,14 @@ async function main() {
 
   let result;
   if (entry.type === "reels") {
-    result = await postReels({ contentKey: entry.content_key, caption, videoUrl: mediaUrl, domain: entry.domain });
+    result = await postReels({ contentKey: entry.content_key, caption, videoUrl: mediaUrl, domain: entry.domain, useFirstFrame: Boolean(pilot) });
   } else if (entry.type === "carousel") {
     result = await postCarousel({ caption, imageUrls: mediaUrls });
   } else {
     result = await postImage({ contentKey: entry.content_key, caption, imageUrl: mediaUrl });
   }
+  console.log(`POST_ID=${entry.post_id}`);
+  console.log(`MEDIA_ID=${result.mediaId}`);
   recordToLedger(entry, result, caption);
 }
 
@@ -525,7 +551,7 @@ function recordToLedger(entry, { mediaId, permalink }, caption) {
       posted_at: new Date().toISOString(),
       post_url: permalink,
       external_id: mediaId,
-      post_type: ledgerPostTypeFor(entry) === "carousel" ? "carousel" : entry.type === "reels" ? "reel" : "original",
+      post_type: ledgerPostTypeFor(entry),
       caption,
     });
     console.log(`📝 台帳 id=${entry.post_id} を posted に更新 (media_id=${mediaId})`);
@@ -534,7 +560,7 @@ function recordToLedger(entry, { mediaId, permalink }, caption) {
   }
 }
 
-module.exports = { main, carouselUrlsFor, ledgerPostTypeFor, selectDueEntry, shiftDate, isEntryApproved };
+module.exports = { main, checkPilotVideo, carouselUrlsFor, ledgerPostTypeFor, selectDueEntry, shiftDate, isEntryApproved };
 
 if (require.main === module) {
   main().catch((err) => {

@@ -1024,6 +1024,13 @@
       ]
     },
     {
+      "name": "PACK_SNAPSHOT_FALLBACK_DIR",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "PAID_PROBE",
       "visibility": "server",
       "contexts": [

@@ -8,7 +8,7 @@ import { resolveSymmetricDomain } from '@stats47/types';
  * 男性を左側（負の値）、女性を右側（正の値）に表示します。
  */
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils";
 
 import type { D3PyramidChartProps } from "../../types/d3";
@@ -57,7 +57,6 @@ export function PyramidChart({
   const femaleColor = "hsl(340, 82%, 52%)";
   const svgRef = useRef<SVGSVGElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
-  const [isClient, setIsClient] = useState(false);
   const { showTooltip, updateTooltipPosition, hideTooltip } = useD3Tooltip();
   const maleTotal = chartData.reduce((total, item) => total + Math.abs(item.male), 0);
   const femaleTotal = chartData.reduce((total, item) => total + Math.abs(item.female), 0);
@@ -72,10 +71,6 @@ export function PyramidChart({
     `男性合計: ${formatAccessibleValue(maleTotal)}${unit}`,
     `女性合計: ${formatAccessibleValue(femaleTotal)}${unit}`,
   ].join("。");
-
-  useEffect(() => {
-    setIsClient(true);
-  }, []);
 
   const marginsByRatio = computeMarginsByRatio(width, height, {
     top: 20 / 450,     // 0.044
@@ -92,11 +87,11 @@ export function PyramidChart({
   });
 
   const { innerWidth, innerHeight, marginTop, marginLeft, marginRight, marginBottom } = layout;
-  // 縮小表示でも画面上で読める文字サイズ (viewBox 単位)
+  // 縮小表示でも画面上で読める文字サイズ (viewBox 単位)。測る要素は最初の描画から置く (後から置くと一度も測られない)
   const baseFontSize = useReadableFontSize(containerRef, width, computeFontSize(width, height, 0.033));
 
   useEffect(() => {
-    if (!isClient || !svgRef.current || !chartData || chartData.length === 0) {
+    if (!svgRef.current || !chartData || chartData.length === 0) {
       return;
     }
 
@@ -318,11 +313,7 @@ export function PyramidChart({
         select(svgRef.current).selectAll("*").remove();
       }
     };
-  }, [isClient, chartData, width, height, marginTop, marginRight, marginBottom, marginLeft, baseFontSize, showTooltip, updateTooltipPosition, hideTooltip]);
-
-  if (!isClient) {
-    return <div>Loading...</div>;
-  }
+  }, [chartData, width, height, marginTop, marginRight, marginBottom, marginLeft, baseFontSize, showTooltip, updateTooltipPosition, hideTooltip]);
 
   return (
     <div ref={containerRef} className="w-full">

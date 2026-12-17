@@ -6,7 +6,6 @@ vi.mock("@stats47/logger/server", () => ({
 }));
 vi.mock("@stats47/r2-storage/server", () => ({ fetchFromR2AsJson: vi.fn() }));
 vi.mock("../../ranking-item", () => ({ readRankingItemFromR2: vi.fn() }));
-vi.mock("../list-ranking-values-all-years", () => ({ listRankingValuesAllYears: vi.fn() }));
 
 import { fetchFromR2AsJson } from "@stats47/r2-storage/server";
 import { err, ok } from "@stats47/types";
@@ -14,7 +13,6 @@ import { err, ok } from "@stats47/types";
 import { getRankingDownloadSeries } from "../../../services/get-ranking-download-series";
 import type { RankingItem, RankingValue } from "../../../types";
 import { readRankingItemFromR2 } from "../../ranking-item";
-import { listRankingValuesAllYears } from "../list-ranking-values-all-years";
 import {
   readAllYearsNormalizedRankingValuesFromR2,
   readNormalizedRankingValuesFromR2,
@@ -41,12 +39,15 @@ const snapshot = {
   partitions: values.map((value) => ({ yearCode: value.yearCode, count: 1, values: [value] })),
 };
 
+/** 総数の snapshot は original、正規化の snapshot は snapshot を返す */
+const originalSnapshot = { ...snapshot, partitions: [{ yearCode: "2024", count: 1, values: original }] };
+const readByPath = async (path: string) => (path.endsWith("/values.json") ? originalSnapshot : snapshot);
+
 describe("normalized snapshots require a current item declaration", () => {
   beforeEach(() => {
     vi.resetAllMocks();
     vi.mocked(readRankingItemFromR2).mockResolvedValue(ok(item));
     vi.mocked(fetchFromR2AsJson).mockResolvedValue(snapshot);
-    vi.mocked(listRankingValuesAllYears).mockResolvedValue(ok(original));
   });
 
   it.each(["per_population", "per_area"])("does not read orphan %s snapshots after normalization is removed", async (basis) => {
@@ -95,15 +96,17 @@ describe("normalized snapshots require a current item declaration", () => {
   });
 
   it("download all-bases omits obsolete snapshots and keeps original values", async () => {
+    vi.mocked(fetchFromR2AsJson).mockImplementation(readByPath);
     vi.mocked(readRankingItemFromR2).mockResolvedValue(ok({ ...item, calculation: undefined }));
     expect(await getRankingDownloadSeries(key, "prefecture", "per_population")).toEqual([]);
     expect(await getRankingDownloadSeries(key, "prefecture", "all-bases")).toEqual([
       { basisKey: "original", basisLabel: "総数", values: original },
     ]);
-    expect(fetchFromR2AsJson).not.toHaveBeenCalled();
+    expect(vi.mocked(fetchFromR2AsJson).mock.calls.every(([path]) => path.endsWith("/values.json"))).toBe(true);
   });
 
   it("download all-bases retains only the declared normalized series", async () => {
+    vi.mocked(fetchFromR2AsJson).mockImplementation(readByPath);
     const series = await getRankingDownloadSeries(key, "prefecture", "all-bases");
     expect(series.map((row) => row.basisKey)).toEqual(["original", "per_population"]);
     expect(series[1].values).toEqual(values);

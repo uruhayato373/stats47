@@ -35,6 +35,7 @@ vi.mock('react', async (importOriginal) => ({
   cache: requestCache,
 }));
 vi.mock('server-only', () => ({}));
+vi.mock('@stats47/data-configs/geo-scope', () => ({ JAPAN_CATALOGS: {} }));
 vi.mock('@stats47/data-configs/registry', () => ({ METRICS_REGISTRY: {} }));
 vi.mock('@stats47/ranking/server', () => ({
   readRankingItemFromR2: readItem,

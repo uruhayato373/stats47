@@ -967,10 +967,7 @@
         "configHash": "0aab5aa583fa4686"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:labor-wages",
@@ -3097,10 +3094,7 @@
         "configHash": "1ee990b763047232"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -4121,14 +4115,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
@@ -4231,10 +4217,6 @@
         {
           "pageId": "municipality-ranking:septic-tank-flush-rate",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:waste-recycling",
@@ -12470,10 +12452,6 @@
         },
         {
           "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
           "kind": "municipality-theme"
         },
         {

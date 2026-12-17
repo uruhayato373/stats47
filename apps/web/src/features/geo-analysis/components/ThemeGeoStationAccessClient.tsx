@@ -6,6 +6,7 @@ import { Button } from '@stats47/components/atoms/ui/button';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
+import { ChartFooter } from '@/components/charts/ChartFooter';
 import { PanelGrid } from '@/components/layout';
 import { SectionHeader } from '@/components/section';
 import { SurfaceSection, ValueTable } from '@/components/surface';
@@ -68,6 +69,17 @@ export function ThemeGeoStationAccessClient({
         <SectionHeader
           title={selectedRow ? `${selectedRow.areaName}の駅800m圏人口` : '駅800m圏人口'}
           description="駅の位置を固定し、駅代表点から直線800m以内に中心がある1kmメッシュの人口を比較します。2050年は将来推計人口です。"
+          action={
+            <ChartFooter
+              placement="header"
+              sourceLinks={snapshot.sources.map((source) => ({ label: `${source.name}（${source.license}）`, url: source.url }))}
+              sourceDetail="国土数値情報をもとにstats47が空間演算・集計。原典の初回取得日時は未記録です。対象版と検証記録は分析詳細で確認できます。"
+              annotation={[
+                '道路網・高低差・運行本数は含みません。バス圏、医療施設への距離、国が定義する交通空白を示す値ではありません。',
+                `県別の途中データと集計を照合済み（${manifest.quality.conservationChecks}/47県）。`,
+              ]}
+            />
+          }
           hideRule
         />
         {/* 県の行だけを出す。全国のページに 47 県の表は置かない (2026-10-31。表は Geo の分析ページ) */}
@@ -110,11 +122,6 @@ export function ThemeGeoStationAccessClient({
           }))}
         />
         ) : null}
-        <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-          道路網・高低差・運行本数は含みません。バス圏、医療施設への距離、国が定義する交通空白を示す値ではありません。
-          県別の途中データと集計を照合済み（
-          {manifest.quality.conservationChecks}/47県）。
-        </p>
         <nav
           aria-label="駅アクセスの分析と出典"
           className="mt-3 flex flex-wrap gap-4 text-sm text-primary underline"
@@ -124,25 +131,6 @@ export function ThemeGeoStationAccessClient({
             一次資料・取得記録・判定方法
           </Link>
         </nav>
-        <ul className="mt-3 space-y-1 text-xs text-muted-foreground">
-          {snapshot.sources.map((source) => (
-            <li key={`${source.datasetId}-${source.version}`}>
-              <a
-                className="text-primary underline"
-                href={source.url}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {source.name}
-              </a>
-              （{source.license}）
-            </li>
-          ))}
-        </ul>
-        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-          国土数値情報をもとにstats47が空間演算・集計。原典の初回取得日時は未記録です。
-          対象版と検証記録は分析詳細で確認できます。
-        </p>
       </SurfaceSection>
     </PanelGrid>
   );

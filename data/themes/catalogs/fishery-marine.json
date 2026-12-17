@@ -30,7 +30,7 @@
         "proposedBy": "海面漁業生産統計調査の概要「用語の説明」（農林水産省）",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/gaiyou/index.html",
         "surveyedAt": "2026-10-06",
-        "rationale": "海面漁業生産統計調査は、漁獲量を漁ろう作業で得た水産動植物の採捕時の原形重量と定義し、水揚機関と海面漁業経営体を調べて把握している。海面漁業漁獲量は海の漁業の量を養殖と分けて示す指標で、「海と川・湖の内訳」の章で海面養殖業収獲量と対にして読む。",
+        "rationale": "海面漁業生産統計調査は、漁獲量を漁ろう作業で得た水産動植物の採捕時の原形重量と定義し、水揚機関と海面漁業経営体を調べて把握している。海面漁業漁獲量は海の漁業の量を養殖と分けて示す指標で、「魚はどれだけ獲れ、育てられているか」の章で内水面漁獲量と並べ、漁獲量全体の内訳として読む。",
         "adoptionCriteria": [
           "comparability",
           "complementarity"
@@ -47,7 +47,7 @@
         "proposedBy": "内水面漁業生産統計調査の概要「用語の説明」（農林水産省）",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/naisui_gyosei/gaiyou/index.html",
         "surveyedAt": "2026-10-06",
-        "rationale": "内水面漁業生産統計調査は、内水面漁業の漁獲量を販売を目的として採捕された水産動植物の原形重量と定義し、遊漁者による採捕を含めていない。調査する河川と湖沼の範囲は年によって変更されてきたため、長い期間の比較には注意がいる。川と湖の漁業を海と分けて読むために、内水面養殖業収獲量と対にして置く。",
+        "rationale": "内水面漁業生産統計調査は、内水面漁業の漁獲量を販売を目的として採捕された水産動植物の原形重量と定義し、遊漁者による採捕を含めていない。調査する河川と湖沼の範囲は年によって変更されてきたため、長い期間の比較には注意がいる。川と湖の漁業を海と分けて読むために、海面漁獲量と並べて置く。",
         "adoptionCriteria": [
           "complementarity"
         ],
@@ -86,12 +86,12 @@
     {
       "rankingKey": "marine-aquaculture-harvest",
       "shortLabel": "海面養殖",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "海面漁業生産統計調査の概要「用語の説明」（農林水産省）",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/gaiyou/index.html",
         "surveyedAt": "2026-10-06",
-        "rationale": "海面漁業生産統計調査は、海面養殖業を海面または陸上の施設で海水を使って水産動植物を集約的に育成し収獲する事業と定義し、その収獲量を調べている。海の養殖の量を海面漁業漁獲量と同じトンで比べ、海の水産業が漁業と養殖のどちらに支えられているかを読む。",
+        "rationale": "海面漁業生産統計調査は、海面養殖業を海面または陸上の施設で海水を使って水産動植物を集約的に育成し収獲する事業と定義し、その収獲量を調べている。海の養殖の量を海面漁業漁獲量と同じトンで比べ、海の水産業が漁業と養殖のどちらに支えられているかを読む。章のカードには載せず、全指標の一覧とランキングページで読む。",
         "adoptionCriteria": [
           "comparability",
           "complementarity"
@@ -103,12 +103,12 @@
     {
       "rankingKey": "inland-aquaculture-harvest",
       "shortLabel": "内水面養殖",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "内水面漁業生産統計調査の概要「調査の沿革」（農林水産省）",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/naisui_gyosei/gaiyou/index.html",
         "surveyedAt": "2026-10-06",
-        "rationale": "内水面養殖業の収獲量は、調査の対象魚種を絞って集計されている。沿革によれば対象はます類・あゆ・こい・うなぎで、その後にしきごいの追加やうなぎの削除が行われた。川や湖の養殖の規模を海と分けて読むための指標だが、全魚種の合計ではない点に注意して置く。",
+        "rationale": "内水面養殖業の収獲量は、調査の対象魚種を絞って集計されている。沿革によれば対象はます類・あゆ・こい・うなぎで、その後にしきごいの追加やうなぎの削除が行われた。川や湖の養殖の規模を海と分けて読むための指標だが、全魚種の合計ではない点に注意して置く。章のカードには載せず、全指標の一覧とランキングページで読む。",
         "adoptionCriteria": [
           "complementarity"
         ],
@@ -163,7 +163,7 @@
         "proposedBy": "漁業センサスの概要「漁業センサスとは」（農林水産省）",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/census/fc/about/index.html",
         "surveyedAt": "2026-10-06",
-        "rationale": "漁業センサスは、漁業の生産構造と就業構造を明らかにするために5年ごとに行う調査であり、漁業就業者数はその就業構造を表す中心の値である。担い手の数の変化を生産量や産出額と分けて読むために「漁業の担い手」の章に置く。2008年以降は5年ごとの値なので、間の年を補わない。",
+        "rationale": "漁業センサスは、漁業の生産構造と就業構造を明らかにするために5年ごとに行う調査であり、漁業就業者数はその就業構造を表す中心の値である。担い手の数の変化を生産量や産出額と分けて読むために産出額と同じ章に置く。2008年以降は5年ごとの値なので、間の年を補わない。",
         "adoptionCriteria": [
           "representativeness",
           "dataQuality"
@@ -202,7 +202,7 @@
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-10-08",
-        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが202表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を「主な魚種と産地」の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
+        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが202表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を魚種の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
         "adoptionCriteria": [
           "readerValue",
           "complementarity"
@@ -219,7 +219,7 @@
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-10-08",
-        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが214表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を「主な魚種と産地」の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
+        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが214表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を魚種の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
         "adoptionCriteria": [
           "readerValue",
           "complementarity"
@@ -236,7 +236,7 @@
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-10-08",
-        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが426表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を「主な魚種と産地」の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
+        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが426表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を魚種の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
         "adoptionCriteria": [
           "readerValue",
           "complementarity"
@@ -253,7 +253,7 @@
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-10-08",
-        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが612表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を「主な魚種と産地」の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
+        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが612表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を魚種の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
         "adoptionCriteria": [
           "readerValue",
           "complementarity"
@@ -276,12 +276,12 @@
     {
       "rankingKey": "fishery-species-catch-sardine",
       "shortLabel": "イワシ類",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-10-08",
-        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが530表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を「主な魚種と産地」の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
+        "rationale": "魚種別の漁獲量は検索需要が魚種に集まっている（GSC 2026-W40・28日でこの魚種のランキングページが530表示）。需要の多い5魚種（サンマ・イワシ・サバ・カツオ・マグロ）を魚種の章にまとめる。累年統計（〜2015年）と年次表（2016〜2018・2023年）は魚種名と海のない8県を除く39都道府県の範囲が同じで、全国値も一致する。",
         "adoptionCriteria": [
           "readerValue",
           "complementarity"
@@ -293,12 +293,16 @@
     {
       "rankingKey": "fishery-species-catch-pollock",
       "shortLabel": "スケトウダラ",
-      "role": "context",
+      "role": "secondary",
       "selection": {
-        "proposedBy": "全テーマ構成監査（既存統計・公開データの照合）",
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
-        "surveyedAt": "2026-09-08",
-        "rationale": "スケトウダラは対象範囲・構造の関連指標として詳細索引に保持し、冒頭の要約へ重ねない。"
+        "surveyedAt": "2026-11-14",
+        "rationale": "「スケトウダラ 漁獲量」(表示38回) など魚種別の産地を知りたい読者の問いに、魚種別の漁獲量で答える。同じ調査の魚種別の漁獲量なので、魚種の章で他の魚種と同じ単位 (トン) の表に並べられる。",
+        "adoptionCriteria": [
+          "readerValue",
+          "complementarity"
+        ]
       }
     },
     {
@@ -315,12 +319,16 @@
     {
       "rankingKey": "fishery-species-catch-snow-crab",
       "shortLabel": "ズワイガニ",
-      "role": "context",
+      "role": "secondary",
       "selection": {
-        "proposedBy": "全テーマ構成監査（既存統計・公開データの照合）",
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
-        "surveyedAt": "2026-09-08",
-        "rationale": "ズワイガニは対象範囲・構造の関連指標として詳細索引に保持し、冒頭の要約へ重ねない。"
+        "surveyedAt": "2026-11-14",
+        "rationale": "「ズワイガニ 漁獲量 ランキング」(表示21回) など魚種別の産地を知りたい読者の問いに、魚種別の漁獲量で答える。同じ調査の魚種別の漁獲量なので、魚種の章で他の魚種と同じ単位 (トン) の表に並べられる。",
+        "adoptionCriteria": [
+          "readerValue",
+          "complementarity"
+        ]
       }
     },
     {
@@ -332,6 +340,62 @@
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
         "surveyedAt": "2026-09-08",
         "rationale": "タイ類は対象範囲・構造の関連指標として詳細索引に保持し、冒頭の要約へ重ねない。"
+      }
+    },
+    {
+      "rankingKey": "fresh-seafood-consumption-quantity",
+      "shortLabel": "生鮮魚介の購入量（県庁所在市）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
+        "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561",
+        "surveyedAt": "2026-11-14",
+        "rationale": "「魚 消費量 ランキング」(表示36回) など魚をどの県でよく買うかという食べる側の問いに、世帯あたりの購入量で答える。漁獲・養殖の章とは別に、家庭の購入量の章に置く。値は県庁所在市の二人以上世帯の年間値で、県全体の値ではない。",
+        "adoptionCriteria": [
+          "readerValue"
+        ]
+      }
+    },
+    {
+      "rankingKey": "tuna-consumption-quantity",
+      "shortLabel": "まぐろの購入量（県庁所在市）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
+        "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561",
+        "surveyedAt": "2026-11-14",
+        "rationale": "「マグロ消費量」(表示59回) に答え、魚種の章のマグロ類の漁獲量と、家庭の購入量の章で見比べられるようにする。値は県庁所在市の二人以上世帯の年間値で、県全体の値ではない。",
+        "adoptionCriteria": [
+          "readerValue"
+        ]
+      }
+    },
+    {
+      "rankingKey": "bonito-consumption-quantity",
+      "shortLabel": "かつおの購入量（県庁所在市・鰹節ではない）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
+        "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561",
+        "surveyedAt": "2026-11-14",
+        "rationale": "「鰹節消費量 ランキング」(表示30回・クリック8) に近い問いに答え、魚種の章のカツオの漁獲量と見比べる。生鮮魚介の品目のかつおの購入量で、鰹節の消費量ではない。値は県庁所在市の二人以上世帯の年間値で、県全体の値ではない。",
+        "adoptionCriteria": [
+          "readerValue"
+        ]
+      }
+    },
+    {
+      "rankingKey": "grilled-eel-consumption-expenditure",
+      "shortLabel": "うなぎのかば焼きの支出額（県庁所在市・量ではない）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
+        "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561",
+        "surveyedAt": "2026-11-14",
+        "rationale": "「うなぎ消費量 ランキング」(表示41回・クリック7) に答える。購入量ではなく支出額なので、名前に支出額と明記する。値は県庁所在市の二人以上世帯の年間値で、県全体の値ではない。",
+        "adoptionCriteria": [
+          "readerValue"
+        ]
       }
     }
   ],
@@ -442,36 +506,45 @@
   "sections": [
     {
       "key": "catch",
-      "title": "魚や貝はどれくらいとれるか",
+      "title": "魚はどれだけ獲れ、育てられているか",
       "concern": "自分の県の漁業や養殖の規模が、全国の中でどれくらいかを知りたい。",
-      "description": "海のない県など漁業・養殖の対象外の県は、0ではなく対象外として扱います。",
+      "description": "海のない8県も総量の統計に含まれ、海面漁獲量は0トンです。海面漁獲量と内水面漁獲量を合わせたものが漁獲量全体です。",
       "metricGroupKeys": [
-        "catch"
-      ]
-    },
-    {
-      "key": "aquaculture",
-      "title": "海と川・湖のどちらでとれるか",
-      "concern": "海の漁業と、川や湖の漁業・養殖のどちらが盛んかを知りたい。",
-      "description": "海面は海、内水面は川と湖の漁業・養殖です。海のない県は海面の対象外で、0ではありません。",
-      "metricGroupKeys": [
-        "marine",
-        "inland"
+        "catch-1",
+        "catch-2"
       ]
     },
     {
       "key": "species",
-      "title": "どの魚がよくとれるか",
-      "concern": "カツオやサバなど、身近な魚がどこでとれているかを知りたい。",
-      "description": "魚種別の漁獲量は2018年までと2023年の値です。2019〜2022年は都道府県の値がそろって公表されていないため、推移は2018年の次が2023年になります。海のない8県は対象外で、0ではありません。",
+      "title": "カツオ・サバ・サンマなど、魚種ごとにどれだけ獲れているか",
+      "concern": "カツオ・サバ・サンマ・スケトウダラ・ズワイガニなど、身近な魚種がどれだけ獲れているかを知りたい。",
+      "description": "魚種別の漁獲量は2018年までと2023年の値で、2019〜2022年は都道府県の値がそろって公表されていません。表には最新の値を出します。海のない8県は対象外で、0ではありません。",
       "metricGroupKeys": [
-        "species"
+        "species-1"
+      ]
+    },
+    {
+      "key": "fishing-ports",
+      "title": "漁港はいくつあるか",
+      "concern": "漁港が多い県はどこか知りたい (検索の需要が大きい)。県どうしの比べ方は漁港数のランキングページが受け持つ。",
+      "description": "指定漁港総数は2026年4月1日現在の1時点の値で、滋賀県の湖沼漁港を含みます。推移は描きません。",
+      "metricGroupKeys": [
+        "fishing-ports-1"
+      ]
+    },
+    {
+      "key": "household-purchase",
+      "title": "家庭では魚がどれだけ買われているか",
+      "concern": "魚をよく買う県なのか、まぐろ・かつお・うなぎの家庭での購入はどれくらいかを知りたい。",
+      "description": "この章の値は家計調査で、県全体ではなく県庁所在市の二人以上世帯の年間の値です。生鮮魚介の購入量は、塩干魚介や魚肉練製品などの加工品を含みません。かつおは生鮮のかつおの購入量で、鰹節の消費量ではありません。うなぎのかば焼きは購入量ではなく支出額です。",
+      "metricGroupKeys": [
+        "household-purchase-1"
       ]
     },
     {
       "key": "output-workers",
-      "title": "漁業の稼ぎと担い手はどう変わったか",
-      "concern": "漁業の稼ぎが減り、漁師が減っていないか心配だ。",
+      "title": "漁業・養殖業の稼ぎと担い手はどうなっているか",
+      "concern": "漁業がどれだけ稼ぎ、何人が海で働いているかを知りたい。",
       "description": "海面漁業・養殖業産出額は2017年から、海面漁業だけの産出額は1975年からの系列で、対象が違います。どちらも名目の金額で、魚の価格の変動を含みます。",
       "metricGroupKeys": [
         "output-workers"
@@ -483,7 +556,7 @@
   ],
   "metricGroups": [
     {
-      "key": "catch",
+      "key": "catch-1",
       "title": "漁獲量と養殖収獲量",
       "rankingKeys": [
         "fish-catch",
@@ -495,41 +568,56 @@
       ]
     },
     {
-      "key": "marine",
-      "title": "海の漁獲と養殖",
+      "key": "catch-2",
+      "title": "海面漁獲量・内水面漁獲量",
       "rankingKeys": [
         "marine-fishery-catch",
-        "marine-aquaculture-harvest"
+        "inland-fishery-catch"
       ],
       "defaultCheckedKeys": [
         "marine-fishery-catch",
-        "marine-aquaculture-harvest"
+        "inland-fishery-catch"
       ]
     },
     {
-      "key": "inland",
-      "title": "川・湖の漁獲と養殖",
-      "rankingKeys": [
-        "inland-fishery-catch",
-        "inland-aquaculture-harvest"
-      ],
-      "defaultCheckedKeys": [
-        "inland-fishery-catch",
-        "inland-aquaculture-harvest"
-      ]
-    },
-    {
-      "key": "species",
+      "view": "table",
+      "key": "species-1",
       "title": "主な魚種の漁獲量",
-      "view": "tiles",
       "rankingKeys": [
         "fishery-species-catch-bonito",
         "fishery-species-catch-mackerel",
-        "fishery-species-catch-tuna",
-        "fishery-species-catch-pacific-saury"
+        "fishery-species-catch-pacific-saury",
+        "fishery-species-catch-sardine",
+        "fishery-species-catch-pollock",
+        "fishery-species-catch-snow-crab",
+        "fishery-species-catch-tuna"
       ],
       "defaultCheckedKeys": [
         "fishery-species-catch-bonito"
+      ]
+    },
+    {
+      "key": "fishing-ports-1",
+      "title": "指定漁港総数",
+      "rankingKeys": [
+        "fishing-port-count-ksj"
+      ],
+      "defaultCheckedKeys": [
+        "fishing-port-count-ksj"
+      ]
+    },
+    {
+      "view": "tiles",
+      "key": "household-purchase-1",
+      "title": "家庭の魚の購入量と支出額",
+      "rankingKeys": [
+        "fresh-seafood-consumption-quantity",
+        "tuna-consumption-quantity",
+        "bonito-consumption-quantity",
+        "grilled-eel-consumption-expenditure"
+      ],
+      "defaultCheckedKeys": [
+        "fresh-seafood-consumption-quantity"
       ]
     },
     {

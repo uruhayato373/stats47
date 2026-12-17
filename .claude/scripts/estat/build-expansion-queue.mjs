@@ -35,6 +35,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { keepTrackedCandidates, nextBatch } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
+import { judgeTitle, splitQualifier } from "../../../packages/ops/src/estat/title-collision.mjs";
+import { isOfficialRate } from "../../../packages/data-configs/src/estat/ssds-rate-name.mjs";
 import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -56,11 +59,10 @@ const DEMAND = /所得|収入|貯蓄|負債|消費|支出|生産|産出|出荷|�
 const FINE = /（男）|（女）|・男|・女|構成比|再掲|自然度|ボランティア|行動者率|詳細票|（\d+～?\d*歳|（子供が|（母親の年齢|（\d+人）|（\d+区分|（\d+\.?\d*ha/;
 
 const clean = (n) => n.replace(/（(平成|昭和)\d+年基準）/g, "").replace(/^[A-Z]\d+(_|＿)/, "").trim();
-const norm = (t) => t.replace(/[（(][^）)]*[）)]/g, "").replace(/\s/g, "").trim();
-const hasParen = (t) => /（[^）]+）\s*$/.test(t);
 
 function loadExisting() {
-  const pairs = new Set(), exactTitles = new Set(), normTitles = new Set();
+  const pairs = new Set(), titles = [];
+  const rateNames = new Map();
   const pairToKey = new Map();
   const sources = [];
   for (const f of fs.readdirSync(METRICS_DIR)) {
@@ -73,9 +75,9 @@ function loadExisting() {
     const ti = t.match(/"title":\s*"([^"]+)"/);
     const key = t.match(/"key":\s*"([^"]+)"/);
     if (sid && cat) { pairs.add(`${sid[1]}|${cat[1]}`); if (key) pairToKey.set(`${sid[1]}|${cat[1]}`, key[1]); }
-    if (ti) { exactTitles.add(ti[1]); normTitles.add(norm(ti[1])); }
+    if (ti && key) titles.push({ key: key[1], title: ti[1], isRate: Boolean(sid && cat) && isOfficialRate(ROOT, { statsDataId: sid[1], cdCat01: cat[1] }, rateNames) });
   }
-  return { pairs, exactTitles, normTitles, pairToKey, sources };
+  return { pairs, titles, pairToKey, sources };
 }
 
 function loadKnown() {
@@ -95,6 +97,8 @@ function score(title, unit) {
   return s;
 }
 
+const now = process.env.EXPANSION_QUEUE_NOW || new Date().toISOString();
+const today = new Date(Date.parse(now) + 9 * 3600000).toISOString().slice(0, 10);
 function buildQueue() {
   const cands = JSON.parse(fs.readFileSync(CAND_FILE, "utf8"));
   // ssds-candidates.json は enumerate-ssds-indicators.mjs の生成物 (手で編集しない)。同じ run が書く要約の件数と
@@ -115,24 +119,25 @@ function buildQueue() {
   // 都道府県の項目 → その項目を市区町村だけで公開している指標の key
   const levelGapOf = prefPairToCityMetric(findLevelGaps(ex.sources, JSON.parse(fs.readFileSync(LEVEL_LINKS_FILE, "utf8")).links));
 
-  const seenNorm = new Set();
+  const seenTitles = new Set();
   const entries = [];
-  for (const c of cands) {
+  // 題名の重複で候補から外したもの。黙って落とさず、相手と理由を残す (SSDS-TITLE-COLLISION-01)
+  const excluded = [];
+  for (const c of keepTrackedCandidates(cands, prev.queue, ex.pairToKey)) {
     const id = `${c.statsDataId}|${c.cdCat01}`;
     const title = clean(c.name);
     if (!title || title.length < 2) continue;
-    const nt = norm(title);
     // 生成済み ((statsDataId,cdCat01) に config 有り) は dedup に関わらず必ず追跡する
     const generated = ex.pairs.has(id);
     const cityMetricKey = levelGapOf.get(id) ?? null;
+    let subtitleHint = splitQualifier(title).qualifier;
     // 取りこぼしは題名の重複判定を通さない (同じ題名の市区町村の指標そのものが相手なので、必ず重複に見える)
     if (!generated && !cityMetricKey) {
-      // 未生成のみ追加可否判定: 完全一致 title は真の重複 / 正規化一致は subtitle 可(括弧あり)なら追加可
-      if (ex.exactTitles.has(title)) continue;
-      const isVariant = ex.normTitles.has(nt) || seenNorm.has(nt);
-      if (isVariant && !hasParen(c.name)) continue; // 区別不能な重複
+      const verdict = judgeTitle(title, ex.titles, seenTitles);
+      if (!verdict.keep) { excluded.push({ id, title, reason: verdict.reason, against: verdict.against }); continue; }
+      subtitleHint = verdict.subtitle;
     }
-    seenNorm.add(nt);
+    seenTitles.add(title);
 
     // 状態判定
     const genKey = generated ? ex.pairToKey.get(id) : null;
@@ -142,14 +147,16 @@ function buildQueue() {
     else if (generated) status = "generated";
     // measured は measure スクリプトが gsc を付けたら昇格 (prev を尊重)
     const p = prevById.get(id);
-    const gsc = p?.gsc ?? null;
-    if (status === "published" && gsc && (gsc.impressions > 0 || gsc.clicks > 0)) status = "measured";
+    const same = published && p?.key === genKey && ["published", "measured"].includes(p.status);
+    const trackedSince = same && p.trackedSince ? p.trackedSince : today;
+    const gsc = same && p.gsc?.periodStart > trackedSince ? p.gsc : null;
+    if (gsc) status = "measured";
 
     entries.push({
       id, statsDataId: c.statsDataId, cdCat01: c.cdCat01,
-      title, subtitleHint: hasParen(c.name) ? (c.name.match(/（([^）]+)）\s*$/)?.[1] ?? null) : null,
+      title, subtitleHint,
       category: CAT[c.cdCat01[0]] || "population", unit: c.unit || null,
-      key: genKey, status,
+      key: genKey, status, ...(published ? { trackedSince } : {}),
       score: score(title, c.unit || ""),
       // 取りこぼしは細分の除外もしない (市区町村版をすでに公開しているので、出すかどうかの判断は済んでいる)
       fine: cityMetricKey ? false : FINE.test(c.name),
@@ -160,7 +167,7 @@ function buildQueue() {
 
   // ★計測ゲート: measured の実測流入をカテゴリ別に集計 → pending 優先度に反映
   const catTraffic = {};
-  for (const e of entries) if (e.gsc) catTraffic[e.category] = (catTraffic[e.category] || 0) + (e.gsc.impressions || 0);
+  for (const e of entries) if (e.status === "measured" && e.gsc) catTraffic[e.category] = (catTraffic[e.category] || 0) + (e.gsc.impressions || 0);
 
   const prio = (e) => {
     let p = e.score;
@@ -180,15 +187,17 @@ function buildQueue() {
 
   const byStatus = {}; for (const e of entries) byStatus[e.status] = (byStatus[e.status] || 0) + 1;
   const out = {
-    generatedAt: process.env.EXPANSION_QUEUE_NOW || new Date().toISOString(),
+    generatedAt: now,
     doctrine: "計測ゲート付き需要ファースト。公開→GSC実測→流入が付いたカテゴリのみ深掘り (thin-content回避)。",
     summary: {
       totalCandidates: entries.length, byStatus,
       addablePending: entries.filter((e) => e.status === "candidate" && !e.fine).length,
       levelGapPending: entries.filter((e) => e.status === "candidate" && e.levelGap).length,
+      excludedByTitle: excluded.length,
       categoryTraffic: catTraffic,
     },
     queue: entries,
+    excluded,
   };
   fs.writeFileSync(QUEUE_FILE, JSON.stringify(out, null, 1));
   return out;
@@ -200,20 +209,26 @@ if (args[0] === "--mark-generated") {
   const [sid, cat, key] = [args[1], args[2], args[3]];
   const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   const e = q.queue.find((x) => x.id === `${sid}|${cat}`);
-  if (e) { e.status = "generated"; e.key = key; fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1)); console.log(`generated: ${key}`); }
+  if (e) { e.status = "generated"; e.key = key; e.gsc = null; delete e.trackedSince; fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1)); console.log(`generated: ${key}`); }
   else console.error("not found:", sid, cat);
 } else if (args[0] === "--mark-published") {
   const key = args[1];
   const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   const e = q.queue.find((x) => x.key === key);
-  if (e) { e.status = "published"; fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1)); console.log(`published: ${key}`); }
+  if (e) { e.status = "published"; e.trackedSince ??= today; fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1)); console.log(`published: ${key}`); }
   else console.error("not found:", key);
-} else if (args[0] === "--next") {
+} else if (args[0] === "--next" || args[0] === "--preview") {
   const n = parseInt(args[1] || "30", 10);
   const q = fs.existsSync(QUEUE_FILE) ? JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8")) : buildQueue();
-  const next = q.queue.filter((e) => e.status === "candidate" && !e.fine).slice(0, n);
+  const preview = args[0] === "--preview";
+  const read = id => JSON.parse(fs.readFileSync(datasetPath(id), "utf8"));
+  const dir = datasetDir("gsc.snapshots");
+  const week = fs.readdirSync(dir).filter(w => /^\d{4}-W\d{2}$/.test(w) && fs.existsSync(path.join(dir, w, "pages.csv"))).sort().at(-1);
+  const next = (preview ? q.queue.filter(e => e.status === "candidate" && !e.fine)
+    : nextBatch(q.queue, read("estat.expansion-audit"),
+      new Map(read("estat.table-snapshots").tables.map(t => [t.statsDataId, t.manifestSha256])), week)).slice(0, n);
   for (const e of next) console.log(JSON.stringify(e));
-  console.error(`\n次に生成すべき pending: ${next.length} 件 (score降順・細分除外)`);
+  console.error(`\n${preview ? "検査前の候補" : "確定28日で表示のあるカテゴリの検査済み候補"}: ${next.length} 件`);
 } else if (args[0] === "--summary") {
   const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   console.log(JSON.stringify(q.summary, null, 2));

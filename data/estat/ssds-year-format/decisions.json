@@ -130,6 +130,91 @@
       "survey": "保育所等関連状況取りまとめ",
       "yearFormat": "fiscal",
       "evidence": "2026-12-15 にこども家庭庁の一覧のページで「各年度の保育所等の定員や待機児童の状況」と、「令和8年度」「令和7年度」(年度) で並ぶことを確認 (https://www.cfa.go.jp/policies/hoiku/torimatome/)。期間は 4月1日で、年で呼んでも年度で呼んでも同じ数字になる"
+    },
+    {
+      "survey": "住民基本台帳に基づく人口",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に総務省のページで表題「住民基本台帳に基づく人口、人口動態及び世帯数（令和8年1月1日現在）」「令和8年住民基本台帳人口・世帯数」(年で呼ぶ) を確認 (https://www.soumu.go.jp/main_sosiki/jichi_gyousei/daityo/jinkou_jinkoudoutai-setaisuu.html)。期間は 1月1日。調査名に「、」を含むので、定義の欄を分けた 2 つの名前を 1 行ずつ置く"
+    },
+    {
+      "survey": "人口動態及び世帯数調査（住民基本台帳人口要覧）",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に総務省のページで表題「住民基本台帳に基づく人口、人口動態及び世帯数（令和8年1月1日現在）」「令和8年住民基本台帳人口・世帯数」(年で呼ぶ) を確認 (https://www.soumu.go.jp/main_sosiki/jichi_gyousei/daityo/jinkou_jinkoudoutai-setaisuu.html)。期間は 1月1日。調査名に「、」を含むので、定義の欄を分けた 2 つの名前を 1 行ずつ置く"
+    },
+    {
+      "survey": "国勢調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 にe-Stat の統計表一覧ページで表題「令和７年国勢調査」「令和２年国勢調査」(年で呼ぶ) を確認 (https://www.e-stat.go.jp/stat-search/files?toukei=00200521)"
+    },
+    {
+      "survey": "人口推計",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に統計局のページで表題「人口推計（2024年（令和6年）10月1日現在）」(年で呼ぶ) を確認 (https://www.stat.go.jp/data/jinsui/2024np/index.html)。出入国者などの期間は「前年10月から当年9月」で、その年の 10 月 1 日までの 1 年間"
+    },
+    {
+      "survey": "都道府県別生命表",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に厚生労働省のページで表題「令和２年都道府県別生命表の概況」(年で呼ぶ) を確認 (https://www.mhlw.go.jp/toukei/saikin/hw/life/tdfk20/index.html)"
+    },
+    {
+      "survey": "市区町村別生命表",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に厚生労働省のページで表題「令和２年市区町村別生命表の概況」「平成27年市区町村別生命表」(年で呼ぶ) を確認 (https://www.mhlw.go.jp/toukei/saikin/hw/life/ckts20/index.html)"
+    },
+    {
+      "survey": "完全生命表",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に厚生労働省の概況の本文で「令和２年の生命表」「第 23 回（令和２年）生命表」(年で呼ぶ) を確認 (https://www.mhlw.go.jp/toukei/saikin/hw/life/23th/dl/23th-02.pdf)。令和 2 年国勢調査の人口と、令和 2 年の死亡数から作る"
+    },
+    {
+      "survey": "労働災害動向調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に厚生労働省の「結果の概要」の一覧が「令和７年」「令和６年」(年) で並ぶことと、表題「令和６年労働災害動向調査」を確認 (https://www.mhlw.go.jp/toukei/list/44-23b.html、https://www.mhlw.go.jp/toukei/list/44-23.html)。期間は 年間"
+    },
+    {
+      "survey": "選挙人名簿及び在外選挙人名簿登録者数",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に総務省のページで表題「令和6年9月登録日現在選挙人名簿及び在外選挙人名簿登録者数」(年月で呼ぶ) を確認 (https://www.soumu.go.jp/senkyo/senkyo_s/data/meibo/meibo_R06.html)。期間は 9月1日"
+    },
+    {
+      "survey": "農業構造統計（農林業センサス",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に農林水産省のページで表題「2025年農林業センサス」「2010年世界農林業センサス」(年で呼ぶ) を確認 (https://www.maff.go.jp/j/tokei/census/afc/)。期間は センサス実施年の2月1日。定義の欄「農業構造統計（農林業センサス、世界農林業センサス）」を「、」で分けた名前を 1 行ずつ置く"
+    },
+    {
+      "survey": "世界農林業センサス）",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に農林水産省のページで表題「2025年農林業センサス」「2010年世界農林業センサス」(年で呼ぶ) を確認 (https://www.maff.go.jp/j/tokei/census/afc/)。期間は センサス実施年の2月1日。定義の欄「農業構造統計（農林業センサス、世界農林業センサス）」を「、」で分けた名前を 1 行ずつ置く"
+    },
+    {
+      "survey": "農業センサス",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に一橋大学経済研究所の公的統計調査票様式のページで、農林業センサスの中間年の回の表題「1985年農業センサス」「1995年農業センサス」(年で呼ぶ) を確認 (https://d-infra.ier.hit-u.ac.jp/Japanese/census-survey/b012.html)。農林水産省の農林業センサスのページも、回をすべて年で呼ぶ (https://www.maff.go.jp/j/tokei/census/afc/)"
+    },
+    {
+      "survey": "農業構造動態調査報告書",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-16 に農林水産省のページで表題「令和8年農業構造動態調査結果（令和8年2月1日現在）」(年で呼ぶ) を確認 (https://www.maff.go.jp/j/tokei/kouhyou/noukou/index.html)"
+    },
+    {
+      "survey": "一般廃棄物処理事業実態調査",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-16 に環境省のページで「令和６年度調査結果を公表」「令和５年度調査結果を公表」(年度で呼ぶ) を確認 (https://www.env.go.jp/recycle/waste_tech/ippan/index.html)"
+    },
+    {
+      "survey": "全国道路・街路交通情勢調査",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-16 に国土交通省のページで表題「令和3年度 全国道路・街路交通情勢調査」(年度で呼ぶ) を確認 (https://www.mlit.go.jp/road/census/r3/index.html)"
+    },
+    {
+      "survey": "道路交通センサス",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-16 に国土交通省のページで表題「令和3年度 全国道路・街路交通情勢調査」(年度で呼ぶ) を確認 (https://www.mlit.go.jp/road/census/r3/index.html。道路交通センサスは同じ調査の通称)"
+    },
+    {
+      "survey": "被保護者調査",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-16 にe-Stat の統計表一覧ページで表題「令和８年度被保護者調査」「令和７年度被保護者調査」(年度で呼ぶ) を確認 (https://www.e-stat.go.jp/stat-search/files?toukei=00450312)。期間は 7月31日"
     }
   ],
   "itemOverrides": [
@@ -263,44 +348,8 @@
   ],
   "undetermined": [
     {
-      "key": "abandoned-cultivated-land-area",
-      "reason": "C3109 期間「センサス実施年の2月1日」(農業構造統計（農林業センサス、世界農林業センサス）) は年度か暦年か決まらない"
-    },
-    {
-      "key": "agricultural-employment-population",
-      "reason": "C310410 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
-    },
-    {
-      "key": "agricultural-output-per-employed-person",
-      "reason": "C310410 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
-    },
-    {
       "key": "annual-minimum-relative-humidity",
       "reason": "B4112 期間「年間」(過去の気象データ) は年度か暦年か決まらない"
-    },
-    {
-      "key": "average-life-expectancy-female-20",
-      "reason": "I1202 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "average-life-expectancy-female-65",
-      "reason": "I1502 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "average-life-expectancy-male",
-      "reason": "I1201 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "average-road-traffic-volume",
-      "reason": "H7160 期間「－」(全国道路・街路交通情勢調査) は年度か暦年か決まらない"
-    },
-    {
-      "key": "core-agricultural-workers",
-      "reason": "C310510 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
-    },
-    {
-      "key": "elderly-on-public-assistance-per-1000-65plus",
-      "reason": "J110702 期間「7月31日」(被保護者調査) は年度か暦年か決まらない"
     },
     {
       "key": "fire-department-branch-count-per-100-km2",
@@ -331,18 +380,6 @@
       "reason": "K1103 期間「4月1日」(消防年報) は年度か暦年か決まらない、K1105 期間「4月1日」(消防白書) は年度か暦年か決まらない"
     },
     {
-      "key": "foreign-resident-population",
-      "reason": "A2201 期間「1月1日」(住民基本台帳に基づく人口、人口動態及び世帯数調査（住民基本台帳人口要覧）) は年度か暦年か決まらない"
-    },
-    {
-      "key": "frequency-of-occupational-accidents",
-      "reason": "F8101 期間「年間」(労働災害動向調査) は年度か暦年か決まらない"
-    },
-    {
-      "key": "garbage-collection-population",
-      "reason": "H5608 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない"
-    },
-    {
       "key": "high-school-new-graduates-employment-rate",
       "reason": "F3322 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない、F3302 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない"
     },
@@ -351,32 +388,8 @@
       "reason": "F3312 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない、F3302 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない"
     },
     {
-      "key": "japanese-entries",
-      "reason": "A5201 期間「前年10月から当年9月」(人口推計) は年度か暦年か決まらない"
-    },
-    {
       "key": "kindergarten-education-diffusion-rate",
       "reason": "指標 #E0910101 が指標計算式のページに無い"
-    },
-    {
-      "key": "life-expectancy-0-female",
-      "reason": "I1102 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "life-expectancy-0-male",
-      "reason": "I1101 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "life-expectancy-65-male",
-      "reason": "I1501 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "life-expectancy-at-birth-female",
-      "reason": "I1102 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
-    },
-    {
-      "key": "life-expectancy-at-birth-male",
-      "reason": "I1101 期間「─」(完全生命表、都道府県別生命表、市区町村別生命表) は年度か暦年か決まらない"
     },
     {
       "key": "lowest-temperature",
@@ -391,24 +404,8 @@
       "reason": "B4102 期間「年間」(調査名なし) は年度か暦年か決まらない"
     },
     {
-      "key": "migrant-worker-ratio-sales-farm",
-      "reason": "C310612 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス、農業構造動態調査報告書) は年度か暦年か決まらない、C310410 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
-    },
-    {
       "key": "municipality-count",
       "reason": "D110101 期間「4月1日」(全国地方公共団体コード) は年度か暦年か決まらない"
-    },
-    {
-      "key": "night-soil-treatment-population-ratio",
-      "reason": "H550701 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない、A2301 期間「1月1日」(住民基本台帳に基づく人口、人口動態及び世帯数調査（住民基本台帳人口要覧）) は年度か暦年か決まらない"
-    },
-    {
-      "key": "night-soil-treatment-volume",
-      "reason": "H5509 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない"
-    },
-    {
-      "key": "non-flush-toilet-population-city",
-      "reason": "H550701 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない"
     },
     {
       "key": "number-of-individual-fishery-management",
@@ -419,60 +416,8 @@
       "reason": "指標 #E0910102 が指標計算式のページに無い"
     },
     {
-      "key": "resident-registry-households-japanese",
-      "reason": "A7103 期間「1月1日」(住民基本台帳に基づく人口、人口動態及び世帯数調査（住民基本台帳人口要覧）) は年度か暦年か決まらない"
-    },
-    {
-      "key": "resident-registry-population-japanese",
-      "reason": "A2101 期間「1月1日」(国勢調査、人口推計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "resident-registry-population-japanese-female",
-      "reason": "A210102 期間「1月1日」(国勢調査、人口推計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "resident-registry-population-japanese-male",
-      "reason": "A210101 期間「1月1日」(国勢調査、人口推計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "resident-registry-population-total",
-      "reason": "A2301 期間「1月1日」(住民基本台帳に基づく人口、人口動態及び世帯数調査（住民基本台帳人口要覧）) は年度か暦年か決まらない"
-    },
-    {
-      "key": "sanitation-total-population",
-      "reason": "H5507 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない"
-    },
-    {
-      "key": "septic-tank-flush-rate",
-      "reason": "H5508 期間「―」(一般廃棄物処理事業実態調査) は年度か暦年か決まらない"
-    },
-    {
-      "key": "small-scale-farm-households",
-      "reason": "C310234 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
-    },
-    {
-      "key": "social-increase",
-      "reason": "A5302 期間「前年10月から当年9月」(人口推計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "social-increase-rate",
-      "reason": "A5301 期間「前年10月から当年9月」(人口推計) は年度か暦年か決まらない"
-    },
-    {
       "key": "total-area-prefecture-ratio",
       "reason": "市区町村の指標 #B01101 の項目名は「総面積（都道府県面積に占める割合）」で、同じ符号の都道府県の指標「面積割合（全国面積に占める割合）」と分母が違う (2026-11-14 に https://www.e-stat.go.jp/stat-search/database?statdisp_id=0000020302 で確認)。市区町村の指標の計算式は公開されていないので、都道府県の計算式を当てはめず、cityIndicators にも足さない"
-    },
-    {
-      "key": "vehicle-kilometers-traveled",
-      "reason": "H7150 期間「4月1日」(道路交通センサス) は年度か暦年か決まらない"
-    },
-    {
-      "key": "voter-list-registrants",
-      "reason": "D1212 期間「9月1日」(選挙人名簿及び在外選挙人名簿登録者数) は年度か暦年か決まらない"
-    },
-    {
-      "key": "work-accident-severity",
-      "reason": "F8102 期間「年間」(労働災害動向調査) は年度か暦年か決まらない"
     }
   ]
 }

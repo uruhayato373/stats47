@@ -889,12 +889,17 @@
       "sourceKind": "estat",
       "metricKeys": [
         "daytime-population-ratio",
-        "day-time-population"
+        "day-time-population",
+        "day-time-population-ratio"
       ],
       "aliases": [
         "daytime-population-hub-municipalities"
       ],
       "dataRefs": [
+        {
+          "id": "day-time-population-ratio",
+          "license": "estat-terms (commercial-ok)"
+        },
         {
           "id": "daytime-population-ratio",
           "license": "estat-terms (commercial-ok)"

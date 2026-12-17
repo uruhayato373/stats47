@@ -2872,10 +2872,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:forestry-timber",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:subsistence-farm-households",
           "kind": "ranking"
         }
@@ -5072,10 +5068,7 @@
         "configHash": "3d2a783b2fcb262e"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",

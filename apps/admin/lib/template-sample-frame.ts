@@ -1,4 +1,4 @@
-import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
+import { LIGHT_THEME, NOTE_BASELINES, splitNote, TEMPLATE_MIN_FONT_SIZE, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
 
 /**
  * One 4:5 frame shared by every statistical sample: title, one condition line, an optional
@@ -13,7 +13,6 @@ export const escapeXml = (text: string) => text.replace(/[&<>"']/g, (c) => ({ '&
 const FONT = "'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif";
 const TITLE_Y = 120;
 const META_Y = 184;
-const NOTE_Y = 230;
 
 /** Rough drawn width of a label: full width for Japanese, about 0.58 for Latin and digits. */
 export const textWidth = (text: string, size: number) => [...text].reduce((sum, c) => sum + (c.charCodeAt(0) < 0x2e80 ? size * 0.58 : size), 0);
@@ -29,6 +28,9 @@ const LINE_MIN_SIZE = TEMPLATE_MIN_FONT_SIZE;
 /** A condition line's size: its usual size, smaller only when the line would run off the frame. */
 const fitLine = (line: string, size: number) => Math.max(LINE_MIN_SIZE, Math.min(size, Math.floor(size * (SAMPLE_FRAME.right - SAMPLE_FRAME.left) / textWidth(line, size))));
 
+/** The definition line as drawn: one or two lines at the template text floor. */
+export const noteLines = (note: string) => splitNote(note, (text) => textWidth(text, TEMPLATE_MIN_FONT_SIZE), SAMPLE_FRAME.right - SAMPLE_FRAME.left);
+
 /** The first y the chart body may use, below the header lines actually drawn. */
 export const sampleBodyTop = (hasNote: boolean) => (hasNote ? 272 : 226);
 
@@ -42,7 +44,7 @@ export function sampleFrame(options: {
     <g font-family="${FONT}" fill="${theme.ink}">
       <text x="${SAMPLE_FRAME.left}" y="${TITLE_Y}" font-size="${titleSize}" font-weight="700">${escapeXml(title)}</text>
       <text x="${SAMPLE_FRAME.left}" y="${META_Y}" font-size="${fitLine(meta, 32)}" fill="${theme.muted}">${escapeXml(meta)}</text>
-      ${note ? `<text x="${SAMPLE_FRAME.left}" y="${NOTE_Y}" font-size="${fitLine(note, TEMPLATE_MIN_FONT_SIZE)}" fill="${theme.muted}">${escapeXml(note)}</text>` : ''}
+      ${note ? noteLines(note).map((line, i, all) => `<text x="${SAMPLE_FRAME.left}" y="${NOTE_BASELINES[all.length > 1 ? 'two' : 'one'][i]}" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${theme.muted}">${escapeXml(line)}</text>`).join('') : ''}
       ${body}
       ${source ? `<text x="${SAMPLE_FRAME.left}" y="1310" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${theme.muted}">出典：${escapeXml(source)}</text>` : ''}
     </g></svg>`;

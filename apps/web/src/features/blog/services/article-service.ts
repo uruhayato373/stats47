@@ -29,7 +29,10 @@ export class ArticleService {
   }
 
   /**
-   * slug で記事を取得する。
+   * slug で記事を取得する。索引に無い (未知・非公開) slug だけが null。
+   *
+   * 索引にある記事の本文が読めないときは投げる。空の本文や「見つかりません」を返すと、その描画が
+   * キャッシュに保存されて次の再生成まで残る (PUBLIC-READ-FAILURE-01)。
    */
   async getArticle(slug: string): Promise<Article | null> {
     // 1. Get metadata from DB
@@ -68,16 +71,12 @@ export class ArticleService {
   }
 
   private async readFromR2(slug: string, format: string): Promise<string> {
-    try {
-      const key = resolveR2Key(slug, format);
-      const content = await this.fetchR2String(key);
-      if (!content) {
-        return "";
-      }
-      return this.stripFrontmatter(content);
-    } catch {
-      return "";
+    const key = resolveR2Key(slug, format);
+    const content = await this.fetchR2String(key);
+    if (!content) {
+      throw new Error(`公開中の記事の本文が R2 にありません: ${key}`);
     }
+    return this.stripFrontmatter(content);
   }
 }
 

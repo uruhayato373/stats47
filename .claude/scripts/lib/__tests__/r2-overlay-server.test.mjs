@@ -122,6 +122,29 @@ test('本番 R2 が 5xx を返した取り次ぎも、接続失敗と同じく�
   }
 });
 
+test('本番 R2 の一時的な 5xx と切断は再試行し、404 は再試行しない (CI-LIVE-R2-TEST-FLAKE-01)', async () => {
+  const hits = {};
+  const upstream = http.createServer((req, res) => {
+    hits[req.url] = (hits[req.url] ?? 0) + 1;
+    if (req.url === '/missing.json') { res.writeHead(404); res.end(); return; }
+    if (hits[req.url] === 1) { res.writeHead(503); res.end(); return; }
+    if (hits[req.url] === 2) { req.socket.destroy(); return; }
+    res.writeHead(200); res.end('{"ok":true}');
+  });
+  const overlay = createOverlayServer({ upstream: `http://127.0.0.1:${await listen(upstream)}`, localDir: fixtureDir(), retryDelays: [1, 1] });
+  const port = await listen(overlay);
+  try {
+    const recovered = await fetch(`http://127.0.0.1:${port}/flaky.json`);
+    assert.equal(recovered.status, 200);
+    assert.equal(await recovered.text(), '{"ok":true}');
+    assert.equal((await fetch(`http://127.0.0.1:${port}/missing.json`)).status, 404);
+    assert.equal(hits['/missing.json'], 1);
+  } finally {
+    overlay.close();
+    upstream.close();
+  }
+});
+
 test('代表 E2E ジョブは、サーバーの出力と R2 中継のログを失敗時に artifact へ上げる (E2E-FAILURE-EVIDENCE-01)', () => {
   const workflow = fs.readFileSync(path.join(ROOT, ".github/workflows/pr-quality-check.yml"), "utf8");
   const start = workflow.indexOf("\n  e2e:\n");

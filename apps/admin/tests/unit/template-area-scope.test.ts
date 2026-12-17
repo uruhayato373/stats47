@@ -148,6 +148,11 @@ describe('グループ棒グラフ', () => {
     // 年数の階級 (「10年未満」) は時点ではなく区分
     expect(hasCyclicAxis({ data: [{ year: '10年未満', value: 1 }, { year: '10年以上', value: 2 }] })).toBe(true);
   });
+  it('全部の点が年度の系列は期間を年度で書き、暦年の系列は年のままにする', () => {
+    const points = (suffix: string) => ['2012', '2021'].map((year, i) => ({ year: `${year}${suffix}`, value: i }));
+    expect(lineChartFromArticleData({ title: '県民所得', unit: '倍', data: points('年度') })).toMatchObject({ meta: '2012–2021年度 · 単位：倍' });
+    expect(lineChartFromArticleData({ title: '人口', unit: '人', data: points('') })).toMatchObject({ meta: '2012–2021年 · 単位：人' });
+  });
   it('全部の棒を描き、値の軸を 0 から始める', () => {
     const chart = groupedBarChartFromArticleData(monthly);
     if ('skip' in chart) throw Error(chart.skip);

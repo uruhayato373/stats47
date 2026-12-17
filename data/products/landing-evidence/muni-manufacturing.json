@@ -110,7 +110,7 @@
     "productId": "MUNI-MANUFACTURING",
     "version": "analysis-20261113",
     "planSha256": "c3e204968bb53e7f7629c70545d81b91c516e2510647d5982ea683b3c72f796a",
-    "resolvedPlanSha256": "56627f8d3fe4850f4b4cf9d72255f83edb7d84e5f89c1d53e1741d6d0f0f66c2",
+    "resolvedPlanSha256": "8bced2320cbddfe6d90cc4a14bd7eccf340dda29c9e133dfeefb736e88fe8cc4",
     "sources": [
       {
         "id": "municipal-manufacturing",
@@ -127,7 +127,7 @@
           2022,
           2023
         ],
-        "retrievedAt": "2026-11-14T10:05:43.371Z",
+        "retrievedAt": "2026-12-15T22:46:07.586Z",
         "tableTitle": "Ｃ　経済基盤",
         "rows": 3482,
         "areas": 1741,
@@ -156,7 +156,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "8118a99d741bfab4b5fc6399dcfe456bfb6894f12df2da0cb2f166b645a0f37f"
+        "inputSha256": "0c501271165166a2c4c4a04c7782a4e5e9b21135b5084c481b9b42578c83167d"
       }
     ],
     "results": 1745,
@@ -173,13 +173,13 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "236bfd879a95849b50cb02d26f48274e7e9d2a6cce6d06dad251b3d9163a77f0",
-        "bytes": 199811
+        "sha256": "f7c102dcf567d9fe98f87cb7fce270296f3b593bac882a25a825ae8e863876d1",
+        "bytes": 199812
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "224e9ba5de685618c2ab40140706ec3780289f6dadaad088bd89db7fba2ae6c7",
-        "bytes": 895
+        "sha256": "e7deb3f98921225089eaa23b4d2ae65e59686921144525fedbd64ba362eb444a",
+        "bytes": 984
       },
       {
         "file": "LICENSE-ja.txt",
@@ -188,8 +188,8 @@
       },
       {
         "file": "analysis-plan.json",
-        "sha256": "13fccd96e1d9bbabf54bdb305168076069749a6528323af5e4e1f5508d43a080",
-        "bytes": 5861
+        "sha256": "91aad8b967ad05cc5bacc9a57e4871cf5d90ee5f9a7807b6cbf18fcfc63085ed",
+        "bytes": 5950
       },
       {
         "file": "figure-specs.json",
@@ -208,8 +208,8 @@
       },
       {
         "file": "images/national-municipal-manufacturing-scale.png",
-        "sha256": "11fc6658c1b41d3d1d62b06cc4a7d93005fec33a78f6ba420569b940e6b4b0ee",
-        "bytes": 170415
+        "sha256": "bffd99c325e32b7ad53c63772a3ce0a26f06ca04022b59b8cc1210b88a672570",
+        "bytes": 170529
       },
       {
         "file": "images/municipal-manufacturing-trend.png",
@@ -218,13 +218,13 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "949d42bdc2175e4be3d053336f53fa3170244fa28168e7b1755690f96fca7de0",
-        "bytes": 127489
+        "sha256": "eacac066160f38a7b3f5121fc6cada1e39a0da483aab627e38d836b3dfa42d71",
+        "bytes": 136903
       },
       {
         "file": "inputs/municipal-manufacturing.json",
-        "sha256": "8118a99d741bfab4b5fc6399dcfe456bfb6894f12df2da0cb2f166b645a0f37f",
-        "bytes": 25629890
+        "sha256": "0c501271165166a2c4c4a04c7782a4e5e9b21135b5084c481b9b42578c83167d",
+        "bytes": 25629983
       },
       {
         "file": "preview-product.json",
@@ -233,8 +233,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "9a3b695ec5fb22d33967140002ecbe9fe6e37d70bde424ce0f3fba28068f4ce2",
-        "bytes": 1338021
+        "sha256": "7a9e2b7ad6ea1affc5edd3963a5eee2409ccbfd24cd9ba54d6c8407d9f28e329",
+        "bytes": 1348257
       }
     ]
   },

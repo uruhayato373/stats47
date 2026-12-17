@@ -145,11 +145,15 @@ function searchEvidence(growth, today) {
   return rows;
 }
 
-function prioritize(cards, rows, { today, focus = [], lanes = [], growth, agedDays = DEFAULT_UNTRIAGED_MAX_AGE_DAYS }) {
+function prioritize(cards, rows, { today, focus = [], lanes = [], growth, sessions = [], agedDays = DEFAULT_UNTRIAGED_MAX_AGE_DAYS }) {
   const byId = new Map(cards.map(c => [c.id, c]));
   const evidence = searchEvidence(growth, today);
+  // 稼働中の同一IDだけを除外する。終了済みセッションの内容・時刻は選定に使わない。
+  const active = new Set(sessions.filter(s => s.active && s.task).map(s => s.task));
   for (const row of rows) {
     const c = byId.get(row.id);
+    if (active.has(row.id)) row.blocked.push('他で作業中');
+    if (!backlogLib.KINDS.includes(c.kind) && !row.blocked.includes('未分類')) row.blocked.push('未分類');
     const fenced = backlogLib.fenceTracker();
     const urls = c.body.split('\n').filter(line => !fenced(line) && line.startsWith('- **検索対象** '));
     const url = urls[0]?.match(/^- \*\*検索対象\*\* (\/[^\s?#]+)$/)?.[1];
@@ -158,7 +162,7 @@ function prioritize(cards, rows, { today, focus = [], lanes = [], growth, agedDa
     const lane = lanes.find(l => l.name === c.lane);
     if (lane?.stance === '凍結' && c.kind !== backlogLib.DEFECT_KIND) row.blocked.push('領域凍結');
     if (lanes.length && !lane) row.blocked.push('領域未確認');
-    Object.assign(row, { filed: c.filed, kind: c.kind, lane: c.lane, executor: c.executor,
+    Object.assign(row, { title: c.title, filed: c.filed, kind: c.kind, lane: c.lane, executor: c.executor,
       order: lane?.order ?? 99, aged: isUntriagedStale(c, today, agedDays), focus: focus.includes(c.lane),
       url, stats, opportunity: stats?.score ?? null });
   }
@@ -170,6 +174,20 @@ function prioritize(cards, rows, { today, focus = [], lanes = [], growth, agedDa
     for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] < kb[i] ? -1 : 1;
     return 0;
   });
+}
+
+// 週次計画の枠取りをせず、全体の着手順をそのまま使う。
+function formatNext(rows, { ready, total }, today, file) {
+  const lines = [`${today}　着手候補 ${ready} / 全${total}件（対話用）`];
+  if (!rows.length) return lines[0] + '\n着手できる原票はありません。待ち・未分類と進行状況を確認してください。';
+  for (const r of rows) {
+    const reasons = [r.kind, r.tier === 'high' ? '高' : '中', r.lane,
+      r.due && `期日 ${r.due}${r.due <= today ? '（到来）' : ''}`,
+      r.focus && '今月の重点', r.stats && `検索評価 ${r.stats.score}`, r.aged && '30日超'];
+    lines.push(`[${r.id}] ${r.title}（${reasons.filter(Boolean).join('・')}）`,
+      `${file}:${r.line}　${r.agent} [${r.size}] ${r.step}`);
+  }
+  return [...lines, '着手前に原票の依存・停止条件を確認。完了または待ちへの変更後に再選定。'].join('\n');
 }
 
 // 週次の候補。選択権は計画に残し、同じ着地先は一度だけ出す。
@@ -282,6 +300,7 @@ module.exports = {
   resolveRange,
   buildDue,
   formatHandoffs,
+  formatNext,
   prioritize,
   planChecks,
   weeklyCandidates,

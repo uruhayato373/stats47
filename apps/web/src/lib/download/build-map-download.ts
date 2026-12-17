@@ -1,7 +1,7 @@
 import { prefCodeFromTopoProperties, to2DigitPrefCode } from "@stats47/area/area-code";
 import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils";
 
-import type { RankingValue } from "@stats47/ranking";
+import type { RankingDownloadRow } from "@stats47/ranking";
 import type { Feature, FeatureCollection, MultiPolygon, Polygon, Position } from "geojson";
 
 /**
@@ -30,26 +30,26 @@ interface MapDownloadMeta {
 
 export interface MapDownloadInput {
   readonly features: readonly Feature[];
-  readonly values: readonly RankingValue[];
+  readonly values: readonly RankingDownloadRow[];
   readonly meta: MapDownloadMeta;
 }
 
 /** 系列のうち最新年の値だけを県コード (2 桁) で引けるようにする */
-function latestYearValues(values: readonly RankingValue[]): {
+function latestYearValues(values: readonly RankingDownloadRow[]): {
   yearName: string | null;
-  byCode: Map<string, RankingValue>;
+  byCode: Map<string, RankingDownloadRow>;
 } {
   const latestYear = values.reduce<string | null>(
     (max, v) => (max === null || v.yearCode > max ? v.yearCode : max),
     null
   );
-  const byCode = new Map<string, RankingValue>();
+  const byCode = new Map<string, RankingDownloadRow>();
   for (const v of values) {
     if (v.yearCode !== latestYear) continue;
     const code = to2DigitPrefCode(v.areaCode);
     if (code) byCode.set(code, v);
   }
-  const sample = byCode.values().next().value as RankingValue | undefined;
+  const sample = byCode.values().next().value as RankingDownloadRow | undefined;
   return { yearName: sample?.yearName ?? null, byCode };
 }
 
@@ -96,15 +96,31 @@ function escapeXml(text: string): string {
   return text.replace(/[<>&'"]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" })[c] ?? c);
 }
 
-function formatValue(v: RankingValue | undefined, precision: number): string {
+function formatValue(v: RankingDownloadRow | undefined, precision: number): string {
   if (!v || v.value === null || v.value === undefined) return "データなし";
   return `${formatValueWithPrecision(v.value, precision)}${v.unit ? ` ${v.unit}` : ""}`;
 }
 
-function describe(v: RankingValue | undefined, yearName: string | null, meta: MapDownloadMeta, precision: number): string {
+/** 境界の県名と値の地域名が違うとき (家計調査の県庁所在市) だけ、値の地域名を返す */
+function valueAreaName(v: RankingDownloadRow | undefined, prefName: string): string | null {
+  return v && v.areaName && v.areaName !== prefName ? v.areaName : null;
+}
+
+function describe(
+  v: RankingDownloadRow | undefined,
+  { prefName, rankedCount, yearName, meta, precision }: {
+    prefName: string;
+    rankedCount: number;
+    yearName: string | null;
+    meta: MapDownloadMeta;
+    precision: number;
+  },
+): string {
+  const areaName = valueAreaName(v, prefName);
   const lines = [
-    `値: ${formatValue(v, precision)}`,
-    v?.rank ? `順位: ${v.rank}位 / 47` : null,
+    areaName ? `値の地域: ${areaName}` : null,
+    `値: ${formatValue(v, precision)}${v?.reference ? "（推計の人数が少ないため順位から外した参考値）" : ""}`,
+    v?.rank ? `順位: ${v.rank}位 / ${rankedCount}` : null,
     yearName ? `時点: ${yearName}` : null,
     `統計の出典と定義: ${meta.pageUrl}`,
     MAP_BOUNDARY_ATTRIBUTION,
@@ -114,13 +130,15 @@ function describe(v: RankingValue | undefined, yearName: string | null, meta: Ma
 
 export function buildMapGeoJson({ features, values, meta }: MapDownloadInput): FeatureCollection {
   const { yearName, byCode } = latestYearValues(values);
-  const classify = classifier([...byCode.values()].flatMap((v) => (v.value ?? null) === null ? [] : [v.value as number]));
+  // 参考値は階級の境目を決める標本に入れず、色も付けない (画面の地図と同じ扱い)
+  const classify = classifier([...byCode.values()].flatMap((v) => (v.value ?? null) === null || v.reference ? [] : [v.value as number]));
   return {
     type: "FeatureCollection",
     features: features.map((f) => {
       const code = prefCodeFromTopoProperties(f.properties);
       const v = code ? byCode.get(code) : undefined;
-      const cls = classify(v?.value);
+      const cls = v?.reference ? null : classify(v?.value);
+      const prefName = String(f.properties?.N03_001 ?? v?.areaName ?? "");
       return {
         type: "Feature",
         geometry: {
@@ -129,10 +147,12 @@ export function buildMapGeoJson({ features, values, meta }: MapDownloadInput): F
         },
         properties: {
           prefCode: code,
-          prefName: String(f.properties?.N03_001 ?? v?.areaName ?? ""),
+          prefName,
+          areaName: valueAreaName(v, prefName) ?? prefName,
           value: v?.value ?? null,
           unit: v?.unit ?? null,
           rank: v?.rank ?? null,
+          reference: v?.reference ?? false,
           year: yearName,
           fill: cls === null ? NO_DATA_HEX : CLASS_COLORS_HEX[cls],
           rankingKey: meta.rankingKey,
@@ -155,6 +175,7 @@ export function buildMapKml(input: MapDownloadInput): string {
   const { yearName, byCode } = latestYearValues(input.values);
   // 桁数は同じ地図に並ぶ 47 県の値から 1 度だけ決める
   const precision = resolveValuePrecision([...byCode.values()].flatMap((v) => (v.value === null || v.value === undefined ? [] : [v.value])));
+  const rankedCount = [...byCode.values()].filter((v) => v.rank).length;
   const collection = buildMapGeoJson(input);
   const styleIds = [...CLASS_COLORS_HEX, NO_DATA_HEX];
   const styles = styleIds
@@ -175,7 +196,7 @@ export function buildMapKml(input: MapDownloadInput): string {
           return `<Polygon><outerBoundaryIs><LinearRing><coordinates>${outer}</coordinates></LinearRing></outerBoundaryIs>${inner}</Polygon>`;
         })
         .join("");
-      return `<Placemark><name>${escapeXml(p.prefName)}</name><description>${escapeXml(describe(v, yearName, input.meta, precision))}</description><styleUrl>#c${styleIndex}</styleUrl><MultiGeometry>${polygons}</MultiGeometry></Placemark>`;
+      return `<Placemark><name>${escapeXml(p.prefName)}</name><description>${escapeXml(describe(v, { prefName: p.prefName, rankedCount, yearName, meta: input.meta, precision }))}</description><styleUrl>#c${styleIndex}</styleUrl><MultiGeometry>${polygons}</MultiGeometry></Placemark>`;
     })
     .join("");
   const docName = `${input.meta.title || input.meta.rankingKey}${yearName ? `（${yearName}）` : ""}`;

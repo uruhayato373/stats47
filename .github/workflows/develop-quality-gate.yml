@@ -245,8 +245,20 @@ jobs:
         if: steps.node-modules-cache.outputs.cache-hit != 'true'
         run: npm ci
 
+      # 公開 R2 が不調でも、パックの固定データを前回分で続ける (CI-LIVE-R2-TEST-FLAKE-01)。読むのは取得に失敗したときだけ。
+      # main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次の検査 (quality-suite-weekly) も保存する
+      # (https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching・2026-12-16 確認)
+      - name: 📦 Carry over pack snapshots
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .local/ci/pack-snapshots
+          key: pack-snapshots-${{ github.run_id }}
+          restore-keys: pack-snapshots-
+
       - name: 🧪 Package unit tests
         # ローカルと同じ全件 (coverage 分割なし)。PR 側の test:packages:ci + coverage step が正典。
+        env:
+          PACK_SNAPSHOT_FALLBACK_DIR: ${{ github.workspace }}/.local/ci/pack-snapshots
         run: npm run test:packages
         continue-on-error: false
 

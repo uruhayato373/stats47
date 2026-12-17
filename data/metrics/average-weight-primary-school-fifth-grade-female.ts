@@ -80,18 +80,6 @@ export const averageWeightPrimarySchoolFifthGradeFemale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "kg/10万人",
-        "decimalPlaces": 1,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "kg/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "isActive": true,
 };

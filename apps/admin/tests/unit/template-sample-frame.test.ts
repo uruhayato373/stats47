@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SAMPLE_FRAME, fitTitleSize, textWidth } from '../../lib/template-sample-frame';
+import { SAMPLE_FRAME, fitTitleSize, noteLines, textWidth } from '../../lib/template-sample-frame';
 import { TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 
 describe('fitTitleSize', () => {
@@ -15,5 +15,21 @@ describe('fitTitleSize', () => {
 
   it('短い題は既定の大きさのまま', () => {
     expect(fitTitleSize('人口')).toBe(72);
+  });
+});
+
+describe('図の説明の行 (枠の右端で切れない)', () => {
+  it('1 行に入る説明はそのまま 1 行にする', () => {
+    expect(noteLines('都道府県庁所在市の二人以上世帯')).toEqual(['都道府県庁所在市の二人以上世帯']);
+  });
+  it('長い説明は同点の注記の前で 2 行に折る', () => {
+    expect(noteLines('都道府県庁所在市の二人以上世帯の消費支出に占める食料費の割合 / 5位は2市が同点（図は1市）'))
+      .toEqual(['都道府県庁所在市の二人以上世帯の消費支出に占める食料費の割合', '5位は2市が同点（図は1市）']);
+  });
+  it('2 行にも入らない説明は枠の中で「…」にする', () => {
+    const lines = noteLines('あ'.repeat(90));
+    expect(lines).toHaveLength(2);
+    for (const line of lines) expect(textWidth(line, 30)).toBeLessThanOrEqual(SAMPLE_FRAME.right - SAMPLE_FRAME.left);
+    expect(lines[1].endsWith('…')).toBe(true);
   });
 });

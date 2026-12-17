@@ -12,10 +12,10 @@ co_agents: [backlog-solver-hard]
 **機械ゲートを通ったものだけ**を行削除する。週次の CI と同じ手順を
 セッション内で回す入口。週次の CI と対話の引継ぎを区別する。
 
-レビューの引継ぎを確認する場合は `npm run backlog:waits -- handoff` を読む。`.claude/rules/todo-standards.md` §5 に従い、
+対象指定のない対話では `npm run backlog:next` を使い、1件ごとに現在の優先順で選ぶ。レビュー由来のカードだけを確認する場合は `npm run backlog:waits -- handoff` を読む。`.claude/rules/todo-standards.md` §5 に従い、
 対話で依頼された作業を原票の初回担当へ渡す。以下の自動処理・削除手順には入れない。
 
-全体の確認は `npm run backlog:waits -- board --weekly`。週次の整合監査で `npm run backlog:waits -- checks --run` が対象原票の共通検査を種類ごとに1回実行する。`--run` を除くと予定だけ表示する。検証欄の任意コマンドは実行しない。検査の成功と原票の完了は別に判断する。
+全体の確認は `npm run backlog:waits -- board`、週次計画の候補抽出は `--weekly`。週次の整合監査で `npm run backlog:waits -- checks --run` が対象原票の共通検査を種類ごとに1回実行する。`--run` を除くと予定だけ表示する。検証欄の任意コマンドは実行しない。検査の成功と原票の完了は別に判断する。
 規約の正典は `.claude/rules/backlog-loop.md`。class 定義・gate 表・安全境界はそちらを読む。
 
 ## 手順

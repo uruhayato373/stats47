@@ -1559,14 +1559,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:child-welfare-facility-count",
           "kind": "ranking"
         }
@@ -5302,10 +5294,7 @@
         "configHash": "38ccd22517c677d0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -7753,10 +7742,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:forestry-timber",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:commercial-farm-households",
           "kind": "ranking"
         }
@@ -8348,10 +8333,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -8773,10 +8754,6 @@
         {
           "pageId": "municipality-ranking:commute-by-bus",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -9217,10 +9194,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -9273,10 +9246,6 @@
         {
           "pageId": "municipality-ranking:commute-by-motorcycle",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -9518,10 +9487,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -9574,10 +9539,6 @@
         {
           "pageId": "municipality-ranking:commute-on-foot",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -10091,10 +10052,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -10135,10 +10092,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -10177,10 +10130,6 @@
         {
           "pageId": "municipality-ranking:commuters-by-taxi",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -10224,10 +10173,6 @@
         },
         {
           "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
         {

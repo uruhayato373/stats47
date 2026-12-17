@@ -1389,10 +1389,7 @@
         "configHash": "4b579dcde84d6e02"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:climate",
@@ -3544,6 +3541,10 @@
         {
           "pageId": "municipality-ranking:medical-facility-within-500m-household-ratio",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:living-housing",
@@ -7851,10 +7852,7 @@
         "configHash": "456b9dd1ee585728"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -8734,10 +8732,6 @@
         {
           "pageId": "municipality-ranking:minicar-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",

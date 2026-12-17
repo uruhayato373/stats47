@@ -626,10 +626,7 @@
         "configHash": "d81f7147d802ac3c"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:daily-time-use",
@@ -1048,10 +1045,7 @@
         "configHash": "6c72ec21fab1fd2a"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:monthly-average-actual-working-hours-female-pre2019",
@@ -1699,10 +1693,7 @@
         "configHash": "5cea296a090f3cc1"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:monthly-average-actual-working-hours-male-pre2019",
@@ -1785,10 +1776,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -1827,10 +1814,6 @@
         {
           "pageId": "municipality-ranking:moped-count-50-90cc",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -1873,10 +1856,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -1915,10 +1894,6 @@
         {
           "pageId": "municipality-ranking:moped-count-over-90cc",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -2198,10 +2173,6 @@
         {
           "pageId": "municipality-ranking:motorcycle-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -10942,10 +10913,7 @@
         "configHash": "6b6e36ad8008aac2"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-college-female",

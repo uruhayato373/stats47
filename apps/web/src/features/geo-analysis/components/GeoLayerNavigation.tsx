@@ -59,6 +59,7 @@ export function GeoLayerNavigation({
         bodyClassName="p-0"
       >
         <GeoLayerMenu
+          label={mobile ? 'GISを切り替える' : 'GIS一覧'}
           items={[
             ...layerItems,
             {
@@ -76,7 +77,7 @@ export function GeoLayerNavigation({
         collapsible={mobile}
         bodyClassName="p-0"
       >
-        <GeoLayerMenu items={relatedItems} />
+        <GeoLayerMenu label="関連する情報" items={relatedItems} />
       </RailCard>
     </RailStack>
   );
@@ -89,13 +90,15 @@ export function GeoLayerNavigation({
  * SidebarMenuButton は SidebarProvider の context を必須にするため、context を読まない Sub 版を使う。
  */
 function GeoLayerMenu({
+  label,
   items,
 }: {
+  label: string;
   items: ReadonlyArray<{ id: string; label: string; href: string; active?: boolean }>;
 }) {
   return (
     <SidebarGroup className="p-2">
-      <nav aria-label="カード内リンク" {...navSurfaceProps('geo_sidebar')}>
+      <nav aria-label={label} {...navSurfaceProps('geo_sidebar')}>
         <SidebarMenu>
           {items.map((item) => (
             <SidebarMenuItem key={item.id}>

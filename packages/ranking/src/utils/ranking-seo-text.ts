@@ -1,7 +1,8 @@
-import { PREFECTURE_CAPITAL_CITY_NAMES } from "@stats47/area";
+import { PREFECTURE_COUNT } from "@stats47/area/area-code";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { resolveValuePrecision } from "@stats47/utils";
 
+import { CAPITAL_CITY_SCOPE, PREFECTURE_SCOPE, tiedAreaNames, withCapitalCityNames } from "./ranking-area-scope";
 import { formatRankingValue, resolveRankingValueDisplay } from "./ranking-value-display";
 
 import type { RankingItem } from "../types/ranking-item";
@@ -31,8 +32,11 @@ const MIN_RATIO_TO_WRITE = 1.05;
  * 値の単位と桁はランキングのページの表と同じ決め方 (`resolveRankingValueDisplay`) にする。
  *
  * - 1 位と最下位は順位 (rank) で決める。値の大小では決めない (少ないほど上位の指標がある)
+ * - 同じ順位の地域は並べて書く (「1位新潟県・福井県」)。1 つだけ書くと、表と FAQ が同率と言うのに題だけ違う
  * - 倍率は両方が正の値で、開きが 1.05 倍以上のときだけ書く (負の値・0 を含む指標で倍率を書かない)
  * - 県庁所在市の値の指標 (家計調査など) は県名を市の名前にし、「都道府県」と書かない
+ * - 値のある地域が 47 に足りない年は、題の年の後ろに数を書く (「【2020年・11都道府県】」)。書かないと、観測をやめた県を
+ *   除いた 11 県の 1 位が全国 1 位に読める (annual-clear-days・2026-12-16)
  * - 順位の付いた行が 2 つ未満なら作らない (null)。呼び出し側は指標の名前だけの題に戻す
  * - note (指標の定義の seoNote) があれば説明文の後ろに付ける (対象の範囲の断りなど)
  */
@@ -42,7 +46,8 @@ export function buildRankingSeoText(
   rows: readonly SeoValueRow[],
   options: { capitalCities?: boolean; note?: string } = {},
 ): RankingSeoText | null {
-  const ranked = rows
+  const scope = options.capitalCities ? CAPITAL_CITY_SCOPE : PREFECTURE_SCOPE;
+  const ranked = (options.capitalCities ? withCapitalCityNames(rows) : rows)
     .filter((row): row is SeoValueRow & { value: number; rank: number } =>
       typeof row.value === "number" && Number.isFinite(row.value) && row.rank !== null)
     .sort((a, b) => a.rank - b.rank);
@@ -53,14 +58,14 @@ export function buildRankingSeoText(
   const precision = display?.precision ?? resolveValuePrecision(all);
   const factor = display?.factor ?? 1;
   const unit = display?.unit ?? formatUnitForDisplay(item.unit);
-  const name = (row: SeoValueRow) =>
-    (options.capitalCities ? PREFECTURE_CAPITAL_CITY_NAMES[row.areaCode] : undefined) ?? row.areaName;
+  const names = (rank: number) =>
+    tiedAreaNames(ranked.filter((row) => row.rank === rank).map((row) => row.areaName), scope.countNoun);
   const valueText = (row: { value: number }) => `${formatRankingValue(row.value, precision, factor)}${unit}`;
 
   const top = ranked[0];
   const bottom = ranked[ranked.length - 1];
-  const scope = options.capitalCities ? "県庁所在市" : "都道府県";
-  const count = options.capitalCities ? `${ranked.length}市` : `${ranked.length}都道府県`;
+  const count = `${ranked.length}${scope.countNoun}`;
+  const yearLabel = ranked.length < PREFECTURE_COUNT ? `${yearName}・${count}` : yearName;
 
   const high = Math.max(top.value, bottom.value);
   const low = Math.min(top.value, bottom.value);
@@ -68,10 +73,10 @@ export function buildRankingSeoText(
   const ratioText = ratio !== null && ratio >= MIN_RATIO_TO_WRITE ? `で${formatRatio(ratio)}倍の格差` : "";
 
   return {
-    seoTitle: `${item.title}ランキング${scope}【${yearName}】｜1位${name(top)}（${valueText(top)}）`,
+    seoTitle: `${item.title}ランキング${scope.name}【${yearLabel}】｜1位${names(top.rank)}（${valueText(top)}）`,
     seoDescription:
-      `${yearName}の${item.title}の${scope}別ランキング。` +
-      `1位${name(top)}（${valueText(top)}）、最下位${name(bottom)}（${valueText(bottom)}）${ratioText}。` +
+      `${yearName}の${item.title}の${scope.name}別ランキング。` +
+      `1位${names(top.rank)}（${valueText(top)}）、最下位${names(bottom.rank)}（${valueText(bottom)}）${ratioText}。` +
       `地図やグラフで${count}を比較。` +
       (options.note ? options.note : ""),
   };

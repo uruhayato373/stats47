@@ -5971,10 +5971,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -6968,10 +6964,7 @@
         "configHash": "936e78bc438062bf"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",

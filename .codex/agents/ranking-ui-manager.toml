@@ -70,8 +70,9 @@ developer_instructions = '''
 
 ### E. SEO / 構造化データ
 
-- JSON-LD 3 種を出力: `generateRankingPageStructuredData` / `generateRankingBreadcrumbStructuredData` /
-  `generateRankingFAQStructuredData`。`generateMetadata` は `generateRankingPageMetaData` 経由。
+- JSON-LD 3 種を出力: Dataset = `generateRankingPageStructuredData` (page.tsx) / BreadcrumbList = 共通の `Breadcrumbs` /
+  FAQPage = `RankingFaqSection`。FAQPage は画面の FAQ と同じ 1 組だけを出す。解説の Q&A が無いページと、値が
+  県庁所在市のもの (家計調査) は `buildRankingFaq` が観測値から作る。地域の呼び方は `rankingAreaScope` が決める。`generateMetadata` は `generateRankingPageMetaData` 経由。
 - `notFound()` 委譲（未登録キーは middleware を素通り → page で 404。公開は ranking-publisher 管轄）。
 
 ### F. title / subtitle / note / description の役割（UI 振り分け）
@@ -101,9 +102,8 @@ grep -rn "cookies()\|headers()\|draftMode()" apps/web/src/app/ranking
 #    実 export があれば notFound 固着の再混入（コメント内の言及は guard が除外して判定）。
 node .claude/scripts/lib/check-r2-route-ssg.cjs
 grep -n "export const revalidate" apps/web/src/app/ranking/[rankingKey]/page.tsx
-# 5. JSON-LD 3 種が page.tsx に存在 → 3 種 hit が正
-grep -n "generateRankingPageStructuredData\|generateRankingBreadcrumbStructuredData\|generateRankingFAQStructuredData" \
-  apps/web/src/app/ranking/[rankingKey]/page.tsx
+# 5. FAQPage を組み立てる場所は画面の FAQ の部品だけ → RankingFaqSection.tsx の 1 ファイルが正
+grep -rl '"@type": "FAQPage"' apps/web/src/features/ranking --include='*.ts' --include='*.tsx' 
 # 6. sticky aside の max-h 欠落 → sticky があれば max-h も必須
 grep -rn "lg:sticky\|xl:sticky" apps/web/src/app/ranking apps/web/src/features/ranking | grep -v "max-h"
 # 7. 禁止スタイル (本文 h1 の text-3xl+ / shadow-lg / rounded-xl)

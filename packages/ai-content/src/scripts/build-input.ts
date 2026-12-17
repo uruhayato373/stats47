@@ -23,7 +23,7 @@ import "dotenv/config";
  * 関連: .claude/agents/ranking-content-author.md / .claude/scripts/ai-content/audit-ai-content.mjs
  */
 
-import { isNationalRow, resolveNationalFigure, simpleMeanLabel } from "@stats47/ranking";
+import { isNationalRow, resolveNationalFigure, resolveRankingValueDisplay, simpleMeanLabel } from "@stats47/ranking";
 import {
   readRankingItemFromR2,
   listRankingValues,
@@ -117,6 +117,7 @@ export async function buildRankingContentInput(
     min: Math.min(...nums),
     max: Math.max(...nums),
     totalCount: sorted.length,
+    display: resolveRankingValueDisplay({ unit, valueDisplay: item.valueDisplay }, nums),
   };
 
   return {

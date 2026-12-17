@@ -91,69 +91,69 @@
       {
         "productId": "P-01",
         "version": "analysis-20261112",
-        "manifestSha256": "76b305c0af3a13b2ecc74b50cf28c9c90dd8e54a243e23244ef21485bc956fcc"
+        "manifestSha256": "a6d159587e4ee7a150d51b8ec7fab9fda50667ee07f840d1404535f1d2d129fb"
       },
       {
         "productId": "P-02",
         "version": "analysis-20261113",
-        "manifestSha256": "2f7cf2e1700bfe262166b5d3cf982750af464181b4a35b42a1c29d654856c141"
+        "manifestSha256": "88fe7bc897899686fdd8b3f791aad1e342bb5eb7af6b883ce39a54b955311bde"
       },
       {
         "productId": "P-03",
         "version": "analysis-20261113",
-        "manifestSha256": "be065c4fc694b042d7d9ba06b0e146c4d873db7da99eb58ab565e62918d92583"
+        "manifestSha256": "14faf5a5c4a08f02c4e66656e436bd1ff1bde4660b63b30b4261247bcc6963fc"
       },
       {
         "productId": "P-04",
         "version": "analysis-20261112",
-        "manifestSha256": "e4f4722d94720f6515abcb676aec49094c5dfff5eda3158fc05e111bcfa9e8b2"
+        "manifestSha256": "6ff6777fe5d64613b68bd3d894279f6c0123f89afb7b16dc5d0adb8dd81f4590"
       },
       {
         "productId": "P-05",
         "version": "analysis-20261112",
-        "manifestSha256": "7e86ba3ea265936dbcc1d2c902f8fc39ca0c60c459ad2ef2cbf15184418d6739"
+        "manifestSha256": "a5dcabcf34f593036568bfe15819aa9b360c1a513415bf5fef9b78e254f220bf"
       },
       {
         "productId": "P-06",
         "version": "analysis-20261112",
-        "manifestSha256": "cec6e2e9fbc3c4cec0533e7e3b790e92c2b3805d95383554a65c624d3f42277e"
+        "manifestSha256": "a10d6c31f0fa7d4d1358479c8e4d31f5e0ad1fb0b4f09d1b324a9a5789d1b30f"
       },
       {
         "productId": "P-07",
         "version": "analysis-20261113",
-        "manifestSha256": "db10ffcb28d9d0370a39e784fcb52e1fd9a9b66522a5940c60def234d0b80c86"
+        "manifestSha256": "af51e25ac15a44e9e450793102982e57b79934adb8cbd2fdff29e569cb20f450"
       },
       {
         "productId": "P-08",
         "version": "analysis-20261112",
-        "manifestSha256": "4dea8fe4fc067df4accca94f60b7e46ebc65fe59d7d8e20b7e23ef15f9057d01"
+        "manifestSha256": "3d861126b29a77f1865c9f1572b164114f91e6bdb6730452ac138609fe55761c"
       },
       {
         "productId": "P-09",
         "version": "analysis-20261113",
-        "manifestSha256": "dff78b896a3fba46c1ea55d3fe822bed0dda20a96dc16fc501da958d8d6024f6"
+        "manifestSha256": "cd4e3ba05029b5304406c8fb1910eb8307da611f25bc0e2fb0d4ef65b0e2d964"
       },
       {
         "productId": "P-10",
         "version": "analysis-20261113",
-        "manifestSha256": "a03c4ad35031967be42e9e2ba535ece13ac1e95c32fea41dc999171128beba15"
+        "manifestSha256": "af0eece8a6b3d3bb4d89c318351e4bfb31e80476f74a4ea545ba223506d8b5dd"
       },
       {
         "productId": "P-14",
         "version": "analysis-20261113",
-        "manifestSha256": "969a88d95e09217b3e92e4b63b8b609e410cf26f762c9146c305f14d2199cc52"
+        "manifestSha256": "049ad5190a571fb770050b3df5e25a80cdf9e0cea930e2c20ee2bee48ba5b8c8"
       }
     ],
     "files": [
       {
         "file": "images/p-01-national-municipality-change.png",
-        "sha256": "1e91efbcdefdb71cbd3e7972d80bfadf85e6c89e094afd56f7cee3063f86d613",
-        "bytes": 222994
+        "sha256": "a9d33dd133dd84b30763b63a687af6524093087b74de78e4c51fe643e2c7828f",
+        "bytes": 223430
       },
       {
         "file": "images/p-02-national-municipal-outcommuters.png",
-        "sha256": "b992c51dad82fd6cc89d0182865020f926fcddaa110dd5f4bc022396caafbee4",
-        "bytes": 187867
+        "sha256": "f09f1a8dfbf8148333d6841076ca5730fc242ea4c3ebacda13e2d814c3c59b5b",
+        "bytes": 185609
       },
       {
         "file": "images/p-03-tokyo-overnight-stays-trend.png",
@@ -162,18 +162,18 @@
       },
       {
         "file": "images/p-04-national-municipal-fiscal-strength.png",
-        "sha256": "bdafc746ba6a91308561479b4e21fe1e3ec2ad22a2674e1e4d6aa30c64fa09a0",
-        "bytes": 213952
+        "sha256": "08134779fd8fdbe3cee420424a42c595875296cc56f338f9809065ecc6f3dbce",
+        "bytes": 214225
       },
       {
         "file": "images/p-05-national-clinics-per-population.png",
-        "sha256": "15141bdad911c852ad7fff8e493913f142b4ba8b965137ff956c98a2d5b573e2",
-        "bytes": 201389
+        "sha256": "7a3c686c424a0d6d78177b66a4c90c3b95f575d615103803ff75c7a5035d7695",
+        "bytes": 194077
       },
       {
         "file": "images/p-06-national-pupils-per-teacher.png",
-        "sha256": "923df9d572b9b365ebdb950aa21424531fda1cda89c66610158c64c68be1e963",
-        "bytes": 249465
+        "sha256": "302db7d603802de85503889e5cfd2c90ad256f9849eca7d5c00de53cf167dfb1",
+        "bytes": 241213
       },
       {
         "file": "images/p-07-municipal-vacancy-share-trend.png",
@@ -182,8 +182,8 @@
       },
       {
         "file": "images/p-08-national-municipal-sales-scale.png",
-        "sha256": "1b96bccf4072b43a58c5d3a9f4448c5e493e570a1ec1c327c01097b7039bc425",
-        "bytes": 163397
+        "sha256": "1ba1d1ea08deafc56dcd004935fce826229278846ef72eb1a586fc84a37333f7",
+        "bytes": 163823
       },
       {
         "file": "images/p-09-prefecture-manufacturing-scale-2023.png",
@@ -192,8 +192,8 @@
       },
       {
         "file": "images/p-10-national-garbage-collection-population.png",
-        "sha256": "4150e113c6787f11dc89d76a786171f45020183942bd88fab511392a8c921c05",
-        "bytes": 177829
+        "sha256": "1196034a9076f301b6960906b07506351fd0921844e74ff043fe70c9f9aecb97",
+        "bytes": 175771
       },
       {
         "file": "images/p-14-beef-expenditure-trend.png",
@@ -202,12 +202,12 @@
       },
       {
         "file": "packs/P-01.zip",
-        "sha256": "94127a8b719365f76284ebbc391a4a4d07844cc68b898e2459831dcf285bad23",
-        "bytes": 4933400
+        "sha256": "2fdfc7c14ceac16412ecd07064b51de821a7cdadf90e2b9d7ae981fa2a311378",
+        "bytes": 4944948
       },
       {
         "file": "sources/P-01/SOURCES.csv",
-        "sha256": "4f45826111d209389a4e886cca9dc59fdfc9886a84ccb8a7cdd26e9b6b030681",
+        "sha256": "022cdc71024ccfe87ecc93ce5f255db3c1511e0f8ed717c17b58622bd2cd7d4b",
         "bytes": 9604
       },
       {
@@ -217,8 +217,8 @@
       },
       {
         "file": "sources/P-01/analysis-plan.json",
-        "sha256": "901b50acd8cae2fcdb030115acfe88e52717aaf6dfc46eb94b9995b646b90e5f",
-        "bytes": 27275
+        "sha256": "631723fb953de8654ef91b822014bd712c25e284f90b7437dddcaba514ebd69d",
+        "bytes": 27232
       },
       {
         "file": "sources/P-01/README.md",
@@ -227,12 +227,12 @@
       },
       {
         "file": "packs/P-02.zip",
-        "sha256": "41e5d107c9e7a698b57bd37b561cb6d0c3e95747ce20e6f638ec13e367452578",
-        "bytes": 847064
+        "sha256": "cb49451a1a64d4f9eea8968abafc17cfaf36bf9c3a7f0bbc89563955c24ab99d",
+        "bytes": 855173
       },
       {
         "file": "sources/P-02/SOURCES.csv",
-        "sha256": "ade1acc8c776488c39d4a28574c8a435f8b450e82efde49998986e6561f76e09",
+        "sha256": "089d505cae22b962617cff282792ed7bfa8061f1d1c161b2d32d13f834b1ead6",
         "bytes": 721
       },
       {
@@ -242,8 +242,8 @@
       },
       {
         "file": "sources/P-02/analysis-plan.json",
-        "sha256": "e13bfe30bc51470c496185d13f6869f1f107346c87611f12ba718e4381af2093",
-        "bytes": 5531
+        "sha256": "92603a440260fb2c2301165db3814d808fec0a2268fe0f802131d49907372f5c",
+        "bytes": 5473
       },
       {
         "file": "sources/P-02/README.md",
@@ -252,12 +252,12 @@
       },
       {
         "file": "packs/P-03.zip",
-        "sha256": "bc89909c513f26ca24857e2a15c8286bed9d8f2e3833bab2503faa95bec25ce6",
-        "bytes": 317765
+        "sha256": "aed1323149ebab0af4b2f1cc3ddaedc9da7f56ddccd46656d6d19391b792850f",
+        "bytes": 328003
       },
       {
         "file": "sources/P-03/SOURCES.csv",
-        "sha256": "e05548699268fcf16120785c9bfbc14c9ee486a26b82c5716608add0e37242af",
+        "sha256": "b5303d8f0f8ce352bd4e0f6a667ef557e4f890bd00f31604caad44dc6d7d098a",
         "bytes": 1494
       },
       {
@@ -277,12 +277,12 @@
       },
       {
         "file": "packs/P-04.zip",
-        "sha256": "32cbfd52e90573c8e4bc13faa7783085e077d6a39f8e0b0f28610be91b856be9",
-        "bytes": 13316758
+        "sha256": "a717119b3dc57e3f1d206cfa2ba825bab0b142cb095fe9da296e5628478e319a",
+        "bytes": 13325992
       },
       {
         "file": "sources/P-04/SOURCES.csv",
-        "sha256": "35f4eb2fe2f6efc128be225d6d5de528670c66f193125e724c3c7cde52c5739f",
+        "sha256": "db7b56d55459c7d7d33f293eb15553513a7a47885ac9ab39042369e2bf40d63c",
         "bytes": 16286
       },
       {
@@ -292,8 +292,8 @@
       },
       {
         "file": "sources/P-04/analysis-plan.json",
-        "sha256": "4dd19755354ad8c61127cfbb52db5c8923cbbb997f80b8fcf71d490e0f54fa81",
-        "bytes": 34679
+        "sha256": "762a24e00c291f0961e40367c534baf2fda77caca3b94fccbec0da850911175c",
+        "bytes": 34675
       },
       {
         "file": "sources/P-04/README.md",
@@ -302,12 +302,12 @@
       },
       {
         "file": "packs/P-05.zip",
-        "sha256": "eae590629ce175a168b0d6ea95790221b19411cfebe9cf81d4ef3af397f73df3",
-        "bytes": 1928025
+        "sha256": "78679607b70a99d9022f46768e01fefa20d1b2b0bf06efcbde3696a6ab6c53cb",
+        "bytes": 1925027
       },
       {
         "file": "sources/P-05/SOURCES.csv",
-        "sha256": "f8959175d8e63e783d2b0820cee13468dff3177c2587cbe80960ee9838617159",
+        "sha256": "a8f363746dae0bae854192053866cfdcc0e37788405d2cac3757c83e4a4e6878",
         "bytes": 2051
       },
       {
@@ -317,8 +317,8 @@
       },
       {
         "file": "sources/P-05/analysis-plan.json",
-        "sha256": "d6bd87b8cf635693bfbe4696b65234f209a92f511fd28bab27d4211e8b119a55",
-        "bytes": 9848
+        "sha256": "96d6bc6c942db2a700bb5c36a7fd3cf9a554e9d2ed548e0deccc0220cb5e7c9c",
+        "bytes": 9836
       },
       {
         "file": "sources/P-05/README.md",
@@ -327,12 +327,12 @@
       },
       {
         "file": "packs/P-06.zip",
-        "sha256": "82c17a31683fd1010276443e272eb0e0936735d74ef89be99ee0624e4f329485",
-        "bytes": 2764786
+        "sha256": "bdfffc27b0e878c94a93161e57aaf0eba02c420c83f1a5ef50dbb12c5e1c4048",
+        "bytes": 2769026
       },
       {
         "file": "sources/P-06/SOURCES.csv",
-        "sha256": "ec79370047891c926ecbd8ec36b05e971eec6ade71a4ccec6d1e7b98f9aca931",
+        "sha256": "997aa5cea83f4079111bc1145d6d46f135a90be3da3151a6d5a59cd94b4601b6",
         "bytes": 1920
       },
       {
@@ -352,12 +352,12 @@
       },
       {
         "file": "packs/P-07.zip",
-        "sha256": "b3a00662680cb5d6bef5ecd770181085525e67e377eec56b68c317e97349e287",
-        "bytes": 839507
+        "sha256": "0b9260e185729eaf9cc16feb96ddfab0514398f5f856976007feaf339b292b7d",
+        "bytes": 849025
       },
       {
         "file": "sources/P-07/SOURCES.csv",
-        "sha256": "e9ab5eff38d442865297bcfabcb7cc4806df004692e2dce7875cdd2529448f2c",
+        "sha256": "a288434fc3ce8e62afeec725aa3c14f592befe3aa8c7ed8f3e003ae75a234232",
         "bytes": 1459
       },
       {
@@ -377,12 +377,12 @@
       },
       {
         "file": "packs/P-08.zip",
-        "sha256": "895d2184b225a672ccb4c5c29f42f4dd9fec9395733f0730060b4f2ebb16044f",
-        "bytes": 1274024
+        "sha256": "60cb63d9c2f1cfd241863bc7f24e767eaddff005ddec7316e9848ea19f2c613a",
+        "bytes": 1285017
       },
       {
         "file": "sources/P-08/SOURCES.csv",
-        "sha256": "937698244b1bbf8089c214debc1b27cc92ad006e0bc78bc308862c117689afd1",
+        "sha256": "d27daf2541f8fa1e1ea5c94aa33cd17170f2595414f3795cb65a54cbd35caa8f",
         "bytes": 1393
       },
       {
@@ -402,13 +402,13 @@
       },
       {
         "file": "packs/P-09.zip",
-        "sha256": "a478aa0ee746e7f969fe5a10c58647a79945bcb81b982112898bf1559d47a2d1",
-        "bytes": 368634
+        "sha256": "7634e9f3e9b404fe0407f839b2c4bbf66eff01013a7bd483583a5c0a5d6d4323",
+        "bytes": 377895
       },
       {
         "file": "sources/P-09/SOURCES.csv",
-        "sha256": "d94f5ffbce175d8b7d1e6d5ef6bbc1cf11b9cc974239e580533566c33bcc8250",
-        "bytes": 759
+        "sha256": "ef03b1a66d5ca12c90fe736862737a573f636ec9352d9d3ef901e501f2b0fdec",
+        "bytes": 848
       },
       {
         "file": "sources/P-09/LICENSE-ja.txt",
@@ -417,8 +417,8 @@
       },
       {
         "file": "sources/P-09/analysis-plan.json",
-        "sha256": "ba6416e25c41329e274f0ddd61b96107515442b602786b8c62160059fe69e05b",
-        "bytes": 5181
+        "sha256": "1b4d9cd49f16a0f4a9aa589412f834388f0a1da0897b57a0bf69fdc69c637b22",
+        "bytes": 5270
       },
       {
         "file": "sources/P-09/README.md",
@@ -427,12 +427,12 @@
       },
       {
         "file": "packs/P-10.zip",
-        "sha256": "a7aab7fd2c99c7b8a166e90f194b32563666455809ada3f87bfb24ce95c8dd39",
-        "bytes": 1099902
+        "sha256": "bc43685d479d4603af4619a4c76e847ff007ec8154700798499f74c37f264498",
+        "bytes": 1106370
       },
       {
         "file": "sources/P-10/SOURCES.csv",
-        "sha256": "fead29fb2efe9474c8bdc883c04d9aad49131202f6a0390b532953b34baaf287",
+        "sha256": "72fae338ea1d07d8196ddddacbb23f1e8f9632e61960574d5b67c144d99c88b3",
         "bytes": 829
       },
       {
@@ -452,12 +452,12 @@
       },
       {
         "file": "packs/P-14.zip",
-        "sha256": "f722bc653103842af0bcb294845eca64cd418327da7cb6a4622474f1c1ea7e55",
-        "bytes": 305919
+        "sha256": "7291914861c6a826bfb095538e7ecabbd418f3a5cb1df884fb85946007ddc573",
+        "bytes": 314653
       },
       {
         "file": "sources/P-14/SOURCES.csv",
-        "sha256": "16a6d800facff5c4cd004ff6ac62c93e2e98d0f3b1064ee89e60a9f1445d77aa",
+        "sha256": "6c6c2d1d46c5fcfd0dc45d6a2efe1751f5ea11b4ab25ccc666e4ed725aa37d78",
         "bytes": 1457
       },
       {
@@ -482,7 +482,7 @@
       },
       {
         "file": "dependencies.json",
-        "sha256": "3373471eba200967d56535f87800bd287008a005a8a01d6998e530fc5fbe533d",
+        "sha256": "a36af1e9d63a2db97070e07599e3385c705fe80353ac643856af3a6510a2548d",
         "bytes": 1752
       },
       {
@@ -497,8 +497,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "b0dd3786245ca37a1bbcbec30e39328abf6b63a52f7a6d577488fff0ee997373",
-        "bytes": 28178733
+        "sha256": "a0eeb7bc7f14d96e3c41fee88010110e1d2665e6e36b570cb84e3c69e38bccf6",
+        "bytes": 28246488
       },
       {
         "file": "preview-product.json",

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
 import { renderFilePreview, type FilePreview } from '@/lib/template-file-preview';
-import { CHART_THEMES } from '../../../remotion/src/features/data-cards/chart-theme';
+import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
 const columns: FilePreview['columns'] = [
@@ -34,11 +34,18 @@ describe('file-preview type', () => {
     }
   });
 
+  it('keeps every text at the shared floor with seven columns, wrapping the long column name instead of shrinking', () => {
+    const svg = renderFilePreview(preview);
+    const sizes = [...svg.matchAll(/font-size="([\d.]+)"/g)].map((m) => Number(m[1]));
+    expect(Math.min(...sizes)).toBeGreaterThanOrEqual(TEMPLATE_MIN_FONT_SIZE);
+    expect(svg).not.toContain('>自治体コード</text>');
+  });
+
   it('escapes cells as XML', () => {
     expect(renderFilePreview({ ...preview, rows: [row('2023', '1', 'a<b & c')] })).toContain('a&lt;b &amp; c');
   });
 
-  it('refuses rows that do not match the columns, too many rows, a note longer than two lines, and fixed columns that leave no room', () => {
+  it('refuses rows that do not match the columns, too many rows, a note longer than three lines, and fixed columns that leave no room', () => {
     expect(() => renderFilePreview({ ...preview, rows: [{ cells: ['x'] }] })).toThrow();
     expect(() => renderFilePreview({ ...preview, rows: Array.from({ length: 40 }, () => row('2023', '1')) })).toThrow();
     expect(() => renderFilePreview({ ...preview, rows: [row('2023', '1', 'あ'.repeat(80))] })).toThrow();

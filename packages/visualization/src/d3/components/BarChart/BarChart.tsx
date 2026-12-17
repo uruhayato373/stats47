@@ -23,9 +23,11 @@ import {
   computeChartLayout,
   computeFontSize,
   computeMarginsByRatio,
+  leftMarginForTickLabels,
 } from "../../../shared/layout";
 import { CHART_STYLES } from "../../constants";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
+import { useReadableFontSize } from "../../hooks/useReadableFontSize";
 import { D3ChartLegend } from "../shared/D3ChartLegend";
 import type { ChartDataNode } from "../../types/base";
 import type { BarChartProps } from "./types";
@@ -61,20 +63,27 @@ export function BarChart({
     mode = "stacked",
 }: BarChartProps) {
     const svgRef = useRef<SVGSVGElement>(null);
+    const containerRef = useRef<HTMLDivElement>(null);
     const { showTooltip, hideTooltip, updateTooltipPosition } = useD3Tooltip();
 
     // --- レイアウト計算 ---
     const margins = computeMarginsByRatio(width, height, CHART_STYLES.margin.horizontal);
 
+    // 縮小表示でも画面上で読める文字サイズ (viewBox 単位)
+    const baseFontSize = useReadableFontSize(containerRef, width, computeFontSize(width, height, CHART_STYLES.font.sizeRatio));
+    const categories = data.map((item) => String(item[indexBy])).filter(Boolean);
+
     const layout = computeChartLayout(width, height, {
         marginTop: propsMarginTop ?? margins.marginTop,
         marginRight: propsMarginRight ?? margins.marginRight,
         marginBottom: propsMarginBottom ?? margins.marginBottom,
-        marginLeft: propsMarginLeft ?? margins.marginLeft,
+        // 文字を大きくした分だけ、区分名の入る余白を広げる
+        marginLeft: propsMarginLeft ?? leftMarginForTickLabels(categories, baseFontSize, margins.marginLeft),
     });
 
     const { innerWidth, innerHeight, marginTop, marginLeft, marginRight, marginBottom } = layout;
-    const baseFontSize = computeFontSize(width, height, CHART_STYLES.font.sizeRatio);
+    // 値の目盛りどうしが触れない間隔 (6 文字ぶん)
+    const valueTickCount = innerWidth / Math.max(80, baseFontSize * 6);
 
     const hasKeys = keys && keys.length > 0;
     const legendItems =
@@ -86,7 +95,6 @@ export function BarChart({
                 marker: "square" as const,
             }))
             : [];
-    const categories = data.map((item) => String(item[indexBy])).filter(Boolean);
     const accessibleLabel = [
         title ? `棒グラフ「${title}」` : "棒グラフ",
         categories.length > 0 ? `項目数: ${categories.length}` : undefined,
@@ -122,7 +130,7 @@ export function BarChart({
             const color = scaleOrdinal<string>().domain(keys).range(colors);
 
             const xAxis = axisTop(x)
-                .ticks(innerWidth / 80)
+                .ticks(valueTickCount)
                 .tickFormat(d => valueFormat(d as number));
             const yAxis = axisLeft(y0).tickSizeOuter(0);
 
@@ -182,7 +190,7 @@ export function BarChart({
             const color = scaleOrdinal<string>().domain(keys).range(colors);
 
             const xAxis = axisTop(x)
-                .ticks(innerWidth / 80)
+                .ticks(valueTickCount)
                 .tickFormat(d => valueFormat(d as number));
             const yAxis = axisLeft(y0).tickSizeOuter(0);
 
@@ -249,7 +257,7 @@ export function BarChart({
             const barColor = (colors[0] as string) ?? "#888";
 
             const xAxis = axisTop(x)
-                .ticks(innerWidth / 80)
+                .ticks(valueTickCount)
                 .tickFormat(d => valueFormat(d as number));
             const yAxis = axisLeft(y0).tickSizeOuter(0);
 
@@ -305,13 +313,13 @@ export function BarChart({
 
         // 目盛ラベル・軸タイトルが viewBox 外へはみ出した分だけ viewBox を広げる
         fitSvgViewBox(svgRef.current, width, height);
-    }, [data, keys, valueKey, indexBy, width, height, marginTop, marginRight, marginBottom, marginLeft, xLabel, yLabel, colors, valueFormat, unit, showTooltip, hideTooltip, updateTooltipPosition, innerWidth, baseFontSize, hasKeys, showLegend, xDomainProp, mode]);
+    }, [data, keys, valueKey, indexBy, width, height, marginTop, marginRight, marginBottom, marginLeft, xLabel, yLabel, colors, valueFormat, unit, showTooltip, hideTooltip, updateTooltipPosition, innerWidth, baseFontSize, valueTickCount, hasKeys, showLegend, xDomainProp, mode]);
 
     return (
         <div className={cn("relative flex flex-col w-full", className)}>
             {title && <h3 className="text-lg font-semibold mb-4 self-start">{title}</h3>}
             {showLegend && <D3ChartLegend items={legendItems} />}
-            <div className="relative w-full overflow-hidden">
+            <div ref={containerRef} className="relative w-full overflow-hidden">
                 <svg
                     ref={svgRef}
                     viewBox={`0 0 ${width} ${height}`}

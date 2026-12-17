@@ -65,8 +65,8 @@ export const PUBLIC_ROUTE_MATRIX: readonly PublicRouteContract[] = [
     id: "city-category",
     path: "/municipalities/themes/aging-society",
     canonicalPath: "/municipalities/themes/aging-society",
-    // 2026-10-31 に市区町村のテーマの slug と題名を都道府県のテーマにそろえた (IA-REGION-THEME-01 ④)
-    heading: "市区町村別の少子高齢化",
+    // slug は都道府県のテーマとそろえる (IA-REGION-THEME-01 ④)。題名は 2026-12-15 に、市区町村で出せる指標の範囲に合わせた
+    heading: "市区町村別の高齢化と高齢者世帯",
     dataSelector: 'main a[href^="/municipalities/ranking/"], main [role="status"]',
   },
 ] as const;

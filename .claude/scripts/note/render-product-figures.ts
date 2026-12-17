@@ -84,7 +84,7 @@ type FigureSpec = { file: string; template: string; input: unknown };
 type PrefectureMapInput = { metricKey: string; grain: Grain; title: string; yearLabel: string; unit: string; source: string; note?: string; rows: RankingChartRow[] };
 function renderPrefectureMap(input: PrefectureMapInput) {
   return renderDistributionMapChart({ ...input, presentation: presentationOf(input.metricKey, input.grain),
-    ...chartValueLabels(input.unit, input.rows.map((row) => row.value), getMetricConfig(input.metricKey)?.display?.decimalPlaces) });
+    ...chartValueLabels(input.unit, input.rows.map((row) => row.value), getMetricConfig(input.metricKey)?.display) });
 }
 
 export async function renderProductFigures(specPath: string, outDir = path.dirname(specPath)) {

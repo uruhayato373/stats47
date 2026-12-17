@@ -822,6 +822,7 @@ export const DATASETS = [
   
   }),
   d("sns.drafts", "data/sns/{name}-drafts.md", "state", "channel", "data", "SNS シリーズの下書き"),
+  d("gsc.index-watch", "data/gsc/coverage-remediation/index-watch.json", "evidence", "site", "data", "未登録の固定URLと登録状況の推移、公開ページの検査記録", { schema: "config/schema/gsc.index-watch.schema.json" }),
   d("gsc.coverage-queue", "data/gsc/coverage-remediation/coverage-remediation-queue.json", "state", "site", "data", "GSC カバレッジ是正キュー", { schema: "config/schema/gsc.coverage-queue.schema.json" }),
   d("gsc.coverage-queue-latest", "data/gsc/coverage-remediation/LATEST.md", "report", "site", "data", "是正キューの要約"),
   d("gsc.coverage-backlog-batches", "data/gsc/coverage-remediation/backlog-batches/{**}", "state", "site", "data", "是正キューを backlog カードへ束ねた URL の一覧"),
@@ -878,6 +879,7 @@ export const DATASETS = [
   d("estat.candidates", "data/estat/{name}-candidates.json", "state", "data", "data", "e-Stat の指標候補。値の取得台帳と重ならないよう候補ファイルだけを登録する", { schema: "config/schema/estat.candidates.schema.json" }),
   d("estat.candidate-summaries", "data/estat/{name}-candidates-summary.json", "state", "data", "data", "e-Stat 指標候補の件数要約"),
   d("estat.theme-verifications", "data/estat/theme-{name}-verification.json", "state", "data", "data", "e-Stat によるテーマ拡充の検証"),
+  d("estat.expansion-audit", "data/estat/expansion-audit.json", "evidence", "data", "data", "SSDS 拡充候補の検査結果。候補IDで実行キューと照合し観測値は保存しない", { schema: "config/schema/estat.expansion-audit.schema.json" }),
   d("estat.expansion-queue", "data/estat/expansion-queue.json", "state", "data", "data", "e-Stat 指標拡充の実行キュー"),
   d("estat.ssds-level-links", "data/estat/ssds-level-links.json", "state", "data", "data", "社会・人口統計体系の市区町村の表の項目と、都道府県の表の同じ項目の対応表 (生成物。enumerate-ssds-indicators.mjs が e-Stat カタログから作る)。市区町村だけの指標に都道府県版の取りこぼしが無いかの検査と、拡充の順番待ちが読む"),
   d("estat.meta-summary", "data/estat/meta-summary.json", "state", "data", "data", "fetch-estat-meta.mjs が必要時に生成するメタ情報の件数要約", { transient: true }),
@@ -1061,6 +1063,7 @@ export const DATASETS = [
     refs: [
       { field: "themes.*.metricKeys[]", to: "registry:metrics" },
       { field: "themes.*.defaultMetricKey", to: "registry:metrics" },
+      { field: "pageSelections.*.metricKeys[]", to: "registry:metrics" },
       { field: "appendedMetrics.*.[]", to: "registry:metrics" },
     ],
   }),

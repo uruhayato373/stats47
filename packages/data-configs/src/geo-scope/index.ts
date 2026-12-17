@@ -74,6 +74,7 @@ export {
   MUNICIPALITY_THEME_FOR_PREFECTURE_THEME,
   MUNICIPALITY_THEME_PAGE_SLUGS,
   PREFECTURE_THEME_FOR_MUNICIPALITY_THEME,
+  forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
   municipalityThemesForPrefectureTheme,
   scopeHrefsForJapanTheme,

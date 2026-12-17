@@ -2733,15 +2733,7 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
+          "pageId": "municipality-theme:healthcare",
           "kind": "municipality-theme"
         },
         {
@@ -2882,10 +2874,7 @@
         "configHash": "54690563cc8ac7f4"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:psychiatric-hospital-avg-length-of-stay-prefecture-gap",
@@ -5787,10 +5776,7 @@
         "configHash": "0759c7b6f3e6efc9"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -6428,14 +6414,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:public-nursery-enrolled-children",
           "kind": "ranking"
         }
@@ -6473,14 +6451,6 @@
         },
         {
           "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
         {

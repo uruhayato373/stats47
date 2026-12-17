@@ -114,7 +114,7 @@
         "years": [
           2024
         ],
-        "retrievedAt": "2026-11-14T10:09:05.091Z",
+        "retrievedAt": "2026-12-15T22:49:27.080Z",
         "tableTitle": "Ｅ　教育",
         "rows": 5223,
         "areas": 1741,
@@ -132,7 +132,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "def2a04431da6579928f88ec51570d8759f712cb5d1270d956dbf91af8bb2790"
+        "inputSha256": "f827d0bc22e4ac58dd5106fa6785b681fa4579323a7ea5990c09bca5f24cccbc"
       }
     ],
     "results": 1799,
@@ -149,12 +149,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "0dc6a63cec7daa7972e88fbecf4ac5ea8e189b133ea1a41b729b5164b3746b38",
+        "sha256": "6a292b24b04f71025b7540042d8dbc1d6d5dc2d06e0db893c908d53a63a1fcc6",
         "bytes": 264159
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "ec79370047891c926ecbd8ec36b05e971eec6ade71a4ccec6d1e7b98f9aca931",
+        "sha256": "997aa5cea83f4079111bc1145d6d46f135a90be3da3151a6d5a59cd94b4601b6",
         "bytes": 1920
       },
       {
@@ -184,8 +184,8 @@
       },
       {
         "file": "images/national-pupils-per-teacher.png",
-        "sha256": "923df9d572b9b365ebdb950aa21424531fda1cda89c66610158c64c68be1e963",
-        "bytes": 249465
+        "sha256": "302db7d603802de85503889e5cfd2c90ad256f9849eca7d5c00de53cf167dfb1",
+        "bytes": 241213
       },
       {
         "file": "images/pupils-per-teacher.png",
@@ -199,17 +199,17 @@
       },
       {
         "file": "images/pupils-per-school.png",
-        "sha256": "cb05abeb1befcd2e98cbc5bb41bddcffdac2958fb820a0bd89c4b8190c45ea7a",
-        "bytes": 159993
+        "sha256": "56e2dda48e7afbe02ff62bd005f5a2f444a0d0eda128ac2d69c420e0bae33780",
+        "bytes": 160079
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "f7c0f86fd13ad4331da2f1153f5b515b584d6d46eb19f3868de64c23ad0dd101",
-        "bytes": 118267
+        "sha256": "3b7171734195e27ba77cbbdfd0f85689f49089089823137250cb1ee6643a6927",
+        "bytes": 127330
       },
       {
         "file": "inputs/municipal-schools.json",
-        "sha256": "def2a04431da6579928f88ec51570d8759f712cb5d1270d956dbf91af8bb2790",
+        "sha256": "f827d0bc22e4ac58dd5106fa6785b681fa4579323a7ea5990c09bca5f24cccbc",
         "bytes": 74038873
       },
       {
@@ -219,8 +219,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "82c17a31683fd1010276443e272eb0e0936735d74ef89be99ee0624e4f329485",
-        "bytes": 2764786
+        "sha256": "bdfffc27b0e878c94a93161e57aaf0eba02c420c83f1a5ef50dbb12c5e1c4048",
+        "bytes": 2769026
       }
     ]
   },

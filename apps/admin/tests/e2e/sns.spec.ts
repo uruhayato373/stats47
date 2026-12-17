@@ -207,13 +207,98 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await page.goto('/channel/image-templates/review#experiments');
   const panel = page.locator('#experiments');
   await expect(panel).toContainText('型の採用と投稿の承認は別');
-  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(5);
-  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(6);
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(9);
+  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(10);
   await expect(page.locator('#shared-assets')).toContainText('素材欠損');
   await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
   const mediaCount = await panel.locator('img, video').count();
-  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
-  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
+  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(30);
+  await expect(panel.getByText('講評と変更点',{exact:true})).toHaveCount(8);
+  await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
+  const pilot = panel.locator('#pilot');
+  await expect(pilot.locator('article')).toHaveCount(4);
+  for(const detail of await pilot.getByRole('button',{name:'本文と計測リンク'}).all())await detail.click();
+  await expect(pilot.locator('article').filter({hasText:'utm_source=x'})).toHaveCount(2);
+  await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
+  await expect(pilot).not.toContainText('{{url}}');
+  await expect(pilot.locator('a[href^="/channel/"]')).toHaveCount(4);
+  await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
+  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));
+  for(const label of ['銭湯の数','簡易宿所の数']){
+    const card=pilot.locator('article').filter({hasText:label});
+    await card.getByRole('button',{name:label+'のURLをコピー'}).click();
+    await expect(card.getByRole('status')).toHaveText('計測用URLをコピーしました');
+    const copied = new URL((await page.locator('body').getAttribute('data-pilot-url'))!);
+    expect(copied.searchParams.get('utm_content')).toBe('profile');
+    expect(copied.searchParams.get('utm_source')).toBe('instagram');
+    expect(copied.pathname).toBe('/ranking/'+(label==='銭湯の数'?'public-bath-count':'number-of-simple-lodging-facilities'));
+  }
+  expect(await pilot.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+  const plans=panel.getByText('誘導と計測の確認（国内28日）',{exact:true});
+  await expect(plans).toHaveCount(4);
+  for(const plan of await plans.all())await plan.click();
+  await expect(panel.locator('code').filter({hasText:'utm_source=x'})).toHaveCount(4);
+  await expect(panel.locator('code').filter({hasText:'utm_source=instagram'})).toHaveCount(2);
+  await expect(panel.locator('a[href*="utm_"]')).toHaveCount(0);
+  expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+  if (mediaCount === 30) {
+    const first=panel.locator('section').filter({hasText:'夜より昼の人口が多い街'}).first();
+    const sources=()=>first.locator('img').evaluateAll(list=>list.map(el=>el.getAttribute('src')?.match(/(hook|edit)-[ab]/)?.[0]));
+    expect(await sources()).toEqual(['hook-a','edit-a','hook-b','edit-b']);
+    await first.getByRole('button',{name:'同じ版でA・B比較'}).click();
+    await expect.poll(sources).toEqual(['hook-a','hook-b','edit-a','edit-b']);
+    await first.getByRole('button',{name:'同じ案で新旧比較'}).click();
+    await expect.poll(sources).toEqual(['hook-a','edit-a','hook-b','edit-b']);
+    await first.getByRole('button',{name:'改善版を先に表示'}).click();
+    await expect.poll(sources).toEqual(['edit-a','hook-a','edit-b','hook-b']);
+    await first.getByRole('button',{name:'原案を先に表示'}).click();
+    const race = panel.locator('section').filter({hasText:'一般公衆浴場数の首位争い'}).first();
+    const videos=race.locator('video');
+    await expect(videos).toHaveCount(4);
+    await race.getByRole('button',{name:'一緒に再生'}).click();
+    await expect.poll(()=>videos.evaluateAll(els=>els.every(el=>!(el as HTMLVideoElement).paused && (el as HTMLVideoElement).currentTime>0))).toBe(true);
+    await race.getByRole('button',{name:'2.4秒',exact:true}).click();
+    await expect.poll(()=>videos.evaluateAll(els=>els.every(el=>(el as HTMLVideoElement).paused && Math.abs((el as HTMLVideoElement).currentTime-2.4)<0.05))).toBe(true);
+    await expect(panel.getByRole('img',{name:/全国55のうち/})).toHaveCount(1);
+    await expect(panel.getByLabel(/東京と大阪、差は１か所/)).toHaveCount(1);
+    const maps = panel
+      .locator('section')
+      .filter({ hasText: 'TIMELINE' })
+      .last();
+    const clips = maps.locator('video');
+    await expect(clips).toHaveCount(2);
+    await expect
+      .poll(() =>
+        clips.evaluateAll((list) =>
+          list.every((el) => (el as HTMLVideoElement).readyState >= 1)
+        )
+      )
+      .toBe(true);
+    for (const [label, target] of [
+      ['結末', 9.5],
+      ['1.3秒', 1.3],
+      ['冒頭', 0],
+    ] as const) {
+      await maps.getByRole('button', { name: label, exact: true }).click();
+      await expect
+        .poll(() =>
+          clips.evaluateAll(
+            (list, seconds) =>
+              list.every((el) => {
+                const video = el as HTMLVideoElement;
+                return (
+                  video.paused &&
+                  !video.seeking &&
+                  Math.abs(video.currentTime - seconds) < 0.05
+                );
+              }),
+            target
+          )
+        )
+        .toBe(true);
+    }
+  }
+  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(30);
   if (mediaCount) {
     await panel.getByRole('button',{name:/評価を記録|評価を編集|見本変更・再審査/}).first().click();
     await expect(panel.getByLabel('統計・年・地域と着地先が一致').first()).toBeVisible();

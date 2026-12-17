@@ -6,6 +6,12 @@ import { chromium, type Page } from "playwright";
 import { PNG } from "pngjs";
 import sharp from "sharp";
 
+import {
+  AD_TRAFFIC_CONTEXT_OPTIONS,
+  createAdTrafficTally,
+  installAdTrafficBlock,
+  requiresAdTrafficBlock,
+} from "../../ads/lib/ad-traffic-block.mjs";
 import type { ScreenshotRecord } from "../types";
 import { resolveDispatcher } from "./http-dispatcher";
 import { evaluateLayoutIssues, scrollThroughPage } from "./ui-probe";
@@ -159,12 +165,14 @@ export async function createScreenshotSession(options: {
       const failures: string[] = [];
       for (const spec of VIEWPORTS) {
         const context = await browser.newContext({
+          ...AD_TRAFFIC_CONTEXT_OPTIONS,
           viewport: { width: spec.width, height: spec.height },
           isMobile: spec.touch,
           hasTouch: spec.touch,
           deviceScaleFactor: 1,
         });
         try {
+          if (requiresAdTrafficBlock(url)) await installAdTrafficBlock(context, createAdTrafficTally(url));
           const page = await context.newPage();
           // ホームは通信が止まらず networkidle を待つと 45 秒で時間切れになった (2026-09-23 実測)。
           // 読み込み完了までは必須、通信の落ち着きは 10 秒で打ち切る。

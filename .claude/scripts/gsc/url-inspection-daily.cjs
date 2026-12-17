@@ -36,12 +36,15 @@ const fs = require("node:fs");
 const { GSC_PROPERTY, SITE_ORIGIN } = require("../../../packages/types/mirror/site-config.cjs");
 const { PREF_AREA_CODES } = require("../../../packages/area/mirror/prefectures.cjs");
 const { createSearchConsoleClient } = require("../../../packages/ops/src/google/google-client.cjs");
+const { parse } = require("csv-parse/sync");
 const { datasetDir, datasetPath } = require("../../../config/datasets.mjs");
 const {
   capUrls,
+  fixedRankingPaths, remediationSample,
   normalizeInspectionUrl,
   quotasFor,
   rotateDaily,
+  rotationSample,
   todayInTokyo,
   uniqueNormalizedUrls,
 } = require("../../../packages/ops/src/gsc/lib/url-inspection-core.cjs");
@@ -101,17 +104,7 @@ function log(msg) {
 }
 
 function readCsv(filePath) {
-  const txt = fs.readFileSync(filePath, "utf-8");
-  const lines = txt.trim().split("\n");
-  const headers = lines[0].split(",");
-  return lines.slice(1).map((line) => {
-    const cols = line.split(",");
-    const row = {};
-    headers.forEach((h, i) => {
-      row[h] = cols[i];
-    });
-    return row;
-  });
+  return parse(fs.readFileSync(filePath, "utf8"), { bom: true, columns: true, skip_empty_lines: true });
 }
 
 function getLatestSnapshotDir() {
@@ -182,10 +175,10 @@ function buildUrlList(maxUrls = MAX_URLS) {
   const ordered = []; // 優先度順
 
   // Priority 1: 是正キュー。修正後の coverageState 遷移を追う (全件を数日で巡回)。
-  const remediationUrls = rotateDaily(
-    uniqueNormalizedUrls(loadRemediationUrls()),
-    quota.remediation,
-  );
+  const watch = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, datasetPath("gsc.index-watch")), "utf8"));
+  const fixed = fixedRankingPaths(watch.targets).map(path => SITE_ORIGIN + path);
+  const repairs = (watch.repairs ?? []).filter(r => !r.confirmed).map(r => SITE_ORIGIN + r.path);
+  const remediationUrls = remediationSample(loadRemediationUrls(), fixed, quota.remediation, todayInTokyo(), repairs);
   ordered.push(...remediationUrls);
   log(`P1: Added ${remediationUrls.length} URLs from remediation queue`);
 
@@ -227,30 +220,14 @@ function buildUrlList(maxUrls = MAX_URLS) {
     ordered.push(`${SITE_ORIGIN}/areas/${code}`);
   }
 
-  // Priority 5: sitemap に載る tag（thin/noindex tag に quota を使わない）
-  const tagKeys = loadSitemapTagKeys();
-  for (const k of tagKeys) ordered.push(`${SITE_ORIGIN}/tag/${encodeURIComponent(k)}`);
-  log(`P5: Added ${tagKeys.length} URLs from SITEMAP_TAG_ENTRIES`);
-
-  // Priority 6: GONE_RANKING_KEYS（数日で全件を巡回）
-  const goneKeys = rotateDaily(
-    loadGoneRankingKeys(),
-    quota.gone,
-  );
-  for (const k of goneKeys) {
-    ordered.push(`${SITE_ORIGIN}/ranking/${k}`);
-  }
-  log(`P6: Added ${goneKeys.length} rotated URLs from GONE_RANKING_KEYS`);
-
-  // Priority 7: KNOWN_RANKING_KEYS（残り枠で巡回）
-  const knownKeys = rotateDaily(
-    loadKeysFromTsFile("known-ranking-keys.ts"),
-    quota.known,
-  );
-  for (const k of knownKeys) {
-    ordered.push(`${SITE_ORIGIN}/ranking/${k}`);
-  }
-  log(`P7: Added ${knownKeys.length} rotated URLs from KNOWN_RANKING_KEYS`);
+  const ranking = key => SITE_ORIGIN + "/ranking/" + key;
+  const { retired, active, tagUrls } = rotationSample(ordered, {
+    gone: loadGoneRankingKeys().map(ranking),
+    known: loadKeysFromTsFile("known-ranking-keys.ts").map(ranking),
+    tags: loadSitemapTagKeys().map(key => SITE_ORIGIN + "/tag/" + encodeURIComponent(key)),
+  }, maxUrls);
+  ordered.push(...retired, ...active, ...tagUrls);
+  log(`巡回: 旧URL ${retired.length} 件、現行ランキング ${active.length} 件、タグ ${tagUrls.length} 件`);
 
   const { urls, collapsed } = capUrls(ordered, maxUrls);
   log(
@@ -327,7 +304,7 @@ function writeLatest(dateStr, summary, prevSummary) {
   lines.push("");
   lines.push("## Verdict 内訳");
   lines.push("");
-  lines.push("| Verdict | 件数 | 前日比 |");
+  lines.push("| Verdict | 件数 | 前回比（対象入れ替えあり） |");
   lines.push("|---|---|---|");
   const allVerdicts = new Set([
     ...Object.keys(summary.verdictCounts),
@@ -348,7 +325,7 @@ function writeLatest(dateStr, summary, prevSummary) {
   lines.push("");
   lines.push("## CoverageState 内訳");
   lines.push("");
-  lines.push("| CoverageState | 件数 | 前日比 |");
+  lines.push("| CoverageState | 件数 | 前回比（対象入れ替えあり） |");
   lines.push("|---|---|---|");
   const allStates = new Set([
     ...Object.keys(summary.counts),

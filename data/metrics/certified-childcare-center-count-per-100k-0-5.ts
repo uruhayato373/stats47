@@ -36,4 +36,6 @@ export const certifiedChildcareCenterCountPer100k05: MetricConfig = {
     "isCalculated": false,
   },
   "isActive": true,
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "認定こども園の認定・届出の件数を都道府県別に集計した行政集計であり、統計調査を原典としないため",
 };

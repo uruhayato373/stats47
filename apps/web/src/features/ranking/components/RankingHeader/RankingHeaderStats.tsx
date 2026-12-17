@@ -4,7 +4,7 @@
 import { useMemo } from "react";
 
 import { cn } from "@stats47/components";
-import { resolveNationalFigure, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
+import { resolveNationalFigure, type RankingAreaScope, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
 
 import { PanelGrid } from "@/components/layout/PageShell";
 
@@ -28,6 +28,8 @@ interface RankingHeaderStatsProps {
   presentation: MetricPresentation;
   nationalAverageSeries: NationalAveragePoint[];
   areaType: AreaType;
+  /** 47 行が県の値か県庁所在市の値か。省略時は都道府県 */
+  areaScope?: RankingAreaScope;
   yearName?: string | null;
   className?: string;
   /** ページが決めた表示単位。渡すと単位・倍率・小数桁をこれにそろえる (表・地図と同じ値) */
@@ -47,6 +49,7 @@ export function RankingHeaderStats({
   presentation,
   nationalAverageSeries,
   areaType,
+  areaScope,
   yearName,
   className,
   valueDisplay,
@@ -70,8 +73,8 @@ export function RankingHeaderStats({
   const factor = valueDisplay?.factor ?? 1;
 
   const nationalFigure = useMemo(
-    () => resolveNationalFigure(rankingValues),
-    [rankingValues],
+    () => resolveNationalFigure(rankingValues, areaScope?.countNoun),
+    [rankingValues, areaScope?.countNoun],
   );
 
   if (stats.count === 0) return null;
@@ -96,6 +99,7 @@ export function RankingHeaderStats({
             unit={shownUnit}
             series={nationalAverageSeries}
             yearName={yearName}
+            areaCountNoun={areaScope?.countNoun}
             precision={precision}
             factor={factor}
           />

@@ -687,6 +687,11 @@ export function trackSearch(params: {
   });
 }
 
+/** 検索結果が 0 件のページを開いた (上部の検索欄・検索ページ・直リンクのどこから来ても 1 検索語につき 1 回)。 */
+export function trackSearchNoResults(params: { searchTerm: string }): void {
+  sendEvent('search_no_results', { search_term: params.searchTerm });
+}
+
 // ─── シェア ──────────────────────────────────────────────────
 
 /**

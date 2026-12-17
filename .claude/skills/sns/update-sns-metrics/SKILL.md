@@ -8,6 +8,8 @@ primary_agent: sns-metrics-sync
 co_agents: [x-strategist, instagram-strategist]
 ---
 
+限定実験の対象は [第一候補４件の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#第一候補４件の小規模配信実験) を使う。`npm run sns:pilot:check` から開始し、通常の一括生成・即時投稿・過去投稿への推定紐付けは行わない。
+
 各 SNS プラットフォームからメトリクスを取得し、時系列履歴は `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv` に、最新値キャッシュは投稿台帳 `data/sns/posts.json` の各レコード（impressions / likes / reposts / replies / bookmarks / metrics_updated_at カラム）に `sns-posts-store.cjs` の `updateById` で記録する。Instagram は Graph API v21、X は browser-use CLI を使用する。
 
 **記録先の統一原則（.claude/rules/data-storage.md）**:

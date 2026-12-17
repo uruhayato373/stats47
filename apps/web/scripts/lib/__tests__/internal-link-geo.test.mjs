@@ -52,3 +52,9 @@ test('市区町村ランキング: 存在しない key・県別対象外の key�
     assert.match(result.blockers[0], /municipalities\/ranking/);
   }
 });
+
+test('廃止した /correlation へのリンクは、カードも文字のリンクも blocker にする', () => {
+  // 検査の対象の型に入っていなかったので、週次の監査は 13 記事の行き止まりを「壊れ 0 件」と報告していた (2026-12-16)
+  assert.equal(lintInternalLinks('<source-link href="/correlation?x=a&y=b">相関</source-link>').blockers.length, 1);
+  assert.equal(lintInternalLinks('[相関](/correlation?x=a&y=b)').blockers.length, 1);
+});

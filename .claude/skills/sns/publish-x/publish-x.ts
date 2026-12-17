@@ -53,7 +53,7 @@ const DEBUG_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-debug");
 let IS_DRY_RUN = false;
 // --approve: 直接指定・引用RT の投稿をオーナーの承認として記録する
 let APPROVE = false;
-// 台帳を書いた行。最後に素材を Drive へ保全する
+// 台帳を書いた行。最後に素材を保全する
 const ARCHIVE_IDS: number[] = [];
 // 投稿先アカウントの取り違え防止ガード。設定時、ログイン中の @handle がこれと一致するまで
 // 投稿しない（一致するまで最大5分待機、タイムアウトで中止）。@ は付けても付けなくても可。
@@ -860,15 +860,15 @@ function approvalRecord() {
   return { state: "approved", by: "owner", at: new Date().toISOString(), via: "publish-x --approve", note: null };
 }
 
-/** 予約・投稿した行の素材を Drive へ保全する。失敗しても投稿は取り消さず警告だけ出す */
+/** 予約・投稿した行の素材を保全する。失敗しても投稿は取り消さず警告だけ出す */
 function archiveAssets(): void {
   for (const id of ARCHIVE_IDS) {
     try {
-      execFileSync(process.execPath, [path.join(PROJECT_ROOT, ".claude/scripts/sns/archive-sns-assets.mjs"), "--id", String(id)], {
+      execFileSync(process.execPath, [`--env-file-if-exists=${path.join(PROJECT_ROOT, ".env.local")}`, path.join(PROJECT_ROOT, ".claude/scripts/sns/archive-sns-assets.mjs"), "--id", String(id)], {
         stdio: "inherit",
       });
     } catch (e) {
-      console.warn(`⚠ 素材の Drive 保全に失敗 (id=${id})。あとで archive-sns-assets.mjs --id ${id} を実行してください: ${e}`);
+      console.warn(`⚠ 素材の保全に失敗 (id=${id})。あとで node --env-file-if-exists=.env.local .claude/scripts/sns/archive-sns-assets.mjs --id ${id} を実行してください: ${e}`);
     }
   }
 }

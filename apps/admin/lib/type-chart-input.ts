@@ -37,7 +37,7 @@ export interface ArticleMetric {
   unit?: string;
   visualization?: unknown;
   category?: string;
-  display?: { conversionFactor?: number; decimalPlaces?: number };
+  display?: { conversionFactor?: number; decimalPlaces?: number; displayUnit?: string };
   /** 'fiscal' reads 「2022年度」, 'calendar' 「2022年」 (the metric's definition, not the article's subtitle). */
   yearFormat?: string;
   /** The metric's source; `kind` tells the survey, `displayName` is the short name an image shows. */
@@ -131,7 +131,7 @@ export function rankingChartFromArticleData(
     // Large quantities read in 万・億・兆 (one unit per chart, from the unit canon). Otherwise the
     // metric's decimal places apply when the article's unit is the metric's own unit.
     ...chartValueLabels(text(data.unit), rows.map((r) => r.value),
-      text(opts.metric?.unit) === text(data.unit) ? opts.metric?.display?.decimalPlaces : undefined),
+      text(opts.metric?.unit) === text(data.unit) ? opts.metric?.display : undefined),
   };
 }
 
@@ -288,7 +288,7 @@ const QUARTER_LABEL = /^(\d{2}|\d{4})年([1-4])Q$/;
 /** Two-digit years at or above this are of the 1900s (「98年1Q」); below it, of the 2000s. */
 const TWO_DIGIT_CENTURY_PIVOT = 50;
 
-/** The period under the title: 「2017–2024年」 from years, 「2017年1Q–2026年3Q」 from quarters, else none. */
+/** The period under the title: 「2017–2024年」 from years, 「2012–2021年度」 when every label is a fiscal year, 「2017年1Q–2026年3Q」 from quarters, else none. */
 function periodOf(xs: string[]): string {
   if (!xs.length) return '';
   const quarters = xs.map((x) => QUARTER_LABEL.exec(x));
@@ -302,7 +302,8 @@ function periodOf(xs: string[]): string {
     return `${first.year}年${first.quarter}Q–${last.year}年${last.quarter}Q`;
   }
   const years = xs.map((x) => /^\d{4}/.exec(x)?.[0]).filter(Boolean).map(Number);
-  return years.length === xs.length ? `${Math.min(...years)}–${Math.max(...years)}年` : '';
+  const suffix = xs.every((x) => /^\d{4}年度$/.test(x)) ? '年度' : '年';
+  return years.length === xs.length ? `${Math.min(...years)}–${Math.max(...years)}${suffix}` : '';
 }
 
 /** Article line json → the line type. Too many lines to tell apart stay a reason to fix the data. */
@@ -544,30 +545,34 @@ export function scatterChartFromArticleData(
     return unit.length <= 8 && !/\d{4}|当たり|あたり|に占める/.test(unit) ? unit : '';
   };
   // Large quantities read in 万・億 on the axis too (one display unit per axis, from the unit canon).
-  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean) => {
+  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
     if (asWritten) {
       const detail = [unit && opts.unitLabel(unit), scope].filter(Boolean).join('・');
       return { label: detail && !name.includes(detail) ? `${name}（${detail}）` : name, format: undefined };
     }
-    const scaled = chartValueLabels(unit, values);
+    // The metric's own display unit (MW, 百万m³) applies only when the axis is in the metric's unit.
+    const scaled = chartValueLabels(unit, values, metric?.display?.displayUnit && text(metric.unit) === unit ? metric.display : undefined);
     const detail = [scaled.unit && opts.unitLabel(scaled.unit), scope].filter(Boolean).join('・');
     return {
       label: detail ? `${name}（${detail}）` : name,
       format: scaled.display?.conversionFactor ? (v: number) => scaled.formatValue(v).replace(/\.0+$/, '') : undefined,
     };
   };
-  const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten);
-  const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten);
+  const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten, opts.x.metric);
+  const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten, opts.y.metric);
   const metricSources = [opts.x.metric?.source?.displayName, opts.y.metric?.source?.displayName].map(text).filter(Boolean);
   const sources = [...new Set(metricSources.length ? metricSources : opts.sourceNames ?? [])];
   if (!sources.length) return { skip: '出典が無い' };
   const colorMetric = opts.y.metric ?? opts.x.metric ?? opts.colorMetric;
+  // The delivered yearName can say 年度 for a calendar-year metric; the definition decides, as in the other types.
+  const xYear = yearLabelOf(opts.x.year, opts.x.metric);
+  const yYear = yearLabelOf(opts.y.year, opts.y.metric);
   const presentation = presentationOf(data, colorMetric);
   const subject = presentation.colorScheme === DEFAULT_SEQUENTIAL_SCHEME ? SCATTER_CATEGORY_SCHEME[text(colorMetric?.category)] : undefined;
   return {
     title: sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : scatterTitle(`${xName}と${yName}`, text(data.title)),
-    meta: opts.x.year === opts.y.year ? opts.x.year : `横軸 ${opts.x.year}・縦軸 ${opts.y.year}`,
-    source: sources.join('・'),
+    meta: xYear === yYear ? xYear : `横軸 ${xYear}・縦軸 ${yYear}`,
+    source: sources.filter((name) => !sources.some((other) => name.startsWith(`${other}（`))).join('・'),
     presentation: subject ? ({ ...presentation, colorScheme: subject } as MetricPresentation) : presentation,
     excludedCount: opts.excludedCount,
     xLabel: xAxis.label, yLabel: yAxis.label, formatX: xAxis.format, formatY: yAxis.format,

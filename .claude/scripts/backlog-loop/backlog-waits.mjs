@@ -6,6 +6,7 @@
  *   status [--json]  いま判断すること・優先段 🔴 の不具合・進行中・KPI・起票元ごとの行き先 (管理画面 /plan/status と同じ値)
  *   board [--weekly] [--aged] [--ready] [--limit N] 全体の優先順位・担当・最初の工程
  *   checks [--run] 事前に定めた共通の読取検査を一度ずつ実行
+ *   next [--limit N] [--json]  対話で着手できる上位 N 件（既定1件）
  *   handoff [--json]  レビューからの対話用の引継ぎを原票の優先順に表示
  *   approvals [--json]
  *       [待ち:承認] のカードを領域ごと・起票の古い順に 1 枚 1 行で出す (週次レビューでオーナーに見せる表)
@@ -18,7 +19,7 @@
  * 正典: `.claude/rules/todo-standards.md` §3・§5・§7
  */
 
-import { spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -39,9 +40,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.
 const CONFIG_PATH = '.claude/config/docs-governance.json';
 const LEDGER_PATH = '.claude/state/backlog-loop/ledger.json';
 
-const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <status|checks|board|handoff|approvals|due|flow> [オプション]
+const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <status|checks|next|board|handoff|approvals|due|flow> [オプション]
   status [--json]  いま判断すること (最大 5 件)・優先段 🔴 の不具合・進行中・運用の KPI・起票元ごとの行き先
   checks [--run] [--weekly]  固定の読取検査以外は実行しない
+  next [--limit N] [--json]  対話で着手できる最優先の原票
   board [--weekly] [--aged] [--ready] [--limit N] [--json]
   handoff [--json]
   approvals [--json]
@@ -84,7 +86,10 @@ function main() {
   const today = values.today ?? jstDateOf();
   const print = (data, markdown) => console.log(values.json ? JSON.stringify(data, null, 2) : markdown);
 
-  if (['handoff', 'board', 'checks'].includes(command)) {
+  const next = command === 'next';
+  if (next && (values.weekly || values.aged || values.run || positionals.length !== 1))
+    throw new Error('next は優先順の表示専用です。週次・長期分の抽出は board を使ってください');
+  if (['handoff', 'board', 'checks', 'next'].includes(command)) {
     const ledger = JSON.parse(readText(LEDGER_PATH));
     const policy = JSON.parse(readText('.claude/config/backlog-routing-policy.json'));
     const agents = fs.readdirSync(path.join(ROOT, '.claude/agents'))
@@ -95,13 +100,16 @@ function main() {
       quarantined: quarantinedIds(ledger, policy.limits?.quarantineThreshold),
     });
     if (command !== 'handoff') {
-      const growth = command === 'board'
+      const growth = command === 'board' || next
         ? JSON.parse(readText(path.join(datasetDir('search-growth.state'), 'candidates.json')) || '{}') : {};
       const week = growth.week ?? null;
       const focus = parseFocusLanes(readText('.claude/todo/monthly.md')) ?? [];
       const { lanes } = readLanes(ROOT);
       if (!lanes.length) throw new Error("領域の台帳を確認");
-      const sorted = core.prioritize(cards, rows, { today, focus, lanes, growth, });
+      const sessions = command === 'checks' ? [] : JSON.parse(
+        execFileSync(process.execPath, ['.claude/hooks/session-guard.js', '--status'], { cwd: ROOT, encoding: 'utf8' })
+      );
+      const sorted = core.prioritize(cards, rows, { today, focus, lanes, growth, sessions });
       if (command === 'checks') {
         if (values.run && (!process.env.npm_execpath || values.json)) throw new Error('実行は npm run backlog:waits -- checks --run を使う');
         const checks = core.planChecks(cards, sorted);
@@ -120,16 +128,22 @@ function main() {
         print(checks, checks.map(g => [g.script, g.external ? '週次の文書検査を参照' : g.ok == null ? '予定' : g.ok ? 'PASS' : 'FAIL', g.ids.join(', ')].join(' ')).join('\n'));
         return checks.some(g => g.ok === false) ? 1 : 0;
       }
-      const candidates = sorted.filter(r => (!values.aged || r.aged) && (!values.ready || !r.blocked.length));
+      const ready = sorted.filter(r => !r.blocked.length);
+      const pool = next || values.ready ? ready : sorted;
+      const candidates = values.aged ? pool.filter(r => r.aged) : pool;
       const filtered = values.weekly ? core.weeklyCandidates(candidates) : candidates;
-      const limit = Number(values.limit ?? Math.max(1, rows.length));
+      const limit = Number(values.limit ?? (next ? 1 : Math.max(1, rows.length)));
       if (!Number.isInteger(limit) || limit < 1) throw new Error('limit は正の整数');
       const shown = filtered.slice(0, limit);
       const missing = sorted.filter(r => r.blocked.includes('未分類')).map(r => r.id);
       const aged = sorted.filter(r => r.aged);
-      const ready = sorted.filter(r => !r.blocked.length);
       const agedMissing = aged.filter(r => missing.includes(r.id)).length;
       const counts = { total: rows.length, ready: ready.length, aged: aged.length, agedMissing };
+      if (next) {
+        print({ today, file: backlogFile, ...counts, missing, rows: shown },
+          core.formatNext(shown, counts, today, backlogFile));
+        return 0;
+      }
       print({ week, ...counts, missing, count: filtered.length, rows: shown },
         `対象 ${filtered.length}/${rows.length}、対話候補 ${ready.length}、未分類 ${missing.length}、30日超 ${aged.length}（担当工程なし ${agedMissing}）、検索候補の作成週 ${week ?? 'なし'}\n` +
         (missing.length ? '要分類 ' + missing.join(', ') + '\n' : '') + core.formatHandoffs(shown, true));

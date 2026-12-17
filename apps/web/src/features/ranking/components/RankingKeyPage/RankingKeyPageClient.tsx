@@ -3,6 +3,8 @@
 import { useMemo } from "react";
 
 import {
+    CAPITAL_CITY_SCOPE,
+    type RankingAreaScope,
     type RankingItem,
     type RankingReferenceValue,
     type RankingValue,
@@ -48,6 +50,8 @@ interface RankingKeyPageClientProps {
     /** サーバーが全年 values から畳んだ総数ベースの全国平均系列 */
     nationalAverageSeries: NationalAveragePoint[];
     areaType?: AreaType;
+    /** 47 行が県の値か県庁所在市の値か (表・地図・推移の呼び方) */
+    areaScope: RankingAreaScope;
     selectedYear?: string;
     sections?: RankingPageSections;
     /** グループメンバー（normalization_basis トグル用） */
@@ -66,6 +70,7 @@ export function RankingKeyPageClient({
     referenceValues = [],
     nationalAverageSeries: initialNationalAverageSeries,
     areaType = "prefecture",
+    areaScope,
     selectedYear,
     sections = {},
     breadcrumb,
@@ -110,8 +115,8 @@ export function RankingKeyPageClient({
     const shareText = useMemo(() => {
         const top = rankingValues.find((v) => v.rank === 1);
         if (!top) return undefined;
-        return `${displayInfo.title}、1位は${top.areaName}！ あなたの県は何位？ #stats47`;
-    }, [rankingValues, displayInfo.title]);
+        return `${displayInfo.title}、1位は${top.areaName}！ ${areaScope.name === CAPITAL_CITY_SCOPE.name ? "あなたの県の県庁所在市" : "あなたの県"}は何位？ #stats47`;
+    }, [rankingValues, displayInfo.title, areaScope.name]);
 
     // ヒーローカードのメタ操作行: 年度 select + 都道府県/市区町村 seg
     const metaControls = (
@@ -224,6 +229,7 @@ export function RankingKeyPageClient({
                         activeRankingItem={presentedItem}
                         rankingValues={rankingValues}
                         areaType={currentAreaType}
+                        areaScope={areaScope}
                         headerActions={headerActions}
                         cardFooter={sampleCountNote}
                         isPending={isPending}
@@ -236,6 +242,7 @@ export function RankingKeyPageClient({
                         unit={displayInfo.unit}
                         nationalAverageSeries={nationalAverageSeries}
                         areaType={currentAreaType}
+                        areaScope={areaScope}
                         yearName={latestYearName}
                         valueDisplay={valueDisplay}
                     />

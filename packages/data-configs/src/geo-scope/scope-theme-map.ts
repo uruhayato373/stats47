@@ -19,7 +19,7 @@ export const MUNICIPALITY_THEME_FOR_PREFECTURE_THEME: Readonly<Record<string, st
   'labor-wages': 'labor',
   'land-property-market': 'land-area',
   'living-housing': 'housing',
-  'local-economy': 'establishments',
+  'local-economy': 'business-sales',
   'local-finance': 'local-finance',
   'long-term-care': 'welfare-facilities',
   manufacturing: 'manufacturing',

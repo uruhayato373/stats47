@@ -14,6 +14,7 @@ import {
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
+import { ChartFooter } from '@/components/charts/ChartFooter';
 import { SectionHeader } from '@/components/section';
 import { SurfaceSection, ValueTable } from '@/components/surface';
 
@@ -62,6 +63,7 @@ export function GeoPublicFacilitySummary({
   const rows = selected
     ? [selected]
     : [...snapshot.rows].sort((a, b) => a.areaCode.localeCompare(b.areaCode));
+  const method = '国土数値情報をもとにstats47が空間演算・集計。取得記録と対象版は分析詳細・検算データで確認できます。';
   return (
     <SurfaceSection>
       <SectionHeader
@@ -69,6 +71,17 @@ export function GeoPublicFacilitySummary({
           selected
             ? `${selected.areaName}の公共施設への距離帯別人口`
             : '全国と47都道府県の公共施設への距離帯別人口'
+        }
+        // テーマの章は注記と出典を見出しの右の Sheet へ寄せる (ほかの章と同じ形)。Geo の分析ページは本文に残す
+        action={
+          regionOnly ? (
+            <ChartFooter
+              placement="header"
+              sourceLinks={snapshot.sources.map((source) => ({ label: `${source.name}（${source.license}）`, url: source.url }))}
+              sourceDetail={method}
+              annotation={PUBLIC_FACILITY_LIMIT}
+            />
+          ) : undefined
         }
         hideRule
       />
@@ -198,9 +211,11 @@ export function GeoPublicFacilitySummary({
         />
       </div>
       )}
-      <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-        {PUBLIC_FACILITY_LIMIT}
-      </p>
+      {!regionOnly && (
+        <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+          {PUBLIC_FACILITY_LIMIT}
+        </p>
+      )}
       <nav
         aria-label="公共施設アクセスの出典"
         className="mt-3 flex flex-wrap gap-4 text-sm text-primary underline"
@@ -209,6 +224,7 @@ export function GeoPublicFacilitySummary({
         <Link href={hrefFor('geo', { analysisSlug: slug })}>分析詳細</Link>
         <Link href={`${hrefFor('geo', { analysisSlug: slug })}#methods`}>一次資料・取得記録・判定方法</Link>
       </nav>
+      {!regionOnly && (<>
       <ul className="mt-3 space-y-1 text-xs text-muted-foreground">
         {snapshot.sources.map((source) => (
           <li key={`${source.datasetId}-${source.version}`}>
@@ -225,8 +241,9 @@ export function GeoPublicFacilitySummary({
         ))}
       </ul>
       <p className="mt-2 text-xs text-muted-foreground">
-        国土数値情報をもとにstats47が空間演算・集計。取得記録と対象版は分析詳細・検算データで確認できます。
+        {method}
       </p>
+      </>)}
     </SurfaceSection>
   );
 }

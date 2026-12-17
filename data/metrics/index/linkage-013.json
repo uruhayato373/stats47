@@ -241,9 +241,7 @@
         "configHash": "59235eff7bcae118"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "municipality-ranking:housing-floor-area",
@@ -3432,9 +3430,7 @@
         "configHash": "5b1c08efe4a78ad0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "municipality-ranking:industrial-land-price",
@@ -4670,10 +4666,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:inflow-population-from-other-prefectures",
           "kind": "ranking"
         }
@@ -4750,10 +4742,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:inflow-population-within-prefecture",
           "kind": "ranking"
         }
@@ -4786,10 +4774,6 @@
       ],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:engel-coefficient-prefecture-ranking",
-          "kind": "blog"
-        },
         {
           "pageId": "blog:engel-coefficient-vs-prefectural-income",
           "kind": "blog"
@@ -6841,10 +6825,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:institutional-household-members",
           "kind": "ranking"
         }
@@ -6885,10 +6865,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:institutional-households",
           "kind": "ranking"
         }
@@ -6926,14 +6902,6 @@
         },
         {
           "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
         {
@@ -7319,7 +7287,7 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:healthcare",
+          "pageId": "municipality-theme:disability-support",
           "kind": "municipality-theme"
         },
         {
@@ -7814,7 +7782,7 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:healthcare",
+          "pageId": "municipality-theme:disability-support",
           "kind": "municipality-theme"
         },
         {

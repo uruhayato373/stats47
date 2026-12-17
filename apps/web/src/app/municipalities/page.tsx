@@ -8,6 +8,7 @@ import {
   MUNICIPALITY_THEME_CATALOGS,
   MUNICIPALITY_THEME_PAGE_SLUGS,
   getMunicipalityMetricAvailability,
+  forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
   municipalityThemePageSlugFor,
 } from '@stats47/data-configs/geo-scope';
@@ -84,7 +85,7 @@ export default async function MunicipalitiesHubPage() {
     MUNICIPALITY_THEME_PAGE_SLUGS.flatMap((slug) => {
       const prefectureTheme = ALL_THEMES.find((t) => t.themeKey === slug);
       return prefectureTheme
-        ? [{ themeKey: slug, slug, title: prefectureTheme.title, metricKeys: municipalityMetricKeysForPrefectureTheme(slug) }]
+        ? [{ themeKey: slug, slug, title: forMunicipalityTheme(prefectureTheme).title, metricKeys: municipalityMetricKeysForPrefectureTheme(slug) }]
         : [];
     })
   ).flatMap((group) => group.themes.map((theme) => ({ ...theme, groupLabel: group.label })));

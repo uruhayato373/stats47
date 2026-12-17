@@ -36,4 +36,6 @@ export const mobilePhoneContractCountPer1000: MetricConfig = {
     "isCalculated": false,
   },
   "isActive": true,
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "総務省が電気通信事業者の報告を集計した行政業務報告であり、統計調査を原典としないため",
 };

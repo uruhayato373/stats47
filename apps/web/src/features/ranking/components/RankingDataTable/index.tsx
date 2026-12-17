@@ -9,7 +9,7 @@ import { isPrefectureAreaCode } from "@stats47/area/area-code";
 import { DataTable, cn, ChartPanel } from "@stats47/components";
 import { hrefFor } from "@stats47/data-configs/content/href";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
-import { type RankingItem, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
+import { PREFECTURE_SCOPE, type RankingAreaScope, type RankingItem, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
 import { ColumnDef } from "@tanstack/react-table";
 import { Table as TableIcon } from "lucide-react";
 
@@ -36,6 +36,8 @@ interface Props {
   rankingValues: (StatsSchema | RankingValue)[];
   /** ランキング項目情報（unit、rankingDirectionなど） */
   rankingItem?: RankingItem;
+  /** 47 行が県の値か県庁所在市の値か (列の見出しと表の説明の呼び方) */
+  areaScope?: RankingAreaScope;
   /** CSSクラス名 */
   className?: string;
   /** CardHeader右側に表示するアクション要素 */
@@ -67,6 +69,7 @@ export const RANKING_TABLE_FRAME_WIDTH = 380;
 export function RankingDataTable({
   rankingValues,
   rankingItem,
+  areaScope = PREFECTURE_SCOPE,
   className,
   headerActions,
   cardTitle = "都道府県別の表",
@@ -119,7 +122,7 @@ export function RankingDataTable({
       },
       {
         accessorKey: "areaName",
-        header: "都道府県",
+        header: areaScope.name,
         meta: { width: `${RANKING_TABLE_COLUMN_WIDTHS.areaName}px` },
         cell: ({ row }) => {
           const { areaCode, areaName } = row.original;
@@ -170,7 +173,7 @@ export function RankingDataTable({
         },
       },
     ],
-    [rankingItem, processedData, precision, onSelectArea, valueDisplay]
+    [rankingItem, processedData, precision, onSelectArea, valueDisplay, areaScope.name]
   );
 
   if (!rankingValues || processedData.length === 0) {
@@ -208,8 +211,8 @@ export function RankingDataTable({
                 )
             : undefined
         }
-        ariaLabel={`${rankingItem?.title ?? "ランキング"}の都道府県別データ表`}
-        caption={`${rankingItem?.title ?? "ランキング"}の47都道府県別ランキング表。順位・都道府県名・値・偏差値の列。`}
+        ariaLabel={`${rankingItem?.title ?? "ランキング"}の${areaScope.name}別データ表`}
+        caption={`${rankingItem?.title ?? "ランキング"}の${processedData.filter((row) => row.value !== null).length}${areaScope.countNoun}別ランキング表。順位・${areaScope.name}名・値・偏差値の列。`}
       />
   );
 

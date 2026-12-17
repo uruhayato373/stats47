@@ -243,5 +243,37 @@ test("散布図の軸の値を本文で引用しても誤検出しない", () =>
   assert.strictEqual(checkValueClaims(md, gt).length, 0);
 });
 
+const INCOME = {
+  東京: [{ value: 5761, unit: "千円", label: "1人当たり県民所得", year: "2021年度" }],
+  沖縄: [{ value: 2258, unit: "千円", label: "1人当たり県民所得", year: "2021" }],
+};
+
+test("data に無い年の値と、移り変わりの元の値は照合しない (CONTENT-FOLLOWUP-01)", () => {
+  assert.deepStrictEqual(checkValueClaims("東京都は2020年度に520.4万円まで下がりました。", INCOME), []);
+  assert.deepStrictEqual(checkValueClaims("沖縄県は202.0万円から225.8万円へ伸びました。", INCOME), []);
+  assert.deepStrictEqual(checkValueClaims("2020年度は、沖縄県が217.5万円でした。", INCOME), []);
+});
+
+test("data の年の値の書き誤りと、移り変わりの行き先の書き誤りは止める", () => {
+  assert.strictEqual(checkValueClaims("2021年度の東京都は520.4万円でした。", INCOME).length, 1);
+  assert.strictEqual(checkValueClaims("東京都は520.4万円でした。", INCOME).length, 1);
+  assert.strictEqual(checkValueClaims("2020年度は低く、2021年度の沖縄県は240.0万円でした。", INCOME).length, 1);
+  // 年の記録が無い data は、従来どおり照合する
+  const noYear = { 東京: [{ value: 5761, unit: "千円", label: "1人当たり県民所得" }] };
+  assert.strictEqual(checkValueClaims("2020年度の東京都は520.4万円でした。", noYear).length, 1);
+});
+
+test("散布図の値には、軸ごとの年が付く", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "gt-"));
+  fs.writeFileSync(path.join(dir, "a-scatter.json"), JSON.stringify({
+    xLabel: "第2次産業就業者比率", xUnit: "％", yLabel: "1人当たり県民所得", yUnit: "千円",
+    points: [{ x: 19.6, y: 2858, label: "青森県" }],
+  }));
+  fs.writeFileSync(path.join(dir, "a-scatter.source.json"), JSON.stringify({ year: "x:2020/y:2021" }));
+  const gt = buildGroundTruth(dir);
+  fs.rmSync(dir, { recursive: true, force: true });
+  assert.deepStrictEqual(gt["青森"].map((f) => [f.value, f.year]), [[19.6, "2020"], [2858, "2021"]]);
+});
+
 console.log(`\n[value-claims test] pass=${pass} fail=${fail}`);
 process.exit(fail === 0 ? 0 : 1);

@@ -7,13 +7,20 @@
 
 import { hrefFor } from "@stats47/data-configs/content/href";
 import { buildEstatTableUrl, readSourceConfigRef } from "@stats47/data-configs/data-source";
-import { filterOutNationalArea, getRankingTitle, resolveNationalFigure, type RankingItem, type RankingValue } from "@stats47/ranking";
+import {
+  getRankingTitle,
+  metricDisplayName,
+  resolveNationalFigure,
+  type RankingAreaScope,
+  type RankingItem,
+  type RankingValue,
+} from "@stats47/ranking";
 
 import { getRequiredBaseUrl } from "@/lib/env";
 import { buildPersonAsAuthor } from "@/lib/structured-data/person";
 import { buildPublisherOrganization } from "@/lib/structured-data/scripts";
 
-import { buildRankingSummary, createSummaryValueFormatter } from "./build-ranking-summary";
+import { buildRankingSummary } from "./build-ranking-summary";
 
 /**
  * 本文に書く年ラベル (「2023年」/「2023年度」)。item.json の availableYears の yearName は metric の
@@ -29,34 +36,39 @@ function resolveYearLabel(
   return name === `${year}年` || name === `${year}年度` ? name : `${selectedYear}年度`;
 }
 
+/** 名前 + 内訳 (「平均身長（高校2年・男子）」)。名前だけだと、題と違って何の値か分からない */
+function structuredName(rankingItem: RankingItem): string {
+  return metricDisplayName({ title: getRankingTitle(rankingItem), subtitle: rankingItem.subtitle });
+}
+
 /**
  * ランキングページのdescriptionを生成（JSON-LD 用）
  */
 function buildDescription({
   itemName,
   sourceName,
+  rankingItem,
   rankingValues,
-  selectedYear,
   yearLabel,
-  unit,
+  scope,
 }: {
   itemName: string;
   sourceName: string;
+  rankingItem: RankingItem;
   rankingValues: RankingValue[];
-  selectedYear: string | undefined;
   yearLabel: string;
-  unit: string;
+  scope: RankingAreaScope;
 }): string {
-  const fallback = `日本の都道府県別${itemName}のランキングデータ。${sourceName}から取得した政府統計データを基に、47都道府県の${itemName}をランキング形式で表示しています。${selectedYear ? `${yearLabel}のデータを使用しています。` : ""}`;
-
-  const summary = buildRankingSummary(rankingValues, unit);
-  if (!summary) return fallback;
-
-  if (selectedYear) {
-    return `${itemName}の${yearLabel}の都道府県別ランキング。1位は${summary.top1Name}${summary.top1ValueText ? `（${summary.top1ValueText}）` : ""}。${summary.top3Names ? `上位3位は${summary.top3Names}です。` : ""}${sourceName}から取得した政府統計データを基に、全国データを除いた47都道府県の${itemName}をランキング形式で表示しています。`;
+  const summary = buildRankingSummary(rankingItem, rankingValues, scope);
+  if (!summary) {
+    return `日本の${scope.name}別${itemName}のランキングデータ。${sourceName}から取得した政府統計データを基に、${itemName}をランキング形式で表示しています。${yearLabel ? `${yearLabel}のデータを使用しています。` : ""}`;
   }
-
-  return `${itemName}の都道府県別ランキング。${summary.top1Name}が1位${summary.top1ValueText ? `（${summary.top1ValueText}）` : ""}。${sourceName}から取得した政府統計データを基に、47都道府県の${itemName}を比較できます。年ごとの推移も確認できます。`;
+  return (
+    `${itemName}の${yearLabel ? `${yearLabel}の` : ""}${scope.name}別ランキング。` +
+    `1位は${summary.top.names}（${summary.top.valueText}）。` +
+    (summary.topNames ? `上位3位は${summary.topNames}です。` : "") +
+    `${sourceName}から取得した政府統計データを基に、${summary.count}${scope.countNoun}の${itemName}をランキング形式で表示しています。`
+  );
 }
 
 /**
@@ -95,90 +107,52 @@ export function generateRankingTopPageStructuredData({
 }
 
 /**
- * ランキングページ用 FAQPage 構造化データを生成する。
- *
- * Google の PAA (People Also Ask) / FAQ リッチリザルトを狙い、疑問形クエリへの CTR を上げる。
- * データから 4 つの Q&A を動的に生成する:
- *   1. 1位の都道府県
- *   2. 最下位の都道府県
- *   3. 全国の基準値 (全国値 / 全国計 / 47都道府県の単純平均。resolveNationalFigure)
- *   4. 格差（最高÷最低倍率）
+ * 観測値から Q&A を作る。解説の Q&A が無いページと、値が県庁所在市のものなのに解説が県名で答えているページで、
+ * 画面の FAQ として出す (FAQPage は RankingFaqSection が画面と同じ 1 組だけを出す)。
+ * 2026-12-16 まで同じ中身を画面に出さずに FAQPage だけで足していて、解説の Q&A と 2 組になっていた。
  */
-export function generateRankingFAQStructuredData({
+export function buildRankingFaq({
   rankingItem,
   rankingValues,
   selectedYear,
+  scope,
 }: {
   rankingItem: RankingItem;
   rankingValues: RankingValue[];
   selectedYear: string | undefined;
-}): object | null {
-  const prefValues = filterOutNationalArea(rankingValues).filter(
-    (v) => v.value != null,
-  );
-  if (prefValues.length === 0) return null;
+  scope: RankingAreaScope;
+}): { items: { question: string; answer: string; type: string }[] } | null {
+  const summary = buildRankingSummary(rankingItem, rankingValues, scope);
+  // 全地域が同じ値だと、1 位も最下位も答えにならない
+  if (!summary?.gapText) return null;
 
-  const itemName = getRankingTitle(rankingItem);
-  const unit = rankingItem.unit || "";
-  const yearLabel = selectedYear ? resolveYearLabel(rankingItem, selectedYear) : "";
-  const yearSuffix = selectedYear ? `（${yearLabel}）` : "";
+  const { top, bottom, formatValue, gapText } = summary;
+  const itemName = structuredName(rankingItem);
+  const inYear = selectedYear ? `${resolveYearLabel(rankingItem, selectedYear)}の` : "";
+  const answerOf = (label: string, group: typeof top) =>
+    group.count === 1
+      ? `${inYear}${itemName}の${label}は${group.names}で、${group.valueText}です。`
+      : `${inYear}${itemName}の${label}は${group.names}で、同じ${group.valueText}で並んでいます。`;
 
-  const sorted = [...prefValues].sort((a, b) => (a.rank ?? 99) - (b.rank ?? 99));
-  const top = sorted[0];
-  const bottom = sorted[sorted.length - 1];
-  const formatValue = createSummaryValueFormatter(prefValues);
-  const topValue = top.value != null ? formatValue(top.value) : null;
-  const bottomValue = bottom.value != null ? formatValue(bottom.value) : null;
-
-  const national = resolveNationalFigure(rankingValues);
-  const nationalText = national
-    ? `${Math.round(national.value * 10) / 10}${unit}`
-    : "";
-  // 公表値は「全国値 / 全国計」、無ければ単純平均であることを質問文から明示する
-  const nationalQuestion =
-    national?.kind === "simple-mean"
-      ? `${itemName}の都道府県の平均はいくつですか？`
-      : `${itemName}の${national?.label ?? "全国値"}はいくつですか？`;
-
-  const ratio =
-    top.value && bottom.value && bottom.value !== 0
-      ? (top.value / bottom.value).toFixed(1)
-      : null;
-
-  const faqs: { q: string; a: string }[] = [
-    {
-      q: `都道府県別${itemName}ランキングで1位はどこですか？`,
-      a: `${yearSuffix ? yearLabel + "の" : ""}${itemName}ランキング1位は${top.areaName}です。${topValue != null ? `値は${topValue}${unit}` : ""}${yearSuffix}。`,
-    },
-    {
-      q: `${itemName}が最も低い（少ない）都道府県はどこですか？`,
-      a: `${bottom.areaName}が最下位です。${bottomValue != null ? `値は${bottomValue}${unit}` : ""}${yearSuffix}。1位の${top.areaName}と比べると${ratio ? `約${ratio}倍の差があります。` : "大きな差があります。"}`,
-    },
-    ...(national
-      ? [
-          {
-            q: nationalQuestion,
-            a: `${yearSuffix ? yearLabel + "の" : ""}${national.label}は約${nationalText}です。最多は${top.areaName}（${topValue}${unit}）、最少は${bottom.areaName}（${bottomValue}${unit}）です。`,
-          },
-        ]
-      : []),
-    {
-      q: `${itemName}の都道府県格差はどのくらいですか？`,
-      a: `最も多い${top.areaName}（${topValue}${unit}）と最も少ない${bottom.areaName}（${bottomValue}${unit}）の差は${ratio ? `約${ratio}倍` : "大きい"}です${yearSuffix}。`,
-    },
-  ];
+  const national = resolveNationalFigure(rankingValues, scope.countNoun);
 
   return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map(({ q, a }) => ({
-      "@type": "Question",
-      name: q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: a,
+    items: [
+      { question: `${itemName}が1位の${scope.name}はどこですか？`, answer: answerOf("1位", top), type: "top_ranking" },
+      { question: `${itemName}が最下位の${scope.name}はどこですか？`, answer: answerOf("最下位", bottom), type: "bottom_ranking" },
+      ...(national
+        ? [{
+            question: `${itemName}の${national.label}はいくつですか？`,
+            answer: `${inYear}${itemName}の${national.label}は約${formatValue(national.value)}です。`,
+            type: "average",
+          }]
+        : []),
+      {
+        question: `${itemName}の1位と最下位の差はどのくらいですか？`,
+        answer: `1位の${top.names}（${top.valueText}）と最下位の${bottom.names}（${bottom.valueText}）の開きは${gapText}です。`,
+        type: "gap",
       },
-    })),
+    ],
   };
 }
 
@@ -232,13 +206,15 @@ export function generateRankingPageStructuredData({
   rankingItem,
   rankingValues,
   selectedYear,
+  scope,
 }: {
   rankingItem: RankingItem;
   rankingValues: RankingValue[];
   selectedYear: string | undefined;
+  scope: RankingAreaScope;
 }): object {
   const baseUrl = getRequiredBaseUrl();
-  const itemName = getRankingTitle(rankingItem);
+  const itemName = structuredName(rankingItem);
   const unit = rankingItem.unit || "";
   const primarySource = resolvePrimarySource(rankingItem);
   const sourceName = primarySource?.name ?? "e-Stat";
@@ -250,10 +226,10 @@ export function generateRankingPageStructuredData({
   const description = buildDescription({
     itemName,
     sourceName,
+    rankingItem,
     rankingValues,
-    selectedYear,
     yearLabel,
-    unit,
+    scope,
   });
 
   const temporalCoverage = buildTemporalCoverage(
@@ -269,7 +245,7 @@ export function generateRankingPageStructuredData({
     url,
     keywords: [
       "統計",
-      "都道府県",
+      scope.name,
       "ランキング",
       itemName,
       rankingItem.categoryKey,
@@ -295,7 +271,7 @@ export function generateRankingPageStructuredData({
         "@type": "Dataset",
         name: primarySource.name,
         url: primarySource.url,
-        description: `${primarySource.name}を出典として、${itemName}の都道府県別の値を取得しています。stats47では、この出典の数値を地域ごとに比較できるランキングとして整理し、出典へのリンクとともに掲載しています。`.slice(0, 5000),
+        description: `${primarySource.name}を出典として、${itemName}の${scope.name}別の値を取得しています。stats47では、この出典の数値を地域ごとに比較できるランキングとして整理し、出典へのリンクとともに掲載しています。`.slice(0, 5000),
       },
       // E-E-A-T: 一次データの出典を明示
       citation: {

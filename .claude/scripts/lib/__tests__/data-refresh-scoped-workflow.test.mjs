@@ -23,7 +23,7 @@ const municipality = step('Regenerate scoped municipality');
 // node_modules/.bin/tsx は Windows では tsx.cmd で spawnSync から直接起動できない (status: null)。
 // node に tsx を読み込ませる形にして、どの OS でも同じ起動にする。
 const tsxNodeArgs = ['--import', 'tsx'];
-const keys = 'annual-clear-days,annual-precipitation';
+const keys = 'general-hospital-count,annual-precipitation';
 const registryResult = spawnSync(process.execPath, [...tsxNodeArgs, '-r', './packages/ranking/src/scripts/setup-cli.js', '-e', `
   const { listAllMetrics } = require('@stats47/data-configs');
   const { GONE_RANKING_KEYS } = require('./packages/ranking/src/config/gone-ranking-keys.ts');
@@ -32,6 +32,8 @@ const registryResult = spawnSync(process.execPath, [...tsxNodeArgs, '-r', './pac
 `], { cwd: root, encoding: 'utf8' });
 assert.equal(registryResult.status, 0, registryResult.stderr);
 const registry = JSON.parse(registryResult.stdout.split('\n').find(line => line.startsWith('FIXTURE:')).slice(8));
+// 換算した値が欠けたときに止まるかも試すので、先頭は人口・面積の換算を持つ指標 (件数) でないと試験にならない
+assert.ok(registry.find(c => c.rankingKey === keys.split(',')[0]).normTypes.length > 0);
 
 function run(scripts, overrides = {}, fixture = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'data-refresh-scope-'));
@@ -163,9 +165,9 @@ test('ranking scope fetches official observations before exact stats and derived
   const result = run(sequence);
   assert.equal(result.status, 0, result.stderr);
   assert.deepEqual(puts(result).map(args => args.slice(-2)), [
-    ['--prefix', 'app/stats/annual-clear-days/'],
+    ['--prefix', 'app/stats/general-hospital-count/'],
     ['--prefix', 'app/stats/annual-precipitation/'],
-    ['--prefix', 'app/ranking/annual-clear-days/'],
+    ['--prefix', 'app/ranking/general-hospital-count/'],
     ['--prefix', 'app/ranking/annual-precipitation/'],
     ['--prefix', 'app/ranking-items/'],
   ]);
@@ -179,12 +181,12 @@ test('ranking scope fetches official observations before exact stats and derived
 });
 
 test('national series is pushed after observations and before ranking snapshots, only for keys that have one', () => {
-  const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanKey: 'annual-clear-days' });
+  const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanKey: 'general-hospital-count' });
   assert.equal(result.status, 0, result.stderr);
   const prefixes = puts(result).map(args => args.at(-1));
   // 観測値 2 件の後、ranking の 3 件の前に 1 件だけ (系列の無い annual-precipitation は送らない)
   assert.equal(prefixes.length, 6);
-  assert.equal(prefixes.indexOf('app/japan/annual-clear-days/'), 2);
+  assert.equal(prefixes.indexOf('app/japan/general-hospital-count/'), 2);
   assert.equal(prefixes.filter(prefix => prefix.startsWith('app/japan/')).length, 1);
   assert.ok(puts(result)[2].includes('--allow-authoritative-overwrite'));
 });
@@ -196,7 +198,7 @@ test('failed national series refresh stops before ranking snapshots', () => {
   assert.equal(puts(result).length, 2);
 });
 
-for (const metric of ['', '../key', 'annual-clear-days,', 'annual-clear-days,annual-clear-days', 'annual-clear-days\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 51 }, (_, i) => `key-${i}`).join(',')]) {
+for (const metric of ['', '../key', 'general-hospital-count,', 'general-hospital-count,general-hospital-count', 'general-hospital-count\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 51 }, (_, i) => `key-${i}`).join(',')]) {
   test(`invalid ranking scope fails before fetch and PUT: ${metric.slice(0, 55)}`, () => {
     const result = run(sequence, { REFRESH_METRIC: metric });
     assert.notEqual(result.status, 0);
@@ -205,7 +207,7 @@ for (const metric of ['', '../key', 'annual-clear-days,', 'annual-clear-days,ann
   });
 }
 
-for (const overrides of [{ REFRESH_SINCE: '2024-01-01' }, { REFRESH_ALLOW_EMPTY: 'annual-clear-days' }, { MIGRATE_LEGACY_RECIPES: 'true' }]) {
+for (const overrides of [{ REFRESH_SINCE: '2024-01-01' }, { REFRESH_ALLOW_EMPTY: 'general-hospital-count' }, { MIGRATE_LEGACY_RECIPES: 'true' }]) {
   test(`scoped refresh rejects incomplete fetch or cross-scope migration: ${JSON.stringify(overrides)}`, () => {
     const result = run(sequence, overrides);
     assert.notEqual(result.status, 0);
@@ -278,7 +280,7 @@ test('dispatch/schedule omission defaults to auto; request supports explicit ran
   assert.match(result.outputs, /^dry_run=false$/m);
 });
 
-for (const overrides of [{ INPUT_SNAPSHOT_SCOPE: 'invalid' }, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_METRIC: '' }, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_METRIC: 'annual-clear-days\nskip=true' }]) {
+for (const overrides of [{ INPUT_SNAPSHOT_SCOPE: 'invalid' }, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_METRIC: '' }, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_METRIC: 'general-hospital-count\nskip=true' }]) {
   test(`invalid scope cannot enter GITHUB_OUTPUT: ${JSON.stringify(overrides)}`, () => {
     const result = run(resolveInputs.run, overrides);
     assert.notEqual(result.status, 0);

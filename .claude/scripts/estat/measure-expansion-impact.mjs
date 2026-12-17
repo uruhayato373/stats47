@@ -17,6 +17,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
+import { applyMeasurement, prefectureRankingKey } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -38,31 +40,29 @@ const week = weekArg || latestWeek();
 if (!week) { console.error("GSC snapshot 週が見つかりません"); process.exit(1); }
 
 // pages.csv → key -> {imp,clk,ctr,pos}
-const rows = fs.readFileSync(path.join(SNAP_DIR, week, "pages.csv"), "utf8").split(/\r?\n/);
+const period = JSON.parse(fs.readFileSync(path.join(SNAP_DIR, week, "summary.json"), "utf8")).rolling28d;
+const rows = parseCsv(fs.readFileSync(path.join(SNAP_DIR, week, "pages.csv"), "utf8"));
 const gscByKey = new Map();
-for (let i = 1; i < rows.length; i++) {
-  const cols = rows[i].split(",");
-  if (cols.length < 5 || !cols[0].includes("/ranking/")) continue;
-  const key = cols[0].split("/ranking/")[1].replace(/\/$/, "");
-  gscByKey.set(key, {
-    impressions: Number(cols[2]) || 0, clicks: Number(cols[1]) || 0,
-    ctr: Number(cols[3]) || 0, position: Number(cols[4]) || 0,
-  });
+for (const row of rows) {
+  const key = prefectureRankingKey(row.page);
+  if (!key) continue;
+  const fields = ["impressions", "clicks", "ctr", "position"];
+  if (fields.some(f => !row[f]?.trim() || !Number.isFinite(Number(row[f])) || Number(row[f]) < 0))
+    throw new Error("GSC 数値不正 " + key);
+  gscByKey.set(key, Object.fromEntries(fields.map(f => [f, Number(row[f])])));
 }
 
 const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
 let measured = 0, withTraffic = 0;
 for (const e of q.queue) {
-  if (!e.key || (e.status !== "published" && e.status !== "measured" && e.status !== "generated")) continue;
-  const g = gscByKey.get(e.key);
-  if (!g) continue;
-  e.gsc = { ...g, week };
-  if (e.status === "published" || e.status === "measured") e.status = "measured";
+  if (!e.key || (e.status !== "published" && e.status !== "measured")) continue;
+  applyMeasurement(e, period, week, gscByKey.get(e.key));
+  if (!e.gsc) continue;
   measured++;
-  if (g.impressions > 0) withTraffic++;
+  if (e.gsc.impressions > 0) withTraffic++;
 }
 q.measuredAt = process.env.EXPANSION_QUEUE_NOW || new Date().toISOString();
 q.measuredWeek = week;
 fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1));
-console.log(`計測 (${week}): 公開済で GSC 一致 ${measured} 件 / うち流入あり ${withTraffic} 件`);
+console.log(`計測 (${week}): 公開済で GSC 一致 ${measured} 件 / うち表示あり ${withTraffic} 件`);
 console.log("→ build-expansion-queue を再実行すると categoryTraffic に反映され、流入カテゴリの pending が優先される");

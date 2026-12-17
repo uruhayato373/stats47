@@ -5,12 +5,21 @@ import type { Assessment } from '../sns-assessment';
 import { recordedSnsMetrics } from './post-trace';
 import { experimentResults } from '@stats47/ops/sns/lib/experiments.mjs';
 import { datasetPath } from '../../../../config/datasets.mjs';
-import { loadAll } from './posts-store';
+import {
+  addDays,
+  jstDateOf,
+  isoWeekOf,
+  isoWeekRange,
+} from '@stats47/ops/metrics/periods.mjs';
+import { loadAll, type Post } from './posts-store';
 import { SITE } from './project-root';
-import { fileExists, readJson, statePath, wrap } from './state-io';
+import { buildUtmForDomain } from '@stats47/ops/sns/sns-utm.cjs';
+import { snsReferrals, taggedAt } from './sns-referrals';
+import { fileExists, hasError, readJson, statePath, wrap } from './state-io';
 
 export type Trial = {
   series: 'map' | 'race' | 'timeline' | 'life' | 'quiz';
+  channel?: 'x' | 'instagram';
   ideaId: string;
   question: string;
   year: number;
@@ -18,7 +27,12 @@ export type Trial = {
   metricKeys: string[];
   review: 'pending' | 'hold' | 'still' | 'video' | 'both' | 'retired';
   note: string;
+  guide?: string;
   variants: {
+    pilot?: { proposedAt: string; text: string; profileLabel?: string };
+    headline?: string;
+    revisionOf?: string;
+    critique?: string;
     id: string;
     label: string;
     assessment?: Assessment;
@@ -33,6 +47,7 @@ interface Manifest {
     ideaId: string;
     inputHash: string;
     question: string;
+    headline?: string;
     id: string;
     sha256: string;
     file: string;
@@ -50,6 +65,7 @@ export function reviewSample(trial: Trial, variant: Trial['variants'][number]) {
       item.ideaId === trial.ideaId &&
       item.inputHash === trial.inputHash &&
       item.question === trial.question &&
+      item.headline === variant.headline &&
       item.id === variant.id &&
       item.file === name
   );
@@ -68,39 +84,218 @@ export function reviewSample(trial: Trial, variant: Trial['variants'][number]) {
   };
 }
 
+export function destination(key: string, series: Trial['series']) {
+  return SITE + (series === 'map' ? '/municipalities' : '') + '/ranking/' + key;
+}
+
+// A shared profile link is measured once per ranking. Never attach it to an individual reel.
+export function trialLinks(
+  trial: Trial,
+  report: ReturnType<typeof snsReferrals>
+) {
+  const platform = trial.channel;
+  if (!platform) return [];
+  const key = trial.metricKeys[0];
+  const map = platform === 'x';
+  const targets = map
+    ? trial.variants
+        .filter((v) => v.revisionOf)
+        .map((v) => ({
+          design: v.id,
+          label: v.label,
+          content: v.id + '-' + trial.inputHash.slice(0, 12),
+        }))
+    : [{ design: null, label: 'プロフィール共用', content: 'profile' }];
+  const reportStatus = hasError(report)
+    ? '未確認'
+    : !report.tagged
+      ? '未取得'
+      : hasError(report.tagged)
+        ? '不備あり'
+        : report.current.periodEnd + ' まで保存済み';
+  return targets.map(({ design, label, content }) => {
+    const url = buildUtmForDomain({
+      platform,
+      canonicalUrl: destination(key, trial.series),
+      domain: map ? 'buzz-map' : 'ranking',
+      domainParams: map ? { ideaId: trial.ideaId } : { rankingKey: key },
+      variant: content,
+      pinned: false,
+    });
+    const campaign = new URL(url).searchParams.get('utm_campaign');
+    const link = { design, label, url, reportStatus };
+    if (hasError(report))
+      return { ...link, status: '国内集計を確認できません', metrics: null };
+    const { tagged, current } = report;
+    const period = current.periodStart + ' 〜 ' + current.periodEnd;
+    if (hasError(tagged))
+      return {
+        ...link,
+        status: period + '　リンク別集計に不備',
+        metrics: null,
+      };
+    if (!tagged)
+      return {
+        ...link,
+        status: period + '　リンク別集計は未取得',
+        metrics: null,
+      };
+    const metrics =
+      tagged.find(
+        (row) =>
+          row.source === platform &&
+          row.campaign === campaign &&
+          row.content === content
+      ) ?? null;
+    return {
+      ...link,
+      status: period + (metrics ? '' : '　該当行なし'),
+      metrics,
+    };
+  });
+}
+
 export function snsExperiments() {
   return wrap(() => {
     const { trials } = readJson<{ trials: Trial[] }>(
       datasetPath('sns.experiments')
     );
     const linked = trials.some((t) => t.variants.some((v) => v.postIds.length));
+    const posts = linked ? loadAll() : [];
     const results = experimentResults(
       trials,
-      linked ? loadAll() : [],
+      posts,
       linked ? recordedSnsMetrics() : []
     );
-    return trials.map((trial) => ({
-      ...trial,
-      revision: sha(trial),
-      destinations: trial.metricKeys.map((key) => ({
-        key,
-        url:
-          SITE +
-          (trial.series === 'map' ? '/municipalities' : '') +
-          '/ranking/' +
+    const referrals = trials.some((t) => t.channel) ? snsReferrals() : null;
+    return trials.map((trial) => {
+      const links = referrals ? trialLinks(trial, referrals) : [];
+      return {
+        links,
+        ...trial,
+        revision: sha(trial),
+        destinations: trial.metricKeys.map((key) => ({
           key,
-      })),
-      variants: trial.variants.map((variant) => {
-        const sample = reviewSample(trial, variant);
-        return {
-          ...variant,
-          sample,
-          stale:
-            !!variant.assessment &&
-            variant.assessment.sha256 !== sample?.sha256,
-          results: results.filter((row) => variant.postIds.includes(row.id)),
-        };
-      }),
-    }));
+          url: destination(key, trial.series),
+        })),
+        variants: trial.variants.map((variant) => {
+          const sample = reviewSample(trial, variant);
+          return {
+            ...variant,
+            plan: variant.pilot
+              ? pilotPlan(trial, variant, links, posts, results)
+              : null,
+            sample,
+            stale:
+              !!variant.assessment &&
+              variant.assessment.sha256 !== sample?.sha256,
+            results: results.filter((row) => variant.postIds.includes(row.id)),
+          };
+        }),
+      };
+    });
   });
+}
+
+// 公開記録がない間は計画だけを返す。共用リンクの過去実績を今回の結果にしない。
+export function pilotPlan(
+  trial: Trial,
+  variant: Trial['variants'][number],
+  links: ReturnType<typeof trialLinks>,
+  posts: Post[],
+  results: ReturnType<typeof experimentResults>
+) {
+  const pilot = variant.pilot;
+  if (!pilot || !Number.isFinite(Date.parse(pilot.proposedAt)))
+    throw Error('配信候補日が不正です ' + trial.ideaId);
+  const x = trial.channel === 'x';
+  const link = links.find((l) => l.design === (x ? variant.id : null));
+  if (
+    !link ||
+    pilot.text.split('{{url}}').length !== (x ? 2 : 1) ||
+    x === Boolean(pilot.profileLabel)
+  )
+    throw Error('配信案の導線が不正です ' + trial.ideaId);
+  const [id] = variant.postIds;
+  const p = posts.find((post) => post.id === id);
+  const matched =
+    variant.postIds.length === 1 &&
+    p &&
+    !p.deleted_at &&
+    p.platform === trial.channel &&
+    (x
+      ? p.domain === 'buzz-map' &&
+        p.content_key === trial.ideaId &&
+        p.utm_url === link.url &&
+        p.caption?.split(/\s+/).includes(link.url)
+      : p.domain === 'ranking' &&
+        p.content_key === trial.metricKeys[0] &&
+        p.post_type === 'reel');
+  const valid =
+    matched &&
+    p.status === 'posted' &&
+    p.posted_at &&
+    Number.isFinite(Date.parse(p.posted_at)) &&
+    (x || p.external_id);
+  const scheduled = Boolean(
+    matched &&
+    p.status === 'scheduled' &&
+    p.scheduled_at &&
+    Date.parse(p.scheduled_at) === Date.parse(pilot.proposedAt)
+  );
+  const approvedDraft =
+    matched && p.status === 'draft' && p.approval?.state === 'approved';
+  const postedAt = valid ? p?.posted_at : null;
+  const start = Date.parse(postedAt || pilot.proposedAt);
+  const day = jstDateOf(start);
+  const periodEnd = addDays(isoWeekRange(isoWeekOf(day)).sunday, 6);
+  const base = {
+    ...pilot,
+    scheduled,
+    postId: matched ? p.id : null,
+    text: pilot.text.replace('{{url}}', link.url),
+    url: link.url,
+    checkAt: start + 7 * 86400000,
+    periodEnd,
+    periodStart: addDays(periodEnd, -27),
+    reviewDay: addDays(periodEnd, 7),
+  };
+  if (!postedAt)
+    return {
+      ...base,
+      social: null,
+      traffic: null,
+      status: scheduled
+        ? '予約済み・公開待ち'
+        : approvedDraft
+          ? x
+            ? '承認済み・未予約'
+            : '承認済み・未予約（再認証とプロフィールリンクの確認待ち）'
+          : variant.postIds.length
+            ? '保留・公開記録や対象リンクを確認'
+            : '未配信・予約なし',
+    };
+  const social = results.find((r) => r.id === id)?.day7 ?? null;
+  const rows = taggedAt(periodEnd);
+  const query = new URL(link.url).searchParams;
+  const traffic = Array.isArray(rows)
+    ? (rows.find(
+        (row) =>
+          row.source === trial.channel &&
+          row.campaign === query.get('utm_campaign') &&
+          row.content === query.get('utm_content')
+      ) ?? null)
+    : null;
+  const status = hasError(rows)
+    ? '保留・集計不備'
+    : !rows
+      ? '判定用GA4未取得'
+      : !traffic
+        ? '保留・該当リンクの行なし'
+        : traffic.sessions === 0
+          ? '訪問ゼロ・導線を再点検'
+          : traffic.engaged === 0
+            ? '関与なし・着地先を再点検'
+            : '関与あり・再現性を確認';
+  return { ...base, social, traffic, status, postedAt };
 }

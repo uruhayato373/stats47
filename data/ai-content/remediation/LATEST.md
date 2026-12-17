@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-08T10:41:05.562Z
-- GSC snapshot: 2026-W48 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
+- 生成: 2026-12-15T22:43:17.769Z
+- GSC snapshot: 2026-W49 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
-## サマリ (active ranking 全件 2624 件)
+## サマリ (active ranking 全件 2667 件)
 
-- ✅ done: 2624 件 (100.0% / impressions 計 216642)
+- ✅ done: 2667 件 (100.0% / impressions 計 206358)
 - ⏳ needs-regen: 0 件 (impressions 計 0)
   - 内訳: —
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **18.5 件/日** (2026-07-30 からの平均)
+- 消化ペース: **17.9 件/日** (2026-07-30 からの平均)
 - 残り 0 件 → **完了見込み 約 0 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Tue, 08 Dec 2026 04:49:09 GMT | census-population-change-5y | 110 |
-| Tue, 08 Dec 2026 04:49:09 GMT | tissue-toilet-paper-group-consumption-expenditure | 44 |
-| Tue, 08 Dec 2026 04:49:09 GMT | furniture-household-goods-budget-share-kakei | 5 |
-| Tue, 08 Dec 2026 04:49:09 GMT | national-assessment-elementary-mathematics-correct-rate | 4 |
-| Tue, 08 Dec 2026 04:49:09 GMT | natural-disaster-partially-damaged-houses | 1 |
-| Tue, 08 Dec 2026 04:49:09 GMT | mens-jacket-consumption-quantity | 0 |
-| Tue, 08 Dec 2026 04:49:09 GMT | national-assessment-elementary-japanese-correct-rate | 0 |
-| Tue, 08 Dec 2026 04:49:09 GMT | vocational-school-consumption-expenditure | 0 |
-| Tue, 08 Dec 2026 04:17:19 GMT | vacant-housing-secondary-residences | 26 |
-| Tue, 08 Dec 2026 04:17:19 GMT | single-father-employment-rate | 6 |
-| Tue, 08 Dec 2026 04:17:19 GMT | salt-intake-male-age-adjusted | 2 |
-| Tue, 08 Dec 2026 04:17:19 GMT | single-mother-households-income-400to499 | 1 |
-| Tue, 08 Dec 2026 04:17:18 GMT | public-rent-consumption-quantity | 0 |
-| Tue, 08 Dec 2026 04:17:18 GMT | transport-communication-budget-share-kakei | 0 |
-| Tue, 08 Dec 2026 04:17:17 GMT | medical-physicians-emergency-medicine | 44 |
+| Tue, 15 Dec 2026 22:42:25 GMT | flood-damage-road | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | onsen-annual-overnight-guest-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | onsen-flow-rate | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | onsen-source-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | onsen-spring-area-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | registered-tangible-cultural-property-building-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | shrine-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | temple-count | 0 |
+| Tue, 15 Dec 2026 22:24:50 GMT | traditional-building-preservation-district-count | 0 |
+| Tue, 15 Dec 2026 22:24:49 GMT | fixed-asset-tax-municipal | 144 |
+| Tue, 15 Dec 2026 22:24:49 GMT | labor-force-population-city | 143 |
+| Tue, 15 Dec 2026 22:24:49 GMT | church-count | 0 |
+| Tue, 15 Dec 2026 22:24:49 GMT | flood-casualties-total | 0 |
+| Tue, 15 Dec 2026 22:24:49 GMT | flood-damage-bridge | 0 |
+| Tue, 15 Dec 2026 22:24:49 GMT | historic-site-scenic-natural-monument-count | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

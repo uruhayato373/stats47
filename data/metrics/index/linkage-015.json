@@ -2734,10 +2734,7 @@
         "configHash": "4be9e973abc02fa4"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:healthcare",
@@ -3159,10 +3156,7 @@
         "configHash": "0752501418d1b38f"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:healthcare",
@@ -3584,10 +3578,7 @@
         "configHash": "fc0fecc84d224ea3"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:life-expectancy-65-male",
@@ -3704,10 +3695,6 @@
         {
           "pageId": "municipality-ranking:light-and-small-special-vehicle-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -5978,14 +5965,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
@@ -6026,14 +6005,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
@@ -6072,14 +6043,6 @@
         {
           "pageId": "municipality-ranking:low-cost-care-home-residents",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:long-term-care",
@@ -7812,10 +7775,7 @@
         "configHash": "1f40111426838dd7"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:male-part-time-hourly-wage-pre2019",
@@ -7925,10 +7885,7 @@
         "configHash": "792410af1ec86c8e"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area:01000",
@@ -8168,10 +8125,7 @@
         "configHash": "ab1a2e1f7c073d96"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -10836,10 +10790,6 @@
         },
         {
           "pageId": "blog:manufacturing-strength-factory-size",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pharma-medical-device-production-map",
           "kind": "blog"
         },
         {

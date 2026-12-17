@@ -116,7 +116,7 @@
           2023,
           2024
         ],
-        "retrievedAt": "2026-11-14T10:09:42.986Z",
+        "retrievedAt": "2026-12-15T22:49:55.927Z",
         "tableTitle": "品目分類 品目分類（2025年改定）（総数：金額） / 品目分類 品目分類（2025年改定）（総数：数量）",
         "rows": 282,
         "areas": 47,
@@ -156,7 +156,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "1d50029b04beb3a3a5c83f447c905432f81bbfd350a256da0e8e383d56426f43"
+        "inputSha256": "ede314724302faf8f586414b43b23aa21aa5d290852e492125a5279c59278ba9"
       }
     ],
     "results": 12,
@@ -173,12 +173,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "95b3f60a1652c5b07aaf61beaec35fea268c828f7c44f5df6f8bb05ef64603be",
-        "bytes": 17498
+        "sha256": "fb12064a1b721a08032b936cdf6b9e1933ab35d5fcec0b34c448a6b11a033238",
+        "bytes": 17499
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "16a6d800facff5c4cd004ff6ac62c93e2e98d0f3b1064ee89e60a9f1445d77aa",
+        "sha256": "6c6c2d1d46c5fcfd0dc45d6a2efe1751f5ea11b4ab25ccc666e4ed725aa37d78",
         "bytes": 1457
       },
       {
@@ -218,12 +218,12 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "fe8f00f26dd6863f46b2655558041ef85df7774190a47fc789d8ce1ceefce95a",
-        "bytes": 111117
+        "sha256": "7c5585c09d34297e41acb0198b5596785b60c6bd8be2a451694eb52bc1ae031a",
+        "bytes": 119800
       },
       {
         "file": "inputs/capital-city-beef.json",
-        "sha256": "1d50029b04beb3a3a5c83f447c905432f81bbfd350a256da0e8e383d56426f43",
+        "sha256": "ede314724302faf8f586414b43b23aa21aa5d290852e492125a5279c59278ba9",
         "bytes": 1121303
       },
       {
@@ -233,8 +233,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "f722bc653103842af0bcb294845eca64cd418327da7cb6a4622474f1c1ea7e55",
-        "bytes": 305919
+        "sha256": "7291914861c6a826bfb095538e7ecabbd418f3a5cb1df884fb85946007ddc573",
+        "bytes": 314653
       }
     ]
   },

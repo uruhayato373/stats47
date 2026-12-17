@@ -94,7 +94,7 @@ export function SiteHeader() {
           orientation="vertical"
           className="mx-1 h-4 data-[orientation=vertical]:self-center max-lg:hidden"
         />
-        <form onSubmit={handleSearch} role="search" className="hidden sm:block">
+        <form onSubmit={handleSearch} role="search" aria-label="サイト内検索" className="hidden sm:block">
           <div className="relative flex w-xs items-center">
             <Search
               aria-hidden="true"

@@ -206,7 +206,7 @@ describe('RailLinksCard', () => {
         items={ITEMS}
       />
     );
-    const nav = screen.getByRole('navigation', { name: 'カード内リンク' });
+    const nav = screen.getByRole('navigation', { name: '記事' });
     expect(nav.className).toContain('grid-cols-[repeat(auto-fit,minmax(min(100%,20rem),1fr))]');
     expect(nav.className).not.toContain('@container');
   });

@@ -21,7 +21,7 @@ import { RankingMapChartClient } from "../RankingMapChart/RankingMapChartClient"
 import { RankingAreaDetailSheet } from "./RankingAreaDetailSheet";
 
 
-import type { RankingItem, RankingValue, RankingValueDisplay } from "@stats47/ranking";
+import type { RankingAreaScope, RankingItem, RankingValue, RankingValueDisplay } from "@stats47/ranking";
 
 
 /** 開いている県を URL に残す名前 (?pref=13)。canonical はクエリを含まないページのパスなので、検索の評価は分かれない */
@@ -44,6 +44,8 @@ interface RankingVisualizationSectionProps {
     activeRankingItem: RankingItem;
     rankingValues: RankingValue[];
     areaType: AreaType;
+    /** 47 行が県の値か県庁所在市の値か。省略時は都道府県 */
+    areaScope?: RankingAreaScope;
     headerActions?: ReactNode;
     cardFooter?: ReactNode;
     isPending?: boolean;
@@ -74,6 +76,7 @@ export function RankingVisualizationSection({
     activeRankingItem,
     rankingValues,
     areaType,
+    areaScope,
     headerActions,
     cardFooter,
     isPending = false,
@@ -82,7 +85,7 @@ export function RankingVisualizationSection({
     onSelectArea,
     valueDisplay,
 }: RankingVisualizationSectionProps) {
-    const unitLabel = areaType === "city" ? "市区町村" : "都道府県";
+    const unitLabel = areaType === "city" ? "市区町村" : areaScope?.name ?? "都道府県";
 
     // 県の詳細パネル (都道府県のときだけ)。表と同じ行の計算を使う
     const detailRows = useMemo(
@@ -119,6 +122,7 @@ export function RankingVisualizationSection({
     return (
         <ChartPanel
             title={title ?? `${unitLabel}別ランキング`}
+            headingLevel={2}
             icon={<MapIcon />}
             action={headerActions}
             // 集計条件があるときだけ補足を置き、空の線と余白を作らない。
@@ -141,6 +145,7 @@ export function RankingVisualizationSection({
                         rankingItem={activeRankingItem}
                         rankingValues={rankingValues}
                         areaType={areaType}
+                        areaLabel={unitLabel}
                         bare
                         colorViewSwitch
                         mapClassName="h-full"
@@ -153,6 +158,7 @@ export function RankingVisualizationSection({
                     <RankingDataTable
                         rankingValues={rankingValues}
                         rankingItem={rankingItem}
+                        areaScope={areaScope}
                         bare
                         onSelectArea={areaType === "prefecture" ? (code) => openDetail(code, "table") : undefined}
                         selectedAreaCode={detailAreaCode ?? highlightAreaCode}
@@ -164,6 +170,7 @@ export function RankingVisualizationSection({
                 <RankingAreaDetailSheet
                     rankingItem={activeRankingItem}
                     rows={detailRows}
+                    areaScope={areaScope}
                     areaCode={detailAreaCode}
                     onAreaChange={(code, via) => openDetail(code, via === "step" ? "detail_sheet" : "table")}
                     valueDisplay={valueDisplay}

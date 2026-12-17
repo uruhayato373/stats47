@@ -1858,10 +1858,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:forestry-timber",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:cultivated-area",
           "kind": "ranking"
         },
@@ -4457,10 +4453,6 @@
         {
           "pageId": "area:47000",
           "kind": "area"
-        },
-        {
-          "pageId": "blog:savings-balance-gap",
-          "kind": "blog"
         },
         {
           "pageId": "ranking:current-savings-balance-multi-person-households",
@@ -10658,10 +10650,7 @@
         "configHash": "fbdf16fffa4145b0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:dementia-death-rate-prefecture-gap",
@@ -11968,10 +11957,7 @@
         "configHash": "b2c97becb086f077"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -12317,10 +12303,7 @@
         "configHash": "cbb0311af56ac1e1"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",

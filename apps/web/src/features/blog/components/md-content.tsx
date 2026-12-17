@@ -24,6 +24,8 @@ import { AdRow, type AdRowCell } from "@/features/ads";
 import type { AffiliateCategory } from "@/features/ads/constants/affiliate-category";
 
 
+import { isRetiredPath } from "@/lib/retired-path";
+
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
 import { injectAdRows } from "../lib/ad-row-positions";
@@ -101,6 +103,8 @@ function makeMdComponents(
         },
 
         a: ({ href, children, ...props }: ComponentProps & { href?: string }) => {
+            // 廃止したページへのリンクは文字だけにする
+            if (typeof href === "string" && isRetiredPath(href)) return <>{children}</>;
             const isExternal = typeof href === "string" && href.startsWith("http");
             if (isExternal) {
                 return (
@@ -277,7 +281,7 @@ function makeMdComponents(
 
         // 図に属する導線なので上は詰め (直上の図・出典行との間)、下は次の本文と切り離す。
         "source-link": ({ href, children }: ComponentProps & { href?: string }) =>
-            href ? (
+            href && !isRetiredPath(href) ? (
                 <span className="google-anno-skip mb-8 mt-4 block not-prose">
                     <RankingLinkCard href={href}>{children}</RankingLinkCard>
                 </span>

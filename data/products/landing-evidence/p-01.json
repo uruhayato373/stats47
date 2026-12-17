@@ -140,7 +140,7 @@
           2015,
           2020
         ],
-        "retrievedAt": "2026-11-14T09:37:45.859Z",
+        "retrievedAt": "2026-12-15T22:46:11.794Z",
         "tableTitle": "Ａ　人口・世帯",
         "rows": 1410,
         "areas": 47,
@@ -202,7 +202,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "d36a311afc938f2e0f52da740159ff981d48e8396156eb3cb991b7e34eae85bf"
+        "inputSha256": "f52f74a4f6df7b699224f7300162f5e357d796e9be9eaf9f7cfd465756cd3edd"
       },
       {
         "id": "municipality-census",
@@ -253,7 +253,7 @@
           2015,
           2020
         ],
-        "retrievedAt": "2026-11-14T09:38:00.427Z",
+        "retrievedAt": "2026-12-15T22:46:23.177Z",
         "tableTitle": "Ａ　人口・世帯",
         "rows": 52230,
         "areas": 1741,
@@ -315,7 +315,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "09f8f4dbf2b6138a1adcc570b98e8be03c87d32a8e8bdf8c39cbff53ea7c4e38"
+        "inputSha256": "79aeccd6421a5c24c5a3bc088c23c465a07ba1355af048f74d653239c4b86499"
       },
       {
         "id": "prefecture-flows",
@@ -357,7 +357,7 @@
           2022,
           2023
         ],
-        "retrievedAt": "2026-11-14T09:38:03.772Z",
+        "retrievedAt": "2026-12-15T22:46:25.306Z",
         "tableTitle": "Ａ　人口・世帯",
         "rows": 1692,
         "areas": 47,
@@ -463,7 +463,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "c8527c476588135805b48431f75119f4175a6e9002d207038ae5f421f9cfe0ee"
+        "inputSha256": "3749bc2ee0cfd44826e7c9f02ecb8853b796cf7bbec56ca68e9977a6095be2a7"
       }
     ],
     "results": 5349,
@@ -480,12 +480,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "feecdcc52447859eebd2637d9e9e296dde9a7e781a51894879301095be032e3a",
+        "sha256": "64598616709beef098671b54666f71b8a46b4f50dad3262eb7af83f868881185",
         "bytes": 1947108
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "4f45826111d209389a4e886cca9dc59fdfc9886a84ccb8a7cdd26e9b6b030681",
+        "sha256": "022cdc71024ccfe87ecc93ce5f255db3c1511e0f8ed717c17b58622bd2cd7d4b",
         "bytes": 9604
       },
       {
@@ -495,8 +495,8 @@
       },
       {
         "file": "analysis-plan.json",
-        "sha256": "901b50acd8cae2fcdb030115acfe88e52717aaf6dfc46eb94b9995b646b90e5f",
-        "bytes": 27275
+        "sha256": "631723fb953de8654ef91b822014bd712c25e284f90b7437dddcaba514ebd69d",
+        "bytes": 27232
       },
       {
         "file": "figure-specs.json",
@@ -515,13 +515,13 @@
       },
       {
         "file": "images/national-municipality-change.png",
-        "sha256": "1e91efbcdefdb71cbd3e7972d80bfadf85e6c89e094afd56f7cee3063f86d613",
-        "bytes": 222994
+        "sha256": "a9d33dd133dd84b30763b63a687af6524093087b74de78e4c51fe643e2c7828f",
+        "bytes": 223430
       },
       {
         "file": "images/municipality-change.png",
-        "sha256": "6429c6d976ac490aa9fcbb9ac715f85e1ff74d227df724d14dd612058244b024",
-        "bytes": 171501
+        "sha256": "82d11396337254b7c941d00d73e47e4639431237bd4cd9c23e5e7fe377aa65e2",
+        "bytes": 171595
       },
       {
         "file": "images/population-household-trend.png",
@@ -545,18 +545,18 @@
       },
       {
         "file": "images/elderly-single-household-map.png",
-        "sha256": "0da066693533e5f35e5ce1b870bccf19e779383cc0aa65ed8a0abb8d43993a8a",
-        "bytes": 223802
+        "sha256": "6d64eb0157191539b89591c2bb53ff90233e2e47502cc70b5b535116c5e7fa4d",
+        "bytes": 223907
       },
       {
         "file": "images/elderly-couple-household-map.png",
-        "sha256": "5249b338d63b98ea0c54c3ea39b8d9bfadfd3e6a436e88b534ed48949e47e467",
-        "bytes": 230459
+        "sha256": "76684a72c6ad04e862cc966beb9d158d28dca80e6c64bfc8fcf01d323a1e9cb4",
+        "bytes": 230351
       },
       {
         "file": "images/municipal-single-household-map.png",
-        "sha256": "5df952c23113f69339545fae3f3a756a9b06734d7af607bbb606a86ae7fdd9b2",
-        "bytes": 160118
+        "sha256": "98eefc60f50cd63e054d5dee39aa7fad3bc5d1632af758b62818a0f7db810c92",
+        "bytes": 160297
       },
       {
         "file": "images/population-flow-trend.png",
@@ -565,22 +565,22 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "91778732dfc2bb73ab9e7cb487cb923875cd60e57fa7f5d7312d337e2565d7b6",
-        "bytes": 115075
+        "sha256": "84a1844b82f6e568a6b39605c5c9332e20ccd5d1ebefc1017f948f2f6f33cad1",
+        "bytes": 124621
       },
       {
         "file": "inputs/prefecture-census.json",
-        "sha256": "d36a311afc938f2e0f52da740159ff981d48e8396156eb3cb991b7e34eae85bf",
+        "sha256": "f52f74a4f6df7b699224f7300162f5e357d796e9be9eaf9f7cfd465756cd3edd",
         "bytes": 1790436
       },
       {
         "file": "inputs/municipality-census.json",
-        "sha256": "09f8f4dbf2b6138a1adcc570b98e8be03c87d32a8e8bdf8c39cbff53ea7c4e38",
+        "sha256": "79aeccd6421a5c24c5a3bc088c23c465a07ba1355af048f74d653239c4b86499",
         "bytes": 38134879
       },
       {
         "file": "inputs/prefecture-flows.json",
-        "sha256": "c8527c476588135805b48431f75119f4175a6e9002d207038ae5f421f9cfe0ee",
+        "sha256": "3749bc2ee0cfd44826e7c9f02ecb8853b796cf7bbec56ca68e9977a6095be2a7",
         "bytes": 3172426
       },
       {
@@ -590,8 +590,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "94127a8b719365f76284ebbc391a4a4d07844cc68b898e2459831dcf285bad23",
-        "bytes": 4933400
+        "sha256": "2fdfc7c14ceac16412ecd07064b51de821a7cdadf90e2b9d7ae981fa2a311378",
+        "bytes": 4944948
       }
     ]
   },

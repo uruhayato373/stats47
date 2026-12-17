@@ -91,10 +91,7 @@ export default async function RankingKeyPage({
 
   return (
     <>
-      <RankingPageHeadAssets
-        structuredData={model.structuredData}
-        faqStructuredData={model.faqStructuredData}
-      />
+      <RankingPageHeadAssets structuredData={model.structuredData} />
       <RankingPageClientShell
         rankingKey={rankingKey}
         model={model}

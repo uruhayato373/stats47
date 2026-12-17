@@ -41,9 +41,8 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 
 1. **キュー最新化**: `node .claude/scripts/estat/build-expansion-queue.mjs`
    (候補プール `data/estat/ssds-candidates.json` × 既存 config を突合、需要スコア + 状態 upsert)
-2. **次バッチ選定**: `--next N` で pending 上位を取得 (score 降順・細分除外)。**計測後は categoryTraffic が
-   高いカテゴリの pending が自動で上位に来る** = 流入が付いた系統を深掘り。
-   - ★初回は「まず ~46 本の公開・計測が先」。**流入実測が出るまで大量生成しない** (thin-content 回避)。
+2. **次バッチ選定**: 管理画面 `/data/expansion` で確認し、`--next N` で検査済みの候補を取る。最新の確定28日で県版の表示があるカテゴリに限る。0件のときは生成しない。検査前の `--preview N` は調査用。
+   - `levelGap` は既存の市区町村指標への県版追加。`/expand-rankings` の手順で確認用の変更案を再出力し、年範囲・集計定義・既存の市区町村データを照合する。新規キーは作らない。
 3. **config 生成**: spec JSON を書き `node .claude/scripts/estat/gen-ssds-configs.mjs <spec.json>`
    → `build:registry` → `validate:config` / `validate:years`。生成器は subtitle 自動分離・dup/GONE/正規化重複を skip。
    - key は英語 kebab (SEO)。GONE 衝突・dup-title (lint は括弧内全除去で正規化・subtitle 無しのみ error) に注意。
@@ -51,7 +50,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 4. **投入**: `data-ingester` に委譲 (page-data-batch → R2 `app/stats/<key>/values.json`)。
 5. **公開**: `ranking-publisher` に委譲 (generate-ranking-items → KNOWN/SITEMAP 再生成 → deploy → 本番 200 実測)。
    → `--mark-published <key>`。**デプロイは溜めて 1 回** (branch-workflow / no-deploy-per-iteration)。
-6. **計測**: 公開 4 週後、`gsc-analyst` が GSC 取得 → `node .claude/scripts/estat/measure-expansion-impact.mjs`
+6. **計測**: 公開追跡開始日の翌日から 28 日分が確定後、保存済みの GSC を確認 → `node .claude/scripts/estat/measure-expansion-impact.mjs`
    でキューに gsc 反映 → build 再実行で categoryTraffic 更新。**流入ゼロのカテゴリは pending を止める**。
 
 ## 禁止事項

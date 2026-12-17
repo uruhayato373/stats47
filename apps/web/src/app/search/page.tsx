@@ -2,12 +2,11 @@
  * 検索ページ（Server Component）
  *
  * URL パラメータ ?q= が存在する場合、サーバーサイドで検索を実行し
- * 初期結果を HTML に含める。クローラーが検索結果をインデックスできる。
- * インタラクティブな検索・フィルタリングはクライアント側で処理。
+ * 結果を HTML に含める。検索と絞り込みの操作は URL を進めるだけで、結果は常にここが URL から作る。
  */
 import { PageShell, PageHeader } from "@/components/layout";
 
-import { SearchPageClient, type ContentType } from "@/features/search";
+import { SearchPageClient, type ContentType, type SearchFilterState } from "@/features/search";
 import { getSearchIndexMeta, searchDocumentsServer } from "@/features/search/server";
 
 import { generateOGMetadata } from "@/lib/metadata/og-generator";
@@ -61,19 +60,16 @@ export default async function SearchPage({ searchParams }: PageProps) {
     type === "blog" || type === "ranking" || type === "municipality-ranking"
       ? (type as ContentType)
       : undefined;
-  const parsedTags = tags
-    ? tags.split(",").filter(Boolean)
-    : undefined;
+  const isBlog = parsedType === "blog";
+  const filters: SearchFilterState = {
+    type: parsedType ?? "all",
+    category: isBlog ? undefined : category,
+    tags: isBlog && tags ? tags.split(",").filter(Boolean) : [],
+    year: isBlog ? year : undefined,
+    month: isBlog && year ? month : undefined,
+  };
 
-  const initialResults = q
-    ? searchDocumentsServer(q, {
-        type: parsedType,
-        category: parsedType !== "blog" ? category : undefined,
-        tags: parsedType === "blog" ? parsedTags : undefined,
-        year: parsedType === "blog" ? year : undefined,
-        month: parsedType === "blog" ? month : undefined,
-      }).results
-    : [];
+  const results = q ? searchDocumentsServer(q, { ...filters, type: parsedType }).results : [];
 
   const filterMeta = getSearchIndexMeta();
 
@@ -81,17 +77,13 @@ export default async function SearchPage({ searchParams }: PageProps) {
     <PageShell>
       <PageHeader
         title={q ? `「${q}」の検索結果` : "サイト内検索"}
-        description={buildResultsSummary(q, initialResults.length)}
+        description={buildResultsSummary(q, results.length)}
       />
 
       <SearchPageClient
-        initialResults={initialResults}
-        initialQuery={q || ""}
-        initialType={parsedType ?? "all"}
-        initialCategory={category}
-        initialTags={parsedTags}
-        initialYear={year}
-        initialMonth={month}
+        results={results}
+        query={q ?? ""}
+        filters={filters}
         filterMeta={filterMeta}
       />
     </PageShell>

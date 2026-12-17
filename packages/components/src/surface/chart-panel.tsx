@@ -28,12 +28,14 @@ export interface ChartPanelProps {
   footer?: ReactNode;
   className?: string;
   contentClassName?: string;
+  /** 見出しの階層。ページの題 (h1) のすぐ下に置くパネルは 2 にして、h1 から h3 へ飛ばさない。見た目は変わらない */
+  headingLevel?: 2 | 3;
 }
 
 /**
  * タイトル付きチャート/地図の枠 (部品の種類「パネル」)。テンプレートの Card 構成
  * (CardHeader / CardTitle / CardDescription / CardAction / CardContent) で描く。
- * 見出しは h3 として CardTitle の中に置き、領域は見出し・説明で命名する。
+ * 見出しは h3 (headingLevel で h2) として CardTitle の中に置き、領域は見出し・説明で命名する。
  *
  * 寸法は Card 部品が見本 (docs/01_技術設計/04_デザインシステム.md「見本の実測値と部品の仕様」) の値で持つ:
  * 見出し行は上 16px (Card の py-4)、題は 16px / 22px・500、本文は 14px で見出しから 16px。題名と本文を線で分けない (2026-11-01)。
@@ -57,7 +59,9 @@ export function ChartPanel({
   footer,
   className,
   contentClassName,
+  headingLevel = 3,
 }: ChartPanelProps) {
+  const Heading = `h${headingLevel}` as const;
   const hasHeader = (title && !hideTitle) || description || action || icon;
   const generatedId = useId();
   const titleId = title ? `${id ?? generatedId}-title` : undefined;
@@ -89,9 +93,9 @@ export function ChartPanel({
                 </span>
               )}
               {title && !hideTitle && (
-                <h3 id={titleId} className="min-w-0 font-medium text-foreground">
+                <Heading id={titleId} className="min-w-0 font-medium text-foreground">
                   {title}
-                </h3>
+                </Heading>
               )}
             </CardTitle>
           )}
@@ -108,9 +112,9 @@ export function ChartPanel({
         </CardHeader>
       )}
       {title && hideTitle && (
-        <h3 id={titleId} className="sr-only">
+        <Heading id={titleId} className="sr-only">
           {title}
-        </h3>
+        </Heading>
       )}
       <CardContent className={contentClassName}>{children}</CardContent>
       {footer && (

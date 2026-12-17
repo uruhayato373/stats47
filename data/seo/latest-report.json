@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "period": {
-    "periodStart": "2026-12-05",
-    "periodEnd": "2026-12-11",
+    "periodStart": "2026-12-06",
+    "periodEnd": "2026-12-12",
     "windowDays": 7
   },
-  "inputHash": "dfabd4a9a8ca01ca9ba0f098b5e69496e6d79da9d6efa509a7127aa018d4a0bf",
+  "inputHash": "e1d9ec915c42a1c87ab6c3b5f71618cf3535c933fd24d4d1be87c05797b2ee98",
   "movements": [
     {
       "keyword": "千葉県市町村人口",
@@ -27,24 +27,6 @@
       "change": -80
     },
     {
-      "keyword": "インバウンド 伸び 率 都 道府県",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 20,
-      "after": 98,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -78
-    },
-    {
-      "keyword": "最低 賃金 神奈川",
-      "targetPath": "/areas/14000/labor-wages",
-      "before": 4.5,
-      "after": 74,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": -69.5
-    },
-    {
       "keyword": "空き家率ランキング",
       "targetPath": "/municipalities/ranking/vacant-housing-ratio",
       "before": 74.5,
@@ -52,6 +34,15 @@
       "beforeImpressions": 2,
       "impressions": 1,
       "change": 68.5
+    },
+    {
+      "keyword": "餃子 消費量",
+      "targetPath": "/ranking/gyoza-frozen-consumption-expenditure",
+      "before": 77,
+      "after": 10,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 67
     },
     {
       "keyword": "警察 給料",
@@ -63,6 +54,42 @@
       "change": -66
     },
     {
+      "keyword": "公衆電話数",
+      "targetPath": "/blog/public-phone-count-per-1000-prefecture-gap",
+      "before": 3,
+      "after": 68,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -65
+    },
+    {
+      "keyword": "最低 賃金 全国",
+      "targetPath": "/survey/minimum-wage",
+      "before": 66,
+      "after": 2,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 64
+    },
+    {
+      "keyword": "製造品出荷額 ランキング",
+      "targetPath": "/blog/manufacturing-shipment-prefecture-ranking",
+      "before": 86,
+      "after": 24,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 62
+    },
+    {
+      "keyword": "財政力指数",
+      "targetPath": "/ranking/fiscal-strength-index-prefecture",
+      "before": 7,
+      "after": 68,
+      "beforeImpressions": 1,
+      "impressions": 2,
+      "change": -61
+    },
+    {
       "keyword": "小平市 人口",
       "targetPath": "/areas/13000/cities/13211",
       "before": 7,
@@ -70,45 +97,18 @@
       "beforeImpressions": 2,
       "impressions": 2,
       "change": -60.5
-    },
-    {
-      "keyword": "警察官 年収ランキング",
-      "targetPath": "/ranking/avg-salary-police-prefecture",
-      "before": 3,
-      "after": 62,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -59
-    },
-    {
-      "keyword": "平均身長 都道府県",
-      "targetPath": "/ranking/average-height-primary-school-fifth-grade-male",
-      "before": 7,
-      "after": 63,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -56
-    },
-    {
-      "keyword": "日本 水害 ランキング",
-      "targetPath": "/blog/flood-damage-total-prefecture-gap",
-      "before": 9,
-      "after": 65,
-      "beforeImpressions": 4,
-      "impressions": 1,
-      "change": -56
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
-    "targetPath": "/ranking/public-bath-count",
-    "rank": 5.63063063063063,
-    "impressions": 111,
-    "clicks": 0,
+    "keyword": "地方交付税を最も受け取っている都道府県は？",
+    "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
+    "rank": 4.434798270893372,
+    "impressions": 2776,
+    "clicks": 10,
     "group": 5,
     "previousMethod": null,
-    "editableFile": "data/metrics/public-bath-count.ts"
+    "editableFile": "data/metrics/local-allocation-tax-ratio-pref-finance.ts"
   },
   "observing": [],
   "pendingPublication": [

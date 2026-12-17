@@ -24,3 +24,28 @@ export function mixColor(color: string, to: string, t: number) {
 }
 /** `#rrggbb` form of an `#rrggbb` or `rgb(r, g, b)` colour (d3 interpolators return the latter). */
 export const toHex = (color: string) => mixColor(color, color, 0);
+
+/** Baselines of the definition line under the condition line: one line, or two in the same room. */
+export const NOTE_BASELINES = { one: [230], two: [222, 260] } as const;
+
+/**
+ * The definition line, broken in two when it would run off the frame at the smallest text size
+ * (capital-city metrics with a tie note ran past the right edge). Breaks at 「 / 」 when both halves fit;
+ * text that does not fit two lines ends in 「…」 instead of leaving the frame.
+ */
+export function splitNote(note: string, widthOf: (text: string) => number, firstWidth: number, secondWidth = firstWidth): string[] {
+  if (widthOf(note) <= firstWidth) return [note];
+  const at = note.indexOf(' / ');
+  if (at > 0 && widthOf(note.slice(0, at)) <= firstWidth && widthOf(note.slice(at + 3)) <= secondWidth) return [note.slice(0, at), note.slice(at + 3)];
+  const take = (text: string, width: number) => {
+    const chars = [...text];
+    let end = chars.length;
+    while (end > 1 && widthOf(chars.slice(0, end).join('')) > width) end -= 1;
+    // A line never starts with closing punctuation.
+    while (end > 1 && end < chars.length && '）」、。・'.includes(chars[end])) end -= 1;
+    return [chars.slice(0, end).join(''), chars.slice(end).join('')];
+  };
+  const [first, rest] = take(note, firstWidth);
+  if (widthOf(rest) <= secondWidth) return [first, rest.trimStart()];
+  return [first, `${take(rest.trimStart(), secondWidth - widthOf('…'))[0]}…`];
+}

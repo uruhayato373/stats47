@@ -38,7 +38,7 @@ type RawResult = SearchDocument & {
 
 /**
  * MiniSearch の生結果をフィルタリング・ページネーション・マッピングして SearchResponse を返す。
- * search-client / search-server の共通ロジック。
+ * search-server が使う純粋な処理。
  */
 export function buildSearchResponse(
   rawResults: unknown[],

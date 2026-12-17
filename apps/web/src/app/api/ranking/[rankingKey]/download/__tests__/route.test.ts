@@ -24,6 +24,7 @@ vi.mock("@stats47/visualization/server", () => ({
 }));
 
 const { GET } = await import("../route");
+const { getRankingDownloadSeries, readRankingItemFromR2 } = await import("@stats47/ranking/server");
 
 // テスト用の NextRequest (vitest.shims.ts) は nextUrl を持たないので、既存の route テストと同じく足す
 const call = (query: string) => {
@@ -70,5 +71,19 @@ describe("GET /api/ranking/[rankingKey]/download", () => {
   it("地図形式は全基準まとめ (all-bases) を受け付けない", async () => {
     const res = await call("format=geojson&basis=all-bases");
     expect(res.status).toBe(400);
+  });
+
+  it("別の指標は元指標に登録したものだけを受け付け、題に系列の名前を添える (RANKING-DOWNLOAD-PARITY-01)", async () => {
+    const item = { rankingKey: "total-population", title: "総人口", calculation: { normalizationOptions: [{ type: "series", metric: "population-per-x", label: "X当たり", unit: "人" }] } };
+    vi.mocked(readRankingItemFromR2).mockResolvedValue({ success: true, data: item } as never);
+    vi.mocked(getRankingDownloadSeries).mockResolvedValueOnce([{ basisKey: "population-per-x", basisLabel: "X当たり", sourceMetricKey: "population-per-x", values }] as never);
+    const res = await call("format=geojson&basis=population-per-x");
+    expect(res.status).toBe(200);
+    expect((await res.json()).features[0].properties.title).toBe("総人口（X当たり）");
+    expect(getRankingDownloadSeries).toHaveBeenLastCalledWith("total-population", "prefecture", "population-per-x");
+
+    const calls = vi.mocked(getRankingDownloadSeries).mock.calls.length;
+    expect((await call("format=geojson&basis=unregistered-metric")).status).toBe(400);
+    expect(vi.mocked(getRankingDownloadSeries).mock.calls).toHaveLength(calls);
   });
 });

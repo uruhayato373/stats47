@@ -35,10 +35,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "product:data-p-02",
           "kind": "product-analysis"
         },
@@ -83,10 +79,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipalities-female",
           "kind": "ranking"
         }
@@ -127,10 +119,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipalities-male",
           "kind": "ranking"
         }
@@ -168,10 +156,6 @@
         },
         {
           "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
         {
@@ -219,10 +203,6 @@
         },
         {
           "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
         {
@@ -457,10 +437,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -507,10 +483,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -549,10 +521,6 @@
         {
           "pageId": "municipality-ranking:commuters-using-two-modes",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -596,10 +564,6 @@
         },
         {
           "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
         {
@@ -8269,10 +8233,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:engel-coefficient-prefecture-ranking",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:household-spending-before-after-inflation",
           "kind": "blog"
         },
@@ -9484,10 +9444,7 @@
         "configHash": "9e1faa4600a8f289"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",
@@ -11866,10 +11823,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:waste-recycling",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:crime-rate-per-1k",
           "kind": "ranking"
         }
@@ -12516,10 +12469,6 @@
         },
         {
           "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:waste-recycling",
           "kind": "municipality-theme"
         },
         {

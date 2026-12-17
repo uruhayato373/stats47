@@ -10,6 +10,7 @@ vi.mock('@stats47/ranking/server', () => ({
   readRankingValuesFromR2: vi.fn(),
 }));
 vi.mock('@stats47/stats-r2/readers', () => ({ readJapanSeries: readJapan }));
+vi.mock('@stats47/data-configs/geo-scope', () => ({ JAPAN_CATALOGS: { national: { metrics: Array.from({ length: 30 }, (_, i) => ({ metricKey: `metric-${i}` })) } } }));
 vi.mock('@stats47/gis/geoshape', () => ({ fetchPrefectureTopology: vi.fn(), fetchAllCitiesTopology: vi.fn() }));
 vi.mock('@stats47/data-configs/theme-catalog', () => ({ THEME_CATALOGS: {
   grouped: { metricGroups: [{ key: 'group', rankingKeys: ['value'] }] },
@@ -72,6 +73,14 @@ describe('R2 の取得の同時数と取り直し', () => {
 
     expect(Object.keys(result?.indicatorDataMap ?? {})).toHaveLength(40);
     expect(peak).toBe(24);
+  });
+
+  it('全国のテーマの台帳に無い指標は、公式の全国の系列を R2 へ取りに行かない', async () => {
+    readJapan.mockImplementation((key: string) => Promise.resolve({ metricKey: key, rows: [{ yearCode: '2024', value: 7 }] }));
+    const result = await loadThemeData(many);
+    expect(readJapan).toHaveBeenCalledTimes(30);
+    expect(result?.indicatorDataMap['metric-29'].nationalValue).toBe(7);
+    expect(result?.indicatorDataMap['metric-30'].nationalValue).toBeUndefined();
   });
 
   it('定義の取得が 1 回落ちても取り直し、その指標を落とさない', async () => {

@@ -108,7 +108,7 @@
         "years": [
           2020
         ],
-        "retrievedAt": "2026-11-14T10:09:23.700Z",
+        "retrievedAt": "2026-12-15T22:49:42.430Z",
         "tableTitle": "Ｃ　経済基盤 / Ａ　人口・世帯",
         "rows": 3482,
         "areas": 1741,
@@ -126,7 +126,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "b70701dd7dd17d372c32de782437b2745469b82647bea47cf8bbedf4c1e283c4"
+        "inputSha256": "fa002a6ee8927e25373a2321679b6ce9662fe5b050dcd87f79453ccecb098306"
       }
     ],
     "results": 1787,
@@ -143,12 +143,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "69f4b63ce8c9817509a6e550254bf37cc09845e125966e8dddf28e478161582c",
-        "bytes": 208160
+        "sha256": "573fa0b8fccf6cd0adc617feea7e8eebdc88ec1400b971c7ac4c813df921c664",
+        "bytes": 208161
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "937698244b1bbf8089c214debc1b27cc92ad006e0bc78bc308862c117689afd1",
+        "sha256": "d27daf2541f8fa1e1ea5c94aa33cd17170f2595414f3795cb65a54cbd35caa8f",
         "bytes": 1393
       },
       {
@@ -178,8 +178,8 @@
       },
       {
         "file": "images/national-municipal-sales-scale.png",
-        "sha256": "1b96bccf4072b43a58c5d3a9f4448c5e493e570a1ec1c327c01097b7039bc425",
-        "bytes": 163397
+        "sha256": "1ba1d1ea08deafc56dcd004935fce826229278846ef72eb1a586fc84a37333f7",
+        "bytes": 163823
       },
       {
         "file": "images/municipal-sales-scale.png",
@@ -188,17 +188,17 @@
       },
       {
         "file": "images/municipal-sales-per-resident.png",
-        "sha256": "af63c90faddc4b2e3f0e8758aa161ca0c725bfdf785e0290488ab58329d2a0d5",
-        "bytes": 155905
+        "sha256": "55a4b859864c682a6296c25dba7b06c67165286a8c2c444251159af1912a844a",
+        "bytes": 156176
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "f683f3a7404340d52fe7de36d66b6b1ebb9e80efe224e5f0958d4b60d1fa923c",
-        "bytes": 127472
+        "sha256": "4e3d348e70d8fe57fff4d7893dcd2874338546dd0fbf2ea81d877cf36000eb36",
+        "bytes": 137201
       },
       {
         "file": "inputs/municipal-commerce.json",
-        "sha256": "b70701dd7dd17d372c32de782437b2745469b82647bea47cf8bbedf4c1e283c4",
+        "sha256": "fa002a6ee8927e25373a2321679b6ce9662fe5b050dcd87f79453ccecb098306",
         "bytes": 14391044
       },
       {
@@ -208,8 +208,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "895d2184b225a672ccb4c5c29f42f4dd9fec9395733f0730060b4f2ebb16044f",
-        "bytes": 1274024
+        "sha256": "60cb63d9c2f1cfd241863bc7f24e767eaddff005ddec7316e9848ea19f2c613a",
+        "bytes": 1285017
       }
     ]
   },

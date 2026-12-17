@@ -3,14 +3,19 @@ import { ConsoleSidebar } from "@/components/console-nav";
 import { SiteHeader } from "@/components/site-header";
 import { SidebarInset, SidebarProvider } from "@stats47/components";
 
-import { Suspense } from "react";
-
 import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
 import type { Metadata } from "next";
 import Script from "next/script";
 
 import "./globals.css";
+
+/**
+ * 全画面をリクエストごとに描く (台帳をその場で読むローカルの道具なので静的化の得が無い)。
+ * 上部バーとメニューは useSearchParams を使う。静的なページのために Suspense で包むと、そこだけ組み立て (hydration) が
+ * 後回しになり、その間に画面を移ると移動先の現在地で描かれてサーバーの HTML と食い違う (2026-12-16 UI-FOLLOWUP-02)。
+ */
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "stats47 管理コンソール",
@@ -47,9 +52,7 @@ export default function RootLayout({
           <CloseSidebarOnNavigate />
           <ConsoleSidebar />
           <SidebarInset className="min-w-0 outline outline-border lg:peer-data-[variant=inset]:rounded-none lg:peer-data-[variant=inset]:shadow-none">
-            <Suspense fallback={<div className="h-(--header-height) border-b" aria-hidden="true" />}>
-              <SiteHeader />
-            </Suspense>
+            <SiteHeader />
             {/* 共通部品の SidebarInset は div なので、本文の main はここで置く (公開サイトの layout と同じ) */}
             <main className="@container/main flex min-w-0 flex-1 flex-col overflow-x-hidden wrap-break-word">
               <div className="mx-auto flex w-full max-w-screen-2xl flex-col gap-4 p-4">{children}</div>

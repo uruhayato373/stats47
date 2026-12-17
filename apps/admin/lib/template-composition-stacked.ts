@@ -92,7 +92,7 @@ export function renderStackedChart(chart: StackedChart, theme: ChartTheme = LIGH
   const top = sampleBodyTop(Boolean(chart.note)) + 40;
   // Legend at the bottom, in two columns unless a name would not fit half the frame.
   const frameWidth = SAMPLE_FRAME.right - SAMPLE_FRAME.left;
-  const columns = categories.some((c) => 50 + textWidth(c.label, 28) > frameWidth / 2 - 16) ? 1 : 2;
+  const columns = categories.some((c) => 50 + textWidth(c.label, TEMPLATE_MIN_FONT_SIZE) > frameWidth / 2 - 16) ? 1 : 2;
   const legendRows = Math.ceil(categories.length / columns);
   const legendTop = SAMPLE_FRAME.bodyBottom - legendRows * LEGEND_ROW + 20;
   const available = legendTop - 40 - top;
@@ -182,7 +182,7 @@ export function renderStackedAreaChart(chart: StackedChart, theme: ChartTheme = 
   let legendX: number = SAMPLE_FRAME.left, legendY = sampleBodyTop(Boolean(chart.note)) + 24;
   [...categories.keys()].reverse().forEach((i) => {
     const label = categories[i].label;
-    const width = 50 + textWidth(label, 28) + 36;
+    const width = 50 + textWidth(label, TEMPLATE_MIN_FONT_SIZE) + 36;
     if (legendX + width > SAMPLE_FRAME.right && legendX > SAMPLE_FRAME.left) { legendX = SAMPLE_FRAME.left; legendY += 48; }
     legendItems.push(`<rect x="${legendX}" y="${legendY - 26}" width="34" height="34" rx="4" fill="${colorOf(i)}"/><text x="${legendX + 50}" y="${legendY}" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${theme.ink}">${escapeXml(label)}</text>`);
     legendX += width;
@@ -191,7 +191,7 @@ export function renderStackedAreaChart(chart: StackedChart, theme: ChartTheme = 
   const lastValues = categories.map((c) => format(shareOf(c.values[groups.length - 1]!, groups.length - 1)));
   const endWidth = Math.max(...lastValues.map((v) => textWidth(v, AREA_END_SIZE)));
   const plot = {
-    left: SAMPLE_FRAME.left + Math.max(...ticks.map((t) => textWidth(tickLabel(t), 28))) + 20,
+    left: SAMPLE_FRAME.left + Math.max(...ticks.map((t) => textWidth(tickLabel(t), TEMPLATE_MIN_FONT_SIZE))) + 20,
     right: SAMPLE_FRAME.right - endWidth - 18,
     top: legendY + 80, bottom: SAMPLE_FRAME.bodyBottom - 70,
   };
@@ -210,12 +210,12 @@ export function renderStackedAreaChart(chart: StackedChart, theme: ChartTheme = 
   }).join('');
 
   // Thin the period labels to what fits the plot's width, always keeping the first and the last.
-  const labelWidth = Math.max(...groups.map((g) => textWidth(g, 28)));
+  const labelWidth = Math.max(...groups.map((g) => textWidth(g, TEMPLATE_MIN_FONT_SIZE)));
   const most = Math.max(2, Math.min(AREA_MAX_X_LABELS, Math.floor((plot.right - plot.left + labelWidth) / (labelWidth + 24))));
   const step = Math.max(1, Math.ceil((groups.length - 1) / (most - 1)));
   const kept = [...groups.keys()].filter((g) => g % step === 0 && groups.length - 1 - g >= step * 0.6);
   const xLabels = [...kept, groups.length - 1].map((g) => {
-    const half = textWidth(groups[g], 28) / 2;
+    const half = textWidth(groups[g], TEMPLATE_MIN_FONT_SIZE) / 2;
     const x = Math.min(Math.max(xAt(g), SAMPLE_FRAME.left + half), SAMPLE_FRAME.right - half);
     return `<text data-x-label="${escapeXml(groups[g])}" x="${x.toFixed(1)}" y="${plot.bottom + 52}" text-anchor="middle" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${theme.muted}">${escapeXml(groups[g])}</text>`;
   }).join('');

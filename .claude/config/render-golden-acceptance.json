@@ -3,17 +3,17 @@
   "entries": [
     {
       "path": "packages/visualization/src/shared/__tests__/__golden__/barchart-landscape.png",
-      "beforeSha256": "c826723f8d6cfcfd2b533b2fc058005542617ab78f4c44a01870028687168c28",
-      "afterSha256": "f9c4bfb5b2940af828c0b7de9d948c55e452c90d0e6fae79d51ebe6234e4bfbc",
-      "cause": "replace OS-dependent Sharp/librsvg rasterization with resvg and pinned Noto Sans JP TTF after Linux CI dropped Japanese glyphs",
-      "causeRefs": ["PR-850/run-33220861485", "@resvg/resvg-js@2.6.2"]
+      "beforeSha256": "f9c4bfb5b2940af828c0b7de9d948c55e452c90d0e6fae79d51ebe6234e4bfbc",
+      "afterSha256": "0edcd8f710d21460571b160211a14491b25be3b372b5749dcb1296b1a454b3be",
+      "cause": "value-axis ticks are thinned by readable font size (6 characters apart) so labels do not touch; bars and scale are unchanged",
+      "causeRefs": ["commit:a9682ea6f", "PR-1382/run-49912370893"]
     },
     {
       "path": "packages/visualization/src/shared/__tests__/__golden__/barchart-portrait.png",
-      "beforeSha256": "680a5225cd28c293c3371f21c113323065b84be250ba1989d0da7926b08dc16e",
-      "afterSha256": "4d9d4a4ca6d9a30b1ea3dc7fc871ca50bf3fd9922b66bd8886cacf22a548c224",
-      "cause": "replace OS-dependent Sharp/librsvg rasterization with resvg and pinned Noto Sans JP TTF after Linux CI dropped Japanese glyphs",
-      "causeRefs": ["PR-850/run-33220861485", "@resvg/resvg-js@2.6.2"]
+      "beforeSha256": "4d9d4a4ca6d9a30b1ea3dc7fc871ca50bf3fd9922b66bd8886cacf22a548c224",
+      "afterSha256": "471fa93bb6a777e9e2056d8d0f71a7f6920b136b9548e81eef1724dc8a97f8a9",
+      "cause": "value-axis ticks are thinned by readable font size (6 characters apart) so labels do not touch; bars and scale are unchanged",
+      "causeRefs": ["commit:a9682ea6f", "PR-1382/run-49912370893"]
     },
     {
       "path": "packages/visualization/src/shared/__tests__/__golden__/columnchart-landscape.png",

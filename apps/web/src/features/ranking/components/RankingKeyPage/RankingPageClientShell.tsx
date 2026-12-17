@@ -80,6 +80,7 @@ export function RankingPageClientShell({
       referenceValues={model.referenceValues}
       nationalAverageSeries={model.nationalAverageSeries}
       areaType={model.areaType}
+      areaScope={model.areaScope}
       selectedYear={model.selectedYear}
       nowYear={new Date().getFullYear()}
       municipalityLink={model.areaType === "prefecture" ? (
@@ -156,14 +157,14 @@ export function RankingPageClientShell({
           <RankingPageInsightsSection
             key="insights"
             aiContent={model.aiContent}
-            rankingName={model.rankingName}
+            areaScope={model.areaScope}
           />
         ),
         regionalAnalysis: null,
         faq: (
           <RankingPageFaqSection
             key="faq"
-            aiContent={model.aiContent}
+            faqJson={model.faqJson}
             rankingName={model.rankingName}
           />
         ),

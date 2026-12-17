@@ -78,6 +78,14 @@ describe('blog scatter as the shared type', () => {
     });
     if ('skip' in chart) throw Error(chart.skip);
     expect(chart).toMatchObject({ title: '平均給与月額と施設数', meta: '横軸 2024年・縦軸 2021年度', source: '給与調査・社会・人口統計体系', xLabel: '平均給与月額（万円）', yLabel: '施設数（施設・人口100万人当たり）' });
+    // 配信の年名が年度でも指標の定義が暦年なら「年」。片方だけ調査名を持つ同じ出典は、
+    // 両方の軸に当てはまる名前にまとめる (調査名を残すと、もう一方の軸もその調査に見える)。
+    const calendar = scatterChartFromArticleData(articleData(), {
+      x: { metric: { yearFormat: 'calendar', source: { displayName: '社会・人口統計体系' } }, year: '2005年' },
+      y: { metric: { yearFormat: 'calendar', source: { displayName: '社会・人口統計体系（社会生活基本調査）' } }, year: '2006年度' },
+      prefCodeOf, unitLabel,
+    });
+    expect(calendar).toMatchObject({ meta: '横軸 2005年・縦軸 2006年', source: '社会・人口統計体系' });
     expect(chart.note).toBeUndefined();
     expect(chart.formatX?.(450000)).toBe('45');
     const svg = renderRelationshipScatterChart(chart, CHART_THEMES.dark);

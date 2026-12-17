@@ -3,6 +3,7 @@ import {
   type GeminiTokenUsage,
 } from "./gemini-text-client";
 import { REGIONS, fetchPrefectures } from "@stats47/area";
+import { formatRankingValue, type RankingValueDisplay } from "@stats47/ranking";
 import { GEMINI_CRITIC_RESPONSE_SCHEMA } from "./gemini-content-schemas";
 
 interface GeminiCriticIssue {
@@ -25,8 +26,14 @@ export interface CriticObservedRow {
   value: number;
 }
 
-function buildCandidateConsistencyTable(observed: readonly CriticObservedRow[] | undefined): string {
+function buildCandidateConsistencyTable(
+  observed: readonly CriticObservedRow[] | undefined,
+  display?: RankingValueDisplay | null,
+): string {
   if (!observed || observed.length === 0) return "";
+  // 生成のプロンプトと同じ表示単位で書く。元の単位のままだと「15,450億円」を 1544976077 と違うとして差し戻す
+  const shown = (value: number) =>
+    display ? `${formatRankingValue(value, display.precision, display.factor)}${display.unit}` : `${value}`;
 
   const prefectures = fetchPrefectures();
   const nameToCode = new Map(
@@ -60,8 +67,8 @@ function buildCandidateConsistencyTable(observed: readonly CriticObservedRow[] |
   const total = values.reduce((sum, value) => sum + value, 0);
   const topFiveShare = total > 0 ? (topFiveSum / total) * 100 : null;
   const summary =
-    `- 観測値から算出した都道府県の単純平均=${average}; 平均より上=${above}県; 平均より下=${below}県\n` +
-    `- rank順の先頭5件合計=${topFiveSum}; 全値合計=${total}; 構成比=${topFiveShare ?? "算出対象外"}％`;
+    `- 観測値から算出した都道府県の単純平均=${shown(average)}; 平均より上=${above}県; 平均より下=${below}県\n` +
+    `- rank順の先頭5件合計=${shown(topFiveSum)}; 全値合計=${shown(total)}; 構成比=${topFiveShare ?? "算出対象外"}％`;
   const detail = rows
     .sort((a, b) => a.rank - b.rank)
     .map((row) => {
@@ -70,7 +77,7 @@ function buildCandidateConsistencyTable(observed: readonly CriticObservedRow[] |
       const regionRows = rowsByRegion.get(regionName) ?? [];
       const localPosition = regionRows.findIndex((candidateRow) => candidateRow.areaName === row.areaName) + 1;
       const tieCount = rows.filter((candidateRow) => candidateRow.rank === row.rank).length;
-      return `- ${row.areaName}: rank=${row.rank}, value=${row.value}, 同順位${tieCount}県, ${regionName}内${localPosition}/${regionRows.length}番手`;
+      return `- ${row.areaName}: rank=${row.rank}, value=${shown(row.value)}, 同順位${tieCount}県, ${regionName}内${localPosition}/${regionRows.length}番手`;
     })
     .join("\n");
   return `${summary}\n${detail}`;
@@ -80,6 +87,7 @@ export function buildGeminiCriticPrompt(
   rankingKey: string,
   candidate: unknown,
   observed?: readonly CriticObservedRow[],
+  display?: RankingValueDisplay | null,
 ): string {
   const codeToName = new Map(
     fetchPrefectures().map((prefecture) => [prefecture.prefCode, prefecture.prefName]),
@@ -90,7 +98,7 @@ export function buildGeminiCriticPrompt(
         .map((code) => codeToName.get(code) ?? code)
         .join("、")}`,
   ).join("\n");
-  const consistencyTable = buildCandidateConsistencyTable(observed);
+  const consistencyTable = buildCandidateConsistencyTable(observed, display);
   return `あなたはランキングページ解説の独立レビュアーです。生成者とは別コンテキストで審査してください。
 
 ## 生成者の制約（審査の前提）
@@ -148,12 +156,13 @@ export async function reviewAiContentWithGemini(options: {
   rankingKey: string;
   candidate: unknown;
   observed?: readonly CriticObservedRow[];
+  display?: RankingValueDisplay | null;
   apiKey: string;
   model?: string;
   maxAttempts?: number;
 }): Promise<GeminiCriticVerdict> {
   const generated = await generateContentText({
-    prompt: buildGeminiCriticPrompt(options.rankingKey, options.candidate, options.observed),
+    prompt: buildGeminiCriticPrompt(options.rankingKey, options.candidate, options.observed, options.display),
     apiKey: options.apiKey,
     model: options.model,
     responseJsonSchema: GEMINI_CRITIC_RESPONSE_SCHEMA,

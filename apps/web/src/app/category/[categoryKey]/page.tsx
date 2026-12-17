@@ -50,6 +50,7 @@ import {
   rankingTop1Label,
   readRankingItemsByCategory,
 } from '@/features/ranking/server';
+import { yearCodeOf } from '@/features/survey';
 
 import {
   ADSENSE_DISPLAY_ENABLED,
@@ -81,18 +82,6 @@ export const revalidate = 86400;
 
 interface PageProps {
   params: Promise<{ categoryKey: string }>;
-}
-
-/** latestYear JSON から yearCode を抽出 */
-function parseLatestYear(latestYear: unknown): string {
-  try {
-    const parsed =
-      typeof latestYear === 'string' ? JSON.parse(latestYear) : latestYear;
-    if (parsed?.yearCode) return parsed.yearCode;
-  } catch {
-    /* fallback */
-  }
-  return '2024';
 }
 
 export async function generateMetadata({
@@ -182,7 +171,9 @@ export default async function CategoryPage({ params }: PageProps) {
       .then((r) => (isOk(r) ? r.data : []))
       .catch(() => []),
   ]);
-  const rankingItems = isOk(rankingResult) ? rankingResult.data : [];
+  // 主データ。失敗を 0 件として扱うと下の notFound が ISR に保存される (category と同じ理由)
+  if (!isOk(rankingResult)) throw rankingResult.error;
+  const rankingItems = rankingResult.data;
   // 広告の段: 新着ブログの後・全ランキングの後・ページの最後に、AdSense 1 つを本文の幅いっぱい (上限 580px) に出す
   // (2026-11-12 オーナー決定でアフィリエイトを止め、PR を外した)。2 段目はハブ用の HUB_ROW_2 (THEMES_CONTENT はテーマの段に使う)
   const [categoryRow1, categoryRow2, categoryRow3] = composeAdRows(
@@ -194,13 +185,12 @@ export default async function CategoryPage({ params }: PageProps) {
   const topicLabelByKey = new Map(categoryTopics.map((topic) => [topic.key, topic.label]));
   // テーブル用データ
   const allItems: CategoryRankingListItem[] = rankingItems.map((item) => {
-    const latestYear = parseLatestYear(item.latestYear);
     return {
       rankingKey: item.rankingKey,
       areaType: 'prefecture',
       // 名前の組み立ては調査ハブと同じ共通関数に寄せる (小見出しを括弧で全部つなぐと長すぎて読めない。2026-11-03)
       title: metricDisplayName(item),
-      latestYear,
+      latestYear: yearCodeOf(item.latestYear) ?? '—',
       unit: item.unit,
       top1: rankingTop1Label(item),
       // 話題は R2 items.json に焼き込まれた topicKey をそのまま使う (分類の SSOT は packages/data-configs/src/topics/)
@@ -238,19 +228,16 @@ export default async function CategoryPage({ params }: PageProps) {
   // 1 回の全47件 read から、共通カード用の top / bottom / top3 と地図を導出する。
   // 旧実装の「1位 batch + 全件」の二重 read は行わない。
   const allValuesResults = await Promise.all(
-    featuredRaw.map((item) =>
-      readRankingValuesFromR2(
-        item.rankingKey,
-        'prefecture',
-        parseLatestYear(item.latestYear)
-      )
-    )
+    featuredRaw.map((item) => {
+      const yearCode = yearCodeOf(item.latestYear);
+      return yearCode ? readRankingValuesFromR2(item.rankingKey, 'prefecture', yearCode) : null;
+    })
   );
 
   const featuredItems = featuredRaw.flatMap((item, idx) => {
-    const latestYear = parseLatestYear(item.latestYear);
+    const latestYear = yearCodeOf(item.latestYear);
     const valuesResult = allValuesResults[idx];
-    if (!isOk(valuesResult) || valuesResult.data.length === 0) return [];
+    if (!latestYear || !valuesResult || !isOk(valuesResult) || valuesResult.data.length === 0) return [];
 
     const title =
       item.subtitle && !isCaveatNote(item.subtitle)
