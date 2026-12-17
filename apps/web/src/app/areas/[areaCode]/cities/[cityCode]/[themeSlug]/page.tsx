@@ -23,6 +23,7 @@ import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_T
 
 import { UrlPolicy } from '@/lib/url-policy';
 
+import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
 import { AREA_CATEGORY_TO_THEME } from '@/config/legacy-theme-redirects';
 
 import type { Metadata } from 'next';
@@ -35,8 +36,8 @@ interface PageProps {
  * 1 つの市区町村×テーマのページ (2026-10-31 オーナー決定 IA-REGION-THEME-01 の 3 段目)。
  *
  * 都道府県のテーマに対応する市区町村テーマ (`MUNICIPALITY_THEME_FOR_PREFECTURE_THEME`) の指標ごとに、この市区町村の値と、
- * 県内・全国の順位を数値タイルで並べる。約 45,900 ページになるので、最初は noindex でサイトマップにも入れない
- * (人口の多い市から段階的に出す。オーナー決定)。旧 市区町村×分野の URL は middleware が対応するテーマへ 301 する。
+ * 県内・全国の順位を数値タイルで並べる。約 45,900 ページになるので、検索とサイトマップには
+ * 人口の多い市から段階的に出す (範囲は `config/city-theme-index-stage.ts`。オーナー決定)。旧 市区町村×分野の URL は middleware が対応するテーマへ 301 する。
  */
 /**
  * オンデマンド ISR（24時間）。generateStaticParams は **空配列** を返す (キー列を返さない)。
@@ -71,8 +72,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description: `${context.pref.areaName}${context.cityShortName}の${theme.title}の指標を、県内・全国の順位とあわせて並べます。`,
-    // 約 45,900 ページの中身の薄いページを一度に出さない (オーナー決定 2026-10-31)。人口の多い市から段階的に外す
-    robots: 'noindex, follow',
+    // 人口の多い市から段階的に検索に出す (オーナー決定 2026-10-31・範囲は city-theme-index-stage.ts)
+    robots: isCityThemeIndexable(cityCode, themeSlug) ? 'index, follow' : 'noindex, follow',
     alternates: { canonical: hrefFor('city-theme', { areaCode, cityCode, themeSlug }) },
   };
 }

@@ -19,6 +19,7 @@ import { describe, it, expect, vi } from "vitest";
 
 import { PUBLISHABLE_CITIES } from "@/features/area-profile/constants/publishable-cities";
 
+import { isCityThemeIndexable } from "@/config/city-theme-index-stage";
 import { SITEMAP_BLOG_ENTRIES, SITEMAP_SURVEY_IDS, SITEMAP_TAG_ENTRIES } from "@/config/sitemap-blog-entries";
 import { SITEMAP_RANKING_LASTMOD } from "@/config/sitemap-ranking-lastmod";
 import { SITEMAP_SEGMENTS } from "@/config/sitemap-segments";
@@ -106,13 +107,18 @@ describe("sitemap ビルド時フォールバック (R2 が空でも空にしな
 
   it('cities: 実コンテンツを持つprofileだけを提出し、空のカテゴリURLを含めない', async () => {
     const entries = await sitemap({ id: SEGMENT_ID.cities });
+    const profiles = entries.filter((entry) =>
+      /^https:\/\/stats47\.jp\/areas\/\d{5}\/cities\/\d{5}$/.test(entry.url)
+    );
+    const themed = entries.filter((entry) => !profiles.includes(entry));
 
-    expect(entries).toHaveLength(PUBLISHABLE_CITIES.length);
-    expect(
-      entries.every((entry) =>
-        /^https:\/\/stats47\.jp\/areas\/\d{5}\/cities\/\d{5}$/.test(entry.url)
-      )
-    ).toBe(true);
+    expect(profiles).toHaveLength(PUBLISHABLE_CITIES.length);
+    // 残りは、ページの robots が index になる市×テーマだけ (noindex の URL を提出しない)
+    expect(themed.length).toBeGreaterThan(0);
+    for (const { url } of themed) {
+      const match = /^https:\/\/stats47\.jp\/areas\/\d{5}\/cities\/(\d{5})\/([a-z-]+)$/.exec(url);
+      expect(match && isCityThemeIndexable(match[1], match[2]), url).toBe(true);
+    }
     expect(entries.every((entry) => entry.lastModified === undefined)).toBe(true);
   });
 

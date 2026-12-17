@@ -41,6 +41,7 @@ import { themeHref } from '@/features/theme-dashboard/config/theme-urls';
 import { MIN_INDEXABLE_TAG_ARTICLES, UrlPolicy } from '@/lib/url-policy';
 
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
+import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
 import { SITE_ORIGIN } from '@/config/site';
 import {
   SITEMAP_BLOG_ENTRIES,
@@ -323,11 +324,20 @@ function getCityPages(): MetadataRoute.Sitemap {
   // 旧 population/economy URL は全主要チャートが空のまま 200 を返し、GSC の
   // soft 404 / crawled-not-indexed を生んだため提出しない。middleware が profile へ301する。
   // ページの正確な更新日時はこのgit定数から決定できないため、虚偽の lastmod は出さない。
-  return PUBLISHABLE_CITIES.map(({ prefectureCode, code }) => ({
+  const cityPages = PUBLISHABLE_CITIES.map(({ prefectureCode, code }) => ({
     url: `${BASE_URL}${hrefFor('city', { areaCode: prefectureCode, cityCode: code })}`,
-    changeFrequency: 'monthly',
+    changeFrequency: 'monthly' as const,
     priority: 0.5,
   }));
+  // 市区町村×テーマは、人口の多い市から段階的に出す。範囲はページの robots と同じ判定を使う
+  const cityThemePages = PUBLISHABLE_CITIES.flatMap(({ prefectureCode, code }) =>
+    [...AREA_THEME_SLUGS].filter((themeSlug) => isCityThemeIndexable(code, themeSlug)).map((themeSlug) => ({
+      url: `${BASE_URL}${hrefFor('city-theme', { areaCode: prefectureCode, cityCode: code, themeSlug })}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.4,
+    }))
+  );
+  return [...cityPages, ...cityThemePages];
 }
 
 /**
