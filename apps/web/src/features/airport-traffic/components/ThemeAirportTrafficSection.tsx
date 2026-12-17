@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseAirportTrafficSnapshot } from '../lib/airport-traffic-snapshot';
 
-import { ThemeAirportTrafficClient } from './ThemeAirportTrafficClient';
+import { ThemeAirportTrafficClientLazy } from './ThemeAirportTrafficClientLazy';
 
 export async function ThemeAirportTrafficSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -25,5 +25,5 @@ export async function ThemeAirportTrafficSection() {
         </ChartPanel>
       </div>
     );
-  return <ThemeAirportTrafficClient snapshot={snapshot} />;
+  return <ThemeAirportTrafficClientLazy snapshot={snapshot} />;
 }

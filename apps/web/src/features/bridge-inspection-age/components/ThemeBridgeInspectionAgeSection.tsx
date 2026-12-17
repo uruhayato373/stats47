@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseBridgeInspectionAgeSnapshot } from '../lib/bridge-inspection-age-snapshot';
 
-import { ThemeBridgeInspectionAgeClient } from './ThemeBridgeInspectionAgeClient';
+import { ThemeBridgeInspectionAgeClientLazy } from './ThemeBridgeInspectionAgeClientLazy';
 
 export async function ThemeBridgeInspectionAgeSection() {
   const snapshot = await fetchFromR2AsJson<unknown>(
@@ -21,5 +21,5 @@ export async function ThemeBridgeInspectionAgeSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeBridgeInspectionAgeClient snapshot={snapshot} />;
+  return <ThemeBridgeInspectionAgeClientLazy snapshot={snapshot} />;
 }

@@ -6,7 +6,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseShelterApplicabilitySnapshot } from '../lib/shelter-applicability-snapshot';
 
-import { ThemeShelterApplicabilityClient } from './ThemeShelterApplicabilityClient';
+import { ThemeShelterApplicabilityClientLazy } from './ThemeShelterApplicabilityClientLazy';
 
 export async function ThemeShelterApplicabilitySection() {
   const raw = await fetchFromR2AsJson<unknown>(source.r2Key).catch(() => null);
@@ -24,5 +24,5 @@ export async function ThemeShelterApplicabilitySection() {
         </ChartPanel>
       </div>
     );
-  return <ThemeShelterApplicabilityClient snapshot={snapshot} />;
+  return <ThemeShelterApplicabilityClientLazy snapshot={snapshot} />;
 }

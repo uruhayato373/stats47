@@ -1,6 +1,6 @@
 import { loadFinanceCards } from '../lib/load-finance-cards';
 
-import { FinanceCardsSectionClient } from './FinanceCardsSectionClient';
+import { FinanceCardsSectionClientLazy } from './FinanceCardsSectionClientLazy';
 
 /**
  * テーマの埋め込みの章の登録簿 (THEME_SECTION_REGISTRY) に載せる、地方財政の決算カードの 2 章。
@@ -8,9 +8,9 @@ import { FinanceCardsSectionClient } from './FinanceCardsSectionClient';
  * 2026-11-12 オーナー決定: 地方財政も他のテーマと同じ共通の部品で描く (専用ページの特例をやめた)
  */
 export function ThemeFinanceOverviewSection() {
-  return <FinanceCardsSectionClient cards={loadFinanceCards()} part="finance-overview" />;
+  return <FinanceCardsSectionClientLazy cards={loadFinanceCards()} part="finance-overview" />;
 }
 
 export function ThemeFinanceSustainabilitySection() {
-  return <FinanceCardsSectionClient cards={loadFinanceCards()} part="finance-sustainability" />;
+  return <FinanceCardsSectionClientLazy cards={loadFinanceCards()} part="finance-sustainability" />;
 }

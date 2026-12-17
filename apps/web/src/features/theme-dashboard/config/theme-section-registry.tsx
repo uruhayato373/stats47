@@ -5,7 +5,6 @@ import { ThemeBridgeInspectionAgeSection } from '@/features/bridge-inspection-ag
 import { ThemeCommuteFlowSection } from '@/features/commute-flow';
 import { ThemeCulturalHeritageSection } from '@/features/cultural-heritage';
 import { ThemeDepopulatedSettlementsSection } from '@/features/depopulated-settlements';
-import { ThemeDepopulationMedicalSection } from '@/features/depopulation-medical';
 import { ThemeEarthquakeExposureSection } from '@/features/earthquake-exposure';
 import { ThemeFactoryInvestmentSection } from '@/features/factory-investment';
 import { ThemeFinanceFlowSection } from '@/features/finance-flow';
@@ -32,12 +31,11 @@ import {
 } from '@/features/population-demographics';
 import { ThemePropertyPriceDistributionSection } from '@/features/property-price-distribution';
 import { ThemeShelterApplicabilitySection } from '@/features/shelter-applicability';
-import { ThemeStationPassengersSection } from '@/features/station-passengers';
-import { ThemeSunshineMapSection } from '@/features/sunshine-map';
 import { ThemeTourismSeasonalitySection } from '@/features/tourism-seasonality';
 import { ThemeTsunamiExposureSection } from '@/features/tsunami-exposure';
 import { ThemeWaterQualitySection } from '@/features/water-quality';
 
+import { ThemeDepopulationMedicalLazy, ThemeStationPassengersLazy, ThemeSunshineMapLazy } from './theme-client-sections';
 import { ThemeKakeiAxisAssetsDebtSection, ThemeKakeiAxisFoodSpendingSection } from '../components/kakei-axis/ThemeKakeiAxisSection';
 
 /**
@@ -84,10 +82,10 @@ export const THEME_SECTION_REGISTRY: Record<string, ComponentType> = {
   'geo-station-access': ThemeGeoStationAccessSection,
   'geo-public-facility-access': ThemeGeoPublicFacilityAccessSection,
   highway: ThemeHighwayTimelineSection,
-  'station-passengers': ThemeStationPassengersSection,
-  'depopulation-medical': ThemeDepopulationMedicalSection,
+  'station-passengers': ThemeStationPassengersLazy,
+  'depopulation-medical': ThemeDepopulationMedicalLazy,
   'depopulated-settlements': ThemeDepopulatedSettlementsSection,
-  'sunshine-map': ThemeSunshineMapSection,
+  'sunshine-map': ThemeSunshineMapLazy,
 };
 
 /**

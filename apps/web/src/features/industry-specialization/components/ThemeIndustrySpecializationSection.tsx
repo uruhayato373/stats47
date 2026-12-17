@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseIndustrySpecializationSnapshot } from '../lib/industry-specialization-snapshot';
 
-import { ThemeIndustrySpecializationClient } from './ThemeIndustrySpecializationClient';
+import { ThemeIndustrySpecializationClientLazy } from './ThemeIndustrySpecializationClientLazy';
 
 export async function ThemeIndustrySpecializationSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -20,5 +20,5 @@ export async function ThemeIndustrySpecializationSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeIndustrySpecializationClient snapshot={snapshot} />;
+  return <ThemeIndustrySpecializationClientLazy snapshot={snapshot} />;
 }

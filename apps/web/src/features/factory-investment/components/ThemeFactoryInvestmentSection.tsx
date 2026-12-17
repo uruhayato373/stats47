@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseFactoryInvestmentSnapshot } from '../lib/factory-investment-snapshot';
 
-import { ThemeFactoryInvestmentClient } from './ThemeFactoryInvestmentClient';
+import { ThemeFactoryInvestmentClientLazy } from './ThemeFactoryInvestmentClientLazy';
 
 export async function ThemeFactoryInvestmentSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -13,7 +13,7 @@ export async function ThemeFactoryInvestmentSection() {
   ).catch(() => null);
   const snapshot = parseFactoryInvestmentSnapshot(raw);
   return snapshot ? (
-    <ThemeFactoryInvestmentClient snapshot={snapshot} />
+    <ThemeFactoryInvestmentClientLazy snapshot={snapshot} />
   ) : (
     <ChartPanel title="工場立地に伴う設備投資">
       <p className="text-sm text-muted-foreground" role="status">

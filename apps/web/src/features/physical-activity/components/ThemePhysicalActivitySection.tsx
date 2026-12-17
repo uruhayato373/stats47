@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parsePhysicalActivitySnapshot } from '../lib/physical-activity-snapshot';
 
-import { ThemePhysicalActivityClient } from './ThemePhysicalActivityClient';
+import { ThemePhysicalActivityClientLazy } from './ThemePhysicalActivityClientLazy';
 
 export async function ThemePhysicalActivitySection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -21,5 +21,5 @@ export async function ThemePhysicalActivitySection() {
       </ChartPanel>
     );
   }
-  return <ThemePhysicalActivityClient snapshot={snapshot} />;
+  return <ThemePhysicalActivityClientLazy snapshot={snapshot} />;
 }

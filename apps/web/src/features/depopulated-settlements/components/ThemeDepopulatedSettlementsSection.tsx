@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseDepopulatedSettlementsSnapshot } from '../lib/depopulated-settlements-snapshot';
 
-import { ThemeDepopulatedSettlementsClient } from './ThemeDepopulatedSettlementsClient';
+import { ThemeDepopulatedSettlementsClientLazy } from './ThemeDepopulatedSettlementsClientLazy';
 
 export async function ThemeDepopulatedSettlementsSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -20,5 +20,5 @@ export async function ThemeDepopulatedSettlementsSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeDepopulatedSettlementsClient snapshot={snapshot} />;
+  return <ThemeDepopulatedSettlementsClientLazy snapshot={snapshot} />;
 }

@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseGraduationPathsSnapshot } from '../lib/graduation-paths-snapshot';
 
-import { ThemeGraduationPathsClient } from './ThemeGraduationPathsClient';
+import { ThemeGraduationPathsClientLazy } from './ThemeGraduationPathsClientLazy';
 
 export async function ThemeGraduationPathsSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -20,5 +20,5 @@ export async function ThemeGraduationPathsSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeGraduationPathsClient snapshot={snapshot} />;
+  return <ThemeGraduationPathsClientLazy snapshot={snapshot} />;
 }

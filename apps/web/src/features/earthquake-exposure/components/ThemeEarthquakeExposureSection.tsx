@@ -5,7 +5,7 @@ import { fetchFromR2AsString } from '@stats47/r2-storage/server';
 
 import { parseEarthquakeExposureBundle } from '../lib/earthquake-exposure-bundle';
 
-import { ThemeEarthquakeExposureClient } from './ThemeEarthquakeExposureClient';
+import { ThemeEarthquakeExposureClientLazy } from './ThemeEarthquakeExposureClientLazy';
 
 export async function ThemeEarthquakeExposureSection() {
   const root = EARTHQUAKE_EXPOSURE_SOURCE.r2Root;
@@ -39,5 +39,5 @@ export async function ThemeEarthquakeExposureSection() {
         </ChartPanel>
       </div>
     );
-  return <ThemeEarthquakeExposureClient snapshot={bundle.snapshot} />;
+  return <ThemeEarthquakeExposureClientLazy snapshot={bundle.snapshot} />;
 }

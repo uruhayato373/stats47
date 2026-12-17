@@ -7,7 +7,7 @@ import { SurfaceSection } from '@/components/surface';
 
 import { loadGeoAnalysisBundle } from '../lib/load-geo-analysis-snapshot';
 
-import { ThemeGeoPublicFacilityAccessClient } from './ThemeGeoPublicFacilityAccessClient';
+import { ThemeGeoPublicFacilityAccessClientLazy } from './ThemeGeoPublicFacilityAccessClientLazy';
 export async function ThemeGeoPublicFacilityAccessSection() {
   const slug = 'population-public-facility-access';
   const spec = GEO_ANALYSES.find(
@@ -30,7 +30,7 @@ export async function ThemeGeoPublicFacilityAccessSection() {
       </SurfaceSection>
     );
   return (
-    <ThemeGeoPublicFacilityAccessClient
+    <ThemeGeoPublicFacilityAccessClientLazy
       analysisId={spec.id}
       snapshot={bundle.snapshot}
       manifest={bundle.manifest}

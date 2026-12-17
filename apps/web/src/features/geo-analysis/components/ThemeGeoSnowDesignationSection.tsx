@@ -4,13 +4,13 @@ import { GEO_ANALYSES } from '@stats47/data-configs/geo';
 
 import { loadGeoAnalysisBundle } from '../lib/load-geo-analysis-snapshot';
 
-import { ThemeGeoSnowDesignationClient } from './ThemeGeoSnowDesignationClient';
+import { ThemeGeoSnowDesignationClientLazy } from './ThemeGeoSnowDesignationClientLazy';
 export async function ThemeGeoSnowDesignationSection() {
   const slug = 'population-snow-designation';
   const spec = GEO_ANALYSES.find((s) => s.slug === slug),
     bundle = await loadGeoAnalysisBundle(slug);
   return spec && bundle ? (
-    <ThemeGeoSnowDesignationClient
+    <ThemeGeoSnowDesignationClientLazy
       analysisId={spec.id}
       snapshot={bundle.snapshot}
       manifest={bundle.manifest}

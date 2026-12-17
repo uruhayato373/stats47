@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseFreightOdSnapshot } from '../lib/freight-od-snapshot';
 
-import { ThemeFreightOdClient } from './ThemeFreightOdClient';
+import { ThemeFreightOdClientLazy } from './ThemeFreightOdClientLazy';
 
 export async function ThemeFreightOdSection() {
   const raw = await fetchFromR2AsJson<unknown>(FREIGHT_OD_SOURCE.r2Key).catch(
@@ -22,5 +22,5 @@ export async function ThemeFreightOdSection() {
         </ChartPanel>
       </div>
     );
-  return <ThemeFreightOdClient snapshot={snapshot} />;
+  return <ThemeFreightOdClientLazy snapshot={snapshot} />;
 }

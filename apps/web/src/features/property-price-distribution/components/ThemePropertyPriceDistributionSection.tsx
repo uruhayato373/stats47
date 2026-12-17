@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parsePropertyPriceDistributionSnapshot } from '../lib/property-price-distribution-snapshot';
 
-import { ThemePropertyPriceDistributionClient } from './ThemePropertyPriceDistributionClient';
+import { ThemePropertyPriceDistributionClientLazy } from './ThemePropertyPriceDistributionClientLazy';
 
 export async function ThemePropertyPriceDistributionSection() {
   const snapshot = await fetchFromR2AsJson<unknown>(
@@ -21,5 +21,5 @@ export async function ThemePropertyPriceDistributionSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemePropertyPriceDistributionClient snapshot={snapshot} />;
+  return <ThemePropertyPriceDistributionClientLazy snapshot={snapshot} />;
 }

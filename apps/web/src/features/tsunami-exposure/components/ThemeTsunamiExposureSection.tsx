@@ -6,7 +6,7 @@ import {
 import { fetchFromR2AsString } from '@stats47/r2-storage/server';
 
 
-import { ThemeTsunamiExposureClient } from './ThemeTsunamiExposureClient';
+import { ThemeTsunamiExposureLazy } from './ThemeTsunamiExposureLazy';
 export async function ThemeTsunamiExposureSection() {
   const texts = await Promise.all(
     ['item', 'manifest', 'verification'].map((k) =>
@@ -35,5 +35,5 @@ export async function ThemeTsunamiExposureSection() {
         </ChartPanel>
       </div>
     );
-  return <ThemeTsunamiExposureClient snapshot={bundle.snapshot} />;
+  return <ThemeTsunamiExposureLazy snapshot={bundle.snapshot} />;
 }
