@@ -26802,6 +26802,50 @@
         "gsc.impressions": "measured",
         "gsc.avgPosition": "measured"
       }
+    },
+    {
+      "guardrailKpis": [
+        "gsc.impressions",
+        "ga4.engagementRatePvWeighted"
+      ],
+      "baselinePeriod": {
+        "from": "2026-10-09",
+        "to": "2026-12-05"
+      },
+      "startedAt": "2026-12-17",
+      "evaluateAt": {
+        "d7": "2026-12-24",
+        "d28": "2027-01-14",
+        "d56": "2027-02-11"
+      },
+      "result": {},
+      "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W45+W49)。公開日は本番デプロイ (deploy-workers run 49978118764・a6032246e・2026-12-17)。同時変更: 同じリリースで全テーマ共通の見出しの階層・スマホの表の幅・取得失敗時の表示も変わった。判定ではこれを制約として併記し、因果の効果と断定しない。",
+      "evidenceRefs": [
+        "data/themes/portfolio.json#fishery-marine/metricsAllRoutes",
+        "data/gsc/snapshots/2026-W45/pages.csv",
+        "data/gsc/snapshots/2026-W49/pages.csv"
+      ],
+      "verdict": "pending",
+      "experimentId": "THEME-STRUCTURE-20261217-fishery-marine",
+      "themeKey": "fishery-marine",
+      "changeType": "structure",
+      "metricScope": "all-routes",
+      "hypothesis": "2026-12-17 に章を読者の問い 5 つ (漁獲と養殖・魚種別の表・漁港・家庭の購入・産出額と担い手) に組み直した。全ルート込み (全国版 + 県別) の閲覧が増えるかを確かめる。",
+      "primaryKpi": "ga4.pageViews",
+      "baseline": {
+        "ga4.pageViews": 458,
+        "gsc.impressions": 7293,
+        "ga4.engagementRatePvWeighted": 0.7635
+      },
+      "baselineScopes": {
+        "ga4": "Japan",
+        "gsc": "search-console"
+      },
+      "baselineStatuses": {
+        "ga4.pageViews": "measured",
+        "gsc.impressions": "measured",
+        "ga4.engagementRatePvWeighted": "measured"
+      }
     }
   ]
 }
