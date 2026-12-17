@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-17
- * 件数: blog 978 / tag 74 / survey 152
+ * 件数: blog 979 / tag 74 / survey 152
  */
 
 export interface SitemapBlogEntry {
@@ -302,6 +302,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "female-scheduled-earnings-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "fertility-fiscal-nexus", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "fertility-rate-prefecture-gap", lastModified: "2026-11-14" },
+  { slug: "fewest-hospitals-prefecture", lastModified: "2026-12-17" },
   { slug: "final-disposal-site-remaining-capacity-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "fire-deaths-per-100k-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "fire-department-pump-car-count-per-100-thousand-people", lastModified: "2026-10-28" },
@@ -1022,12 +1023,12 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "出生率", lastModified: "2026-05-17" },
   { tagKey: "労働", lastModified: "2026-06-15" },
   { tagKey: "北海道", lastModified: "2026-10-09" },
-  { tagKey: "医療", lastModified: "2026-10-23" },
+  { tagKey: "医療", lastModified: "2026-12-17" },
   { tagKey: "医療費", lastModified: "2026-09-05" },
   { tagKey: "国勢調査", lastModified: "2026-10-23" },
   { tagKey: "地名", lastModified: "2026-07-17" },
   { tagKey: "地域差", lastModified: "2026-12-17" },
-  { tagKey: "地域格差", lastModified: "2026-11-23" },
+  { tagKey: "地域格差", lastModified: "2026-12-17" },
   { tagKey: "地方財政", lastModified: "2026-08-28" },
   { tagKey: "子育て", lastModified: "2026-11-23" },
   { tagKey: "家計", lastModified: "2026-11-09" },
@@ -1069,7 +1070,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "農業", lastModified: "2026-10-09" },
   { tagKey: "通勤", lastModified: "2026-10-09" },
   { tagKey: "進学率", lastModified: "2026-11-09" },
-  { tagKey: "都道府県", lastModified: "2026-09-05" },
+  { tagKey: "都道府県", lastModified: "2026-12-17" },
   { tagKey: "都道府県ランキング", lastModified: "2026-12-13" },
   { tagKey: "都道府県別", lastModified: "2026-08-30" },
   { tagKey: "都道府県格差", lastModified: "2026-11-23" },

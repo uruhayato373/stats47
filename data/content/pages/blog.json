@@ -4451,6 +4451,27 @@
       ]
     },
     {
+      "id": "blog:fewest-hospitals-prefecture",
+      "kind": "blog",
+      "key": "fewest-hospitals-prefecture",
+      "title": "病院が最少は鳥取、人口あたりでは神奈川",
+      "href": "/blog/fewest-hospitals-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-bed-count-per-100k",
+        "general-hospital-count",
+        "general-hospital-count-per-100k",
+        "physicians-in-medical-facilities-per-100k",
+        "psychiatric-hospital-count"
+      ],
+      "tagIds": [
+        "tag:medical-care",
+        "tag:t-616b0d572eed",
+        "tag:regional-disparity",
+        "tag:t-db83c3b2e6e6"
+      ]
+    },
+    {
       "id": "blog:final-disposal-site-remaining-capacity-prefecture-gap",
       "kind": "blog",
       "key": "final-disposal-site-remaining-capacity-prefecture-gap",

@@ -3120,6 +3120,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:psychiatric-hospital-count-prefecture-gap",
           "kind": "blog"
         },

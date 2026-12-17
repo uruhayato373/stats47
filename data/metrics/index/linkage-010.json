@@ -6849,6 +6849,10 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:inpatient-rate-prefecture-gap",
           "kind": "blog"
         },
@@ -7157,6 +7161,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:municipalities-without-general-hospitals",
           "kind": "blog"
@@ -7576,6 +7584,10 @@
         {
           "pageId": "area:47000",
           "kind": "area"
+        },
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
         },
         {
           "pageId": "blog:livable-prefecture-composite-ranking",
