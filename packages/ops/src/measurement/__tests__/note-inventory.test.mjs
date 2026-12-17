@@ -78,13 +78,17 @@ test('latest failed or stale attempt cannot fall back to an old successful inven
   }
 });
 
-test('note: オーナーが許容した「1 記事だけ一覧に出ない」欠けは既知の欠けとして通し、それ以外は通さない', () => {
+test('note: オーナーが許容した「一覧に出ない記事」の欠けは、合計が一致する限り件数を問わず既知の欠けとして通し、それ以外は通さない', () => {
   const snapshot = { status: 'incomplete', issues: [{ code: 'catalog_article_missing', noteId: 'na2' }],
     coverage: { paginationComplete: true, totalsMatched: true, missingFromDashboard: ['na2'] } };
   const cover = { status: 'incomplete', issues: ['metrics_incomplete'] };
-  assert.deepEqual(acceptedNoteGap(snapshot, cover), { code: 'note_dashboard_row_hidden', missingRows: 1, acceptedBy: 'owner-2026-09-27' });
-  // 2 件欠けたら許容しない
-  assert.equal(acceptedNoteGap({ ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: ['na2', 'na3'] } }, cover), null);
+  assert.deepEqual(acceptedNoteGap(snapshot, cover), { code: 'note_dashboard_row_hidden', missingRows: 1, acceptedBy: 'owner-2026-12-18' });
+  // 意図: 2026-12-18 に 3 件欠けたが合計は一致した。件数では止めない (オーナー判断)
+  const three = { ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: ['na2', 'na3', 'na4'] } };
+  assert.equal(acceptedNoteGap(three, cover).missingRows, 3);
+  // 欠けた記事の一覧が無い・空なら許容しない
+  assert.equal(acceptedNoteGap({ ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: undefined } }, cover), null);
+  assert.equal(acceptedNoteGap({ ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: [] } }, cover), null);
   // 合計が合わない・ページを読み切れていないなら許容しない
   assert.equal(acceptedNoteGap({ ...snapshot, coverage: { ...snapshot.coverage, totalsMatched: false } }, cover), null);
   assert.equal(acceptedNoteGap({ ...snapshot, coverage: { ...snapshot.coverage, paginationComplete: false } }, cover), null);
@@ -100,8 +104,8 @@ test('単独の取得の終了コードは受け入れた欠けだけを失敗�
   const cover = { status: 'incomplete', issues: ['metrics_incomplete'] };
   assert.equal(noteMetricsExitCode(snapshot, cover), 0);
   assert.equal(noteMetricsExitCode({ status: 'pass' }, { status: 'pass' }), 0);
-  // 受け入れていない欠けは失敗のまま: 2 件欠け・合計不一致・別の問題の混在・カバー側の失敗・取得失敗
-  assert.equal(noteMetricsExitCode({ ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: ['a', 'b'] } }, cover), 2);
+  // 受け入れていない欠けは失敗のまま: 合計不一致・別の問題の混在・カバー側の失敗・取得失敗 (件数は問わない)
+  assert.equal(noteMetricsExitCode({ ...snapshot, coverage: { ...snapshot.coverage, missingFromDashboard: ['a', 'b'] } }, cover), 0);
   assert.equal(noteMetricsExitCode({ ...snapshot, coverage: { ...snapshot.coverage, totalsMatched: false } }, cover), 2);
   assert.equal(noteMetricsExitCode({ ...snapshot, issues: [...snapshot.issues, { code: 'collection_failed' }] }, cover), 2);
   assert.equal(noteMetricsExitCode(snapshot, { status: 'incomplete', issues: ['cover_audit_unavailable:x'] }), 2);
