@@ -64,6 +64,10 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'population-density-per-km2-inhabitable-area-prefecture-gap': 'Subject: exactly one shallow wooden seedling tray crowded edge to edge with many small green sprouts, beside a single sprout standing alone in a wide empty clay pot, suggesting crowded and sparse land. No rice, rice bowls, buildings, or maps.',
   'crude-birth-rate-prefecture-gap': 'Subject: exactly one simple wooden baby rattle resting on a neatly folded soft white cotton swaddling blanket. No shoes, socks, feet, babies, or people.',
   'sales-amount-private-prefecture-gap': 'Subject: exactly one tall neat stack of plain brown cardboard shipping boxes beside a single small cardboard box, suggesting a large and a small volume of business. No gift wrapping, ribbons, bows, coins, labels, or printing.',
+  // 2026-12-17: 死亡・中絶を扱う記事は、医療や赤ちゃんを写さず静かな物にする (BLOG-PHOTO-ROLLOUT-01)
+  'abortion-rate-prefecture-gap': 'Subject: exactly one small clear glass vase holding a single sprig of white gypsophila, beside a plain folded linen cloth. Calm and quiet. No medicine, medical tools, babies, baby goods, bodies, or people.',
+  'early-neonatal-deaths-prefecture-gap': 'Subject: exactly one softly folded pale cream knitted wool blanket with a single small white flower resting on it. Calm and quiet. No babies, shoes, socks, toys, candles, medical tools, or people.',
+  'international-cooperation-volunteer-map': 'Subject: exactly one worn plain canvas backpack with a pair of used cotton work gloves and a plain metal water bottle beside it. No passports, flags, globes, maps, or people.',
 };
 
 export function buildFullbleedBackgroundPrompt(context: BlogArticleImageContext): string {
