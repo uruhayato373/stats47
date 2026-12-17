@@ -5,7 +5,8 @@
  *   node .claude/scripts/backlog-loop/notify-slack.mjs                          案を表示するだけ (既定)
  *   node .claude/scripts/backlog-loop/notify-slack.mjs --send [--kind decisions|weekly|incidents|auth]
  *
- * webhook は種類ごとの環境変数 (CHANNELS) から読む。値は表示しない。未設定の種類は飛ばして exit 0。
+ * webhook は種類ごとの環境変数 (CHANNELS) か、Mac のキーチェーン (stats47-measurement-slack-<種類>) から読む。値は表示しない。
+ * 未設定の種類は飛ばして exit 0。--send を呼ぶ定期処理はまだ無い (毎朝の定例は外へ書かない約束なので、足すのはオーナーの判断)。
  * 送れたものだけを `.local/slack-notify/sent.json` に記録する。送れなかったものは次の回にもう一度送る。
  * 設定の手順: .claude/rules/backlog-loop.md「Slack 通知」
  */
@@ -16,7 +17,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
 import { buildNotifications, CHANNELS } from '../../../packages/ops/src/management/backlog-notify.mjs';
+import { recordAuthEvent } from '../../../packages/ops/src/measurement/auth-events.mjs';
 import { slackNotifications } from '../../../packages/ops/src/measurement/auth-notify.mjs';
+import { readCredential } from '../../../packages/ops/src/measurement/credential-store.mjs';
 import { PREFLIGHT_FILE } from '../../../packages/ops/src/measurement/session-states.mjs';
 import { todayJst } from './backlog-store.mjs';
 
@@ -84,6 +87,15 @@ export async function deliver(notifications, { env = process.env, fetchImpl = fe
   return result;
 }
 
+/** 環境変数に無い webhook をキーチェーンから補う。SLACK_WEBHOOK_INCIDENTS なら stats47-measurement-slack-incidents */
+export function withStoredWebhooks(env = process.env, read = readCredential) {
+  const names = [...new Set(Object.values(CHANNELS).map((c) => c.env))];
+  return { ...env, ...Object.fromEntries(names.filter((n) => !env[n]).flatMap((n) => {
+    const stored = read(n.replace('SLACK_WEBHOOK_', 'slack-').toLowerCase());
+    return stored ? [[n, stored.password]] : [];
+  })) };
+}
+
 /** 壊れた記録は空とみなす (最悪でも同じ通知が 1 回重なるだけ) */
 export function readSent(file = SENT_FILE) {
   try {
@@ -135,6 +147,7 @@ async function main() {
   try {
     const sent = readSent();
     const result = await deliver(plan(sent), {
+      env: withStoredWebhooks(),
       onSent(keys) {
         const now = new Date();
         fs.utimesSync(lockDir, now, now);
@@ -142,6 +155,7 @@ async function main() {
         withFileLock(SENT_FILE, () => writeFileAtomic(SENT_FILE, `${JSON.stringify({ lastSentAt: now.toISOString(), keys: sent.slice(-SENT_KEEP) }, null, 2)}\n`));
       },
     });
+    for (const outcome of [...result.sent.map(() => 'ok'), ...result.failed.map(() => 'failed')]) recordAuthEvent(ROOT, { source: 'slack', kind: 'notify', outcome });
     for (const line of result.skipped) console.log(`[slack] 飛ばした: ${line}`);
     for (const line of result.failed) console.error(`[slack] 送れなかった: ${line}`);
     console.log(`[slack] 送った ${result.sent.length} 通`);

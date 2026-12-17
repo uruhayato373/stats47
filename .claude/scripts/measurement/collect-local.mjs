@@ -19,7 +19,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { config } from 'dotenv';
 import { SOURCES } from '../../../packages/ops/src/measurement/sources.mjs';
-import { recordAuthEvent } from '../../../packages/ops/src/measurement/auth-events.mjs';
+import { recordSourceResult, recordStage } from '../../../packages/ops/src/measurement/collect-run.mjs';
 import { releaseFailMarks } from '../../../packages/ops/src/measurement/fail-mark.mjs';
 import { datasetPath } from '../../../config/datasets.mjs';
 import { tailLines } from '../../../packages/ops/src/measurement/tail-lines.mjs';
@@ -41,7 +41,8 @@ for (const key of ['MEASUREMENT_VAULT_KEY', 'R2_S3_ENDPOINT', 'R2_ACCESS_KEY_ID'
 }
 
 // summarize.mjs は実行番号 (GITHUB_RUN_ID の名前で渡す) で今回の結果だけを選ぶ。
-const runId = String(Date.now());
+// 呼び出し元 (measurement-collect-local.sh・auth:recover) が決めた番号があれば、同じ回の記録として残す。
+const runId = /^\d{10,20}$/.test(process.env.STATS47_RUN_ID ?? '') ? process.env.STATS47_RUN_ID : String(Date.now());
 // 保管庫への書き込みは Mac の定期実行だけに許す (vault.mjs)
 // MEASUREMENT_SOURCES: 一部の取得元だけを取り直したとき、取らなかった取得元の記録を消さない (summarize.mjs)
 const env = { ...process.env, GITHUB_RUN_ID: runId, GITHUB_RUN_ATTEMPT: '1', MEASUREMENT_VAULT_WRITER: 'mac', MEASUREMENT_SOURCES: names.join(',') };
@@ -71,11 +72,14 @@ for (const name of names) {
   console.log(lastLine(collected.stdout) || JSON.stringify({ source: name, status: 'failed', step: 'collect', exit: collected.status, message: tailLines(collected.stderr) || collected.error?.message }));
 }
 
-execFileSync(process.execPath, ['.claude/scripts/measurement/summarize.mjs'], { cwd: ROOT, env, stdio: 'inherit' });
+const stage = (name, outcome) => recordStage({ root: MAIN_ROOT, clone: ROOT, runId, stage: name, outcome });
+try { execFileSync(process.execPath, ['.claude/scripts/measurement/summarize.mjs'], { cwd: ROOT, env, stdio: 'inherit' }); }
+catch (error) { stage('summarize', 'failed'); throw error; }
 
 // 実際の取得の結果を認証の記録に残し、条件を満たした失敗印だけを消す (対話の作業フォルダの .local。fail-mark.mjs)
 const latest = JSON.parse(readFileSync(join(ROOT, datasetPath('revenue.authenticated')), 'utf8'));
-for (const s of latest.sources.filter(s => names.includes(s.source))) {
-  recordAuthEvent(MAIN_ROOT, { source: s.source, kind: 'collect', outcome: s.status === 'pass' ? 'ok' : s.code ?? 'failed', runId });
-}
+for (const s of latest.sources.filter(s => names.includes(s.source))) recordSourceResult(MAIN_ROOT, s, runId);
+stage('summarize', 'ok');
+// 収益の台帳へ書けなかったものは、取得の成功と分けて残す (summarize.mjs の salesLedger・revenueDaily)
+stage('ledger', (latest.salesLedger?.status ?? 'pass') === 'pass' && (latest.revenueDaily ?? []).every(d => d.status === 'pass') ? 'ok' : 'failed');
 for (const mark of releaseFailMarks(MAIN_ROOT, latest, names)) console.log(JSON.stringify({ step: 'fail-mark', ...mark }));

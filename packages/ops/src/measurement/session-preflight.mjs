@@ -45,9 +45,9 @@ export function sessionDefinitions(config = JSON.parse(readFileSync(CONFIG_PATH,
     .map(([id, def]) => /** @type {[string, SessionDef]} */ ([id, def]));
 }
 
-/** 復旧コマンド。refresh-session.mjs が扱う取得元はオーナーが打つ --wait-human、それ以外は recoveryNote */
+/** 復旧コマンド。refresh-session.mjs が扱う取得元はオーナーが打つ auth:recover、それ以外は recoveryNote */
 export function recoveryFor(def) {
-  return def.refreshSource ? `node packages/ops/src/measurement/refresh-session.mjs ${def.refreshSource} --wait-human` : (def.recoveryNote ?? null);
+  return def.refreshSource ? `npm run auth:recover -- ${def.refreshSource}` : (def.recoveryNote ?? null);
 }
 
 export function chromeTimeToMs(expiresUtc) {
@@ -226,14 +226,15 @@ async function main(args) {
   if (args.includes('--notify')) {
     const { macNotice, NOTIFY_FILE, planAuthNotices } = await import('./auth-notify.mjs');
     const file = join(root, NOTIFY_FILE);
-    /** @type {Record<string, { key: string, at: string, since: string }>} */
+    /** @type {Record<string, { key: string, at: string, since: string, label?: string }>} */
     let previous = {};
     try { previous = JSON.parse(readFileSync(file, 'utf8')); } catch { /* 初回か壊れた控え。最悪でも同じ通知が 1 回重なるだけ */ }
     const plan = planAuthNotices(auth, previous);
     const text = macNotice(plan);
     if (text) {
       const { notify } = await import('./refresh-session.mjs');
-      notify(`ログイン ${text}`);
+      // 出せなかった通知を「知らせた」と控えない。次の回に出し直す
+      if (!notify(`ログイン ${text}`)) return;
     }
     mkdirSync(join(root, PREFLIGHT_DIR), { recursive: true, mode: 0o700 });
     writeFileSync(file, `${JSON.stringify(plan.next, null, 2)}\n`, { mode: 0o600 });

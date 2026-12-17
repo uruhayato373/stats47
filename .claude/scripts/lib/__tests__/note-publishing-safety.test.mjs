@@ -383,7 +383,7 @@ test("an expired or foreign note session stops with the refresh command and no a
     assert.doesNotMatch(result.stdout, /REACHED/);
     assert.match(result.stderr, new RegExp(`account gate: got '${account}' \\(expected stats47\\)`));
     assert.ok(result.stderr.includes(REFRESH_COMMAND));
-    assert.match(result.stderr, /--wait-human/);
+    assert.match(result.stderr, /npm run auth:recover -- note/);
     assert.equal(tools.calls().some((line) => line.includes("editor.note.com")), false, "nothing is opened after a failed gate");
   }
   // 公開のスクリプトとその入口に、パスワードを入れる経路は無い
@@ -406,7 +406,7 @@ test("the publish skill and the auth profile doc describe the one note login and
   const authDoc = readFileSync(join(NOTE_DIR, "../../../docs/01_技術設計/07_Playwright認証プロファイル.md"), "utf8");
   const noteSection = authDoc.slice(authDoc.indexOf("\n### note\n"), authDoc.indexOf("\n### Google Admin\n"));
   assert.ok(noteSection.includes(REFRESH_COMMAND), "the doc names the refresh command");
-  for (const name of ["playwright-note-profile", "playwright-note-state.json", "launchContext", "launch-note-cdp.mjs", "note-browser.sh", "--wait-human"]) {
+  for (const name of ["playwright-note-profile", "playwright-note-state.json", "launchContext", "launch-note-cdp.mjs", "note-browser.sh", "npm run auth:recover -- note"]) {
     assert.ok(noteSection.includes(name), `07_Playwright認証プロファイル.md「note」に ${name} が無い`);
   }
 });

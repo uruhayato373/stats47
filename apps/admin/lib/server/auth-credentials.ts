@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { storedAccounts } from "@stats47/ops/measurement/credential-store.mjs";
+import { ACCEPTED_LOGIN_ID } from "@stats47/ops/measurement/session-states.mjs";
 import { datasetPath } from "../../../../config/datasets.mjs";
 import { projectRoot } from "./project-root";
 import { wrap } from "./state-io";
@@ -33,6 +34,21 @@ interface ServiceSpec {
   storeItem: string;
   autoLogin: boolean;
   policyNote: string;
+}
+
+/**
+ * 本人に求める作業。null は何もしない。
+ * 台帳の ID がいまのログイン画面で使えない古い形なら、直すのは台帳で、この PC の登録ではない (古い ID で上書きさせない)。
+ */
+export function credentialAction(r: Pick<AuthCredentialRow, "id" | "loginId" | "autoLogin" | "stored" | "user">): "未登録" | "ID 不一致" | "台帳の ID が古い" | null {
+  // 自動で入り直さないサービスは、登録を使わない
+  if (!r.autoLogin) return null;
+  const accepts = (ACCEPTED_LOGIN_ID as Record<string, ((id: string) => boolean) | undefined>)[r.id];
+  if (r.loginId && accepts && !accepts(r.loginId)) return "台帳の ID が古い";
+  if (r.stored === false) return "未登録";
+  // 台帳の ID とこの PC のストアの ID が違うと、ログインは別アカウントか失敗になる (2026-09-30 の全角スペース事故)
+  if (r.stored && r.loginId && r.user !== r.loginId) return "ID 不一致";
+  return null;
 }
 
 export function authCredentialRows() {

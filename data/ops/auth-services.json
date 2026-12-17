@@ -34,8 +34,7 @@
         "checkedAt": "2026-12-17"
       },
       "cards": [
-        "GSC-USER-ACTIONS-01",
-        "GOOGLE-ADMIN-PROFILE-WIPE-01"
+        "AUTH-CREDENTIAL-REGISTER-01"
       ]
     },
     {
@@ -137,7 +136,7 @@
         "checkedAt": "2026-12-17"
       },
       "cards": [
-        "MAC-MINI-MIGRATION-01"
+        "AUTH-CREDENTIAL-REGISTER-01"
       ]
     },
     {
@@ -170,7 +169,9 @@
         "url": "https://webservice.rakuten.co.jp/",
         "checkedAt": "2026-12-17"
       },
-      "cards": []
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
     },
     {
       "id": "note",
@@ -204,7 +205,9 @@
         "url": "https://www.help-note.com/hc/ja/articles/63304278903321",
         "checkedAt": "2026-12-17"
       },
-      "cards": []
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
     },
     {
       "id": "kdp",
@@ -238,7 +241,9 @@
         "url": "https://kdp.amazon.com/en_US/help/topic/A1O64413IKUROE",
         "checkedAt": "2026-12-17"
       },
-      "cards": []
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
     },
     {
       "id": "x",
@@ -339,7 +344,8 @@
       },
       "cards": [
         "SNS-PILOT-IG-AUTH-01"
-      ]
+      ],
+      "fix": "Meta の開発者画面で @stats47jp のトークンを発行し直し、GitHub の Secrets の INSTAGRAM_ACCESS_TOKEN を本人が更新する。次の金曜の計測で反応の記録が入れば完了"
     },
     {
       "id": "notebooklm",
@@ -412,11 +418,14 @@
       "browser": false,
       "sessions": [],
       "measurement": null,
-      "evidence": null,
+      "evidence": {
+        "source": "gh",
+        "maxAgeDays": 3
+      },
       "weekly": false,
       "writes": true,
       "expiry": "Secrets の書き換えに使う個人用トークンの期限は記録が無い",
-      "verify": "gh auth status",
+      "verify": "毎朝の要約が gh で読めたか",
       "autoRenew": "なし",
       "human": "トークンの期限切れのとき",
       "jobs": [
@@ -445,7 +454,13 @@
       "measurement": null,
       "evidence": {
         "file": "data/cloudflare/history.csv",
-        "maxAgeDays": 10
+        "maxAgeDays": 10,
+        "part": {
+          "dir": "data/cloudflare/snapshots",
+          "field": "googlebot",
+          "label": "Googlebot の集計",
+          "job": "検索の巡回の計測"
+        }
       },
       "weekly": false,
       "writes": true,
@@ -468,7 +483,8 @@
       },
       "cards": [
         "GSC-USER-ACTIONS-01"
-      ]
+      ],
+      "fix": "Cloudflare の「API トークン」の画面で、トークン「stats47」に「ゾーン / Analytics / 読み取り」(対象 stats47.jp) を足す。翌日の朝の確認でこの欄から消えれば完了"
     },
     {
       "id": "r2",
@@ -480,7 +496,10 @@
       "browser": false,
       "sessions": [],
       "measurement": null,
-      "evidence": null,
+      "evidence": {
+        "source": "vault",
+        "maxAgeDays": 10
+      },
       "weekly": false,
       "writes": true,
       "expiry": "鍵の期限は記録が無い",

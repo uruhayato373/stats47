@@ -41,4 +41,6 @@ ENTRY="$REPO/packages/ops/src/daily-task/daily-task.mjs"
 if [ -t 1 ] || [[ " $* " == *" --dry-run "* ]] || [[ " $* " == *" --help "* ]]; then
   exec node "$ENTRY" "$@"
 fi
+# 回っている間だけ眠らせない
+caffeinate -i -w "$$" &
 log_run daily-task node "$ENTRY" "$@"

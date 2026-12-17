@@ -6,7 +6,7 @@
  * scripts/scheduled/daily-task.sh がここを呼ぶ (2026-12-03 に launchd の登録をやめた)。
  * 起動されるたびに「時刻を過ぎていて、まだ回していない枠」を選んで回す。
  *
- *   09:00 morning    切れたセッションの入り直し → セッションの事前確認 → ローカルの掃除 → AI 解説の生成 (Gemini) → 朝の要約
+ *   09:00 morning    切れたセッションの入り直し → セッションの事前確認 → ローカルの掃除 → 朝の要約
  *
  * Threads の補充・X の公開済み確認・SNS 画像の週次確認は、SNS を投稿方針の整理まで止めたので配線から外した
  * (2026-12-03 オーナー判断。スクリプトは scripts/scheduled/ に残る)。
@@ -16,7 +16,7 @@
  *   - 眠っていて逃した枠は、次に起動したときに 1 回だけ回す (同じ段が重なったら 1 回にまとめる)
  *   - 1 回の実行の最後に、記録を 1 行 (.local/daily-task/runs.jsonl) と macOS の通知を 1 通だけ出す。
  *     段の中のスクリプトが出す通知は STATS47_NOTICE_FILE に溜めさせ、最後の 1 通へまとめる
- *   - 中身は既存のスクリプト (scripts/scheduled/*.sh) を呼ぶだけで、処理をここへ写さない。Claude は呼ばない (AI 解説の段は Gemini API)
+ *   - 中身は既存のスクリプト (scripts/scheduled/*.sh) を呼ぶだけで、処理をここへ写さない。Claude は呼ばない
  *
  * Usage: daily-task.mjs [--slot ID|HH:MM] [--dry-run]
  *   引数なし        いまの時刻で、まだ回していない枠を回す
@@ -31,6 +31,8 @@ import { execFileSync, spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { summaryAttention } from './morning-summary.mjs';
 import { RECORD_FILE } from './record.mjs';
+import { recordAuthEvent } from '../measurement/auth-events.mjs';
+import { NOTIFY_FILE, withdrawNotices } from '../measurement/auth-notify.mjs';
 
 /** 残す記録の行数 */
 export const RECORD_KEEP = 400;
@@ -185,8 +187,9 @@ export function notificationText({ steps, notices = [], summary = null }) {
   const failed = steps.filter((s) => !s.ok);
   const lines = [
     failed.length ? `失敗: ${failed.map((s) => `${s.label}${s.detail ? ` (${s.detail})` : s.rc !== null ? ` (rc=${s.rc})` : ''}`).join('・')}` : null,
-    ...summaryAttention(summary),
+    // 200 字で切られるので、本人の操作が要るもの (ログインなど) を朝の要約より先に置く
     ...notices,
+    ...summaryAttention(summary),
   ].filter(Boolean);
   const waiting = Number.isInteger(summary?.waitingApproval) ? `承認待ち ${summary.waitingApproval} 枚` : null;
   if (!lines.length) return waiting ? `異常なし (${waiting})` : '異常なし';
@@ -208,10 +211,17 @@ function writeRecords(file, records) {
 /** macOS の通知 (Mac 以外は標準エラー)。通知は 200 字で切り、全文は記録に残す */
 export function notifyMac(message) {
   const text = String(message).replace(/[\u0000-\u001f]+/g, ' ').slice(0, 200);
-  if (process.platform !== 'darwin') { console.error(`[stats47 日次タスク] ${text}`); return; }
+  if (process.platform !== 'darwin') { console.error(`[stats47 日次タスク] ${text}`); return true; }
   try {
     execFileSync('osascript', ['-e', 'on run argv', '-e', 'display notification (item 1 of argv) with title "stats47 日次タスク"', '-e', 'end run', text]);
-  } catch { /* 通知は補助。記録は残っている */ }
+    return true;
+  } catch { return false; /* 通知は補助。記録は残っている */ }
+}
+
+/** 最後の 1 通を出せなかったら、その中のログインの通知を次の回に出し直す */
+function withdrawAuthNotices(root, since) {
+  const file = join(root, NOTIFY_FILE);
+  try { writeFileSync(file, `${JSON.stringify(withdrawNotices(JSON.parse(readFileSync(file, 'utf8')), since), null, 2)}\n`, { mode: 0o600 }); } catch { /* 控えが無ければ次の回に出る */ }
 }
 
 export function formatPlan(plan, steps, { mode, now }) {
@@ -227,7 +237,7 @@ export function formatPlan(plan, steps, { mode, now }) {
 /**
  * 1 回の実行。枠を選び、段を回し、記録 1 行と通知 1 通で終わる。
  * @param {{ root: string, slotId?: string | null, dryRun?: boolean, now?: () => Date, steps?: ReturnType<typeof buildSteps>,
- *   run?: typeof runCommand, notify?: (text: string) => void, timeoutMs?: number, out?: (line: string) => void }} options
+ *   run?: typeof runCommand, notify?: (text: string) => boolean | void, timeoutMs?: number, out?: (line: string) => void }} options
  *   now・steps・run・notify はテスト用
  */
 export async function runDailyTask({ root, slotId = null, dryRun = false, now = () => new Date(), steps = buildSteps(root),
@@ -276,13 +286,16 @@ export async function runDailyTask({ root, slotId = null, dryRun = false, now = 
     steps: stepResults, notices, summary, ok: !crashed && stepResults.every((s) => s.ok), notification, ...(crashed ? { error: crashed } : {}) };
   try { writeRecords(recordFile, [...records, record]); } catch (error) { notification = `${notification} / 記録を書けなかった (${firstLine(error)})`; }
   out(`通知: ${notification}`);
-  try { notify(notification); } catch { /* 通知は補助 */ }
+  let delivered = false;
+  try { delivered = notify(notification) !== false; } catch { /* 通知は補助 */ }
+  recordAuthEvent(root, { source: 'mac', kind: 'notify', outcome: delivered ? 'ok' : 'failed' });
+  if (!delivered) withdrawAuthNotices(root, record.at);
   return { exitCode: record.ok ? 0 : 1, plan, record };
 }
 
 if (process.argv[1] && process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
-  const usage = 'Usage: daily-task.mjs [--slot morning|threads-am|threads-pm|night|HH:MM] [--dry-run]';
+  const usage = 'Usage: daily-task.mjs [--slot morning|HH:MM] [--dry-run]';
   const slotAt = args.indexOf('--slot');
   const slotId = slotAt < 0 ? null : args[slotAt + 1] ?? '';
   const unknown = args.filter((a, i) => !['--slot', '--dry-run', '--help'].includes(a) && !(slotAt >= 0 && i === slotAt + 1));

@@ -7,7 +7,7 @@
  *
  * 別アカウント (dobokunote 等) でのログインは検知して警告する (取り違え防止)。
  *
- * ふだんの入り直しは `node packages/ops/src/measurement/refresh-session.mjs note [--wait-human]` を使う
+ * ふだんの入り直しは `npm run auth:recover -- note` を使う
  * (同じプロファイルで入り直し、保存済みセッションも書き出す)。これは口座の記録 (note-account.json) を作り直すときに使う。
  *
  * 実行: node .claude/scripts/note/login-note-profile.mjs

@@ -17,6 +17,7 @@ export const AUTH_STATES = {
   autologin_failed: { label: '自動ログイン失敗の印あり', who: 'owner' },
   unknown: { label: '確認できない', who: 'none' },
   rejected: { label: '切れている (期限内だが拒否された)', who: 'owner' },
+  scope_blocked: { label: '一部だけ有効', who: 'owner' },
   no_credential: { label: '資格情報が未登録', who: 'owner' },
   auth_failed: { label: '認証に失敗', who: 'owner' },
   human_2fa: { label: '2 段階認証・本人確認待ち', who: 'owner' },
@@ -29,6 +30,15 @@ export const AUTH_STATES = {
   service_outage: { label: '外部サービスの障害', who: 'wait' },
 };
 export const STATE_LABELS = Object.fromEntries(Object.entries(AUTH_STATES).map(([id, s]) => [id, s.label]));
+/**
+ * 1 つの取得元の中で、成否を別に持つ範囲。note は閲覧数の取得と売上の取得が独立していて、売上だけがパスワードの再確認を要る。
+ * field は台帳 revenue.authenticated の quality の項目、jobs は止まる業務を見分ける語。main は取得元そのものの成否 (status) の呼び名。
+ */
+export const MEASUREMENT_SCOPES = { note: { main: '閲覧数', revenue: { label: '売上', field: 'revenueStatus', jobs: '売上' } } };
+
+/** いまのログイン画面が受け付ける ID の形。A8 は 2026-12-08 からメールアドレスだけ。古い ID を登録・送信させない */
+export const ACCEPTED_LOGIN_ID = { a8: (id) => id.includes('@') };
+
 /** 通知・要対応に数える状態 */
 export const ALERT_STATES = new Set(Object.entries(AUTH_STATES).filter(([, s]) => s.who === 'owner').map(([id]) => id));
 

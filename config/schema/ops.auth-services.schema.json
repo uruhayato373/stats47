@@ -102,6 +102,10 @@
             ],
             "description": "認証付き計測の取得元 (revenue.authenticated の source)"
           },
+          "fix": {
+            "type": "string",
+            "description": "コマンドで直せないサービスの、本人の手順と完了の確かめ方"
+          },
           "evidence": {
             "type": [
               "object",
@@ -124,6 +128,38 @@
               "file": {
                 "type": "string",
                 "description": "記録の CSV (各行の先頭の日付を読む)。dir の代わりに書く"
+              },
+              "source": {
+                "enum": [
+                  "gh",
+                  "vault"
+                ],
+                "description": "ほかの定期処理が実際に使えたか (gh = 朝の要約の読み取り、vault = 取得の証跡の保管)。dir・file の代わりに書く"
+              },
+              "part": {
+                "type": "object",
+                "description": "日次の記録のうち、権限が足りず読めないことがある部分 (dir の最新の JSON の field)",
+                "additionalProperties": false,
+                "required": [
+                  "dir",
+                  "field",
+                  "label"
+                ],
+                "properties": {
+                  "dir": {
+                    "type": "string"
+                  },
+                  "field": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "job": {
+                    "type": "string",
+                    "description": "読めないときに止まる業務 (jobs の 1 つ)"
+                  }
+                }
               }
             }
           },

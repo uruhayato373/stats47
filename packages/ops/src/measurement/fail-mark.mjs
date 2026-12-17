@@ -11,14 +11,14 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { recordAuthEvent } from './auth-events.mjs';
+import { MEASUREMENT_SCOPES } from './session-states.mjs';
 
 const DIR = '.local/authenticated-measurement';
-/** 印が止めている範囲。note の自動ログインは売上の画面のパスワード再確認だけなので、閲覧数の取得には影響しない */
-const SCOPES = { note: 'revenue' };
 const LEGACY_CAUSES = { login_failed: 'auth_failed', human_required: 'human_2fa', account_mismatch: 'account_mismatch', undetermined: 'ui_changed' };
 
 export const failMarkPath = (root, source) => join(root, DIR, `${source}.autologin-failed`);
-export const scopeOf = (source) => SCOPES[source] ?? 'login';
+/** 印が止めている範囲。note の自動ログインは売上の画面のパスワード再確認だけなので、閲覧数の取得には影響しない */
+export const scopeOf = (source) => (MEASUREMENT_SCOPES[source]?.revenue ? 'revenue' : 'login');
 
 export function writeFailMark(root, source, { status, cause = null, now = Date.now() }) {
   mkdirSync(join(root, DIR), { recursive: true, mode: 0o700 });

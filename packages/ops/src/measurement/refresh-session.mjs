@@ -37,9 +37,12 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync, rmSync, mkdirS
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { LOCK_ENV, waitForAuthLock } from './auth-lock.mjs';
+import { parseNoteSales } from './report-parsers.mjs';
 import { scopedState } from './sources.mjs';
 import { readCredential, totpCode } from './credential-store.mjs';
 import { recordAuthEvent } from './auth-events.mjs';
+import { ACCEPTED_LOGIN_ID } from './session-states.mjs';
 import { failMarkPath, writeFailMark } from './fail-mark.mjs';
 
 export const LOGIN = {
@@ -53,7 +56,7 @@ export const LOGIN = {
     submit: '#kc-login',
     challengeSelector: 'input[autocomplete="one-time-code"], input[name=otp], #otp',
     // 切り替え前の ID (メディア ID) を新しい画面へ送ると必ず失敗するので、送らずに止める
-    acceptsUser: (user) => user.includes('@'),
+    acceptsUser: ACCEPTED_LOGIN_ID.a8,
     // /sso-migration (切り替えの案内) と /sso/callback (戻りの途中) は、入れた状態ではない
     loggedIn: (url) => /^https:\/\/media-console\.a8\.net\//.test(url) && !/re-authentication|\/login|\/sso/i.test(url),
   },
@@ -82,10 +85,9 @@ export const LOGIN = {
     waitReady: true,
     // 画面が通って見えても、売上 API が再確認を求めるなら通っていない (取得側 note-sales.mjs と同じ API・同じ判定)
     verifySession: (page) => page.evaluate(async () => {
-      const res = await fetch('/api/v1/stats/sales', { credentials: 'include' });
-      const body = await res.json().catch(() => null);
-      return body?.error?.code === 'user_verification_needed' ? 'verification_required' : 'ok';
-    }).catch(() => 'unknown'),
+      const res = await fetch('/api/v1/stats/sales', { credentials: 'include' }).catch(() => null);
+      return res ? { status: res.status, body: await res.json().catch(() => null) } : { status: 0, body: null };
+    }).then(classifyNoteSales, () => 'undetermined'),
   },
   // 楽天アフィリエイト (2026-10-01 追加): 楽天 ID の SSO。ID → 次へ (#cta001) → パスワード → 次へ/ログイン の 2 段階。
   // ID 画面は 2026-10-01 に公開画面で確認。パスワード画面のボタンは ID を入れないと出ないため未確認で、
@@ -139,6 +141,22 @@ export const LOGIN = {
 };
 
 /**
+ * note の売上 API の応答を分ける。ok は、売上の値を実際に読めたときだけ。読めなかった理由が分からないものを成功にしない。
+ * @param {{ status: number, body: any }} response status 0 = 応答が無い
+ */
+export function classifyNoteSales({ status, body }) {
+  if (body?.error?.code === 'user_verification_needed') return 'verification_required';
+  if (status === 0) return 'network_error';
+  if (status === 429 || status >= 500) return 'service_outage';
+  if (status === 401) return 'session_expired';
+  if (status === 403) return 'permission_denied';
+  try { parseNoteSales(body, '2000-01-01'); return 'ok'; } catch { return 'undetermined'; }
+}
+
+/** 画面が通った後、その先の権限まで開いているか。確かめるものが無い取得元は ok */
+const verifyScope = async (conf, page) => (conf.verifySession ? conf.verifySession(page) : 'ok');
+
+/**
  * ログイン試行後の画面を分類する。ok / human_required / login_failed / undetermined の 4 値。
  * undetermined は「画面を読めなかった・描画が終わらなかった」で、通らなかったとは確認できていない。失敗印を書かない
  * (続いたときだけ書く。UNDETERMINED_LIMIT)。hasPassword が null = 画面を読めなかった。
@@ -162,6 +180,14 @@ export function errorState(message) {
   if (/ProcessSingleton|profile appears to be in use|already running|user data directory is already in use/i.test(message)) return 'profile_in_use';
   return NETWORK_ERROR.test(message) ? 'network_error' : 'error';
 }
+
+const OUTAGES = new Set(['network_error', 'service_outage']);
+const SCOPE_REASONS = {
+  verification_required: 'ログインはできているが、売上を読むにはパスワードの再確認が要る (再確認は約 30 分で切れる)',
+  network_error: '画面は開けたが、その先の確認で通信に失敗した', service_outage: '画面は開けたが、提供元が一時的に応答を制限しているかエラーを返した',
+  session_expired: '画面は開けたが、その先でログインが切れていると返された', permission_denied: 'ログインはできているが、売上を見る権限が無い',
+  undetermined: '画面は開けたが、その先の応答を読めなかった',
+};
 
 /** 画面を開く回数の上限と、やり直すまでの待ち (ms)。ID/PW を送った後の画面には使わない */
 export const OPEN_WAITS_MS = [5000, 20000];
@@ -210,11 +236,10 @@ async function waitForSignals(page, conf) {
  */
 export function notify(message) {
   if (process.env.STATS47_NOTICE_FILE) {
-    try { appendFileSync(process.env.STATS47_NOTICE_FILE, `${String(message).replace(/[\u0000-\u001f]+/g, ' ')}\n`); } catch { /* 通知は補助 */ }
-    return;
+    try { appendFileSync(process.env.STATS47_NOTICE_FILE, `${String(message).replace(/[\u0000-\u001f]+/g, ' ')}\n`); return true; } catch { return false; }
   }
-  if (process.platform !== 'darwin') { console.error(`[stats47 計測ログイン] ${message}`); return; }
-  try { execFileSync('osascript', ['-e', `display notification ${JSON.stringify(message.replace(/[\u0000-\u001f]+/g, ' ').slice(0, 200))} with title "stats47 計測ログイン"`]); } catch { /* 通知は補助 */ }
+  if (process.platform !== 'darwin') { console.error(`[stats47 計測ログイン] ${message}`); return true; }
+  try { execFileSync('osascript', ['-e', `display notification ${JSON.stringify(message.replace(/[\u0000-\u001f]+/g, ' ').slice(0, 200))} with title "stats47 計測ログイン"`]); return true; } catch { return false; }
 }
 
 /**
@@ -383,10 +408,19 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
     const before = await waitForSignals(page, conf);
     if (verifyOnly) {
       const state = classifyLoginOutcome(source, { url: page.url(), ...before });
-      if (state === 'ok' && !before.hasChallenge) return { source, status: 'ok', loggedInBy: 'session' };
+      if (state === 'ok' && !before.hasChallenge) {
+        const scope = await verifyScope(conf, page);
+        if (scope !== 'ok') return { source, status: scope, reason: SCOPE_REASONS[scope] };
+        if (source === 'kdp') { const after = await afterKdpLogin(page, null); if (after.status !== 'ok') return { source, ...after }; }
+        return { source, status: 'ok', loggedInBy: 'session' };
+      }
       return { source, status: state === 'undetermined' ? 'undetermined' : 'session_expired', reason: '保存済みのセッションでは入れなかった (ID/PW は送っていない)' };
     }
-    if (classifyLoginOutcome(source, { url: page.url(), ...before }) !== 'ok' || before.hasChallenge) {
+    const onScreen = classifyLoginOutcome(source, { url: page.url(), ...before }) === 'ok' && !before.hasChallenge;
+    // 画面が通って見えても、その先の権限を確かめてから「入れている」とする。再確認が要ると分かったときだけ、入り直しへ進む
+    const scope = onScreen ? await verifyScope(conf, page) : null;
+    if (scope && scope !== 'ok' && scope !== 'verification_required') return { source, status: scope, reason: `${SCOPE_REASONS[scope]}。ID/PW は送っていない` };
+    if (scope !== 'ok') {
       const cred = waitHuman ? null : readCredentialImpl(source);
       if (!cred && waitHuman) {
         // 人がこのブラウザでログインするのを待つ (自動入力しない)。
@@ -395,14 +429,21 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
         if (!chromiumImpl) bringForward(join(root, '.local', `playwright-${source}-profile`));
         const deadline = Date.now() + 600000;
         let ok = false;
+        let unreadable = 0;
+        let blocked = null;
         while (Date.now() < deadline && !ok) {
           await page.waitForTimeout(3000);
           const signals = await pageSignals(page);
-          ok = classifyLoginOutcome(source, { url: page.url(), ...signals }) === 'ok' && !signals.hasChallenge
-            // 画面が通って見えても、その先の権限 (note の売上) が開いていなければ終わりにしない
-            && !(conf.verifySession && (await conf.verifySession(page)) === 'verification_required');
+          if (classifyLoginOutcome(source, { url: page.url(), ...signals }) !== 'ok' || signals.hasChallenge) continue;
+          // 画面が通って見えても、その先の権限 (note の売上) が開いていなければ終わりにしない
+          const beyond = await verifyScope(conf, page);
+          ok = beyond === 'ok';
+          blocked = ok ? null : beyond;
+          // 応答の形が変わったときは、本人が何度入り直しても通らない。待たせ続けずに止める
+          unreadable = beyond === 'undetermined' ? unreadable + 1 : 0;
+          if (unreadable >= 5) return { source, status: 'ui_changed', reason: 'ログインはできたが、その先の応答を読めない。入り直しでは直らないので、取得の側を直す' };
         }
-        if (!ok) return { source, status: 'human_timeout', reason: '10 分以内にログインを検知できなかった' };
+        if (!ok) return { source, status: 'human_timeout', reason: blocked ? `10 分待っても通らなかった。最後の状態: ${SCOPE_REASONS[blocked]}` : '10 分以内にログインを検知できなかった' };
       }
       if (!cred && !waitHuman) return { source, status: 'no_credential', reason: `資格情報ストアに stats47-measurement-${source} がない` };
       if (cred && conf.acceptsUser && !conf.acceptsUser(cred.user)) return { source, status: 'no_credential', reason: `資格情報ストアの stats47-measurement-${source} の ID が古い形のまま (いまのログインはメールアドレス)。送っていない` };
@@ -424,20 +465,22 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
       const signals = await waitForSignals(page, conf);
       if (conf.challengeSelector && await page.locator(conf.challengeSelector).first().isVisible().catch(() => false)) signals.hasChallenge = true;
       let status = classifyLoginOutcome(source, { url: page.url(), ...signals });
-      if (status === 'ok' && conf.verifySession && (await conf.verifySession(page)) === 'verification_required') status = 'login_failed';
+      const beyond = status === 'ok' ? await verifyScope(conf, page) : 'ok';
+      if (beyond === 'verification_required') status = 'login_failed';
+      else if (beyond !== 'ok') status = 'undetermined'; // 通信の失敗や読めない応答は、通った証拠にも ID/PW が違う証拠にもならない
       // 入力欄が見つからず送っていない・送信の後に回線が切れた。どちらも ID/PW が違う証拠ではないので、判定できない画面と同じに数える
       // (回数の上限があるので、切れるたびに送り直し続けることはない)
       const notSubmitted = status === 'login_failed' && !submitted;
       const connectionLost = status === 'login_failed' && submitted && /^chrome-error:/.test(page.url());
       if (notSubmitted || connectionLost) status = 'undetermined';
-      const unclear = connectionLost ? 'network_error' : 'ui_changed';
+      const unclear = connectionLost ? 'network_error' : OUTAGES.has(beyond) ? beyond : 'ui_changed';
       if (status === 'undetermined') {
         const count = Number(existsSync(undeterminedCount) ? readFileSync(undeterminedCount, 'utf8') : 0) + 1;
         const shot = join(privateDir, `${source}-login-undetermined.png`);
         if (afterSubmit.shot) writeFileSync(shot, afterSubmit.shot);
         if (count < UNDETERMINED_LIMIT) {
           writeFileSync(undeterminedCount, String(count), { mode: 0o600 });
-          return { source, status, cause: notSubmitted || connectionLost ? unclear : 'undetermined', submitted, url: page.url().split('?')[0], screenshot: shot,
+          return { source, status, cause: notSubmitted || connectionLost || OUTAGES.has(beyond) ? unclear : 'undetermined', submitted, url: page.url().split('?')[0], screenshot: shot,
             reason: `${notSubmitted ? 'ID/PW の入力欄が見つからず、送っていない' : '送信後の画面を判定できなかった'} (${count} 回目)。印は書かず、次の実行で試し直す` };
         }
         rmSync(undeterminedCount, { force: true });
@@ -486,6 +529,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     process.exit(0);
   }
   const root = fileURLToPath(new URL('../../../../', import.meta.url));
+  // 本人の復旧などが動いていれば終わるのを待つ。待っても空かなければ、この回は開かない (取得は保存済みのセッションで続く)
+  const release = await waitForAuthLock(root, 15 * 60000);
+  if (!release) { console.log(JSON.stringify({ source: sources.join(','), status: 'locked', reason: 'ほかの認証の処理が動いている' })); process.exit(1); }
+  process.env[LOCK_ENV] = '1';
+  process.on('exit', release);
   let failed = false;
   for (const source of sources) {
     if (!LOGIN[source]) throw new Error(`unsupported_source: ${source}${source === 'gsc' ? ' (Google は node .claude/scripts/google-admin/cli.mjs login --wait で入り直す)' : ''}`);

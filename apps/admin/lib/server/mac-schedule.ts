@@ -10,13 +10,13 @@ import { projectRoot } from "./project-root";
 import { wrap } from "./state-io";
 
 /**
- * Mac の launchd で動く定期実行 (読み取り専用)。管理画面は子プロセスを起動しない契約なので launchctl は呼ばず、
+ * Mac の定期実行 (読み取り専用)。管理画面は子プロセスを起動しない契約なので launchctl は呼ばず、
  * 次の 3 つのファイルを読む。
  *   - 定義: リポジトリの scripts/scheduled/*.plist
  *   - この Mac への登録: ~/Library/LaunchAgents/<Label>.plist (定義と時刻が一致しているか。2026-10-26 に土曜へ移した
  *     3 本が、リポジトリだけ直して Mac では旧時刻のまま動いていたため)
  *   - 結果: ~/Library/Logs/stats47/<名前>.log の `=== <時刻> [<名前>] start / ok / FAILED rc=N ===` (_common.sh の log_run が書く)
- * 週次の取得 (npm run weekly:collect = scripts/scheduled/weekly-saturday.sh。2026-11-08 から launchd ではなく週次レビューの最初に手で回す) は段ごとのログと、週次監査の要約 .local/weekly-audits/<日付>/summary.json も読む。
+ * 週次の取得 (npm run weekly:collect = scripts/scheduled/weekly-saturday.sh。土曜 07:30 に Claude のスケジュール済みタスク stats47-weekly-review-2 が最初に回す) は段ごとのログと、週次監査の要約 .local/weekly-audits/<日付>/summary.json も読む。
  * 毎日の定期実行は 2026-12-03 から Claude のスケジュール済みタスク stats47-daily が daily-task.sh を起こす形で、どの段がいつ通ったかは日次タスクの記録
  * .local/daily-task/runs.jsonl (1 回の実行で 1 行。packages/ops/src/daily-task/daily-task.mjs が書く) を読む。
  */
@@ -85,7 +85,7 @@ export interface MacSchedule {
   /** 日次タスク (daily-task.mjs) の記録から読んだ、最後の 1 回と段ごとの最後の結果 */
   daily: DailyTaskView;
   saturday: {
-    /** 週次の取得 (npm run weekly:collect) 全体の最後の結果。weekly-saturday.log を読む (2026-11-08 から手動) */
+    /** 週次の取得 (npm run weekly:collect) 全体の最後の結果。weekly-saturday.log を読む */
     overall: LogStatus;
     steps: Array<{ id: string; label: string; log: LogStatus }>;
     audits: { day: string; results: WeeklyAuditResult[] } | null;
@@ -94,10 +94,13 @@ export interface MacSchedule {
 
 /** 週次の取得の段 (weekly-saturday.sh の `step <名前>` と同じ順。名前はログのファイル名) */
 export const SATURDAY_STEPS = [
-  { id: "measurement", label: "認証付き計測 (ログイン → 取得 → 記録)" },
-  { id: "note-metrics", label: "note の計測 (表紙監査 + ダッシュボード)" },
-  { id: "scout-asp", label: "ASP の巡回 (A8 の審査確認・精選・コード取得)" },
-  { id: "weekly-audits", label: "週次監査 11 本 (専用 clone で回して記録を push)" },
+  { id: "gsc-login", label: "Google のログインの確認 (切れていれば窓を開いて待つ)" },
+  { id: "measurement", label: "認証付き計測 (ログイン・取得・記録)" },
+  { id: "note-metrics", label: "note の計測 (表紙監査とダッシュボード)" },
+  { id: "weekly-audits", label: "週次監査 (専用の clone で回して記録を push)" },
+  { id: "ad-layout", label: "広告の配置の撮影" },
+  { id: "notebooklm-seo", label: "NotebookLM の SEO の提案" },
+  { id: "x-bookmarks", label: "X のブックマークの取り込み" },
 ] as const;
 
 const DOW = ["日", "月", "火", "水", "木", "金", "土"];

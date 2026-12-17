@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 
-import { deliver, readSent } from '../notify-slack.mjs';
+import { deliver, readSent, withStoredWebhooks } from '../notify-slack.mjs';
 
 const URL_OK = 'https://hooks.slack.com/services/T/B/x';
 const NOTE = { kind: 'weekly', keys: ['weekly:2026-W50'], text: '報告' };
@@ -24,6 +24,14 @@ test('webhook が未設定なら送らず、失敗にもしない', async () => 
   const { calls, fetchImpl } = replies(200);
   const r = await deliver([NOTE], { env: {}, fetchImpl, wait });
   assert.deepEqual([r.skipped.length, r.failed.length, r.keys.length, calls.length], [1, 0, 0, 0]);
+});
+
+test('webhook は環境変数を先に使い、無い種類だけをキーチェーンから補う。未登録なら補わない', () => {
+  const asked = [];
+  const read = (name) => { asked.push(name); return name === 'slack-incidents' ? { user: 'webhook', password: URL_OK } : null; };
+  const env = withStoredWebhooks({ SLACK_WEBHOOK_WEEKLY: 'set' }, read);
+  assert.deepEqual([env.SLACK_WEBHOOK_INCIDENTS, env.SLACK_WEBHOOK_WEEKLY, env.SLACK_WEBHOOK_DECISIONS], [URL_OK, 'set', undefined]);
+  assert.deepEqual(asked.sort(), ['slack-decisions', 'slack-incidents']);
 });
 
 test('混雑と通信の失敗はやり直し、送れたときだけキーを残す', async () => {

@@ -6,6 +6,8 @@ name: 🗓️ Review Cadence Guard (daily)
 # 計測 (fetch-metrics-weekly.yml) は自動で回るが、施策の記録 (2026-10-26 に CI の無人 triage から移した) とレビューと計画は /weekly-review・/monthly-review・/weekly-plan・/monthly-plan を人が起動して書く。
 # 振り返りが止まると計測が改善へ戻らないので、その段をここで見張る (doboku-note の weekly-review-guard の移植)。
 #
+# 認証付き計測の記録が 8 日届いていない取得元も同じ Issue に出す。Mac の定例と通知が止まっていても気づくための見張り。
+#
 # 判定: .claude/scripts/management/check-review-cadence.mjs (正本 .claude/config/review-wiring.json)
 # レビューは develop に commit されるので develop を checkout して読む。
 # 正典: .claude/skills/management/{weekly-review,monthly-review}/SKILL.md / .claude/rules/docs-vs-issues.md

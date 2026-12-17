@@ -1009,7 +1009,8 @@ function inspectRepository({
         stdio: ["ignore", "pipe", "pipe"],
       });
       for (const f of JSON.parse(out).findings) {
-        if (f.code === "review-missing" || f.code === "plan-missing") continue;
+        // 計測の未着は毎朝の Issue (review-cadence-guard.yml) が知らせる。関係の無い commit や PR は止めない
+        if (f.code === "review-missing" || f.code === "plan-missing" || f.code === "measurement-missing") continue;
         add(f.severity === "error" ? "error" : "warning", "DG084", f.file, `${f.message}。${f.fix}`);
       }
     } catch (error) {

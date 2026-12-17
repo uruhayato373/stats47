@@ -5,7 +5,7 @@ import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { ErrorNote, Freshness, PageHeading } from "@/components/ops/primitives";
 import { AuthOverview } from "@/components/ops/auth-overview";
 import { authStatus } from "@/lib/server/auth-status";
-import { authCredentialRows, type AuthCredentialRow } from "@/lib/server/auth-credentials";
+import { authCredentialRows, credentialAction, type AuthCredentialRow } from "@/lib/server/auth-credentials";
 import { sessionPreflight, type SessionPreflightView, type SessionState } from "@/lib/server/session-preflight";
 import { hasError, type Wrapped } from "@/lib/server/state-io";
 import { datasetPath } from "../../../../../config/datasets.mjs";
@@ -74,13 +74,6 @@ function SessionSection({ view }: { view: Wrapped<SessionPreflightView> }) {
   );
 }
 
-function action(r: AuthCredentialRow): string | null {
-  if (r.stored === false) return "未登録";
-  // 正本の ID とこの PC のストアの ID が違うと、ログインは別アカウントか失敗になる (2026-09-30 の全角スペース事故)
-  if (r.stored && r.loginId && r.user !== r.loginId) return "ID 不一致";
-  return null;
-}
-
 function localCell(r: AuthCredentialRow) {
   if (r.stored === null) return <span className="text-muted-foreground">?</span>;
   return r.stored ? <StatusBadge tone="good">済</StatusBadge> : <StatusBadge tone="warn">未</StatusBadge>;
@@ -96,16 +89,16 @@ export default function AuthCredentialsPage() {
       </>
     );
   }
-  const todo = v.rows.filter((r) => action(r));
+  const todo = v.rows.filter((r) => credentialAction(r));
   const unregistered = v.rows.filter((r) => r.stored === false);
-  const toRegister = v.rows.filter((r) => action(r) === "未登録" || action(r) === "ID 不一致");
+  const toRegister = v.rows.filter((r) => credentialAction(r) === "未登録" || credentialAction(r) === "ID 不一致");
   const sessions = sessionPreflight();
   const auth = authStatus();
 
   return (
     <>
       <PageHeading title="ログインと資格情報" source={datasetPath("agent.auth-credentials")} />
-      {hasError(auth) ? <ErrorNote error={auth.error} /> : auth.ran ? <AuthOverview status={auth.status} rows={auth.rows} /> : <SessionSection view={sessions} />}
+      {hasError(auth) ? <ErrorNote error={auth.error} /> : auth.ran ? <AuthOverview view={auth} /> : <SessionSection view={sessions} />}
 
       <Grid min="sm">
         <StatCard label="この PC の登録" icon={<LaptopIcon />} value={`${v.rows.length - unregistered.length}/${v.rows.length}`} />
@@ -116,14 +109,14 @@ export default function AuthCredentialsPage() {
         <Section title="この PC の登録">
           <DataTable columns={["サービス", "ログイン ID", "この PC", "自動ログイン", "要対応"]}>
             {v.rows.map((r) => {
-              const a = action(r);
+              const a = credentialAction(r);
               return (
                 <Row key={r.id}>
                   <Cell nowrap>{r.label}</Cell>
                   <Cell nowrap muted>{r.loginId ?? r.user ?? "—"}</Cell>
                   <Cell nowrap>{localCell(r)}</Cell>
                   <Cell nowrap>
-                    <span title={r.policyNote}>{r.autoLogin ? "する" : "しない"}</span>
+                    <span title={r.policyNote}>{r.autoLogin ? "する" : "しない (登録は使わない)"}</span>
                   </Cell>
                   <Cell nowrap>{a ? <StatusBadge tone="bad">{a}</StatusBadge> : <span className="text-muted-foreground">—</span>}</Cell>
                 </Row>
@@ -135,6 +128,12 @@ export default function AuthCredentialsPage() {
             登録状況はページを開くたびに調べる。パスワードは表示も読み出しもしない。
           </p>
         </Section>
+
+        {v.rows.some((r) => credentialAction(r) === "台帳の ID が古い") ? (
+          <p className="text-sm">
+            「台帳の ID が古い」は、この PC の登録ではなく <code className="font-mono text-xs">{datasetPath("agent.auth-credentials")}</code> の loginId を、いまのログイン ID (A8 はメールアドレス) に直す。
+          </p>
+        ) : null}
 
         {toRegister.length > 0 && (
           <PanelCard

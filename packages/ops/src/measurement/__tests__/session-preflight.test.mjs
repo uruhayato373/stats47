@@ -42,7 +42,7 @@ test('失敗印は cookie の期限より優先する', () => {
   const r = classify({ cookies: [cookie(NOW + 300 * DAY)], failMark: { at: '2026-11-08T00:00:00.000Z' } });
   assert.equal(r.state, 'autologin_failed');
   assert.equal(r.failedAt, '2026-11-08T00:00:00.000Z');
-  assert.equal(r.recovery, 'node packages/ops/src/measurement/refresh-session.mjs x --wait-human');
+  assert.equal(r.recovery, 'npm run auth:recover -- x');
 });
 
 // 意図: 期限を読めないものを「有効」や「切れている」に推測で寄せない。理由を必ず持たせる。
@@ -165,7 +165,7 @@ test('runPreflight はファイルだけを読み、取得元ごとの状態・�
     assert.equal(by.a8.lastSuccessAt, '2026-11-08T00:09:53.386Z');
     assert.equal(by.note.lastSuccessAt, null, '失敗した取得を最終成功にしない');
     assert.equal(by.x.lastSuccessAt, '2026-11-12T00:00:00.000Z');
-    assert.equal(by['kdp-reports'].recovery, 'node packages/ops/src/measurement/refresh-session.mjs kdp --wait-human');
+    assert.equal(by['kdp-reports'].recovery, 'npm run auth:recover -- kdp');
     assert.equal(by.gsc.recovery, '人がログインする');
     assert.doesNotMatch(JSON.stringify(result), /SECRET-FIXTURE/);
 
@@ -176,7 +176,7 @@ test('runPreflight はファイルだけを読み、取得元ごとの状態・�
     const alerts = preflightAlerts(result);
     assert.deepEqual(alerts.map((a) => a.source), ['a8', 'note', 'x', 'kdp-reports']);
     const text = notificationText(alerts);
-    assert.match(text, /refresh-session\.mjs a8 --wait-human/);
+    assert.match(text, /npm run auth:recover -- a8/);
     assert.match(text, /ほか 3 件/);
     assert.equal(notificationText([]), null);
 

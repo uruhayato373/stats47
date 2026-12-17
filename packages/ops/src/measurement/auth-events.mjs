@@ -9,12 +9,12 @@ import { dirname, join } from 'node:path';
 import { PREFLIGHT_DIR } from './session-states.mjs';
 
 export const EVENTS_FILE = `${PREFLIGHT_DIR}/events.jsonl`;
-const KEYS = ['source', 'kind', 'outcome', 'by', 'runId'];
+const KEYS = ['source', 'kind', 'outcome', 'scope', 'by', 'runId'];
 const KEEP = 3000;
 /** 値は短い識別子だけ。自由文 (エラーの本文など) が紛れ込んだら書かない */
 const CODE = /^[A-Za-z0-9_.:-]{1,64}$/;
 
-/** @param {{ source: string, kind: string, outcome: string, by?: string, runId?: string, at?: string }} event */
+/** @param {{ source: string, kind: string, outcome: string, scope?: string, by?: string, runId?: string, at?: string }} event */
 export function recordAuthEvent(root, event) {
   const row = { at: event.at ?? new Date().toISOString() };
   for (const key of KEYS) if (event[key] != null) row[key] = CODE.test(String(event[key])) ? String(event[key]) : 'redacted';

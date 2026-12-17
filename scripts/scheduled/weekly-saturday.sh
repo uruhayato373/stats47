@@ -41,7 +41,8 @@ AUDIT_RECORDS=(
 
 # 前の回が動いている間は始めない (二重に走ると clone の reset と push がぶつかる)
 if ! mkdir "$LOCK" 2>/dev/null; then
-  if [ -f "$LOCK/pid" ] && kill -0 "$(cat "$LOCK/pid")" 2>/dev/null; then
+  # 番号だけで判断すると、再起動の後に別の処理が同じ番号を持ったとき、二度と始まらなくなる
+  if [ -f "$LOCK/pid" ] && ps -o command= -p "$(cat "$LOCK/pid")" 2>/dev/null | grep -q weekly-saturday; then
     echo "$(date -Iseconds) [weekly-saturday] already running pid=$(cat "$LOCK/pid")" >> "$LOG_DIR/weekly-saturday.log"
     exit 0
   fi
@@ -62,6 +63,10 @@ step() { # name command...
 # clone へ cd するので subshell で走らせる (後の段の作業フォルダを変えない)
 weekly_audits() (
   cd "$CLONE_DIR" || return 1
+  hold_clone_lock 3600 || return 1
+  # 計測の記録の反映が残っていれば先に進める。commit の手前で止まった記録は、下の reset で消えるので監査を始めない
+  if [ -f .local/measurement-pending.json ] && ! bash "$SCRIPTS/measurement-collect-local.sh" --resume &&
+    grep -q '"stage":"commit"' .local/measurement-pending.json; then return 1; fi
   git fetch --quiet origin develop || return 1
   git checkout --quiet develop || return 1
   git reset --quiet --hard origin/develop || return 1

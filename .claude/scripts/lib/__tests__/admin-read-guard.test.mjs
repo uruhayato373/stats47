@@ -65,3 +65,10 @@ test('both hooks deny through the real stdin contract and pass unreadable input'
   assert.equal(deny(run('.claude/hooks/pre-bash-safety.js', JSON.stringify({ tool_name: 'Bash', tool_input: { command: 'node .claude/scripts/ads/affiliate-status.mjs' } }))), 'deny');
   assert.equal(run('.claude/hooks/pre-bash-safety.js', JSON.stringify({ tool_name: 'Bash', tool_input: { command: 'ls data/affiliate' } })), '');
 });
+
+test('復旧の対象を表示するだけ (--dry-run) は止めず、実際に開く復旧は止める', () => {
+  const root = mkdtempSync(join(tmpdir(), 'guard-dry-'));
+  assert.equal(checkBashCommand('npm run auth:recover -- --required --dry-run', { root }), null);
+  for (const command of ['npm run auth:recover -- --required', 'npm run auth:recover -- --dry-run; npm run auth:recover -- a8', 'npm run auth:recover -- a8 # --dry-run', 'npm run auth:recover -- a8 "x --dry-run"', 'node packages/ops/src/measurement/auth-cli.mjs verify a8 --dry-run'])
+    assert.match(checkBashCommand(command, { root }), /recorded-measurement-first/);
+});
