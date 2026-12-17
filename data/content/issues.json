@@ -4604,7 +4604,11 @@
             }
           ]
         }
-      }
+      },
+      "queries": [
+        "地方債 ランキング",
+        "地方債残高 ランキング"
+      ]
     },
     {
       "id": "issue:I12",
@@ -6363,7 +6367,9 @@
       "dataNote": "家計調査",
       "pitfall": "家計調査は県庁所在市の世帯の値で、県全体の値ではない。外食の少なさ・気候など理由は集計から断定できない",
       "queries": [
-        "青森 カップラーメン なぜ"
+        "青森 カップラーメン なぜ",
+        "カップ麺 消費量 都道府県",
+        "カップ麺消費量ランキング 日本"
       ],
       "revenue": [
         "広告",
@@ -11333,6 +11339,669 @@
           "data": [
             {
               "metric": "engel-coefficient"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:M01-2",
+      "level": "minor",
+      "question": "自動車の生産が多い県はどこで、部品まで含めると勢力図は変わるか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "経済構造実態調査（輸送用機械）・生産動態統計",
+      "pitfall": "輸送用機械の出荷額には部品と船舶・航空機も入り、完成車の台数とは一致しない",
+      "queries": [
+        "自動車 生産 量 ランキング 都 道府県",
+        "自動車 生産 量 ランキング 日本",
+        "日本で自動車工場が多い市町村ベスト３"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "製造品出荷額等",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "manufacturing-shipment-amount"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:M01-3",
+      "level": "minor",
+      "question": "薬の生産が多い県はどこで、「薬の富山」は何位か",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "薬事工業生産動態統計",
+      "pitfall": "製剤の出荷額と原薬・受託製造の額は別。年による入れ替わりがある",
+      "queries": [
+        "薬 生産 量 ランキング 日本"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "医薬品・医療機器の生産",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "manufacturing-shipment-amount"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:B02-1",
+      "level": "minor",
+      "question": "外国人が最も多い県と少ない県はどこで、人口あたりだと順位は変わるか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "国勢調査・在留外国人統計",
+      "pitfall": "国勢調査と在留外国人統計で数え方と時点が違う",
+      "queries": [
+        "外国人 多い県",
+        "都道府県 外国人比率"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "人口10万人あたりの外国人",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "foreign-resident-count-per-100k"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:K04-2",
+      "level": "minor",
+      "question": "酒の販売量は、東京が本当に一番多いのか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "国税庁 酒税統計",
+      "pitfall": "販売した場所で数えるので、通勤者や観光客が買った分を含む",
+      "queries": [
+        "酒消費量 都 道府県 ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "成人1人あたりの酒類販売量",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "alcohol-sales-per-adult-total"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:K10-48",
+      "level": "minor",
+      "question": "家庭の月の消費支出は、県庁所在市でどれだけ違うか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "家計調査",
+      "pitfall": "県庁所在市の世帯の値で、県全体の値ではない",
+      "queries": [
+        "家計調査 都 道府県 別 消費支出"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "1か月の消費支出（二人以上の世帯）",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "consumption-expenditure-multi-person-households-per-month"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:J19-1",
+      "level": "minor",
+      "question": "年間降水量が最も多い県と、雨の日が最も多い県は同じか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "気象庁の観測（県庁所在地など）",
+      "pitfall": "1 地点の観測値で、県内の山地の雨は入らない",
+      "queries": [
+        "年間降水量 ランキング",
+        "年間降水量 都道府県",
+        "雨の多い県"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "年間降水量と降水日数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "annual-precipitation"
+            },
+            {
+              "metric": "annual-precipitation-days"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:D07-2",
+      "level": "minor",
+      "question": "警察官の給料は県でどれだけ違うか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "地方公務員給与実態調査",
+      "pitfall": "手当と平均年齢の差を含む月額で、同じ年齢どうしの比較ではない",
+      "queries": [
+        "警察 給料 ランキング",
+        "警察 給料 都 道府県 ランキング",
+        "警察官 年収ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "警察職の平均給与月額",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "avg-salary-police-prefecture"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:D07-3",
+      "level": "minor",
+      "question": "大学教授の年収は県でなぜ違うのか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "賃金構造基本統計調査",
+      "pitfall": "標本調査で、県ごとの対象者が少ない年は大きく動く",
+      "queries": [
+        "大学教授 年収 なぜ 高い",
+        "大学教授 年収ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "大学教授の年収",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "university-professor-annual-income"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:I12-1",
+      "level": "minor",
+      "question": "自主財源の割合が高い県と低い県は何が違うのか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "地方財政状況調査",
+      "pitfall": "割合が低くても地方交付税で標準の行政は支えられるので、財政の良し悪しとは別",
+      "queries": [
+        "自主財源比率",
+        "自主財源比率 全国平均"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "自主財源比率",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "self-financing-ratio"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:D14-1",
+      "level": "minor",
+      "question": "労働時間が最も長い県・短い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "賃金構造基本統計調査・毎月勤労統計",
+      "pitfall": "一般労働者だけの値と短時間労働者を含む値で順位が変わる",
+      "queries": [
+        "労働時間 ランキング",
+        "労働時間ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "月間の実労働時間",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "monthly-average-actual-working-hours-male"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:K02-8",
+      "level": "minor",
+      "question": "カレールウをよく買う県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "家計調査",
+      "pitfall": "家庭で買うルウの量で、外食やレトルトのカレーは入らない",
+      "queries": [
+        "カレー消費量 都道府県",
+        "カレー 消費量 日本一",
+        "カレー消費量 ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "カレールウの購入数量",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "curry-roux-consumption-quantity"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:J13-1",
+      "level": "minor",
+      "question": "都市ガスの普及率が高い県と低い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "ガス事業年報・社会・人口統計体系",
+      "pitfall": "供給区域の世帯数を分母の違う世帯数で割るため 100% を超える県がある。実際に使う世帯の割合ではない",
+      "queries": [
+        "都市ガス 普及率",
+        "都市ガス普及率 都 道府県"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "都市ガスの供給区域の世帯割合",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "city-gas-supply-area-household-ratio"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:A12-1",
+      "level": "minor",
+      "question": "日本の世帯はどれだけ小さくなったか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "国勢調査",
+      "queries": [
+        "単独世帯 割合",
+        "人口は減っているのに世帯数は増えている"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "単独世帯の割合",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "single-person-household-ratio"
+            },
+            {
+              "metric": "average-persons-per-general-household"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:C05-1",
+      "level": "minor",
+      "question": "警察官が多い県は、人口あたりでも多いのか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "pitfall": "条例定員か実員か、人口あたりの負担人口かで順位が変わる",
+      "queries": [
+        "警察官 人数 ランキング",
+        "全国の警察官の人数",
+        "警察官 人口負担率 ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "警察官の数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "police-officer-count"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:G13-1",
+      "level": "minor",
+      "question": "身体障害者手帳を持つ人が多い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "福祉行政報告例",
+      "pitfall": "人口の多い県ほど多い実数で、障害のある人の割合ではない",
+      "queries": [
+        "身体障害者手帳交付台帳登載数が2番目に多い都道府県は？",
+        "身体障害者手帳交付台帳登載数下位3都道府県"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "身体障害者手帳交付台帳登載数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "physical-disability-certificates-issued"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:F16-1",
+      "level": "minor",
+      "question": "高血圧で通院する人が多い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "患者調査",
+      "pitfall": "受診した人の割合で、高血圧の人の割合ではない。高齢者が多い県ほど高く出る",
+      "queries": [
+        "高血圧 都道府県 ランキング",
+        "高血圧が多い県",
+        "香川県 高血圧 ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "高血圧性疾患の外来の受療率",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "treatment-rate-hypertension-outpatient"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:F01-2",
+      "level": "minor",
+      "question": "生活習慣病で亡くなる人が多い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "人口動態統計",
+      "pitfall": "実数は人口の多い県で多い。率で比べるときも年齢構成をそろえる",
+      "queries": [
+        "生活習慣病 ランキング 都 道府県",
+        "和歌山県 生活習慣病"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "生活習慣病による死亡者数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "deaths-lifestyle-diseases"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:J13-2",
+      "level": "minor",
+      "question": "灯油をたくさん使う県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "家計調査",
+      "pitfall": "県庁所在市の二人以上の世帯の値",
+      "queries": [
+        "灯油 消費量 都道府県",
+        "灯油消費量 都道府県"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "灯油の購入数量",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "kerosene-consumption-quantity"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:E07-1",
+      "level": "minor",
+      "question": "小学校の児童数が多い県・市はどこか",
+      "unit": "municipality",
+      "answerability": "caveat",
+      "dataNote": "学校基本調査",
+      "pitfall": "検索では学校ごとの人数を探す人が多い。学校別の値はこの指標に無い",
+      "queries": [
+        "福岡市 小学校 児童数ランキング",
+        "東京都 小学校 児童数ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "小学校の児童数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "elementary-school-children-count"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:H09-1",
+      "level": "minor",
+      "question": "商業の年間販売額が大きい市はどこか",
+      "unit": "municipality",
+      "answerability": "caveat",
+      "dataNote": "経済センサス-活動調査",
+      "pitfall": "卸売を含むので、本社や支店が集まる市で大きくなる",
+      "queries": [
+        "年間商品販売額",
+        "年間商品販売額ランキング",
+        "商業が盛んな都市"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "年間商品販売額",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "annual-sales-amount"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:H04-1",
+      "level": "minor",
+      "question": "県の人口が1つの都市に集まっているのはどの県か",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "国勢調査・住民基本台帳",
+      "pitfall": "市の面積と合併の有無で集中の度合いが変わる",
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "総人口",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "total-population"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "issue:F05-1",
+      "level": "minor",
+      "question": "睡眠時間が長い県・短い県はどこか",
+      "unit": "prefecture",
+      "answerability": "caveat",
+      "dataNote": "社会生活基本調査",
+      "pitfall": "5 年に 1 度の調査の平均で、年齢構成と働く人の割合の差を含む",
+      "queries": [
+        "睡眠時間 都道府県 ランキング"
+      ],
+      "revenue": [
+        "広告"
+      ],
+      "sensitive": false,
+      "status": "active",
+      "axes": {
+        "explanatory": null,
+        "outcome": {
+          "label": "睡眠の平均時間",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "sleep-avg-time-female"
             }
           ]
         }
