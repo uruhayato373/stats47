@@ -1050,6 +1050,14 @@
       "published": true
     },
     {
+      "id": "ranking:average-job-tenure",
+      "kind": "ranking",
+      "key": "average-job-tenure",
+      "title": "平均勤続年数",
+      "href": "/ranking/average-job-tenure",
+      "published": false
+    },
+    {
       "id": "ranking:average-length-of-stay",
       "kind": "ranking",
       "key": "average-length-of-stay",
@@ -5088,6 +5096,22 @@
       "title": "日本人旅行者の県内消費額",
       "href": "/ranking/domestic-travel-consumption-by-destination",
       "published": true
+    },
+    {
+      "id": "ranking:domestic-violence-consultations",
+      "kind": "ranking",
+      "key": "domestic-violence-consultations",
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "href": "/ranking/domestic-violence-consultations",
+      "published": false
+    },
+    {
+      "id": "ranking:domestic-violence-consultations-per-100k",
+      "kind": "ranking",
+      "key": "domestic-violence-consultations-per-100k",
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "href": "/ranking/domestic-violence-consultations-per-100k",
+      "published": false
     },
     {
       "id": "ranking:donations-consumption-expenditure",

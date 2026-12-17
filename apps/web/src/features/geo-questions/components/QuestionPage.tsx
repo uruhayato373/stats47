@@ -1,5 +1,6 @@
-import { findGeoQuestion, geoQuestionHref, publishedSiblingQuestions, visibleRelatedLinks } from '@stats47/gis/geo-questions';
 import { notFound } from 'next/navigation';
+
+import { findGeoQuestion, geoQuestionHref, publishedSiblingQuestions, visibleRelatedLinks } from '@stats47/gis/geo-questions';
 
 import Link from '@/components/atoms/SiteLink';
 import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';

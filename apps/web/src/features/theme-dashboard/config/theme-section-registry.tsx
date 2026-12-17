@@ -35,8 +35,9 @@ import { ThemeTourismSeasonalitySection } from '@/features/tourism-seasonality';
 import { ThemeTsunamiExposureSection } from '@/features/tsunami-exposure';
 import { ThemeWaterQualitySection } from '@/features/water-quality';
 
-import { ThemeDepopulationMedicalLazy, ThemeStationPassengersLazy, ThemeSunshineMapLazy } from './theme-client-sections';
 import { ThemeKakeiAxisAssetsDebtSection, ThemeKakeiAxisFoodSpendingSection } from '../components/kakei-axis/ThemeKakeiAxisSection';
+
+import { ThemeDepopulationMedicalLazy, ThemeStationPassengersLazy, ThemeSunshineMapLazy } from './theme-client-sections';
 
 /**
  * テーマダッシュボードに埋め込む GIS マップ section の registry。

@@ -1,5 +1,5 @@
 // data/metrics/*.ts の provenance.restore が指すスクリプトが実在すること
-// (CI-TOOLING-FOLLOWUP-04: 14 本が移動前の .claude/scripts/open-data/ingest-metric.mjs を指したまま残っていた)。
+// (CI-TOOLING-FOLLOWUP-04: 14 本が移動前の取り込みスクリプト を指したまま残っていた)。
 // restore は「値を取り直す手順」の記録で、実在しないパスだと再取得の根拠が辿れない。
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -7,11 +7,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../../..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../../../..");
 const DIR = path.join(ROOT, "data/metrics");
 const RESTORE = /"?restore"?\s*:\s*"((?:[^"\\]|\\.)*)"/g;
 // restore の文字列に含まれる repo 内の実行ファイル (node の引数)
-const SCRIPT_PATH = /(?:^|\s)((?:\.claude|packages|apps|scripts)\/[^\s"'`、。（）]+\.(?:mjs|cjs|ts|js))/g;
+const SCRIPT_PATH = /(?:^|\s)((?:\.(?!local)[a-z]+|packages|apps|scripts)\/[^\s"'`、。（）]+\.(?:mjs|cjs|ts|js))/g;
 
 function restoreScripts() {
   const found = [];

@@ -24,8 +24,8 @@
  */
 import { CATEGORIES } from '@stats47/data-configs/categories';
 import { hrefFor } from '@stats47/data-configs/content/href';
-import { geoQuestionHref, publishedGeoQuestions } from '@stats47/gis/geo-questions';
 import { RANKING_PROMINENCE_CATEGORIES } from '@stats47/data-configs/ranking-prominence';
+import { geoQuestionHref, publishedGeoQuestions } from '@stats47/gis/geo-questions';
 import {
   BookOpen,
   Home,

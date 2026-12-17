@@ -14,12 +14,12 @@ import { readCategoriesFromR2 } from '@stats47/category/server';
 import { CATEGORY_KEYS } from '@stats47/data-configs';
 import { hrefFor, SURVEY_HUB_ALIASES } from "@stats47/data-configs/content/href";
 import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
-import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   MUNICIPALITY_THEME_PAGE_SLUGS,
   MUNICIPALITY_PREFECTURE_RANKING_KEYS,
 } from '@stats47/data-configs/geo-scope';
+import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { KNOWN_RANKING_KEYS } from '@stats47/ranking/config';
 import {
