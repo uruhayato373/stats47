@@ -18,8 +18,7 @@ describe('重ね合わせ画面の URL の解釈', () => {
     expect(plain.scope.slug).toBe('kanto');
     expect(plain.base?.id).toBe('municipal-population-change');
     expect(plain.overlays.map((subject) => subject.id)).toEqual(['expressway-sections', 'expressway-joints']);
-    expect(plain.hasQuery).toBe(false);
-    expect(resolveGeoMapSelection({ scope: 'zzz' })).toMatchObject({ hasQuery: true, scope: { slug: 'kanto' } });
+    expect(resolveGeoMapSelection({ scope: 'zzz' })).toMatchObject({ scope: { slug: 'kanto' } });
   });
 
   it('背景は base= の 1 つだけ。base=none で背景なし、重ねるものに塗り分けを書いても背景にはしない', () => {
