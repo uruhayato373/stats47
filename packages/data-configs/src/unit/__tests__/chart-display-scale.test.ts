@@ -18,7 +18,7 @@ describe("resolveChartDisplayScale", () => {
 
   it("keeps the unit word of physical quantities instead of returning to g or m²", () => {
     expect(resolveChartDisplayScale("ｈａ", [5_313_000, 5_700])).toMatchObject({ unit: "万ha" });
-    expect(resolveChartDisplayScale("t", [646_000, 1_000])).toMatchObject({ unit: "万t", decimals: 1 });
+    expect(resolveChartDisplayScale("t", [646_000, 1_000])).toMatchObject({ unit: "万トン", decimals: 1 });
     expect(resolveChartDisplayScale("kW", [5_287_064, 10_000])).toMatchObject({ unit: "万kW" });
   });
 

@@ -6,13 +6,20 @@ import { parseUnit, scalePrefixMultiplier } from "./unit-semantics";
  * e-Stat 由来の単位は全角のまま入っていて、「ｈａ」「ｋｇ」が 1 文字ずつ幅を取って「h a」「k g」と離れて見え、
  * 「％」と「%」、「m2」と「m²」がページごとに混在していた (2026-09-25 UI 全面点検 UNIT-NOTATION-FORMAT-01)。
  * 全角英数字と記号を半角に畳み (NFKC)、面積・体積の指数を上付きに戻す。値の換算はしない。
+ *
+ * 重さの「t」は「トン」に、「人口千対」「人（人口10万対）」は「/千人」「人/10万人」にそろえる。同じ県のページに
+ * 「519t」と「27,839トン」、「6.13人口千対」と「人/10万人」が並んでいた (2026-12-17 AREA-PAGE-LAYOUT-01)。
  */
 export function formatUnitForDisplay(unit: string | null | undefined): string {
   if (!unit) return "";
   return unit
     .normalize("NFKC")
     .replace(/\s+/g, "")
-    .replace(/(k?m|c?m)([23])(?![0-9])/g, (_, base: string, power: string) => `${base}${power === "2" ? "²" : "³"}`);
+    .replace(/(k?m|c?m)([23])(?![0-9])/g, (_, base: string, power: string) => `${base}${power === "2" ? "²" : "³"}`)
+    .replace(/^([百千万億]*)t(?=$|\/)/, "$1トン")
+    .replace(/^人\(人口(千|10万)対\)$/, "人/$1人")
+    .replace(/^人口(千|10万)対$/, "/$1人")
+    .replace(/^(児童|生徒|被保険者|被扶養者)千対$/, "/$1千人");
 }
 
 /**

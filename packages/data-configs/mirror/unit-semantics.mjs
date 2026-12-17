@@ -35,6 +35,7 @@ const SCALED_BASE_UNITS = [
   ["トン", "mass", "g", 6],
   ["ml", "volume", "l", -3],
   ["l", "volume", "l", 0],
+  ["L", "volume", "l", 0],
   ["kl", "volume", "l", 3],
   ["m3", "volume", "l", 3],
   ["mm", "length", "m", -3],
@@ -180,10 +181,10 @@ const RATIO_UNITS = [
 const INDEX_PATTERNS = [/^指数$/, /^（.*=\s*\d+）$/, /^\(.*=\s*\d+\)$/];
 
 /**
- * 「量/量」の形 (人/日・m3/日・kg/日・円/m2)。日あたりと面積 (m²) あたりだけを読む
+ * 「量/量」の形 (人/日・m3/日・kg/日・円/m2)。日・分あたりと面積 (m²) あたりだけを読む (分は温泉の湧出量 L/分)
  * (2026-11-30 オーナー判断 UNIT-VOCAB-LARGE-UNPARSED-01)。分母つきなので素の単位とは換算しない。
  */
-const PER_QUANTITY_PATTERN = /^([^/]+)\/(日|m2)$/;
+const PER_QUANTITY_PATTERN = /^([^/]+)\/(日|分|m2)$/;
 
 /** 分母つき (人口10万対 など)。素の単位と換算してはならない。 */
 const DENOMINATOR_PATTERN = /(人口|児童|出生|生徒|婚姻)?\s{0,8}(十万|百万|(?:\d{1,9})?万|(?:\d{1,9})?千)\s{0,8}(対|あたり|当たり)/;
