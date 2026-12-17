@@ -33,6 +33,7 @@ updated: 2026-12-15
 - **停止条件** sns-metrics-weekly の再計測と２リンクの実機照合が未確認、対象IDの不一致・重複、予定超過なら配信しない。X の再予約・通常配信・自動繰り越しは禁止。
 - **完了条件** 再認証先・媒体ID・取得行を確認し、既存の1198・1200だけを使用。各公開URLと外部ID・指標を元の行に照合する。投稿が０件なら欠測を明記し、初回配信前に権限確認、公開後に指標取得を検証する。
 - **観測 (2026-12-17)** 2026-12-17: 反応の計測の記録が目安 (10 日) より古くなると、管理画面 /ops/auth と毎朝の通知に出るようにした。トークンの再発行と GitHub Secrets の更新はオーナーの作業のまま
+- **観測 (2026-12-18)** 2026-12-18: 管理画面 /ops/auth の「オーナーが今やるべきこと」に、トークンの発行し直しと GitHub の INSTAGRAM_ACCESS_TOKEN の更新の手順、完了の確かめ方 (次の金曜の計測で記録が入る) を出すようにした
 
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
@@ -53,15 +54,6 @@ updated: 2026-12-15
 - **統合対象** MUNI-KOSODATE-RANKING-01
 
 ## 🟡 中 — 2〜3ヶ月以内
-
-### [AUTH-RECOVERY-RESULT-01] noteの売上が未確認のまま復旧扱いになる判定と、再取得後の保存失敗の見落としを直す
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm run measurement:test] [起票:2026-12-18] [領域:管理]
-
-- **観測 (2026-12-18)** 12/12 の note は status=pass でも quality.revenueStatus=verification_required。失敗印がない有効なセッションを模擬し、buildAuthStatus → recoverPlan({required:true}) で valid・対象なしを再現した。現時点の実機では失敗印があるため対象に出ている。
-- **担当工程** [S] devops-runner。packages/ops/src/measurement/__tests__/auth-status.test.mjs に上の条件を固定してから、refresh-session.mjs の既存セッションと本人ログインで売上確認を揃え、auth-status.mjs・auth-cli.mjs と .claude/scripts/measurement/collect-local.mjs で閲覧数と売上を分ける。確認不能を成功にしない。
-- **再現と停止条件** recover の run を差し替え、対象の collect=ok を書いた後にシェルが 1 を返すと ok=true。scripts/scheduled/measurement-collect-local.sh の対象外の失敗と記録反映の失敗を区別し、同じ実行の結果で判定する。実ログイン・外部送信・実機の失敗印の削除はしない。
-- **完了条件** 売上だけ要確認なら閲覧数の成功は保ち、要対応と再取得対象に売上を残す。売上成功で解除。対象外だけの失敗は対象成功、保存・反映失敗は未完了として区別できる。npm run measurement:test で回帰確認。
-- **似たカードとの違い** AUTH-CREDENTIAL-REGISTER-01 は本人による登録。本件はログイン不要で復旧結果の判定を修正できる。
 
 ### [ANALYSIS-LIBRARY-01] 管理画面から事業の分析根拠を検索し、関連する作業の現在地を原票で確認する
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm test -w apps/admin] [起票:2026-12-16] [領域:管理]
@@ -251,6 +243,7 @@ updated: 2026-12-15
 - **完了条件**: `npm run measurement:status` の保存済みセッションの確認で、取得元がすべて確認できる。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
+- **観測 (2026-12-18)** 2026-12-18: 定例は launchd ではなく Claude のスケジュール済みタスク (stats47-daily・stats47-weekly-review-2) に移ったので、launchd の登録はもう要らない。キーチェーンの stats47-measurement-gsc の ID 違いは、GSC が自動ログインをしないので管理画面では要対応に出さない。使わないなら消してよい
 
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト] [待ち:承認]
@@ -727,31 +720,6 @@ updated: 2026-12-15
 - **次**: 親と同版の lock metadata（resolved・integrity・cpu/os）を足して `npm install` し、`npx remotion still src/index.ts RankingInstagram-Cover` が通ることを確かめる。依存の変更は他の作業と排他（`local-environment.md`「検証コマンドの粒度」）。
 - **完了条件**: この PC で Remotion の静止画が描け、Mac の lock 再生成で項目が消えないことを確認した。
 
-### [AUTH-CREDENTIAL-REGISTER-01] 残りの資格情報 (Mac 全サービス) を登録する
-タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-10-01] [領域:管理] [待ち:ログイン]
-
-- **担当工程** [S] `devops-runner` オーナーによる登録の完了有無だけをサービス1つで確認。値は記録しない。
-- **残り (オーナーのみ・パスワードは対話入力)**:
-  1. **再認証**: `auth_required` で止まっている取得元 (2026-W42 時点で gsc・kdp、10-19 にもしも) を `node .claude/scripts/measurement/refresh-session.mjs <source> --headed` で入れ直す。検証は `npm run measurement:status -- --check` と次の `data/measurement-cycle/latest.json` の kdp・gsc の freshness が pass であること。
-  2. **パスワード経路の実証**: A8・もしも・楽天のパスワードでの自動ログインは未実証。セッション切れ時に `refresh-session.mjs <source> --headed` で確かめる。KDP は本棚が有効でも Reports 認証で止まることがあり、`latest.json` の `relogin` が `human_required` / `login_failed` なら人の再認証か Mac 側収集を検討する。
-- **完了条件**: Mac と Windows の両方で `/ops/auth` の「この PC」が全行「済」、CI 欄が「済」か「保管」。その後の authenticated-measurement で note・KDP の状態ファイルの `relogin` が `session_valid` か `relogged` になる (CI での再ログインは未実証)。
-- **追補 (2026-11-14・セッションの事前確認の初回の結果)**: Google の専用プロファイルに認証 cookie (SID / __Secure-1PSID) が無く「切れている」と出た (11-08 の GSC の取得は成功しているので、ログアウトかプロファイルの構造の違いかを次の週次の取得の前に確かめる)。`note.autologin-failed` の失敗印が残っている (訂正 2026-11-15: これは古い印ではない。11-08 に成功したのは閲覧数だけで、売上は 10-22 17:31 のパスワード再確認の失敗から止まっている。`data/authenticated/revenue-history.json` の note 行は 09-30 と 10-17 の 2 件だけで、11-07・11-08・11-14 の取得は `revenueStatus: "verification_required"`。印がある間は `refresh-session.mjs` が再確認を飛ばすので、売上 API が答えない。オーナーの手順: ① `.local/authenticated-measurement/note-login-login_failed.png` で止まった画面を確かめる ② `.local/authenticated-measurement/note.autologin-failed` を消す ③ `node .claude/scripts/measurement/refresh-session.mjs note --wait-human` でパスワードを入れ直す。画面の文言が変わっていたら同スクリプトのセレクタを直す。止まっているのは認証付き計測の売上 API の経路だけで、note ダッシュボードの記事別の売上列 (`data/note/dashboard/latest.json` の `salesJpy`) は別経路で取れている (2026-09-11 取得の全期間の記録が 3 記事 ¥900 を出しているので列は機能しており、10-11〜11-07 と 10-17〜11-13 の 28 日の記録はどちらも合計 ¥0)。記事別の販売の判定はダッシュボードの記録で読める。週次収益 (NSM) の note 分はこの経路が戻るまで判定不能のまま)。楽天は SSO の認証 cookie を実機で確かめるまで期限を判定できない。日次の確認は launchd の登録がまだで、登録はオーナーが `cp scripts/scheduled/com.stats47.session-preflight.plist ~/Library/LaunchAgents/` と `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.stats47.session-preflight.plist` を打つ。
-- **仕組みの是正 (2026-11-16)**:
-  - **note**: 10-22 の失敗は、パスワードの誤りではなく読み込み中の画面を判定したもの、と見ている (失敗時のスクショは読み込み中の点 3 つだけで、`pageSignals` は画面を読めないと `hasPassword: true` に倒していた)。`refresh-session.mjs` を、パスワード欄か本文が出るまで最大 30 秒待ってから判定するように直した。読めないときは `undetermined` として印を書かず、2 回続いたときだけ印を書く (パスワードの送信は 1 回の実行で 1 回のまま)。画面が通って見えても、売上 API が `user_verification_needed` を返せば `login_failed` にする。テストは `refresh-session.test.mjs` に 5 件足し、直す前に落ちることを確かめた。
-  - **GSC**: Google のログインは自動化しない (2 段階認証は残す)。土曜の `weekly:collect` の最初に `cli.mjs login --if-expired --wait` を足した。認証 cookie が切れていれば、専用プロファイルの Chrome を開いて通知し、人がログインして閉じるのを最大 10 分待つ。cookie は名前と期限だけを読む。
-  - **事前通知**: `com.stats47.session-preflight` を launchd に登録した (毎日 9 時。切れている・期限が近い・失敗印ありを通知する)。11-16 19:57 の初回の実行で、GSC が「切れている」と出た。
-  - **オーナーの操作 (残り)**: ① GSC: 11-16 19:56 に開いた専用プロファイルの Chrome でログインして閉じる (開いていなければ `cd ~/stats47 && node .claude/scripts/google-admin/cli.mjs login --wait`) ② note: `cd ~/stats47 && node .claude/scripts/measurement/refresh-session.mjs note --wait-human` を 1 回 (印が消え、次からはキーチェーンで自動)。
-  - **[仮説]** GSC が 11-11 11:56 以降ログアウト状態なのは、同じ日のカバレッジの取り出しの操作か、Google 側の失効による。検証: 入り直したあと、`.local/session-preflight/latest.json` の gsc が「切れている」に変わる日を特定する。期日 2026-11-28。特定の操作と重なればその操作を直し、重ならなければ金曜に入り直す運用にする。
-  - 11-21 の `weekly:collect` で、note の `revenueStatus` が `verification_required` でないこと、GSC が pass になることを確かめる (未確認)。
-- **棚卸し (2026-11-22)**: 11-21 の土曜の計測でも、KDP は「Reports の再ログインが通らなかった」、note は `login_failed` (売上管理の画面) で止まった。A8 と楽天は通った。
-- **Mac mini のサービスアカウント鍵 (2026-12-06・済み)**: オーナーの指示で `ststs47-mac@stats47.iam.gserviceaccount.com` に新しい鍵 (キー ID `0474f982349e…`) を作り、リポジトリ直下の `stats47-f6b5dae19196.json` (コードが読む名前・権限 600・gitignore 済み) に置いた。GA4 と GSC の照会が通ることを確かめた。旧鍵 `f6b5dae19196…` は Console で有効のまま。前の Mac を使わないなら削除する (オーナー判断)。
-- **観測 (2026-12-17)** 2026-12-17: 上の .claude/scripts/measurement/refresh-session.mjs は存在しない。A8 と note は npm run auth:recover -- a8 / note で本人が入り直す (失敗の印は入れたと確かめたときに消える)。止まっている業務は A8 の成果の取得と note の売上。確認は 2026-12-19 の取得
-- **観測 (2026-12-17)** 2026-12-17: A8 は 2026-12-08 にログイン方法が変わった (メールアドレス + 二段階認証)。オーナーの残り: (1) https://media-console.a8.net/sso-migration で切り替え (2) npm run auth:recover -- a8 で入り直し (3) キーチェーンの古い項目を消し、security add-generic-password -U -s stats47-measurement-a8 -a <メールアドレス> -w で登録 (4) .claude/config/auth-credentials.json の A8 の loginId を合わせる。note は npm run auth:recover -- note
-- **観測 (2026-12-18)** 2026-12-18 07:21: オーナーが A8 を新しい方式へ切り替え、A8 と note の専用の窓で入り直した (失敗の印は消えた)。A8 の取得は pass (run 1797546070793)。note は売上が pass、記事別の表は report_incomplete (最後のページまで読めず行数なし)。残り: キーチェーンの A8 の ID をメールアドレスで登録し直す (オーナー)。note の表は 12-19 の定期取得で再確認
-- **観測 (2026-12-18)** 2026-12-18 07:24: オーナーがキーチェーンの stats47-measurement-a8 を作り直した。古い項目 (12-02 登録の旧 ID) を消し、新しい項目はメールアドレスの形で 1 件だけ (ID の名前と件数だけを確認。パスワードは読んでいない)。自動の入り直しが新しい画面で通るかは、次にログインが切れたときに確かめる
-- **観測 (2026-12-18)** 2026-12-18 07:40 note の表の不完全の原因 (オーナーの許可で表の読み取りを 1 回試した): (1) 画面上部の合計の欄が p からボタン (aria-pressed) の中の span へ変わり、合計が 5 つとも null になり invalid_count で止まっていた。両方の形を読むよう直して develop へ入れた (テスト 33 件。修正前は新しいテストが落ちる)。修正後の実画面での再読みは安全判定で止まり未確認。(2) 台帳 360 件に対し表は 357 件 (先週 359)。欠けた n1e63abcfba72・n3f65c01be9a8・na3020a08cef7 は公開中 (公開ページ 200)。表 357 行の合計は画面の合計と 5 項目とも一致 (インプレッション 5,732 など) なので、欠けた行は 0。許容は NOTE_ACCEPTED_MISSING_ROWS=1 (オーナー 2026-09-27) なので、(1) を直しても 12-19 の取得は note_dashboard_row_hidden を超えて失敗のまま。許容の変更はオーナー判断
-- **観測 (2026-12-18)** 2026-12-18 07:36 オーナー判断「広げる」: 表に出ない記事の許容から件数の上限 (1 件) を外し、全ページを読めて合計が一致する限り既知の欠けとして通す (d0f6b82b2)。今朝の 357 行と画面の合計で手元計算すると note_dashboard_row_hidden (3 件) として通る (表紙の監査は時刻を今朝にずらした想定)。実画面での確認は 12-19 07:30 の定期取得で行う
-
 ### [INCOME-SOURCES-LEDGER-01] stats47 の AdSense と KDP の月次受取を vault の収入台帳に載せ、給与以外の収入源の比率に入れる
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-30] [領域:管理] [待ち:ログイン]
 
@@ -1055,24 +1023,15 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 表紙を生成し、原寸と幅 320px の審査を通して登録した (NCI-00506)。残りは note へのログインが要る公開だけ
 - **変更 (2026-12-17)** QGIS の記事は原稿・画像・表紙・審査の指摘の反映まで済み。残りは note にログインした Mac の Chrome からの公開 (2026-11-30 承認済み)
 
-### [GSC-USER-ACTIONS-01] GSC の記録と Googlebot の集計に要る、オーナーだけの 2 つの作業
-タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [領域:サイト] [待ち:ログイン] [期日:2026-12-19]
+### [GSC-USER-ACTIONS-01] Cloudflare のトークンに Googlebot の集計を読む権限を足す
+タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [領域:サイト] [期日:2026-12-19]
 
-- **担当工程** [S] `gsc-analyst` オーナー操作後にGooglebot集計が記録された週を確認。
-2026-11-11 のデプロイ後作業で、Claude には実行できず止まっているものが 2 つある。どちらも 11-14 (土) の週次取得より前に済ませたい。
-
-- **① Google へのログイン**: 済み (2026-11-21 の Mac の取得で gsc が pass し、`data/gsc/coverage-submitted-history.csv` に 2026-W47 の `captured` の行が入った。`8512b1f34`)。
-- **② Cloudflare トークンの権限**: CI の API トークン「stats47」に、ゾーン 4caf2866… の Analytics 読み取り (`zone.analytics.read`) を足す。足すまで日次 snapshot の `googlebot` は「取得不能」になる (11-11 の run 42958312727 で確認)。Cloudflare の API トークン画面で権限を足し、翌日の `data/cloudflare/snapshots/<日付>.json` の `googlebot.status` が `unavailable` でなくなることを確かめる。
+- **担当工程** [S] `gsc-analyst` オーナー操作の翌日に、Googlebot の集計が記録されたかを確認。
+- **オーナーの作業 (約 3 分)**: Cloudflare の「API トークン」の画面で、トークン「stats47」に「ゾーン / Analytics / 読み取り」(対象 stats47.jp) を足す。トークンの値は変わらないので、ほかの設定は触らない。
+- **いま**: 権限が無いため、日次の記録 `data/cloudflare/snapshots/<日付>.json` の `googlebot` が 2026-11-11 から取れていない。検索の巡回の計測だけが止まり、利用量の記録は取れている。`/ops/auth` の「オーナーが今やるべきこと」に出る。
 - **停止条件・禁止**: 認証情報を Claude に渡さない。権限付与は Claude が代行しない。
-- **完了条件**: ① は 11-14 の取得で `coverage-submitted-history.csv` に `captured` の行が入る。② は翌日の snapshot で `googlebot` の件数が入る。
-- **期日の引き直し (2026-11-24)**: ① は済み。② の Cloudflare トークンの権限はオーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
-- **期日の引き直し (2026-12-06)**: ② の Cloudflare トークンの権限はオーナー作業で未着手。12-12 の週次レビューの承認待ちの一覧に載せる
-- **① の再発 (2026-12-12)**: 12-12 朝の Mac の取得で gsc が再び `auth_required` (`data/authenticated/latest.json`、a8 も同じ)。`measurement:status --preflight` は gsc を usable と出すが、Google 側でセッションが切れている。オーナーが `node packages/ops/src/measurement/refresh-session.mjs gsc --wait-human` で入り直し、`node .claude/scripts/measurement/collect-local.mjs --main-root <作業フォルダ> gsc` で取り直す。入り直すまで GSC の除外理由の内訳と是正キュー (`build-coverage-queue.mjs` は入力が 1 週より古いと止まる。12-12 時点で W47 のまま 3 週古い) が更新されない
-- **② の再観測 (2026-12-12・W49 週次レビュー)**: `data/cloudflare/snapshots/2026-12-10.json` の googlebot が `unavailable` のまま。トークンに zone analytics の読み取り権限が無い状態が続いている。
-- **観測 (2026-12-15)** Google の入り直しを待つカードが 4 枚ある (GSC-404-VALUE-TRIAGE-01・GSC-MESSAGE-TRIAGE-01・GSC-DATASET-NESTED-SCHEMA-01・GSC-ROBOTS-INDEXED-01)。画面の記録は 12-02 が最後で、12-12 の取得は auth_required だった。12-19 の土曜の取得の前に入り直すと 4 枚とも確かめられる
-- **変更 (2026-12-16)** 12-12 の GSC は auth_required、12-14 の Cloudflare googlebot.status は unavailable。12-19 の週次取得前にオーナーが GSC に再ログインし、別途 Cloudflare の読み取り権限を確認する。取得後は /site/index-coverage の送信済み最終取得日と認証表示、翌日の日次集計を確認する。どちらも未取得を 0 にしない。
-- **観測 (2026-12-17)** 2026-12-17: ① の復旧コマンドを訂正。上の refresh-session.mjs gsc は対応しておらず動かない。オーナーは npm run auth:recover -- gsc を実行する (ログイン・確認・取り直しまで続く)。完了の確認は 2026-12-19 の取得で data/authenticated/latest.json の gsc が pass
-- **観測 (2026-12-17)** 2026-12-17 20:24: ① は入り直し不要になった。GSC の取得は pass。残りは ② の Cloudflare のトークンの権限だけ
+- **完了条件**: 翌日の記録の `googlebot` に件数が入り、`/ops/auth` の Cloudflare の要対応が消える。
+- **変更 (2026-12-18)** 2026-12-18: ログイン待ちは解消し、残りはオーナーの権限の追加だけ
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]
@@ -1203,6 +1162,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** develop の品質ゲートが落ちていた原因を直した (import の並び・未登録のテスト 6 本・生成物 5 種の更新漏れ・極性の未登録 3 件・直書き 2 か所)。公開前の検査 73 件が全部通る。作業場所を変えて全テストを流すと 56 件落ちるが、すべて相対パスの前提で、CI は必ずリポジトリの根で流すので直さない
 - **変更 (2026-12-17)** 直せる項目は終わった。残りは、ブログの索引 (1 回 515 秒) を公開した記事の分だけ更新するかの決定だけ。差分だけにすると、記事の外で変わった値 (指標の最新年など) が次の全件更新まで索引に載らない。推奨は、公開のたびは差分、日に 1 回だけ全件
 - **観測 (2026-12-17)** 2026-12-17 (認証の復旧の見直しの残り): ① もしも・afb は 2026-10-19 に集約済みだが、.claude/scripts/ads/moshimo-*.mjs・afb-*.mjs と refresh-session.mjs の moshimo の処理が残る。提携の操作も終えてよいかをオーナーが決めてから消す ② A8・KDP・note・NotebookLM の復旧手順の写しが skill と rule に残る。docs/01_技術設計/07_Playwright認証プロファイル.md「復旧の入口」への参照に置き換える ③ SNS の投稿スクリプト 4 本 (publish-x.ts・verify-x-posted.cjs・update-x-profile・delete-instagram-posts.ts) が別の Mac の固定パスを持つ。投稿の再開の前に直す
+- **観測 (2026-12-18)** 2026-12-18: ② の復旧手順の写しは npm run auth:recover への参照に置き換えた。残りは ① もしも・afb のコードを消すかの判断と、③ 投稿スクリプト 4 本の固定パス
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
