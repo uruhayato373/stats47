@@ -29,7 +29,7 @@ tags: []
 
 正の値は1位から24位の熊本県まで、25位の島根県は1人、26位の鳥取県は0人です。27位の香川県から46位の東京都までは負の値になっています。
 
-<source-link href="/ranking/moving-in-excess-rate">転入超過率ランキング</source-link>
+<source-link href="/ranking/moving-in-excess-rate">県全体の転入超過率ランキング</source-link>
 
 ## 東京圏への流出が突出しています
 

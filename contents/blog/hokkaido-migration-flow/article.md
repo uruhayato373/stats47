@@ -23,7 +23,7 @@ tags: []
 
 ![北海道と各県の純移動](data/hokkaido-migration-flow-migration-ranking.svg)
 
-<source-link href="/ranking/moving-in-excess-rate">転入超過率ランキング</source-link>
+<source-link href="/ranking/moving-in-excess-rate">県全体の転入超過率ランキング</source-link>
 
 図は、北海道と各県の間の純移動を大きい順に並べたものです。最もプラスが大きいのは青森県で276人です。2位は愛知県で222人、3位は岩手県で188人、4位は千葉県で186人、5位は山形県で125人と続きます。北海道が相手から人を受け取っている県の上位には、東北の県が目立ちます。
 

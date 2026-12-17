@@ -18,7 +18,7 @@ tags: []
 
 ![宮城県と各県の純移動](data/miyagi-migration-flow-migration-ranking.svg)
 
-<source-link href="/ranking/moving-in-excess-rate">転入超過率ランキング</source-link>
+<source-link href="/ranking/moving-in-excess-rate">県全体の転入超過率ランキング</source-link>
 
 上位には東北の県が並びます。1位は岩手県で1,231人、2位は山形県で1,093人、3位は福島県で1,029人です。4位は青森県で989人、5位は秋田県で937人でした。6位の新潟県は126人ですから、5位と6位のあいだに大きな段差があります。東北の5県だけが、桁の違う受け取り超過になっています。
 

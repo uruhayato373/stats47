@@ -147,7 +147,7 @@ function prepareMigrationFlow(
     "--archetype", "G",
     "--title-hint", titleHint,
     "--links", links.join(","),
-    "--source-links", "moving-in-excess-rate|転入超過率ランキング",
+    "--source-links", "moving-in-excess-rate|県全体の転入超過率ランキング",
     "--figures", figures.join(","),
   ]);
   if (!prompted.ok) return `執筆指示の作成に失敗: ${prompted.stderr.trim().slice(0, 200)}`;

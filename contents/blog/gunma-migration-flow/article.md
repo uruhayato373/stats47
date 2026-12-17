@@ -23,7 +23,7 @@ tags: []
 
 ![群馬県と各県の純移動](data/gunma-migration-flow-migration-ranking.svg)
 
-<source-link href="/ranking/moving-in-excess-rate">転入超過率ランキング</source-link>
+<source-link href="/ranking/moving-in-excess-rate">県全体の転入超過率ランキング</source-link>
 
 図は、群馬県と各県の純移動を、群馬県にとってプラスが大きい順に並べたものです。プラスは群馬県への転入が多いこと、マイナスは群馬県からの転出が多いことを示します。
 
