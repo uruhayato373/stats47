@@ -1,60 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:25:33.593Z",
-  "runId": "1797506667198",
+  "generatedAt": "2026-12-17T22:21:58.263Z",
+  "runId": "1797546070793",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-11T22:36:00.434Z",
+      "observedAt": "2026-12-17T22:21:11.932Z",
       "activated": true,
-      "status": "failed",
-      "code": "auth_required",
-      "runId": "1797028559247",
+      "status": "pass",
+      "code": null,
+      "runId": "1797546070793",
       "runAttempt": 1,
-      "metricsAvailable": false,
+      "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "0dca85a06a30c1a90a81d4eedde12c756038613c2c6868997df46f856161a14c",
-        "bytes": 991
+        "sha256": "ac0666673111f455f58622c137b1b0cf6e4a3b890fb7bbd8b9d3c1ad72e3e2b1",
+        "bytes": 456499
       },
-      "quality": null,
+      "quality": {
+        "dailyRows": 0
+      },
       "knownIncomplete": null,
       "remaining": null
     },
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-11T22:36:05.630Z",
+      "observedAt": "2026-12-17T22:21:26.094Z",
       "activated": true,
-      "status": "pass",
-      "code": null,
-      "runId": "1797028559247",
+      "status": "failed",
+      "code": "report_incomplete",
+      "runId": "1797546070793",
       "runAttempt": 1,
-      "metricsAvailable": true,
-      "inventoryAvailable": true,
+      "metricsAvailable": false,
+      "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "4bb6bf2ea72f648a9c449a33783aa9ee39d6377425d9d034f6366e3ca4544636",
-        "bytes": 2174259
+        "sha256": "3d54866fe696529f1bca0a8fa9ff3e343984463f9fdc70f0f357425e7120d096",
+        "bytes": 1414581
       },
       "quality": {
-        "expectedRows": 360,
-        "observedRows": 359,
-        "missingRows": 1,
-        "totalsMatched": true,
-        "paginationComplete": true,
-        "revenue": null,
-        "revenueStatus": "verification_required",
-        "revenueEvidenceAvailable": false,
-        "dailyRows": null
+        "expectedRows": null,
+        "observedRows": null,
+        "missingRows": null,
+        "totalsMatched": false,
+        "paginationComplete": false,
+        "revenue": {
+          "date": "2026-12-18",
+          "month": "2026-12",
+          "monthToDateYen": 0,
+          "closedMonths": {
+            "2026-07": 300,
+            "2026-06": 300,
+            "2026-05": 300
+          }
+        },
+        "revenueStatus": "pass",
+        "revenueEvidenceAvailable": true,
+        "dailyRows": 0
       },
-      "knownIncomplete": {
-        "code": "note_dashboard_row_hidden",
-        "missingRows": 1,
-        "acceptedBy": "owner-2026-09-27"
-      },
+      "knownIncomplete": null,
       "remaining": null
     },
     {
@@ -168,6 +175,21 @@
     "excluded": [],
     "coverageAdded": false
   },
-  "revenueDaily": [],
+  "revenueDaily": [
+    {
+      "channel": "a8",
+      "status": "pass",
+      "start": "2026-12-01",
+      "end": "2026-12-17",
+      "rows": 0
+    },
+    {
+      "channel": "note",
+      "status": "pass",
+      "start": "2026-11-01",
+      "end": "2026-12-17",
+      "rows": 0
+    }
+  ],
   "status": "action_required"
 }
