@@ -214,7 +214,7 @@ function checkTurboDataInputs(findings) {
     findings.push({
       code: "TURBO_DATA_INPUTS_DRIFT",
       file: "turbo.json",
-      message: `tasks.${task}.inputs が正本 (turbo-data-inputs.cjs) とずれている。npm run turbo:inputs で書き直す`,
+      message: `tasks.${task}.inputs が build とずれている。npm run turbo:inputs で書き直す`,
     });
   }
 }
