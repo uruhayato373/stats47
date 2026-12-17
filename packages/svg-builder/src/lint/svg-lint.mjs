@@ -237,9 +237,9 @@ export function lintImageTypeSvg(filename, svg) {
   if (/<svg[^>]*data-scope="municipality"/.test(String(svg)) && !/<svg[^>]*data-ward-mode="(?:merged|split)"/.test(String(svg)))
     errors.push(`市区町村の型の画像に統合か分割かの印が無い (data-ward-mode) (${path_base(filename)})`);
   if (imageTemplateOf(svg) === 'scatter') errors.push(...scatterTypeErrors(filename, svg));
-  // 2026-11-03 の描き直しの図が公開中に残る間は数えるだけにする (公開は止めない)。型は 2026-11-14 に直した
-  const warnings = findImageTypeCopyDefects(svg).map((defect) => `${defect} (${path_base(filename)})`);
-  return { errors, warnings };
+  // 公開中の図で 0 件になったので 2026-12-17 に警告からエラーへ上げた (BLOG-FIGURE-REDRAW-REGRESSION-01)
+  errors.push(...findImageTypeCopyDefects(svg).map((defect) => `${defect} (${path_base(filename)})`));
+  return { errors, warnings: [] };
 }
 
 // 型の枠 (apps/admin/lib/template-sample-frame.ts の SAMPLE_FRAME): 題は x=64・y=120 から右端 1016 まで
