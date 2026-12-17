@@ -80,20 +80,20 @@
       {
         "metricKey": "manufacturing-employees",
         "scope": "municipality",
-        "decision": "investigate",
-        "reason": "M01分析を参照し、納品データと同じ調査対象範囲・時点へ接続できるか検証する。"
+        "decision": "exclude",
+        "reason": "製造業の事業所数 (C3403)・従業者数 (C3404) は時点が6月1日で、出荷額 (C3401) は暦年計。社会・人口統計体系の項目定義 (e-Stat 項目定義 C 区分) で C3401 だけが従業者4人以上と明記され、C3403・C3404 は対象規模の記載が無い。同じ年の表示でも時点と対象規模を揃えられると原典で確認できないため、従業者あたり出荷額などの結合は採用しない。市区町村データの区域は3表とも2025年3月31日時点の廃置分合処理済で揃う。参照元: https://www.e-stat.go.jp/koumoku/koumoku_teigi/C (2026-12-17 取得)。"
       },
       {
         "metricKey": "manufacturing-establishments",
         "scope": "municipality",
-        "decision": "investigate",
-        "reason": "M01分析を参照し、納品データと同じ調査対象範囲・時点へ接続できるか検証する。"
+        "decision": "exclude",
+        "reason": "製造業の事業所数 (C3403)・従業者数 (C3404) は時点が6月1日で、出荷額 (C3401) は暦年計。社会・人口統計体系の項目定義 (e-Stat 項目定義 C 区分) で C3401 だけが従業者4人以上と明記され、C3403・C3404 は対象規模の記載が無い。同じ年の表示でも時点と対象規模を揃えられると原典で確認できないため、従業者あたり出荷額などの結合は採用しない。市区町村データの区域は3表とも2025年3月31日時点の廃置分合処理済で揃う。参照元: https://www.e-stat.go.jp/koumoku/koumoku_teigi/C (2026-12-17 取得)。"
       },
       {
         "metricKey": "total-population",
         "scope": "municipality",
-        "decision": "investigate",
-        "reason": "M01分析を参照し、納品データと同じ調査対象範囲・時点へ接続できるか検証する。"
+        "decision": "exclude",
+        "reason": "市区町村の総人口 (社会・人口統計体系 A1101) は国勢調査の年だけで、2022・2023年の値が無い。基礎データ項目一覧(市区町村)の掲載年次は1980年から5年ごとで、公開 R2 の total-population cities.json も 2015・2020・2025年だけ (2026-12-17 確認)。暦年の出荷額 (C3401) と同じ年の分母が作れず、年を補う推計はしないので採用しない。"
       }
     ],
     "analysisRefs": [
