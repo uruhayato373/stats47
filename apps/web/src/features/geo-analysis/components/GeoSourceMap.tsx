@@ -2,6 +2,7 @@
 import 'leaflet/dist/leaflet.css';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import { ChartLegend } from '@stats47/components';
 import { Button } from '@stats47/components/atoms/ui/button';
 import {
   KSJ_UNCLASSIFIED_COLOR,
@@ -18,7 +19,6 @@ import {
   useMapEvents,
 } from 'react-leaflet';
 
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import {
   GEO_BASEMAP,
   GEO_BASEMAP_SHORELINE_ATTRIBUTION,

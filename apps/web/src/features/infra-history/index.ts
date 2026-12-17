@@ -12,3 +12,4 @@ export {
 export { loadInfraHistoryEvidence, loadInfraHistorySummary } from './lib/load-infra-history';
 export { InfraHistoryExplorer } from './components/InfraHistoryExplorer';
 export { buildInfraHistoryExplorerProps } from './lib/infra-history-explorer-props';
+export { ThemeExpresswayHistoryLink } from './components/ThemeExpresswayHistoryLink';

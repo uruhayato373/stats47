@@ -2,7 +2,7 @@
 
 import { resolveChartDomain, numericSeriesValues } from '@stats47/types';
 
-import { cn } from "@stats47/components";
+import { ChartLegend, cn } from "@stats47/components";
 import {
   schemeTableau10,
   select,
@@ -31,7 +31,7 @@ import {
 import { CHART_STYLES, compactAxisFormat } from "../../constants";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
 import { useReadableFontSize } from "../../hooks/useReadableFontSize";
-import { D3ChartLegend } from "../shared/D3ChartLegend";
+import { useChartLegendLead } from "../shared/chart-legend-lead";
 import type { D3LineChartProps, TimeSeriesDataNode } from "./types";
 import { fitSvgViewBox } from "../../utils/fit-svg-viewbox";
 
@@ -76,6 +76,7 @@ export function LineChart({
   const svgRef = useRef<SVGSVGElement>(null);
   const plotRef = useRef<HTMLDivElement>(null);
   const { showStackedTooltip, hideTooltip, updateTooltipPosition } = useD3Tooltip();
+  const legendLead = useChartLegendLead();
 
   const marginsByRatio = computeMarginsByRatio(width, height, CHART_STYLES.margin.timeSeries);
 
@@ -465,7 +466,7 @@ export function LineChart({
       {title && (
         <h3 className="mb-2 self-start text-lg font-semibold">{title}</h3>
       )}
-      {showLegend && <D3ChartLegend items={legendItems} />}
+      {showLegend && <ChartLegend items={legendItems} layout="chart-header" lead={legendLead} />}
       <div ref={plotRef} className="relative w-full overflow-hidden">
         <svg
           ref={svgRef}

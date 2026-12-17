@@ -3,13 +3,26 @@
 import { useEffect, useId, useState, type KeyboardEvent, type PointerEvent } from 'react';
 
 import { resolveNumericDomain, type NumericDomainPolicy } from '@stats47/types';
-import { formatValueWithPrecision } from '@stats47/utils';
+import { formatNumber, formatValueWithPrecision } from '@stats47/utils';
 import { useD3Tooltip, type TooltipSeriesItem } from '@stats47/visualization';
-import { bisector } from 'd3-array';
+import { least } from 'd3-array';
 import { scaleLinear } from 'd3-scale';
-import { area, line } from 'd3-shape';
+import { area, curveLinear, curveMonotoneX, line } from 'd3-shape';
 
-import type { ChartPoint } from './MiniCharts';
+export interface ChartPoint {
+  year: number;
+  /** 表示単位に変換済みの値 */
+  value: number;
+}
+
+/**
+ * 軸の出し方。
+ * full: 縦軸の目盛りの文字・目盛り線・最初と最後の年。
+ * years: 目盛り線と、最初と最後の年だけ (値はツールチップで読む)。
+ * none: 線と、下へ向けて透明になる面だけ。余白を持たず、置き場 (StatTile の chart) の左右と下の端まで描く。
+ *   点は暦年ではなく等間隔に並べる。年と値はツールチップで読む (2026-11-24 オーナー指示)。
+ */
+export type TrendChartAxis = 'full' | 'years' | 'none';
 
 /** 実幅を測る前 (SSR・初回描画) に使う幅。測ったあとは実幅に置き換える。 */
 const FALLBACK_WIDTH = 400;
@@ -19,15 +32,27 @@ const DEFAULT_HEIGHT = 128;
 const PLOT_START_GAP = 12;
 /** y 軸の目盛りの数の目安。d3 の nice / ticks が切りのよい値 (1・2・5 の倍数) に丸める。 */
 const Y_TICK_COUNT = 4;
+/** axis="none" の高さ (px)・上の余白・幅を測る前の幅 */
+const BARE_HEIGHT = 84;
+const BARE_TOP = 8;
+const BARE_FALLBACK_WIDTH = 320;
+/** axis="none" の面の塗りの上端の濃さ。線が主役で、面は形を見やすくする補助 (縦軸が 0 から始まらないので量に見せない) */
+const BARE_FILL_OPACITY = 0.2;
+/** axis="none" で最小の値の下にとる余白 (値の幅に対する割合)。線が下端に付かないようにする */
+const BARE_BOTTOM_HEADROOM = 0.15;
+/** 線の太さと、ホバー中の縦線・点の見た目 */
+const PLOT_LOOK = { lineWidth: 2, guideDash: '3 3', guideOpacity: undefined, dotStrokeWidth: 2 } as const;
+const BARE_LOOK = { lineWidth: 1.8, guideDash: '3 2', guideOpacity: 0.5, dotStrokeWidth: 1.5 } as const;
+const EXTENT_POLICY: NumericDomainPolicy = { mode: 'extent' };
 
 /**
  * 描画先の実寸 (px) を ResizeObserver で測る。viewBox を実寸に合わせ、
  * 目盛りの文字が枠の大きさで拡大・縮小されないようにする。
  */
-function useMeasuredSize<T extends Element>() {
+function useMeasuredSize<T extends Element>(fallbackWidth: number) {
   // callback ref で要素を受け取る。データ不足で一度 null を返したあとに描画されても測り始められる。
   const [element, setElement] = useState<T | null>(null);
-  const [size, setSize] = useState({ width: FALLBACK_WIDTH, height: DEFAULT_HEIGHT });
+  const [size, setSize] = useState({ width: fallbackWidth, height: DEFAULT_HEIGHT });
   useEffect(() => {
     if (!element || typeof ResizeObserver === 'undefined') return;
     const observer = new ResizeObserver(([entry]) => {
@@ -38,45 +63,50 @@ function useMeasuredSize<T extends Element>() {
     observer.observe(element);
     return () => observer.disconnect();
   }, [element]);
-  return [setElement, size] as const;
+  return [setElement, size, element !== null] as const;
 }
 
-/** Calendar-spaced observations, optional total area, and exact values on interaction. */
-export function NumericTrendChart({
+/**
+ * 年ごとの推移の線。数値タイル・パネルの中に置く小さな図はすべてこれで描き、軸の出し方を axis で選ぶ。
+ * 年と完全な値はポインターとキーボード (左右・Home・End) のツールチップで読む。
+ * (e-Stat の系列を見出し・凡例・両軸つきで描く大きな折れ線は @/components/stat-charts の LineChart)
+ */
+export function TrendChart({
   points,
-  policy,
+  policy = EXTENT_POLICY,
   selectedYear,
   label,
-  unit,
-  formatValue,
+  unit = '',
+  formatValue = formatNumber,
   fillHeight = false,
-  showAxes = true,
-  showYearRange = false,
+  axis = 'full',
   areaSeries,
-  lineColor = 'hsl(var(--primary))',
+  lineColor = 'hsl(var(--chart-1))',
   formatYear = (year) => `${year}年`,
   tooltipItems,
 }: {
   points: ChartPoint[];
-  policy: NumericDomainPolicy;
+  /** 縦軸の範囲の決まり (既定は最小〜最大) */
+  policy?: NumericDomainPolicy;
   selectedYear?: number;
+  /** 系列の名前 (ツールチップと読み上げ) */
   label: string;
-  unit: string;
-  formatValue: (value: number) => string;
+  unit?: string;
+  formatValue?: (value: number) => string;
   /** 親 (flex の列) の残りの高さいっぱいに描く。カードの下に空白を残さないため */
   fillHeight?: boolean;
-  /** カード内では軸の文字を省き、年と完全値をツールチップで読む。 */
-  showAxes?: boolean;
-  /** 軸を出さない図でも、横軸の最初と最後の年だけは書く (いつからいつまでの推移かを示す) */
-  showYearRange?: boolean;
+  axis?: TrendChartAxis;
   /** domainPolicy がある面は独立した縦軸を使う。欠測は NaN にして線をつながない。 */
   areaSeries?: { label: string; points: ChartPoint[]; color: string; domainPolicy?: NumericDomainPolicy };
   lineColor?: string;
   formatYear?: (year: number) => string;
   tooltipItems?: (point: ChartPoint) => TooltipSeriesItem[];
 }) {
+  const isBare = axis === 'none';
+  const look = isBare ? BARE_LOOK : PLOT_LOOK;
   const clipId = useId().replaceAll(':', '');
-  const [svgRef, measured] = useMeasuredSize<SVGSVGElement>();
+  const fillId = `${clipId}-fill`;
+  const [svgRef, measured, isMounted] = useMeasuredSize<SVGSVGElement>(isBare ? BARE_FALLBACK_WIDTH : FALLBACK_WIDTH);
   const [hoveredYear, setHoveredYear] = useState<number | null>(null);
   const { showStackedTooltip, hideTooltip } = useD3Tooltip();
   useEffect(() => { hideTooltip(); }, [points, areaSeries, hideTooltip]);
@@ -92,25 +122,33 @@ export function NumericTrendChart({
     [...data.map((point) => point.value), ...(areaSeries && !hasIndependentArea ? [...areaValues.values(), 0] : [])],
     policy
   );
-  if (!domain || data.length < 2) return null;
+  if (isBare && !domain) {
+    return (
+      <div className="flex items-center text-xs text-muted-foreground" style={{ height: BARE_HEIGHT }}>
+        データなし
+      </div>
+    );
+  }
+  if (!domain || (!isBare && data.length < 2)) return null;
   const areaDomain = areaSeries?.domainPolicy
     ? resolveNumericDomain([...areaValues.values()], areaSeries.domainPolicy) ?? domain
     : domain;
-  const height = fillHeight ? measured.height : DEFAULT_HEIGHT,
-    right = 16,
-    top = 12,
-    bottom = showAxes || showYearRange ? 28 : 12;
+  const height = isBare ? BARE_HEIGHT : fillHeight ? measured.height : DEFAULT_HEIGHT;
+  const right = isBare ? 0 : 16;
+  const top = isBare ? BARE_TOP : 12;
+  const bottom = isBare ? 0 : 28;
+  const headroom = isBare && policy.mode === 'extent' ? (domain[1] - domain[0]) * BARE_BOTTOM_HEADROOM : 0;
   // 目盛りは切りのよい値にする。固定範囲 (fixed) は範囲そのものを意味として持つので広げない。
   const y = scaleLinear()
-    .domain(domain)
+    .domain([domain[0] - headroom, domain[1]])
     .range([height - bottom, top]);
-  if (policy.mode !== 'fixed') y.nice(Y_TICK_COUNT);
+  if (!isBare && policy.mode !== 'fixed') y.nice(Y_TICK_COUNT);
   const areaY = hasIndependentArea
     ? scaleLinear().domain(areaDomain).range([height - bottom, top])
     : y;
   if (hasIndependentArea && areaSeries?.domainPolicy?.mode !== 'fixed') areaY.nice(Y_TICK_COUNT);
-  const ticks = y.ticks(Y_TICK_COUNT);
-  const formatted = ticks.map(formatValue);
+  const ticks = isBare ? [] : y.ticks(Y_TICK_COUNT);
+  const formatted = ticks.map((value) => formatValue(value));
   const tickStep = ticks.length > 1 ? Math.abs(ticks[1] - ticks[0]) : domain[1] - domain[0];
   const axisPrecision = Math.max(
     0,
@@ -120,22 +158,34 @@ export function NumericTrendChart({
     new Set(formatted).size === ticks.length
       ? formatted
       : ticks.map((value) => formatValueWithPrecision(value, axisPrecision));
-  const left = showAxes ? Math.max(
+  const left = axis === 'full' ? Math.max(
     60,
     Math.max(...tickLabels.map((label) => label.length)) * 7 + 12
   ) : 0;
   // 描画域 (目盛り線・線・最初の年) の始点を y 軸の目盛り文字から離す。left のままだと最初の点と年の文字が目盛りに接していた。
-  const plotLeft = left + PLOT_START_GAP;
+  const plotLeft = isBare ? 0 : left + PLOT_START_GAP;
   const x = scaleLinear()
-    .domain([data[0].year, data[data.length - 1].year])
+    .domain(isBare ? [0, Math.max(data.length - 1, 1)] : [data[0].year, data[data.length - 1].year])
     .range([plotLeft, width - right]);
+  const xAt = ({ year }: ChartPoint) => x(isBare ? data.findIndex((point) => point.year === year) : year);
+  // axis="none" は点を越えない曲線 (年と年の間に実際より高い山・低い谷を描かない。2026-11-03)
+  const curve = isBare ? curveMonotoneX : curveLinear;
   const path = line<ChartPoint>()
     .defined((point) => typeof point.value === "number" && Number.isFinite(point.value))
-    .x((point) => x(point.year))
-    .y((point) => y(point.value))(data);
+    .x(xAt)
+    .y((point) => y(point.value))
+    .curve(curve)(data);
+  const softFillPath = isBare
+    ? area<ChartPoint>()
+        .defined((point) => Number.isFinite(point.value))
+        .x(xAt)
+        .y0(height - bottom)
+        .y1((point) => y(point.value))
+        .curve(curve)(data)
+    : null;
   const areaGenerator = area<ChartPoint>()
     .defined((point) => Number.isFinite(areaValues.get(point.year)))
-    .x((point) => x(point.year))
+    .x(xAt)
     .y0(areaY(0))
     .y1((point) => areaY(areaValues.get(point.year)!));
   const areaPath = areaGenerator(data);
@@ -166,13 +216,13 @@ export function NumericTrendChart({
     if (!validData.length) return;
     const bounds = event.currentTarget.getBoundingClientRect();
     const localX = (event.clientX - bounds.left) * width / (bounds.width || width);
-    const index = bisector<ChartPoint, number>((point) => point.year).center(validData, x.invert(localX));
-    showPoint(validData[index], event.nativeEvent);
+    const nearest = least(validData, (point) => Math.abs(xAt(point) - localX));
+    if (nearest) showPoint(nearest, event.nativeEvent);
   };
   const showKeyboardPoint = (point: ChartPoint, target: SVGRectElement) => {
     const bounds = target.ownerSVGElement!.getBoundingClientRect();
     showPoint(point, new MouseEvent('mousemove', {
-      clientX: bounds.left + x(point.year) * (bounds.width || width) / width,
+      clientX: bounds.left + xAt(point) * (bounds.width || width) / width,
       clientY: bounds.top + top,
     }));
   };
@@ -185,15 +235,21 @@ export function NumericTrendChart({
     showKeyboardPoint(validData[next], event.currentTarget);
   };
   const dismiss = () => { setHoveredYear(null); hideTooltip(); };
+  const frame = {
+    ref: svgRef,
+    viewBox: `0 0 ${width} ${height}`,
+    className: isBare ? 'h-21 w-full cursor-crosshair' : fillHeight ? 'min-h-32 w-full flex-1' : 'h-32 w-full',
+    // 中に操作できる slider を持つので img にしない (img の子は読み上げられず、axe の nested-interactive になる。UI-FOLLOWUP-02)
+    role: 'group',
+    'aria-label': `${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}${unit ? `。単位: ${unit}` : ''}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`,
+  };
+  // 置き場の端まで描く図は、サーバーの HTML に仮の幅の線を入れず、ブラウザーで幅を測ってから描く
+  if (isBare && !isMounted) return <svg {...frame} />;
   return (
     <svg
-      ref={svgRef}
-      viewBox={`0 0 ${width} ${height}`}
-      className={fillHeight ? 'min-h-32 w-full flex-1' : 'h-32 w-full'}
-      // 中に操作できる slider を持つので img にしない (img の子は読み上げられず、axe の nested-interactive になる。UI-FOLLOWUP-02)
-      role="group"
-      aria-label={`${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}。単位: ${unit}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`}
-      data-chart="numeric-trend"
+      {...frame}
+      data-chart="trend"
+      data-axis={axis}
       data-domain-min={domain[0]}
       data-domain-max={domain[1]}
       data-area-domain-min={areaSeries ? areaDomain[0] : undefined}
@@ -202,8 +258,12 @@ export function NumericTrendChart({
       onPointerDown={handlePointer}
       onPointerLeave={dismiss}
     >
-      <title>{`${label}の推移 (${unit})`}</title>
+      {!isBare && <title>{`${label}の推移 (${unit})`}</title>}
       <defs>
+        {isBare && <linearGradient id={fillId} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor={lineColor} stopOpacity={BARE_FILL_OPACITY} />
+          <stop offset="100%" stopColor={lineColor} stopOpacity={0} />
+        </linearGradient>}
         <clipPath id={clipId}>
           <rect
             x={plotLeft}
@@ -223,7 +283,7 @@ export function NumericTrendChart({
             className="stroke-border"
             strokeDasharray="3 3"
           />
-          {showAxes && <text
+          {axis === 'full' && <text
             x={left - 8}
             y={y(value) + 4}
             textAnchor="end"
@@ -239,18 +299,19 @@ export function NumericTrendChart({
         <path d={areaOutlinePath ?? undefined} fill="none" stroke={areaSeries.color}
           strokeWidth="1.5" strokeDasharray="2 3" data-series="total-outline" />
       </g>}
+      {softFillPath && data.length > 1 && <path d={softFillPath} fill={`url(#${fillId})`} data-series="line-fill" />}
       <path
         d={path ?? undefined}
         fill="none"
         stroke={lineColor}
-        strokeWidth="2"
+        strokeWidth={look.lineWidth}
         clipPath={`url(#${clipId})`}
         data-series="line"
       />
       {outside.map((point) => (
         <text
           key={`${point.label}-${point.year}`}
-          x={x(point.year)}
+          x={xAt(point)}
           y={point.scale(Math.max(point.domain[0], Math.min(point.domain[1], point.value))) + 4}
           textAnchor="middle"
           fill={point.color}
@@ -264,15 +325,15 @@ export function NumericTrendChart({
         <g data-selected-year={selected.year}>
           <title>{`${selected.year}年: ${formatValue(selected.value)}${unit}`}</title>
           <line
-            x1={x(selected.year)}
-            x2={x(selected.year)}
+            x1={xAt(selected)}
+            x2={xAt(selected)}
             y1={top}
             y2={height - bottom}
             className="stroke-muted-foreground"
             strokeDasharray="3 3"
           />
           <circle
-            cx={x(selected.year)}
+            cx={xAt(selected)}
             cy={pointY(selected.value)}
             r="4.5"
             fill={lineColor}
@@ -282,12 +343,12 @@ export function NumericTrendChart({
         </g>
       )}
       {hovered && <g data-hover-year={hovered.year} pointerEvents="none">
-        <line x1={x(hovered.year)} x2={x(hovered.year)} y1={top} y2={height - bottom}
-          className="stroke-muted-foreground" strokeDasharray="3 3" />
-        <circle cx={x(hovered.year)} cy={pointY(hovered.value)} r="4" fill={lineColor}
-          className="stroke-background" strokeWidth="2" />
+        <line x1={xAt(hovered)} x2={xAt(hovered)} y1={top} y2={height - bottom}
+          className="stroke-muted-foreground" strokeDasharray={look.guideDash} opacity={look.guideOpacity} />
+        <circle cx={xAt(hovered)} cy={pointY(hovered.value)} r="4" fill={lineColor}
+          className="stroke-background" strokeWidth={look.dotStrokeWidth} />
         {areaSeries && Number.isFinite(areaValues.get(hovered.year)) && <circle
-          cx={x(hovered.year)} cy={areaPointY(areaValues.get(hovered.year)!)} r="4"
+          cx={xAt(hovered)} cy={areaPointY(areaValues.get(hovered.year)!)} r="4"
           fill={areaSeries.color} className="stroke-background" strokeWidth="2" />}
       </g>}
       {active && <rect
@@ -302,7 +363,7 @@ export function NumericTrendChart({
         onBlur={dismiss} onKeyDown={handleKey}
       />}
       {/* 最初の年は描画域の始点から右へ書く (中央揃えだと最下段の目盛りの文字の下へはみ出していた) */}
-      {(showAxes || showYearRange) && <text
+      {!isBare && <text
         x={plotLeft}
         y={height - 4}
         textAnchor="start"
@@ -311,7 +372,7 @@ export function NumericTrendChart({
       >
         {data[0].year}
       </text>}
-      {(showAxes || showYearRange) && <text
+      {!isBare && <text
         x={width - right}
         y={height - 4}
         textAnchor="end"

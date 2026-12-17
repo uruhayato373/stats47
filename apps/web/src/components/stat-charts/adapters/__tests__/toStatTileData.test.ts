@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, it, expect } from "vitest";
 
-import { toKpiCardData } from "../toKpiCardData";
+import { toStatTileData } from "../toStatTileData";
 
 import type { StatsSchema } from "@stats47/types";
 
@@ -15,14 +15,14 @@ const baseRow: StatsSchema = {
   unit: "人",
 };
 
-describe("toKpiCardData", () => {
+describe("toStatTileData", () => {
   it("最新値と前年比（増加）を返す", () => {
     const rawData: StatsSchema[] = [
       { ...baseRow, yearCode: "2020", yearName: "2020年", value: 1000 },
       { ...baseRow, yearCode: "2021", yearName: "2021年", value: 1100 },
     ];
 
-    const result = toKpiCardData(rawData);
+    const result = toStatTileData(rawData);
 
     // 最新年度（降順で 2021 が先頭）
     expect(result.value).toBe(1100);
@@ -33,7 +33,7 @@ describe("toKpiCardData", () => {
   });
 
   it("空データの場合は全て null を返す", () => {
-    const result = toKpiCardData([]);
+    const result = toStatTileData([]);
 
     expect(result.value).toBeNull();
     expect(result.unit).toBeNull();
@@ -48,7 +48,7 @@ describe("toKpiCardData", () => {
       { ...baseRow, yearCode: "2021", yearName: "2021年", value: 180 },
     ];
 
-    const result = toKpiCardData(rawData);
+    const result = toStatTileData(rawData);
 
     expect(result.value).toBe(180);
     expect(result.changeRate).toBe(-10);
@@ -60,7 +60,7 @@ describe("toKpiCardData", () => {
       { ...baseRow, yearCode: "2021", yearName: "2021年", value: 500 },
     ];
 
-    const result = toKpiCardData(rawData);
+    const result = toStatTileData(rawData);
 
     expect(result.value).toBe(500);
     expect(result.changeRate).toBeNull();

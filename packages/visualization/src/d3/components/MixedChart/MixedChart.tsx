@@ -2,7 +2,7 @@
 
 import { resolveChartDomain } from '@stats47/types';
 
-import { cn } from "@stats47/components";
+import { ChartLegend, cn } from "@stats47/components";
 import {
   schemeTableau10,
   select,
@@ -30,7 +30,7 @@ import {
 import { CHART_STYLES, compactAxisFormat } from "../../constants";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
 import { useReadableFontSize } from "../../hooks/useReadableFontSize";
-import { D3ChartLegend } from "../shared/D3ChartLegend";
+import { useChartLegendLead } from "../shared/chart-legend-lead";
 import type { MixedChartProps } from "./types";
 import { fitSvgViewBox } from "../../utils/fit-svg-viewbox";
 
@@ -63,6 +63,7 @@ export function MixedChart({
   const svgRef = useRef<SVGSVGElement>(null);
   const plotRef = useRef<HTMLDivElement>(null);
   const { showTooltip, hideTooltip, updateTooltipPosition } = useD3Tooltip();
+  const legendLead = useChartLegendLead();
 
   const marginsByRatio = computeMarginsByRatio(width, height, CHART_STYLES.margin.dualAxis);
 
@@ -362,7 +363,7 @@ export function MixedChart({
   return (
     <div className={cn("relative flex flex-col w-full", className)}>
       {allSeries.length > 1 && (
-        <D3ChartLegend items={legendItems} />
+        <ChartLegend items={legendItems} layout="chart-header" lead={legendLead} />
       )}
       <div ref={plotRef} className="relative w-full overflow-hidden">
         <svg

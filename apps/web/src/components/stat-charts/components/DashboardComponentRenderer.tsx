@@ -1,8 +1,10 @@
 import React, { Suspense } from "react";
 
+import { ChartLoadingCard } from "@/components/charts/ChartState";
+
 import { extractDashboardProps } from "../utils";
 
-import { DefinitionsCard, KpiCard, KpiCardSkeleton, SlidePresentation, StatsTable } from "./cards";
+import { DefinitionsCard, SlidePresentation, StatsTable, StatTileDashboard } from "./cards";
 import {
   AttributeMatrixDashboard,
   D3BarChartRaceDashboard,
@@ -72,8 +74,8 @@ export const DashboardComponentRenderer: React.FC<
 
   if (type === 'kpi-card') {
     return (
-      <Suspense fallback={<KpiCardSkeleton />}>
-        <KpiCard common={common} config={config as DashboardItemProps<'kpi-card'>['config']} />
+      <Suspense fallback={<ChartLoadingCard variant="kpi" />}>
+        <StatTileDashboard common={common} config={config as DashboardItemProps<'kpi-card'>['config']} />
       </Suspense>
     )
   }

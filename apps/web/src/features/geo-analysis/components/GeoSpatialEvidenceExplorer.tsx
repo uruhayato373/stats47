@@ -7,6 +7,7 @@ import dynamic from 'next/dynamic';
 
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
 import { to5DigitPrefCode } from '@stats47/area/area-code';
+import { ChartLegend } from '@stats47/components';
 import { Button } from '@stats47/components/atoms/ui/button';
 import {
   Select,
@@ -24,7 +25,6 @@ import {
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import { GEO_BASEMAP_SHORELINE_ATTRIBUTION } from '@/components/charts/leaflet-basemap';
 import { PanelGrid } from '@/components/layout/PageShell';
 import { SectionHeader } from '@/components/section';

@@ -4,7 +4,8 @@ import { afterEach, describe, expect, it } from "vitest";
 
 import { DistributionHistogram, type DistributionHistogramBin } from "../DistributionHistogram";
 import { HubSankey } from "../HubSankey";
-import { MiniBarChart, MiniLineChart } from "../MiniCharts";
+import { MiniBarChart } from "../MiniCharts";
+import { TrendChart } from "../TrendChart";
 
 /**
  * 図の中の文字がスマホの幅でも画面上で 10px 以上になる契約 (CHART-AXIS-READABILITY-01)。
@@ -178,17 +179,15 @@ describe("HubSankey — 縮小表示でも読める文字", () => {
   });
 });
 
-describe("MiniCharts — 年のラベル", () => {
+describe("カードの中の小さな図 — 年のラベル", () => {
   const points = Array.from({ length: 30 }, (_, index) => ({ year: 1996 + index, value: 100 + index }));
 
   it("折れ線は年の目盛りも各年の点も描かず、線だけを描く (年と値はホバーで読む。2026-11-24)", async () => {
-    const { container } = render(<MiniLineChart points={points} />);
+    const { container } = render(<TrendChart axis="none" points={points} label="値" />);
     await waitFor(() => expect(container.querySelector("svg path")).not.toBeNull());
     expect(container.querySelectorAll("svg text")).toHaveLength(0);
-    // 残る円はホバーで出す 1 つだけで、最初は見えない
-    const circles = [...container.querySelectorAll("svg circle")];
-    expect(circles).toHaveLength(1);
-    expect(circles[0].getAttribute("opacity")).toBe("0");
+    // 円はホバーの間だけ出す
+    expect(container.querySelectorAll("svg circle")).toHaveLength(0);
   });
 
   it("棒ごとの年は 10px 以上で描き、棒が多いときは重ならないよう等間隔に間引いて最新の年を残す", async () => {

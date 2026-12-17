@@ -2,11 +2,10 @@
 
 import { useEffect, useMemo, useState } from 'react';
 
-import { PanelGrid, SectionCard } from '@stats47/components';
+import { ChartLegend, PanelGrid, SectionCard } from '@stats47/components';
 import { geoContains, geoPath } from 'd3-geo';
 import { scaleLinear, scaleLog } from 'd3-scale';
 
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import { fetchTopology, fitGeoSvgMercator, GEO_SVG_MAP, topologyFeatures, withoutFarIslands } from '@/components/charts/geo-topology';
 import { useYearPlayback, YearPlayer } from '@/components/charts/YearPlayer';
 import { STAT_VALUE_CLASS } from '@/components/surface';

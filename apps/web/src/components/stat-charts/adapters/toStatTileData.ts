@@ -1,12 +1,12 @@
 import { extractYearsFromStats } from "./extract-years-from-stats";
 
-import type { KpiCardData } from "../types/visualization";
+import type { StatTileData } from "../types/visualization";
 import type { StatsSchema } from "@stats47/types";
 
 /**
- * e-Stat 生データから最新値 + 前年比を抽出（KPI カード用）
+ * e-Stat 生データから最新値 + 前年比を抽出（数値タイル用）
  */
-export function toKpiCardData(rawData: StatsSchema[]): KpiCardData {
+export function toStatTileData(rawData: StatsSchema[]): StatTileData {
   if (rawData.length === 0) {
     return { value: null, unit: null, year: null, changeRate: null, changeDirection: null };
   }
@@ -24,7 +24,7 @@ export function toKpiCardData(rawData: StatsSchema[]): KpiCardData {
   }
 
   let changeRate: number | null = null;
-  let changeDirection: KpiCardData["changeDirection"] = null;
+  let changeDirection: StatTileData["changeDirection"] = null;
 
   if (years.length >= 2) {
     const prevYear = years[1];

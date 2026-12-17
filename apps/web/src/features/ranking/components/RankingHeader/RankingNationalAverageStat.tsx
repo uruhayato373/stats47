@@ -6,7 +6,7 @@ import { PREFECTURE_COUNT, simpleMeanLabel, type NationalFigure } from "@stats47
 import { TrendingUp } from "lucide-react";
 
 import { getMetricChartColor } from "@/components/charts/ChartPalette";
-import { NumericTrendChart } from "@/components/charts/NumericTrendChart";
+import { TrendChart } from "@/components/charts/TrendChart";
 import { STAT_UNIT_CLASS, STAT_VALUE_CLASS } from "@/components/surface";
 
 import { formatRankingValue } from "../../utils/compute-ranking-header-stats";
@@ -111,15 +111,14 @@ export function RankingNationalAverageStat({
         ))}
       </dl>
       {hasTrend ? (
-        <NumericTrendChart
+        <TrendChart
           points={linePoints}
           policy={trendPolicy}
           label={lineLabel}
           unit={displayUnit}
           formatValue={(value) => formatRankingValue(value, precision, factor)}
           fillHeight
-          showAxes={false}
-          showYearRange
+          axis="years"
           areaSeries={areaSeries}
           lineColor={lineColor}
           formatYear={(year) => series.find((point) => point.year === year)?.yearName ?? `${year}年`}

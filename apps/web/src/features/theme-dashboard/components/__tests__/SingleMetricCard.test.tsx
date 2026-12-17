@@ -11,7 +11,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
  *  (b) 見出しと本文で指標名を重複表示しない
  *  (c) 推移は県選択時だけ、この指標 1 件分を自地域+全国の 2 回で遅延取得する
  *      (summaryOnly / 未選択では取得しない)
- *  (d) 異なる年が 5 件以上のときだけ MiniLineChart を描く (2〜4 年は直線に近い線にしかならない。2026-10-30)。固定高のローディング枠・
+ *  (d) 異なる年が 5 件以上のときだけ TrendChart を描く (2〜4 年は直線に近い線にしかならない。2026-10-30)。固定高のローディング枠・
  *      空状態枠は置かない (情報密度優先)
  *  (e) 計算型指標は R2 平均へ退避し「都道府県平均」と称す (「全国」ではない)
  *  (f) 単年しかない指標は推移も理由の案内も置かない (2026-10-29 に変更。参考サイトも理由を書かない)
@@ -23,21 +23,21 @@ vi.mock('../../lib/batched-metric-timeseries', () => ({
   fetchMetricTimeseriesBatched: (...args: unknown[]) => fetchMock(...args),
 }));
 
-/** MiniLineChart は D3 実描画なので、渡された points/seriesName を data 属性で覗ける stub にする */
-vi.mock('@/components/charts/MiniCharts', () => ({
-  MiniLineChart: ({
+/** TrendChart は幅を測って描くので、渡された points/label を data 属性で覗ける stub にする */
+vi.mock('@/components/charts/TrendChart', () => ({
+  TrendChart: ({
     points,
-    seriesName,
+    label,
     unit,
   }: {
     points: { year: number; value: number }[];
-    seriesName: string;
+    label: string;
     unit?: string;
   }) => (
     <div
       data-testid="mini-line-chart"
       data-points={JSON.stringify(points)}
-      data-series-name={seriesName}
+      data-series-name={label}
       data-unit={unit ?? ''}
     />
   ),
@@ -232,7 +232,7 @@ describe('SingleMetricCard — 取得の契約', () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it('異なる年が 5 件以上のときだけ MiniLineChart を描く', async () => {
+  it('異なる年が 5 件以上のときだけ TrendChart を描く', async () => {
     fetchMock.mockResolvedValue({
       points: points([1, 2, 3, 4, 5]),
       source: 'area',

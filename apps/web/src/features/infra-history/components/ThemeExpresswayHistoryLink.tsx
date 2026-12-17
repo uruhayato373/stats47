@@ -2,7 +2,7 @@ import { findInfraNetwork } from '@stats47/gis/infra-history';
 
 import Link from '@/components/atoms/SiteLink';
 
-import { infraHistoryPath } from '@/features/infra-history';
+import { infraHistoryPath } from '../lib/infra-history-scope';
 
 const EXPRESSWAY_NETWORK_KEY = 'expressway';
 
@@ -13,7 +13,7 @@ const EXPRESSWAY_NETWORK_KEY = 'expressway';
  * 節だけで約 3,700px あり、ページの契約の高さ (1280px 幅で 6,500px) を超えたので、
  * 2026-12-12 のオーナー決定でリンクに替えた。地図と表は変遷のページが受け持つ。
  */
-export function ThemeHighwayTimelineSection() {
+export function ThemeExpresswayHistoryLink() {
   const network = findInfraNetwork(EXPRESSWAY_NETWORK_KEY);
   if (!network) return null;
 

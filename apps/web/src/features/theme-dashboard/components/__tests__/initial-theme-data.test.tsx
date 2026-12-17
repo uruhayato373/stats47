@@ -24,9 +24,9 @@ vi.mock('../../lib/batched-theme-chart-result', () => ({
 vi.mock('../ThemeChartResultRenderer', () => ({
   ThemeChartResultRenderer: () => <div data-testid="chart" />,
 }));
-vi.mock('@/components/charts/MiniCharts', () => ({
-  MiniLineChart: ({ seriesName }: { seriesName: string }) => (
-    <div data-testid="mini-line-chart" data-series-name={seriesName} />
+vi.mock('@/components/charts/TrendChart', () => ({
+  TrendChart: ({ label }: { label: string }) => (
+    <div data-testid="mini-line-chart" data-series-name={label} />
   ),
 }));
 

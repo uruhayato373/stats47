@@ -1,8 +1,7 @@
-import { cn } from "@stats47/components";
+import { ChartLegend, cn } from "@stats47/components";
 import { hrefFor } from "@stats47/data-configs/content/href";
 
 import Link from "@/components/atoms/SiteLink";
-import { ChartLegend } from "@/components/charts/ChartLegend";
 
 import { regionStyle } from "../constants/region-styles.palette";
 

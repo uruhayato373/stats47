@@ -3,15 +3,14 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import { PREFECTURE_COUNT } from '@stats47/area/area-code';
-import { PanelGrid, SectionCard } from '@stats47/components';
+import { ChartLegend, PanelGrid, SectionCard } from '@stats47/components';
 import { geoPath } from 'd3-geo';
 import { ListOrdered } from 'lucide-react';
 import { feature as topoFeature } from 'topojson-client';
 
 import Link from '@/components/atoms/SiteLink';
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import { fetchTopology, fitGeoSvgMercator, GEO_SVG_MAP, topologyFeatures, withoutFarIslands } from '@/components/charts/geo-topology';
-import { NumericTrendChart } from '@/components/charts/NumericTrendChart';
+import { TrendChart } from '@/components/charts/TrendChart';
 import { useYearPlayback, YearPlayer } from '@/components/charts/YearPlayer';
 import { STAT_VALUE_CLASS, StatTile, ValueTable } from '@/components/surface';
 
@@ -394,13 +393,14 @@ export function InfraHistoryExplorer({
         unit={measure.unit}
         meta={`前年から ${index > 0 ? formatDiff(total - previous, measure.unit) : '—'}`}
       >
-        <NumericTrendChart
+        <TrendChart
           points={years.map((y, i) => ({ year: y, value: visibleTotal[i] ?? 0 }))}
           policy={{ mode: 'zero' }}
           selectedYear={year}
           label={`${scopeName}の${measure.label}`}
           unit={measure.unit}
           formatValue={formatNumber}
+          lineColor="hsl(var(--primary))"
         />
         <ChartLegend
           layout="list"

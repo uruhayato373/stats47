@@ -5,9 +5,8 @@ import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import dynamic from "next/dynamic";
 
 import { to2DigitPrefCode } from "@stats47/area";
+import { ChartLegend } from "@stats47/components";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
-
-import { ChartLegend } from "@/components/charts/ChartLegend";
 
 import { LEAFLET_MAP_COLORS } from "@/features/map-visualization/client";
 import { useThemePrefecture } from "@/features/theme-dashboard";

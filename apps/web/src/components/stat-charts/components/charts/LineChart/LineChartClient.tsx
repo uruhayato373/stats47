@@ -4,10 +4,10 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
+import { ChartLegend } from "@stats47/components";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils";
 
-import { ChartLegend } from "@/components/charts/ChartLegend";
 import { ChartLoadingCard } from "@/components/charts/ChartState";
 
 import type { LineChartData } from "../../../types/visualization";

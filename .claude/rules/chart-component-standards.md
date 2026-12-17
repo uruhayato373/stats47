@@ -47,21 +47,21 @@ Feature-scoped（明示的に例外認定）
 
 | コンポーネント | エクスポート名 | 用途 |
 |---|---|---|
-| `BarChart` | `D3BarChart` | 縦棒グラフ |
+| `BarChart` | `BarChart` | 縦棒グラフ |
 | `BarChartRace` | `D3BarChartRace` | バーチャートレース（アニメーション） |
-| `BoxplotChart` | `D3BoxplotChart` | 箱ひげ図（分布） |
-| `CategoryHeatmap` | `D3CategoryHeatmap` | カテゴリ別ヒートマップ |
-| `ColumnChart` | `D3ColumnChart` | 横棒グラフ |
-| `DivergingBarChart` | `D3DivergingBarChart` | 正負分岐棒グラフ |
-| `DonutChart` | `D3DonutChart` | ドーナツ円グラフ |
-| `HorizontalDivergingBarChart` | `D3HorizontalDivergingBarChart` | 水平正負分岐棒 |
+| `BoxplotChart` | `BoxplotChart` | 箱ひげ図（分布） |
+| `CategoryHeatmap` | `CategoryHeatmap` | カテゴリ別ヒートマップ |
+| `ColumnChart` | `ColumnChart` | 横棒グラフ |
+| `DivergingBarChart` | `DivergingBarChart` | 正負分岐棒グラフ |
+| `DonutChart` | `DonutChart` | ドーナツ円グラフ |
+| `HorizontalDivergingBarChart` | `HorizontalDivergingBarChart` | 水平正負分岐棒 |
 | `LineChart` | `D3LineChart` | 時系列折れ線 |
-| `MixedChart` | `D3MixedChart` | 複合チャート（折れ線＋棒） |
+| `MixedChart` | `MixedChart` | 複合チャート（折れ線＋棒） |
 | `PyramidChart` | `D3PyramidChart` | 人口ピラミッド |
 | `RadarChart` | `D3RadarChart` | レーダーチャート |
 | `StackedAreaChart` | `D3StackedAreaChart` | 積み上げエリアチャート |
-| `SunburstChart` | `D3SunburstChart` | サンバーストチャート（階層内訳） |
-| `TreemapChart` | `D3TreemapChart` | ツリーマップ |
+| `SunburstChart` | `SunburstChart` | サンバーストチャート（階層内訳） |
+| `TreemapChart` | `TreemapChart` | ツリーマップ |
 | `DivergingChoroplethMap` | `DivergingChoroplethMap` | 符号付き増減率コロプレス（RdBu・カスタムtooltip・凡例付き） |
 
 インポートパス: `@stats47/visualization/d3` または `@stats47/visualization/d3/<ComponentName>`
@@ -78,35 +78,35 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 | コンポーネント | インポートパス | `componentType` | 用途 |
 |---|---|---|---|
 | `LineChartClient` | `@/components/stat-charts` | `line-chart` | 時系列折れ線（単一・複数系列） |
-| `BarChartClient` | `@/components/stat-charts/components/charts/BarChart` | `bar-chart` / `category-bar-chart` | 棒グラフ（カテゴリ比較） |
-| `CompositionChartClient` | `@/components/stat-charts/components/charts/CompositionChart` | `stacked-bar-chart` | 積み上げ棒グラフ |
+| `BarChartClient` | `@/components/stat-charts/components/charts/BarChart` | `bar-chart` | 棒グラフ（カテゴリ比較） |
+| `CompositionChartClient` | `@/components/stat-charts/components/charts/CompositionChart` | `composition-chart` | 積み上げ棒グラフ |
 | `DivergingBarChartClient` | `@/components/stat-charts/components/charts/DivergingBarChart` | `diverging-bar-chart` | 正負分岐棒グラフ |
-| `D3BarChartRaceClient` | `@/components/stat-charts/components/charts/D3BarChartRace` | `custom` (chart_type: bar-chart-race) | バーチャートレース |
-| `MixedChartClient` | `@/components/stat-charts/components/charts/MixedChart` | `multi-trend-chart` | 複合チャート |
+| `D3BarChartRaceClient` | `@/components/stat-charts/components/charts/D3BarChartRace` | `bar-chart-race` | バーチャートレース |
+| `MixedChartClient` | `@/components/stat-charts/components/charts/MixedChart` | `mixed-chart` | 複合チャート |
 | `HorizontalDivergingBarChartClient` | `@/components/stat-charts/components/charts/HorizontalDivergingBarChart` | — (テーマの `cpi-profile`) | 基準値 (全国平均=100) からの上下の横棒。D3 部品の薄い包み |
 | `CategoryHeatmapClient` | `@/components/stat-charts/components/charts/CategoryHeatmap` | — (テーマの `cpi-heatmap`) | 項目 × 年のヒートマップ (基準値で色分け)。D3 部品の薄い包み |
 | `PyramidChartClient` | `@/components/stat-charts/components/charts/PyramidChart` | `pyramid-chart` | 人口ピラミッド |
 | `RadarChartDashboardClient` | `@/components/stat-charts/components/charts/RadarChartDashboard` | `radar-chart` | レーダーチャート |
-| `StackedAreaDashboardClient` | `@/components/stat-charts/components/charts/StackedAreaDashboard` | `stacked-area-chart` | 積み上げエリア |
-| `SunburstChartClient` | `@/components/stat-charts/components/charts/SunburstDashboardChart` | `sunburst` / `treemap` | サンバースト・ツリーマップ |
+| `StackedAreaDashboardClient` | `@/components/stat-charts/components/charts/StackedAreaDashboard` | `stacked-area` | 積み上げエリア |
+| `SunburstChartClient` | `@/components/stat-charts/components/charts/SunburstDashboardChart` | `sunburst` | サンバースト |
 | `TreemapChartClient` | `@/components/stat-charts/components/charts/TreemapDashboardChart` | `treemap` | ツリーマップ |
-| `AttributeMatrix` | `@/components/stat-charts/components/charts/AttributeMatrix` | `attribute-matrix` | 属性マトリクス |
-| `RankingChart` | `@/components/stat-charts/components/charts/RankingChart` | `data-table` | ランキングテーブル |
+| `AttributeMatrixDashboard` | `@/components/stat-charts/components/charts/AttributeMatrix` | `attribute-matrix` | 属性マトリクス |
+| `RankingChartDashboard` | `@/components/stat-charts/components/charts/RankingChart` | `ranking-chart` | ランキングテーブル |
 
 #### カードコンポーネント
 
 | コンポーネント | インポートパス | `componentType` | 用途 |
 |---|---|---|---|
-| `KpiCardClient` | `@/components/stat-charts` | `stats-card` | KPI単一値カード |
+| `StatTileDashboard` | `@/components/stat-charts/components/cards` | `kpi-card` | 最新値と前年からの増減を取得し、共通の数値タイル `StatTile` で描く (自前の枠を持たない。2 県の比較 `/category/<分野>/compare` が使う。旧 `KpiCard` は 2026-12-17 に統合して削除) |
 | `DefinitionsCard` | `@/components/stat-charts/components/cards/DefinitionsCard` | `definitions-card` | 定義・説明テキストカード |
-| `StatsTableClient` | `@/components/stat-charts/components/cards/StatsTable` | `data-table` | 統計テーブル |
+| `StatsTableClient` | `@/components/stat-charts/components/cards/StatsTable` | `stats-table` | 統計テーブル |
 | `SlidePresentation` | `@/components/stat-charts/components/cards/SlidePresentation` | `slide-presentation` | スライド表示 |
 
 #### 共有UI
 
 | コンポーネント | インポートパス | 用途 |
 |---|---|---|
-| `ChartPanel` | `@/components/charts/ChartPanel` | チャートを囲む見出し付きの枠（タイトル・説明・出典の補足 1 行）。見出し・文字の寸法は Card 部品が持ち、ページの側で変えない。テンプレートの `Card` / `CardHeader` / `CardContent` で組み立てる |
+| `ChartPanel` | `@stats47/components` | チャートを囲む見出し付きの枠（タイトル・説明・出典の補足 1 行）。見出し・文字の寸法は Card 部品が持ち、ページの側で変えない。テンプレートの `Card` / `CardHeader` / `CardContent` で組み立てる |
 | `ChartLoading` / `ChartEmptyState` / `ChartErrorState` / `ChartLoadingCard` | `@/components/charts/ChartState`（`ChartLoadingCard` は `@/components/stat-charts` からも再 export） | 読み込み中・空・エラーの状態表示の唯一の置き場。テンプレートの `Skeleton` / `Empty` / `Card` をそのまま組み立てる。feature 側に別名のラッパーを作らない |
 | `DashboardComponentRenderer` | `@/components/stat-charts/components/DashboardComponentRenderer` | componentTypeディスパッチャー |
 
@@ -116,8 +116,8 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 |---|---|---|
 | `toLineChartData` | `@/components/stat-charts` | → LineChartData |
 | `toBarChartData` | `@/components/stat-charts/adapters` | → BarChartData |
-| `toKpiCardData` | `@/components/stat-charts/adapters` | → KpiCardData |
-| `toCompositionChartData` | `@/components/stat-charts/adapters` | → CompositionChartData |
+| `toStatTileData` | `@/components/stat-charts/adapters` | → StatTileData (最新値 + 前年からの増減) |
+| `toCompositionChartData` | `@/components/stat-charts/adapters/toCompositionChartData` | → CompositionChartData |
 | `toMixedChartData` | `@/components/stat-charts/adapters` | → MixedChartData |
 | `toPyramidChartData` | `@/components/stat-charts/adapters` | → PyramidChartData |
 | `toSunburstData` | `@/components/stat-charts/adapters` | → SunburstData |
@@ -134,10 +134,9 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 |---|---|---|
 | `StatTile` | `@/components/surface` | 数値タイル (名前 / 値・単位・バッジ / 補足 + 子にミニチャート)。旧 `ChartCard` は 2026-10-28 に統合して削除 |
 | `ValueDotPlot` | `@/components/charts/ValueDotPlot` | 数値の共通軸上の位置・基準線で上位と下位の差を示す。軸範囲を明記し、切った軸を棒長として描かない |
-| `NumericTrendChart` | `@/components/charts/NumericTrendChart` | 数値Y軸・暦年X軸・選択年マーカー付きの推移。共通NumericDomainPolicyを受け、固定範囲外は印で明示 |
-| `ChartLegend` | `@/components/charts/ChartLegend` | チャート・地図の凡例。`inline` (色の説明だけ) と `list` (1 行 1 項目・右端に値)。`onToggle` を渡すと項目が表示の切り替えボタンになる (`aria-pressed`)。`scale` (色の段 + ラベル) を渡すと連続色の帯の凡例になる (2026-11-03。地図・コロプレスのグラデーションを手書きしない)。地物の区分の凡例は台帳 `@stats47/gis/mlit-ksj/classifications` の区分をそのまま渡す |
+| `TrendChart` | `@/components/charts/TrendChart` | 年ごとの推移の線。数値タイル・パネルの中の小さな推移はこれ 1 つで描き、軸の出し方を `axis` で選ぶ: `full` (縦軸の目盛りと両端の年)・`years` (目盛り線と両端の年だけ)・`none` (線と薄い面だけを `StatTile` の `chart` の端まで描く。点は等間隔)。選択年の印 (`selectedYear`)・重ねる面 (`areaSeries`)・共通の NumericDomainPolicy (`policy`。固定範囲の外は印で明示) も引数。年と値はポインターとキーボードのツールチップで読む。旧 `NumericTrendChart` と `MiniLineChart` は 2026-12-17 に統合して削除。`LineChart` (見出し・凡例・両軸つきの大きな折れ線) は役割が違うのでまとめない |
+| `ChartLegend` | `@stats47/components` | チャート・地図の凡例。`inline` (色の説明だけ) と `list` (1 行 1 項目・右端に値) と `chart-header` (D3 のチャートの上の 1 行。`lead` を渡すと左に説明)。公開サイトと D3 の部品が同じものを使うので packages に置く (旧 `D3ChartLegend` は 2026-12-17 に統合して削除)。`onToggle` を渡すと項目が表示の切り替えボタンになる (`aria-pressed`)。`scale` (色の段 + ラベル) を渡すと連続色の帯の凡例になる (2026-11-03。地図・コロプレスのグラデーションを手書きしない)。地物の区分の凡例は台帳 `@stats47/gis/mlit-ksj/classifications` の区分をそのまま渡す |
 | `BreakdownDonut` / `BreakdownList` | `@/components/charts/BreakdownDonut` | 内訳の図 (共通の D3 のドーナツ + `ChartLegend` の一覧で名前・値・割合)。テーマの構成比 (`composition-chart`) とドーナツ (`donut-chart`) はこれ 1 つで描く。一覧だけの所は `BreakdownList`。部品の中で D3 の円や色の点を手書きしない (`design-system:check` の `no-inline-d3-pie`・`legend-swatch-uses-chart-legend`。2026-11-01) |
-| `MiniLineChart` | `@/components/charts/MiniCharts` | カード内折れ線（点を越えない曲線の線だけ。年の目盛り・各年の点は描かない）。D3インタラクティブ（ホバーで年と値） |
 | `MiniBarChart` | `@/components/charts/MiniCharts` | カード内棒グラフ（正負値対応） |
 | `MiniStackedBarChart` | `@/components/charts/MiniCharts` | カード内積み上げ棒グラフ |
 | `HubSankey` | `@/components/charts/HubSankey` | 焦点 hub 型 Sankey（左ノード群 → 中央 → 右ノード群）。財政フロー / 人口移動フロー / 通勤フローで共有。`chrome`（`card`=自前カード枠 + SVG 内に title/subtitle/footer を描く / `bare`=枠と SVG 内テキストを持たず `ChartPanel` に委ねる）と `usableHeight`（ノード列の高さ = 縦横比。既定 616 は 1 カラム用、2 カラムは 340）で見た目を切り替える |
@@ -160,10 +159,11 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 | コンポーネント | 役割 | header の形 | 使い分け |
 |---|---|---|---|
 | `ChartPanel` | **タイトル付きチャート/マップ枠** | `title`+`description`+`icon`+`action`（border-b 付き）/ 補足はパネルの中の下端 1 行 (`footer`。帯にしない) | チャート・地図など「見出し付きパネル」 |
-| `StatTile` | **数値タイル** | 名前 → 値 (24px/600)・単位・バッジ → 補足 (見出しの帯なし) | KPI（指標名+大きな数値）+ ミニチャート |
-| `KpiCard` | **KPI + badge/trend** | KPI 値 + バッジ/トレンド | 増減トレンド付き KPI |
+| `StatTile` | **数値タイル** | 名前 → 値 (24px/600)・単位・バッジ → 補足 (見出しの帯なし) | KPI（指標名+大きな数値）+ 推移など。「数値 + 推移」は推移を `StatTile` の `chart` か子に置く |
 
-> `StatTile.tsx` (`apps/web/src/components/surface/`) が実装本体。値の書式は同じファイルの `STAT_VALUE_CLASS` などで、パネルの中の大きな数値もこれを使う。
+> `packages/components/src/surface/stat-tile.tsx` が実装本体 (`@/components/surface` から import)。値の書式は同じファイルの `STAT_VALUE_CLASS` などで、パネルの中の大きな数値もこれを使う。
+> ランキング詳細の推移 (`RankingNationalAverageStat`) は `StatTile` にまとめない: 合計と平均の 2 つの値を 1 つの題の下に並べる「見出し付きパネル」で、`StatTile` は値を 1 つしか持たない。隣の上位 3 件のパネルと見出し・高さもそろえる。
+> 旧名の import は `design-system:check` の `no-retired-chart-components` が止める。
 > 旧 `StatsChartCard` alias と re-export barrel は 2026-07-11 (DR-AUDIT-04) で廃止した。
 > 役割の正典はこの表 + `check-design-system.mjs` の旧ダッシュボードカードを止める規則のメッセージ（"ChartPanel for charts/maps and StatTile for compact KPI (numeric) tiles"）。
 
@@ -177,8 +177,7 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 |---|---|---|
 | `RankingMapChartClient` | `@/features/ranking/components/RankingMapChart` | ランキング (都道府県・全国の市区町村・県内の市区町村・市の行政区) の地図。`RankingSvgMap` が d3-geo の SVG で描き、ズームは d3-zoom。背景タイルと凡例を持たず、濃淡で全体を見せる (値はホバー・タップ先・表で読む)。発散の配色は基準だけ出す。全国の地図は `map-shapes.ts` が沖縄本島周辺を日本海側へ移し、小笠原・南鳥島・宮古・八重山・大東は描かない。Leaflet はここへ戻さない (実際の場所を読む Geo の地図だけが使う)。形データは `npm run gis:prefecture-svg-topology` / `gis:national-city-topology` で作る |
 | `MunicipalityChoroplethSection` | `@/features/region-comparison/components/MunicipalityChoroplethSection` | データ取得・2 県並列表示のラッパー。描画は共有 `DivergingChoroplethMap` に委譲 (描画の土台を直接読むので `d3-only-in-registered-components` の例外に載せている) |
-| `HighwayTimelineMap` | `@/features/highway-history/HighwayTimelineMap` | 高速道路網の線描画（geo path）。コロプレスではない道路特有の可視化 |
-| `InfraHistoryExplorer` の地図 | `@/features/infra-history/components/InfraHistoryExplorer` | 交通網の変遷の線・点を年ごとに描く (d3-geo の SVG)。数値は `StatTile` + `NumericTrendChart`、凡例は `ChartLegend` の共通部品を使う |
+| `InfraHistoryExplorer` の地図 | `@/features/infra-history/components/InfraHistoryExplorer` | 交通網の変遷の線・点を年ごとに描く (d3-geo の SVG)。高速道路の時系列地図もこれ 1 つで、道路テーマは `ThemeExpresswayHistoryLink` でこのページへ送る (旧 `features/highway-history` は 2026-12-17 に削除)。数値は `StatTile` + `TrendChart`、凡例は `ChartLegend` の共通部品を使う |
 | `GeoSubjectMap` | `@/features/geo-map/components/GeoSubjectMap` | 主題の重ね合わせ (`/geo/map`)。塗り分け 1 つに線・点の主題を重ね、年のスライダーで描く (d3-geo の SVG)。共通のコロプレスは線・点を重ねられない (2026-11-01 登録) |
 | `QuestionMap` | `@/features/geo-questions/components/QuestionMap` | 問いのページの「どこの話か」を示す補助の地図。問いの組で塗り分け、離島を外して縮尺を決める (d3-geo の SVG。2026-11-01 登録) |
 
@@ -270,7 +269,7 @@ SVG の中の文字 (軸の目盛り・単位・ラベル) は、画面上で 10
 - 文字を大きくした分の余白は文字サイズから決める (`leftMarginForTickLabels` / `rightMarginForTickLabels` / `bottomMarginForTickLabels` / `topMarginForAxisUnit`)。上下の余白は viewBox を縦に伸ばして足し、プロット領域の高さを削らない。左右は viewBox を広げず描画領域を詰める (広げると表示倍率が下がり文字が小さくなる)
 - 時系列の横軸の目盛りは `fitCategoryAxis` で選ぶ。5 年ごとを基本に、ラベルの幅と位置から重なるときは 10 年・20 年と等間隔のまま広げ、両端の年ラベルがはみ出すときは描画領域の左右を詰める。各チャートに「5 年ごと」の間引きを手書きしない
 - 縦軸の頭には単位を出す (`text.axis-unit`)。目盛りの文字に単位が入っている 100% 積み上げだけは出さない
-- 対応済み: `LineChart` / `StackedAreaChart` / `MixedChart` / `DistributionHistogram` / `HubSankey` (狭い幅では名前と値を 2 行に分ける) / `HorizontalDivergingBarChart` (行の高さと左右の余白を文字サイズから決める) / `CategoryHeatmap` (年の目盛りは重なる分を等間隔に間引き、セルに値が入らない幅ではツールチップに任せる)。viewBox を表示幅に合わせて等倍で描く `MiniCharts` の棒は年のラベルを 10px で描く (折れ線 `MiniLineChart` は年の目盛りも各年の点も描かず、年と値はホバーのツールチップで読む。2026-11-24)。契約テストは `readable-axis-text.test.tsx` (visualization) と `readable-chart-text.test.tsx` (web)
+- 対応済み: `LineChart` / `StackedAreaChart` / `MixedChart` / `DistributionHistogram` / `HubSankey` (狭い幅では名前と値を 2 行に分ける) / `HorizontalDivergingBarChart` (行の高さと左右の余白を文字サイズから決める) / `CategoryHeatmap` (年の目盛りは重なる分を等間隔に間引き、セルに値が入らない幅ではツールチップに任せる)。viewBox を表示幅に合わせて等倍で描く `MiniCharts` の棒は年のラベルを 10px で描く (折れ線 `TrendChart` の `axis="none"` は年の目盛りも各年の点も描かず、年と値はホバーのツールチップで読む)。契約テストは `readable-axis-text.test.tsx` (visualization) と `readable-chart-text.test.tsx` (web)
 
 ### アクセシビリティ
 

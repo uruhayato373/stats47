@@ -2,9 +2,8 @@
 
 import dynamic from "next/dynamic";
 
+import { ChartLegend } from "@stats47/components";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
-
-import { ChartLegend } from "@/components/charts/ChartLegend";
 
 import type { SunshineMapMeta } from "../lib/types";
 

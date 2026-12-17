@@ -155,7 +155,7 @@ DashboardComponentRenderer で型安全に Props を扱うため、以下の型�
 ```typescript
 /** componentType ごとの componentProps の形 */
 export type DashboardComponentPropsMap = {
-  "stats-card": { estatParams: GetStatsDataParams; unit?: string };
+  "kpi-card": { estatParams: GetStatsDataParams; unit?: string };
   "line-chart": {
     estatParams?: GetStatsDataParams;
     series?: Array<{ label: string; estatParams: GetStatsDataParams }>;
@@ -453,9 +453,9 @@ describe("MyNewChart", () => {
 
 実装済みで DashboardComponentRenderer にて描画されるタイプの一覧。
 
-### `stats-card` — 単一統計値カード
+### `kpi-card` — 単一統計値 (数値タイル)
 
-最新年の値を 1 つ表示する。
+最新年の値と前年からの増減を、共通の数値タイル (`StatTile`) で表示する。
 
 ```json
 {
@@ -613,31 +613,6 @@ grid 推奨: `12, 12, 12, 12`
 grid 推奨: `12, 12, 12, 12` or `6, 12, 12, 12`
 
 ---
-
-### `multi-stats-card` — 複合統計カード
-
-同一統計表から複数カテゴリの値を一覧表示。
-
-```json
-{
-  "statsDataId": "0000010104",
-  "categories": [
-    { "categoryFilter": "D310101", "label": "地方税" },
-    { "categoryFilter": "D310102", "label": "地方交付税" }
-  ],
-  "showTotal": true,
-  "totalLabel": "合計"
-}
-```
-
-| プロパティ | 必須 | 説明 |
-|:-----------|:-----|:-----|
-| `statsDataId` | Yes | e-Stat 統計表ID |
-| `categories` | Yes | `{ categoryFilter, label }` の配列 |
-| `showTotal` | No | 合計行を表示するか（default: false） |
-| `totalLabel` | No | 合計行のラベル |
-
-grid 推奨: `4, 6, 12, 12` or `6, 12, 12, 12`
 
 ---
 

@@ -56,4 +56,5 @@ export * from "./surface/surface";
 export * from "./surface/stat-tile";
 export * from "./surface/stat-tile-grid";
 export * from "./surface/chart-panel";
+export * from "./surface/chart-legend";
 export * from "./surface/panel-grid";

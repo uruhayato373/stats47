@@ -55,7 +55,7 @@
         {
           "prop": "chart",
           "required": false,
-          "what": "推移の線のように、タイルの左右の端 (footer が無ければ下端も) まで広げて置く図 (MiniLineChart)。出すかどうかは呼び出し側が決める"
+          "what": "推移の線のように、タイルの左右の端 (footer が無ければ下端も) まで広げて置く図 (TrendChart)。出すかどうかは呼び出し側が決める"
         },
         {
           "prop": "footer",

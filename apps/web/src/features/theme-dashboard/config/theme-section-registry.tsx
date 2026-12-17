@@ -16,8 +16,8 @@ import {
   ThemeGeoPublicFacilityAccessSection,
 } from '@/features/geo-analysis/embedded';
 import { ThemeGraduationPathsSection } from '@/features/graduation-paths';
-import { ThemeHighwayTimelineSection } from '@/features/highway-history';
 import { ThemeIndustrySpecializationSection } from '@/features/industry-specialization';
+import { ThemeExpresswayHistoryLink } from '@/features/infra-history';
 import { ThemeFinanceOverviewSection, ThemeFinanceSustainabilitySection } from '@/features/local-finance-dashboard';
 import { ThemeMedicalWorkforceSection } from '@/features/medical-workforce';
 import { ThemeMigrationFlowSection } from '@/features/migration-flow';
@@ -82,7 +82,7 @@ export const THEME_SECTION_REGISTRY: Record<string, ComponentType> = {
   'kakei-axis-household-assets-debt': ThemeKakeiAxisAssetsDebtSection,
   'geo-station-access': ThemeGeoStationAccessSection,
   'geo-public-facility-access': ThemeGeoPublicFacilityAccessSection,
-  highway: ThemeHighwayTimelineSection,
+  highway: ThemeExpresswayHistoryLink,
   'station-passengers': ThemeStationPassengersLazy,
   'depopulation-medical': ThemeDepopulationMedicalLazy,
   'depopulated-settlements': ThemeDepopulatedSettlementsSection,

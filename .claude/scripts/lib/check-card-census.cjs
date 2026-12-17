@@ -24,15 +24,12 @@ const PROJECT_ROOT = path.resolve(__dirname, "../../..");
 const SCAN_DIRS = ["apps/web/src/components", "apps/web/src/features"];
 
 // 既知のカード系コンポーネント (2026-06-23 census = 22 種)。
-// ★増やす前に必ず: 既存の SurfaceCard / SurfaceLinkCard / ChartPanel / StatTile / RailCard /
-//   KpiCard で表現できないか検討する。Phase 0-1 はこの集合を「減らす」方向に進める。
+// ★増やす前に必ず: 既存の SurfaceCard / SurfaceLinkCard / ChartPanel / StatTile / RailCard で
+//   表現できないか検討する。Phase 0-1 はこの集合を「減らす」方向に進める。
 // 新規追加は「なぜ既存で表現できないか」を 1 行コメントで添えること。
 const BASELINE = new Set([
   "AiInsightCard",
   "AreaRelatedRankingsCard",
-  // 記事系ページ (reading zone) の本文カード。角丸なし + shadow-sm +
-  // モバイルフルブリード。ArticleShell と対で使う (2026-07-11 Soft Editorial 移植)。
-  "ArticleCard",
   // 記事への入口のカード (見本の Blog app。部品の台帳 article-teaser-card・2026-10-29)。枠は SurfaceLinkCard のままで、
   // 画像が上 → 題名 → 補足の並べ方だけを持つ。ブログ一覧の直書きのカードとテーマの記事欄をこの 1 つにまとめた。
   "ArticleTeaserCard",
@@ -44,7 +41,6 @@ const BASELINE = new Set([
   // SurfaceLinkCard composite: shared versioned GIS preview and display-area provenance across directory and related sources.
   "GeoSourceLinkCard",
   "KeyMetricsTableCard",
-  "KpiCard",
   // OperatorPromoCard からプロフィール部だけ切り出した home 用省スペースカード
   // (SurfaceCard ベース、アフィリエイト非同梱)。
   "OperatorProfileCard",
@@ -53,7 +49,6 @@ const BASELINE = new Set([
   "PortalBlogCard",
   "PortalNavCard",
   "PortStatisticsMapCard",
-  "RailCard",
   // 以下は独自の枠ではなく RailCard / SurfaceSection ベースの共有 composite。
   // RailCard だけでは持たないリンク配列・レイアウト・導線計測を一元化する。
   "RailLinksCard",
@@ -69,11 +64,9 @@ const BASELINE = new Set([
   // 見出し付き本文カード (2026-09-16)。RailCard と同じ HeaderedSurfaceCard 実装で variant だけが違う
   // (h3 text-sm font-semibold / body p-4)。非チャートの本文カードが ChartPanel を借用したり
   // feature 内で SurfaceCard p-0 + 手書きヘッダを再実装するのを止めるための共有 composite。
-  "SectionCard",
   // 指標グループが 1 件のときの単票 (2026-09-17)。ChartPanel + ChartFooter ベースの theme-dashboard
   // composite で、選択 UI を持たず MetricSwitcherPanel と同じ KPI・推移・出典を描く (件数規則は doc 04)。
   "SingleMetricCard",
-  "SurfaceCard",
   "SurfaceLinkCard",
   "SurveyCard",
   // 調査taxonomyの解決結果を ranking/category/theme/blog の各surfaceへ共通表示し、
@@ -127,7 +120,7 @@ if (added.length) {
     console.error(`  - ${name}  (${found.get(name)})`);
   }
   console.error(
-    "\n  まず既存の共有カード (SurfaceCard / ChartPanel / StatTile / RailCard / KpiCard) で\n" +
+    "\n  まず既存の共有カード (SurfaceCard / ChartPanel / StatTile / RailCard) で\n" +
       "  表現できないか検討してください。どうしても必要なら理由コメント付きで\n" +
       "  .claude/scripts/lib/check-card-census.cjs の BASELINE に追加してください。\n" +
       "  正典: docs/01_技術設計/04_デザインシステム.md / .claude/rules/ui-components.md",
