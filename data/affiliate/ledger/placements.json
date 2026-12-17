@@ -23,7 +23,7 @@
       "adIds": [
         "af_strategy_career_economy_001"
       ],
-      "reason": "規約の正式サイズだが登録は 1 件だけ。モバイル用の枠を作るか、300x250 へ寄せるかをオーナーが決める"
+      "reason": "規約 (affiliate-ads-standards.md §3) の正式サイズだが登録は 1 件だけで、受け入れる枠は今ない (PR は 2026-11-12 から止めている)。PR を再開するときに、モバイル用の枠を作るか、300x250 へ寄せるかをオーナーが決める"
     },
     {
       "size": "336x280",
@@ -84,14 +84,15 @@
         "height": 250
       },
       "devices": [
-        "desktop"
+        "desktop",
+        "mobile"
       ],
       "accepts": [
         "adsense:article",
         "adsense:rectangle"
       ],
-      "component": "InContentAdSlot",
-      "measured": "2026-10-31 オーナー決定: AdSense は全て 300×250 の固定の大きさにする (表示広告は固定サイズの広告コード、記事内広告は箱の幅を 300px にする、関連コンテンツ型は表示広告へ置き換え)。同日の本番の実測 (9 ページ × 7 幅) で、幅に合わせて伸びる広告が最大 1200×600、積まれた右レールで 928×280、モバイルの関連コンテンツ型で 308×1503 だったため。記事内広告は幅 308px で 308×257 だった"
+      "component": "AdRow",
+      "measured": "2026-10-31 オーナー決定: AdSense は全て 300×250 の固定の大きさにする (表示広告は固定サイズの広告コード、記事内広告は箱の幅を 300px にする、関連コンテンツ型は表示広告へ置き換え)。同日の本番の実測 (9 ページ × 7 幅) で、幅に合わせて伸びる広告が最大 1200×600、積まれた右レールで 928×280、モバイルの関連コンテンツ型で 308×1503 だったため。記事内広告は幅 308px で 308×257 だった / 2026-12-17 台帳を実コードに合わせた: この箱は広告の段 (AdRow) の幅を絞らない形が使い、モバイルの先頭の枠にも出す (devices は desktop と mobile)。記事内広告の部品 InContentAdSlot は同じ箱を使うが、手動枠の方針 (manual-ad-policy.ts の MANUAL_AD_DESKTOP_ONLY_CLASS) でモバイルでは隠す"
     },
     {
       "id": "adsense-body-mobile",
@@ -180,7 +181,7 @@
         "adsense:rectangle"
       ],
       "component": "RailAdSlot",
-      "measured": "2026-11-12 オーナー決定: 右レールの中身が本文より短く、PC で下に約 840px 空いていた (総人口のランキング・1440px)。最後の 1 枠を 300×600 にし、ヘッダーの下 (80px) に追従させる。Google の条件 (幅 300px 以下・縦だけ・同時に見える追従広告は 1 つ・重ならない・PC だけ。support.google.com/adsense/answer/10734935・11-12 確認) に収める。右レールは本文の横にあるとき (Shell 988px 以上) だけ出るので、タブレット・スマホでは出ない / 2026-11-21 オーナー決定: AdSense の最適化案「レスポンシブ広告で収益を拡大」(対象に右レールの ranking-rail-top・ranking-rail-bottom・ranking-table-side・municipality-rail-sticky) は見送り、固定コードのままにする。提案の「平均 45% 増」は 2019-11 の週の Google 全体の調査で、積まれた右レールで 928×280 まで伸びた 10-31 の実測を覆す根拠ではないため 2026-11-25 オーナー決定: セルは四辺 8px の余白 (316×616)、「広告」の表記は出さない。止める位置はヘッダーの線の直下 (top 56px。それまでは 80px)。箱 (300×600) は変えていない。 / 2026-12-01 オーナー決定: 11-21 の見送りを改め、最適化案の対象 4 ユニット (ranking-rail-top・ranking-rail-bottom・ranking-table-side・municipality-rail-sticky) をレスポンシブの広告コード (data-ad-format は rectangle、追従する 300×600 は vertical・data-full-width-responsive は false) にした。11-21 の理由だった積まれた右レールでの広がりは、11-03 から右レールが本文の横にあるときだけ出すので起きない。箱 (予約の高さ) は変えない。効果は data/adsense/history-units-platforms.csv の枠 × 端末で前後を比べる"
+      "measured": "2026-11-12 オーナー決定: 右レールの中身が本文より短く、PC で下に約 840px 空いていた (総人口のランキング・1440px)。最後の 1 枠を 300×600 にし、ヘッダーの下 (56px・top-14) に追従させる。Google の条件 (幅 300px 以下・縦だけ・同時に見える追従広告は 1 つ・重ならない・PC だけ。support.google.com/adsense/answer/10734935・11-12 確認) に収める。右レールは本文の横にあるとき (Shell 988px 以上) だけ出るので、タブレット・スマホでは出ない / 2026-11-21 オーナー決定: AdSense の最適化案「レスポンシブ広告で収益を拡大」(対象に右レールの ranking-rail-top・ranking-rail-bottom・ranking-table-side・municipality-rail-sticky) は見送り、固定コードのままにする。提案の「平均 45% 増」は 2019-11 の週の Google 全体の調査で、積まれた右レールで 928×280 まで伸びた 10-31 の実測を覆す根拠ではないため 2026-11-25 オーナー決定: セルは四辺 8px の余白 (316×616)、「広告」の表記は出さない。止める位置はヘッダーの線の直下 (top 56px。それまでは 80px)。箱 (300×600) は変えていない。 / 2026-12-01 オーナー決定: 11-21 の見送りを改め、最適化案の対象 4 ユニット (ranking-rail-top・ranking-rail-bottom・ranking-table-side・municipality-rail-sticky) をレスポンシブの広告コード (data-ad-format は rectangle、追従する 300×600 は vertical・data-full-width-responsive は false) にした。11-21 の理由だった積まれた右レールでの広がりは、11-03 から右レールが本文の横にあるときだけ出すので起きない。箱 (予約の高さ) は変えない。効果は data/adsense/history-units-platforms.csv の枠 × 端末で前後を比べる"
     },
     {
       "id": "adsense-infeed",
@@ -416,7 +417,7 @@
         "devices": [
           "desktop"
         ],
-        "condition": "300×600 をヘッダーの下 (80px) に追従させる (2026-11-12 オーナー決定)。右レールが本文の横にあるとき (PC) だけ出る"
+        "condition": "300×600 をヘッダーの下 (56px・top-14) に追従させる (2026-11-12 オーナー決定)。右レールが本文の横にあるとき (PC) だけ出る"
       }
     ],
     "blog": [
@@ -479,7 +480,7 @@
         "devices": [
           "desktop"
         ],
-        "condition": "300×600 をヘッダーの下 (80px) に追従させる (2026-11-12 オーナー決定。右レールの中身が本文より短く、PC で下が約 5,000px 空いていた)。専用ユニット stats47-blog-rail-sticky"
+        "condition": "300×600 をヘッダーの下 (56px・top-14) に追従させる (2026-11-12 オーナー決定。右レールの中身が本文より短く、PC で下が約 5,000px 空いていた)。専用ユニット stats47-blog-rail-sticky"
       }
     ],
     "home": [
@@ -500,7 +501,7 @@
         "devices": [
           "desktop"
         ],
-        "condition": "300×600 をヘッダーの下 (80px) に追従させる (2026-11-12 オーナー決定・推奨案。右レールの中身が約 500px で、PC で本文の下が約 2,200px 空いていた)。専用ユニット stats47-home-rail-sticky"
+        "condition": "300×600 をヘッダーの下 (56px・top-14) に追従させる (2026-11-12 オーナー決定・推奨案。右レールの中身が約 500px で、PC で本文の下が約 2,200px 空いていた)。専用ユニット stats47-home-rail-sticky"
       },
       {
         "slot": "adsense-body-responsive",
@@ -541,7 +542,7 @@
         "devices": [
           "desktop"
         ],
-        "condition": "300×600 をヘッダーの下 (80px) に追従させる (2026-11-13 オーナー決定。右レールの中身が約 600px で、PC で本文の下が約 2,900px 空いていた)。専用ユニット stats47-category-rail-sticky"
+        "condition": "300×600 をヘッダーの下 (56px・top-14) に追従させる (2026-11-13 オーナー決定。右レールの中身が約 600px で、PC で本文の下が約 2,900px 空いていた)。専用ユニット stats47-category-rail-sticky"
       },
       {
         "slot": "adsense-body-responsive",
@@ -965,7 +966,7 @@
         "devices": [
           "desktop"
         ],
-        "condition": "300×600 をヘッダーの下 (80px) に追従させる (2026-11-12 オーナー決定)。右レールが本文の横にあるとき (PC) だけ出る"
+        "condition": "300×600 をヘッダーの下 (56px・top-14) に追従させる (2026-11-12 オーナー決定)。右レールが本文の横にあるとき (PC) だけ出る"
       },
       {
         "slot": "adsense-body-responsive",

@@ -7,7 +7,7 @@ cd "$(dirname "$0")/../../../.."
 rc=0
 mkdir -p data/blog data/site
 node .claude/scripts/blog/audit-internal-links.mjs --json data/blog/internal-link-audit.json || rc=1
-node .claude/scripts/site/audit-site-links.mjs --per-route 10 --json data/site/link-audit.json || rc=1
+node .claude/scripts/audit/audit-site-links.mjs --per-route 10 --json data/site/link-audit.json || rc=1
 if [ "$rc" != 0 ]; then
   cat <<'HINT'
 是正手順 (正典: .claude/rules/blog-quality-standards.md §内部リンクの実在):

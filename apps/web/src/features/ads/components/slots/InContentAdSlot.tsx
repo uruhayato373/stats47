@@ -19,10 +19,10 @@ interface InContentAdSlotProps {
 }
 
 /**
- * 本文導線中の記事内 AdSense 枠（エディトリアル罫線 + "広告" ラベル）。
+ * 本文導線中の記事内 AdSense 枠（本文の広告のセル。「広告」の文字は出さない）。
  *
  * fluid / article フォーマット想定。予約の高さと開発中の代わりの表示は、広告の枠の台帳
- * (data/ads/placements.json の adsense-body) の箱を AdSenseAd へ渡して決める。
+ * (data/affiliate/ledger/placements.json の adsense-body) の箱を AdSenseAd へ渡して決める。
  * slot.slotId が空文字（未発行プレースホルダ）なら何も描画しない（graceful degradation）。
  *
  * 配置規約: ハブ / 一覧 / 記事面のセクション区切りに 1 枠まで（fluid はページ 1 枠）。
@@ -38,7 +38,7 @@ export function InContentAdSlot({
   if (!ADSENSE_DISPLAY_ENABLED || !slot.slotId) return null;
   return (
     <div className={cn(MANUAL_AD_DESKTOP_ONLY_CLASS, className)}>
-      {/* 本文の広告のセル (左上に「広告」・中身は中央)。箱は広告の枠の台帳の「本文の AdSense」(本番の実測 780×280 を上限に中央) */}
+      {/* 本文の広告のセル (AdSense は「広告」の文字を出さず、中身は中央)。箱は広告の枠の台帳の「本文の AdSense」(adsense-body・固定 300×250) */}
       <AdCell label="広告">
         <AdSenseAd
           slotId={slot.slotId}

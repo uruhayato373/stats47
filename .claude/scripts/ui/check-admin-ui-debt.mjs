@@ -9,7 +9,7 @@ import { main } from "../../../packages/ops/src/admin-ui/check-admin-ui-debt.mjs
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.exitCode = main({
     baselinePath: ".claude/config/admin-ui-debt-baseline.json",
-    scriptPath: ".claude/scripts/admin-ui/check-admin-ui-debt.mjs",
+    scriptPath: ".claude/scripts/ui/check-admin-ui-debt.mjs",
     rulePath: ".claude/rules/ui-components.md",
   });
 }

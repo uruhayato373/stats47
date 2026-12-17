@@ -4,12 +4,12 @@ import path from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
-import placements from '../../../../../data/ads/placements.json';
+import placements from '../../../../../data/affiliate/ledger/placements.json';
 import { AFFILIATE_ADS } from '../../../scripts/affiliate-ads-data';
 import { adSlotType } from '../ad-placements';
 
 /**
- * 広告の枠の台帳 (data/ads/placements.json) とコードの照合 (2026-10-29 新設。同日ランキングを載せて一般化)。
+ * 広告の枠の台帳 (data/affiliate/ledger/placements.json) とコードの照合 (2026-10-29 新設。同日ランキングを載せて一般化)。
  *
  * 台帳は「どの枠を、どのページの、どこに置くか」の正本。コードと別々に直すとずれるので、次をここで止める:
  *  (a) 置き方の目印 (marker) が、そのファイル (source) に台帳と同じ順である
@@ -62,7 +62,7 @@ function locate(list: Placement[]) {
   });
 }
 
-describe('広告の枠の台帳 (data/ads/placements.json)', () => {
+describe('広告の枠の台帳 (data/affiliate/ledger/placements.json)', () => {
   it('ページの置き方が指す枠の種類は台帳にある', () => {
     for (const [page, list] of Object.entries(PAGES)) {
       for (const placement of list) expect(() => adSlotType(placement.slot), `${page}: ${placement.slot}`).not.toThrow();
@@ -158,7 +158,7 @@ describe('広告の枠の台帳 (data/ads/placements.json)', () => {
       }
     };
     walk('apps/web/src');
-    expect(unlisted, '台帳の data/ads/placements.json の pages に載せる').toEqual([]);
+    expect(unlisted, '台帳の data/affiliate/ledger/placements.json の pages に載せる').toEqual([]);
   });
 
   // 2026-10-31 オーナー決定: AdSense は全て 300×250 の固定の大きさ。幅に合わせて伸びる広告は、同日の本番の実測で
@@ -204,7 +204,7 @@ describe('広告の枠の台帳 (data/ads/placements.json)', () => {
     }
   });
 
-  // 2026-11-03 オーナー決定: 全ページのモバイルの本文に AdSense を 1 枠以上出す (自動広告なしで再開したので、手置きが無いと 0 枠になる)。
+  // 2026-11-03 オーナー決定: 全ページのモバイルの本文に AdSense を 1 枠以上出す (再開時は自動広告なしで、手置きが無いと 0 枠になった。自動広告は 11-04 からオン)。
   // 広告の段はモバイルで先頭の 1 枠だけが出るので、先頭が AdSense の段か、モバイルにも出す AdSense の枠を数える
   it.each(Object.keys(SCOPED_PAGES))('%s: モバイルの本文に AdSense が 1 枠以上出る', (page) => {
     const mobileAdsense = SCOPED_PAGES[page].filter((p) => {
@@ -237,5 +237,32 @@ describe('広告の枠の台帳 (data/ads/placements.json)', () => {
   it.each(Object.keys(SCOPED_PAGES))('%s: 同じ AdSense のユニットを 1 ページで重ねない', (page) => {
     const units = SCOPED_PAGES[page].flatMap((p) => [p.adsenseSlot, ...(p.cells ?? []).map((cell) => cell.adsenseSlot)]).filter(Boolean);
     expect(new Set(units).size, units.join(', ')).toBe(units.length);
+  });
+
+  // 2026-12-17 (ADSENSE-FORMAT-EXPERIMENT-01): 台帳と実コードの食い違いを戻さない
+  it('広告の段 (AdRow) が使う adsense-body の箱は、モバイルの先頭の枠にも出すので devices に mobile を持つ', () => {
+    const adRow = read('apps/web/src/features/ads/components/slots/AdRow.tsx');
+    expect(adRow).toContain('adSlotBox(wide ? "adsense-body-responsive" : "adsense-body")');
+    expect(adSlotType('adsense-body').devices).toEqual(['desktop', 'mobile']);
+    expect(adSlotType('adsense-body').component).toBe('AdRow');
+  });
+
+  it('追従する右レールの枠の位置は台帳の文章と RailAdSlot の top-14 (56px) で同じ', () => {
+    expect(read('apps/web/src/features/ads/components/slots/RailAdSlot.tsx')).toContain('sticky top-14');
+    expect(JSON.stringify(placements)).not.toContain('(80px)');
+  });
+
+  it('自動広告は 2026-11-04 からオンなので、手順書・agent・台帳の注記にオフとは書かない', () => {
+    for (const rel of ['.claude/skills/analytics/adsense-improvement/SKILL.md', '.claude/agents/affiliate-manager.md', '.codex/agents/affiliate-manager.toml']) {
+      expect(read(rel), rel).not.toMatch(/自動広告[・、]広告インテントはオフ|現在はオフ/);
+    }
+    expect(read('apps/web/src/lib/google-adsense/constants.ts')).toContain('自動広告は 2026-11-04 から');
+  });
+
+  it('320×100 は規約の正式サイズだが受け入れる枠が無い (台帳は undecided・規約の表も同じ)', () => {
+    const size = placements.sizes.find((s) => s.size === '320x100');
+    expect(size?.status).toBe('undecided');
+    for (const type of placements.slotTypes) expect((type as { accepts: string[] }).accepts, type.id).not.toContain('320x100');
+    expect(read('.claude/rules/affiliate-ads-standards.md')).toMatch(/\| モバイル横長 \| \*\*320×100\*\* \| モバイル枠 \(今は受け入れる枠が無い/);
   });
 });

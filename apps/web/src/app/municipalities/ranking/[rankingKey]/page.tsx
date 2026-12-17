@@ -191,7 +191,7 @@ export default async function MunicipalityRankingPage({
   const dataProduct = findDataProductForMunicipalityRanking(item.rankingKey);
   // 広告の段 (2026-11-12 オーナー決定): AdSense 1 つを本文の幅いっぱいで 2 段出す (PR は出さない)。2026-11-26 に地図と表を 1 つの枠に並べたので、
   // 1 段目 (municipality-row-1) は地図と表の枠と要点の後、2 段目 (municipality-row-2) は分布・解説・出典の後に置く (2 つの段の間に内容を挟む)。
-  // 段の順は広告の枠の台帳 (data/ads/placements.json) の順と同じにする (ad-placements.test.ts が照合する)。
+  // 段の順は広告の枠の台帳 (data/affiliate/ledger/placements.json) の順と同じにする (ad-placements.test.ts が照合する)。
   // ページの最後の段は、同日に右レールを付けて関連の一覧が右レールへ移った結果、表の後の段と出典・注記だけを挟んで
   // 約 240〜280px で続いたので外した (PC は右レールの 2 枠が加わる)
   const [rowAfterMap, rowAfterTable] = composeAdRows(

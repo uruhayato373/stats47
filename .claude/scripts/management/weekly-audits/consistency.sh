@@ -20,7 +20,7 @@ run docs-links node .claude/scripts/lib/check-docs-links.cjs --baseline --orphan
 run docs-code-refs node .claude/scripts/lib/check-docs-code-refs.cjs
 run page-components-snapshot npx tsx apps/web/scripts/verify-page-components-snapshot.ts
 run affiliate-ads-snapshot npx tsx apps/web/scripts/verify-affiliate-ads-snapshot.ts
-run active-ranking-r2-coverage node .claude/scripts/ranking/check-active-r2-coverage.mjs
+run active-ranking-r2-coverage node .claude/scripts/estat/check-active-r2-coverage.mjs
 # git 追跡下の .claude/state の容量 (予算 15MB)。git 管理外のロックやキャッシュは数えない
 STATE_KB=$(git ls-files -z .claude/state | xargs -0 du -ck 2>/dev/null | tail -1 | cut -f1)
 STATE_MB=$(( ${STATE_KB:-0} / 1024 ))

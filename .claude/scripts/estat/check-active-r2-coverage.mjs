@@ -10,8 +10,8 @@ import { rankingR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  * 正典: .claude/rules/metric-config-standards.md「isActive:true ≠ 本番公開」)。
  *
  * Usage:
- *   node .claude/scripts/ranking/check-active-r2-coverage.mjs            # KNOWN∩isActive 全キーを HEAD 実測
- *   node .claude/scripts/ranking/check-active-r2-coverage.mjs --limit 100
+ *   node .claude/scripts/estat/check-active-r2-coverage.mjs            # KNOWN∩isActive 全キーを HEAD 実測
+ *   node .claude/scripts/estat/check-active-r2-coverage.mjs --limit 100
  *
  * exit code: 欠落 >0 で 1 (週次 CI が Issue 起票に使う) / 0 = 欠落なし
  * 配線: 週次レビューの npm run weekly:audits (.claude/scripts/management/weekly-audits/consistency.sh)

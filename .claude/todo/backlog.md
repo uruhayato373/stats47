@@ -175,18 +175,6 @@ updated: 2026-12-15
 - **変更 (2026-12-16)** 定義の修正は済み。残りは本番反映の指示と、反映後に端末で generate-municipality-commentary.ts --keys movers-in を実行すること。
 - **観測 (2026-12-16)** 2026-12-16: 転出者数・転入率・転出率の市区町村の解説 3 本も、外国人移動者を含む数え方に直した (audit の blocker 0)。転入者数の解説だけは本番反映後に generate-municipality-commentary.ts --keys movers-in で作り直す。
 
-### [AREA-THEME-COMMENTARY-01] 都道府県×テーマの解説の試験 (3 テーマ × 47 県) を本番に出し、28 日後の判定を improvements に入れる
-タグ: [SEO] [種類:改善] [実行:対話] [起票:2026-12-09] [領域:サイト]
-
-- **担当工程** [S] `theme-portfolio-manager` 愛知県の製造業で解説と試験開始日の有無を照合し対照群を固定。
-- **検索対象** /areas/23000/manufacturing
-- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 都道府県×テーマの解説の試験を本番に出す。反映は次のリリース (オーナーの指示) に含める。
-
-- **証拠**: 2026-12-09 に 141 件を生成し develop に入れた (改善ログ AREA-THEME-COMMENTARY-OBS-01。試験の組み方と基準はそこ)。localhost で愛知県の製造業のページに解説とよくある質問が出ることを確認した。R2 への公開はデプロイ時の `packages/ranking/src/scripts/generate-area-theme-commentary.ts` が行うので、本番は次の main 反映から。
-- **次**: オーナーの指示で main に出したら、改善ログに反映日と判定日 (28 日後) を追記し、improvement-triage で improvements.md に効果判定の行を入れてこのカードを消す。対照群 (fishery-marine・labor-wages・climate) には判定まで解説を付けない。
-- **停止条件**: 判定前に残りのテーマへ広げない (対照群が消えて判定できなくなる)。
-- **完了条件**: 本番の `/areas/23000/manufacturing` に「愛知県の製造業の解説」が出て、improvements.md に判定の行がある。
-
 ### [BLOG-CTR-TITLE-BATCH-04] 題名変更済み2本の効果測定と保留3本の採否を分ける
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-09] [期日:2026-12-19] [領域:サイト]
 
@@ -457,18 +445,18 @@ updated: 2026-12-15
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:管理]
 
 - **担当工程** [S] `devops-runner` 配置違反1件の移動先と呼び出し元一覧を検証。
-- **2026-11-30 の棚卸し**: 次の 1 段: data/ads/placements.json の移動
+- **2026-11-30 の棚卸し**: 次の 1 段: data/affiliate/ledger/placements.json の移動
 
 - **済み (2026-11-14・dc64c4830)**: scripts/ui-theme の 5 件を .claude/scripts/ui/ へ移しました。
-- **残り (データ)**: data/ai-content-staging/ を contents/ai-content/ へ、data/ads/placements.json を data/affiliate/ledger/placements.json へ、.claude/config/auth-credentials.json を config/ へ移します。手順は data-storage.md の「置き場を移す手順」に従い、RETIRED に宣言します。ai-content.staging の行は planned を transient に替えます。先に .claude/todo/backlog.md で旧パスを書いた行 (data/ads/placements.json と .claude/config/auth-credentials.json を書いたカード) を新しいパスに直すか、「旧パス」の印を付けます。直さないと RETIRED の検査が commit を止めます。ai-content-gemini-daily.yml は旧置き場を git add します。このため develop への push から main のマージまでを数十分に収めます。
+- **残り (データ)**: data/ai-content-staging/ を contents/ai-content/ へ、data/affiliate/ledger/placements.json を data/affiliate/ledger/placements.json へ、.claude/config/auth-credentials.json を config/ へ移します。手順は data-storage.md の「置き場を移す手順」に従い、RETIRED に宣言します。ai-content.staging の行は planned を transient に替えます。先に .claude/todo/backlog.md で旧パスを書いた行 (data/affiliate/ledger/placements.json と .claude/config/auth-credentials.json を書いたカード) を新しいパスに直すか、「旧パス」の印を付けます。直さないと RETIRED の検査が commit を止めます。ai-content-gemini-daily.yml は旧置き場を git add します。このため develop への push から main のマージまでを数十分に収めます。
 - **残り (スクリプト)**: 1 件だけのドメインを、使い道の近いドメインへまとめます。対象は adsense の oauth-setup・content-operations・db・municipalities・ranking・site・web です。instagram/ と threads/ は .claude/scripts/sns/ の下へ移します。呼び出し元の package.json・workflow・SKILL.md は同じ差分で直します。投稿の workflow は cron で動くので、push から main のマージまでを数十分に収めます。
 - **残り (本番の確認)**: main のマージの後、移した workflow (publish-ai-content・ai-content-gemini-daily・Threads と Instagram の投稿) を手動起動し、新しい置き場へ読み書きすることを確かめます。
 - **追補 (2026-11-14)**: `config/datasets.mjs` の `ai-content.staging` の行は planned:true のままだが、置き場は outbox である。check-datasets は planned の行に追跡ファイルが当たると error にするので、ランキング解説の公開待ち JSON を push する commit が止まる。transient に替える。
 - **完了条件**: 上の置き場が無くなり、npm run check-datasets と npm run preflight:pr が通り、移した workflow が新しい置き場へ書くことを手動起動で確かめています。
 - **DATA-LAYOUT-MOVE-01 から移した未決 (2026-11-24)**: SEO の日次系列 (`data/seo/rank-history/`・`selections/`) の保持期間 (`prune-state-snapshots.test.mjs` に「保持期間は未決」で宣言)。 2026-11-22 に 182 件の寿命を付けて外した: 索引 `seo.rank-history-summary` が全件のハッシュをつなぎ過去分の削除を禁じるので、寿命を付けるなら索引を縮める処理と一緒に入れる。
 - **進捗 (2026-11-24・e604c688c)**: 1 本だけの `adsense/` を `google-admin/` へまとめた。instagram/ と threads/ は main の cron が名指ししているので、main への反映と同時に移す。残りのスクリプトとデータ 3 件は別の場所の変更を伴う。
-- **2026-11-30 (起票候補から)**: `data/ads/placements.json` の ranking の右レールの記述 (「右レールの最後」「ヘッダーの下 80px」) が、11-25 の top-14 の変更と食い違ったまま。placements.json を移すときに一緒に直す
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/ads/placements.json を data/affiliate/ledger/ へ移し、呼び出し元の参照と旧パスを書いたカード行を同じ差分で直し、RETIRED に宣言する (npm run check-datasets 通過まで)」。確かめ方: git ls-files data/ads/placements.json が空で、npm run check-datasets が通る (データ 3 件・スクリプト・本番確認を別カードに分けた後の各完了条件)
+- **2026-11-30 (起票候補から)**: `data/affiliate/ledger/placements.json` の ranking の右レールの記述 (「右レールの最後」「ヘッダーの下 80px」) が、11-25 の top-14 の変更と食い違ったまま。placements.json を移すときに一緒に直す
+- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/affiliate/ledger/placements.json を data/affiliate/ledger/ へ移し、呼び出し元の参照と旧パスを書いたカード行を同じ差分で直し、RETIRED に宣言する (npm run check-datasets 通過まで)」。確かめ方: git ls-files data/affiliate/ledger/placements.json が空で、npm run check-datasets が通る (データ 3 件・スクリプト・本番確認を別カードに分けた後の各完了条件)
 
 ### [PRODUCT-ANALYSIS-WIRING-01] 商品分析の調査候補を一次資料と実データで検証し、改訂案へ追加する
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-12] [領域:商品]
@@ -761,7 +749,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「完了条件をブログ 1 本に直し、2025 年値 (表 0004065933) と国勢調査の定義の連続性を確かめる」。確かめ方: ブログ 1 本が公開され市区町村ランキングに出る
 
 ### [IMAGE-PUBLISHER-REMOVAL-01] 統計画像の生成経路から発行元表記（stats47・stats47.jp）を外し、地図をタイル・実形状の2型へ寄せる
-タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-11-02] [領域:チャネル]
+タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-11-02] [領域:チャネル] [待ち:判断]
 
 - **担当工程** [S] `image-prompt-curator` 画像テンプレート1種で発行元文字列が残る経路を検出。
 - **2026-12-13 オーナー決定 (推奨案で一括承認)**: 予約中の Instagram カルーセル素材を、発行元表記を外した画像で作り直し、前後を目で比べてから R2 を差し替える (R2 の上書きを承認)。X の予約済みの差し替えはオーナーの操作が別に要る。
@@ -779,6 +767,8 @@ updated: 2026-12-15
 
 - **進捗 (2026-12-14)**: `BarChartRaceScene` は発行元を描かない (コードに stats47・SITE の文字列が無く、`BarChartRace-InstagramReel` のフレーム 200 の静止画にも題名・期間・棒・値・年度・単位以外の文字が無い)。変更なし。**予約中の素材は 0 件**: `data/sns/posts.json` の instagram は posted 225・deleted 59 で scheduled・draft は 0 (最終 2026-12-05)、IG の週次予定表の最新は w44 (10-26)、`ig-posted-log.jsonl` の最終行は 10-26。X の予約 88 件は X 上で削除済み (35ddde6cb)、IG の下書き 14 件は取り消し済み (1589b3654)。したがって判断 (1) の再レンダーと R2 の差し替え、判断 (2) の X 12 件の差し替えは対象が無く、行わない (SNS の投稿は停止中)。R2 の SNS 素材の置き場は読んでいない。**残り (オーナーの判断)**: `CTASlide`・`ReelLastPage`・`SiteIntro` (CTA・導入の画面) に発行元を残すか、判断 (3) の地図カルーセルの統合。どちらも SNS の投稿を再開するときに決めればよい。補足: 手元の Remotion の静止画は同梱の headless shell が起動タイムアウトし、`--browser-executable` に Chrome を渡すと描けた。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「今も使う経路かを決め (旧 composition は対象外と記録)、使うものだけ assertMinimalChartCopy を掛ける」。確かめ方: 残す経路の可視テキストに発行元が無く、対象外の経路が記録されている
+- **観測 (2026-12-17)** 今も使う 8 ファイルのソースに発行元を書かないことをテスト (publisher-source-guard.test.ts) で固定した。area-profile-instagram と compare-instagram は Studio のプレビューでしか使わない旧 composition なので対象外と決めた。残りはオーナーの判断だけ: ① CTA と導入の画面 (CTASlide・ReelLastPage・SiteIntro) に発行元を残すか (推奨は残す。統計の画像ではなく案内の画面のため) ② 地図カルーセルで塗り分けとタイル地図が重なる 2 枚を統合するか
+- **変更 (2026-12-17)** 実装と検査は済み。残りは CTA・導入画面に発行元を残すかと、地図カルーセルの統合の 2 点のオーナー判断
 ### [REMOTION-RSPACK-WIN-01] Windows で Remotion の描画が rspack のネイティブ部品欠落で起動しない
 タグ: [インフラ・計測] [種類:不具合] [実行:windows] [起票:2026-11-02] [領域:チャネル]
 
@@ -1139,18 +1129,6 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「公開 R2 に残る yearName 「年度」を 410 指標分一括で数える (curl か ranking-values の走査) 結果と、本文側の洗い出し件数をカードへ書く」。確かめ方: 410 指標の R2 yearName の「年度」誤りが 0 件で、本文の食い違いが 0 件か理由付き記録
 - **観測 (2026-12-17)** annual-minimum-relative-humidity を年度から暦年に直した (develop)。公開 R2 の yearName は次の取り直しまで年度のまま
 
-### [THEME-DETAIL-CLIENT-PRELOAD-01] テーマ詳細が全テーマの client 部品を先読みしている (約 2,267KB) のを、route 別に分ける
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:サイト]
-
-- **担当工程** [M] `performance-auditor` 代表テーマ1件の先読みチャンク数と容量を測定。
-- **2026-11-30 の棚卸し**: 次の 1 段: route 別の先読み JS の計測
-
-- **観測 (2026-11-14・ANALYZE 付きの本番ビルド)**: `/themes/[themeSlug]` が tsunami-exposure 108KB など全テーマの client 部品を先読みしている。 (参照: d610a337d)
-- **次**: テーマごとの部品を dynamic import で分ける案の効果を route 別に数えてから着手する。
-- **完了条件**: テーマ詳細の先読み JS が減り、前後の内訳が改善ログにある。増えた route が無い。
-- **棚卸し (2026-11-24)**: 先に `ANALYZE=true` の本番ビルドで route ごとの先読み JS を測り、前後比較を `data/improvement/performance-improvement/` に残す。半日を超える見込み。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「ANALYZE=true の本番ビルドで /themes/[themeSlug] の先読みチャンクを列挙し、容量上位 5 件を改善ログに記録する」。確かめ方: テーマ詳細の先読み JS の前後の内訳が改善ログにあり、増えた route が無い
-
 ### [NOTE-HOWTO-SERIES-01] 操作手順の連載 (H シリーズ) の 1・2 本目を書いて公開する
 タグ: [SNS・マーケ] [種類:制作] [実行:対話] [起票:2026-10-17] [領域:チャネル]
 
@@ -1182,9 +1160,9 @@ updated: 2026-12-15
 - **停止条件・禁止**: `data-ad-format="auto"` と `data-full-width-responsive="true"` を上限なしで戻さない (10-31 の実測で最大 1200×600・右レールで 928×280)。複数の枠を同時に変えない。1 週対 1 週の比較で確定と書かない。
 - **完了条件**: デプロイ後 2 週の前後比較がユニット別・ページ種別で `data/improvement/adsense-improvement/improvement-log.md` に残り、枠ごとの形式が決まる。
 - **統合 (2026-11-24・旧 AFFILIATE-COMMON-PRODUCTS-01)**: 共通の案件の試験は 2026-11-12 のオーナー決定で打ち切り、残りの枠はここで AdSense へ替える。アフィリエイトの戦略の練り直しは受け皿のカードがまだ無い (次の月次計画で起票を判断する)。打ち切り時点の実測: A8 は 8〜10 月で 690 クリック・成約 0、楽天は 9〜11 月で 43 クリック・注文 0、サイトの PR のクリック率は直近 6 週で 0.04〜0.22%。
-- **進捗 (2026-11-24・2d9fac9f0)**: 広告の枠のコメントを今の設定 (自動広告オン・ページ末は固定 300×250) に合わせた。残りの食い違い: `data/ads/placements.json` の adsense-body は desktop だけとあるが AdRow はスマホでも出す、320×100 の状態、`affiliate-ads-standards.md` のレールの代替の向き。どちらに合わせるかを決めて直す。
+- **進捗 (2026-11-24・2d9fac9f0)**: 広告の枠のコメントを今の設定 (自動広告オン・ページ末は固定 300×250) に合わせた。残りの食い違い: `data/affiliate/ledger/placements.json` の adsense-body は desktop だけとあるが AdRow はスマホでも出す、320×100 の状態、`affiliate-ads-standards.md` のレールの代替の向き。どちらに合わせるかを決めて直す。
 - **本番の確認 (2026-11-25)**: `5469a28b8`・`2d9fac9f0` は main に入っている。本番の HTML に広告の段の要素が出ている (ranking 6・areas 10・blog 4)。描画サイズ・CLS・前後 2 週の比較は未測定。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/ads/placements.json の adsense-body の devices と 320×100 の状態を実コード (AdRow) に合わせて直し、検査を通す」。確かめ方: 台帳とコードの食い違いが 0 で、デプロイ後 2 週のユニット別・ページ種別の前後比較が adsense-improvement/improvement-log.md にある
+- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/affiliate/ledger/placements.json の adsense-body の devices と 320×100 の状態を実コード (AdRow) に合わせて直し、検査を通す」。確かめ方: 台帳とコードの食い違いが 0 で、デプロイ後 2 週のユニット別・ページ種別の前後比較が adsense-improvement/improvement-log.md にある
 
 ### [GSC-USER-ACTIONS-01] GSC の記録と Googlebot の集計に要る、オーナーだけの 2 つの作業
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [領域:サイト] [待ち:ログイン] [期日:2026-12-19]
@@ -1375,6 +1353,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「dependency-audit-exceptions.json の picomatch の例外 (expiresAt 2026-12-18) を外して npm run security:check 相当を通し、結果をカードへ書く」。確かめ方: 例外ファイルから picomatch が消え、依存監査ゲートが通る
 - **観測 (2026-12-17)** picomatch の例外 (GHSA-fc5q-39xc-vjpf) を外した。勧告は 2026-11-18 に取り下げられていて、外しても依存の検査は通る (例外 0 件で通過)
 - **観測 (2026-12-17)** develop の検査は見本画像の描画・代表の E2E・依存の監査を走らせない。このため #1382 では main への PR を開いてから 3 種の失敗が出た
+- **観測 (2026-12-17)** Worker 全体の大きさを測った (OpenNext build の後 wrangler deploy --dry-run): Total Upload 45,695.81 KiB (約 44.6 MiB)・gzip 7,458.73 KiB (約 7.3 MiB)。上限 64 MiB まで約 19 MiB。起動時間 (上限 1 秒) は未計測。Node 26 の Cookie 同意テストは v26.14.0 で 4 件とも通り、再現しなくなった
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト]
@@ -1709,6 +1688,7 @@ updated: 2026-12-15
 - **(SEO-META-FROM-VALUES-01) 2026-11-30 オーナー判断 (判断表)**: 表示時の整形で直す。理由: UNIT-NOTATION-FORMAT-01 の (b) と同じ
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「/search?q=人口 の全角 ％ の出どころを特定し normalizeUnitsInText か formatUnitForDisplay に通す」。確かめ方: 週次 page-quality の unit_symbol_mixing が 0 ページで、/themes/local-economy など 3 代表で 7 桁以上の値が画面に出ない
 - **観測 (2026-12-17)** 検索結果の概要が normalizeUnitsInText を通っておらず、全角の ％ が出ていた (12-11 の巡回で残った 1 ページ)。題と概要を通すように直し、テストで固定した。本番で消えるのは次のリリースの後。残りは AI 解説の作り直しだけ
+- **観測 (2026-12-17)** ローカルの本番ビルドで 3 代表のページを数えた。全角の％は 0 件。7 桁以上の値は産業別従業者の表と空港別旅客の表の人数だけで、タイル・章の答え・ほかの表には無い
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理] [待ち:ログイン]

@@ -1537,7 +1537,9 @@ export const RETIRED = [
   { from: "config/domains.json", to: "data/business/domains.json", since: "2026-11-10" },
   { from: "config/kdp-listings.json", to: "data/products/kdp/listings.json", since: "2026-11-10" },
   { from: "config/note-hashtags", to: "data/note/hashtags.json", since: "2026-11-10" },
-  { from: "config/ads/placements.json", to: "data/ads/placements.json", since: "2026-11-10" },
+  { from: "config/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-11-10" },
+  // 2026-12-17 (DIR-PLACEMENT-CLEANUP-01): 広告の枠の台帳は affiliate の台帳の置き場へ
+  { from: "data/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-12-17" },
   { from: "config/theme-selection-viewpoints.json", to: "data/themes/viewpoints/selection.json", since: "2026-11-10" },
   { from: "research-theme-catalog/reference/public-dashboard-catalog.json", to: "data/themes/research/public-dashboards.json", since: "2026-11-10" },
   { from: "sync-survey-master", to: "(廃止。対応表は調査の id だけを持つので、調査マスタへ同期するものが無い)", since: "2026-11-10" },

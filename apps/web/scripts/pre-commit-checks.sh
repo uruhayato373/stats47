@@ -255,7 +255,7 @@ if [ -n "$STAGED_ANY" ]; then
     ERROR_COUNT=$((ERROR_COUNT + 1))
   fi
   stage "管理画面の UI 負債 (check-admin-ui-debt)"
-  if ! node "$GUARD_ROOT/.claude/scripts/admin-ui/check-admin-ui-debt.mjs"; then
+  if ! node "$GUARD_ROOT/.claude/scripts/ui/check-admin-ui-debt.mjs"; then
     echo -e "${RED}❌ 管理画面の UI 契約違反 (生のカード・<table>・style などの増加)。.claude/rules/ui-components.md を参照。${NC}"
     ERROR_COUNT=$((ERROR_COUNT + 1))
   fi

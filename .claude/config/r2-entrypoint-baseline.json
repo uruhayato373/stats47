@@ -240,7 +240,7 @@
       "s3Client": 0,
       "reason": "R2 キーではなくアプリのソースファイルのパス"
     },
-    ".claude/scripts/ranking/check-active-r2-coverage.mjs": {
+    ".claude/scripts/estat/check-active-r2-coverage.mjs": {
       "stats": 0,
       "ranking": 1,
       "origin": 0,
@@ -296,7 +296,7 @@
       "s3Client": 0,
       "reason": "Path/URL documentation or source-path literal; no runtime R2 object construction."
     },
-    ".claude/scripts/web/build-yoy-timeseries.cjs": {
+    ".claude/scripts/estat/build-yoy-timeseries.cjs": {
       "stats": 0,
       "ranking": 1,
       "origin": 0,

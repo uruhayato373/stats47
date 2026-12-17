@@ -304,7 +304,7 @@ jobs:
         # 契約: .claude/rules/ui-components.md
         run: |
           node --test packages/ops/src/admin-ui/__tests__/check-admin-ui-debt.test.mjs
-          node .claude/scripts/admin-ui/check-admin-ui-debt.mjs
+          node .claude/scripts/ui/check-admin-ui-debt.mjs
         continue-on-error: false
 
       - name: 🧾 SNS Post Trace Contract

@@ -23,9 +23,9 @@
  *   対象ファイルが 0 件なら exit 2（検査不成立）。
  *
  * 使い方:
- *   node .claude/scripts/admin-ui/check-admin-ui-debt.mjs            # 検査
- *   node .claude/scripts/admin-ui/check-admin-ui-debt.mjs --update   # 今の件数で基準値を書き直す（減らしたときだけ使う）
- *   node .claude/scripts/admin-ui/check-admin-ui-debt.mjs --json
+ *   node .claude/scripts/ui/check-admin-ui-debt.mjs            # 検査
+ *   node .claude/scripts/ui/check-admin-ui-debt.mjs --update   # 今の件数で基準値を書き直す（減らしたときだけ使う）
+ *   node .claude/scripts/ui/check-admin-ui-debt.mjs --json
  * ---------------------------------------------------------------------------
  */
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from 'node:fs';

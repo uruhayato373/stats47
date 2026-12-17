@@ -23,10 +23,10 @@
  *   既定は route テンプレートごとに --per-route 件を層化抽出する。--all で sitemap 全数。
  *
  * 使い方:
- *   node .claude/scripts/site/audit-site-links.mjs                # 既定サンプリング
- *   node .claude/scripts/site/audit-site-links.mjs --per-route 20 # 標本を増やす
- *   node .claude/scripts/site/audit-site-links.mjs --all          # sitemap 全数 (重い)
- *   node .claude/scripts/site/audit-site-links.mjs --json out.json
+ *   node .claude/scripts/audit/audit-site-links.mjs                # 既定サンプリング
+ *   node .claude/scripts/audit/audit-site-links.mjs --per-route 20 # 標本を増やす
+ *   node .claude/scripts/audit/audit-site-links.mjs --all          # sitemap 全数 (重い)
+ *   node .claude/scripts/audit/audit-site-links.mjs --json out.json
  * Exit: 壊れが 1 件でもあれば 1。
  */
 

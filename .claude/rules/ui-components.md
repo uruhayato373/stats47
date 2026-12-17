@@ -5,7 +5,7 @@ paths:
   - ".claude/skills/ui/**"
   - ".claude/agents/{site-ux-manager,ui-*,ranking-ui-manager,theme-ui-manager}.md"
   - "apps/admin/**"
-  - ".claude/scripts/admin-ui/**"
+  - ".claude/scripts/ui/check-admin-ui-debt.mjs"
   - ".claude/config/admin-ui-debt-baseline.json"
 ---
 # UI コンポーネント規約
