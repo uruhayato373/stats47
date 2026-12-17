@@ -41,15 +41,11 @@
         "https://kashiwa.co-place.com/similarcity/"
       ],
       "driveFolder": "Xブックマーク/2026-12-10-2/2126627832680075610",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "49指標で全市区町村を比べ、似た自治体を似た色で塗る地図。",
       "kind": "analysis-angle",
-      "reason": "市区町村ページに「似た自治体」の切り口を足せる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "49指標の似た自治体の地図は、市区町村どうしを比べる計算の機能が無く、GSC の検索語に需要も見つからない (2026-W49・W50)。作らず参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2125462386664763522",
@@ -65,10 +61,10 @@
       "summary": "不動産情報ライブラリの内水浸水想定区域の追加とAPI更新の告知。",
       "kind": "data-source",
       "reason": "防災・地価テーマの指標を一次資料から増やせる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "geo.ksj-datasets",
+        "id": "A51"
       }
     },
     {
@@ -101,10 +97,10 @@
       "summary": "気象庁の約1,700地点・150年分をParquetとDuckDBで公開。",
       "kind": "data-source",
       "reason": "気候テーマの県別推移を再計算でき、作業も楽になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "open-data.datasets",
+        "id": "jma-past-weather-observations"
       }
     },
     {
@@ -408,15 +404,11 @@
       "bookmarkedWeek": "2026-W50",
       "linkedUrls": [],
       "driveFolder": "Xブックマーク/2026-12-10-2/2116337353904288234",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "Anthropic公式のFrontend Designスキルで画一的なAIデザインを避ける。",
       "kind": "tool-technique",
-      "reason": "stats47のUI実装をAIで作る際の品質を上げられる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "画面の作りは design-system の規約と部品の台帳が正本なので、別の手引きは入れず参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2116406769224445981",
@@ -430,10 +422,10 @@
       "summary": "サンキー図で選んだ項目の流れだけ色付けし他を灰色にする案。",
       "kind": "visualization",
       "reason": "人口移動など流れのグラフを読みやすくできる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "code",
+        "id": "apps/web/src/components/charts/HubSankey.tsx"
       }
     },
     {
@@ -444,15 +436,11 @@
       "bookmarkedWeek": "2026-W50",
       "linkedUrls": [],
       "driveFolder": "Xブックマーク/2026-12-10-2/2116319481853309068",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "1977年の鉄道交通量を線の太さで可視化した地図。",
       "kind": "visualization",
-      "reason": "交通テーマで時系列の線幅地図を作る型になる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "1977年の区間ごとの輸送量は、一次資料の登録が無く作り直せない。見せ方の参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2116375990175973836",
@@ -478,15 +466,11 @@
         "https://qgis.mierune.co.jp/posts/howto_plugin_ksj-browser"
       ],
       "driveFolder": "Xブックマーク/2026-12-10-2/2116078252167246294",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "国土数値情報をQGISから直接追加できるKSJ Browserの公開。",
       "kind": "data-source",
-      "reason": "国土数値情報の探索と取得の作業が速くなる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "国土数値情報は取り込みのスクリプトが直接取るので、QGIS の道具は工程に入らない。参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2115771985666134100",
@@ -532,10 +516,10 @@
       "summary": "国土数値情報の鉄道時系列は昭和25年以降の路線と駅を取り出せる。",
       "kind": "data-source",
       "reason": "交通の長期推移テーマの一次資料として使える。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "geo.ksj-datasets",
+        "id": "N05"
       }
     },
     {
@@ -564,10 +548,10 @@
       "summary": "日本人は減少でも外国人増で人口が増える区を地図化。",
       "kind": "analysis-angle",
       "reason": "市区町村の人口増減を日本人と外国人に分ける切り口になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "blog.articles",
+        "id": "municipality-population-change-census-2025"
       }
     },
     {
@@ -582,10 +566,10 @@
       "summary": "1950年から2018年の鉄道網の変遷を可視化。",
       "kind": "visualization",
       "reason": "鉄道時系列データで年次切替の地図を作れる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "sns.buzz-map-curated-ideas",
+        "id": "railway-network-past-present"
       }
     },
     {
@@ -600,10 +584,10 @@
       "summary": "国勢調査2025で人口増は東京だけ、減少率を地図で比較した投稿。",
       "kind": "analysis-angle",
       "reason": "人口減少の県別ランキング記事の切り口になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "blog.articles",
+        "id": "census-2025-population-change-rate-prefecture"
       }
     },
     {
@@ -632,10 +616,10 @@
       "summary": "通勤で使う交通手段1位で塗り分けクルマ社会と電車社会の境を見る。",
       "kind": "analysis-angle",
       "reason": "市区町村の通勤手段の記事・地図の切り口になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "blog.articles",
+        "id": "commute-car-train-share-prefecture-gap"
       }
     },
     {
@@ -664,10 +648,10 @@
       "summary": "家計構造調査で県別の月間消費支出を比べ、住居費などの比重差に触れる。",
       "kind": "analysis-angle",
       "reason": "消費支出を費目別に分解する記事の切り口になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "blog.articles",
+        "id": "housing-budget-share-kakei-prefecture-gap"
       }
     },
     {
@@ -790,15 +774,11 @@
         "https://github.com/riponcm/nextgenUp"
       ],
       "driveFolder": "Xブックマーク/2026-12-10-2/2112735477023605138",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "無料のSEO監査ツールSEOnautなどGitHub製ツールの紹介。",
       "kind": "tool-technique",
-      "reason": "サイトのSEO点検を無料の道具で補える。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "ページ品質・リンク・構造化データの検査を自前で毎週回しているので、別の監査ツールは足さない。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2112848326362309098",
@@ -1180,15 +1160,11 @@
       "bookmarkedWeek": "2026-W50",
       "linkedUrls": [],
       "driveFolder": "Xブックマーク/2026-12-10-2/2093852038497243268",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "パーソントリップ調査で東京の主要駅の来訪目的を構成比で可視化。",
       "kind": "analysis-angle",
-      "reason": "駅や都市の人流テーマを記事化する切り口になる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "パーソントリップ調査は登録済みのデータ源に無く、駅単位の値は県・市区町村の分析に載らない。参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2082682097421185450",
@@ -1481,10 +1457,10 @@
       "summary": "鉄道・高速・空港の150年超の整備史を動画で可視化。",
       "kind": "visualization",
       "reason": "交通テーマで年次アニメーションの型を作れる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "sns.buzz-map-curated-ideas",
+        "id": "railway-network-past-present"
       }
     },
     {
@@ -1499,10 +1475,10 @@
       "summary": "令和2年国勢調査で女性が男性より多い市区町村を地図化。",
       "kind": "analysis-angle",
       "reason": "市区町村の男女比の記事と地図の切り口になる。",
-      "triagedAt": "2026-12-10",
+      "triagedAt": "2026-12-17",
       "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
+        "ledger": "sns.buzz-map-curated-ideas",
+        "id": "female-majority-muni"
       }
     },
     {
@@ -1719,15 +1695,11 @@
       "bookmarkedWeek": "2026-W50",
       "linkedUrls": [],
       "driveFolder": "Xブックマーク/2026-12-10-2/2059771642172350485",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "Claude Codeの無料セキュリティプラグインが編集時やコミット時に脆弱性を検出。",
       "kind": "tool-technique",
-      "reason": "AI開発の変更を公開前に点検でき、安全性が上がる。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "編集とコミットの検査は自前の hook と CI にあり、重ねて入れない。参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2059816987086533030",
@@ -1739,15 +1711,11 @@
         "https://x.com/ClaudeCode_UT/status/2049770357419299237"
       ],
       "driveFolder": "Xブックマーク/2026-12-10-2/2059816987086533030",
-      "verdict": "adopt",
+      "verdict": "reference",
       "summary": "Claude Codeの設定キーを監査して月額費用を下げる手順。",
       "kind": "tool-technique",
-      "reason": "stats47のAI開発のトークン費用を下げる見直しに使える。",
-      "triagedAt": "2026-12-10",
-      "destination": {
-        "ledger": "backlog",
-        "id": "X-BOOKMARKS-FOLLOWUP-01"
-      }
+      "reason": "モデルと費用の割り当ては model-prompting の規約と使用量の記録で見直しているので、参考に留める。",
+      "triagedAt": "2026-12-17"
     },
     {
       "id": "2129457626631307407",

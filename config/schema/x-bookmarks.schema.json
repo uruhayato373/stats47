@@ -30,7 +30,7 @@
             "additionalProperties": false,
             "required": ["ledger", "id"],
             "properties": {
-              "ledger": { "enum": ["open-data.datasets", "backlog"], "description": "backlog のときの id は受け皿カードの ID (X-BOOKMARKS-FOLLOWUP-01)" },
+              "ledger": { "enum": ["open-data.datasets", "geo.ksj-datasets", "blog.articles", "sns.buzz-map-curated-ideas", "code", "backlog"], "description": "id はその台帳の ID。code は実装したファイルの相対パス、backlog は起票したカードの ID" },
               "id": { "type": "string", "minLength": 1 }
             }
           },
