@@ -8,9 +8,55 @@
     "brief": {
       "headline": "QGISで\n色分け地図を作る",
       "subline": "GeoJSONを読み込み5段階に塗る",
-      "subject": "机の上の閉じかけのノートPC1台と、その手前に色の濃さが5段階に違う青い無地の紙片5枚を扇形に重ねた、紙の立体コラージュ風の絵。画面と紙はすべて無文字。日本地図・県の形・架空の塗り分け結果・QGISのロゴや実画面・グラフ・人物・手は描かない。",
+      "subject": "机の上の閉じかけのノートPC1台と、その手前に横一列に並べた青い無地の正方形の紙ちょうど5枚 (左から右へ1枚ずつ濃くなる。6枚以上は描かない) を置いた、紙の立体コラージュ風の絵。画面と紙はすべて無文字。日本地図・県の形・架空の塗り分け結果・QGISのロゴや実画面・グラフ・人物・手は描かない。",
       "evidence": "本文 (公開R2 note/stats47-note/h-howto-qgis-choropleth/draft.md、2026-12-17 確認) は、stats47 の GeoJSON を QGIS 3.44.15 に読み込み、シンボロジの「連続値による定義」で 5 段階に塗り分けて画像に書き出す手順を扱う。5 枚の紙は段階の数だけを示し、実際の地図や統計の値は描かない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "69267095b524801dcf7483fe03fe89dd9d8f8d81dc3d5de9d486c3664720e6be",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/h-howto-qgis-choropleth/revisions/69267095b524801dcf7483fe03fe89dd9d8f8d81dc3d5de9d486c3664720e6be.png"
+      },
+      "bytes": 1998835,
+      "id": "69267095b524801dcf7483fe03fe89dd9d8f8d81dc3d5de9d486c3664720e6be",
+      "kind": "candidate",
+      "version": "pop-NCP-007-v4-7907d0094d9e",
+      "createdAt": "2026-12-17T08:29:32.566Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "16b8b3f287bc4bc00958172822cb891a2f470a6178636ff392bae709744b9685"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "原寸と幅320pxで全掲載文言を確認。誤字・文字切れ・重なりなし。青い紙は5枚で本文の5段階と一致。人物・手・ロゴ・架空の地図なし。",
+        "reviewedAt": "2026-12-17T08:29:42.653Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "16b8b3f287bc4bc00958172822cb891a2f470a6178636ff392bae709744b9685",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/h-howto-qgis-choropleth/inputs/16b8b3f287bc4bc00958172822cb891a2f470a6178636ff392bae709744b9685.json"
+          },
+          "bytes": 9080
+        },
+        "production": {
+          "id": "NCI-00506",
+          "policyId": "NCP-007",
+          "policyVersion": 4,
+          "planSha256": "7907d0094d9ea31f0c8d73c46e6954228c6e03245bb774d9ac88113dedca3575"
+        }
+      }
+    }
+  ]
 }
