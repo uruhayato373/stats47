@@ -16,6 +16,7 @@ import { buildMunicipalityPrefectureRanking, municipalityRankingDisplayTitle } f
 
 import Link from '@/components/atoms/SiteLink';
 import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
+import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
 import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
@@ -155,14 +156,10 @@ export default async function CityThemePage({ params }: PageProps) {
                 as="section"
                 key={group.slug}
                 id={group.slug}
-                aria-labelledby={groups.length > 1 ? `${group.slug}-heading` : undefined}
+                aria-label={groups.length > 1 ? group.title : undefined}
                 className="scroll-mt-16"
               >
-                {groups.length > 1 && (
-                  <h2 id={`${group.slug}-heading`} className="text-lg font-semibold">
-                    {group.title}
-                  </h2>
-                )}
+                {groups.length > 1 && <SectionHeader title={group.title} hideRule className="mb-0" />}
                 <StatTileGrid>
                   {group.metrics.map(({ rankingKey, item, values, row, prefectureRank }) => (
                     <StatTile
