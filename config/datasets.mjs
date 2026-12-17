@@ -897,6 +897,12 @@ export const DATASETS = [
     ] }),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),
   d("estat.ssds-level-exceptions-schema", "data/estat/ssds-level-exceptions/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
+  d("estat.ssds-city-coverage", "data/estat/ssds-city-coverage/decisions.json", "ledger", "data", "data", "社会・人口統計体系の市区町村 22 表のうち公開指標と対応しない項目の採否 (候補・統合先・保留理由と見直す条件)。npm run estat:ssds-cities が、未分類と、公開済みになったのに残っている行を止める", { schema: "data/estat/ssds-city-coverage/decisions.schema.json", refs: [
+      { field: "items.*.mergeInto", to: "registry:metrics" },
+      { field: "items.*.metricKey", to: "registry:metrics" },
+      { field: "items.*.surveyId", to: "surveys.master", key: "[].id" },
+    ] }),
+  d("estat.ssds-city-coverage-schema", "data/estat/ssds-city-coverage/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
   d("estat.ssds-year-format-decisions-schema", "data/estat/ssds-year-format/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
   d("estat.monthly-decisions", "data/estat/monthly/decisions.json", "ledger", "data", "data", "月次の統計の採否・使い道・問い。サイトの指標は年単位なので、月別の図と季節の話題の入口をここで管理する", {
     schema: "data/estat/monthly/decisions.schema.json",
