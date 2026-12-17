@@ -6840,6 +6840,59 @@
         ],
         "notes": "一覧 xlsx は HEAD で 200 (44,119 bytes・Last-Modified 2026-06-25)。旧 URL densan-hinmoku.html は 403。利用規約の本文を確かめるまで research-only。CULTURE-RANKINGS-01"
       }
+    },
+    {
+      "id": "cao-dv-consultation-counts",
+      "sourceId": "cao-gender-violence",
+      "name": "配偶者暴力相談支援センターの相談件数（都道府県別）",
+      "description": "各都道府県から内閣府へ報告された、配偶者暴力相談支援センター (都道府県・市町村設置) の相談件数と施設数を、センターの所在する都道府県ごとに集計した表。年度ごとの PDF の「（３）都道府県別相談件数」に、施設数・相談の種類別・性別の件数がある。",
+      "landingPageUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/01.html",
+      "downloadUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/pdf/2024soudan.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2016〜2024年度 (表の形が同じで取り出せるのは2022〜2024年度)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2025-12-26",
+      "license": {
+        "name": "公共データ利用規約 (PDL 1.0)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.cao.go.jp/notice/rule.html"
+      },
+      "stats47Uses": [
+        "ranking"
+      ],
+      "suggestedCategories": [
+        "safetyenvironment"
+      ],
+      "existingMetricKeys": [
+        "domestic-violence-consultations",
+        "domestic-violence-consultations-per-100k"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-17",
+        "verifiedFromUrls": [
+          "https://www.gender.go.jp/policy/no_violence/e-vaw/data/01.html",
+          "https://www.gender.go.jp/policy/no_violence/e-vaw/data/pdf/2024soudan.pdf",
+          "https://www.gender.go.jp/policy/chihou_renkei/joho/pdf/kaigi/r06/04.pdf",
+          "https://www.gender.go.jp/notice/",
+          "https://www.cao.go.jp/notice/rule.html"
+        ],
+        "notes": "県の行は県設置と市町村設置の全センターの合計: 全国の施設数 317 に福祉事務所 116・児童相談所 11・保健所 14 を含み、47県の施設数・件数の和が全国と一致 (2022〜2024年度)。北海道21・埼玉25か所は県設置の平均 (171÷47) を大きく超える。表に設置主体の列は無い。相談件数は窓口の数と周知に左右され、被害の多さを示さない。利用条件は、男女共同参画局のサイトが内閣府ホームページ利用規約に準拠し、権利表記が無い限り公共データ利用規約 (第1.0版) が適用されると両ページに明記されている (2026-12-17 確認)。"
+      }
     }
   ]
 }

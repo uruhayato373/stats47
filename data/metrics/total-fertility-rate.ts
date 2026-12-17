@@ -60,8 +60,22 @@ export const totalFertilityRate: MetricConfig = {
       2021,
       2022,
       2023,
+      2024,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411562",
+        "cdCat01": "00300",
+        "displayName": "人口動態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411562",
+      },
+      "reason": "社会・人口統計体系に2024年の値が未反映のため、人口動態調査 確定数 (0003411562・都道府県別にみた人口動態総覧) の「合計特殊出生率」から直接取る。2014〜2023年は47都道府県の全セルが社会・人口統計体系の値と一致することを確認済み (2026-12-17)",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

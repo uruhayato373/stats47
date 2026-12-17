@@ -2,6 +2,117 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physical-disability-rehabilitation-facility-count-per-1m",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-count-per-1m",
+      "title": "身体障害者更生援護施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02301"
+        },
+        "derived": false,
+        "configHash": "ae76cb5a76ccfa41"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-count-per-1m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-residents",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-residents",
+      "title": "身体障害者更生援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2403"
+        },
+        "derived": false,
+        "configHash": "36d91c2d8c02d25e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:airport-count-vs-physical-disability-rehabilitation",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:physical-disability-rehabilitation-facility-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-residents-per-100k",
+      "pageId": null,
+      "title": "身体障害者更生援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J04302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J04302"
+        },
+        "derived": false,
+        "configHash": "97e85d9b80937268"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-residents-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physical-disability-rehabilitation-facility-staff-per-100k",
       "pageId": "ranking:physical-disability-rehabilitation-facility-staff-per-100k",
       "title": "身体障害者更生援護施設従事者数",
@@ -6586,122 +6697,6 @@
         },
         {
           "pageId": "ranking:population-aged-under-15",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-under-15-female",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A130102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A130102"
-        },
-        "derived": false,
-        "configHash": "227ba1c283dcfe6d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-under-15-male",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A130101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A130101"
-        },
-        "derived": false,
-        "configHash": "ff883d311f84e2de"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-density-habitable",
-      "pageId": null,
-      "title": "人口密度（可住地面積1km²当たり）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020301",
-          "filters": {
-            "cdCat01": "#A01202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020301",
-          "cdCat01": "#A01202"
-        },
-        "derived": false,
-        "configHash": "254fd39c955e4867"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-density-habitable",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:population-density-habitable",
           "kind": "ranking"
         }
       ],

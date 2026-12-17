@@ -3515,6 +3515,41 @@
       "themes": []
     },
     {
+      "metricKey": "average-job-tenure",
+      "pageId": null,
+      "title": "平均勤続年数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003426933",
+          "filters": {
+            "cdTab": "02,34",
+            "cdCat01": "01",
+            "cdCat02": "01",
+            "cdCat03": "01",
+            "cdCat04": "01"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003426933",
+          "cdCat01": "01",
+          "cdCat02": "01",
+          "cdCat03": "01",
+          "cdCat04": "01",
+          "cdTab": "02,34"
+        },
+        "derived": false,
+        "configHash": "3ffd6b5435a0c5cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [],
+      "themes": []
+    },
+    {
       "metricKey": "average-length-of-stay",
       "pageId": "ranking:average-length-of-stay",
       "title": "平均在院日数",
@@ -12231,43 +12266,6 @@
         },
         {
           "pageId": "ranking:beverages-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "bicycle-purchases-group-consumption-expenditure",
-      "pageId": "ranking:bicycle-purchases-group-consumption-expenditure",
-      "title": "自転車購入消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "070220001",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "070220001",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "b7fef7fa03b327f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:bicycle-purchases-group-consumption-expenditure",
           "kind": "ranking"
         }
       ],

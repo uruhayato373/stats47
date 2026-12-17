@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "charcoal-production",
+      "pageId": "ranking:charcoal-production",
+      "title": "木炭生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3112"
+        },
+        "derived": false,
+        "configHash": "3f505ad0683114b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:charcoal-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cheese-consumption-expenditure",
       "pageId": "ranking:cheese-consumption-expenditure",
       "title": "チーズ消費支出額",
@@ -10137,46 +10172,6 @@
         },
         {
           "pageId": "ranking:commuters-by-taxi",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-from-other-municipalities",
-      "pageId": null,
-      "title": "他市区町村からの通勤者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F2803"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020206",
-          "cdCat01": "F2803"
-        },
-        "derived": false,
-        "configHash": "1c26bd02ce5c9b0d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-from-other-municipalities",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-from-other-municipalities",
           "kind": "ranking"
         }
       ],

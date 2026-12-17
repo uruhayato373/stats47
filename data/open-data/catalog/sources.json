@@ -760,6 +760,19 @@
       "status": "partially-verified",
       "lastVerifiedAt": "2026-12-13",
       "notes": "一覧ページは Mac の curl で 200、利用規約のページ (main/rules.html) は 403 で本文を確かめていない。CI からの取得の可否は未確認。"
+    },
+    {
+      "id": "cao-gender-violence",
+      "name": "配偶者暴力相談支援センターにおける相談件数等",
+      "publisher": "内閣府男女共同参画局",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/index.html",
+      "catalogUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/01.html",
+      "termsUrl": "https://www.gender.go.jp/notice/",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-17",
+      "notes": "年度ごとの PDF (2016〜2024 年度) を公開。令和4〜6年度の表の形が同じで、47都道府県の行を機械で取り出せる (parse-dv-consultations.mjs)。利用は内閣府ホームページ利用規約に準拠すると明記され、公共データ利用規約 (第1.0版) が適用される。"
     }
   ]
 }

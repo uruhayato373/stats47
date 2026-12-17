@@ -2,6 +2,46 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "commuters-from-other-municipalities",
+      "pageId": null,
+      "title": "他市区町村からの通勤者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F2803"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020206",
+          "cdCat01": "F2803"
+        },
+        "derived": false,
+        "configHash": "1c26bd02ce5c9b0d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:commuters-from-other-municipalities",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-mobility",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:commuters-from-other-municipalities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "commuters-to-other-municipalities",
       "pageId": null,
       "title": "他市区町村への通勤者数",
@@ -12511,38 +12551,6 @@
       "consumers": [
         {
           "pageId": "ranking:criminal-recognition-count-of-prostitution-crime-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "criminal-recognition-count-of-serious-crime-rate",
-      "pageId": "ranking:criminal-recognition-count-of-serious-crime-rate",
-      "title": "刑法犯認知件数に占める凶悪犯の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K06401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K06401"
-        },
-        "derived": false,
-        "configHash": "5ba7982db272ec82"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:criminal-recognition-count-of-serious-crime-rate",
           "kind": "ranking"
         }
       ],

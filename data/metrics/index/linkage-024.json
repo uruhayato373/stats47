@@ -2,6 +2,112 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "private-final-consumption-expenditure-real-h27",
+      "pageId": null,
+      "title": "民間最終消費支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C1421"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C1421"
+        },
+        "derived": false,
+        "configHash": "b76bddf92289274e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-final-consumption-expenditure-real-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-high-school-consumption-expenditure",
+      "pageId": "ranking:private-high-school-consumption-expenditure",
+      "title": "私立高校消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "080100060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "080100060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "853f86c191d55982"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-high-school-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-junior-high-school-consumption-expenditure",
+      "pageId": "ranking:private-junior-high-school-consumption-expenditure",
+      "title": "私立中学校消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "080100040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "080100040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "1e74553b37ee20a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-junior-high-school-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-life-insurance-amount-per-contract",
       "pageId": "ranking:private-life-insurance-amount-per-contract",
       "title": "民間生命保険保険金額",
@@ -6570,310 +6676,6 @@
         },
         {
           "pageId": "ranking:public-phone-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-phone-count-per-1000",
-      "pageId": null,
-      "title": "公衆電話設置台数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06307"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06307"
-        },
-        "derived": false,
-        "configHash": "b171f2eb920e8038"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:public-phone-count-per-1000-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:public-phone-count-per-1000",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:communication-access",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "communication-access"
-      ]
-    },
-    {
-      "metricKey": "public-rent-consumption-expenditure",
-      "pageId": "ranking:public-rent-consumption-expenditure",
-      "title": "公営家賃消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "020100020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "020100020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "5b0046ff4d8f16c8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-rent-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-rent-consumption-quantity",
-      "pageId": "ranking:public-rent-consumption-quantity",
-      "title": "公営家賃消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "020100020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "020100020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "3046e2b292df0371"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-rent-consumption-quantity",
           "kind": "ranking"
         }
       ],

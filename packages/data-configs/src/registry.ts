@@ -136,6 +136,7 @@ import { averageHeightMiddleSchoolSecondGradeFemale } from "../../../data/metric
 import { averageHeightMiddleSchoolSecondGradeMale } from "../../../data/metrics/average-height-middle-school-second-grade-male";
 import { averageHeightPrimarySchoolFifthGradeFemale } from "../../../data/metrics/average-height-primary-school-fifth-grade-female";
 import { averageHeightPrimarySchoolFifthGradeMale } from "../../../data/metrics/average-height-primary-school-fifth-grade-male";
+import { averageJobTenure } from "../../../data/metrics/average-job-tenure";
 import { averageLengthOfStay } from "../../../data/metrics/average-length-of-stay";
 import { averageLifeExpectancyFemale20 } from "../../../data/metrics/average-life-expectancy-female-20";
 import { averageLifeExpectancyFemale65 } from "../../../data/metrics/average-life-expectancy-female-65";
@@ -641,6 +642,8 @@ import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics
 import { domesticServicesGroupConsumptionExpenditure } from "../../../data/metrics/domestic-services-group-consumption-expenditure";
 import { domesticStudentRemittanceConsumptionExpenditure } from "../../../data/metrics/domestic-student-remittance-consumption-expenditure";
 import { domesticTravelConsumptionByDestination } from "../../../data/metrics/domestic-travel-consumption-by-destination";
+import { domesticViolenceConsultationsPer100k } from "../../../data/metrics/domestic-violence-consultations-per-100k";
+import { domesticViolenceConsultations } from "../../../data/metrics/domestic-violence-consultations";
 import { donationsConsumptionExpenditure } from "../../../data/metrics/donations-consumption-expenditure";
 import { donationsPrefecture } from "../../../data/metrics/donations-prefecture";
 import { donationsReceivedMunicipal } from "../../../data/metrics/donations-received-municipal";
@@ -3506,6 +3509,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "average-height-middle-school-second-grade-male": averageHeightMiddleSchoolSecondGradeMale,
   "average-height-primary-school-fifth-grade-female": averageHeightPrimarySchoolFifthGradeFemale,
   "average-height-primary-school-fifth-grade-male": averageHeightPrimarySchoolFifthGradeMale,
+  "average-job-tenure": averageJobTenure,
   "average-length-of-stay": averageLengthOfStay,
   "average-life-expectancy-female-20": averageLifeExpectancyFemale20,
   "average-life-expectancy-female-65": averageLifeExpectancyFemale65,
@@ -4011,6 +4015,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "domestic-services-group-consumption-expenditure": domesticServicesGroupConsumptionExpenditure,
   "domestic-student-remittance-consumption-expenditure": domesticStudentRemittanceConsumptionExpenditure,
   "domestic-travel-consumption-by-destination": domesticTravelConsumptionByDestination,
+  "domestic-violence-consultations-per-100k": domesticViolenceConsultationsPer100k,
+  "domestic-violence-consultations": domesticViolenceConsultations,
   "donations-consumption-expenditure": donationsConsumptionExpenditure,
   "donations-prefecture": donationsPrefecture,
   "donations-received-municipal": donationsReceivedMunicipal,

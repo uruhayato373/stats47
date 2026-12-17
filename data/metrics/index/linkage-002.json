@@ -2,6 +2,43 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "bicycle-purchases-group-consumption-expenditure",
+      "pageId": "ranking:bicycle-purchases-group-consumption-expenditure",
+      "title": "自転車購入消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "070220001",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "070220001",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b7fef7fa03b327f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bicycle-purchases-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "biomass-power-station-count",
       "pageId": null,
       "title": "バイオマス発電施設数",
@@ -13562,41 +13599,6 @@
       "consumers": [
         {
           "pageId": "ranking:certified-childcare-center-education-cost-per-student",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "charcoal-production",
-      "pageId": "ranking:charcoal-production",
-      "title": "木炭生産量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3112"
-        },
-        "derived": false,
-        "configHash": "3f505ad0683114b3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:charcoal-production",
           "kind": "ranking"
         }
       ],
