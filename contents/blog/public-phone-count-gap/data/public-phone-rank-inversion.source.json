@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "public-phone-count"
+  ],
+  "source": "r2:app/ranking/public-phone-count/values.json",
+  "lineageEvidence": "公開article.mdのランキング参照・保存済みSVGの題名・指標定義を2026-09-07に突合して復元",
+  "generatedBy": "/tmp/backfill-survey-lineage.mjs"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "total-population",
+    "projected-population-2025",
+    "projected-population-2030",
+    "projected-population-2035",
+    "projected-population-2040",
+    "projected-population-2045",
+    "projected-population-2050"
+  ],
+  "source": "r2:app/stats/total-population/values.json",
+  "year": "2020-2050",
+  "unit": "万人",
+  "formula": "2020年は国勢調査 (total-population)、2025〜2050年は国立社会保障・人口問題研究所の推計 (projected-population-<年>)。人を1万で割る（小数1桁）",
+  "chartType": "line",
+  "dataFile": "population-timeseries.json"
+}

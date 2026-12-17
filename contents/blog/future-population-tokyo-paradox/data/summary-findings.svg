@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="この記事でわかったこと">
+  <!-- Background -->
+  <rect x="0" y="0" width="680" height="260" fill="#fafafa" rx="0"/>
+
+  <!-- Title -->
+  <text x="340" y="28" font-size="16" font-weight="bold" fill="#333" text-anchor="middle">この記事でわかったこと</text>
+
+  <!-- Outer border -->
+  <rect x="20" y="45" width="640" height="200" fill="none" stroke="#d1d5db" rx="8"/>
+
+  <!-- Finding 1: row background -->
+  <rect x="21" y="46" width="638" height="65" fill="#ffffff" rx="8"/>
+  <!-- Clip bottom corners since they overlap row 2 -->
+  <rect x="21" y="103" width="638" height="8" fill="#ffffff"/>
+
+  <!-- Finding 1: separator line -->
+  <line x1="20" y1="111" x2="660" y2="111" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Finding 1: number circle -->
+  <circle cx="50" cy="78" r="16" fill="#dc2626"/>
+  <text x="50" y="83" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+
+  <!-- Finding 1: title -->
+  <text x="85" y="74" font-size="14" font-weight="bold" fill="#333">人口が増えるのは東京だけ</text>
+
+  <!-- Finding 1: description -->
+  <text x="85" y="94" font-size="12" fill="#6b7280">46道府県はすべて減少。秋田県は-41.6%と最も大きく減少する</text>
+
+  <!-- Finding 2: row background -->
+  <rect x="21" y="112" width="638" height="65" fill="#f9fafb"/>
+
+  <!-- Finding 2: separator line -->
+  <line x1="20" y1="177" x2="660" y2="177" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Finding 2: number circle -->
+  <circle cx="50" cy="144" r="16" fill="#0284c7"/>
+  <text x="50" y="149" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+
+  <!-- Finding 2: title -->
+  <text x="85" y="140" font-size="14" font-weight="bold" fill="#333">出生率の高さだけでは人口は維持できない</text>
+
+  <!-- Finding 2: description -->
+  <text x="85" y="160" font-size="12" fill="#6b7280">出生率1位の沖縄でさえ-5.2%。東京の人口増加を支えるのは転入超過</text>
+
+  <!-- Finding 3: row background -->
+  <rect x="21" y="178" width="638" height="66" fill="#ffffff" rx="0"/>
+  <!-- Round only bottom corners -->
+  <rect x="21" y="178" width="638" height="66" fill="#ffffff" rx="0"/>
+  <rect x="21" y="236" width="638" height="8" fill="#ffffff" rx="8"/>
+  <rect x="21" y="178" width="638" height="8" fill="#ffffff" rx="0"/>
+
+  <!-- Finding 3: number circle -->
+  <circle cx="50" cy="210" r="16" fill="#7c3aed"/>
+  <text x="50" y="215" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+
+  <!-- Finding 3: title -->
+  <text x="85" y="206" font-size="14" font-weight="bold" fill="#333">東京の人口増加にも期限がある</text>
+
+  <!-- Finding 3: description -->
+  <text x="85" y="226" font-size="12" fill="#6b7280">2040年をピークに東京も減少に転じ、全都道府県が減少する時代が来る</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "final-energy-consumption-per-capita",
+  "yKey": "consumer-price-difference-index-utilities",
+  "year": "x:2022/y:2024",
+  "xSource": "r2:app/ranking/final-energy-consumption-per-capita/values.json",
+  "ySource": "r2:app/ranking/consumer-price-difference-index-utilities/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.530Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug energy-consumption-structure-shift --keys final-energy-consumption-per-capita,consumer-price-difference-index-utilities --data-name energy-price-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "final-energy-consumption-per-capita",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-utilities",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

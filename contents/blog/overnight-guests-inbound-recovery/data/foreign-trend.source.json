@@ -1,0 +1,12 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "total-overnight-guests-foreign"
+  ],
+  "source": "r2:app/stats/total-overnight-guests-foreign/values.json",
+  "year": "2009-2024",
+  "unit": "万人泊",
+  "formula": "各年の47都道府県の合計を1万で割る（四捨五入して整数）",
+  "chartType": "line",
+  "dataFile": "foreign-trend.json"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "future-population",
+    "future-population-change-rate-2050",
+    "total-fertility-rate",
+    "moving-in-excess-rate",
+    "total-population"
+  ],
+  "source": "r2:app/ranking/future-population/values.json",
+  "lineageEvidence": "公開article.mdのランキング参照・保存済みSVGの題名・指標定義を2026-09-07に突合して復元",
+  "generatedBy": "/tmp/backfill-survey-lineage.mjs"
+}

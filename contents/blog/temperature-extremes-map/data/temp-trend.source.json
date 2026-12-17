@@ -1,0 +1,12 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "average-temperature"
+  ],
+  "source": "r2:app/stats/average-temperature/values.json",
+  "year": "1975-2024",
+  "unit": "℃",
+  "formula": "各年の47都道府県庁所在地の値の単純平均（小数1桁）。1982年は岡山県の値が無いので空にして線を切る",
+  "chartType": "line",
+  "dataFile": "temp-trend.json"
+}

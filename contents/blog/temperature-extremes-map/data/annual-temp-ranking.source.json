@@ -1,0 +1,21 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-temperature",
+  "year": "2024",
+  "unit": "℃",
+  "label": "年平均気温",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/average-temperature/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug temperature-extremes-map --keys average-temperature --data-name annual-temp-ranking",
+  "fetchedAt": "2026-08-27T13:29:32.865Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "verifiedMatchRate": 100,
+  "restoredFrom": "restore-ranking-from-svg.mjs",
+  "svgVerification": {
+    "matchedPrefs": 10,
+    "scale": 1,
+    "method": "raw",
+    "note": "旧SVG表示値とSSOT再取得値を相対2%で自己照合し確定 (捏造なし)"
+  }
+}

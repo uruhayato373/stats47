@@ -1,0 +1,10 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "total-overnight-guests",
+    "total-overnight-guests-foreign"
+  ],
+  "source": "r2:app/ranking/total-overnight-guests/values.json",
+  "lineageEvidence": "公開article.mdのランキング参照・保存済みSVGの題名・指標定義を2026-09-07に突合して復元",
+  "generatedBy": "/tmp/backfill-survey-lineage.mjs"
+}
