@@ -38,32 +38,39 @@ const { PREFECTURES } = createRequire(import.meta.url)("../../../area/mirror/pre
 };
 const PREFECTURE_BY_CODE = new Map(PREFECTURES.map((p) => [p.prefCode, p]));
 
-/** 型G の題材の県 (県コード・県名)。型G でないか台帳に無い県なら null */
-export function migrationPrefecture(
-  topic: Pick<TopicEntry, "topicKey" | "archetype">,
-): { prefCode: string; prefName: string } | null {
-  const prefCode = migrationPrefCode(topic);
-  const pref = prefCode ? PREFECTURE_BY_CODE.get(prefCode) : undefined;
-  return pref ? { prefCode: pref.prefCode, prefName: pref.prefName } : null;
+/** 1 県 1 本で書く型の、題材の名前の頭と slug の末尾。指標ではなく県で決まるので metricKeys は使わない */
+const PREFECTURE_TOPICS: Record<string, { topicPrefix: string; slugSuffix: string }> = {
+  G: { topicPrefix: "migration", slugSuffix: "migration-flow" },
+  F: { topicPrefix: "finance-gap", slugSuffix: "municipal-finance" },
+};
+
+/** 型G・型F の題材 (`migration-<5 桁の県コード>` / `finance-gap-<同>`) の県コード。それ以外の題材は null */
+export function topicPrefCode(topic: Pick<TopicEntry, "topicKey" | "archetype">): string | null {
+  const rule = PREFECTURE_TOPICS[topic.archetype];
+  const code = rule && topic.topicKey.startsWith(`${rule.topicPrefix}-`) ? topic.topicKey.slice(rule.topicPrefix.length + 1) : "";
+  return /^\d{5}$/.test(code) ? code : null;
 }
 
-/** 型G の題材 (`migration-<5 桁の県コード>`) の県コード。型G でなければ null */
-export function migrationPrefCode(topic: Pick<TopicEntry, "topicKey" | "archetype">): string | null {
-  if (topic.archetype !== "G") return null;
-  return topic.topicKey.match(/^migration-(\d{5})$/)?.[1] ?? null;
+/** 型G・型F の題材の県 (県コード・県名)。県で決まる型でないか台帳に無い県なら null */
+export function topicPrefecture(
+  topic: Pick<TopicEntry, "topicKey" | "archetype">,
+): { prefCode: string; prefName: string } | null {
+  const prefCode = topicPrefCode(topic);
+  const pref = prefCode ? PREFECTURE_BY_CODE.get(prefCode) : undefined;
+  return pref ? { prefCode: pref.prefCode, prefName: pref.prefName } : null;
 }
 
 /**
  * topicKey → slug。**決定的**にする (毎回同じ slug になる)。
  * 既存記事と同じ命名 (`<metric>-prefecture-gap`) に寄せ、URL が長くなりすぎないよう切る。
- * 型G は 1 県 1 本なので、公開済みの記事と同じ `<県のローマ字>-migration-flow` にする (指標は全県で同じ)。
+ * 型G・型F は 1 県 1 本なので、公開済みの記事と同じ `<県のローマ字>-migration-flow` / `-municipal-finance` にする。
  */
 export function slugForTopic(topic: Pick<TopicEntry, "topicKey" | "metricKeys" | "archetype">): string {
-  const prefCode = migrationPrefCode(topic);
+  const prefCode = topicPrefCode(topic);
   if (prefCode) {
     const romaji = PREFECTURE_BY_CODE.get(prefCode)?.romaji;
-    if (!romaji) throw new Error(`型G の県コードが都道府県の台帳に無い: ${topic.topicKey}`);
-    return `${romaji}-migration-flow`;
+    if (!romaji) throw new Error(`題材の県コードが都道府県の台帳に無い: ${topic.topicKey}`);
+    return `${romaji}-${PREFECTURE_TOPICS[topic.archetype].slugSuffix}`;
   }
   const primary = topic.metricKeys[0] ?? topic.topicKey;
   // 型B は 2 指標の関係が主題なので slug も両方を含める。切り詰めで衝突しても
@@ -131,7 +138,7 @@ export function rankBatchTopics(input: {
 }): RankedTopic[] {
   const { topics, source, metrics, demand, takenSlugs } = input;
   const ranked = topics
-    .filter((t) => t.status === "pending" && t.metricKeys.length > 0)
+    .filter((t) => t.status === "pending" && (t.metricKeys.length > 0 || topicPrefCode(t) !== null))
     .filter((t) => source === null || matchesSource(t, source, metrics))
     .filter((t) => !isDeferred(t) || source === "correlation")
     .map((topic) => ({

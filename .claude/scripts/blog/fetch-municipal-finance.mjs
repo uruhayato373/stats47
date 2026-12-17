@@ -89,8 +89,13 @@ const median = (nums) => {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 };
 
+// 東京都の特別区 (港区など) は市町村ではなく、都が固定資産税などを集めて区へ配り直すので、財政力指数を市町村と同じ列に並べない。
+// 決算カードに政令指定都市の行政区は無いので、「区」で終わる団体は特別区だけ
+const isSpecialWard = (name) => name.endsWith("区");
+
 function collect(year, field) {
   return Object.entries(CARDS)
+    .filter(([name]) => !isSpecialWard(name))
     .map(([name, card]) => ({ name, type: card.type, value: card.years?.[year]?.[field] }))
     .filter((r) => Number.isFinite(r.value));
 }

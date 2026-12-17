@@ -464,6 +464,12 @@ export function checkRankClaims(content, gt) {
   let m;
   while ((m = rankRe.exec(body)) !== null) {
     const pref = m[1];
+    // 「北海道・東北では宮城県が12位」の北海道は地方の呼び名の一部。地方名の直後から探し直し、宮城県の順位として照合する
+    const regionName = m[0].match(/^北海道[・と]東北/)?.[0];
+    if (regionName) {
+      rankRe.lastIndex = m.index + regionName.length;
+      continue;
+    }
     // 小数の順位 (「平均4.8位」) と平均順位 (「平均5位」) は順位そのものではなく集計値 (FACTUAL-CHECK-CROSS-METRIC-RANK-01)
     if (m[2].includes(".") || m[2].includes("．")) continue;
     const beforeRank = m[0].slice(0, m[0].lastIndexOf(m[2]));

@@ -181,6 +181,15 @@ const BONITO_ROWS = [
 ];
 
 describe("別指標・別年・別地名の数値を主指標と照合しない", () => {
+  it("★「北海道・東北」は地方の呼び名なので北海道の順位とせず、続く県の順位として照合する", () => {
+    withGroundTruth(BONITO_ROWS, (gt) => {
+      assert.deepEqual(checkRankClaims("北海道・東北では福島県が12位と目立つ。", gt), []);
+      const wrong = checkRankClaims("北海道・東北では福島県が13位と目立つ。", gt);
+      assert.equal(wrong.length, 1);
+      assert.match(wrong[0], /福島/);
+    });
+  });
+
   it("★同じ文に data に無い指標名 (購入数量) があれば、その順位を漁獲量と照合しない", () => {
     withGroundTruth(BONITO_ROWS, (gt) => {
       const r = checkRankClaims("カツオの購入数量では、福島県が3位に入る。", gt);
