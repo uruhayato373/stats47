@@ -38,6 +38,9 @@ describe("build-map-download", () => {
     expect(byName["大阪府"]?.value).toBe(8800000);
     expect(byName["北海道"]).toMatchObject({ value: null, fill: "#d9d9d9" });
     expect(geo.features[0].properties?.boundarySource).toBe(MAP_BOUNDARY_ATTRIBUTION);
+    // 境界の元データ (geoshape) の提供元が求めるクレジットとライセンス
+    expect(MAP_BOUNDARY_ATTRIBUTION).toContain("『歴史的行政区域データセットβ版』（CODH作成");
+    expect(MAP_BOUNDARY_ATTRIBUTION).toContain("CC BY-SA 4.0");
   });
 
   it("KML は各県を Placemark にし、値・出典・境界の出典を説明に入れる", () => {

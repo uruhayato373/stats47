@@ -12,8 +12,12 @@ import type { Feature, FeatureCollection, MultiPolygon, Polygon, Position } from
  * 値は最新年だけを使う (地図は 1 時点の塗り分けなので)。境界は国土数値情報の行政区域。
  */
 
+/**
+ * 境界の元は packages/gis/data/geoshape/prefecture.topojson。ファイルの cc:attributionText / cc:license と、
+ * 提供元が求めるクレジット (https://geoshape.ex.nii.ac.jp/city/ 2026-12-17 確認) の両方を書く。
+ */
 export const MAP_BOUNDARY_ATTRIBUTION =
-  "境界: 国土交通省「国土数値情報（行政区域データ）」を加工して作成";
+  "境界: 国土交通省「国土数値情報（行政区域データ）」をもとにNIIが加工した『歴史的行政区域データセットβ版』（CODH作成、doi:10.20676/00000447）を加工して作成（CC BY-SA 4.0）";
 
 /** 5 段階の塗り分け色 (薄い → 濃い)。KML は aabbggrr 形式なので別に持つ */
 const CLASS_COLORS_HEX = ["#eff3ff", "#bdd7e7", "#6baed6", "#3182bd", "#08519c"] as const;
