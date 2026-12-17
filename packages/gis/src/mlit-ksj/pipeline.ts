@@ -4,7 +4,7 @@
  * ダウンロード → 解凍 → 変換 → R2 保存を一括実行。
  *
  * 純メタデータ (name / category / geometryType 等) は git TS datasets.ts から取得し、
- * コード固有設定 (downloadUrlPattern / propertyMap / simplifyOptions) は
+ * コード固有設定 (downloadUrlPattern / geojsonDirInZip / simplifyOptions / shapefileEncoding) は
  * registry.ts (KsjCodeConfig) から取得してマージする。
  *
  * 完全DBレス: メタの SSOT は git TS `datasets.ts`。pipeline は SQLite を必要としない。
@@ -97,7 +97,6 @@ function resolveDataset(
     downloadUrlPattern: code.downloadUrlPattern,
     geojsonDirInZip: code.geojsonDirInZip,
     shapefileEncoding: code.shapefileEncoding,
-    propertyMap: code.propertyMap,
     simplifyOptions: code.simplifyOptions ?? defaultSimplifyOptions(meta.geometryType),
     attribution: ATTRIBUTION,
   };

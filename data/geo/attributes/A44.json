@@ -1,0 +1,28 @@
+{
+  "dataId": "A44",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A44.html",
+    "specification": "KS-PS-A44-v1_0.pdf",
+    "dataVersion": "18",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "歴史的風致維持向上計画の重点地区",
+      "attributes": [
+        { "name": "A44_001", "label": "都道府県名", "role": "other", "valueType": "string", "meaning": "都道府県名" },
+        { "name": "A44_002", "label": "市町村名", "displayLabel": "市町村", "role": "other", "valueType": "string", "meaning": "市町村名" },
+        { "name": "A44_003", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "行政コード" },
+        { "name": "A44_004", "label": "計画名称", "displayLabel": "計画名", "role": "other", "valueType": "string", "meaning": "計画名称" },
+        { "name": "A44_005", "label": "認定日", "role": "other", "valueType": "other", "meaning": "認定年月日" },
+        { "name": "A44_006", "label": "計画期間開始日", "displayLabel": "計画開始（原典表記）", "role": "other", "valueType": "other", "meaning": "計画期間開始年月日" },
+        { "name": "A44_007", "label": "計画期間終了日", "displayLabel": "計画終了（原典表記）", "role": "other", "valueType": "other", "meaning": "計画期間終了年月日" },
+        { "name": "A44_008", "label": "重点区域面積", "role": "other", "valueType": "other", "meaning": "重点区域面積 （単位は「ha」／小数点2桁）" },
+        { "name": "A44_009", "label": "中心地緯度", "role": "other", "valueType": "other", "meaning": "歴史的風致維持向上計画の重点区域の重心の緯度" },
+        { "name": "A44_010", "label": "中心地経度", "role": "other", "valueType": "other", "meaning": "歴史的風致維持向上計画の重点区域の重心の経度" }
+      ]
+    }
+  ]
+}

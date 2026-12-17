@@ -1,0 +1,28 @@
+{
+  "dataId": "A30a5",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A30a5.html",
+    "specification": "KS-PS-A30a5-v1_1_1.pdf",
+    "dataVersion": "11",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "土砂災害・雪崩メッシュ",
+      "attributes": [
+        { "name": "A30a5_001", "label": "発生場所（都道府県）", "role": "other", "valueType": "string", "meaning": "当該土砂災害や雪崩が発生した都道府県名" },
+        { "name": "A30a5_002", "label": "発生場所（郡・市・区・町・村）", "displayLabel": "発生市区町村", "role": "other", "valueType": "string", "meaning": "当該土砂災害や雪崩が発生した市区町村名" },
+        { "name": "A30a5_003", "label": "発生日", "role": "other", "valueType": "string", "meaning": "当該土砂災害や雪崩が発生した年月日" },
+        { "name": "A30a5_004", "label": "災害の種類", "role": "other", "valueType": "other", "meaning": "当該土砂災害や雪崩の詳細な種類" },
+        { "name": "A30a5_005", "label": "最大24時間雨量", "role": "other", "valueType": "other", "meaning": "当該土砂災害や雪崩が発生した際の24時間雨量の最大値 （単位は「mm/24hr」）" },
+        { "name": "A30a5_006", "label": "最大時間雨量", "role": "other", "valueType": "other", "meaning": "当該土砂災害や雪崩が発生した際の1時間雨量の最大値 （単位は「mm/hr」）" },
+        { "name": "A30a5_007", "label": "勾配", "role": "other", "valueType": "integer", "meaning": "当該土砂災害や雪崩が発生した際の斜面勾配 （○度もしくは1／○）" },
+        { "name": "A30a5_008", "label": "流出土砂量", "role": "other", "valueType": "integer", "meaning": "当該土砂災害や雪崩が発生した際に流出した土砂量 （単位は「m3」）" },
+        { "name": "A30a5_009", "label": "地すべり・雪崩の長さ", "role": "other", "valueType": "integer", "meaning": "当該土砂災害や雪崩が発生した際の移動長さ （単位は「m」）" },
+        { "name": "A30a5_010", "label": "空間属性（メッシュ）", "displayLabel": "メッシュ番号", "role": "other", "valueType": "integer", "meaning": "当該土砂災害や雪崩の発生位置を示すメッシュ番号" }
+      ]
+    }
+  ]
+}

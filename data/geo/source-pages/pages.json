@@ -12,30 +12,25 @@
       "fields": [
         {
           "key": "G04a_001",
-          "label": "メッシュコード",
           "description": "表示している区画の識別番号。"
         },
         {
           "key": "G04a_002",
-          "label": "平均標高",
           "unit": "m",
           "description": "区画内の標高の平均。"
         },
         {
           "key": "G04a_003",
-          "label": "最高標高",
           "unit": "m",
           "description": "区画内の最も高い標高。"
         },
         {
           "key": "G04a_004",
-          "label": "最低標高",
           "unit": "m",
           "description": "区画内の最も低い標高。"
         },
         {
           "key": "G04a_010",
-          "label": "平均傾斜角度",
           "unit": "度",
           "description": "区画内で算出した傾斜角度の平均。"
         }
@@ -58,29 +53,24 @@
       "fields": [
         {
           "key": "L01_002",
-          "label": "用途区分",
           "description": "標準地の土地利用の区分。"
         },
         {
           "key": "L01_007",
-          "label": "価格の年",
           "description": "地価公示の対象年。"
         },
         {
           "key": "L01_008",
-          "label": "地価公示価格",
           "unit": "円/m²",
           "description": "標準地の1m²当たりの価格。"
         },
         {
           "key": "L01_009",
-          "label": "対前年変動率",
           "unit": "%",
           "description": "継続する標準地の前年価格に対する変化。"
         },
         {
           "key": "L01_025",
-          "label": "所在・地番",
           "description": "標準地の所在地。"
         }
       ],
@@ -102,17 +92,14 @@
       "fields": [
         {
           "key": "L02_001",
-          "label": "用途区分",
           "description": "020は林地。価格の単位を判断する項目。"
         },
         {
           "key": "L02_005",
-          "label": "価格の年",
           "description": "地価調査の対象年。"
         },
         {
           "key": "L02_006",
-          "label": "調査価格",
           "unit": "円/m²",
           "alternateUnit": {
             "property": "L02_001",
@@ -123,7 +110,6 @@
         },
         {
           "key": "L02_007",
-          "label": "対前年変動率",
           "unit": "%",
           "description": "継続する基準地の前年価格に対する変化。"
         }
@@ -146,31 +132,26 @@
       "fields": [
         {
           "key": "田",
-          "label": "田",
           "unit": "m²",
           "description": "区画内で田に分類された面積。"
         },
         {
           "key": "その他の農用地",
-          "label": "その他の農用地",
           "unit": "m²",
           "description": "区画内でその他の農用地に分類された面積。"
         },
         {
           "key": "森林",
-          "label": "森林",
           "unit": "m²",
           "description": "区画内で森林に分類された面積。"
         },
         {
           "key": "建物用地",
-          "label": "建物用地",
           "unit": "m²",
           "description": "区画内で建物用地に分類された面積。"
         },
         {
           "key": "河川地及び湖沼",
-          "label": "河川地及び湖沼",
           "unit": "m²",
           "description": "区画内で河川地及び湖沼に分類された面積。"
         }
@@ -193,22 +174,18 @@
       "fields": [
         {
           "key": "W09_001",
-          "label": "湖沼名",
           "description": "原典に記録された湖沼の名称。"
         },
         {
           "key": "W09_002",
-          "label": "行政区域コード",
           "description": "湖沼に付与された市区町村のコード。"
         },
         {
           "key": "W09_003",
-          "label": "最大水深",
           "description": "原典で測深対象とされた自然湖沼のみ収録。"
         },
         {
           "key": "W09_004",
-          "label": "水面標高",
           "description": "原典で測深対象とされた自然湖沼のみ収録。"
         }
       ],
@@ -230,27 +207,22 @@
       "fields": [
         {
           "key": "A45_008",
-          "label": "森林管理局",
           "description": "当該小班を管轄する管理局。"
         },
         {
           "key": "A45_009",
-          "label": "森林管理署",
           "description": "当該小班を管轄する管理署。"
         },
         {
           "key": "A45_011",
-          "label": "林小班名",
           "description": "林班と小班の識別名。"
         },
         {
           "key": "A45_013",
-          "label": "国有林名",
           "description": "当該小班が所在する国有林の名称。"
         },
         {
           "key": "A45_027",
-          "label": "小班の面積",
           "unit": "ha",
           "description": "原典に収録された小班の面積。"
         }
@@ -273,7 +245,6 @@
       "fields": [
         {
           "key": "A54_001",
-          "label": "盛土区分",
           "description": "造成地の盛土の形式。",
           "values": {
             "1": "谷埋め型",
@@ -283,12 +254,10 @@
         },
         {
           "key": "A54_003",
-          "label": "都道府県",
           "description": "造成地の所在する都道府県。"
         },
         {
           "key": "A54_005",
-          "label": "市区町村",
           "description": "造成地の所在する市区町村。"
         }
       ],
@@ -310,30 +279,25 @@
       "fields": [
         {
           "key": "G04c_001",
-          "label": "メッシュコード",
           "description": "表示している区画の識別番号。"
         },
         {
           "key": "G04c_002",
-          "label": "平均標高",
           "unit": "m",
           "description": "区画内の標高の平均。"
         },
         {
           "key": "G04c_003",
-          "label": "最高標高",
           "unit": "m",
           "description": "区画内の最も高い標高。"
         },
         {
           "key": "G04c_004",
-          "label": "最低標高",
           "unit": "m",
           "description": "区画内の最も低い標高。"
         },
         {
           "key": "G04c_010",
-          "label": "平均傾斜角度",
           "unit": "度",
           "description": "区画内で算出した傾斜角度の平均。"
         }
@@ -356,30 +320,25 @@
       "fields": [
         {
           "key": "G04d_001",
-          "label": "メッシュコード",
           "description": "表示している区画の識別番号。"
         },
         {
           "key": "G04d_002",
-          "label": "平均標高",
           "unit": "m",
           "description": "区画内の標高の平均。"
         },
         {
           "key": "G04d_003",
-          "label": "最高標高",
           "unit": "m",
           "description": "区画内の最も高い標高。"
         },
         {
           "key": "G04d_004",
-          "label": "最低標高",
           "unit": "m",
           "description": "区画内の最も低い標高。"
         },
         {
           "key": "G04d_010",
-          "label": "平均傾斜角度",
           "unit": "度",
           "description": "区画内で算出した傾斜角度の平均。"
         }
@@ -402,19 +361,16 @@
       "fields": [
         {
           "key": "G08_001",
-          "label": "面積",
           "unit": "ha",
           "description": "低位地帯として抽出された範囲の面積。"
         },
         {
           "key": "G08_002",
-          "label": "最大浸水深",
           "unit": "m",
           "description": "原典が想定する低位地帯での最大浸水深。洪水想定とは条件が異なります。"
         },
         {
           "key": "G08_003",
-          "label": "参照資料コード",
           "description": "抽出に使用した標高資料の区分。"
         }
       ],
@@ -436,12 +392,10 @@
       "fields": [
         {
           "key": "細分メッシュコード",
-          "label": "メッシュコード",
           "description": "100m区画の識別番号。"
         },
         {
           "key": "土地利用種別",
-          "label": "土地利用の区分",
           "description": "衛星画像等から判読した区分。コードの意味は整備年度によって異なります。",
           "values": {
             "1000": "その他の用地",
@@ -460,7 +414,6 @@
         },
         {
           "key": "衛星写真撮影年月日",
-          "label": "衛星写真の撮影日",
           "description": "土地利用を読み取るために使った画像の日付（年月日8桁）。"
         }
       ],
@@ -488,12 +441,10 @@
       "fields": [
         {
           "key": "詳細メッシュコード",
-          "label": "メッシュコード",
           "description": "50m区画の識別番号。"
         },
         {
           "key": "土地利用種別",
-          "label": "土地利用の区分",
           "description": "衛星画像等から判読した区分。コードの意味は整備年度によって異なります。",
           "values": {
             "1000": "その他の用地",
@@ -512,7 +463,6 @@
         },
         {
           "key": "衛星写真撮影年月日",
-          "label": "衛星写真の撮影日",
           "description": "土地利用を読み取るために使った画像の日付（年月日8桁）。"
         }
       ],
@@ -540,17 +490,14 @@
       "fields": [
         {
           "key": "細分メッシュコード",
-          "label": "メッシュコード",
           "description": "100m区画の識別番号。"
         },
         {
           "key": "土地利用種別",
-          "label": "土地利用の区分",
           "description": "都市地域用のコード表で確認する土地利用区分。一般の土地利用細分メッシュとは区分が異なります。"
         },
         {
           "key": "衛星写真撮影年月日",
-          "label": "衛星写真の撮影日",
           "description": "土地利用を読み取るために使った画像の日付（年月日8桁）。"
         }
       ],
@@ -572,30 +519,25 @@
       "fields": [
         {
           "key": "A16_003",
-          "label": "市区町村名",
           "description": "人口集中地区が属する市区町村。"
         },
         {
           "key": "A16_005",
-          "label": "地区人口",
           "description": "人口集中地区内の人口。",
           "unit": "人"
         },
         {
           "key": "A16_006",
-          "label": "地区面積",
           "description": "人口集中地区の面積。",
           "unit": "km²"
         },
         {
           "key": "A16_009",
-          "label": "市区町村人口に占める割合",
           "description": "当該地区の人口が市区町村人口に占める割合。",
           "unit": "%"
         },
         {
           "key": "A16_014",
-          "label": "世帯数",
           "description": "人口集中地区内の世帯数。",
           "unit": "世帯"
         }
@@ -618,27 +560,22 @@
       "fields": [
         {
           "key": "A17_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A17_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A17_007",
-          "label": "原典の市区町村名",
           "description": "指定資料に記載された市区町村名。"
         },
         {
           "key": "A17_008",
-          "label": "旧市区町村名",
           "description": "一部指定等で使用される旧市区町村名。空欄は未収録です。"
         },
         {
           "key": "A17_009",
-          "label": "指定区分コード",
           "description": "2017年版の過疎地域区分。原典のコード表と照合します。",
           "values": {
             "1": "過疎市町村",
@@ -668,22 +605,18 @@
       "fields": [
         {
           "key": "A22_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A22_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A22_008",
-          "label": "旧市区町村名",
           "description": "合併前の指定範囲を示す名称。"
         },
         {
           "key": "A22_009",
-          "label": "豪雪地帯区分コード",
           "description": "豪雪地帯・特別豪雪地帯の区分。原典のコード表を参照します。",
           "values": {
             "1": "豪雪地帯",
@@ -740,51 +673,43 @@
       "fields": [
         {
           "key": "A38a_002",
-          "label": "市区町村（一次）",
           "description": "一次医療圏の市区町村名。",
           "onlyWhenPresent": true
         },
         {
           "key": "A38a_004",
-          "label": "所属する二次医療圏",
           "description": "一次医療圏が属する二次医療圏の名称。",
           "onlyWhenPresent": true
         },
         {
           "key": "A38b_002",
-          "label": "構成市区町村（二次）",
           "description": "二次医療圏を構成する市区町村名。",
           "onlyWhenPresent": true
         },
         {
           "key": "A38b_004",
-          "label": "二次医療圏名",
           "description": "一般の入院医療を提供する圏域の名称。",
           "onlyWhenPresent": true
         },
         {
           "key": "A38b_005",
-          "label": "面積（医療計画）",
           "description": "医療計画に掲載された圏域面積。国土地理院の面積とは出典が異なります。",
           "unit": "km²",
           "onlyWhenPresent": true
         },
         {
           "key": "A38b_007",
-          "label": "人口（医療計画）",
           "description": "医療計画に掲載された圏域人口。",
           "unit": "人",
           "onlyWhenPresent": true
         },
         {
           "key": "A38c_001",
-          "label": "都道府県（三次）",
           "description": "三次医療圏が属する都道府県。",
           "onlyWhenPresent": true
         },
         {
           "key": "A38c_002",
-          "label": "三次医療圏名",
           "description": "特殊な医療を提供する圏域の名称。",
           "onlyWhenPresent": true
         }
@@ -807,22 +732,18 @@
       "fields": [
         {
           "key": "N03_001",
-          "label": "都道府県",
           "description": "行政区域の都道府県名。"
         },
         {
           "key": "N03_003",
-          "label": "郡・政令指定都市",
           "description": "郡名または政令指定都市名。"
         },
         {
           "key": "N03_004",
-          "label": "市区町村",
           "description": "行政区域の市区町村名。"
         },
         {
           "key": "N03_007",
-          "label": "行政区域コード",
           "description": "行政区域を識別するコード。人口などの数値ではありません。"
         }
       ],
@@ -844,27 +765,22 @@
       "fields": [
         {
           "key": "A03_002",
-          "label": "都道府県",
           "description": "当該区域の都道府県名。"
         },
         {
           "key": "A03_003",
-          "label": "郡市名",
           "description": "当時の郡または市の名称。"
         },
         {
           "key": "A03_004",
-          "label": "区町村名",
           "description": "当時の区町村名。"
         },
         {
           "key": "A03_006",
-          "label": "区域区分コード",
           "description": "都市圏ごとに定義が異なる区分。"
         },
         {
           "key": "A03_007",
-          "label": "区域コード",
           "description": "選んだ都市圏の原典コード表で確認する番号。"
         }
       ],
@@ -886,17 +802,14 @@
       "fields": [
         {
           "key": "prefec_cd",
-          "label": "都道府県コード",
           "description": "収録地域の都道府県を示す番号。"
         },
         {
           "key": "area_cd",
-          "label": "行政区域コード",
           "description": "収録地域の市区町村を示す番号。"
         },
         {
           "key": "layer_no",
-          "label": "都市地域区分コード",
           "description": "都市地域やその細区分の種類。2018年度版のコード表で確認します。",
           "values": {
             "1": "市街化区域",
@@ -924,27 +837,22 @@
       "fields": [
         {
           "key": "A18_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A18_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A18_008",
-          "label": "旧市区町村名",
           "description": "合併前の区域の名称。"
         },
         {
           "key": "A18_009",
-          "label": "半島名",
           "description": "指定対象となる半島の名称。"
         },
         {
           "key": "A18_010",
-          "label": "指定年月日",
           "description": "原典の指定日。年月日を数字で収録しています。"
         }
       ],
@@ -966,22 +874,18 @@
       "fields": [
         {
           "key": "A19_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A19_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A19_008",
-          "label": "離島地域名",
           "description": "指定された離島地域の名称。"
         },
         {
           "key": "A19_009",
-          "label": "島名",
           "description": "当該区域に対応する島の名称。"
         }
       ],
@@ -1003,27 +907,22 @@
       "fields": [
         {
           "key": "A23_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A23_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A23_007",
-          "label": "指定範囲",
           "description": "原典に記載された全域・一部等の範囲。"
         },
         {
           "key": "A23_008",
-          "label": "旧市区町村名",
           "description": "指定範囲の確認に使う合併前の名称。"
         },
         {
           "key": "A23_009",
-          "label": "指定地域区分コード",
           "description": "原典の特殊土壌地帯の指定区分。"
         }
       ],
@@ -1045,27 +944,22 @@
       "fields": [
         {
           "key": "A24_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A24_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A24_008",
-          "label": "指定地域名",
           "description": "振興山村として指定された地域の名称。"
         },
         {
           "key": "A24_009",
-          "label": "旧市区町村名",
           "description": "指定範囲に対応する旧市区町村名。"
         },
         {
           "key": "A24_010",
-          "label": "指定年",
           "description": "原典に記載された指定の年。",
           "unit": "年"
         }
@@ -1088,22 +982,18 @@
       "fields": [
         {
           "key": "A25_003",
-          "label": "都道府県",
           "description": "指定区域が属する都道府県。"
         },
         {
           "key": "A25_006",
-          "label": "市区町村",
           "description": "収録時点の市区町村名。"
         },
         {
           "key": "A25_007",
-          "label": "原典の市区町村名",
           "description": "指定資料に記載された市区町村名。"
         },
         {
           "key": "A25_008",
-          "label": "旧市区町村名",
           "description": "合併前の対象地域の名称。"
         }
       ],
@@ -1125,27 +1015,22 @@
       "fields": [
         {
           "key": "A30a5_002",
-          "label": "発生市区町村",
           "description": "記録にある発生場所の市区町村名。"
         },
         {
           "key": "A30a5_003",
-          "label": "発生日",
           "description": "記録された災害の年月日。"
         },
         {
           "key": "A30a5_004",
-          "label": "災害の種類",
           "description": "がけ崩れ・地すべり・土石流・雪崩等の種類。"
         },
         {
           "key": "A30a5_005",
-          "label": "最大24時間雨量",
           "description": "発生時の記録値。配布データの単位表記を含めて表示します。"
         },
         {
           "key": "A30a5_010",
-          "label": "メッシュ番号",
           "description": "発生位置を含む5km区画の識別番号。"
         }
       ],
@@ -1167,13 +1052,11 @@
       "fields": [
         {
           "key": "A31a_102",
-          "label": "河川名（計画規模）",
           "description": "計画規模の想定に対応する河川。",
           "onlyWhenPresent": true
         },
         {
           "key": "A31a_105",
-          "label": "浸水深ランク（計画規模）",
           "description": "原典の浸水深区分コード。",
           "values": {
             "1": "0〜0.5m未満",
@@ -1187,13 +1070,11 @@
         },
         {
           "key": "A31a_202",
-          "label": "河川名（想定最大規模）",
           "description": "想定最大規模の想定に対応する河川。",
           "onlyWhenPresent": true
         },
         {
           "key": "A31a_205",
-          "label": "浸水深ランク（想定最大規模）",
           "description": "原典の浸水深区分コード。",
           "values": {
             "1": "0〜0.5m未満",
@@ -1207,25 +1088,21 @@
         },
         {
           "key": "A31a_302",
-          "label": "河川名（継続時間）",
           "description": "浸水継続時間の想定に対応する河川。",
           "onlyWhenPresent": true
         },
         {
           "key": "A31a_305",
-          "label": "浸水継続時間ランク",
           "description": "原典の浸水継続時間区分コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "A31a_402",
-          "label": "河川名（家屋倒壊等）",
           "description": "家屋倒壊等氾濫想定の河川。",
           "onlyWhenPresent": true
         },
         {
           "key": "A31a_405",
-          "label": "危険区域区分",
           "description": "氾濫流・河岸侵食に関する原典の区分。",
           "onlyWhenPresent": true
         }
@@ -1248,17 +1125,14 @@
       "fields": [
         {
           "key": "A42_001",
-          "label": "都道府県",
           "description": "保存区域・地区が属する都道府県。"
         },
         {
           "key": "A42_002",
-          "label": "市町村",
           "description": "保存区域・地区が属する市町村。"
         },
         {
           "key": "A42_004",
-          "label": "区域・地区名称",
           "description": "原典に記載された保存区域または特別保存地区の名称。"
         }
       ],
@@ -1280,27 +1154,22 @@
       "fields": [
         {
           "key": "A43_002",
-          "label": "市町村",
           "description": "保存地区が属する市町村。"
         },
         {
           "key": "A43_004",
-          "label": "保存地区名",
           "description": "原典の地区名称。"
         },
         {
           "key": "A43_007",
-          "label": "町並みの種別",
           "description": "城下町・港町などの原典分類。"
         },
         {
           "key": "A43_008",
-          "label": "指定・選定年月日",
           "description": "原典に記載された指定・選定の日付。"
         },
         {
           "key": "A43_009",
-          "label": "地区面積",
           "description": "原典に記載された面積。",
           "unit": "ha"
         }
@@ -1323,27 +1192,22 @@
       "fields": [
         {
           "key": "A44_002",
-          "label": "市町村",
           "description": "計画を策定した市町村。"
         },
         {
           "key": "A44_004",
-          "label": "計画名",
           "description": "原典に記載された計画名称。"
         },
         {
           "key": "A44_006",
-          "label": "計画開始（原典表記）",
           "description": "開始年月日。年のみの場合は下4桁が0000です。"
         },
         {
           "key": "A44_007",
-          "label": "計画終了（原典表記）",
           "description": "終了年月日。年のみの場合は下4桁が0000です。"
         },
         {
           "key": "A44_008",
-          "label": "重点区域面積",
           "description": "原典に記載された重点区域の面積。",
           "unit": "ha"
         }
@@ -1366,17 +1230,14 @@
       "fields": [
         {
           "key": "A51_001",
-          "label": "都道府県",
           "description": "収録地域の都道府県名。"
         },
         {
           "key": "A51_003",
-          "label": "市区町村",
           "description": "収録地域の市区町村名。"
         },
         {
           "key": "A51_005",
-          "label": "浸水深の区分",
           "description": "原典に収録された浸水深の区分名。"
         }
       ],
@@ -1398,27 +1259,22 @@
       "fields": [
         {
           "key": "A52_003",
-          "label": "市町村",
           "description": "砂防指定地が属する市町村。"
         },
         {
           "key": "A52_004",
-          "label": "河川名",
           "description": "指定地に対応する河川等の名称。"
         },
         {
           "key": "A52_006",
-          "label": "指定年月日",
           "description": "変更等を含む場合がある原典の日付表記。"
         },
         {
           "key": "A52_007",
-          "label": "告示番号",
           "description": "原典の指定に関する告示。"
         },
         {
           "key": "A52_010",
-          "label": "指定方法",
           "description": "字・地番指定や標柱指定などの方法。"
         }
       ],
@@ -1440,12 +1296,10 @@
       "fields": [
         {
           "key": "A53_002",
-          "label": "水系名",
           "description": "想定図が対象とする水系。"
         },
         {
           "key": "A53_003",
-          "label": "浸水深（3段階）",
           "description": "3段階区分のランク。6段階の同番号とは意味が異なります。",
           "values": {
             "1": "0〜0.5m未満",
@@ -1455,7 +1309,6 @@
         },
         {
           "key": "A53_004",
-          "label": "浸水深（6段階）",
           "description": "6段階区分のランク。",
           "values": {
             "1": "0〜0.5m未満",
@@ -1468,7 +1321,6 @@
         },
         {
           "key": "A53_005",
-          "label": "降雨規模（年超過確率の分母）",
           "description": "10なら1/10、100なら1/100。数値は雨量mmではありません。"
         }
       ],
@@ -1490,23 +1342,19 @@
       "fields": [
         {
           "key": "AreaType",
-          "label": "都市計画の種類",
           "description": "用途地域・防火地域などの種類。"
         },
         {
           "key": "Cityname",
-          "label": "市区町村",
           "description": "計画に対応する市区町村名。"
         },
         {
           "key": "INDate",
-          "label": "当初決定日",
           "description": "原典に記録がある場合に表示する当初の決定日。",
           "onlyWhenPresent": true
         },
         {
           "key": "FNDate",
-          "label": "最終変更日",
           "description": "原典に記録がある場合に表示する最終の変更日。",
           "onlyWhenPresent": true
         }
@@ -1529,7 +1377,6 @@
       "fields": [
         {
           "key": "facilityType",
-          "label": "医療機関の種類",
           "description": "病院・一般診療所・歯科診療所の区分。",
           "values": {
             "1": "病院",
@@ -1539,38 +1386,31 @@
         },
         {
           "key": "facilityName",
-          "label": "施設名",
           "description": "収録時点の医療機関名。"
         },
         {
           "key": "address",
-          "label": "所在地",
           "description": "原典に記載された住所。"
         },
         {
           "key": "departments1",
-          "label": "診療科目",
           "description": "原典の診療科目。長い場合は続きの項目に分かれます。"
         },
         {
           "key": "departments2",
-          "label": "診療科目（続き）",
           "description": "診療科目の続き。"
         },
         {
           "key": "departments3",
-          "label": "診療科目（続き2）",
           "description": "診療科目の続き。"
         },
         {
           "key": "beds",
-          "label": "病床数",
           "description": "収録時点の病床総数。現在の空床数ではありません。",
           "unit": "床"
         },
         {
           "key": "P04_009",
-          "label": "救急告示の区分",
           "description": "収録時点の告示状況。",
           "values": {
             "1": "指定あり",
@@ -1596,17 +1436,14 @@
       "fields": [
         {
           "key": "P05_003",
-          "label": "施設名",
           "description": "役場・支所・集会施設の名称。"
         },
         {
           "key": "P05_004",
-          "label": "所在地",
           "description": "原典に記載された住所。"
         },
         {
           "key": "P05_002",
-          "label": "施設分類コード",
           "description": "役場や公的集会施設を区別する原典の分類。",
           "values": {
             "1": "本庁・役場",
@@ -1618,7 +1455,6 @@
         },
         {
           "key": "P05_001",
-          "label": "市区町村コード",
           "description": "施設が属する行政区域の5桁コード。"
         }
       ],
@@ -1640,12 +1476,10 @@
       "fields": [
         {
           "key": "bsn",
-          "label": "停留所名",
           "description": "GML原典の停留所名。"
         },
         {
           "key": "boc",
-          "label": "運行事業者",
           "description": "路線を運営する事業者。コミュニティバスでは自治体名の場合があります。"
         }
       ],
@@ -1667,17 +1501,14 @@
       "fields": [
         {
           "key": "P29_004",
-          "label": "学校名",
           "description": "収録時点の正式名称。"
         },
         {
           "key": "P29_002",
-          "label": "学校コード",
           "description": "全国の学校に設定された固有コード。"
         },
         {
           "key": "P29_003",
-          "label": "学校分類コード",
           "description": "幼稚園・小学校・大学等を区別する原典の分類。",
           "values": {
             "16001": "小学校",
@@ -1697,12 +1528,10 @@
         },
         {
           "key": "P29_005",
-          "label": "所在地",
           "description": "原典に記載された所在地。"
         },
         {
           "key": "P29_007",
-          "label": "休校区分",
           "description": "収録時点の休校区分コード。",
           "values": {
             "0": "調査なし",
@@ -1712,12 +1541,10 @@
         },
         {
           "key": "P29_008",
-          "label": "キャンパスコード",
           "description": "同じ学校内のキャンパスを区別するコード。"
         },
         {
           "key": "P29_009",
-          "label": "キャンパス名",
           "description": "収録されている場合のキャンパス名称。"
         }
       ],
@@ -1739,12 +1566,10 @@
       "fields": [
         {
           "key": "bsn",
-          "label": "停留所名",
           "description": "GML原典の高速バス停留所名。"
         },
         {
           "key": "boc",
-          "label": "運行事業者",
           "description": "高速バス路線を運営する事業者。"
         }
       ],
@@ -1766,30 +1591,25 @@
       "fields": [
         {
           "key": "C28_000",
-          "label": "原典ID",
           "description": "原典で地物を識別するID。区域と関連する標点・ビル・調査は別のIDです。"
         },
         {
           "key": "C28_005",
-          "label": "空港名",
           "description": "区域ファイルに収録された当時の名称。",
           "onlyWhenPresent": true
         },
         {
           "key": "C28_003",
-          "label": "空港種別",
           "description": "当時の制度による区分。",
           "onlyWhenPresent": true
         },
         {
           "key": "C28_004",
-          "label": "供用状況",
           "description": "収録時点の供用中・建設中等の区別。",
           "onlyWhenPresent": true
         },
         {
           "key": "C28_014",
-          "label": "調査年",
           "description": "調査内容ファイルの対象年。",
           "onlyWhenPresent": true
         }
@@ -1812,34 +1632,28 @@
       "fields": [
         {
           "key": "lineName",
-          "label": "路線名",
           "description": "鉄道路線の名称。"
         },
         {
           "key": "operatorName",
-          "label": "運営会社",
           "description": "路線を運営する会社。"
         },
         {
           "key": "stationName",
-          "label": "駅名",
           "description": "駅ファイルに収録された駅名。",
           "onlyWhenPresent": true
         },
         {
           "key": "stationCode",
-          "label": "駅コード",
           "description": "収録された駅の識別コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "railwayType",
-          "label": "鉄道区分コード",
           "description": "普通鉄道・モノレール等の区分。"
         },
         {
           "key": "serviceProviderType",
-          "label": "事業者種別コード",
           "description": "JR・公営・民営等の事業者区分。"
         }
       ],
@@ -1861,7 +1675,6 @@
       "fields": [
         {
           "key": "boc",
-          "label": "運行事業者",
           "description": "GML原典の事業者名。コミュニティバスでは自治体名の場合があります。"
         }
       ],
@@ -1883,22 +1696,18 @@
       "fields": [
         {
           "key": "stationName",
-          "label": "駅名",
           "description": "収録された駅の名称。"
         },
         {
           "key": "lineName",
-          "label": "路線名",
           "description": "このレコードに対応する路線。"
         },
         {
           "key": "operatorName",
-          "label": "運営会社",
           "description": "データ提供元の鉄道事業者。"
         },
         {
           "key": "S12_059",
-          "label": "データ有無（2024年度）",
           "description": "最新年の値が公開されているかを確認します。",
           "values": {
             "1": "データあり",
@@ -1909,7 +1718,6 @@
         },
         {
           "key": "S12_058",
-          "label": "記載場所（2024年度）",
           "description": "同じ駅の別路線への記載を区別します。",
           "values": {
             "1": "この路線駅に記載",
@@ -1919,7 +1727,6 @@
         },
         {
           "key": "S12_061",
-          "label": "乗降客数（2024年度）",
           "description": "データあり・この路線駅に記載の場合に表示します。",
           "unit": "人/日",
           "requiredCodes": [
@@ -1941,7 +1748,6 @@
         },
         {
           "key": "S12_060",
-          "label": "備考（2024年度）",
           "description": "原典資料や集計上の注意。"
         }
       ],
@@ -1963,56 +1769,47 @@
       "fields": [
         {
           "key": "N08_003",
-          "label": "空港名（区域）",
           "description": "この期間の空港名称。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_014",
-          "label": "設置開始年（区域）",
           "description": "当該区域レコードの開始年。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_015",
-          "label": "設置終了年（区域）",
           "description": "変更・廃止年の前年。9999は収録時点で継続。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_007",
-          "label": "最長滑走路",
           "description": "当該期間の最も長い滑走路。",
           "unit": "m",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_016",
-          "label": "関係ID（区域）",
           "description": "同一空港の時系列を結び付けるID。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_019",
-          "label": "空港名（標点）",
           "description": "標点が属する空港の名称。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_022",
-          "label": "設置開始年（標点）",
           "description": "標点レコードの開始年。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_023",
-          "label": "設置終了年（標点）",
           "description": "9999は収録時点で継続。",
           "onlyWhenPresent": true
         },
         {
           "key": "N08_024",
-          "label": "関係ID（標点）",
           "description": "同一標点の時系列を結び付けるID。",
           "onlyWhenPresent": true
         }
@@ -2035,50 +1832,42 @@
       "fields": [
         {
           "key": "S05d_001",
-          "label": "貨物の調査年度",
           "description": "貨物集計の対象年度。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_002",
-          "label": "貨物の発ゾーン",
           "description": "貨物流動ゾーンの出発地域コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_003",
-          "label": "貨物の着ゾーン",
           "description": "貨物流動ゾーンの到着地域コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_013",
-          "label": "貨物輸送量（全機関）",
           "description": "当該発着地域間の全品目・全輸送機関の合計。",
           "unit": "トン",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_044",
-          "label": "旅客の調査年度",
           "description": "旅客集計の対象年度。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_045",
-          "label": "旅客の発ゾーン",
           "description": "旅客流動ゾーンの出発地域コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_046",
-          "label": "旅客の着ゾーン",
           "description": "旅客流動ゾーンの到着地域コード。",
           "onlyWhenPresent": true
         },
         {
           "key": "S05d_061",
-          "label": "旅客輸送量（全機関）",
           "description": "当該発着地域間の輸送人員。貨物とは単位が異なります。",
           "unit": "千人",
           "onlyWhenPresent": true
@@ -2102,52 +1891,12 @@
       "fields": [
         {
           "key": "S10a_002",
-          "label": "出発港（流通量）",
           "description": "貨物の出発港。海外は国名等で表す場合があります。",
           "onlyWhenPresent": true
         },
         {
           "key": "S10a_004",
-          "label": "到着港（流通量）",
           "description": "貨物の到着港。",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_109",
-          "label": "出発港（海上経路）",
-          "description": "定期便経路の出発港。",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_111",
-          "label": "寄港地",
-          "description": "経路の途中で寄る港。",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_113",
-          "label": "到着港（海上経路）",
-          "description": "定期便経路の到着港。",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_114",
-          "label": "船種",
-          "description": "フェリー・貨物船等の原典区分。",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_115",
-          "label": "航行距離",
-          "description": "原典に記載された航行距離。",
-          "unit": "km",
-          "onlyWhenPresent": true
-        },
-        {
-          "key": "S10a_125",
-          "label": "運搬可能旅客数",
-          "description": "利用人数の実績ではなく、船舶が運べる人数。",
-          "unit": "人",
           "onlyWhenPresent": true
         }
       ],
@@ -2169,46 +1918,38 @@
       "fields": [
         {
           "key": "MESH_ID",
-          "label": "メッシュコード",
           "description": "1kmの区画を識別する番号。"
         },
         {
           "key": "SHICODE",
-          "label": "市区町村コード",
           "description": "収録された行政区域の5桁コード。"
         },
         {
           "key": "PTN_2020",
-          "label": "基準人口（2020年）",
           "description": "国勢調査を基に区画へ配分した基準人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2025",
-          "label": "推計人口（2025年）",
           "description": "2025年の男女計総人口。秘匿・合算の扱いも確認します。",
           "unit": "人"
         },
         {
           "key": "PT00_2050",
-          "label": "推計人口（2050年）",
           "description": "2050年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2070",
-          "label": "推計人口（2070年）",
           "description": "2070年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "HITOKU2050",
-          "label": "秘匿記号（2050年）",
           "description": "秘匿対象や合算先を示す原典の記号。空欄と人口0は別です。"
         },
         {
           "key": "GASSAN2050",
-          "label": "合算先メッシュ（2050年）",
           "description": "秘匿人口を加算する先のメッシュコード。"
         }
       ],
@@ -2230,46 +1971,38 @@
       "fields": [
         {
           "key": "MESH_ID",
-          "label": "メッシュコード",
           "description": "250mの区画を識別する番号。"
         },
         {
           "key": "SHICODE",
-          "label": "市区町村コード",
           "description": "収録された行政区域の5桁コード。"
         },
         {
           "key": "PTN_2020",
-          "label": "基準人口（2020年）",
           "description": "国勢調査を基に区画へ配分した基準人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2025",
-          "label": "推計人口（2025年）",
           "description": "2025年の男女計総人口。秘匿・合算の扱いも確認します。",
           "unit": "人"
         },
         {
           "key": "PT00_2050",
-          "label": "推計人口（2050年）",
           "description": "2050年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2070",
-          "label": "推計人口（2070年）",
           "description": "2070年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "HITOKU2050",
-          "label": "秘匿記号（2050年）",
           "description": "秘匿対象や合算先を示す原典の記号。空欄と人口0は別です。"
         },
         {
           "key": "GASSAN2050",
-          "label": "合算先メッシュ（2050年）",
           "description": "秘匿人口を加算する先のメッシュコード。"
         }
       ],
@@ -2291,46 +2024,38 @@
       "fields": [
         {
           "key": "MESH_ID",
-          "label": "メッシュコード",
           "description": "500mの区画を識別する番号。"
         },
         {
           "key": "SHICODE",
-          "label": "市区町村コード",
           "description": "収録された行政区域の5桁コード。"
         },
         {
           "key": "PTN_2020",
-          "label": "基準人口（2020年）",
           "description": "国勢調査を基に区画へ配分した基準人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2025",
-          "label": "推計人口（2025年）",
           "description": "2025年の男女計総人口。秘匿・合算の扱いも確認します。",
           "unit": "人"
         },
         {
           "key": "PT00_2050",
-          "label": "推計人口（2050年）",
           "description": "2050年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "PT00_2070",
-          "label": "推計人口（2070年）",
           "description": "2070年の男女計総人口。",
           "unit": "人"
         },
         {
           "key": "HITOKU2050",
-          "label": "秘匿記号（2050年）",
           "description": "秘匿対象や合算先を示す原典の記号。空欄と人口0は別です。"
         },
         {
           "key": "GASSAN2050",
-          "label": "合算先メッシュ（2050年）",
           "description": "秘匿人口を加算する先のメッシュコード。"
         }
       ],

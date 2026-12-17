@@ -1,0 +1,29 @@
+{
+  "dataId": "A52",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A52-2023.html",
+    "specification": "KS-PS-A52-v1_1.pdf",
+    "dataVersion": "23",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "砂防指定地",
+      "attributes": [
+        { "name": "A52_001", "label": "都道府県コード", "role": "other", "valueType": "code", "codeList": "都道府県コード", "meaning": "指定地がある都道府県の都道府県コード" },
+        { "name": "A52_002", "label": "市町村コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "「市町村名」に対する市区町村コード" },
+        { "name": "A52_003", "label": "市町村名", "displayLabel": "市町村", "role": "other", "valueType": "string", "meaning": "指定地がある現在の市町村名 （複数ある場合は半角カンマで区切り行政コードの昇順に入力）" },
+        { "name": "A52_004", "label": "河川渓流名", "displayLabel": "河川名", "role": "other", "valueType": "string", "meaning": "指定地の河川渓流名" },
+        { "name": "A52_005", "label": "支渓名", "role": "other", "valueType": "string", "meaning": "指定地の支渓名" },
+        { "name": "A52_006", "label": "告示年月日", "displayLabel": "指定年月日", "role": "other", "valueType": "string", "meaning": "指定された告示の年月日 （複数ある場合は最新の年月日）" },
+        { "name": "A52_007", "label": "告示番号", "role": "other", "valueType": "string", "meaning": "指定された告示番号" },
+        { "name": "A52_008", "label": "指定面積（ha）", "role": "other", "valueType": "other", "meaning": "指定された面積 （単位は「ha」）" },
+        { "name": "A52_009", "label": "整理番号", "role": "other", "valueType": "string", "meaning": "都道府県で使用しているユニーク番号" },
+        { "name": "A52_010", "label": "指定方法", "role": "other", "valueType": "string", "meaning": "「字・地番指定」「線指定」「標柱指定」「座標指定（標柱）」「座標指定（緯度、経度）」のいずれかの指定方法" },
+        { "name": "FID", "label": "FID", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "dataId": "A55",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A55-2024.html",
+    "specification": "KS-PS-A55-v2_0.pdf",
+    "dataVersion": "24",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "都市計画決定情報",
+      "attributes": [
+        { "name": "AreaCode", "label": "AreaCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "AreaName", "label": "AreaName", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "AreaType", "label": "AreaType", "displayLabel": "都市計画の種類", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "BCR", "label": "BCR", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "Citycode", "label": "Citycode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "Cityname", "label": "Cityname", "displayLabel": "市区町村", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "Custodian", "label": "Custodian", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "DistCode", "label": "DistCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "DistName", "label": "DistName", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "DistType", "label": "DistType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "DouroCode", "label": "DouroCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "DouroType", "label": "DouroType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "FAR", "label": "FAR", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "FID", "label": "FID", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "FNDate", "label": "FNDate", "displayLabel": "最終変更日", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "FNNumber", "label": "FNNumber", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "INDate", "label": "INDate", "displayLabel": "当初決定日", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "INNumber", "label": "INNumber", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "ParkCode", "label": "ParkCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "ParkName", "label": "ParkName", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "ParkType", "label": "ParkType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "Pref", "label": "Pref", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "TokeiCode", "label": "TokeiCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "TokeiName", "label": "TokeiName", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "TokeiType", "label": "TokeiType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "ValidType", "label": "ValidType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "YoutoCode", "label": "YoutoCode", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "YoutoName", "label": "YoutoName", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

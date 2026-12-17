@@ -1,0 +1,30 @@
+{
+  "dataId": "A43",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A43.html",
+    "specification": "KS-PS-A43-v1_0.pdf",
+    "dataVersion": "18",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "伝統的建造物群保存地区",
+      "attributes": [
+        { "name": "A43_001", "label": "都道府県名", "role": "other", "valueType": "string", "meaning": "都道府県名" },
+        { "name": "A43_002", "label": "市町村名", "displayLabel": "市町村", "role": "other", "valueType": "string", "meaning": "市町村名" },
+        { "name": "A43_003", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "行政コード" },
+        { "name": "A43_004", "label": "地区名称", "displayLabel": "保存地区名", "role": "other", "valueType": "string", "meaning": "地区名称" },
+        { "name": "A43_005", "label": "指定", "role": "other", "valueType": "other", "meaning": "1：国指定 2：県指定" },
+        { "name": "A43_006", "label": "所在地", "role": "other", "valueType": "string", "meaning": "都道府県、市区町村、大字及びおおむねの地番等" },
+        { "name": "A43_007", "label": "種別", "displayLabel": "町並みの種別", "role": "other", "valueType": "string", "meaning": "種別（城下町、武家町等）" },
+        { "name": "A43_008", "label": "選定日", "displayLabel": "指定・選定年月日", "role": "other", "valueType": "other", "meaning": "選定年月日" },
+        { "name": "A43_009", "label": "面積", "displayLabel": "地区面積", "role": "other", "valueType": "other", "meaning": "地区面積 （単位は「ha」／小数点2桁）" },
+        { "name": "A43_010", "label": "文化遺産オンラインURL", "role": "other", "valueType": "string", "meaning": "文化遺産オンラインのURL" },
+        { "name": "A43_011", "label": "中心地緯度", "role": "other", "valueType": "other", "meaning": "伝統的建造物群保存地区の重心の緯度" },
+        { "name": "A43_012", "label": "中心地経度", "role": "other", "valueType": "other", "meaning": "伝統的建造物群保存地区の重心の経度" }
+      ]
+    }
+  ]
+}

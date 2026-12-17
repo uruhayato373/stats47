@@ -40,7 +40,7 @@ import * as topojsonClient from "topojson-client";
 
 import { GIS_DATASETS } from "../datasets";
 import { assertKsjPublicStructuredOutputAllowed } from "../license-policy";
-import { KSJ_CODE_CONFIG } from "../registry";
+import { ksjDatasetPrefectureSource } from "../attributes";
 import type { KsjLicense } from "../types";
 import {
   buildStatsPayload,
@@ -229,7 +229,7 @@ async function main(): Promise<void> {
       continue;
     }
 
-    const source = KSJ_CODE_CONFIG.get(t.dataId)?.prefectureSource ?? null;
+    const source = ksjDatasetPrefectureSource(t.dataId);
     const files = listMirroredFiles(t.dataId, t.version).filter((f) => {
       if (t.filename) return f === t.filename;
       if (t.filenamePattern) return f.includes(t.filenamePattern);

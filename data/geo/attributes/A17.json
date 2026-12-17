@@ -1,0 +1,27 @@
+{
+  "dataId": "A17",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A17-2017.html",
+    "specification": "KS-PS-A17-v4_0.pdf",
+    "dataVersion": "17",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "過疎地域",
+      "attributes": [
+        { "name": "A17_001", "label": "過疎ID", "role": "other", "valueType": "string", "meaning": "過疎地域を一意に識別するためのコード" },
+        { "name": "A17_002", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "都道府県コードと市区町村コードからなる行政区を特定するためのコード" },
+        { "name": "A17_003", "label": "都道府県名", "displayLabel": "都道府県", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む都道府県名称" },
+        { "name": "A17_004", "label": "支庁・振興局名", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む北海道の振興局の名称" },
+        { "name": "A17_005", "label": "郡・政令都市名", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む郡・政令都市名称" },
+        { "name": "A17_006", "label": "市区町村名", "displayLabel": "市区町村", "role": "other", "valueType": "string", "meaning": "データ整備時点の市区町村名称" },
+        { "name": "A17_007", "label": "原典市区町村名", "displayLabel": "原典の市区町村名", "role": "other", "valueType": "string", "meaning": "原典資料が作成された時点の当該区域を含む市区町村名称" },
+        { "name": "A17_008", "label": "旧市町村名", "displayLabel": "旧市区町村名", "role": "other", "valueType": "string", "meaning": "原典資料に旧市町村名で記される当該区域の名称" },
+        { "name": "A17_009", "label": "過疎区分コード", "displayLabel": "指定区分コード", "role": "other", "valueType": "code", "codeList": "過疎区分コード", "meaning": "根拠条文に基づく過疎地域の区分" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dataId": "G08",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-G08-2015.html",
+    "specification": "KS-PS-G08-v1_0.pdf",
+    "dataVersion": "15",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "低位地帯",
+      "attributes": [
+        { "name": "G08_001", "label": "面積", "role": "other", "valueType": "other", "meaning": "低位地帯の範囲の面積 （単位は「ha」、小数点以下2桁）" },
+        { "name": "G08_002", "label": "最大浸水深", "role": "other", "valueType": "other", "meaning": "想定される低位地帯での最大浸水深 （単位は「m」、小数点以下1位）" },
+        { "name": "G08_003", "label": "参照資料コード", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

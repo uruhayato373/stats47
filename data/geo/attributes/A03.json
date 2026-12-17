@@ -1,0 +1,26 @@
+{
+  "dataId": "A03",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A03.html",
+    "specification": "KS-PS-A03-v2_1.pdf",
+    "dataVersion": "03",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "ThreeMajorMetroPlanArea",
+      "label": "三大都市圏計画区域",
+      "attributes": [
+        { "name": "A03_001", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "都道府県コードと市区町村コードからなる行政区を特定するためのコード" },
+        { "name": "A03_002", "label": "都道府県名", "displayLabel": "都道府県", "role": "other", "valueType": "string", "meaning": "当該行政区の都道府県の名称" },
+        { "name": "A03_003", "label": "郡市名", "role": "other", "valueType": "string", "meaning": "当該行政区の郡市の名称" },
+        { "name": "A03_004", "label": "区町村名", "role": "other", "valueType": "string", "meaning": "当該行政区の区町村の名称" },
+        { "name": "A03_005", "label": "陸水等区分", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "A03_006", "label": "区域区分", "displayLabel": "区域区分コード", "role": "other", "valueType": "code", "codeList": "区域区分", "meaning": "未確認" },
+        { "name": "A03_007", "label": "区域コード", "role": "other", "valueType": "code", "codeList": "区域コード", "meaning": "未確認" },
+        { "name": "A03_008", "label": "備考", "role": "other", "valueType": "string", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

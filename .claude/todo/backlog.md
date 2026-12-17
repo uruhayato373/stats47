@@ -815,23 +815,6 @@ updated: 2026-12-15
 - **本番の確認 (2026-11-30)**: `/geo/history/expressway`・`/railway` は 200 で、HTML に adsbygoogle・affiliate は 0 件。R2 とローカル生成の SHA の一致は、手元に生成物 (`.local/r2/app/geo/history/`) が無く未確認。次の `infra-history-publish.yml` (apply=false) の dry-run で照合する
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「infra-history-publish.yml を apply=false で起動し、ログの manifest と summary の SHA をローカル生成値と突き合わせて結果をカードへ書く」。確かめ方: dry-run のログで manifest と summary の SHA 一致が記録される (照合)。③の静止画・動画展開は別カードの完了条件
 
-### [GIS-ATTRIBUTE-LEDGER-01] GIS の属性 (各データが持つ項目と意味) と区分を data/geo/ の JSON 台帳 + Schema に集約し、地図・凡例・吹き出し・集計がそこから引く形にする
-タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-10-29] [領域:データ]
-
-- **担当工程** [S] `gis-curator` 1データセットの区分コードと台帳の欠落を列挙。
-- **2026-11-30 の棚卸し**: 次の 1 段: run-pipeline の属性出力と、観測と台帳を比べるテスト
-
-- **済み (2026-11-14・cb5cff3e9)**: 属性の原典台帳 geo.ksj-attributes を作りました (data/geo/attributes/<dataId>.json と config/schema/geo.ksj-attributes.schema.json。)
-- **残り**: 取り込み (run-pipeline.ts と acquire-public-ksj.ts) が、観測した属性名を生成物 data/geo/attribute-inventory.json に書き出すようにします。合わせて Schema 付きでカタログに登録します。公開済み 50 件の分は、R2 の配布ファイルを読むだけで一度埋めます (R2 の認証がある端末か CI で行います)。
-- **残り**: R2 を使わないテストで観測と台帳を突き合わせます。観測にあって台帳に無い属性は縮小専用の一覧で固定し、台帳にあって観測に無い属性はエラーにします。このテストを pre-commit と test:packages に載せ、未整理の件数 (データ数と属性数) をカードに書きます。
-- **残り**: 単体 GIS ページで項目説明を持つデータ (pages.json の 50 件) の属性の台帳を、公式のデータ詳細ページから埋めます。確かめていない意味は「未確認」と書きます。そのうえで GeoSourceField の key・label を台帳から引き、data-configs には読み物の文章だけを残します。
-- **残り**: registry.ts の prefectureSource (W09・W01) を属性の台帳の役割 prefecture に移します。property-map.ts (N02・S12・P04) も台帳の distributedName から組み立てます。classifications.json の field は、属性の台帳の codeTable を持つ属性と一致することを attributes.test.ts が固定しているので、どちらか一方に寄せます。
-- **残り (判断)**: 手順 7 について判断が要ります。datasets.ts と networks.ts は、すでに JSON 台帳の読み込み口になっています。TS に記録が残っているのは registry.ts の技術設定 (downloadUrlPattern・geojsonDirInZip・simplifyOptions・shapefileEncoding) と prefectureSource・propertyMap だけです。推奨は、prefectureSource と propertyMap を属性の台帳へ移し、パイプラインの技術設定は registry.ts に残して data-storage.md に例外と理由を書くことです。理由は、技術設定は原典の事実ではなく取り込み処理の設定で、ほかの台帳から ID で指されないためです。もう一つの選択肢は、全部を data/geo/ksj/pipeline.json + Schema へ移し、KsjDataId の型の弱まりを読み込み時の検証で補うことです。
-- **完了条件**: npm run check-datasets が data/geo/attributes/*.json と data/geo/attribute-inventory.json を Schema と refs で検査して通ることが条件です。突き合わせの検査が CI に載り、未整理の件数が数字で分かることも必要です。さらに、単体 GIS ページの項目・県の帰属・属性名の付け替えが、すべて属性の台帳から引かれていることが条件です。
-- **進捗 (2026-11-25・e50c70c39d)**: 取り込みが観測した属性名を `data/geo/attribute-inventory.json` に記録する処理と Schema を足した (台帳は空。`geo.sources` の path を `data/geo/source-{name}.json` に狭めた)。残り: 公開済み 50 件の初回記録 (R2 の認証が要る)、原典台帳との突き合わせ検査、項目の説明、registry.ts の移行。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「R2 を使わず、台帳 4 件と観測の突き合わせテスト (観測にあって台帳に無い属性は縮小専用一覧で固定) を足し、未整理件数を出力する」。確かめ方: 新テストが test:packages と pre-commit に載り、npm run check-datasets が通る
-- **観測 (2026-12-17)** 観測と台帳を比べる compareInventoryToLedgers と検査を足した。N02・N05・N06・N08 を公式の zip から読み、属性 72 件・未整理 0 件。検査は test:packages で CI に載る。残り: 公開済み 50 件の初回記録 (非公開 R2)、項目説明 50 件、registry.ts の prefectureSource・propertyMap の移行、GeoSourceField を台帳から引く
-
 ### [BLOG-QUESTION-ANSWER-01] 「〜が最も少ない県はどこ」の質問形の検索に、答えを冒頭に置いた記事で応える
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-28] [領域:サイト]
 

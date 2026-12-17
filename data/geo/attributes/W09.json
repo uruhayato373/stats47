@@ -1,0 +1,22 @@
+{
+  "dataId": "W09",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-2005.html",
+    "specification": "KS-PS-W09-v2_2.pdf",
+    "dataVersion": "05",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "湖沼",
+      "attributes": [
+        { "name": "W09_001", "label": "湖沼名", "role": "other", "valueType": "string", "meaning": "湖沼を識別するために付される名称" },
+        { "name": "W09_002", "label": "行政区域コード", "role": "prefecture", "prefectureKind": "muniCode", "valueType": "code", "codeList": "行政区域コード", "meaning": "都道府県コードと市区町村コードからなる行政区を特定するためのコード" },
+        { "name": "W09_003", "label": "最大水深", "role": "other", "valueType": "integer", "meaning": "国土地理院による湖沼調査が行われた自然湖沼における測深基準面（水面）から当該湖沼における最深値 ※「日本の湖沼アトラス」に掲載された自然湖沼のみ" },
+        { "name": "W09_004", "label": "水面標高", "role": "other", "valueType": "integer", "meaning": "国土地理院による湖沼調査が行われた自然湖沼における測深基準面（水面）の標高 ※「日本の湖沼アトラス」に掲載された自然湖沼のみ" }
+      ]
+    }
+  ]
+}
