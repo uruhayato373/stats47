@@ -13635,6 +13635,17 @@
           "filters": {
             "cdCat01": "A7101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065901",
+          "filters": {
+            "cdTab": "2025_13",
+            "cdCat01": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -13643,8 +13654,22 @@
           "statsDataId": "0000010101",
           "cdCat01": "A7101"
         },
-        "derived": false,
-        "configHash": "dffb2dd0c21c5543"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065901",
+                "cdCat01": "0",
+                "cdTab": "2025_13"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4b4608e66bc24521"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14743,6 +14768,18 @@
           "filters": {
             "cdCat01": "A810104"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065903",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -14751,8 +14788,23 @@
           "statsDataId": "0000020201",
           "cdCat01": "A810104"
         },
-        "derived": false,
-        "configHash": "ae281b9938277952"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065903",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d2b37825d92d8d54"
       },
       "dependencies": [],
       "normalizationDependencies": [],

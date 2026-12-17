@@ -7729,6 +7729,17 @@
           "filters": {
             "cdCat01": "H3410"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065937",
+          "filters": {
+            "cdTab": "2025_23",
+            "cdCat01": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7737,8 +7748,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3410"
         },
-        "derived": false,
-        "configHash": "3397db413869c622"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065937",
+                "cdCat01": "1",
+                "cdTab": "2025_23"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bd0c3c94f8a1eaf7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7769,6 +7794,17 @@
           "filters": {
             "cdCat01": "H3420"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065937",
+          "filters": {
+            "cdTab": "2025_23",
+            "cdCat01": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7777,8 +7813,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3420"
         },
-        "derived": false,
-        "configHash": "b596fd88c2331883"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065937",
+                "cdCat01": "2",
+                "cdTab": "2025_23"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "48577f606bc5daa3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8080,6 +8130,17 @@
           "filters": {
             "cdCat01": "H3210"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065964",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -8088,8 +8149,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3210"
         },
-        "derived": false,
-        "configHash": "ae5c3477f6b42d80"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065964",
+                "cdCat01": "1",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6b6332be21a797f9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8120,6 +8195,17 @@
           "filters": {
             "cdCat01": "H3220"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065964",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -8128,8 +8214,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3220"
         },
-        "derived": false,
-        "configHash": "be967a3acdc10e59"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065964",
+                "cdCat01": "2",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "94b93a4a14a95d6d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

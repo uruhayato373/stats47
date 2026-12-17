@@ -6270,6 +6270,18 @@
           "filters": {
             "cdCat01": "A1700"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004066049",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6278,8 +6290,23 @@
           "statsDataId": "0000010101",
           "cdCat01": "A1700"
         },
-        "derived": false,
-        "configHash": "d7c911cd7ad4fdc2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004066049",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "20b6f8165fc93719"
       },
       "dependencies": [],
       "normalizationDependencies": [

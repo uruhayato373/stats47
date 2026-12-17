@@ -278,13 +278,14 @@ export type CalculationFormula =
  * `MetricConfig.supplementalSources` の 1 件。軸の pin だけを持つ単発クエリに限る。
  * 年によって都道府県が分類軸に入っている表 (海面漁業生産統計の年次表など) は `areaAxis` で写像する。
  * 実数だけを載せる表から率を作るときは `axisRatio` (同じ軸の分子と分母の比。小数 1 桁に丸める)。
+ * 年齢階級・各歳のように総数コードが無い区分の合計は `axisSum` (同じ軸のコードを足す。全コード欠測の地域は欠測のまま)。
  */
 export interface SupplementalSource {
   /** 補完側の値を採る年 (4 桁) */
   years: readonly number[];
   source: Pick<
     EstatSource,
-    'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+    'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
   >;
   /** 主出典で足りない理由 (監査で読む説明) */
   reason: string;

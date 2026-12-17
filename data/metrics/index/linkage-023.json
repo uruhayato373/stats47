@@ -12,6 +12,19 @@
           "filters": {
             "cdCat01": "A1301"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "R1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -20,8 +33,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1301"
         },
-        "derived": false,
-        "configHash": "d25c5e88e93d5123"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "R1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cfe4d0d0b1c7d8cb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -52,6 +81,19 @@
           "filters": {
             "cdCat01": "A130102"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "R1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -60,8 +102,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130102"
         },
-        "derived": false,
-        "configHash": "227ba1c283dcfe6d"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "R1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0d8dad843ff20347"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -92,6 +150,19 @@
           "filters": {
             "cdCat01": "A130101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "R1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -100,8 +171,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130101"
         },
-        "derived": false,
-        "configHash": "ff883d311f84e2de"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "R1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "79ae931e8beec289"
       },
       "dependencies": [],
       "normalizationDependencies": [],

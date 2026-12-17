@@ -46,6 +46,8 @@ export interface SupplementOp {
   years: number[];
   estatParams: EstatQueryParams;
   areaAxis?: AreaAxisOp;
+  /** 補完の表で同じ軸のコードを合算する (`SupplementalSource.source.axisSum`)。コードは整列した正準形 */
+  axisSum?: { axis: EstatAxis; codes: string[] };
   /** 補完の表から率を作る軸 (`SupplementalSource.source.axisRatio`)。コードは整列した正準形 */
   axisRatio?: { axis: EstatAxis; numeratorCodes: string[]; denominatorCodes: string[] };
   /** 補完の表が年計以外 (月次・年度) を同居させるとき年計だけ採る (`SupplementalSource.source.timeScope`) */
@@ -357,6 +359,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
       const years = [...sup.years].sort((a, b) => a - b);
       const op: SupplementOp = { years, estatParams };
       if (sup.source.areaAxis) op.areaAxis = buildAreaAxisOp(sup.source.areaAxis);
+      if (sup.source.axisSum) op.axisSum = { axis: sup.source.axisSum.axis, codes: [...sup.source.axisSum.codes].sort() };
       const ratio = sup.source.axisRatio;
       if (ratio) op.axisRatio = { axis: ratio.axis, numeratorCodes: [...ratio.numeratorCodes].sort(), denominatorCodes: [...ratio.denominatorCodes].sort() };
       if (sup.source.timeScope === "annual") op.timeScope = "annual";
@@ -531,6 +534,11 @@ function parseOps(value: unknown): RecipeOps | undefined {
       const areaAxis = isRecord(sup.areaAxis) ? parseAreaAxisOp(sup.areaAxis) : undefined;
       const op: SupplementOp = { years, estatParams };
       if (areaAxis) op.areaAxis = areaAxis;
+      if (isRecord(sup.axisSum)) {
+        const axis = parseAxis(sup.axisSum.axis);
+        const codes = parseCodeList(sup.axisSum.codes);
+        if (axis && codes.length > 0) op.axisSum = { axis, codes: [...codes].sort() };
+      }
       if (isRecord(sup.axisRatio)) {
         const axis = parseAxis(sup.axisRatio.axis);
         const numeratorCodes = parseCodeList(sup.axisRatio.numeratorCodes);

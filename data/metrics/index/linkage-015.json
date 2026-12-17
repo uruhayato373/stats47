@@ -7458,6 +7458,17 @@
           "filters": {
             "cdCat01": "H3411"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065937",
+          "filters": {
+            "cdTab": "2025_23",
+            "cdCat01": "11"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7466,8 +7477,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3411"
         },
-        "derived": false,
-        "configHash": "b38f723cf1ccdef7"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065937",
+                "cdCat01": "11",
+                "cdTab": "2025_23"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9e958feefa9d66d9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7574,6 +7599,17 @@
           "filters": {
             "cdCat01": "H3211"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065964",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "11"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7582,8 +7618,22 @@
           "statsDataId": "0000020208",
           "cdCat01": "H3211"
         },
-        "derived": false,
-        "configHash": "e14180f228ff9d95"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065964",
+                "cdCat01": "11",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d75fcd6c6fb7c677"
       },
       "dependencies": [],
       "normalizationDependencies": [],

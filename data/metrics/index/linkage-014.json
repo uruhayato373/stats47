@@ -12,6 +12,19 @@
           "filters": {
             "cdCat01": "A110202"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "1",
+            "cdCat02": "2",
+            "cdCat03": "00"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -20,8 +33,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A110202"
         },
-        "derived": false,
-        "configHash": "e55370d3ecd5ba90"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "1",
+                "cdCat02": "2",
+                "cdCat03": "00",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "eabf63df5ed784e0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -52,6 +81,19 @@
           "filters": {
             "cdCat01": "A110201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "1",
+            "cdCat02": "1",
+            "cdCat03": "00"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -60,8 +102,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A110201"
         },
-        "derived": false,
-        "configHash": "2c6650002d2a3d0b"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdCat03": "00",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8d9f10adc2235f52"
       },
       "dependencies": [],
       "normalizationDependencies": [],

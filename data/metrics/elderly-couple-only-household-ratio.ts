@@ -28,8 +28,24 @@ export const elderlyCoupleOnlyHouseholdRatio: MetricConfig = {
       2010,
       2015,
       2020,
+      2025,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065903",
+        "cdTab": "2025_16",
+        "cdCat01": "0",
+        "axisRatio": { "axis": "cat02", "numeratorCodes": ["R2"], "denominatorCodes": ["0"] },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065903",
+      },
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065903）の実数から率を作る。旧表 0003445080 の同じ分類 (夫65歳以上妻60歳以上の夫婦のみの世帯 ÷ 一般世帯総数) を小数 2 桁で再計算すると市区町村 1909/1910 が一致 (社会・人口統計体系は小数 2 桁・取り込みの率は小数 1 桁に丸める)。差の 1 地域は浜松市天竜区 (22140) (2026-12-17)。",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

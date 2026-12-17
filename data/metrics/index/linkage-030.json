@@ -7077,6 +7077,17 @@
           "filters": {
             "cdCat01": "A110102"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065881",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7085,8 +7096,22 @@
           "statsDataId": "0000020201",
           "cdCat01": "A110102"
         },
-        "derived": false,
-        "configHash": "8539af6828a0ec43"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065881",
+                "cdCat01": "2",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "23633e763b260e71"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7149,6 +7174,17 @@
           "filters": {
             "cdCat01": "A110101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065881",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7157,8 +7193,22 @@
           "statsDataId": "0000020201",
           "cdCat01": "A110101"
         },
-        "derived": false,
-        "configHash": "4a25599b77becf38"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065881",
+                "cdCat01": "1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6f09609433fe183f"
       },
       "dependencies": [],
       "normalizationDependencies": [],

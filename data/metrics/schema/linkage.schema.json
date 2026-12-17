@@ -317,6 +317,31 @@
                           ],
                           "additionalProperties": false
                         },
+                        "axisSum": {
+                          "type": "object",
+                          "properties": {
+                            "axis": {
+                              "enum": [
+                                "cat01",
+                                "cat02",
+                                "cat03",
+                                "cat04",
+                                "cat05"
+                              ]
+                            },
+                            "codes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "required": [
+                            "axis",
+                            "codes"
+                          ],
+                          "additionalProperties": false
+                        },
                         "axisRatio": {
                           "type": "object",
                           "properties": {

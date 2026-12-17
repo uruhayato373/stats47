@@ -19,8 +19,24 @@ export const populationAged40PlusMale: MetricConfig = {
   ],
   "years": {
     "from": 2000,
-    "to": 2020,
+    "to": 2025,
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065920",
+        "cdTab": "2025_01",
+        "cdCat01": "0",
+        "cdCat02": "1",
+        "axisSum": { "axis": "cat03", "codes": ["09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21"] },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065920",
+      },
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065920）から直接取る (cat03 の 13 コードを合算)。2020年は旧表 0003445162 の同じ分類で社会・人口統計体系の値と市区町村 1909/1911 一致を確認済み (2026-12-17)。残りは 2020年が 0 で表が「-」の 1 地域と浜松市天竜区 (22140) の 1 地域 (2020年の表に同じコードが無い)。",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

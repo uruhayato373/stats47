@@ -4175,6 +4175,19 @@
           "filters": {
             "cdCat01": "#A0411001"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004066019",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat04": "00"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4183,8 +4196,36 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A0411001"
         },
-        "derived": false,
-        "configHash": "1a882bf62c1c8a19"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004066019",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat04": "00",
+                "cdTab": "2025_01"
+              },
+              "axisRatio": {
+                "axis": "cat03",
+                "numeratorCodes": [
+                  "1"
+                ],
+                "denominatorCodes": [
+                  "1",
+                  "2",
+                  "3",
+                  "4"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d14224eaea40d2c5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10037,6 +10078,18 @@
           "filters": {
             "cdCat01": "A810101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065903",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -10045,8 +10098,23 @@
           "statsDataId": "0000020201",
           "cdCat01": "A810101"
         },
-        "derived": false,
-        "configHash": "d2680cd4e2350fd7"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065903",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7ffce1b1db907158"
       },
       "dependencies": [],
       "normalizationDependencies": [],

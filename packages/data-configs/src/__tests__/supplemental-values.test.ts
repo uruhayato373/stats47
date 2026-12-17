@@ -182,6 +182,31 @@ describe('補完の地域写像と率の作り方', () => {
     expect(remapSupplementAreas(rows, undefined)).toBe(rows);
   });
 
+  it('axisSum は configHash を動かし、読み戻しても残る (年齢階級の合計。コードは整列した正準形)', () => {
+    const plain = buildRecipe(cfg({ source: { kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0' } }));
+    const summed = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0',
+          axisSum: { axis: 'cat03', codes: ['14', '13', '15'] },
+        },
+      }),
+    );
+    expect(summed.configHash).not.toBe(plain.configHash);
+    const parsed = parseRecipe(JSON.parse(JSON.stringify(summed)));
+    expect(parsed?.ops?.supplements?.[0]).toMatchObject({ axisSum: { axis: 'cat03', codes: ['13', '14', '15'] } });
+    // 順序違いの宣言は同じレシピ (hash が揺れない)
+    const reordered = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0',
+          axisSum: { axis: 'cat03', codes: ['13', '15', '14'] },
+        },
+      }),
+    );
+    expect(reordered.configHash).toBe(summed.configHash);
+  });
+
   it('axisRatio・timeScope・areaRemap は configHash を動かし、読み戻しても残る (コードは整列した正準形)', () => {
     const plain = buildRecipe(cfg({ source: { kind: 'estat', statsDataId: '0004052037', cdTab: '2', cdCat01: '0001' } }));
     const rich = buildRecipe(
