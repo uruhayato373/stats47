@@ -120,6 +120,7 @@
     ".claude/scripts/lib/__tests__/session-guard.test.cjs": "Claude Code と git の hook のテスト",
     ".claude/scripts/lib/__tests__/setup-memory-symlink.test.mjs": "ローカル環境の道具 (掃除・worktree・memory のリンク) のテスト",
     ".claude/scripts/lib/__tests__/source-inventory.test.mjs": "参考文献の解決台帳の CLI が、書籍のページを skill と規約のパスへ対応づけることを確かめるテスト",
+    ".claude/scripts/lib/__tests__/state-r2-migration.test.cjs": "workflow の YAML の契約のテスト (日次の記録を git へ書き戻さず R2 state/ へ出すこと)",
     ".claude/scripts/lib/__tests__/stop-docs-cache.test.cjs": "Claude Code と git の hook のテスト",
     ".claude/scripts/lib/__tests__/summarize-claude-execution.test.mjs": "モデルの利用量の計測のテスト",
     ".claude/scripts/lib/__tests__/sync-snapshots-run-contract.test.mjs": "スキルの run.sh と workflow の契約のテスト",

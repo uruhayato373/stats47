@@ -6,7 +6,7 @@
  * すべて derived state (latest.json / candidates.json / health.json) の read のみ。
  * network も mutation もしない。output は small (limit/cursor)。secret を返さない。
  */
-import { PATHS, readJson } from "./state.mjs";
+import { PATHS, readJson, readLatestObservations } from "./state.mjs";
 import { redactObject } from "./redaction.mjs";
 import { isAllowedUrl, toPathKey } from "./join-url.mjs";
 import { ALL_SOURCES } from "./sources.mjs";
@@ -29,7 +29,7 @@ function paginate(items, { limit, cursor } = {}) {
 }
 
 function loadLatest() {
-  return readJson(PATHS.latest) ?? { observations: [], sources: {}, generatedAt: null };
+  return readLatestObservations({ observations: [], sources: {}, generatedAt: null });
 }
 function loadCandidates() {
   return readJson(PATHS.candidates) ?? { candidates: [], byType: {}, count: 0, generatedAt: null, sourceHealth: {} };

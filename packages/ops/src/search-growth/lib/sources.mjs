@@ -330,7 +330,10 @@ const CLOUDFLARE = {
   secretName: "CLOUDFLARE_API_TOKEN",
   normalize(root, now) {
     const dir = path.join(root, datasetDir("cloudflare.snapshots"));
-    const file = newestFile(dir, /^\d{4}-\d{2}-\d{2}\.json$/);
+    // 日次の生 JSON は git 管理外の live/ (R2 state/cloudflare/snapshots/ の写し)。別 job は state:pull --latest で latest.json だけ取る
+    const dated = newestFile(dir, /^\d{4}-\d{2}-\d{2}\.json$/);
+    const latestJson = path.join(dir, "latest.json");
+    const file = dated ?? (fs.existsSync(latestJson) ? latestJson : null);
     if (!file) return { observedAt: null };
     const j = JSON.parse(fs.readFileSync(file, "utf8"));
     const observedAt = j.fetched_at ?? (j.date ? j.date + "T00:00:00Z" : fs.statSync(file).mtime.toISOString());

@@ -215,11 +215,11 @@ R2 values.json + correlation + metric config
 | 実行環境 | 出力先 | 公開手段 |
 |---|---|---|
 | R2 creds あり (ローカル / CI) | `.local/r2/app/ranking/<key>/ai-content.json` (既定) | `diff-push-r2 --prefix app/ranking` |
-| **creds なし (クラウドセッション / Routine)** | `data/ai-content-staging/<key>.json` (`--outbox`) | develop へ push → `publish-ai-content.yml` が gate → R2 → CDN purge → outbox 削除 |
+| **creds なし (クラウドセッション / Routine)** | `contents/ai-content/<key>.json` (`--outbox`) | develop へ push → `publish-ai-content.yml` が gate → R2 → CDN purge → outbox 削除 |
 
 outbox は**フラットな `<rankingKey>.json`** でなければならない (workflow の検出 glob が
-`data/ai-content-staging/*.json` なので `app/ranking/<key>/` 配下に置くと拾われない)。
-`--out data/ai-content-staging` では階層が付くため公開されない → **`--outbox` を使う**。
+`contents/ai-content/*.json` なので `app/ranking/<key>/` 配下に置くと拾われない)。
+`--out contents/ai-content` では階層が付くため公開されない → **`--outbox` を使う**。
 
 ### 1 回の push で公開できるのは「その push の差分 × MAX_PUBLISH 件」まで
 
@@ -253,7 +253,7 @@ dispatch が skip され、**通過していた N-1 件も公開されずに捨�
 
 verify セマンティクス (日次 CI と対話セッションの共通規律):
 
-- **通過分だけ publish する**。失敗キーは outbox (`data/ai-content-staging/<key>.json` /
+- **通過分だけ publish する**。失敗キーは outbox (`contents/ai-content/<key>.json` /
   `contents/blog/<slug>/`) を drop して次回生成へ繰り越す。
 - **公開対象が 0 件なら「成功」と報告しない** (silent-green 防止)。
 - 失敗は握り潰さず、どのキーがなぜ落ちたかを残す。
@@ -400,7 +400,7 @@ $ は約 1/17、トークンは約 1/120。本日通算 (実験込み・10 run):
 3. 生成は対話セッションが `/generate-ai-content` で行う。キュー
    (`build-ai-content-queue.mjs --next N`) が対象を出し、`audit-ai-content.mjs` が機械の床、
    `ranking-content-critic` が意味レビューを担う。
-4. **push すれば公開される。** `data/ai-content-staging/<key>.json` を develop へ push すると
+4. **push すれば公開される。** `contents/ai-content/<key>.json` を develop へ push すると
    `publish-ai-content.yml` が push トリガーで発火し、R2 反映前に
    `audit-ai-content.mjs` を再実行する。CI の既定 `GITHUB_TOKEN` による push は
    後続 workflow を発火させないが、人間 / セッションからの push は発火する。

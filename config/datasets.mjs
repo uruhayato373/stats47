@@ -513,7 +513,7 @@ export const DATASETS = [
   d("seo.latest-review", "data/seo/latest-review.json", "report", "site", "data", "キーワード改善サイクルの最新レビュー"),
   d("seo.automation-rollout", "data/seo/automation-rollout.json", "state", "site", "data", "キーワード改善の自動化の展開状況"),
   d("seo.area-theme-audits", "data/seo/audits/{date}-area-theme-audit.md", "report", "site", "data", "area と theme の責務分離の棚卸しの報告 (page-components-audit.cjs が書く。手動・不定期)", { retain: "seo-audit-area-theme" }),
-  d("ai-content.staging", "data/ai-content-staging/{**}", "state", "data", "data", "ランキング AI 解説の公開待ち (develop への push で publish-ai-content が監査して R2 へ公開し、ファイルを消す outbox。正本は R2 で、普段は空)", { transient: true }),
+  d("ai-content.staging", "contents/ai-content/{**}", "outbox", "data", "contents", "ランキング AI 解説の公開待ち (develop への push で publish-ai-content が監査して R2 へ公開し、ファイルを消す outbox。正本は R2 で、普段は空)", { transient: true }),
 
   // ── data/<取得元> : 計測 ──
   d("gsc.history", "data/gsc/history.csv", "series", "site", "data", "GSC の週次集約"),
@@ -526,7 +526,7 @@ export const DATASETS = [
   d("gsc.coverage-drilldown", "data/gsc/coverage-drilldown/{week}/{name}", "series", "site", "data", "GSC カバレッジ 6 種別の週次ドリルダウン", { retain: "gsc-coverage-drilldown" }),
   d("gsc.coverage-drilldown-history", "data/gsc/coverage-drilldown/history.csv", "series", "site", "data", "カバレッジ件数の推移"),
   d("gsc.coverage-drilldown-latest", "data/gsc/coverage-drilldown/LATEST.md", "report", "site", "data", "カバレッジの最新要約"),
-  d("gsc.url-inspection", "data/gsc/url-inspection/{date}.csv", "series", "site", "data", "URL Inspection の日次詳細", { retain: "gsc" }),
+  d("gsc.url-inspection", "data/gsc/live/url-inspection/{date}.csv", "series", "site", "data", "URL Inspection の詳細 CSV (正本は R2。手元は npm run state:pull -- gsc/url-inspection)", { r2State: "state/gsc/url-inspection/" }),
   d("gsc.url-inspection-history", "data/gsc/url-inspection/history.csv", "series", "site", "data", "URL Inspection の長期集計"),
   d("gsc.url-inspection-latest", "data/gsc/url-inspection/LATEST.md", "report", "site", "data", "URL Inspection の最新要約"),
   d("gsc.resubmit-history", "data/gsc/resubmit-history.json", "ledger", "site", "data", "カバレッジ是正の再送信の記録", { schema: "config/schema/gsc.resubmit-history.schema.json" }),
@@ -540,7 +540,7 @@ export const DATASETS = [
   d("psi.batch", "data/psi/live/psi-batch-{ts}.json", "series", "site", "data", "PSI 週次計測の生 JSON (正本は R2。手元は npm run state:pull -- psi)", { r2State: "state/psi/" }),
   d("psi.history", "data/psi/history.csv", "series", "site", "data", "PSI の長期履歴"),
   d("psi.latest", "data/psi/LATEST.md", "report", "site", "data", "PSI の最新要約"),
-  d("cloudflare.snapshots", "data/cloudflare/snapshots/{date}.json", "series", "ops", "data", "Cloudflare 日次 usage", { retain: "cloudflare" }),
+  d("cloudflare.snapshots", "data/cloudflare/live/snapshots/{date}.json", "series", "ops", "data", "Cloudflare 日次 usage の生 JSON (正本は R2。手元は npm run state:pull -- cloudflare/snapshots)", { r2State: "state/cloudflare/snapshots/" }),
   d("cloudflare.history", "data/cloudflare/history.csv", "series", "ops", "data", "Cloudflare usage の推移"),
   d("cloudflare.latest", "data/cloudflare/LATEST.md", "report", "ops", "data", "Cloudflare usage の最新要約"),
   d("adsense.history", "data/adsense/history{name}", "series", "ads", "data", "AdSense の週次履歴 (2026-08-29〜10-10 は配信停止、2026-10-11 に手動枠で再開)"),
@@ -830,6 +830,7 @@ export const DATASETS = [
   d("gsc.coverage-submitted", "data/gsc/coverage-submitted-history.csv", "series", "site", "data", "カバレッジ「すべての送信済みページ」ビューの週次件数 (未取得週は status=missing・空欄)"),
   d("gsc.coverage-totals", "data/gsc/coverage-totals-history.csv", "series", "site", "data", "カバレッジ件数の推移 (是正キュー側)"),
   d("search-growth.state", "data/search-growth/{name}.json", "state", "site", "data", "検索成長の候補・健全性・抑制台帳"),
+  d("search-growth.live-observations", "data/search-growth/live/{name}.json", "state", "site", "data", "検索成長の正規化済み観測 (latest.json の写し observations.json)。正本は R2。手元は npm run state:pull -- search-growth --latest", { r2State: "state/search-growth/" }),
   d("search-growth.manifests", "data/search-growth/manifests/{week}.json", "evidence", "site", "data", "検索成長の週次入力の固定", { retain: "search-growth-manifests" }),
   d("search-growth.archives", "data/search-growth/archives/{name}.json", "evidence", "site", "data", "旧検索実績の非公開R2保全先と復元用ハッシュ"),
   d("effect.reassessments", "data/effect-verdict/reassessments/{week}/{name}.json", "ledger", "strategy", "data", "原本hashに結んだ効果判定契約の再評価 (append-only)", { schema: "config/schema/effect.verdicts.schema.json" }),
@@ -1548,6 +1549,8 @@ export const RETIRED = [
   { from: "config/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-11-10" },
   // 2026-12-17 (DIR-PLACEMENT-CLEANUP-01): 広告の枠の台帳は affiliate の台帳の置き場へ
   { from: "data/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-12-17" },
+  // AI 解説の公開待ちは他の媒体の outbox と同じ contents/ へ
+  { from: "data/ai-content-staging", to: "contents/ai-content", since: "2026-12-17" },
   { from: "config/theme-selection-viewpoints.json", to: "data/themes/viewpoints/selection.json", since: "2026-11-10" },
   { from: "research-theme-catalog/reference/public-dashboard-catalog.json", to: "data/themes/research/public-dashboards.json", since: "2026-11-10" },
   { from: "sync-survey-master", to: "(廃止。対応表は調査の id だけを持つので、調査マスタへ同期するものが無い)", since: "2026-11-10" },

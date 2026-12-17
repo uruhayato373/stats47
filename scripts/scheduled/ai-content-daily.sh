@@ -1,5 +1,5 @@
 #!/bin/bash
-# ランキングの AI 解説を Gemini API (無料枠) で生成し、通過したものを送り箱 (data/ai-content-staging/) に置いて develop へ push する
+# ランキングの AI 解説を Gemini API (無料枠) で生成し、通過したものを送り箱 (contents/ai-content/) に置いて develop へ push する
 # (2026-12-03 から毎朝の段だったが、2026-12-07 に外した。今は手で回すだけ。既定の作り直しの経路は Claude の
 # .claude/scripts/ai-content/run-claude-batch.sh で、データ更新とランキング公開のときに対象だけを作る)。
 #
@@ -29,7 +29,7 @@ cd "$CLONE_DIR"
 git fetch --quiet origin develop
 git checkout --quiet develop
 git reset --quiet --hard origin/develop
-git clean --quiet -fd -- data/ai-content-staging
+git clean --quiet -fd -- contents/ai-content
 LOCK_HASH=$(shasum package-lock.json | cut -d' ' -f1)
 if [ "$(cat .local/measurement-lock-hash 2>/dev/null)" != "$LOCK_HASH" ]; then
   npm ci --no-audit --no-fund --loglevel=error
@@ -84,7 +84,7 @@ if [ -f "$WORK/gemini-run.json" ]; then
     --passed "$PASSED" --failed "$FAILED" --reason gemini-daily
 fi
 
-git add -- data/ai-content data/ai-content-staging
+git add -- data/ai-content contents/ai-content
 if ! git diff --cached --quiet; then
   # データだけの記録なので pre-commit は通さない (計測の取得と同じ扱い)
   git -c core.hooksPath=/dev/null commit --quiet -m "chore(ai-content): 毎朝の Gemini の生成 (Mac) ${PASSED:+通過 $PASSED}"

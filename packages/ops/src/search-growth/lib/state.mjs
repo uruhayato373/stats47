@@ -12,6 +12,8 @@ import { datasetDir } from "../../../../../config/datasets.mjs";
 export const STATE_DIR = path.join(PROJECT_ROOT, datasetDir("search-growth.state"));
 export const PATHS = {
   latest: path.join(STATE_DIR, "latest.json"),
+  // normalize の写し。CI が R2 state/search-growth/ へ出し、手元は npm run state:pull -- search-growth --latest で live/latest.json に取る
+  latestPulled: path.join(STATE_DIR, "live", "latest.json"),
   candidates: path.join(STATE_DIR, "candidates.json"),
   health: path.join(STATE_DIR, "health.json"),
   manifests: path.join(STATE_DIR, "manifests"),
@@ -31,6 +33,11 @@ export function readJson(p, fallback = null) {
 export function writeJson(p, obj) {
   ensureDir(path.dirname(p));
   fs.writeFileSync(p, JSON.stringify(obj, null, 2) + "\n");
+}
+
+/** 正規化済み観測。手元で normalize した latest.json を優先し、無ければ R2 から取った写し (live/latest.json)。 */
+export function readLatestObservations(fallback = null) {
+  return readJson(PATHS.latest) ?? readJson(PATHS.latestPulled, fallback);
 }
 
 /** 現在の ISO 週 "YYYY-Www"。 */
