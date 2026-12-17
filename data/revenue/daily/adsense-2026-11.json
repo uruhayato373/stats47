@@ -5,8 +5,8 @@
   "coverage": [
     {
       "start": "2026-11-01",
-      "end": "2026-11-28",
-      "observedAt": "2026-12-05T00:04:13.900Z"
+      "end": "2026-11-30",
+      "observedAt": "2026-12-12T09:08:38.629Z"
     }
   ],
   "rows": [
@@ -1017,6 +1017,78 @@
       "quantity": 1460,
       "finality": "provisional",
       "observedAt": "2026-12-05T00:04:13.900Z"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 19,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 190,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 2842,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 905,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 26,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 163,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 3558,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 1155,
+      "finality": "provisional",
+      "observedAt": "2026-12-12T09:08:38.629Z"
     }
   ]
 }

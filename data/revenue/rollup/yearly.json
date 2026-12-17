@@ -23,25 +23,25 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 180,
+      "coveredDays": 187,
       "revenueYen": null,
       "orders": null,
       "provisional": true,
       "kinds": {
         "earnings": {
           "quantity": 0,
-          "amountYen": 5463
+          "amountYen": 6659
         },
         "impressions": {
-          "quantity": 160000,
+          "quantity": 183834,
           "amountYen": 0
         },
         "page-views": {
-          "quantity": 113933,
+          "quantity": 122447,
           "amountYen": 0
         },
         "clicks": {
-          "quantity": 900,
+          "quantity": 1062,
           "amountYen": 0
         }
       },
