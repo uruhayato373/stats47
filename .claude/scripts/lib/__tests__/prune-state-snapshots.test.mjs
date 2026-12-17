@@ -103,6 +103,7 @@ const PERMANENT_DATED_DIRS = [
   "data/nsm/weekly-snapshots", // 週次収益 (NSM) の記録
   "data/products", // 商品の公開・準備の受領記録
   "data/reviews/weekly", // 週次レビュー
+  "data/reviews/analyses", // 再利用する分析・提案の判断根拠
   "data/sns", // バズマップ投稿の流入計測
   "data/seo/rank-history", // キーワード改善サイクルの日次観測。保持期間は未決 (SEO サイクル側で決める)
   "data/seo/selections", // 同上の週ごとの対象選定。保持期間は未決
