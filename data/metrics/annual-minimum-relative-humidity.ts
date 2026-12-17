@@ -20,7 +20,7 @@ export const annualMinimumRelativeHumidity: MetricConfig = {
     "from": 1975,
     "to": 2007,
   },
-  "yearFormat": "fiscal",
+  "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateOranges",
