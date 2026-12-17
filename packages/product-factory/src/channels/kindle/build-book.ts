@@ -332,7 +332,9 @@ export async function buildBook(book: KindleBook, opts: BuildBookOptions = {}): 
           title: displayTitle,
           bodyXhtml: `${heading}\n${mdToXhtml(art.body)}`,
         });
-      } catch {
+      } catch (error) {
+        // 取得の失敗だけでなく、校訂の置換元が本文に無いときもここへ来る。理由を出さないと直せない
+        console.error(`  ✗ ${slug}: ${error instanceof Error ? error.message : String(error)}`);
         missingInputs.push({ key: slug, reason: "blog-fetch-failed" });
         missingSlugs.push(slug);
         chapters.push({
