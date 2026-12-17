@@ -95,20 +95,21 @@ function recordState(service, { root, now, events, dailyRecords }) {
   const age = Math.floor((now - newest) / DAY_MS);
   const lastSuccessAt = new Date(newest).toISOString();
   const denied = deniedPart(service.evidence.part, root);
+  if (denied === 'unread' && age <= service.evidence.maxAgeDays) return { state: 'valid', reason: `${age} 日前の記録がある。${service.evidence.part.label}が読めているかは、この端末の記録では確かめられない (生の記録は R2 にある)`, lastSuccessAt };
   if (denied && age <= service.evidence.maxAgeDays) return { state: 'scope_blocked', part: denied, reason: `${age} 日前の記録はあるが、${denied.label}だけは権限が足りず読めていない`, release: `${denied.label}の記録が入ること`, lastSuccessAt };
   return age <= service.evidence.maxAgeDays
     ? { state: 'valid', reason: `${age} 日前の記録がある。期限は読めない`, lastSuccessAt }
     : { state: 'unknown', stale: true, reason: `最後の記録が ${age} 日前 (目安は ${service.evidence.maxAgeDays} 日)。認証の失敗かは CI の実行結果で確かめる`, lastSuccessAt };
 }
 
-/** 記録の中で、権限が足りないと返された部分。無ければ null (理由の本文は ID を含むので写さない) */
+/** 記録の中で、権限が足りないと返された部分。足りていれば null、記録を読めなければ 'unread' (理由の本文は ID を含むので写さない) */
 function deniedPart(part, root) {
   if (!part) return null;
   try {
     const name = readdirSync(join(root, part.dir)).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort().at(-1);
     const value = JSON.parse(readFileSync(join(root, part.dir, name), 'utf8'))[part.field];
     return value?.status === 'unavailable' && /does not have permission|authz/i.test(String(value.reason)) ? part : null;
-  } catch { return null; }
+  } catch { return 'unread'; }
 }
 
 /** ほかの定期処理が実際に使えたかで判定する (gh = 朝の要約の読み取り、vault = 取得の証跡の保管) */

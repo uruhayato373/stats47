@@ -75,9 +75,13 @@ function sandbox() {
   git(clone, 'checkout', '-q', '-b', 'develop'); git(clone, 'config', 'user.email', 't@example.com'); git(clone, 'config', 'user.name', 't');
   for (const f of ['data/authenticated/latest.json', 'data/authenticated/revenue-history.json', 'data/products/sales-ledger.json', 'package-lock.json']) put(join(clone, f), '{"status":"pass","n":0}\n');
   put(join(clone, '.gitignore'), '.local/\n');
-  for (const f of ['.claude/scripts/metrics/write-adsense-daily.mjs', 'packages/ops/src/metrics/write-revenue-rollup.mjs']) put(join(clone, f), '');
+  // 台本が clone の中で呼ぶスクリプトを、台本の本文から拾って偽物に差し替える (置き場が変わっても追従する)
+  const called = [...readFileSync(join(REPO, 'scripts/scheduled/measurement-collect-local.sh'), 'utf8').matchAll(/^(?:DERIVED_RC=0\n)?node ([\w./-]+\.mjs)/gm)].map((m) => m[1]);
+  const collector = called.find((f) => f.endsWith('/collect-local.mjs'));
+  assert.equal(called.length, 3, called.join());
+  for (const f of called.filter((f) => f !== collector)) put(join(clone, f), '');
   // 取得の偽物: 記録を書き換え、段の記録を残す。呼ばれた回数を数える
-  put(join(clone, '.claude/scripts/measurement/collect-local.mjs'), `import { appendFileSync, writeFileSync } from 'node:fs';
+  put(join(clone, collector), `import { appendFileSync, writeFileSync } from 'node:fs';
 import { recordStage } from '${join(project, 'packages/ops/src/measurement/collect-run.mjs')}';
 const runId = process.env.STATS47_RUN_ID;
 appendFileSync('${join(base, 'collected')}', runId + '\\n');
@@ -162,7 +166,7 @@ test('台本: 食い違った記録の新旧を確かめられなければ、反
 test('台本: 収益の台帳か明細に書けなければ、そろったことにしない', () => {
   const s = sandbox();
   try {
-    writeFileSync(join(s.clone, 'packages/ops/src/metrics/write-revenue-rollup.mjs'), 'process.exit(1);\n');
+    writeFileSync(join(s.clone, 'packages/ops/src/metrics/write-revenue-rollup.mjs'), 'process.exit(1);\n'); // 台本が呼ぶ集計
     s.git(s.clone, 'commit', '-qam', 'rollup'); s.git(s.clone, 'push', '-q', 'origin', 'HEAD:develop');
     assert.equal(s.run('100').status, 1);
     assert.equal(s.published(), '100', '取得の記録は反映する');

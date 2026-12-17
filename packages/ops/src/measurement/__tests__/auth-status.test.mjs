@@ -332,6 +332,9 @@ test('実際に使えた記録で GitHub と R2 を判定し、権限が足り�
   assert.ok(!JSON.stringify(denied).includes('abc123'), '理由の本文 (トークンの ID を含む) を写さない');
   write({ status: 'ok' });
   assert.equal(run('cloudflare').state, 'valid');
+  // 生の記録が R2 へ移って手元に無いときは、権限が足りているとは言わない
+  rmSync(join(root, 'data/cloudflare/snapshots'), { recursive: true });
+  assert.match(run('cloudflare').reason, /確かめられない/);
 }));
 
 // 意図: 取得そのものが動かなかった週は失敗の記録も残らず、画面は前の週の成功のまま「有効」と出る。
