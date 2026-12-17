@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:39:04.816Z",
-  "runId": "1797028559247",
+  "generatedAt": "2026-12-17T11:25:33.593Z",
+  "runId": "1797506667198",
   "sources": [
     {
       "source": "a8",
@@ -60,18 +60,18 @@
     {
       "source": "gsc",
       "capability": "verified-coverage-export",
-      "observedAt": "2026-12-11T22:36:41.499Z",
+      "observedAt": "2026-12-17T11:24:27.348Z",
       "activated": true,
-      "status": "failed",
-      "code": "auth_required",
-      "runId": "1797028559247",
+      "status": "pass",
+      "code": null,
+      "runId": "1797506667198",
       "runAttempt": 1,
-      "metricsAvailable": false,
+      "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "f7aaf88917805a9efddaf63d00b66d4c92e2765b1f7f404a9d8424297da1f9b1",
-        "bytes": 586
+        "sha256": "4a79c6829eeceb0f079faf0587be1b612f121e5224a44746b9cad229f520e9f0",
+        "bytes": 4564896
       },
       "quality": null,
       "knownIncomplete": null,
@@ -168,21 +168,6 @@
     "excluded": [],
     "coverageAdded": false
   },
-  "revenueDaily": [
-    {
-      "channel": "kdp",
-      "status": "pass",
-      "start": "2026-11-07",
-      "end": "2026-12-11",
-      "rows": 0
-    },
-    {
-      "channel": "rakuten",
-      "status": "pass",
-      "start": "2026-11-01",
-      "end": "2026-12-11",
-      "rows": 9
-    }
-  ],
+  "revenueDaily": [],
   "status": "action_required"
 }

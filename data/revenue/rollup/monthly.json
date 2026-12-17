@@ -603,27 +603,27 @@
       "channel": "adsense",
       "start": "2026-11-01",
       "end": "2026-11-30",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 30,
-      "coveredDays": 28,
-      "revenueYen": null,
+      "coveredDays": 30,
+      "revenueYen": 3487,
       "orders": null,
       "provisional": true,
       "kinds": {
         "clicks": {
-          "quantity": 459,
+          "quantity": 504,
           "amountYen": 0
         },
         "earnings": {
           "quantity": 0,
-          "amountYen": 3134
+          "amountYen": 3487
         },
         "impressions": {
-          "quantity": 90312,
+          "quantity": 96712,
           "amountYen": 0
         },
         "page-views": {
-          "quantity": 44036,
+          "quantity": 46096,
           "amountYen": 0
         }
       },
@@ -685,6 +685,37 @@
       "kinds": {
         "clicks": {
           "quantity": 13,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "adsense",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 5,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 117,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 843
+        },
+        "impressions": {
+          "quantity": 17434,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 6454,
           "amountYen": 0
         }
       },

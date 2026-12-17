@@ -157,6 +157,10 @@ archive skill だけが参照する profile は Active 一覧へ含めない。�
 
 ### A8.net
 
+2026-12-08 にログイン方法が変わった。`auth.a8.net` の画面でメールアドレスとパスワードを入れ、信頼した端末なら二段階認証を 30 日省略できる (2026-12-17 に公開のログイン画面で確認)。
+以前の ID を使っていた口座は、本人が `https://media-console.a8.net/sso-migration` で 1 回切り替える。資格情報ストアの ID もメールアドレスにし、古い項目は消す (同じ名前の項目が 2 つあると、どちらが読まれるか決まらない)。
+ID がメールアドレスでなければ、自動ログインは送らずに止まる。
+
 永続 context だけでは session が復元できない場合があるため、`.local/playwright-a8-state.json` を併用する。初回または期限切れ時は `.claude/skills/ads/scout-asp/scripts/login.mjs` を headed で実行する。
 
 ### もしも / afb

@@ -19,7 +19,7 @@ import { spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { recordAuthEvent } from './auth-events.mjs';
+import { readAuthEvents, recordAuthEvent } from './auth-events.mjs';
 import { formatAuthMetrics } from './auth-metrics.mjs';
 import { buildAuthStatus, formatAuthStatus, readAuthServices } from './auth-status.mjs';
 import { probeGscLogin } from './gsc-login-probe.mjs';
@@ -100,7 +100,7 @@ export function recover({ root, plan, collect = true, log = console.log,
   try {
     const results = plan.map((item) => {
       if (!item.login) { log(`${item.label}: 入れているので、ログインの画面は開かない`); return { ...item, loggedIn: true }; }
-      log(`${item.label}: 開いたブラウザで入り直してください (最大 10 分待つ)`);
+      log(`${item.label}: 入れるかを確かめる。ログインが要れば窓を前に出すので、そこで入り直してください (最大 10 分待つ)`);
       const login = loginCommand(item.source);
       const loggedIn = run(login.command, login.args) === 0;
       log(`${item.label}: ${loggedIn ? '入れたことを確かめた' : '入れなかった。ほかのサービスは続ける'}`);
@@ -110,7 +110,10 @@ export function recover({ root, plan, collect = true, log = console.log,
     let collected = null;
     if (collect && targets.length) {
       log(`前回失敗した計測だけを取り直す: ${targets.join('・')}`);
-      collected = run('bash', ['scripts/scheduled/measurement-collect-local.sh', ...targets]) === 0;
+      const since = new Date().toISOString();
+      // 終了コードは、今回の対象でない取得元が失敗のままでも 0 にならない。対象の結果は取得の記録で見る
+      const passed = (source) => readAuthEvents(root).some((e) => e.source === source && e.kind === 'collect' && e.outcome === 'ok' && e.at >= since);
+      collected = run('bash', ['scripts/scheduled/measurement-collect-local.sh', ...targets]) === 0 || targets.every(passed);
       log(collected ? '取り直しが終わった' : '取り直しに失敗したものがある。npm run auth:status で見る');
     }
     // 管理画面の状態を、いまの結果で書き直す (条件を満たした失敗印もここで消える)。取得や投稿はしない
