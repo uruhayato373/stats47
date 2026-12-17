@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "period": {
-    "periodStart": "2026-12-06",
-    "periodEnd": "2026-12-12",
+    "periodStart": "2026-12-08",
+    "periodEnd": "2026-12-14",
     "windowDays": 7
   },
-  "inputHash": "e1d9ec915c42a1c87ab6c3b5f71618cf3535c933fd24d4d1be87c05797b2ee98",
+  "inputHash": "05da7dd20ea2b5d7f51b5b4767213c1d2a1f9423bfb1193b450ba63399651f3c",
   "movements": [
     {
       "keyword": "千葉県市町村人口",
@@ -18,22 +18,22 @@
       "change": -91
     },
     {
-      "keyword": "ゴミが多い県ランキング",
-      "targetPath": "/ranking/garbage-total-output",
-      "before": 11,
-      "after": 91,
+      "keyword": "可処分所得 都道府県",
+      "targetPath": "/ranking/gini-coefficient-disposable-income",
+      "before": 92,
+      "after": 21,
       "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -80
+      "impressions": 2,
+      "change": 71
     },
     {
       "keyword": "空き家率ランキング",
       "targetPath": "/municipalities/ranking/vacant-housing-ratio",
       "before": 74.5,
-      "after": 6,
+      "after": 5.333333333333333,
       "beforeImpressions": 2,
-      "impressions": 1,
-      "change": 68.5
+      "impressions": 3,
+      "change": 69.16666666666667
     },
     {
       "keyword": "餃子 消費量",
@@ -45,13 +45,22 @@
       "change": 67
     },
     {
-      "keyword": "警察 給料",
-      "targetPath": "/ranking/avg-salary-police-prefecture",
-      "before": 34,
-      "after": 100,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": -66
+      "keyword": "都道府県",
+      "targetPath": "/",
+      "before": 74,
+      "after": 7.375,
+      "beforeImpressions": 1,
+      "impressions": 8,
+      "change": 66.625
+    },
+    {
+      "keyword": "空き家率都道府県",
+      "targetPath": "/municipalities/ranking/vacant-housing-ratio",
+      "before": 70.66666666666667,
+      "after": 5,
+      "beforeImpressions": 3,
+      "impressions": 2,
+      "change": 65.66666666666667
     },
     {
       "keyword": "公衆電話数",
@@ -63,13 +72,13 @@
       "change": -65
     },
     {
-      "keyword": "最低 賃金 全国",
-      "targetPath": "/survey/minimum-wage",
-      "before": 66,
-      "after": 2,
-      "beforeImpressions": 1,
+      "keyword": "岐阜県 最低賃金",
+      "targetPath": "/areas/21000/labor-wages",
+      "before": 5.5,
+      "after": 69,
+      "beforeImpressions": 2,
       "impressions": 1,
-      "change": 64
+      "change": -63.5
     },
     {
       "keyword": "製造品出荷額 ランキング",
@@ -81,30 +90,21 @@
       "change": 62
     },
     {
-      "keyword": "財政力指数",
-      "targetPath": "/ranking/fiscal-strength-index-prefecture",
-      "before": 7,
-      "after": 68,
+      "keyword": "製造品出荷額 ランキング",
+      "targetPath": "/themes/manufacturing",
+      "before": 74,
+      "after": 14,
       "beforeImpressions": 1,
-      "impressions": 2,
-      "change": -61
-    },
-    {
-      "keyword": "小平市 人口",
-      "targetPath": "/areas/13000/cities/13211",
-      "before": 7,
-      "after": 67.5,
-      "beforeImpressions": 2,
-      "impressions": 2,
-      "change": -60.5
+      "impressions": 1,
+      "change": 60
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "地方交付税を最も受け取っている都道府県は？",
     "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
-    "rank": 4.434798270893372,
-    "impressions": 2776,
+    "rank": 4.4388928828181164,
+    "impressions": 2782,
     "clicks": 10,
     "group": 5,
     "previousMethod": null,
