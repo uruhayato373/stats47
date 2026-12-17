@@ -298,6 +298,12 @@ export function buildGeoMapModel(snapshot: GeoAnalysisSnapshot): {
 
 export type { GeoAnalysisSnapshot, GeoAnalysisValueFormat };
 
+/** 見出しの下に出すデータの期間。版の記号 (A33-25_m250r6-24_… など) は読者に意味が無いので出さない。 */
+export function readableDataPeriod(dataVersion: string): string | null {
+  const range = /^(\d{4})-(\d{4})$/.exec(dataVersion);
+  return range ? `${range[1]}〜${range[2]}年` : null;
+}
+
 /**
  * R2 の manifest・snapshot に焼き込まれた処理用語を、画面に出すときだけ読者向けの語にする。
  * 「保存則」(県別の合計が全国値・総数と一致するかの検算) と「lineage」(入力から結論までの処理の流れ) は

@@ -21,6 +21,7 @@ import {
   formatGeoValue,
   GEO_CROSS_ANALYSIS_CONFIGS,
   type GeoCrossAnalysisSlug,
+  readableDataPeriod,
   toGeoReaderTerms,
 } from '../lib/geo-cross-analysis';
 import { GEO_DEFAULT_PREF_CODE } from '../lib/geo-default-prefecture';
@@ -119,7 +120,13 @@ export async function GeoCrossAnalysisArticle({
       <PageHeader
         title={snapshot.title}
         description={snapshot.question}
-        stats={`${snapshot.rows.length}都道府県 ・ ${snapshot.dataVersion} ・ ${primaryMetric.label}（単位: ${formatUnitForDisplay(primaryMetric.unit)}）`}
+        stats={[
+          `${snapshot.rows.length}都道府県`,
+          readableDataPeriod(snapshot.dataVersion),
+          `${primaryMetric.label}（単位: ${formatUnitForDisplay(primaryMetric.unit)}）`,
+        ]
+          .filter(Boolean)
+          .join(' ・ ')}
         meta={`データ生成 ${generatedDate} ・ ${coverageLabel}`}
       />
 
