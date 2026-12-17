@@ -1,43 +1,36 @@
-// 図の一括の描き直し (regenerate-blog-svgs.yml → generate-article-charts.ts) が、問いの分析の図を旧形式で上書きしないことを固定する。
-import assert from 'node:assert/strict';
-import { spawnSync } from 'node:child_process';
-import fs from 'node:fs';
-import os from 'node:os';
-import path from 'node:path';
-import { test } from 'node:test';
+// 図の一括の描き直し (generate-article-charts.ts) が、問いの分析の図を旧形式で上書きしないことを固定する。
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
 
-import { isAnalysisFigure } from '../analysis-figure-guard.mjs';
+import { splitAnalysisFigures } from "../analysis-figure-guard.mjs";
 
-const ROOT = path.join(import.meta.dirname, '../../../../..');
-const TYPED = '<svg width="1080" height="1350" data-image-template="line"><text>分析の図</text></svg>';
-const OLD = '<svg width="800" height="400"><text>旧形式</text></svg>';
+const ANALYSIS_GENERATOR_DIR = "scripts/analysis/";
+const TYPED = '<svg width="1080" height="1350" data-image-template="line"></svg>';
+const OLD = '<svg width="800" height="400"></svg>';
 
-test('分析のスクリプトが出典に書いた図は分析の図', () => {
-  assert.equal(isAnalysisFigure({ source: { generatedBy: '.claude/scripts/analysis/analysis-draft.ts' }, svg: null, hasAnalysisSummary: false }), true);
-  assert.equal(isAnalysisFigure({ source: { generatedBy: 'generate-article-charts.ts' }, svg: OLD, hasAnalysisSummary: false }), false);
-});
-
-test('分析の出力を持つ記事の型の画像は、出典が欠けていても分析の図', () => {
-  assert.equal(isAnalysisFigure({ source: null, svg: TYPED, hasAnalysisSummary: true }), true);
-  assert.equal(isAnalysisFigure({ source: null, svg: OLD, hasAnalysisSummary: true }), false, '旧形式の図は描き直してよい');
-  assert.equal(isAnalysisFigure({ source: null, svg: TYPED, hasAnalysisSummary: false }), false, '分析の無い記事の型の画像は従来どおり');
-});
-
-test('一括の描き直しを実行しても、分析の折れ線の SVG は変わらない', () => {
-  const base = fs.mkdtempSync(path.join(os.tmpdir(), 'analysis-guard-'));
+function split(files) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "analysis-figure-"));
   try {
-    const data = path.join(base, 'a-slug', 'data');
-    fs.mkdirSync(data, { recursive: true });
-    const lineData = { title: '推移', chartType: 'line', unit: '％', series: [{ label: 'A', data: [{ year: 2013, value: 1 }, { year: 2023, value: 2 }] }] };
-    fs.writeFileSync(path.join(data, 'x-lines.json'), JSON.stringify(lineData));
-    fs.writeFileSync(path.join(data, 'x-lines.source.json'), JSON.stringify({ kind: 'derived', generatedBy: '.claude/scripts/analysis/analysis-draft.ts' }));
-    fs.writeFileSync(path.join(data, 'x-lines.svg'), TYPED);
-    fs.writeFileSync(path.join(data, 'x-lines-dark.svg'), TYPED);
-    const done = spawnSync('npx', ['tsx', '.claude/scripts/blog/generate-article-charts.ts', '--base', base, '--slug', 'a-slug'], { cwd: ROOT, encoding: 'utf8' });
-    assert.match(done.stdout, /問いの分析の図は描き直さない.*x-lines\.json/);
-    assert.equal(fs.readFileSync(path.join(data, 'x-lines.svg'), 'utf8'), TYPED);
-    assert.equal(fs.readFileSync(path.join(data, 'x-lines-dark.svg'), 'utf8'), TYPED);
+    for (const [name, body] of Object.entries(files)) fs.writeFileSync(path.join(dir, name), body);
+    return splitAnalysisFigures(dir, Object.keys(files).filter((f) => f.endsWith(".json") && !f.endsWith(".source.json")), ANALYSIS_GENERATOR_DIR);
   } finally {
-    fs.rmSync(base, { recursive: true, force: true });
+    fs.rmSync(dir, { recursive: true, force: true });
   }
+}
+
+test("分析のスクリプトが描いた図は描き直さない", () => {
+  const source = JSON.stringify({ generatedBy: `${ANALYSIS_GENERATOR_DIR}analysis-draft.ts` });
+  assert.deepEqual(split({ "a-lines.json": "{}", "a-lines.source.json": source, "b.json": "{}" }), { redraw: ["b.json"], keep: ["a-lines.json"] });
+});
+
+test("分析の出力を持つ記事では、型の画像の図だけを守り、旧形式の図は描き直す", () => {
+  const files = { "analysis-summary.json": "{}", "a-scatter.json": "{}", "a-scatter.svg": TYPED, "old.json": "{}", "old.svg": OLD };
+  assert.deepEqual(split(files), { redraw: ["old.json"], keep: ["a-scatter.json"] });
+});
+
+test("普通の記事の型の図と、出典が壊れた図は、これまでどおり描き直す", () => {
+  assert.deepEqual(split({ "a.json": "{}", "a.svg": TYPED, "b.json": "{}", "b.source.json": "{" }), { redraw: ["a.json", "b.json"], keep: [] });
 });
