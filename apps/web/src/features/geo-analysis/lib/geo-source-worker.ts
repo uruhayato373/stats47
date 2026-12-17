@@ -6,7 +6,7 @@ import type { Feature, FeatureCollection, Geometry } from 'geojson';
 import type { Topology, GeometryObject } from 'topojson-specification';
 
 type Bounds = [number, number, number, number];
-const MAX_VISIBLE = 3000;
+let maxVisible = 3000;
 let records: { feature: Feature; bounds: Bounds }[] = [];
 const scope = self as unknown as {
   onmessage: ((event: MessageEvent) => void) | null;
@@ -37,43 +37,50 @@ function geometryBounds(geometry: Geometry): Bounds {
   visit(geometry);
   return result;
 }
+async function loadFeatures(url: string): Promise<Feature[]> {
+  // Older deployments could cache a truncated 200 response for a day.
+  const response = await fetch(url, { cache: 'no-store' });
+  if (!response.ok) throw Error('地図データを読み込めませんでした。');
+  let buffer = await response.arrayBuffer();
+  const signature = new Uint8Array(
+    buffer,
+    0,
+    Math.min(2, buffer.byteLength)
+  );
+  if (signature[0] === 31 && signature[1] === 139)
+    buffer = await new Response(
+      new Blob([buffer])
+        .stream()
+        .pipeThrough(new DecompressionStream('gzip'))
+    ).arrayBuffer();
+  const value = JSON.parse(new TextDecoder().decode(buffer));
+  let features: Feature[] = [];
+  if (value?.type === 'Topology' && value.objects && value.arcs) {
+    for (const object of Object.values(value.objects)) {
+      const converted = feature(
+        value as Topology,
+        object as GeometryObject
+      );
+      for (const current of converted.type === 'FeatureCollection'
+        ? converted.features
+        : [converted])
+        features.push(current);
+    }
+  } else if (
+    value?.type === 'FeatureCollection' &&
+    Array.isArray(value.features)
+  )
+    features = value.features;
+  else throw Error('対応していない地図データ形式です。');
+  return features;
+}
 scope.onmessage = async ({ data }) => {
   try {
     if (data.type === 'load') {
-      // Older deployments could cache a truncated 200 response for a day.
-      const response = await fetch(data.url, { cache: 'no-store' });
-      if (!response.ok) throw Error('地図データを読み込めませんでした。');
-      let buffer = await response.arrayBuffer();
-      const signature = new Uint8Array(
-        buffer,
-        0,
-        Math.min(2, buffer.byteLength)
-      );
-      if (signature[0] === 31 && signature[1] === 139)
-        buffer = await new Response(
-          new Blob([buffer])
-            .stream()
-            .pipeThrough(new DecompressionStream('gzip'))
-        ).arrayBuffer();
-      const value = JSON.parse(new TextDecoder().decode(buffer));
-      let features: Feature[] = [];
-      if (value?.type === 'Topology' && value.objects && value.arcs) {
-        for (const object of Object.values(value.objects)) {
-          const converted = feature(
-            value as Topology,
-            object as GeometryObject
-          );
-          for (const current of converted.type === 'FeatureCollection'
-            ? converted.features
-            : [converted])
-            features.push(current);
-        }
-      } else if (
-        value?.type === 'FeatureCollection' &&
-        Array.isArray(value.features)
-      )
-        features = value.features;
-      else throw Error('対応していない地図データ形式です。');
+      if (data.maxVisible) maxVisible = data.maxVisible;
+      const features = (
+        await Promise.all((data.urls as string[]).map(loadFeatures))
+      ).flat();
       records = features
         .filter((f) => f.geometry)
         .map((f) => ({ feature: f, bounds: geometryBounds(f.geometry) }))
@@ -97,7 +104,7 @@ scope.onmessage = async ({ data }) => {
           record.bounds[2] >= w &&
           record.bounds[1] <= n &&
           record.bounds[3] >= s,
-        MAX_VISIBLE
+        maxVisible
       );
       scope.postMessage({
         type: 'view',

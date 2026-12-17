@@ -129,7 +129,7 @@ export function GeoSpatialLeafletMap({
           const node = document.createElement('span');
           const people = (value: unknown) =>
             Number(value).toLocaleString('ja-JP', isDistrict ? { maximumFractionDigits: 1 } : undefined);
-          node.textContent = `${isDistrict ? '500mメッシュ' : 'メッシュ'} ${String(p?.id)}｜2020年 ${people(p?.p2020)}人 → 2050年 ${people(p?.p2050)}人｜人口変化 ${typeof p?.change === 'number' ? p.change.toFixed(1) + '%' : '算出不可'}${isDistrict ? `｜${DISTRICT_CHANGE_LEVEL_LABELS[Number(p?.level)] ?? ''}（2050年の推計）` : !isLand ? (p?.included ? '｜今回の浸水包含判定：内' : '｜今回の浸水包含判定：外（安全を意味しません）') : ''}`;
+          node.textContent = `${isDistrict ? '500mメッシュ' : 'メッシュ'} ${String(p?.id)}｜2020年 ${people(p?.p2020)}人 → 2050年 ${people(p?.p2050)}人｜人口変化 ${typeof p?.change === 'number' ? p.change.toFixed(1) + '%' : '算出不可'}${isDistrict ? `｜${DISTRICT_CHANGE_LEVEL_LABELS[Number(p?.level)] ?? ''}（2050年の推計）` : !isLand ? (p?.included ? '｜中心点が浸水想定区域の中' : '｜中心点が今回の区域データの外（安全を意味しません）') : ''}`;
           layer.bindTooltip(node, { sticky: true });
           layer.bindPopup(node.cloneNode(true) as HTMLElement);
         }}

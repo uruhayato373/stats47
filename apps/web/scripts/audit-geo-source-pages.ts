@@ -10,17 +10,21 @@ import { findGeoSourcePage } from '@stats47/data-configs/geo';
 import { GIS_DATASETS_BY_ID } from '@stats47/gis/mlit-ksj';
 import { chromium } from 'playwright';
 
+import { datasetDir } from "../../../config/datasets.mjs";
 import {
   parseGeoSourceCatalog,
   parseGeoSourceItem,
   type GeoSourceItem,
 } from '../src/features/geo-analysis/lib/geo-source-catalog';
-import { findGeoSourceInitialAsset } from '../src/features/geo-analysis/lib/geo-source-initial-asset';
+import {
+  findGeoSourceCombinedView,
+  findGeoSourceInitialAsset,
+} from '../src/features/geo-analysis/lib/geo-source-initial-asset';
+import { withReadableGeoSourceLabels } from '../src/features/geo-analysis/lib/geo-source-label';
 import { getGeoSourceNavigation } from '../src/features/geo-analysis/lib/geo-source-navigation';
 
 import type { FeatureCollection, GeoJsonProperties } from 'geojson';
 import type { Topology, GeometryObject } from 'topojson-specification';
-import { datasetDir } from "../../../config/datasets.mjs";
 
 const root = process.cwd();
 const statePath = path.join(root, `${datasetDir("geo.sources")}/source-pages.json`);
@@ -213,7 +217,7 @@ async function main() {
       const errors: string[] = [];
       page.on('pageerror', (error) => errors.push(error.message));
       try {
-        const item = parseGeoSourceItem(
+        const catalogItem = parseGeoSourceItem(
           load(
             path.join(
               root,
@@ -221,9 +225,14 @@ async function main() {
             )
           )
         );
-        if (!item) throw new Error('地図の配布一覧を確認できません');
+        if (!catalogItem) throw new Error('地図の配布一覧を確認できません');
+        // 画面はファイル名を読める区画名に直して出す。照合も同じ名前で行う
+        const item = withReadableGeoSourceLabels(catalogItem);
         const asset = representative(item);
-        const automatic = findGeoSourceInitialAsset(item.assets) !== null;
+        // 全ファイルをまとめて開くページは、代表の 1 区画を選び直して確かめる
+        const automatic =
+          findGeoSourceInitialAsset(item.assets) !== null &&
+          findGeoSourceCombinedView(entry.dataId) === null;
         const hasSelection = item.assets.length > 1 || !automatic;
         const content = findGeoSourcePage(entry.dataId, entry.version);
         const [initialResponse, response] = await Promise.all([
@@ -267,7 +276,9 @@ async function main() {
             .waitFor();
           [dataResponse] = await Promise.all([
             page.waitForResponse(
-              (r) => r.url().includes(`/api/geo/source/${entry.dataId}/`),
+              (r) =>
+                r.url().includes(`/api/geo/source/${entry.dataId}/`) &&
+                new URL(r.url()).searchParams.get('file') === asset.key,
               { timeout: 180_000 }
             ),
             page
@@ -537,7 +548,8 @@ async function main() {
                 [...document.querySelectorAll('[role="status"]')].some(
                   (element) => element.textContent?.startsWith('区画内 ')
                 ),
-              nextAsset.label
+              withReadableGeoSourceLabels({ ...nextItem, assets: [nextAsset] })
+                .assets[0].label
             );
           }
           if ((await page.evaluate(() => performance.timeOrigin)) !== origin)

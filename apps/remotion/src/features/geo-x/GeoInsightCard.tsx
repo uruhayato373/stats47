@@ -533,7 +533,7 @@ export const GeoInsightCard: React.FC<GeoInsightCardProps> = ({
               fontSize: 20,
             }}
           >
-            GeoAI地域分析
+            地域分析
           </span>
           <span
             style={{

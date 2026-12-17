@@ -29,12 +29,6 @@ export function isGeoSpatialView(
   );
 }
 
-export const LOW_ELEVATION_POPULATION_LEGEND =
-  '2020年人口：灰＝0人、薄青＝100人未満、青＝1,000人未満、濃青＝5,000人未満、最濃＝5,000人以上（1kmメッシュあたり）。';
-
-export const POPULATION_LEGEND =
-  '人口変化：青緑＝維持・増加、青＝15%未満減少、橙＝15〜30%減少、赤＝30%以上減少、灰＝基準人口0。';
-
 export function landPointCategory(
   detail: Extract<GeoAnalysisPrefDetail, { slug: 'population-land-price' }>,
   index: number,
@@ -384,9 +378,9 @@ export function spatialAuditRows(
     if (detail.status !== 'available') return [{ label: '土砂災害警戒区域の人口と施設', value: '対象外', meta: detail.reason }];
     const s=detail.summary, people=(v:number)=>(v/10000).toLocaleString('ja-JP',{maximumFractionDigits:4});
     return [
-      { label: '入力面外 + 警戒のみ + 特別 = 基準人口', value: scaledPeopleValue(s.totalScaled), meta: s.exclusiveScaled.map(people).join(' + ') },
-      { label: '市町村役場等：入力面外 + 警戒のみ + 特別 = 全施設', value: `${s.facilities.administrative.totalScaled}施設`, meta: s.facilities.administrative.exclusiveScaled.join(' + ') },
-      { label: '公的集会施設：入力面外 + 警戒のみ + 特別 = 全施設', value: `${s.facilities.meeting.totalScaled}施設`, meta: s.facilities.meeting.exclusiveScaled.join(' + ') },
+      { label: '区域データの外 + 警戒区域のみ + 特別警戒区域 = 基準人口', value: scaledPeopleValue(s.totalScaled), meta: s.exclusiveScaled.map(people).join(' + ') },
+      { label: '市町村役場等：区域データの外 + 警戒区域のみ + 特別警戒区域 = 全施設', value: `${s.facilities.administrative.totalScaled}施設`, meta: s.facilities.administrative.exclusiveScaled.join(' + ') },
+      { label: '公的集会施設：区域データの外 + 警戒区域のみ + 特別警戒区域 = 全施設', value: `${s.facilities.meeting.totalScaled}施設`, meta: s.facilities.meeting.exclusiveScaled.join(' + ') },
     ];
   }
   if (detail.slug === 'population-public-facility-access')

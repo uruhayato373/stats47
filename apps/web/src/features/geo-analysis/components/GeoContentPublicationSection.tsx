@@ -46,7 +46,7 @@ export function GeoContentPublicationSection({
             入力から結論まで
           </p>
           <p className="mt-1 text-lg font-bold">
-            47県・合計の検算 {manifest.quality.conservationChecks}/47
+            {manifest.quality.conservationChecks}県で合計の一致を確認
           </p>
           <p className="mt-1 text-xs text-muted-foreground">
             {new Set(manifest.inputs.map(input => input.layerId)).size}レイヤー・{manifest.inputs.length}入力ファイル / {manifest.stages.length}段階 / 最大
@@ -64,7 +64,7 @@ export function GeoContentPublicationSection({
             空間処理の読み方
           </Link>
           <p className="mt-1 text-xs text-muted-foreground">
-            包含・距離・集計の条件を確認
+            区域に入るかどうか・距離・集計の条件を確認
           </p>
         </SurfaceCard>
         <SurfaceCard>
@@ -92,7 +92,7 @@ export function GeoContentPublicationSection({
                 className="font-medium text-primary underline"
                 href={geoAnalysisPublicDataUrl(aggregateKey)}
               >
-                47都道府県の集計JSON
+                47都道府県の集計（JSON）
               </ExternalAnchor>
             </li>
             <li>
@@ -100,7 +100,7 @@ export function GeoContentPublicationSection({
                 className="font-medium text-primary underline"
                 href={geoAnalysisPublicDataUrl(manifestKey)}
               >
-                入力SHA・処理・検算manifest
+                入力ファイルの指紋（SHA-256）・処理・検算の記録（JSON）
               </ExternalAnchor>
             </li>
             <li>
@@ -119,7 +119,7 @@ export function GeoContentPublicationSection({
                 className="font-medium text-primary underline"
                 href={geoAnalysisPublicDataUrl(detailKey)}
               >
-                初期表示県の途中artifact JSON
+                初期表示県の途中データ（JSON）
               </ExternalAnchor>
             </li>
           </ul>
@@ -128,10 +128,10 @@ export function GeoContentPublicationSection({
         <div>
           <h3 className="text-sm font-bold">検証の順序</h3>
           <ol className="mt-2 space-y-2 text-sm text-muted-foreground">
-            <li>1. manifestで入力キー・版・SHA-256を確認</li>
-            <li>2. 選択県の途中artifactで空間判定を確認</li>
+            <li>1. 検算の記録で、入力データの版と入力ファイルの指紋（SHA-256）を確認</li>
+            <li>2. 選んだ県の途中データで、地点・メッシュごとの判定を確認</li>
             <li>3. 県別の合計が全国と一致し、47県がそろっているかを確認</li>
-            <li>4. 最終集計JSONと画面の値を照合</li>
+            <li>4. 集計のデータと画面の値が同じことを確認</li>
           </ol>
         </div>
       </div>

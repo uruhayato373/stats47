@@ -16,7 +16,10 @@ import {
 import { ContentDisclosure } from '@/components/content';
 import { SurfaceCard } from '@/components/surface';
 
-import { findGeoSourceInitialAsset } from '../lib/geo-source-initial-asset';
+import {
+  findGeoSourceCombinedView,
+  findGeoSourceInitialAsset,
+} from '../lib/geo-source-initial-asset';
 
 import type { GeoSourceItem } from '../lib/geo-source-catalog';
 import type { GeoSourceField } from '@stats47/data-configs/geo';
@@ -32,6 +35,8 @@ const SourceMap = dynamic(
     ),
   }
 );
+/** 全ファイルをまとめて描く表示の選択値 */
+const ALL_ASSETS = 'all';
 const subscribe = () => () => {};
 export function GeoSourceExplorer({
   item,
@@ -48,28 +53,55 @@ export function GeoSourceExplorer({
     () => true,
     () => false
   );
+  const combinedView = findGeoSourceCombinedView(item.dataId);
   const [initialIndex] = useState(() => {
     const asset = findGeoSourceInitialAsset(item.assets);
     return asset ? item.assets.indexOf(asset) : null;
   });
   const [query, setQuery] = useState('');
-  const [selected, setSelected] = useState(String(initialIndex ?? 0));
-  const [opened, setOpened] = useState<number | null>(initialIndex);
+  const [selected, setSelected] = useState(
+    combinedView ? ALL_ASSETS : String(initialIndex ?? 0)
+  );
+  const [opened, setOpened] = useState<number | typeof ALL_ASSETS | null>(
+    combinedView ? ALL_ASSETS : initialIndex
+  );
   const [attempt, setAttempt] = useState(0);
   const [page, setPage] = useState(Math.floor((initialIndex ?? 0) / 100));
   const filtered = item.assets
     .map((asset, index) => ({ asset, index }))
     .filter(({ asset }) =>
-      asset.label.toLowerCase().includes(query.trim().toLowerCase())
+      // 区画名のほか、配布ファイルの名前 (データと版の置き場を除く) でも探せる
+      `${asset.label} ${asset.key.split('/').slice(4).join('/')}`
+        .toLowerCase()
+        .includes(query.trim().toLowerCase())
     );
+  // まとめて見る選択肢は、絞り込んでいないときだけ先頭に出す
+  const showAllOption = combinedView !== null && query.trim() === '';
+  const allSelected = showAllOption && selected === ALL_ASSETS;
   const visible = filtered.slice(page * 100, (page + 1) * 100);
   const selection =
     visible.find(({ index }) => String(index) === selected) ?? visible[0];
+  const options = [
+    ...(showAllOption ? [{ value: ALL_ASSETS, label: combinedView.label }] : []),
+    ...visible.map(({ asset, index }) => ({
+      value: String(index),
+      label: asset.label,
+    })),
+  ];
+  const selectedBytes = allSelected
+    ? item.assets.reduce((sum, asset) => sum + asset.bytes, 0)
+    : (selection?.asset.bytes ?? 0);
+  const openedAssets =
+    opened === null
+      ? []
+      : opened === ALL_ASSETS
+        ? item.assets
+        : [item.assets[opened]];
   const showSelection = item.assets.length > 1 || initialIndex === null;
   return (
     <SurfaceCard
       className="space-y-2 p-3"
-      data-geo-asset={opened === null ? undefined : item.assets[opened].key}
+      data-geo-asset={openedAssets[0]?.key}
     >
       {showSelection && (
         <ContentDisclosure
@@ -102,11 +134,10 @@ export function GeoSourceExplorer({
               地図で見る配布区画（{filtered.length}件）
             </label>
             <Select
-              value={selection ? String(selection.index) : ''}
-              items={visible.map(({ asset, index }) => ({
-                value: String(index),
-                label: asset.label,
-              }))}
+              value={
+                allSelected ? ALL_ASSETS : selection ? String(selection.index) : ''
+              }
+              items={options}
               onValueChange={(value) => {
                 if (value !== null) setSelected(value);
               }}
@@ -119,9 +150,9 @@ export function GeoSourceExplorer({
                 <SelectValue placeholder="一致する配布区画がありません" />
               </SelectTrigger>
               <SelectContent>
-                {visible.map(({ asset, index }) => (
-                  <SelectItem key={index} value={String(index)}>
-                    {asset.label}
+                {options.map((option) => (
+                  <SelectItem key={option.value} value={option.value}>
+                    {option.label}
                   </SelectItem>
                 ))}
               </SelectContent>
@@ -151,9 +182,9 @@ export function GeoSourceExplorer({
           </div>
           {selection ? (
             <p className="wrap-break-word text-xs text-muted-foreground">
-              選択中：{selection.asset.label}／約
-              {(selection.asset.bytes / 1024 / 1024).toFixed(1)}{' '}
-              MB。複数の区画を一度に読み込まず、選んだ区画を表示します。
+              選択中：{allSelected ? combinedView.label : selection.asset.label}／約
+              {(selectedBytes / 1024 / 1024).toFixed(1)}{' '}
+              MB。選んだ区画だけを読み込んで表示します。
             </p>
           ) : (
             <p role="status" className="text-sm">
@@ -165,7 +196,7 @@ export function GeoSourceExplorer({
             className="min-h-11"
             onClick={() => {
               if (!selection) return;
-              setOpened(selection.index);
+              setOpened(allSelected ? ALL_ASSETS : selection.index);
               setAttempt((n) => n + 1);
             }}
           >
@@ -176,8 +207,16 @@ export function GeoSourceExplorer({
       {opened !== null && (
         <SourceMap
           key={`${opened}-${attempt}`}
-          url={`/api/geo/source/${item.dataId}/${opened}?file=${encodeURIComponent(item.assets[opened].key)}`}
-          label={item.assets[opened].label}
+          urls={openedAssets.map(
+            (asset) =>
+              `/api/geo/source/${item.dataId}/${item.assets.indexOf(asset)}?file=${encodeURIComponent(asset.key)}`
+          )}
+          combinedView={opened === ALL_ASSETS ? combinedView : null}
+          label={
+            opened === ALL_ASSETS && combinedView
+              ? combinedView.label
+              : openedAssets[0].label
+          }
           fields={fields}
           classification={classification}
         />

@@ -27,8 +27,9 @@ import { navSurfaceProps } from '@/lib/analytics/events';
 
 import { fetchGeoLayerAction } from '../actions';
 import { GEO_CROSS_ANALYSIS_CONFIGS } from '../lib/geo-cross-analysis';
-import { populationLayerColor, type GeoLayerData } from '../lib/geo-layer-data';
+import { POPULATION_COUNT_LEGEND } from '../lib/geo-map-legend';
 
+import type { GeoLayerData } from '../lib/geo-layer-data';
 import type { GeoLayer } from '@stats47/data-configs/geo';
 import type { GeoAnalysisEvidenceManifest } from '@stats47/gis';
 
@@ -183,22 +184,16 @@ export function GeoLayerExplorer({
       </div>
       <p className="mb-3 text-sm leading-relaxed">
         {layer.kind === 'population'
-          ? `${year}年人口（人/1kmメッシュ）。青が濃いほど人口が多く、灰色は0人です。`
+          ? `${year}年人口（人/1kmメッシュ）。青が濃いほど人口が多いことを示します。灰色はデータの値が0人のメッシュ、色の無い場所はデータに収録が無い場所です。`
           : layer.kind === 'land-price'
             ? '紫の点：住宅地の標準地点。点の色・大きさは価格の高低を表しません。'
             : '白い点：駅代表点。点の数は原典の駅施設数や路線数とは異なります。'}
       </p>
       {layer.kind === 'population' && (
         <ChartLegend
-          label="人口の凡例"
+          label={`${POPULATION_COUNT_LEGEND.label}の凡例`}
           className="mb-4"
-          items={[
-            { value: 0, label: '0人' },
-            { value: 1, label: '1〜99人' },
-            { value: 100, label: '100〜999人' },
-            { value: 1000, label: '1,000〜4,999人' },
-            { value: 5000, label: '5,000人以上' },
-          ].map((item) => ({ key: String(item.value), label: item.label, color: populationLayerColor(item.value) }))}
+          items={POPULATION_COUNT_LEGEND.items}
         />
       )}
       <SingleSelectToggleGroup

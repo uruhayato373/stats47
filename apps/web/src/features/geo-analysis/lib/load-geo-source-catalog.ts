@@ -7,6 +7,7 @@ import {
   parseGeoSourceCatalog,
   parseGeoSourceItem,
 } from './geo-source-catalog';
+import { withReadableGeoSourceLabels } from './geo-source-label';
 
 export async function loadGeoSourceCatalog() {
   try {
@@ -43,7 +44,7 @@ export async function loadGeoSourceItem(dataId: string) {
       await fetchFromR2AsJson<unknown>(`app/geo/datasets/${dataId}/item.json`)
     );
     return item?.dataId === dataId && item.version === meta.latestVersion
-      ? item
+      ? withReadableGeoSourceLabels(item)
       : null;
   } catch {
     return null;

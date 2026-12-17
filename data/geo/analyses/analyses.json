@@ -208,8 +208,8 @@
         }
       ],
       "spatialOperations": [
-        "同県の豪雪/特別豪雪区域の和集合と250mメッシュ中心包含",
-        "人口3区分の整数保存、格子の完全包含/交差、GRS80面積と等積投影面積の検算"
+        "豪雪・特別豪雪の指定区域をまとめ、同じ県の250mメッシュの中心が入るかを判定",
+        "人口の3区分の合計、区画の全体が入る場合と一部だけ重なる場合の人口、2通りの方法で測った区域の面積を検算"
       ],
       "primaryMetricKey": "designatedCenterPopulationShare",
       "metricKeys": [
@@ -251,15 +251,15 @@
         },
         {
           "id": "ksj-a33-landslide-polygons",
-          "label": "A33-25指定済み区域面（京都府除外）",
+          "label": "土砂災害の指定区域（2025年度版・京都府を除く）",
           "geometry": "polygon",
           "role": "calculation-input",
           "usedInCalculation": true
         }
       ],
       "spatialOperations": [
-        "警戒・特別警戒×3現象の面の和集合と全国の点包含、原典県コードへ集計",
-        "人口・施設群の排他的3区分と格子感度を検算。京都府は全曝露値null、総計は対象46県。"
+        "警戒・特別警戒の区域を3種類の災害ごとにまとめ、人口メッシュの中心と施設の地点が入るかを全国で判定し、元データの県コードで集計",
+        "人口と施設を重なりのない3区分に分け、合計が元の数に一致することを確認。京都府は対象外で、合計は46県分"
       ],
       "primaryMetricKey": "exposedCenterPopulationShare",
       "metricKeys": [

@@ -53,7 +53,7 @@ export async function AreaGeoInsightsSection({ areaCode, areaName }: Props) {
         {items.map(({ item, row, metric, manifest }) => (
           <SurfaceCard key={item.contentId}>
             <p className="text-xs text-muted-foreground">
-              合計の検算 {manifest.quality.conservationChecks}/47県
+              {manifest.quality.conservationChecks}県で合計の一致を確認済み
             </p>
             <h3 className="mt-1 font-bold">{metric.label}</h3>
             <p className={cn(STAT_VALUE_CLASS, "mt-3")}>

@@ -41,10 +41,9 @@ import {
   GEO_CROSS_ANALYSIS_CONFIGS,
   type GeoCrossAnalysisSlug,
 } from '../lib/geo-cross-analysis';
+import { geoMapLegends } from '../lib/geo-map-legend';
 import {
   PUBLIC_FACILITY_GROUPS,
-  PUBLIC_FACILITY_BAND_LABELS,
-  PUBLIC_FACILITY_BAND_COLORS,
   type PublicFacilityGroup,
 } from '../lib/geo-public-facility-evidence';
 import {
@@ -53,8 +52,6 @@ import {
   districtChangeMunicipalityTable,
   districtChangeSensitivityTable,
   isGeoSpatialView,
-  LOW_ELEVATION_POPULATION_LEGEND,
-  POPULATION_LEGEND,
   spatialAuditRows,
   type SpatialView,
 } from '../lib/geo-spatial-evidence';
@@ -318,7 +315,7 @@ function GeoSpatialEvidenceExplorerState({
           </TabsTrigger>
           {hasFacilities ? (
             <TabsTrigger value="facilities" className="min-h-11">
-              県内の原典施設
+              県内の公共施設
             </TabsTrigger>
           ) : null}
           <TabsTrigger value="overlap" className="min-h-11">
@@ -351,23 +348,19 @@ function GeoSpatialEvidenceExplorerState({
                 <SpatialMap detail={detail} view={stage} />
               )
             ) : null}
+            {geoMapLegends(slug, stage).map(({ label, items }) => (
+              <div key={label} className="mt-3">
+                <p className="text-xs font-medium">{label}</p>
+                <ChartLegend label={`${label}の凡例`} className="mt-1 gap-x-3 text-xs" items={items} />
+              </div>
+            ))}
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               {stage === 'population'
-                ? slug === 'population-low-elevation' ? LOW_ELEVATION_POPULATION_LEGEND : landslide ? '2020年基準人口：薄青＝100人未満、青＝100〜999人、濃青＝1,000人以上。' : slug === 'population-snow-designation' ? '2020年基準人口：薄青＝100人未満、青＝100〜999人、濃青＝1,000人以上。灰色の輪郭は指定境界を横切る格子です。' : POPULATION_LEGEND
+                ? slug === 'population-snow-designation' ? '濃い輪郭は、指定区域の境界を横切る区画です。' : landslide ? '色の無い場所は、人口が0人か、人口のデータに収録が無い場所です。' : '色の無い場所は、人口のデータに収録が無い場所です。'
                 : stage === 'facilities'
-                  ? landslide ? '行政施設と公的集会施設の原典地点を全件表示します。施設の種類と指定区域への包含をタップして確認できます。' : '選択県の原典施設を全件表示します。施設群を切り替えて確認できます。白い点は2022年4月の施設地点です。'
+                  ? landslide ? '行政施設と公的集会施設の地点を全件表示します。点をタップすると、施設の種類と、指定区域の中かどうかを確認できます。' : '選んだ県の施設を全件表示します。施設群を切り替えて確認できます。白い点は2022年4月の施設地点です。'
                   : config.overlapLegend}
             </p>
-            {publicFacility && stage === 'overlap' ? (
-              <ChartLegend
-                label="距離帯の凡例"
-                className="mt-2 gap-x-3 text-xs"
-                items={PUBLIC_FACILITY_BAND_LABELS.map((label, band) => ({
-                  label,
-                  color: PUBLIC_FACILITY_BAND_COLORS[band],
-                }))}
-              />
-            ) : null}
             <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
               {config.mapLimit}{' '}
               地図は拡大・移動できます。地点・メッシュの値はタップでも確認できます。
@@ -408,9 +401,8 @@ function GeoSpatialEvidenceExplorerState({
           </StatTileGrid>
         ) : null}
         <p className="mt-3 text-sm text-muted-foreground">
-          {landslide ? '対象46県（京都府除外）の途中データと県別集計を照合（' : '全47県の途中データと県別集計を照合（'}
-          {manifest.quality.conservationChecks}
-          /{landslide ? 46 : 47}）。表示の人数は丸めているため足し算に1人程度の差が出ることがあります。検算は丸め前の値で行います。
+          {landslide ? '対象46県（京都府除外）の途中データと県別集計を照合し、' : '全47県の途中データと県別集計を照合し、'}
+          {manifest.quality.conservationChecks}県で合計が一致することを確認しました。表示の人数は丸めているため足し算に1人程度の差が出ることがあります。検算は丸め前の値で行います。
         </p>
       </PanelGrid>
       {detail && !loading && detail.slug === 'population-district-change' ? (

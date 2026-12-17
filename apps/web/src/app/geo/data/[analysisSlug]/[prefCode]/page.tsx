@@ -116,8 +116,8 @@ function previewRows(detail: GeoAnalysisPrefDetail): Array<{
   kind: string;
   value: string;
 }> {
-  if (detail.slug === 'population-landslide-exposure') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250m人口メッシュ・土砂災害指定区域の中心包含',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${m[3]&56?'特別警戒':m[3]?'警戒のみ':'今回の入力面外'}`}));
-  if (detail.slug === 'population-snow-designation') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250m人口メッシュ・豪雪中心包含',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${['入力区域外','通常豪雪','特別豪雪'][m[3]]}${m[4]&16?' / 指定境界を横切る格子':''}`}));
+  if (detail.slug === 'population-landslide-exposure') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250mメッシュ人口・土砂災害の指定区域',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${m[3]&56?'特別警戒区域':m[3]?'警戒区域のみ':'区域データの外'}`}));
+  if (detail.slug === 'population-snow-designation') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250mメッシュ人口・豪雪の指定区域',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${['区域データの外','通常豪雪','特別豪雪'][m[3]]}${m[4]&16?' / 指定区域の境界を横切る区画':''}`}));
   if (detail.slug === 'population-district-change')
     return detail.meshes.slice(0, 20).map((mesh) => ({
       id: mesh[0],
@@ -192,7 +192,7 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
       <PageHeader
         title={`${detail.areaName}｜${config.shortTitle}`}
         description="地図上の判定と集計の根拠を確認できます。地点・メッシュの全件データと、使用した一次資料の情報も取得できます。"
-        stats={`詳細地域 ${manifest.quality.detailAreas}/47 ・ 合計一致の検算 ${manifest.quality.conservationChecks}/47`}
+        stats={`県別の途中データ ${manifest.quality.detailAreas}県 ・ ${manifest.quality.conservationChecks}県で合計の一致を確認`}
       />
 
       <GeoSpatialEvidenceExplorer
@@ -258,7 +258,7 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
               className="font-medium text-primary underline"
               href={geoAnalysisPublicDataUrl(detailKey)}
             >
-              {detail.areaName}の途中artifact JSON
+              {detail.areaName}の途中データ（JSON）
             </ExternalAnchor>
           </li>
           <li>
@@ -268,7 +268,7 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
                 `app/geo/${analysisSlug}/item.json`
               )}
             >
-              47都道府県aggregate JSON
+              47都道府県の集計（JSON）
             </ExternalAnchor>
           </li>
           <li>
@@ -290,7 +290,7 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
                   className="font-medium text-primary underline"
                   href={geoAnalysisPublicDataUrl(output.key)}
                 >
-                  この県の全原典施設・検証済みJSON
+                  この県の全施設データ（検証済み・JSON）
                 </ExternalAnchor>
               </li>
             ))}
@@ -299,7 +299,7 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
               className="font-medium text-primary underline"
               href={`${hrefFor('geo', { analysisSlug })}?pref=${prefCode}#article-data`}
             >
-              公開Geo分析へ戻る
+              地域分析のページへ戻る
             </Link>
           </li>
           <li>

@@ -142,7 +142,7 @@ export function GeoLandslideLeafletMap({
           }
           onEachFeature={(f, l) => {
             const n = document.createElement('span');
-            n.textContent = `${f.properties?.name}｜${f.properties?.kind}｜${Number(f.properties?.mask) ? '原典地点が指定区域面内' : '原典地点が入力面外（安全を示さない）'}`;
+            n.textContent = `${f.properties?.name}｜${f.properties?.kind}｜${Number(f.properties?.mask) ? '指定区域の中' : '区域データの外（安全を示さない）'}`;
             l.bindTooltip(n);
           }}
         />
