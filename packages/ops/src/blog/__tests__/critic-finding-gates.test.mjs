@@ -13,7 +13,7 @@ import { datasetPath } from '../../../../../config/datasets.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../../../../..');
 const BLOG = path.resolve(__dirname, '..');
-const types = JSON.parse(fs.readFileSync(path.join(ROOT, '.claude/config/critic-finding-types.json'), 'utf8')).types;
+const types = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath('agent.critic-finding-types')), 'utf8')).types;
 const gates = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath('blog.critic-finding-gates')), 'utf8')).types;
 
 /** 台帳を検査する純粋関数。壊した入力で落ちることを下で固定する */

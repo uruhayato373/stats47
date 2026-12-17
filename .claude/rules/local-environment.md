@@ -483,7 +483,7 @@ Claude のスケジュール済みタスク `stats47-daily` (毎朝 `scripts/sch
 2026-12-03 に launchd `com.stats47.daily-task` から移した。旧登録は `daily-task.sh uninstall` で外す)。どちらも毎朝
 日次計測、日次の限定掃除、30日ごとの容量監査を実行する。Mac では別に `git maintenance start` を 1 回実行して
 git自身のcommit-graph・prefetch・incremental repackを登録する (2026-09-14にpackが25個・loose 6,286個まで
-溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避け、上限15分で終了する。
+溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避ける。Mac の日次の枠は各段を 60 分で打ち切る (`packages/ops/src/daily-task/daily-task.mjs` の `STEP_TIMEOUT_MS`)。「15 分で終了」は実装に無い (2026-12-17 に確認)。
 ログイン中かつ端末が稼働できるときの処理であり、電源OFF中は実行されない。通知はCodexの
 「stats47 ローカル資源の点検結果を確認」が結果を読み、新しい異常・意味のある変化・復旧時だけ行う。
 

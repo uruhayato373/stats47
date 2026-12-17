@@ -4,8 +4,11 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { datasetPath } from '../../../../config/datasets.mjs';
+
+// 起動した場所ではなくファイルの位置から決める (他のテーマの ingest と同じ)
+const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
 
 /** Only the two symbols explicitly documented for this snapshot are accepted. */
 export function parseApplicabilityMarker(value) {
@@ -35,7 +38,7 @@ export async function main() {
       const i = args.indexOf(key);
       return i < 0 ? fallback : args[i + 1];
     };
-  const repo = path.resolve(option('--repo-root', process.cwd())),
+  const repo = path.resolve(option('--repo-root', REPO_ROOT)),
     code = path.resolve(option('--code-root', repo)),
     require = createRequire(path.join(repo, 'package.json'));
   const { parse: parseCsv } = require('csv-parse/sync');
@@ -85,11 +88,11 @@ export async function main() {
     };
   for (const pin of S.files) read(pin.filename);
   const rows = (name) =>
-    parseCsv(new TextDecoder('utf-8', { fatal: true }).decode(read(name)), {
+    /** @type {any[][]} */ (parseCsv(new TextDecoder('utf-8', { fatal: true }).decode(read(name)), {
       bom: true,
       skip_empty_lines: true,
       relax_column_count: false,
-    });
+    }));
   const meta = rows('municipality-meta.csv'),
     prefMeta = rows('pref-meta.csv');
   assert.equal(meta.length, S.expected.catalogMunicipalities);
@@ -195,10 +198,10 @@ export async function main() {
   const bool = parseApplicabilityMarker;
   const partitionProof = [],
     originalCoverage = [];
-  for (const [kind, headers] of [
+  for (const [kind, headers] of /** @type {[string, string[]][]} */ ([
     ['emergency', emergencyHeaders],
     ['shelter', shelterHeaders],
-  ]) {
+  ])) {
     const all = rows(`${kind}-national.csv`);
     assert.deepEqual(all.shift(), headers);
     const seen = new Set(),

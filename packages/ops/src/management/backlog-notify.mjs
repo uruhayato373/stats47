@@ -6,6 +6,8 @@
  * - カードの本文は送らない。送るのは題名・ID・期日・枚数だけで、題名に金額・連絡先・鍵らしい文字列があれば ID だけにする。
  */
 
+import { datasetPath } from "../../../../config/datasets.mjs";
+
 /** 種類 → webhook の環境変数とチャンネル (チャンネルは webhook 側で決まる。ここは説明用) */
 export const CHANNELS = {
   decisions: { env: "SLACK_WEBHOOK_DECISIONS", channel: "#stats47-判断待ち" },
@@ -14,7 +16,7 @@ export const CHANNELS = {
 };
 
 /** 明細から原票へたどる先。行番号は日々ずれるので、ID で検索してもらう */
-const CARDS_URL = "https://github.com/uruhayato373/stats47/blob/develop/.claude/todo/backlog.md";
+const CARDS_URL = `https://github.com/uruhayato373/stats47/blob/develop/${datasetPath("agent.todo-backlog")}`;
 
 /** 1 通に並べる作業の上限 (判断の依頼は集計側が 5 件に絞る) */
 const ITEMS_MAX = 10;

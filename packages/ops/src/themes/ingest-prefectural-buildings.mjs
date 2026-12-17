@@ -352,7 +352,7 @@ export function parsePropertyRows(matrix, { nationalPins = true } = {}) {
     }
   }
   let subtotalChecks = 0;
-  for (const [target, children] of [
+  for (const [target, children] of /** @type {[string, string[]][]} */ ([
     [
       "11",
       Array.from({ length: 10 }, (_, i) => String(i + 1).padStart(2, "0")),
@@ -360,7 +360,7 @@ export function parsePropertyRows(matrix, { nationalPins = true } = {}) {
     ["16", ["12", "13", "14", "15"]],
     ["21", ["17", "18", "19", "20"]],
     ["26", ["22", "23", "24", "25"]],
-  ]) {
+  ])) {
     for (const [body, record] of sections.get(target))
       for (let c = 0; c < record.values.length; c++) {
         assert.equal(

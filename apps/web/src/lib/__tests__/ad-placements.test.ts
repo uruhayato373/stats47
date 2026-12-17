@@ -252,17 +252,13 @@ describe('広告の枠の台帳 (data/affiliate/ledger/placements.json)', () => 
     expect(JSON.stringify(placements)).not.toContain('(80px)');
   });
 
-  it('自動広告は 2026-11-04 からオンなので、手順書・agent・台帳の注記にオフとは書かない', () => {
-    for (const rel of ['.claude/skills/analytics/adsense-improvement/SKILL.md', '.claude/agents/affiliate-manager.md', '.codex/agents/affiliate-manager.toml']) {
-      expect(read(rel), rel).not.toMatch(/自動広告[・、]広告インテントはオフ|現在はオフ/);
-    }
+  it('自動広告は 2026-11-04 からオン (手順書・agent の文面は ads-docs-contract.test.mjs が見る)', () => {
     expect(read('apps/web/src/lib/google-adsense/constants.ts')).toContain('自動広告は 2026-11-04 から');
   });
 
-  it('320×100 は規約の正式サイズだが受け入れる枠が無い (台帳は undecided・規約の表も同じ)', () => {
+  it('320×100 は規約の正式サイズだが受け入れる枠が無い (台帳は undecided。規約の表は ads-docs-contract.test.mjs が見る)', () => {
     const size = placements.sizes.find((s) => s.size === '320x100');
     expect(size?.status).toBe('undecided');
     for (const type of placements.slotTypes) expect((type as { accepts: string[] }).accepts, type.id).not.toContain('320x100');
-    expect(read('.claude/rules/affiliate-ads-standards.md')).toMatch(/\| モバイル横長 \| \*\*320×100\*\* \| モバイル枠 \(今は受け入れる枠が無い/);
   });
 });

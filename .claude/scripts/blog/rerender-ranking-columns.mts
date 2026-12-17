@@ -12,7 +12,7 @@
  * - title/subtitle/unit/source は json から継承。palette は json になければ既定 (red/blue)。
  *
  * 出力: staging .local/r2/app/blog/<slug>/data/<base>.svg (json/source.json は不変)
- * R2 反映: push-r2-wrangler.ts app/blog --apply
+ * R2 反映: CI で packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog/<slug> (一覧失敗・正本の上書き・読み戻しの止めがある。push-r2-wrangler.ts にはその止めが無いので使わない。書込資格は CI のみ)
  *
  *   npx tsx .claude/scripts/blog/rerender-ranking-columns.mts --probe-only
  *   npx tsx .claude/scripts/blog/rerender-ranking-columns.mts            # staging 書込

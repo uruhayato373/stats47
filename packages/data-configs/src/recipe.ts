@@ -342,7 +342,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
         ? { years, estatParams, areaAxis: buildAreaAxisOp(sup.source.areaAxis) }
         : { years, estatParams };
     })
-    .filter((sup): sup is { years: number[]; estatParams: EstatQueryParams; areaAxis?: AreaAxisOp } => sup !== undefined);
+    .filter((sup) => sup !== undefined) as { years: number[]; estatParams: EstatQueryParams; areaAxis?: AreaAxisOp }[];
   if (supplements.length > 0) ops.supplements = supplements;
 
   // 計算型 (fetcherKey:"calculated") — 分子・分母から作る値。

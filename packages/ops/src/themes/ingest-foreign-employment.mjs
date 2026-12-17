@@ -132,14 +132,14 @@ async function main() {
   const tableSource = await readPinnedSource(SOURCE.tablePdf, options['source-dir']);
   const definitionSource = await readPinnedSource(SOURCE.definitionPdf, options['source-dir']);
   const workbook = new ExcelJS.Workbook();
-  await workbook.xlsx.load(workbookSource.bytes);
+  await workbook.xlsx.load(/** @type {any} */ (workbookSource.bytes));
   const run = promisify(execFile);
   const table = await run('pdftotext', ['-layout', tableSource.path, '-'], { encoding: 'utf8', maxBuffer: 4 * 1024 * 1024 });
   const definition = await run('pdftotext', ['-layout', definitionSource.path, '-'], { encoding: 'utf8', maxBuffer: 1024 * 1024 });
   const extracted = extractForeignEmployment(workbook, definition.stdout, table.stdout);
   const generatedAt = new Date().toISOString();
   const outputs = FIELDS.map(({ key, unit, column }) => {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assert.ok(config?.isActive && config.unit === unit && config.yearFormat === 'calendar', `${key}: invalid metric config`);
     assert.ok(config.source.kind === 'external' && config.source.fetcherKey === 'manual');
     assert.equal(config.source.config.provenance.url, SOURCE.workbook.url);

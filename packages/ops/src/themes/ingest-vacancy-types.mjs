@@ -196,7 +196,7 @@ export async function main() {
     await readFile(resolve(o['source-dir'], 'source.json'), 'utf8')
   );
   assert.equal(provenance.sha256, SOURCE_SHA, 'source receipt');
-  const document = JSON.parse(bytes);
+  const document = JSON.parse(String(bytes));
   const result = parseVacancy(document);
   assert.deepEqual(
     result.national.values,

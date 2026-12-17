@@ -13,10 +13,11 @@
 
 const { execFileSync } = require('node:child_process');
 
+const { datasetPath } = require('../../../../config/datasets.mjs');
 const { parseAnnual, parseBacklog } = require('./backlog-lib.cjs');
 const { jstDateOf } = require('../metrics/periods.mjs');
 
-const FILES = { backlog: '.claude/todo/backlog.md', annual: '.claude/todo/annual.md' };
+const FILES = { backlog: datasetPath('agent.todo-backlog'), annual: datasetPath('agent.todo-annual') };
 const MAX_BUFFER = 512 * 1024 * 1024;
 const HEADING = /^([+-])### \[([A-Z0-9]+(?:-[A-Z0-9]+)+)\]/;
 const FILED = /^[+-]タグ:.*\[起票:(\d{4}-\d{2}-\d{2})\]/;

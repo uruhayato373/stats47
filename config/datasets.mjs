@@ -1339,6 +1339,7 @@ export const DATASETS = [
   // ── .claude の運用資産 (external)。管理画面が表示のために読む置き場。コードは .claude を直書きせず datasetPath / datasetDir で引く ──
   d("agent.todo", ".claude/todo/{name}.md", "agent-asset", "ops", "agent-ops", "作業カードの台帳 (backlog・improvements・annual などの置き場)", { external: true }),
   d("agent.todo-backlog", ".claude/todo/backlog.md", "agent-asset", "ops", "agent-ops", "バックログ (v3 のカード形式)", { external: true }),
+  d("agent.todo-annual", ".claude/todo/annual.md", "agent-asset", "ops", "agent-ops", "年次計画へ移したカード", { external: true }),
   d("agent.todo-improvements", ".claude/todo/improvements.md", "agent-asset", "ops", "agent-ops", "改善施策の TODO 真実源", { external: true }),
   d("agent.rules", ".claude/rules/{name}.md", "agent-asset", "ops", "agent-ops", "規約 (rules)。事業計画の管理画面が文書の更新日を読む", { external: true }),
   d("agent.memory", ".claude/memory/{name}.md", "agent-asset", "ops", "agent-ops", "プロジェクト固有の恒常事実 (auto memory の正典)", { external: true }),
@@ -1350,6 +1351,7 @@ export const DATASETS = [
   d("agent.auth-credentials", ".claude/config/auth-credentials.json", "agent-asset", "ops", "agent-ops", "ログインと資格情報の登録 (パスワードは置かない)", { external: true }),
   d("agent.mcp-servers", ".claude/config/mcp-servers.json", "agent-asset", "ops", "agent-ops", "MCP サーバーの用途と使う場所", { external: true }),
   d("agent.backlog-routing-policy", ".claude/config/backlog-routing-policy.json", "agent-asset", "ops", "agent-ops", "バックログ処理のモデル振り分け方針", { external: true }),
+  d("agent.critic-finding-types", ".claude/config/critic-finding-types.json", "agent-asset", "ops", "agent-ops", "critic の指摘の型", { external: true }),
   d("agent.review-wiring", ".claude/config/review-wiring.json", "agent-asset", "ops", "agent-ops", "週次・月次レビューの配線", { external: true }),
   d("agent.settings", ".claude/settings.json", "agent-asset", "ops", "agent-ops", "Claude Code のプロジェクト設定 (共有)。ホームの同名ファイルも同じ相対パスで読む", { external: true }),
   d("agent.settings-local", ".claude/settings.local.json", "agent-asset", "ops", "agent-ops", "Claude Code の端末ごとの設定 (git 管理外)", { external: true, untracked: true }),

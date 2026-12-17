@@ -170,7 +170,7 @@ git に置くと有料記事の行き場が無く (公開 R2 に置けない)、
 
 配線: pre-commit (`apps/web/scripts/pre-commit-checks.sh`)・PR (`pr-quality-check.yml`)・`.claude/config/quality-gates.json` の
 `note-image-assets`・週次 (週次レビューの `npm run weekly:audits` の note-circulation。結果は `${TMPDIR}/note-image-assets.json`)。
-`/weekly-review` は `npm run note:images:audit -- --json` の `summary` を読む。
+`/weekly-review` は `npm run -s note:images:audit -- --json` の `summary` を読む。
 
 ## ランキング記事の本文画像 3 枚 (地図 / 棒 / 地方別の箱ひげ)
 

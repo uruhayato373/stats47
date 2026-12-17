@@ -1274,33 +1274,6 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「⑫ quality-gate.content-followup.test.mjs と新しい検査を blog-quality-standards.md の対応表へ登録する」。確かめ方: 検査の登録 (⑫) と旧形式図の描き直し (⑪) が別カードに分かれ、本カードの完了条件が測れる
 - **観測 (2026-12-17)** 同日の棚卸しの行の訂正: ⑫ の登録は 2026-12-16 に済んでいる。残りは ⑪ 旧形式の図の描き直し、図の年を本文に書いていない記事、行き止まりのリンクが残る 2 記事、S1-02 から引き継いだ照合
 
-### [CI-TOOLING-FOLLOWUP-03] CI と開発の道具に残る穴 (第 4 波の実行で見つけた分)
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:管理] [期日:2026-12-18]
-
-- **担当工程** [M] `devops-runner` Node26でCookie同意テスト1件を再現し環境差を切り分け。
-- **分割順** 環境別テスト → 検査の配線 → CI記録 → 容量測定。各項目は個別に検証。一度に1工程だけ進め、検証結果を同じIDに戻す。
-- **packages/ops の themes の型 (2026-11-21・SCRIPTS-TO-PACKAGES-02 から)**: `packages/ops/tsconfig.checkjs.json` に `src/themes/**/*.mjs` を足すと型エラー 76 件。JSDoc で直して範囲に入れる。`ingest-bridge-inspection-age.mjs:33`・`ingest-shelter-applicability.mjs:38` の ROOT を `process.cwd()` からファイルの位置へ直す。
-- **Node 26 で Cookie の同意の帯のテストが落ちる (2026-12-12 観測・2026-12-13 再観測・2026-12-14 再観測 (CI の Node 22 では同じテストが通り、手元の Node 26 だけで 3 回とも失敗): 単独で 3 回とも同じ 1 件が失敗)**: この Mac の Node は v26.14.0 (リポジトリの指定は `.nvmrc` 22)。`cd apps/web && npx vitest run src/components/layout/__tests__/cookie-consent-banner.test.tsx` が「同意すると帯が消え…」で `TypeError: Cannot read properties of undefined (reading 'setItem')` を出して落ちる。[仮説] Node 26 の組み込みの `localStorage` が jsdom のものを覆う。検証: Node 22 で同じコマンドが通るかを見る。通れば vitest の環境で `localStorage` を jsdom のものに固定するか、手元の Node を 22 にそろえる。
-- **残り (計測)**: 最大の負荷は middleware ではなく Worker 全体なので、Worker 全体のサイズを測る。手順は、OpenNext で build してから `wrangler deploy --outdir bundled/ --dry-run` の Total Upload を読み、64 MiB と起動時間の上限 1 秒と比べる。
-- **完了条件**: Worker 全体の Total Upload の実測値と上限の比較が、このカードに書いてある。
-- **追補 (2026-11-14)**: `.claude/scripts/page-quality/__tests__/ui-findings.test.mjs` は `node --test` だけでは `lib/ui-report` を解決できずに落ち、`node --import tsx --test` なら通る。どの入口で回す前提かをファイルの冒頭に書くか、tsx 無しで動く import に直す。`push-r2-wrangler.ts` には diff-push-r2 の止め (一覧失敗・正本の上書き・読み戻し) が無いのに、`.claude/scripts/blog/` の 4 スクリプト (backfill-source・resolve-scatter-axes・rerender-ranking-columns・restore-findings-from-svg) と `push-article-md-r2.ts` の冒頭がローカルからの反映の経路として案内している。案内を workflow に直すか、同じ止めを通す。
-- ranking-header-density-contract は be584216d で修正済み。他の cwd 依存テストだけ確認。DG077 がサイト回遊（RELATED-ARTICLES-EFFECT-01）を管理に分類する理由は別途確認。
-- **追補 (2026-11-19)**: `.claude/scripts/lib/__tests__/lib-tests-wiring.test.cjs` は `.ts` の lib テストを配線の検査の対象にしていない (`dataset-registries.test.ts`・`r2-key-classes-run-sh.test.ts` は手で `test:claude-lib-contracts` に入れた)。`.ts` も対象に足す。
-- **追補 (2026-11-19)**: 地域コードの直書きの検査 (`packages/area/scripts/check-area-year-entrypoint.mjs`) の基準に、`.claude/scripts` の既存の直書きが載っている (apps と packages は 2026-11-19 に正本へ置き換え済み)。スクリプトを触ったときに `@stats47/area` か鏡 `lib/prefectures.cjs` の関数へ替え、基準を減らす。 ほかに 2 つの写しが残っている。`packages/area-profile/src/highlights/select-area-highlights.ts` の `PREFECTURE_COUNT = 47` は、SNS のスクリプトが相対パスで直接読む「パッケージの外を import しない」契約のため残した (契約を見直すか、`@stats47/area/area-code` だけは読んでよいことにする)。`packages/data-configs/src/open-data-catalog/normalized-table.ts` と `src/area-axis.ts` は `@stats47/area` ではなく `../../../area/src/constants/prefecture-codes` を相対パスで読んでいる (出口 `@stats47/area/area-code` に替えられるか確かめる)。
-- **追補 (2026-11-19)**: `npm run preflight:pr` は workspace の CI 契約 (`.claude/scripts/lib/__tests__/workspace-ci-matrix-contract.test.cjs`) を回さない。PR #1288 で `ops`・`ui-theme` にテストを移したのに `testPolicy` が `none` のままで、手元の preflight は通り CI の Static Gates で初めて落ちた。再現: `node --test .claude/scripts/lib/__tests__/workspace-ci-matrix-contract.test.cjs`。preflight の一覧に足すかを決める。
-- **追補 (2026-11-15)**: Codex のセッション (`OPENDATA-ARCHIVE-01`) は `agent:session` に cwd を本体 (`/Users/minamidaisuke/stats47`) として登録していたが、実際の編集は別 worktree `/Users/minamidaisuke/stats47-opendata` で行っていた。このため本体で登録する別セッションに毎回「重複の可能性」の警告が出て、実際に重なる場所は検知されない。登録時に `git rev-parse --show-toplevel` の値を cwd に使っているか (`.claude/hooks/session-guard.js`) を確かめる。
-- **追補 (2026-11-21・週次レビュー W46)**: `npm run reference:expansion -- status --json` などの `--json` 出力は npm のバナー行 (`> ...`) が先頭に混ざり、そのまま JSON.parse できない (`npm run -s` で回避できるかを確かめ、手順書の例を直す)。`.claude/todo/weekly.md` が土曜のレビュー前に次週分へ上書きされ、前週の Must の checkbox の実績が git 履歴にしか残らない (W46 のレビューは 719098a3db の版から読んだ)。週次計画の上書きの時点をレビューの後に揃えるかを決める。
-- **追補 (2026-11-21・週次レビュー W46)**: `audit-operations-cycle.mjs --stage plan --week 2026-W48` を週の途中に実行すると、まだ終わっていない週の snapshot・verdict・review を FAIL と出す。weekly-plan の SKILL.md の手順は `--week` を省いている。計画の段で渡す対象週 (レビューした週か計画する週か) を SKILL.md に書く。
-- **追補 (2026-11-25)**: `products:analysis:check` と `products:landing:check` は `.local` の生成物 (data-packs・product-portfolio) が無い環境で必ず落ちる。「生成物なし」と分かる出力にするか、生成してから走らせる。
-- **① の是正 (2026-12-06)**: `fetch-metrics-weekly.yml` の URL Inspection の「Commit results」で、rebase が `backlog.md` だけで衝突したら `resolve-backlog-conflict.mjs` でカード単位に解いて続け、解けなければ rebase を戻して落とすようにした。CI での実地は次の run (2026-12-12) で確かめる。
-- **観測 (2026-12-12・W49 週次レビュー)**: GA4 の設定監査 (`data/google-admin/audits/<週>.json`) が W48・W49 と 2 週続けて前週と比べられていない。過去の `property-assert:credentials-missing` と同じ原因かを確かめる。
-- **観測 (2026-12-13)**: `dependency-audit-exceptions.json` の picomatch の例外 (期限 2026-12-18) は、ゲートが「例外で通過 0 件」になったので要らない可能性がある。例外ファイルはオーナー判断で入れたものなので、期限の日に外すかを決める。
-- 週次のURL検査の衝突処理は手動成功と定期実行時の衝突解決を区別する。GA4監査はworktreeからの認証情報参照が再発していないか確認。移動ツールのfixtureはcd7805d14で対応済み。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「dependency-audit-exceptions.json の picomatch の例外 (expiresAt 2026-12-18) を外して npm run security:check 相当を通し、結果をカードへ書く」。確かめ方: 例外ファイルから picomatch が消え、依存監査ゲートが通る
-- **観測 (2026-12-17)** picomatch の例外 (GHSA-fc5q-39xc-vjpf) を外した。勧告は 2026-11-18 に取り下げられていて、外しても依存の検査は通る (例外 0 件で通過)
-- **観測 (2026-12-17)** develop の検査は見本画像の描画・代表の E2E・依存の監査を走らせない。このため #1382 では main への PR を開いてから 3 種の失敗が出た
-- **観測 (2026-12-17)** Worker 全体の大きさを測った (OpenNext build の後 wrangler deploy --dry-run): Total Upload 45,695.81 KiB (約 44.6 MiB)・gzip 7,458.73 KiB (約 7.3 MiB)。上限 64 MiB まで約 19 MiB。起動時間 (上限 1 秒) は未計測。Node 26 の Cookie 同意テストは v26.14.0 で 4 件とも通り、再現しなくなった
-
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト]
 
@@ -1324,6 +1297,7 @@ updated: 2026-12-15
 - **追補 (2026-12-03・CI ワークフローの画面で定期実行の異常として出た 2 本)**: ① 解決 (2026-12-03): `affiliate-ga4-weekly.yml` をオーナー決定 (アフィリエイト広告は 2026-11-12 から全ページで停止) で削除した。 ② 解決 (2026-12-04): rail-layout の失敗は 11-25 の右レールを線で区切る変更 (`c645f115`、#1304) と 11-20 の /geo のレールの変更に検査が追いついていなかったためで、本番の不具合ではない。`399d5ef8`・`524d1d88` で検査を直し、#1307 (`0aee9038`) の main 反映後の run 46127534096 から成功が続く。カードの「最後の成功 11-14」は定期実行だけの日付で、rail-layout が最初に落ちたのは run 45581320978 (11-25)。どちらも `/ops/workflows` の「cron の異常」で見える。
 - **済み (2026-12-03)**: affiliate-ga4-weekly を消した影響を直した。アフィリエイトの観測だけを見ていた収益計測ガード (`check-revenue-guards.mjs`・閾値・週次 workflow の段) を消し、判断ゲートの既存の state は 8 日より古ければ「判定元なし」と出す。
 - **観測 (2026-12-17)** 復元手順の実在しないパス約 80 指標を直し、検査 metric-restore-paths.test.mjs を追加。sync-snapshots は日付・集計週だけの差分で PR を作らない。ブログ索引の差分更新は、外で変わった入力が索引に載らない期間を許すかが先に要るため未実装
+- **観測 (2026-12-17)** 直した: CodeQL の二重 (PR と main の push は既定の設定だけ、週次と手動は security-scan)。済みを確認: 起動しない workflow の名前、check-estat-entrypoint の PR 実行、生成日だけの差分、data-refresh のパス。03 から引き継ぐ残り: 全テストを別の cwd で回す横断の確認、docs-governance の DG077 の分類。この票の残り: ブログ索引の差分更新 (外で変わった入力が索引に載らない期間を許すかの判断が先)、ssds-candidates の手編集の検知。develop の検査に足した依存監査と見本画像の所要時間を、最初の実行で測って書く
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

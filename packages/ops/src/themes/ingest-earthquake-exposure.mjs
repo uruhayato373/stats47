@@ -372,7 +372,7 @@ export async function buildEarthquakePopulation({
     return ref;
   };
   const intermediates = rows.map((row) => {
-    const payload = buildEarthquakePrefArtifact(snapshot, row);
+    const payload = buildEarthquakePrefArtifact(snapshot, /** @type {any} */ (row));
     assertEarthquakePrefArtifact(payload, row.areaCode);
     return {
       areaCode: row.areaCode,

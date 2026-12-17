@@ -12,7 +12,7 @@
  * よって push 対象は <base>.json と <base>.source.json の2点のみ (svg は既存=不変)。
  *
  * 出力: staging .local/r2/app/blog/<slug>/data/<base>.{json,source.json}
- * R2 反映: push-r2-wrangler.ts app/blog --apply
+ * R2 反映: CI で packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog/<slug> (一覧失敗・正本の上書き・読み戻しの止めがある。push-r2-wrangler.ts にはその止めが無いので使わない。書込資格は CI のみ)
  * 正典: blog-data-schema.md §1.7 / blog-svg-chart-standards.md (findings-card)
  *
  *   node .claude/scripts/blog/restore-findings-from-svg.mjs            # 全 neither findings (staging)

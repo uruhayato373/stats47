@@ -125,7 +125,7 @@ export async function computeNativeTsunamiExposure({
   hazardDir,
   populationDir,
   facilityDir,
-  onProgress = () => {},
+  onProgress = /** @type {(event: any) => void} */ (() => {}),
 }) {
   const all = [];
   for (const scenario of source.scenarios.filter(
@@ -165,7 +165,7 @@ export async function computeNativeTsunamiExposure({
       fb = await readFile(`${facilityDir}/${facilityPin.localSourceName}`);
     assert.equal(sha(fb), facilityPin.sha256);
     assert.equal(fb.length, facilityPin.bytes);
-    const fac = JSON.parse(fb);
+    const fac = JSON.parse(String(fb));
     for (const [i, f] of fac.features.entries()) {
       assert.equal(f.geometry.type, 'Point');
       const p = f.properties;

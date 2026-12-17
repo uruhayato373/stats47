@@ -61,6 +61,9 @@ export async function buildAnalysisPack(productId: string, refresh = false, chec
   const planSha256 = hash(JSON.stringify(authored));
   const resolvedPlanSha256 = hash(JSON.stringify(plan));
   if (check) {
+    if (!fs.existsSync(path.join(output, 'manifest.json'))) {
+      throw Error(`生成物がありません (この環境では未生成): ${path.relative(ROOT, output)}/manifest.json。先に \`npm run products:analysis:build -- --id ${productId}\` で生成してから --check を走らせる`);
+    }
     const manifest = read(path.join(output, 'manifest.json'));
     if (manifest.planSha256 !== planSha256 || manifest.resolvedPlanSha256 !== resolvedPlanSha256) throw Error('分析台帳が生成後に変わっています');
     for (const file of manifest.files) {

@@ -71,7 +71,7 @@ function yearsSummary(years) {
 export function metricFacts(rankingKey, registry = METRICS_REGISTRY) {
   const m = registry[rankingKey];
   if (!m) return null;
-  const src = m.source ?? {};
+  const src = /** @type {any} */ (m.source ?? {});
   return {
     rankingKey,
     title: m.title,
@@ -98,6 +98,7 @@ function needsBackfill(metric) {
 /**
  * テーマごとの backfill 対象。`theme` 指定なしで全テーマ (対象 0 のテーマは除く)。
  * 返す順は残件の多い順 (夜間に「大きいテーマから」片付ける)。
+ * @param {{ theme?: string, catalogs?: any, registry?: any }} [opts]
  */
 export function listTargets({ theme, catalogs = THEME_CATALOGS, registry = METRICS_REGISTRY } = {}) {
   const out = [];

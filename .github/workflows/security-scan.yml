@@ -52,13 +52,17 @@ jobs:
       #   setup is enabled」で毎回拒否されていた (run 45281823184 ほか。continue-on-error で見えていなかった)。
       #   ここでは登録せず (upload: never)、解析結果を下の step で job summary に出すことだけに使う
       #   (CI-TOOLING-FOLLOWUP-04。既定の設定の結果は Security タブ・API が読めないセッションでは見えないため残す)。
+      #   2026-12-17: 既定の設定が PR・main の push ごとに同じ解析を回すので (105 run・中央値 4.3 分)、ここの解析 (243 秒・80 run) は
+      #   週次 (schedule) と手動 (workflow_dispatch) だけにして二重を止める。job summary が要るときは手動で起動する。
       - name: 🛡️ Initialize CodeQL
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: javascript,typescript
 
       - name: 🔍 Perform CodeQL Analysis
         id: codeql
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         continue-on-error: true # 警告のみ、失敗させない
         with:
@@ -75,7 +79,7 @@ jobs:
       #   shellcheck が SC2016 (単一引用符内の ${} は展開されない) を出して
       #   Static Gates が落ちる。中身の検証もスクリプトなら単体で回せる。
       - name: 📋 Dump CodeQL findings (rule / file / line)
-        if: always()
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: node .github/scripts/dump-codeql-sarif.mjs sarif-results | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: ✅ Security scan completed

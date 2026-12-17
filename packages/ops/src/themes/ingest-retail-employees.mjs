@@ -11,15 +11,15 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
-const require = createRequire(import.meta.url);
-const prefectures = require('../../../area/mirror/prefectures.cjs').PREFECTURES;
-const { buildRecipe } = require('../../../data-configs/src/recipe.ts');
+const nodeRequire = createRequire(import.meta.url);
+const prefectures = nodeRequire('../../../area/mirror/prefectures.cjs').PREFECTURES;
+const { buildRecipe } = nodeRequire('../../../data-configs/src/recipe.ts');
 const {
   parseStatsValuesPayload,
-} = require('../../../stats-r2/src/schemas.ts');
+} = nodeRequire('../../../stats-r2/src/schemas.ts');
 const {
   extractYearCode,
-} = require('../../../estat-api/src/stats-data/utils/extract-year-code.ts');
+} = nodeRequire('../../../estat-api/src/stats-data/utils/extract-year-code.ts');
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const array = (value) => (Array.isArray(value) ? value : [value]);
@@ -221,8 +221,8 @@ export async function main() {
     !receipt.parameters.appId && !receipt.parameters.APP_ID,
     'no credential in evidence'
   );
-  const result = parseRetailEmployees(JSON.parse(bytes));
-  const config = require('../../../data-configs/src/registry.ts')
+  const result = parseRetailEmployees(JSON.parse(String(bytes)));
+  const config = nodeRequire('../../../data-configs/src/registry.ts')
     .METRICS_REGISTRY[KEY];
   const generatedAt = new Date().toISOString();
   const payload = buildRetailPayload(result, config, generatedAt);

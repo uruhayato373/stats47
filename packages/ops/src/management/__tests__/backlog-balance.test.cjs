@@ -13,6 +13,9 @@ const test = require('node:test');
 
 const { buildBalance, newCardsByWeek, parseLog, percentile, readHistory } = require('../backlog-balance.cjs');
 
+const { datasetPath } = require('../../../../../config/datasets.mjs');
+const BACKLOG = datasetPath('agent.todo-backlog');
+
 const ids = (...list) => Object.fromEntries(list.map((id) => [id, '2026-12-01']));
 const commit = (date, { in: added = [], out = [], annualIn = [], annualOut = [] } = {}) => ({
   date, filed: {}, backlog: { in: added, out }, annual: { in: annualIn, out: annualOut },
@@ -50,7 +53,7 @@ test('履歴の読み落としで合わないときは reconciled を false に�
 });
 
 test('同じコミットで動いただけの見出しは出入りに数えず、日付は JST で読む', () => {
-  const log = ['commit 2026-12-09T16:00:00+00:00', 'diff --git a/.claude/todo/backlog.md b/.claude/todo/backlog.md', '-### [MOVE-01] a', '+### [MOVE-01] a', '+### [NEW-01] b', '+タグ: [種類:改善] [起票:2026-12-09]'].join('\n');
+  const log = ['commit 2026-12-09T16:00:00+00:00', `diff --git a/${BACKLOG} b/${BACKLOG}`, '-### [MOVE-01] a', '+### [MOVE-01] a', '+### [NEW-01] b', '+タグ: [種類:改善] [起票:2026-12-09]'].join('\n');
   assert.deepEqual(parseLog(log), [{ date: '2026-12-10', filed: { 'NEW-01': '2026-12-09' }, backlog: { in: ['NEW-01'], out: [] }, annual: { in: [], out: [] } }]);
   assert.equal(percentile([5, 1, 3], 0.5), 3);
   assert.equal(percentile([], 0.5), null);
@@ -61,8 +64,8 @@ test('実際の git から読み、起点より前の履歴が無ければ null 
   try {
     const git = (date, ...args) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.com', ...args], { cwd: dir, env: { ...process.env, GIT_AUTHOR_DATE: date, GIT_COMMITTER_DATE: date }, stdio: 'ignore' });
     const write = (list) => {
-      fs.mkdirSync(path.join(dir, '.claude/todo'), { recursive: true });
-      fs.writeFileSync(path.join(dir, '.claude/todo/backlog.md'), `# b\n\n## 🟡 中\n\n${list.map((id) => `### [${id}] x\nタグ: [種類:改善] [起票:2026-12-01]\n\n完了条件: x\n`).join('\n')}`);
+      fs.mkdirSync(path.dirname(path.join(dir, BACKLOG)), { recursive: true });
+      fs.writeFileSync(path.join(dir, BACKLOG), `# b\n\n## 🟡 中\n\n${list.map((id) => `### [${id}] x\nタグ: [種類:改善] [起票:2026-12-01]\n\n完了条件: x\n`).join('\n')}`);
     };
     git('2026-12-01T00:00:00Z', 'init', '-q');
     write(['A-01', 'B-01']);

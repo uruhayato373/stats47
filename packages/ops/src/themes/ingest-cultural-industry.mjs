@@ -188,7 +188,7 @@ async function fetchSource(source, dir) {
     let response; try { response = await fetch(url, { signal: AbortSignal.timeout(60000) }); } catch { throw new Error(`e-Stat failed: ${source.id}`); }
     assert.ok(response.ok, `e-Stat HTTP ${response.status}`); bytes = Buffer.from(await response.arrayBuffer());
   }
-  const raw = JSON.parse(bytes);
+  const raw = JSON.parse(String(bytes));
   assert.equal(sha(JSON.stringify(raw.GET_STATS_DATA?.STATISTICAL_DATA)), source.statisticalDataSha256, 'source data or metadata changed');
   const extracted = parseSource(raw, source);
   await mkdir(dir, { recursive: true }); await writeFile(path, bytes);
@@ -206,7 +206,7 @@ async function main() {
   const loaded = new Map(); for (const source of SOURCES) loaded.set(source.id, await fetchSource(source, dir));
   const files = [], generatedAt = new Date().toISOString();
   for (const field of FIELDS) {
-    const config = METRICS_REGISTRY[field.key]; assert.ok(config?.isActive, 'config missing');
+    const config = /** @type {any} */ (METRICS_REGISTRY[field.key]); assert.ok(config?.isActive, 'config missing');
     assert.equal(config.unit, field.unit); assert.equal(config.yearFormat, 'calendar'); assert.deepEqual(config.years, { from: field.year, to: field.year });
     const selection = field.financial ? config.source.config?.provenance?.apiParameters : config.source;
     assert.deepEqual(Object.fromEntries(['statsDataId', 'cdTab', 'cdCat01', 'cdCat02'].map(k => [k, selection[k]])), { statsDataId: field.id, cdTab: field.tab, cdCat01: field.industry, cdCat02: '0' }, 'selection drift');

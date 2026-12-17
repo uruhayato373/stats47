@@ -61,3 +61,16 @@ test("異なるworktreeでも同じタスクを検知し、別タスクの並行
   assert.equal(run(other, ["--check", "--session", "b", "--task", "TASK-2"]).status, 0);
   assert.equal(JSON.parse(run(other, ["--status"]).stdout)[0].task, "TASK-1");
 });
+
+test("サブディレクトリから登録しても作業ツリーの根を cwd として記録する", (t) => {
+  const root = fs.realpathSync(fixture(t));
+  assert.equal(spawnSync("git", ["init", "-q"], { cwd: root }).status, 0);
+  const sub = path.join(root, "apps", "web");
+  fs.mkdirSync(sub, { recursive: true });
+  const registered = spawnSync(process.execPath, [SCRIPT, "--register", "--task", "TASK-1"], { cwd: sub, encoding: "utf8",
+    env: { ...process.env, CLAUDE_PROJECT_DIR: sub, CODEX_THREAD_ID: "codex-sub", CLAUDE_SESSION_ID: "", CLAUDE_CODE_SESSION_ID: "" } });
+  assert.equal(registered.status, 0, registered.stderr);
+  const status = JSON.parse(spawnSync(process.execPath, [SCRIPT, "--status"], { cwd: sub, encoding: "utf8",
+    env: { ...process.env, CLAUDE_PROJECT_DIR: sub } }).stdout);
+  assert.equal(status.find((r) => r.sessionId === "codex-sub").cwd, root);
+});

@@ -53,7 +53,7 @@ export function extractDx(r5, r6) {
   const add = (key, pref, datum) => series.set(key, [...(series.get(key) ?? []), { areaCode: pref.prefCode, areaName: pref.prefName, value: datum }]);
   for (const [i, pref] of prefectures.entries()) {
     const r = i + 9;
-    for (const [key, col] of [['prefectural-eltax-online-application-rate', 30], ['prefectural-recruitment-online-application-rate', 120]]) {
+    for (const [key, col] of /** @type {[string, number][]} */ ([['prefectural-eltax-online-application-rate', 30], ['prefectural-recruitment-online-application-rate', 120]])) {
       const total = number(value(r5, r, col - 2));
       const online = number(value(r5, r, col - 1));
       const rate = Math.round(number(value(r5, r, col)) * 1000) / 10;
@@ -120,14 +120,14 @@ async function main() {
     }
     assert.equal(matches.length, 1);
     const book = new ExcelJS.Workbook();
-    await book.xlsx.load(matches[0]);
+    await book.xlsx.load(/** @type {any} */ (matches[0]));
     sheets.push(book.getWorksheet('都道府県'));
   }
   const series = extractDx(...sheets);
   const generatedAt = new Date().toISOString();
   const files = [];
   for (const [key, values] of series) {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assert.ok(config?.isActive && config.source.kind === 'external');
     const snapshot = key.startsWith('prefectural-dx-');
     const year = key.startsWith('prefectural-auto-') || snapshot ? '2023' : '2022';

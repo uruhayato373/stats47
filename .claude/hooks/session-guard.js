@@ -75,6 +75,13 @@ function cwdKey(input) {
   try {
     c = fs.realpathSync(c);
   } catch {}
+  // 作業ツリーの根で数える。サブディレクトリから登録しても、同じ作業ツリーの別セッションと同じ key になる
+  // (別 worktree は別の根になるので、本体の登録と取り違えない。CI-TOOLING-FOLLOWUP-03・2026-11-15 の Codex の例)
+  try {
+    const top = execFileSync("git", ["rev-parse", "--show-toplevel"],
+      { cwd: c, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], windowsHide: true }).trim();
+    if (top) c = fs.realpathSync(top);
+  } catch {}
   return c;
 }
 function listOtherFresh(myId, key, task) {

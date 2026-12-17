@@ -83,7 +83,7 @@ async function main() {
   // Build and validate every payload before --write-local can write the first one.
   for (const { source, data } of extracted) for (const [suffix, column] of FIELDS) {
     const key = `road-${source.facility}-${suffix}`;
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assert.ok(config?.isActive && config.unit === source.unit && config.yearFormat === 'fiscal', `Invalid config ${key}`);
     assert.deepEqual(config.entities, ['prefecture']);
     assert.deepEqual(config.years, { from: 2025, to: 2025 });

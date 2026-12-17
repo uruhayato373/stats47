@@ -283,7 +283,7 @@ export function parseParks(w) {
       assert.ok(totalCell.row >= start && totalCell.row <= last);
       const total = count(totalCell);
       const families = [];
-      for (const [family, offset, sourceIndex, ranges] of [
+      for (const [family, offset, sourceIndex, ranges] of /** @type {[string, number, number, number[][]][]} */ ([
         [
           'national',
           1,
@@ -302,7 +302,7 @@ export function parseParks(w) {
             [9, 6, 52],
           ],
         ],
-      ]) {
+      ])) {
         const entries = [],
           subtotals = [];
         for (let r = start; r <= last; r++) {
@@ -404,7 +404,7 @@ export function parseParks(w) {
   }
   assert.equal(proof.length, 47);
   assert.equal(new Set(proof.map((p) => p.areaCode)).size, 47);
-  for (const [index, ranges] of [
+  for (const [index, ranges] of /** @type {[number, number[][]][]} */ ([
     [
       0,
       [
@@ -419,7 +419,7 @@ export function parseParks(w) {
         [9, 6, 52],
       ],
     ],
-  ])
+  ]))
     for (const [c, lo, hi] of ranges)
       for (let r = lo; r <= hi; r++)
         assert.ok(

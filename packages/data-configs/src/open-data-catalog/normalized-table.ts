@@ -1,6 +1,5 @@
 import type { GeographicLevel } from "./types";
-import { to5DigitPrefCode } from "../../../area/src/utils/prefecture-code";
-import { NATIONAL_AREA_CODE, PREFECTURE_AREA_CODE_RE, PREFECTURE_CODE_2DIGIT_RE } from "../../../area/src/constants/prefecture-codes";
+import { NATIONAL_AREA_CODE, PREFECTURE_AREA_CODE_RE, PREFECTURE_CODE_2DIGIT_RE, to5DigitPrefCode } from "@stats47/area/area-code";
 
 declare const areaCodeKind: unique symbol;
 /** Codes receive these types only after format validation. */

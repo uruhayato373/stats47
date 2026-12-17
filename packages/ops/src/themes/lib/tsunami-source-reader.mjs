@@ -24,7 +24,7 @@ async function computeInitialTsunamiExposure({
   hazardDir,
   populationDir,
   facilityDir,
-  onProgress = () => {},
+  onProgress = /** @type {(event: any) => void} */ (() => {}),
 }) {
   const all = [];
   for (const pref of ['22', '36']) {
@@ -58,7 +58,7 @@ async function computeInitialTsunamiExposure({
       }
     );
     const fb = await readFile(`${facilityDir}/${pref}.geojson`),
-      fac = JSON.parse(fb);
+      fac = JSON.parse(String(fb));
     const facilityPin = source.inputs.find(
       (p) => p.id === `facilities-${pref}`
     );
@@ -242,6 +242,7 @@ async function computeInitialTsunamiExposure({
       };
     }
     const result = accumulate(points);
+    /** @type {any[]} */
     const expectedPop = points.filter((p) => p.kind === 'population');
     assert.equal(result.total.populationRecords, expectedPop.length);
     assert.equal(

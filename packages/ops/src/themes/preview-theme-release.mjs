@@ -49,4 +49,4 @@ const server = http.createServer(async (req, res) => {
     else res.writeHead(502).end('Preview data unavailable');
   }
 });
-server.listen(Number(options.port), '127.0.0.1', () => console.log(`Theme release preview http://127.0.0.1:${server.address().port}; ${staged.size} verified files`));
+server.listen(Number(options.port), '127.0.0.1', () => console.log(`Theme release preview http://127.0.0.1:${/** @type {import('node:net').AddressInfo} */ (server.address()).port}; ${staged.size} verified files`));

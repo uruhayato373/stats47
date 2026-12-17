@@ -453,7 +453,7 @@ export function validateCatalog(catalog) {
   }
   for (const story of catalog.stories) {
     const ageDays = Math.floor(
-      (verified - new Date(`${story.verifiedAt}T00:00:00Z`)) / 86_400_000
+      (verified.getTime() - new Date(`${story.verifiedAt}T00:00:00Z`).getTime()) / 86_400_000
     );
     if (ageDays > 180)
       warnings.push(`stale story evidence: ${story.id} (${ageDays} days)`);

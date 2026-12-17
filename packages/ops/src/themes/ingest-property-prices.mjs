@@ -24,13 +24,13 @@ export async function main() {
   const manifestBytes = await readFile(resolve(o['source-dir'], 'source-manifest.json'));
   assert.equal(sha(manifestBytes), source.sourceManifestSha256, 'original source manifest');
   const profileBytes = await readFile(resolve(o['source-dir'], 'property-prices.json'));
-  const profile = parsePropertyPriceDistributionSnapshot(JSON.parse(profileBytes));
+  const profile = parsePropertyPriceDistributionSnapshot(JSON.parse(String(profileBytes)));
   const observations = JSON.parse(await readFile(resolve(o['source-dir'], 'metric-values.json'), 'utf8'));
   assert.equal(observations.length, 4);assert.equal(new Set(observations.map(r => r.metricKey)).size, 4);
   const registry = require('../../../data-configs/src/registry.ts').METRICS_REGISTRY;
   const generatedAt = new Date().toISOString();
   const files = source.metrics.map(metric => {
-    const config = registry[metric.key];assert.ok(config?.isActive);
+    const config = /** @type {any} */ (registry[metric.key]);assert.ok(config?.isActive);
     assert.equal(config.unit, metric.unit);assert.equal(config.display.conversionFactor, 1);
     assert.deepEqual(config.entities, ['prefecture']);assert.deepEqual(config.years, { from: 2025, to: 2025 });
     assert.equal(config.source.config.sourceManifestSha256, source.sourceManifestSha256);
@@ -49,7 +49,7 @@ export async function main() {
   assert.equal(audit.pass, true);
   files.push({ key: source.r2Key, content: profileBytes, rowCount: 96 });
   if (o['write-local']) for (const f of files) { const path = resolve(root, '.local/r2', f.key);await mkdir(dirname(path), { recursive: true });await writeFile(path, f.content); }
-  const report = { generatedAt, status: o['write-local'] ? 'source-verified-staged' : 'source-verified', sourceManifestSha256: source.sourceManifestSha256, sourceManifest: JSON.parse(manifestBytes), checks: { ...audit, profileMetricMatches: 188 }, files: files.map(({ content, ...f }) => ({ ...f, sha256: sha(content) })) };
+  const report = { generatedAt, status: o['write-local'] ? 'source-verified-staged' : 'source-verified', sourceManifestSha256: source.sourceManifestSha256, sourceManifest: JSON.parse(String(manifestBytes)), checks: { ...audit, profileMetricMatches: 188 }, files: files.map(({ content, ...f }) => ({ ...f, sha256: sha(content) })) };
   await mkdir(dirname(resolve(o.out)), { recursive: true });await writeFile(o.out, JSON.stringify(report, null, 2) + '\n');console.log(JSON.stringify({ status: report.status, metrics: 4, matchedRows: 188, distributions: 96, output: o.out }));
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

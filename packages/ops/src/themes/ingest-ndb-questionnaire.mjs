@@ -191,7 +191,7 @@ export async function main() {
   });
 
   const entries = Object.entries(QUESTIONS).map(([key, spec]) => {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assertConfigMatches(key, config, spec);
     return { key, spec, config };
   });
@@ -209,7 +209,7 @@ export async function main() {
     assert.ok(bytes, `NDB archive member missing: ${member}`);
     assert.equal(sha(bytes), config.source.config.memberSha256, `NDB archive member changed: ${key}`);
     const workbook = new Excel.Workbook();
-    await workbook.xlsx.load(bytes);
+    await workbook.xlsx.load(/** @type {any} */ (bytes));
     const sheet = workbook.getWorksheet('質問項目');
     assert.ok(sheet, 'NDB sheet missing');
     const { rows, unknownGeography } = extractQuestion(sheet, spec);

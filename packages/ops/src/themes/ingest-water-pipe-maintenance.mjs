@@ -11,9 +11,9 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
-const require = createRequire(resolve(root, 'package.json'));
-const { parse } = require('csv-parse/sync');
-const prefectures = require('./packages/area/mirror/prefectures.cjs').PREFECTURES;
+const nodeRequire = createRequire(resolve(root, 'package.json'));
+const { parse } = nodeRequire('csv-parse/sync');
+const prefectures = nodeRequire('./packages/area/mirror/prefectures.cjs').PREFECTURES;
 export const SOURCE = {
   file: 'water-digital-long.zip',
   member: '2024.csv',
@@ -133,8 +133,8 @@ export function aggregatePipeRows(
   rawRows,
   expected = { rawRows: 153285, entities: 1799, selected: 1703, subset: 96 }
 ) {
-  const prefMap = new Map(prefectures.map((p) => [p.prefCode.slice(0, 2), p]));
-  const fields = new Map(PIPE_FIELDS);
+  const prefMap = new Map(/** @type {[string, any][]} */ (prefectures.map((p) => [p.prefCode.slice(0, 2), p])));
+  const fields = new Map(/** @type {[string, any][]} */ (PIPE_FIELDS));
   const entities = new Map();
   let selectedCells = 0;
   assert.equal(rawRows.length, expected.rawRows, 'CSV row count changed');
@@ -421,11 +421,11 @@ export async function main() {
   assertPinnedNational(result);
   const {
     parseStatsValuesPayload,
-  } = require('./packages/stats-r2/src/schemas.ts');
-  const { buildRecipe } = require('./packages/data-configs/src/recipe.ts');
+  } = nodeRequire('./packages/stats-r2/src/schemas.ts');
+  const { buildRecipe } = nodeRequire('./packages/data-configs/src/recipe.ts');
   const registry = o['proposal-config-dir']
     ? null
-    : require('./packages/data-configs/src/registry.ts').METRICS_REGISTRY;
+    : nodeRequire('./packages/data-configs/src/registry.ts').METRICS_REGISTRY;
   assert.ok(
     !(o['proposal-config-dir'] && o['write-local']),
     'proposal config mode cannot write canonical R2'
@@ -436,7 +436,7 @@ export async function main() {
     const config =
       registry?.[m.key] ??
       Object.values(
-        require(resolve(o['proposal-config-dir'], m.key + '.ts'))
+        nodeRequire(resolve(o['proposal-config-dir'], m.key + '.ts'))
       )[0];
     assert.equal(config.key, m.key);
     assert.ok(config.isActive);
