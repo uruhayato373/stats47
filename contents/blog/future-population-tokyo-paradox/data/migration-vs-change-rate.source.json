@@ -1,10 +1,6 @@
 {
-  "kind": "derived",
-  "rankingKeys": [
-    "moving-in-excess-rate",
-    "future-population-change-rate-2050"
-  ],
-  "source": "r2:app/ranking/moving-in-excess-rate/values.json",
-  "lineageEvidence": "公開article.mdのランキング参照・保存済みSVGの題名・指標定義を2026-09-07に突合して復元",
-  "generatedBy": "/tmp/backfill-survey-lineage.mjs"
+  "kind": "scatter",
+  "xKey": "moving-in-excess-rate",
+  "yKey": "future-population-change-rate-2050",
+  "year": "x:2023/y:2050"
 }
