@@ -651,6 +651,7 @@ updated: 2026-12-15
 - **進捗 (2026-11-24・a092b10e4)**: 宛先の無い個別指定 6 件を外した (6 本とも記事台帳で gone・転送済み)。`content-types:check` の宛先なしは 0 件。撤去・統合・書き直しの処置は判断待ちのまま。
 - **2026-11-30 オーナー判断 (判断表)**: 実行。理由: 決定済み・実行待ち
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「type-fit-review.json の retire 7・merge 7 を承認用の表 (理由つき) にする」。確かめ方: decisions が提案 43 件全てを覆い、note の仮置きの型が確定している
+- **観測 (2026-12-17)** REFERENCE-EXPANSION-BLOG-01 から引き継ぐ下書き 2 本の扱いを、43 件の判断と一緒に決める。household-spending-debt-propensity-gap は 3 指標に共通する年が無い (負債現在高は 2019 年だけ、消費支出は 2019 年が無い)。electricity-generation-manufacturing-establishments-gap は 2 指標の相関が相関 snapshot に無い。どちらも published:false で本文に数値は無い
 
 ### [ANALYSIS-CYCLE-01] 問いの分析・図・記事・審査・公開後の評価を、視点の層で自動に回す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run issues:check] [起票:2026-11-06] [領域:サイト]
@@ -888,16 +889,6 @@ updated: 2026-12-15
 - **12-06 に見つけた次の手**: ④ 家計調査の品目の分類を書き手が取り違える (油揚げを「他の大豆製品」の例に、味噌を「大豆加工品」の内訳に書いた。どちらも別の品目として `data/metrics/` にある)。同じ分類の兄弟品目の名前を `blog-article-materials.ts` から prompt に渡す ⑤ 背景は `codex exec -s read-only` に `request-article` の prompt を渡すと 1 枚約 35 秒・3 並列で作れた (31 回中、失敗は冒頭を直した後の prompt hash の不一致 1 回だけ)。使い捨てのスクリプトで回したので、量産バッチの段として入れる ⑥ 全国家計構造調査の値が「10〜11 月の月平均」であることを書き手が落とした。指標定義シートの期間の注記を冒頭に書かせる ⑦ 題材の待ち行列に、準備の段で必ず止まる題材が需要の上位に残る (魚種別の漁獲量 6 件・コンテナ・パイロットの年収は県が 47 に満たない。`gap-commuters-to-other-prefecture` は `app/ranking` の値が 404)。待ち行列を作る段で同じ判定を掛けて外す。
 - **次 (実行順)**: ⓪ author prompt (`blog-article-prompt.ts`) に「題で『なぜ』を約束したら本文で答える。答えられないなら題を変える」と、地方区分・隣接の言及は prompt に渡した区分だけを使う指示を足す (残る blocker の多数) ① 型B 以外 (A / D2 / F) で 3〜5 本ずつ回し、型ごとの通過率と費用を CSV に貯める ② 通過率が低い型は critic の指摘を読んで author prompt (`blog-article-prompt.ts`) 側を直す (critic は緩めない) ③ PASS 分を `--ingest` で確定して develop へ push する (公開は週次計画の本数で人が決める)。
 - **完了条件**: 型ごとに 5 本以上の実測が CSV にあり、既定の運転設定 (型・本数・rounds) を skill に書いている。
-
-### [BLOG-STACKED-MOBILE-WEB-01] 積み上げ棒のスマホ用 SVG がサイトで使われない
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:サイト]
-
-- **担当工程** [S] `chart-author` 積み上げ棒1件でスマホ幅の参照先SVGを検証。
-- **済 (2026-10-28)**: svg-builder の積み上げ棒に `layout: "mobile"` を足し、`apps/web/src/features/blog/lib/responsive-chart.ts` が `-stacked`・`-breakdown`・`-composition` も 639px 以下で `-mobile.svg` に切り替える (読み込めなければ横長に戻す。テストで固定)。
-- **残り**: ② 公開済みの積み上げ棒 (約 4 枚) を作り直して前後を比べ、R2 へ上げる (承認が要る)。実機・localhost での見た目は未確認。
-- **完了条件**: 積み上げ棒の `-mobile.svg` がある記事で、639px 以下の表示がスマホ用に切り替わる。
-- **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: テストで固定済み
-- **変更 (2026-12-17)** 無人の処理では閉じられない: R2 への反映が要る。3 回の実行 (11-28・12-05・12-13) で選ばれ続け、解消は 0 件だった
 
 ### [CHART-TYPE-ROLLOUT-01] 統計の図を種類ごとに 1 つの型から作り、サイト・note・SNS で同じ型を使う
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:サイト]
@@ -1218,29 +1209,6 @@ updated: 2026-12-15
 - **2026-11-30 の確認**: 前提の容量が古い。11-28 の `data/cloudflare/history.csv` は合計 100.7GB (stats47 バケット 81.68GB・doboku-note-archive 9.11GB)。archive を消しても無料枠 10GB は超えたまま。r2-maintenance の最終実行は 11-16 で archive の内訳は無い
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 削減の前に archive の内訳 (du) を取る。無料枠 10GB 超えは archive だけでは解消しない (stats47 は 81.68GB) / R2 正本
 - **2026-11-30 の是正 (オーナー承認)**: `r2-maintenance.yml` の du (run 46353277734) で、stats47 バケット約 79GB のうち古いビルドの ISR キャッシュ (`incremental-cache/<ビルド ID>/`) が 7 世代・48.37GB と分かった。isr-generations で新しい 3 世代を残し、古い 4 世代 (11-25〜11-26・22,459 件・23.68GB) を削除した (run 46355312827)。削除の後に本番のトップ・ランキング・ブログが 200。残り: ① 世代の削除を定期にするか (今は手で起動) ② gis/mlit-ksj/ の 13.35GB ③ doboku-note-archive 9.11GB。無料枠 10GB はこれだけでは下回らない
-
-### [REFERENCE-EXPANSION-BLOG-01] 教材の分析企画のうちブログが展開先の 215 件を、記事にする・結ぶ・見送るに振り分ける
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run reference:expansion -- status --channel blog] [起票:2026-10-13] [領域:データ]
-
-- **担当工程** [S] `blog-seo-strategist` 教材候補1件を既存記事に結ぶか見送るか判定。
-- **2026-11-30 の棚卸し**: 次の 1 段: `reference:expansion -- pending --channel blog` の仕分け
-
-- **事実 (2026-10-13)**: 採択済みでブログを展開先に含む企画が 215 件、記録は 0 件。
-- **担当**: blog-seo-strategist。`/plan-article-queue` の Step 0 で未着手を読み、topic-queue の候補に入れるか、公開中の記事 (`blog:<slug>`) と結ぶか、見送るかを決める。
-  記事の制作は article-writer、公開前は blog-critic の PASS が要る (`blog-quality-standards.md`)。
-  `REFERENCE-CONTENT-DRAFTS-01` の下書き 4 本は、公開した時点で該当企画を done で記録する。
-- **入口**: `npm run reference:expansion -- pending --channel <展開先>` で未着手と結ぶ候補を出し、`record` で記録する (済みは公開中のページ ID だけ、見送りは理由が必須)。規約は `reference-source-standards.md`「分析企画の展開」。
-- **停止条件**: 一次資料・R2 観測値で年度・単位・母集団を再検証できない企画は公開しない。書籍の本文・数値・図を使わない。
-  指標が重なるだけの公開物を、問いを読まずに済みとして結ばない。
-- **完了条件**: `reference:expansion -- status --channel blog` の未着手が 0。
-- **統合 (2026-10-26 オーナー判断): `REFERENCE-CONTENT-DRAFTS-01`** 参考文献由来のテーマ企画と横断ブログ下書きを制作する
-  - **本文の欠け (2026-11-13 確認)**: この統合のコミットで、元カード 11 行のうち 8 行 (字下げした続きの行と番号付きの手順) が落ちた。着手の前に `git show 47aa651d1^:.claude/todo/backlog.md` で `[REFERENCE-CONTENT-DRAFTS-01]` の全文を読み、今の実装と突き合わせて残りを決める。
-  - **次**: blocked 3件はactiveな公開metricが出た時点で再判定する。ブログは各指標の年度・母集団を揃え、相関snapshot、チャート、本文、独立criticの順で品質ゲートへ進める。
-  - **停止条件**: inactive metric、年度・母集団の不一致、相関snapshot不在、一次資料未確認、権利保留のいずれかがあれば公開へ進めない。
-  - **完了条件**: blocked 3件はmetric公開可否が確定する。ブログ4本は一次資料・R2接地、SVG、quality gate、critic PASSを満たしてから`published:true`へ移す。
-- **headless 執筆への接続案 (2026-10-28)**: 企画の「問い」を topic-queue の lane として流し、`write-blog-headless.ts` の prompt に渡せば、型B の機械的な指標の組 (`BLOG-TOPIC-PAIR-PER-CAPITA-01`) より題材の質を上げられる。内訳は kakei-marketing 74・capital-city-guide 47 (県ごとの名物を統計で確かめる 47 本)・prefecture-ranking-consumption 42・prefecture-deviation 24 ほか。
-- **進捗 (2026-11-25・dece35bc1)**: `average-income-ranking` の 3 企画を記録した (a06 は `real-disposable-income-reversal` に結び、a05・a55 は理由つきで見送り)。残り: ほかの教材の未着手。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「capital-city-guide 47 件を pending で出し、公開済みの記事と結ぶ・見送るに仕分ける」。確かめ方: status --channel blog の未着手が 0
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14] [領域:サイト]
@@ -1704,7 +1672,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** ①⑤は済み、②は地価の 1 枚だけの節を経済へ統合して解消 (390px で main 22,694px)。残り: ④ 単位の書き方 (トン 27 指標・t 9 指標) と小数の桁の決定、内部用語と表記揺れの検査
 
 ### [AREA-SPECIALTY-IMAGES-01] 都道府県ページの特産品画像が未生成で頭文字タイルのまま
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:週次 page-quality の degraded_images が prefecture-detail で 0] [起票:2026-09-23] [領域:サイト]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:週次 page-quality の degraded_images が prefecture-detail で 0] [起票:2026-09-23] [領域:サイト] [待ち:判断]
 
 - **担当工程** [S] `area-curator` 1県の特産品1件で台帳の画像参照と代替表示を確認。
 - **2026-11-30 の棚卸し**: 次の 1 段: 欠けている画像 (R2 で 404 の 21 枚) の一覧の確定
@@ -1716,6 +1684,8 @@ updated: 2026-12-15
 - **決定 (2026-10-26 オーナー)**: 頭文字タイルの正式化はせず、欠けている画像を用意する。次は週次監査の `degraded_images` から欠落の全リストを出し、image-prompt-curator で生成する。
 - **欠落の一覧 (2026-11-25)**: 特産品 375 件のうち公開 R2 で 404 は 21 件・12 県 — 07000 nameko / 10000 aka-imo・brix-nine / 12000 mineoka-gyunyu・shiro-takenoko・tomisato-suika / 19000 yugao / 22000 kajiki・me-kyabetsu・midori-mai / 24000 ao-sanori・ise-hijiki / 28000 botan-nabe-inoshishi・tamba-dainagon-azuki / 32000 ita-wakame・shussai-shoga / 33000 satosho-makomotake / 39000 monpa-ebi / 43000 shichijo-melon / 45000 miyazaki-boshiitake・miyazaki-jidokko。残り: 21 枚の生成と CI 経由の反映。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「404 の 21 件のうち 1 件 (例: 07000/nameko) を image-prompt-curator の手順で生成し、台帳と webp の名前の対応を確かめる」。確かめ方: 週次 page-quality の degraded_images が prefecture-detail で 0
+- **観測 (2026-12-17)** 21 枚の依頼文を用意した (経路はオーナーの Codex。config/image-generation-routes.json の area-specialty)。Codex に次を 1 度貼れば作れる: 「既存の assets/area-specialty/07000/akatsuki-momo.webp と mehikari.webp と同じ画風 (淡い生成り色の無地の背景、茶色の細い輪郭線、水彩と色鉛筆の質感、被写体だけを中央に大きく) で、文字・人・皿の模様・影の強い演出を入れずに、正方形の絵を 1 品 1 枚ずつ $imagegen で作り、512×512 の webp にして assets/area-specialty/<県コード>/<slug>.webp に保存する。07000 nameko ぬめりのある茶色のなめこの株 / 10000 aka-imo 赤い皮の小ぶりなじゃがいも 3 個 / 10000 brix-nine 小ぶりな真っ赤なトマト 3 個 / 12000 mineoka-gyunyu ガラス瓶の牛乳 / 12000 shiro-takenoko 皮つきと断面の白いたけのこ / 12000 tomisato-suika 丸ごとと切り分けたすいか / 19000 yugao 長い円筒形の淡緑のゆうがお / 22000 kajiki 長いくちばしのカジキ 1 尾 / 22000 me-kyabetsu 芽キャベツ 6 個 / 22000 midori-mai 緑がかった米粒と稲穂 / 24000 ao-sanori 鮮やかな緑の青さのり / 24000 ise-hijiki 黒く長い乾燥ひじき / 28000 botan-nabe-inoshishi 花のように並べた猪肉の薄切り / 28000 tamba-dainagon-azuki 大粒でつやのある小豆 / 32000 ita-wakame 板状に干した薄いわかめ / 32000 shussai-shoga 茎つきの新しょうが / 33000 satosho-makomotake 葉鞘をむいたまこもたけ / 39000 monpa-ebi 平たく触角の短いセミエビ / 43000 shichijo-melon 網目の無い淡黄色のホームランメロンと断面 / 45000 miyazaki-boshiitake 乾しいたけ 4 個 / 45000 miyazaki-jidokko 茶色の羽の地鶏 1 羽」。保存後は develop へ commit すれば sync-snapshots が R2 へ送る
+- **変更 (2026-12-17)** 画像はオーナーが Codex で作る経路に決まっている。依頼文は用意済み。オーナーが 1 度貼るか、エージェントの Codex MCP 経由で作ってよいと決めれば進む
 
 ### [MEDIA-AFFILIATE-RELEASE-01] 媒体別画像と記事別アフィリエイト監査を公開まで完了する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx .claude/scripts/ads/audit-affiliate-relevance.ts --check] [起票:2026-09-17] [領域:広告] [待ち:承認]
@@ -1984,6 +1954,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **関連の深い指標の自明な組**: 本番の少子高齢化の 8 行のうち「15〜64歳人口割合 × 老年人口指数 (-0.95)」「15歳未満人口割合 × 年少人口指数 (+0.90)」は定義で決まる関係で、読者に新しいことを言わない。相関の生成 (`app/correlation/by-theme/<theme>.json` を作る workflow) で、分母・分子を共有する組を外す。完了条件: 少子高齢化の一覧からこの 2 行が消え、外した組の数を生成の出力に出す。
 - **NotebookLM が使えない**: この Mac に `notebooklm` の CLI (`~/bin/notebooklm`・`~/.notebooklm-venv`) が無く、週次の notebooklm-seo は 2026-12-05・12-12 とも 10/10 が失敗。見本の調査は白書の公式ページの取得と Codex で代えた。CLI を入れ直し、ログインはオーナーが行う。完了条件: `ask-notebooklm.mjs` がテーマのノートに 1 問を聞いて答えを返す。
 - **撮影の道具の誤り**: `capture-theme-page.mjs` は (a) `view: "tiles"` のグループの題をカードの見出しとして探して見つからず落ちる (tiles は題を描かない) (b) dev サーバーでは数値の取得の前に見出しを読み、切り替えのカードの題を取りこぼす。(a) は tiles を期待から外し、(b) は章の中のカードの描画を待つ。完了条件: 少子高齢化の作り直し後の dev で 5 幅とも exit 0。
+- **観測 (2026-12-17)** 「関連の深い指標の自明な組」は実装済み: data/correlation/exclusions.json に定義で決まる 40 のまとまりを足した (年齢 3 区分、可住地と森林、教育費、自動車費、生活保護、下水道など)。今の公開一覧 440 行に当てると 86 行が外れ、少子高齢化の 2 行も消える。main に入ると correlation-refresh が作り直す。「撮影の道具の誤り」も直した: 題を描かないグループ (tiles・table・1 指標) を期待から外し、カードの描画を待ち、章が全部出る県のページを既定にした。本番の 3 テーマで 5 幅とも exit 0
 
 ## 🟢 低 — 再開条件を満たしたら着手する
 

@@ -31,6 +31,7 @@ co_agents: [trend-scout]
 
 ```bash
 npm run reference:expansion -- pending --channel blog
+npm run reference:expansion -- planned --channel blog     # 書くと決めた企画。問いをキューの企画に使う
 npm run surveys:lenses:status -- --survey kakei-chousa   # 切り口ごとの役割と未着手 (家計調査など切り口台帳のある調査)
 ```
 

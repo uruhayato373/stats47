@@ -5,7 +5,11 @@
  * 使い方 (先に本番ビルドを起動しておく。dev サーバーより表示が本番に近い):
  *   npm run build --workspace=web && (cd apps/web && npx next start -p 3100)
  *   node .claude/scripts/themes/capture-theme-page.mjs <themeKey> [--base-url http://localhost:3100]
- *     [--widths 375,768,1024,1280,1440] [--shot-widths 375,1280] [--out <dir>]
+ *     [--area 13000|national] [--widths 375,768,1024,1280,1440] [--shot-widths 375,1280] [--out <dir>]
+ *
+ * 開くのは県のページ (/areas/<県>/<themeKey>。既定は東京都)。章とカードが全部出るのは県のページだけで、
+ * 全国のページ (--area national。/themes/<themeKey>) は公式の全国の値が無い指標のカードと章を出さないので、
+ * 章とカードの欠けは警告にとどめ、出ている章の並び順だけを見る。
  *
  * 幅ごとに次を確かめ、stdout に 1 行 1 JSON で出す。最後に summary.json と章ごとの画像を --out に置く。
  *   - HTTP 200 / 章がカタログの並び順どおり / カードの見出しが全部ある / 横はみ出し 0 / コンソールエラー 0
@@ -26,20 +30,23 @@ import { datasetDir } from "../../../config/datasets.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 const COOKIE_REJECT = "拒否";
+const CARD_WAIT_MS = 20_000;
 
 function parseArgs(argv) {
-  const args = { widths: [375, 768, 1024, 1280, 1440], shotWidths: [375, 1280], baseUrl: "http://localhost:3100" };
+  const args = { widths: [375, 768, 1024, 1280, 1440], shotWidths: [375, 1280], baseUrl: "http://localhost:3100", area: "13000" };
   const rest = [...argv];
   while (rest.length) {
     const a = rest.shift();
     if (a === "--base-url") args.baseUrl = rest.shift();
     else if (a === "--widths") args.widths = rest.shift().split(",").map(Number);
     else if (a === "--shot-widths") args.shotWidths = rest.shift().split(",").map(Number);
+    else if (a === "--area") args.area = rest.shift();
     else if (a === "--out") args.out = rest.shift();
     else if (!a.startsWith("--") && !args.themeKey) args.themeKey = a;
     else throw new Error(`不明な引数: ${a}`);
   }
   if (!args.themeKey) throw new Error("themeKey を指定する (例: local-economy)");
+  if (args.area !== "national" && !/^\d{5}$/.test(args.area ?? "")) throw new Error("--area は県コード 5 桁か national");
   args.out ??= path.join(ROOT, ".local/theme-qa", args.themeKey, new Date().toISOString().slice(0, 10));
   return args;
 }
@@ -70,9 +77,15 @@ async function main() {
   const catalog = JSON.parse(readFileSync(catalogFile, "utf8"));
   const expected = {
     chapters: (catalog.sections ?? []).map((s) => s.title),
-    cards: (catalog.metricGroups ?? []).map((g) => g.title),
+    // グループの題をカードの見出しに描くのは、2 指標以上を 1 枚で切り替えるカードだけ (ThemeMetricsDashboard)。
+    // "tiles" は指標ごとのカードに分け、1 指標のカードは指標名を出し、"table" は章の見出しの下に表だけを置く
+    cards: (catalog.metricGroups ?? [])
+      .filter((g) => g.view !== "tiles" && g.view !== "table" && g.rankingKeys.length > 1)
+      .map((g) => g.title),
     charts: catalog.charts.filter((c) => c.componentType !== "markdown-section").map((c) => c.title),
   };
+  const national = args.area === "national";
+  const pagePath = national ? `/themes/${args.themeKey}` : `/areas/${args.area}/${args.themeKey}`;
   mkdirSync(args.out, { recursive: true });
 
   const browser = await launchChromium();
@@ -85,20 +98,34 @@ async function main() {
         if (m.type() === "error") errors.push(m.text().slice(0, 200));
       });
       page.on("pageerror", (e) => errors.push(`pageerror ${e.message.slice(0, 200)}`));
-      const res = await page.goto(`${args.baseUrl}/themes/${args.themeKey}`, { waitUntil: "networkidle", timeout: 120000 });
+      const res = await page.goto(`${args.baseUrl}${pagePath}`, { waitUntil: "networkidle", timeout: 120000 });
       const reject = page.getByRole("button", { name: COOKIE_REJECT });
       if (await reject.count()) await reject.first().click();
+
+      // 章のカードは数値の取得の後に描かれる。dev サーバーでは networkidle がその前に来るので、見出しが揃うまで待つ。
+      // 揃わないときは待ちを打ち切り、下の missingCards に出す (時間切れは失敗の理由にしない)
+      await page
+        .waitForFunction(
+          (titles) => {
+            const seen = new Set([...document.querySelectorAll("main h2, main h3, main h4")].map((h) => h.textContent.trim()));
+            return titles.every((t) => seen.has(t));
+          },
+          [...expected.chapters, ...expected.cards],
+          { timeout: CARD_WAIT_MS },
+        )
+        .catch(() => {});
 
       const observed = await page.evaluate(() => ({
         headings: [...document.querySelectorAll("main h2, main h3, main h4")].map((h) => h.textContent.trim()),
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       }));
       const pos = expected.chapters.map((t) => observed.headings.indexOf(t));
-      const last = pos.at(-1) ?? -1;
+      const shown = national ? pos.filter((p) => p >= 0) : pos;
+      const last = shown.at(-1) ?? -1;
       const row = {
         width,
         status: res?.status() ?? null,
-        chaptersInOrder: pos.every((p, i, a) => p >= 0 && (i === 0 || p > a[i - 1])),
+        chaptersInOrder: shown.length > 0 && shown.every((p, i, a) => p >= 0 && (i === 0 || p > a[i - 1])),
         missingChapters: expected.chapters.filter((_, i) => pos[i] < 0),
         missingCards: expected.cards.filter((t) => !observed.headings.includes(t)),
         missingCharts: expected.charts.filter((t) => !observed.headings.includes(t)),
@@ -132,7 +159,7 @@ async function main() {
   }
 
   const failed = results.filter(
-    (r) => r.status !== 200 || !r.chaptersInOrder || r.missingCards.length || r.overflow > 0 || r.errors.length,
+    (r) => r.status !== 200 || !r.chaptersInOrder || (!national && r.missingCards.length) || r.overflow > 0 || r.errors.length,
   );
   const warned = results.filter((r) => r.missingCharts.length);
   writeFileSync(
