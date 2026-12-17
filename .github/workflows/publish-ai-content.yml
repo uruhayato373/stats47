@@ -2,7 +2,7 @@ name: 📤 AI Content Publish (develop → R2)
 
 # ranking ai-content の「公開ブリッジ」(AICONTENT-02 の残配線・2026-07-03)。
 # クラウド / web 実行環境は R2 S3 creds を持たない (CI 専用) ため、生成した
-# AiContentSnapshotRow を git outbox (data/ai-content-staging/<rankingKey>.json) に置いて
+# AiContentSnapshotRow を git outbox (contents/ai-content/<rankingKey>.json) に置いて
 # develop へ push するだけで、本 workflow が決定的ゲート → R2 push → CDN purge →
 # outbox 掃除まで完結させる。blog-auto-publish.yml と同型 (git as transport / R2 が正典)。
 #
@@ -14,7 +14,7 @@ name: 📤 AI Content Publish (develop → R2)
 #
 # 生成側の手順 (どのセッションからでも):
 #   1. node .claude/scripts/ai-content/build-ai-content-queue.mjs --next 10 で対象選定
-#   2. ranking-content-author (並列可) が生成 + 自己 audit → data/ai-content-staging/<key>.json
+#   2. ranking-content-author (並列可) が生成 + 自己 audit → contents/ai-content/<key>.json
 #   3. develop へ push → 本 workflow が自動発火
 #
 # ★発火経路は 2 つある。混同すると生成物が outbox に滞留する (2026-07-31 実測):
@@ -39,7 +39,7 @@ on:
   push:
     branches: [develop]
     paths:
-      - "data/ai-content-staging/*.json"
+      - "contents/ai-content/*.json"
       - ".github/workflows/publish-ai-content.yml"
 
 permissions:
@@ -91,18 +91,18 @@ jobs:
             CANDIDATES=$(echo "$INPUT_KEYS" | tr ', ' '\n' | sed '/^$/d')
           else
             CHANGED=$(git -c core.quotepath=false diff --name-only --diff-filter=ACM "HEAD~1" "HEAD" \
-              | grep -E '^data/ai-content-staging/[a-z0-9-]+\.json$' || true)
+              | grep -E '^contents/ai-content/[a-z0-9-]+\.json$' || true)
             CANDIDATES=""
             for f in $CHANGED; do CANDIDATES="$CANDIDATES $(basename "$f" .json)"; done
             # reconcile: 変更検出 0 なら outbox 残存全件を backfill (取りこぼし self-heal)
-            if [ -z "$(echo "$CANDIDATES" | xargs)" ] && [ -d data/ai-content-staging ]; then
+            if [ -z "$(echo "$CANDIDATES" | xargs)" ] && [ -d contents/ai-content ]; then
               echo "変更検出 0 → outbox 残存の backfill モード"
-              CANDIDATES=$(find data/ai-content-staging -maxdepth 1 -name '*.json' -exec basename {} .json \; || true)
+              CANDIDATES=$(find contents/ai-content -maxdepth 1 -name '*.json' -exec basename {} .json \; || true)
             fi
           fi
           KEYS=""
           for key in $CANDIDATES; do
-            [ -f "data/ai-content-staging/$key.json" ] && KEYS="$KEYS $key" || echo "skip (file not found): $key"
+            [ -f "contents/ai-content/$key.json" ] && KEYS="$KEYS $key" || echo "skip (file not found): $key"
           done
           KEYS=$(echo "$KEYS" | xargs -n1 2>/dev/null | head -n "${MAX_PUBLISH}" | xargs || true)
           echo "keys=$KEYS" >> "$GITHUB_OUTPUT"
@@ -116,7 +116,7 @@ jobs:
           SKIPPED=""
           for KEY in ${{ steps.detect.outputs.keys }}; do
             echo "::group::gate $KEY"
-            F="data/ai-content-staging/$KEY.json"
+            F="contents/ai-content/$KEY.json"
             # rankingKey がファイル名と一致するか (取り違え防止)
             INNER=$(node -e "console.log(JSON.parse(require('fs').readFileSync('$F','utf8')).rankingKey||'')")
             if [ "$INNER" != "$KEY" ]; then
@@ -157,8 +157,8 @@ jobs:
         run: |
           REMOVED=""
           for KEY in $PUBLISHED; do
-            if [ -f "data/ai-content-staging/$KEY.json" ]; then
-              git rm -q "data/ai-content-staging/$KEY.json" && REMOVED="$REMOVED $KEY"
+            if [ -f "contents/ai-content/$KEY.json" ]; then
+              git rm -q "contents/ai-content/$KEY.json" && REMOVED="$REMOVED $KEY"
             fi
           done
           if git diff --cached --quiet; then

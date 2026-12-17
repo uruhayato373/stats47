@@ -36,7 +36,7 @@ ranking 詳細ページの AI コンテンツ (insights=考察 / regionalAnalysi
   `ai:verify --stdin` (再生成不能を除外) → 検証済 10件で ranking-content-author 並列起動 → 独立 audit →
   `diff-push-r2 --prefix app/ranking` → build-queue 再実行で done 反映。中断しても 1 からやり直せる。
 
-**R2 push (本番反映)**: 書き込みはCI専用。`data/ai-content-staging/<key>.json` をdevelopへ送り、
+**R2 push (本番反映)**: 書き込みはCI専用。`contents/ai-content/<key>.json` をdevelopへ送り、
 `publish-ai-content.yml` の監査→R2反映→cache purge→outbox整理を使う。ローカルS3書き込みで代用しない。
 公開は明示承認の範囲に限定し、成功ログだけでなくR2本文のSHAを読み戻して確認する。
 

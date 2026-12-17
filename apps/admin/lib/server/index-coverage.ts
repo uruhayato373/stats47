@@ -93,7 +93,8 @@ export function indexCoverage() {
     crawled: crawled.length, resources: crawled.filter(r => isIntentionallyNonIndexableResource(r.url)).length,
   };
   const snapshots = datasetDir("gsc.url-inspection");
-  const [latest, previousFile] = fs.readdirSync(statePath(snapshots)).filter(f => /^\d{4}-\d{2}-\d{2}\.csv$/.test(f))
+  // 詳細 CSV は git 管理外の live/ (R2 state/gsc/url-inspection/ の写し)。取っていない手元では空として扱う
+  const [latest, previousFile] = (fs.existsSync(statePath(snapshots)) ? fs.readdirSync(statePath(snapshots)) : []).filter(f => /^\d{4}-\d{2}-\d{2}\.csv$/.test(f))
     .sort().reverse().map(f => f.slice(0, 10));
   const inspect = (day: string) => inspectionRows(readText(`${snapshots}/${day}.csv`));
   const after = latest ? inspect(latest) : new Map();

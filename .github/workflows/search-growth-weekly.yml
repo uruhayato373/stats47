@@ -35,6 +35,13 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # 正規化済みの観測 (latest.json・約 15MB・git 管理外) は R2 state/search-growth/ へ出す (S3 認証は fetch-metrics-weekly.yml の psi job と同じ導出)
+    env:
+      R2_S3_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+      CLOUDFLARE_R2_BUCKET_NAME: stats47
+      R2_PUBLIC_FETCH_URL: https://storage.stats47.jp
     steps:
       - name: 🧰 Checkout develop
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -70,11 +77,30 @@ jobs:
       - name: 📥 Pull raw PSI from R2 state/psi/
         run: npm run state:pull -- psi --latest || echo "::warning::state/psi/latest.json を取れなかった (psi source は missing になる)"
 
+      # Cloudflare の日次 snapshot も git に無く R2 state/cloudflare/snapshots/ が正本
+      - name: 📥 Pull latest Cloudflare snapshot from R2 state/cloudflare/snapshots/
+        run: npm run state:pull -- cloudflare/snapshots --latest || echo "::warning::state/cloudflare/snapshots/latest.json を取れなかった (cloudflare source は missing になる)"
+
+      # URL Inspection の詳細 CSV も git に無く R2 state/gsc/url-inspection/ が正本 (日付 CSV を読むので全件取る)
+      - name: 📥 Pull URL Inspection CSVs from R2 state/gsc/url-inspection/
+        run: npm run state:pull -- gsc/url-inspection || echo "::warning::state/gsc/url-inspection/ を取れなかった (inspection source は missing になる)"
+
       - name: 📥 Collect (committed snapshot reuse)
         run: node .claude/scripts/search-growth/collect.mjs || true
 
       - name: 🧭 Normalize
         run: node .claude/scripts/search-growth/normalize.mjs
+
+      # latest.json は state-publish が作る名前なので、同じ中身を observations.json として渡す (R2 の latest.json も同じ bytes になる)。
+      # 再生成できる派生物なので、出せなくても候補の再構築は止めない
+      - name: ☁️ Publish normalized observations to R2 state/search-growth/
+        run: |
+          mkdir -p data/search-growth/live
+          cp data/search-growth/latest.json data/search-growth/live/observations.json
+          node .claude/scripts/lib/state-publish.mjs prepare search-growth data/search-growth/live/observations.json \
+            && npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix "state/search-growth/" \
+            && node .claude/scripts/lib/state-publish.mjs verify search-growth \
+            || echo "::warning::正規化済みの観測を R2 state/search-growth/ へ出せなかった (再生成できる)"
 
       - name: 🎯 Analyze (deterministic candidates)
         run: node .claude/scripts/search-growth/analyze.mjs

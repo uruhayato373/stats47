@@ -1,0 +1,3 @@
+# 日次の生 snapshot (<date>.json) の正本は R2 state/cloudflare/snapshots/ (cloudflare-usage-daily.yml が push)。
+# 手元・別 job では npm run state:pull -- cloudflare/snapshots で live/snapshots/ に取得する。git には history.csv・LATEST.md・月次/週次 snapshot だけを残す。
+live/

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   issues: write
 
 concurrency:
@@ -17,6 +17,14 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # 生 snapshot (<date>.json) は git に足さず R2 state/cloudflare/snapshots/ へ出す (S3 認証は fetch-metrics-weekly.yml の psi job と同じ導出)。
+    # history.csv と LATEST.md の再生成は週次の fetch-metrics-weekly.yml (fetch job) が R2 から取って行う。日次の commit-back は無い。
+    env:
+      R2_S3_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+      CLOUDFLARE_R2_BUCKET_NAME: stats47
+      R2_PUBLIC_FETCH_URL: https://storage.stats47.jp
     steps:
       # 計測も develop の上で行う。以前は main で計測して data/cloudflare/ を develop へ上書きコピーしており、
       # main が develop より遅れている間は前日までの history 行と prune の削除を毎日失っていた
@@ -36,17 +44,15 @@ jobs:
       - name: 📦 Install dependencies
         run: npm ci
 
+      # 請求サイクルの累計 (threshold-check) は過去日の snapshot を読む。まだ R2 に何も無い初回は 404 になるので警告で進める
+      - name: 📥 Pull earlier snapshots from R2 state/cloudflare/snapshots/
+        run: npm run state:pull -- cloudflare/snapshots || echo "::warning::state/cloudflare/snapshots/ を取れなかった (初回は未作成。累計は取れた日だけで計算する)"
+
       - name: 🚀 Fetch Cloudflare usage (yesterday UTC)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: npm run cloudflare-usage:fetch
-
-      - name: 📝 Update history.csv and LATEST.md
-        run: npm run cloudflare-usage:digest
-
-      - name: 🧹 Retain recent raw Cloudflare snapshots
-        run: node .claude/scripts/lib/prune-state-snapshots.mjs --scope cloudflare
 
       - name: 🔍 Threshold check
         id: check
@@ -66,21 +72,34 @@ jobs:
             cat /tmp/cf-report/report.md >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: 📤 Publish to develop branch
+      # 閾値アラートは上の check が CI 内の生 JSON を直接読むので、R2 に書けなくても起票の経路は止まらない。
+      # 書けなかった回は生 JSON を artifact に残し、job の最後で失敗させる (緑のまま記録が抜けないように)。
+      - name: ☁️ Publish raw snapshot to R2 state/cloudflare/snapshots/
+        id: r2
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add data/cloudflare
-          if git diff --cached --quiet; then
-            echo "No Cloudflare changes to publish"
-            exit 0
+          set -uo pipefail
+          shopt -s nullglob
+          # 今回取った 1 日分 (名前が最新の 1 件) だけを出す。過去分は R2 にあり、index.json へ足される
+          FILES=(data/cloudflare/live/snapshots/*.json)
+          NEWEST=""
+          if [ "${#FILES[@]}" -gt 0 ]; then NEWEST="${FILES[${#FILES[@]}-1]}"; fi
+          if [ -n "$NEWEST" ] \
+            && node .claude/scripts/lib/state-publish.mjs prepare cloudflare/snapshots "$NEWEST" \
+            && npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix "state/cloudflare/snapshots/" \
+            && node .claude/scripts/lib/state-publish.mjs verify cloudflare/snapshots; then
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::生 snapshot を R2 state/cloudflare/snapshots/ へ出せなかった"
           fi
 
-          git commit -m "chore(metrics): cloudflare daily usage $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
-          # 計測の間に develop が進みうるので push の直前で取り直す
-          git pull --rebase --autostash origin develop
-          git push origin develop
+      - name: 🗄 Keep raw snapshot as artifact (R2 publish failed)
+        if: always() && steps.r2.outputs.published != 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cloudflare-raw-${{ github.run_id }}
+          path: data/cloudflare/live/snapshots/
+          retention-days: 30
 
       - name: 🚨 Open issue on threshold violations
         if: steps.check.outputs.exit_code != '0'
@@ -119,3 +138,9 @@ jobs:
               gh issue close "$NUMBER" --reason completed \
                 --comment "Cloudflareの最新計測がしきい値内へ復旧したため自動Closeします。"
             done
+
+      - name: ❌ Fail when raw snapshot was not published
+        if: always() && steps.r2.outputs.published != 'true'
+        run: |
+          echo "::error::生 snapshot を R2 state/cloudflare/snapshots/ へ出せなかった。artifact cloudflare-raw-${{ github.run_id }} に残した"
+          exit 1

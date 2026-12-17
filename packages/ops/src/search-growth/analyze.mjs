@@ -7,7 +7,7 @@
 import { buildCandidates, DEFAULT_CONFIG } from "./lib/scoring.mjs";
 import { carryOverStatuses } from "./lib/triage.mjs";
 import { PROJECT_ROOT } from "./lib/sources.mjs";
-import { PATHS, readJson, writeJson, currentIsoWeek } from "./lib/state.mjs";
+import { PATHS, readJson, readLatestObservations, writeJson, currentIsoWeek } from "./lib/state.mjs";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
 import { buildRevenueWeights } from "./lib/revenue-weight.mjs";
@@ -26,7 +26,7 @@ export function analyze({ observations, pastEffects = {}, prevCandidates = [], r
 
 export function main() {
   const now = new Date().toISOString();
-  const latest = readJson(PATHS.latest);
+  const latest = readLatestObservations();
   if (!latest) {
     console.error("[analyze] latest.json が無い。先に normalize を実行してください。");
     process.exit(1);
