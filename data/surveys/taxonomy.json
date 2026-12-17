@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-15T23:14:46.170Z",
-  "masterSurveyCount": 156,
+  "masterSurveyCount": 157,
   "ranking": {
-    "metrics": 2811,
-    "activeMetrics": 2667,
-    "applicableMetrics": 2687,
-    "activeApplicableMetrics": 2544,
-    "notApplicable": 124,
-    "activeNotApplicable": 123,
-    "resolved": 2687,
+    "metrics": 2814,
+    "activeMetrics": 2670,
+    "applicableMetrics": 2689,
+    "activeApplicableMetrics": 2546,
+    "notApplicable": 125,
+    "activeNotApplicable": 124,
+    "resolved": 2689,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 2544,
+    "activeResolved": 2546,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -33,6 +33,7 @@
       "church-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
+      "domestic-violence-consultations",
       "fire-department-dispatch-count-per-100-thousand-people",
       "fire-department-emergency-car-count-per-100k",
       "fire-department-member-count-per-100-thousand-people",
@@ -165,6 +166,7 @@
       "construction-work-statistics": 4,
       "cpi-annual": 19,
       "crop-statistics": 7,
+      "dv-consultation-report": 1,
       "economic-census-activity": 69,
       "economic-census-basic": 19,
       "economic-structure-survey": 15,
@@ -279,7 +281,7 @@
       "vehicle-registration-statistics": 1,
       "vital-statistics": 62,
       "voter-registration-statistics": 1,
-      "wage-structure-survey": 79,
+      "wage-structure-survey": 80,
       "waste-management-survey": 8,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
@@ -2782,6 +2784,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "dv-consultation-report",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "economic-census-activity",
       "rankingCount": 69,
       "themeKeys": [
@@ -4940,7 +4948,7 @@
     },
     {
       "surveyId": "wage-structure-survey",
-      "rankingCount": 79,
+      "rankingCount": 80,
       "themeKeys": [
         "childcare-services",
         "construction-industry",

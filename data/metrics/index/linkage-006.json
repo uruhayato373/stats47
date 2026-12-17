@@ -5158,7 +5158,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-violence-consultations",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -5186,7 +5191,12 @@
         "total-population"
       ],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-violence-consultations-per-100k",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

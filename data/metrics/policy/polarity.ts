@@ -39,6 +39,10 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-17 配偶者暴力の相談と平均勤続年数。
+  "domestic-violence-consultations": { polarity: "neutral", evidence: "配偶者暴力の相談件数は被害の発生と相談窓口の数・周知の双方で増減するため、件数の増加だけを悪化と結び付けない" },
+  "domestic-violence-consultations-per-100k": { polarity: "neutral", evidence: "配偶者暴力の相談件数は被害の発生と相談窓口の数・周知の双方で増減するため、率の高さだけを悪化と結び付けない" },
+  "average-job-tenure": { polarity: "neutral", evidence: "勤続年数の長さは雇用の安定とも転職の少なさとも読め、年齢構成でも変わるため、長いことの良し悪しは決まらない" },
   // 2026-11-05 家計調査の十大費目の構成比。
   "clothing-footwear-budget-share-kakei": { polarity: "neutral", evidence: "費目の割合で、多いことの良し悪しは決まらない" },
   "culture-recreation-budget-share-kakei": { polarity: "neutral", evidence: "費目の割合で、多いことの良し悪しは決まらない" },

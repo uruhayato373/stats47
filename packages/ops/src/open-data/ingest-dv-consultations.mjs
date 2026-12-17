@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * 内閣府男女共同参画局「配偶者暴力相談支援センターにおける相談件数等」(令和 4〜6 年度の PDF) から
- * domestic-violence-consultations の観測値 (app/stats/<key>/values.json) を作る。
+ * domestic-violence-consultations の観測値 (values.json) を作る。
  * --write-local で置き場 (--out-dir。既定 .local/r2) へ書く。R2 への反映は別工程。
  *   node packages/ops/src/open-data/ingest-dv-consultations.mjs --pdf-dir <dir> [--write-local] [--out-dir <dir>]
  * <dir> には 2022soudan.pdf / 2023soudan.pdf / 2024soudan.pdf を置く (SOURCES の SHA-256 と照合する)。
