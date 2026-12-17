@@ -525,8 +525,13 @@
           ]
         },
         "outcome": {
-          "label": "人口の減り方",
-          "pattern": "change"
+          "label": "5年間の人口増減率",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         }
       }
     },
@@ -2568,8 +2573,13 @@
       "status": "active",
       "axes": {
         "explanatory": {
-          "label": "自動車保有台数",
-          "pattern": "compare"
+          "label": "自動車の保有数 (二人以上の世帯・千世帯当たり)",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "car-ownership-multi-person-households-per-1000"
+            }
+          ]
         },
         "outcome": {
           "label": "男性の肥満度(BMI)",
@@ -3611,8 +3621,13 @@
       "axes": {
         "explanatory": null,
         "outcome": {
-          "label": "2050年の人口の維持率",
-          "pattern": "compare"
+          "label": "2050年の人口の増減率",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "future-population-change-rate-2050"
+            }
+          ]
         }
       }
     },
@@ -3658,8 +3673,13 @@
       "status": "active",
       "axes": {
         "explanatory": {
-          "label": "鉄道の少なさ",
-          "pattern": "compare"
+          "label": "鉄道駅の数",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "railway-station-count"
+            }
+          ]
         },
         "outcome": {
           "label": "自動車への依存度",
@@ -5717,7 +5737,15 @@
       "sensitive": false,
       "status": "active",
       "axes": {
-        "explanatory": null,
+        "explanatory": {
+          "label": "食料自給率 (カロリーベース)",
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "food-self-sufficiency-rate-calorie"
+            }
+          ]
+        },
         "outcome": {
           "label": "食料自給率の高い県の生産品目",
           "pattern": "compose",

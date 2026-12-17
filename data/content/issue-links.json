@@ -1222,6 +1222,21 @@
       "role": "answers"
     },
     {
+      "issue": "issue:H01",
+      "page": "blog:vacant-houses-population-decline",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H11",
+      "page": "blog:future-population-change-rate-2050-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H13",
+      "page": "blog:commute-car-train-share-prefecture-gap",
+      "role": "answers"
+    },
+    {
       "issue": "issue:K07",
       "page": "blog:single-household-spending-differences",
       "role": "answers"
@@ -1295,6 +1310,11 @@
       "issue": "issue:K03-5",
       "page": "blog:engel-coefficient-prefecture-ranking",
       "role": "answers"
+    },
+    {
+      "issue": "issue:M10",
+      "page": "ranking:food-self-sufficiency-rate-calorie",
+      "role": "evidence"
     }
   ]
 }
