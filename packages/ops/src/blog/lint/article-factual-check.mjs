@@ -761,10 +761,19 @@ function hasDenominatorQualifier(s) {
   return typeof s === "string" && DENOMINATOR_QUALIFIER_RE.test(s);
 }
 
+/** 助詞 (の・が・は・も) を除いた文字列。助詞の挟み方の違いを無視して指標名を比べる */
+const compactParticles = (text) => String(text).replace(/[のがはも]/g, "");
+
+/** 指標名の語の頭に付く県名 (「愛知県の製造品出荷額」の「愛知県の」)。県名は指標名の一部ではない */
+const PHRASE_PREF_PREFIX_RE = new RegExp(`^(?:(?:${PREF_NAMES.join("|")})(?:都|府|県)?(?:の|や|と|・)?)+`);
+
 function mentionsForeignMetric(lead, knownLabels) {
   const phrases = lead.match(METRIC_PHRASE_RE);
   if (!phrases || phrases.length === 0) return false;
-  const phrase = phrases[phrases.length - 1]; // claim に最も近い語
+  // claim に最も近い語。語の頭の県名は指標名に含めない (「愛知県の製造品出荷額」が「製造品出荷額等」と照合できず、別の指標と誤読されていた)
+  const raw = phrases[phrases.length - 1];
+  const stripped = raw.replace(PHRASE_PREF_PREFIX_RE, "");
+  const phrase = stripped.length >= 2 ? stripped : raw;
   // ★分母の有無が違う指標は「別の量」なので結び付けない (2026-08-12)。
   //
   //   data label「人口10万人あたり公害苦情受理件数」に本文の「公害苦情受理件数」は
@@ -775,7 +784,10 @@ function mentionsForeignMetric(lead, knownLabels) {
   //   修飾子が **両方にある / 両方に無い** ときだけ同じ指標とみなす。
   const phraseHasDenom = hasDenominatorQualifier(lead);
   return !knownLabels.some((label) => {
-    if (!(label.includes(phrase) || phrase.includes(label))) return false;
+    // 助詞を挟んだ書き方 (「人当たりの病院数」と label「人口10万人当たり病院数」) も同じ指標として照合する
+    const cl = compactParticles(label);
+    const cp = compactParticles(phrase);
+    if (!(label.includes(phrase) || phrase.includes(label) || (cp.length >= 3 && cl.length >= 3 && (cl.includes(cp) || cp.includes(cl))))) return false;
     return hasDenominatorQualifier(label) === phraseHasDenom;
   });
 }
@@ -935,8 +947,11 @@ export function checkValueClaims(content, gt) {
     //   `1人当たり県民所得` `1世帯当たり貯蓄額` のような指標名は gt の label に実在するので、
     //   マッチ内に既知 label があれば skip 理由から外す。これをしないと per-capita 系の
     //   指標がまるごと照合対象から消える (2026-08-12 実測: 誤り 4 件中 3 件がこれで見逃されていた)。
+    //   本文は「人口10万人当たりの病院数が」のように助詞を挟むことが多く、そのまま比べると label
+    //   (「人口10万人当たり病院数」) に当たらず派生値として飛ばし、桁の誤りが通っていた。助詞を除いて比べる
+    const compactMatch = compactParticles(m[0]);
     const namesKnownMetric = [...knownLabels].some(
-      (label) => label.length >= 3 && m[0].includes(label),
+      (label) => label.length >= 3 && (m[0].includes(label) || compactMatch.includes(compactParticles(label))),
     );
     const derivedHere =
       PER_CAPITA_SKIP.test(valLead) ||

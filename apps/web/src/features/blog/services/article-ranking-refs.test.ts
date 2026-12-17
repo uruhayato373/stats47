@@ -48,6 +48,33 @@ describe("extractChartRankingRefs", () => {
   });
 });
 
+describe("source.json が年を持たない図 (kind: derived)", () => {
+  const derived = { kind: "derived", rankingKeys: ["total-population"] };
+
+  it("data JSON の year を図の年にする", () => {
+    expect(extractChartRankingRefs(derived, { year: "2020" })).toEqual([{ rankingKey: "total-population", year: "2020" }]);
+  });
+
+  it("source.json に年があれば data JSON の year より優先し、年を固定した図は data JSON があっても年を持たない", () => {
+    expect(extractChartRankingRefs({ ...derived, year: "2022" }, { year: "2020" })).toEqual([{ rankingKey: "total-population", year: "2022" }]);
+    expect(extractChartRankingRefs({ ...derived, yearPinnedReason: "2011 年が主題" }, { year: "2011" })).toEqual([{ rankingKey: "total-population" }]);
+  });
+
+  it("data JSON に年が無ければ年を持たないまま (古さを推測しない)", () => {
+    expect(extractChartRankingRefs(derived, { title: "x" })).toEqual([{ rankingKey: "total-population" }]);
+  });
+
+  it("記事の解決は、年の無い図だけ data JSON を読んで図の年を返す", async () => {
+    const files: Record<string, unknown> = {
+      "app/blog/article/data/d.source.json": derived,
+      "app/blog/article/data/d.json": { year: "2019" },
+    };
+    const fetcher = vi.fn(async (key: string) => files[key] ?? null);
+    const refs = await resolveArticleRankingRefs({ slug: "article", content: "![d](data/d.svg)" }, fetcher);
+    expect(refs).toEqual([{ rankingKey: "total-population", year: "2019" }]);
+  });
+});
+
 describe("resolveArticleRankingRefs", () => {
   it("図と本文のリンクから指標をまとめ、同じ指標を複数の年で描いたら最も古い年を残す", async () => {
     const sources: Record<string, unknown> = {

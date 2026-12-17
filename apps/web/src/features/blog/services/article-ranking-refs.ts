@@ -27,14 +27,15 @@ function fourDigitYear(value: unknown): string | undefined {
  * `yearPinnedReason` (本文がその年そのものを主題として論じる図。特定の年の出来事など) があれば年を返さない
  * (新しい年が出ても古い図として扱わない。指標 → 記事の回遊には残る)。
  */
-function chartYearOf(source: unknown): (rankingKey: string) => string | undefined {
+function chartYearOf(source: unknown, data?: unknown): (rankingKey: string) => string | undefined {
   if (!isRecord(source)) return () => undefined;
   if (typeof source.yearPinnedReason === "string" && source.yearPinnedReason.trim()) return () => undefined;
   const axes = isRecord(source.axes) ? [source.axes.x, source.axes.y].filter(isRecord) : [];
   const byKey = new Map(
     axes.flatMap((axis) => (typeof axis.metricKey === "string" ? [[axis.metricKey, fourDigitYear(axis.year)] as const] : [])),
   );
-  const year = fourDigitYear(source.year);
+  // source.json が年を持たない図 (kind: derived など) は、同じ図の data JSON の year を図の年とする
+  const year = fourDigitYear(source.year) ?? (isRecord(data) ? fourDigitYear(data.year) : undefined);
   return (rankingKey) => (byKey.has(rankingKey) ? byKey.get(rankingKey) : year);
 }
 
@@ -43,8 +44,8 @@ function chartYearOf(source: unknown): (rankingKey: string) => string | undefine
  * app/ranking/<key>/ など。抽出の正典は extractBlogChartSourceReferences) のうち、
  * 実在する metric だけを採る。
  */
-export function extractChartRankingRefs(source: unknown): SnapshotRankingRef[] {
-  const yearOf = chartYearOf(source);
+export function extractChartRankingRefs(source: unknown, data?: unknown): SnapshotRankingRef[] {
+  const yearOf = chartYearOf(source, data);
   return extractBlogChartSourceReferences(source)
     .rankingKeys.filter((key) => key in METRICS_REGISTRY)
     .map((rankingKey) => {
@@ -71,9 +72,13 @@ export async function resolveArticleRankingRefs(
   fetchSource: SourceFetcher = fetchFromR2AsJson,
 ): Promise<SnapshotRankingRef[]> {
   const perChart = await Promise.all(
-    extractArticleChartBases(input.content).map(async (base) =>
-      extractChartRankingRefs(await fetchSource(blogR2Key(input.slug, `data/${base}.source.json`))),
-    ),
+    extractArticleChartBases(input.content).map(async (base) => {
+      const source = await fetchSource(blogR2Key(input.slug, `data/${base}.source.json`));
+      const refs = extractChartRankingRefs(source);
+      if (!refs.some((ref) => !ref.year)) return refs;
+      // 年の無い参照があるときだけ data JSON を読む (読むのは年を持たない図に限る)
+      return extractChartRankingRefs(source, await fetchSource(blogR2Key(input.slug, `data/${base}.json`)));
+    }),
   );
   const byKey = new Map<string, SnapshotRankingRef>();
   for (const ref of perChart.flat()) {

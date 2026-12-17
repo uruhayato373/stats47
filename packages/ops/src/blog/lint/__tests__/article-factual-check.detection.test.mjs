@@ -685,6 +685,48 @@ describe("1 文に 2 つの指標の順位が出るとき、対象指標でな�
   });
 });
 
+describe("指標名の語の頭の県名は指標名に含めない (mentionsForeignMetric の県名混入)", () => {
+  const ROWS = [
+    { areaName: "愛知県", rank: 1, value: 48000, label: "製造品出荷額等", unit: "十億円" },
+    { areaName: "東京都", rank: 2, value: 9000, label: "製造品出荷額等", unit: "十億円" },
+  ];
+
+  it("★「愛知県の製造品出荷額は5位」を、指標名の「愛知県の製造品出荷額」が label に無いので別の指標という理由で素通りさせない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.equal(checkRankClaims("愛知県の製造品出荷額は5位でした。", gt).length, 1);
+      assert.equal(checkRankClaims("愛知県と東京都の製造品出荷額等は5位でした。", gt).length, 0); // 複数県の列挙は従来どおり対象外
+    });
+  });
+
+  it("正しい順位は通し、data に無い指標の順位は県名が付いていても照合しない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.deepEqual(checkRankClaims("愛知県の製造品出荷額は1位でした。", gt), []);
+      assert.deepEqual(checkRankClaims("愛知県の出生数は5位でした。", gt), []);
+    });
+  });
+});
+
+describe("人口10万人当たりの指標を助詞つきで書いた文の値も照合する", () => {
+  const ROWS = [
+    { areaName: "高知県", rank: 1, value: 12.1, label: "人口10万人当たり病院数", unit: "件" },
+    { areaName: "東京都", rank: 47, value: 4.6, label: "人口10万人当たり病院数", unit: "件" },
+  ];
+
+  it("★「人口10万人当たりの病院数が21.1件」の誤りを、助詞の「の」で label に当たらず派生値と読んで素通りさせない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.equal(checkValueClaims("高知県は人口10万人当たりの病院数が21.1件です。", gt).length, 1);
+      assert.equal(checkValueClaims("高知県の人口10万人当たりの病院数は1,210件です。", gt).length, 1);
+    });
+  });
+
+  it("正しい値は通す", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.deepEqual(checkValueClaims("高知県は人口10万人当たりの病院数が12.1件です。", gt), []);
+      assert.deepEqual(checkValueClaims("高知県の人口10万人当たり病院数は12.1件です。", gt), []);
+    });
+  });
+});
+
 // ============================================================================
 // data-source タグと導出した出典の食い違い (CHART-SOURCE-DERIVE-01)
 // 別ファイルにすると packages/ops の vitest 登録・CI の配線 (package.json / workflow) が要るため、配線済みのこのファイルに置く
