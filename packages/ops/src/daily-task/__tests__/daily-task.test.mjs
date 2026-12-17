@@ -43,14 +43,15 @@ test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 →
   }
 });
 
-// 意図: cookie の期限だけでは GSC の取得の失敗を見抜けなかった (2026-12-05)。土曜の無人の取得の前日だけ、実際に開いて確かめる。
-test('金曜だけ、事前確認の後に GSC の実ログイン確認を回す', () => {
+// 意図: cookie の期限だけでは取得の失敗を見抜けなかった (2026-12-05・12-12)。土曜の無人の取得の前日だけ、取得と同じ経路で実際に開く。
+// 確認は事前確認 (session-preflight) より先に回す。後だと、確かめた結果がその日の状態と通知に載らない。
+test('金曜だけ、入り直しの代わりに土曜の取得に要るログインを実際に確かめ、その後で状態にまとめる', () => {
   const friday = 27; // 2026-11-27 は金曜
   assert.equal(at(friday, 9, 0).getDay(), 5);
   assert.deepEqual(planRun(at(friday, 9, 0), coveredUntil(at(friday, 8, 0))).steps,
-    ['session-relogin', 'session-preflight', 'gsc-login-probe', 'local-resources', 'morning-summary']);
-  assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('gsc-login-probe'), '土曜は回さない');
-  assert.match(buildSteps(REPO)['gsc-login-probe'].argv.join(' '), /gsc-login-probe\.mjs --notify$/);
+    ['auth-check', 'session-preflight', 'local-resources', 'morning-summary']);
+  assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('auth-check'), '土曜は回さない');
+  assert.match(buildSteps(REPO)['auth-check'].argv.join(' '), /auth-cli\.mjs check$/);
 });
 
 // 意図: 同じログインで何度起こされても (RunAtLoad・手動の kickstart)、回した枠は次の時刻まで回さない。

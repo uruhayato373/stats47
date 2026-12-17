@@ -13,6 +13,8 @@ export const CHANNELS = {
   decisions: { env: "SLACK_WEBHOOK_DECISIONS", channel: "#stats47-判断待ち" },
   weekly: { env: "SLACK_WEBHOOK_WEEKLY", channel: "#stats47-週次報告" },
   incidents: { env: "SLACK_WEBHOOK_INCIDENTS", channel: "#stats47-障害" },
+  // 認証の通知。文は packages/ops/src/measurement/auth-notify.mjs が組み立てる。webhook は障害と共用する
+  auth: { env: "SLACK_WEBHOOK_INCIDENTS", channel: "#stats47-障害" },
 };
 
 /** 明細から原票へたどる先。行番号は日々ずれるので、ID で検索してもらう */

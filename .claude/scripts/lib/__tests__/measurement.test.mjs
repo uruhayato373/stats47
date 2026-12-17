@@ -50,18 +50,21 @@ test('GSC expands paginated reasons and never swallows a failed detail click', a
   assert.equal(checkedUrl, false);
 });
 
-test('native Google session export preserves the OS keychain and original profile', () => {
-  const code = readFileSync('.claude/scripts/measurement/bootstrap-session.mjs', 'utf8');
-  assert.match(code, /mkdtempSync/);
-  assert.match(code, /cpSync\(profile, temporaryProfile/);
-  assert.match(code, /launchPersistentContext\(temporaryProfile \?\? profile/);
-  assert.match(code, /ignoreDefaultArgs: \['--password-store=basic', '--use-mock-keychain'\]/);
-  // 普通の Chrome で入る対象: Google。Playwright での --login を拒む (ココナラは 2026-10-19 に撤退し取得対象から外した)
-  assert.match(code, /const NATIVE_PROFILE_SOURCES = new Set\(\['gsc'\]\);/);
-  assert.match(code, /const nativeProfile = NATIVE_PROFILE_SOURCES\.has\(sourceName\);/);
-  assert.match(code, /google_login_requires_native_chrome/);
-  assert.doesNotMatch(code, /AutomationControlled|--enable-automation|navigator\.webdriver/);
-  assert.match(code, /reports_requires_kdp_login/);
+// 意図: Google は cookie を書き出さず、確認と取得が同じ部品で専用プロファイルの一時コピーを通常の Chrome で開く (2026-12-17)。
+// 部品の側 (写さない条件・後始末・起動の設定) は packages/ops/src/measurement/__tests__/gsc-route.test.mjs が確かめる。
+test('native Google access never exports the session and keeps the original profile untouched', () => {
+  const read = (file) => readFileSync(file, 'utf8');
+  const bootstrap = read('.claude/scripts/measurement/bootstrap-session.mjs');
+  assert.match(bootstrap, /if \(source\.transport === 'native-copy'\) throw new Error\(`no_bootstrap_for_/);
+  assert.match(bootstrap, /reports_requires_kdp_login/);
+  const copy = read('packages/ops/src/measurement/native-copy.mjs');
+  assert.match(copy, /mkdtempSync/);
+  assert.match(copy, /cpSync\(profile/);
+  assert.match(copy, /'--password-store=basic'/);
+  assert.match(copy, /'--use-mock-keychain'/);
+  for (const code of [bootstrap, copy]) assert.doesNotMatch(code, /AutomationControlled|--enable-automation|navigator\.webdriver/);
+  assert.match(read('.claude/scripts/measurement/collect-local.mjs'), /transport === 'native-copy'[\s\S]*--native-profile/);
+  assert.match(read('.claude/scripts/gsc/export-coverage-playwright.mjs'), /classifyGscPage\(/);
 });
 
 function kdpFixture() {
@@ -175,7 +178,11 @@ test('KDP rejects malformed, wrong-day, unmapped, duplicate and foreign observat
 test('human login opens a page for every collected source and none for sources removed from collection', () => {
   // もしも・afb は 2026-10-19 に取得元から外した。sourceFor が unknown_source で止めるので、ログイン先の表に残しても使われない
   const bootstrap = readFileSync(resolve('.claude/scripts/measurement/bootstrap-session.mjs'), 'utf8');
-  for (const name of Object.keys(SOURCES)) assert.match(bootstrap, new RegExp(`\\b${name}: 'https://`), name);
+  // Google は通常の Chrome で本人が入る (google-admin/cli.mjs login)。ここには載せない
+  for (const [name, source] of Object.entries(SOURCES)) {
+    if (source.transport === 'native-copy') assert.doesNotMatch(bootstrap, new RegExp(`\\b${name}: 'https://`), name);
+    else assert.match(bootstrap, new RegExp(`\\b${name}: 'https://`), name);
+  }
   for (const name of ['moshimo', 'afb']) assert.doesNotMatch(bootstrap, new RegExp(`\\b${name}: 'https://`), name);
   assert.throws(() => sourceFor('moshimo'), /unknown_source/);
 });
@@ -344,8 +351,8 @@ test('KDP auth recovery points to a human login on the Mac instead of re-exporti
       cwd: temp, env: { ...process.env, GITHUB_RUN_ID: 'kdp-recovery', GITHUB_RUN_ATTEMPT: '2' },
     });
     const summary = readFileSync('/tmp/authenticated-measurement-summary.md', 'utf8');
-    assert.match(summary, /refresh-session\.mjs kdp --wait-human/);
-    assert.match(summary, /measurement-session-refresh\.sh で取り直す/);
+    assert.match(summary, /npm run auth:recover -- kdp/);
+    assert.match(summary, /確認と取り直しまで続く/);
     assert.doesNotMatch(summary, /--publish|Secret|CI/);
     assert.match(summary, /再ログインを反復せず停止/);
     // 撤去した CI の再ログイン欄 (relogin・recovery) を記録に書き戻さない

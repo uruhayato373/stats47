@@ -576,6 +576,7 @@ export const DATASETS = [
   d("claude.model-canary", `${SM}/model-usage/canary/{date}-{name}.json`, "evidence", "ops", "state", "モデル / effort の canary 比較", { retain: "model-usage-canary" }),
   d("claude.prompt-evals", `${SM}/prompt-evals/{date}.json`, "evidence", "ops", "state", "プロンプト評価の結果"),
   d("ops.ci-requests", "data/{name}-requests.json", "state", "ops", "data", "cloud セッションが CI に頼む実行依頼 (workflow の代理起動など)。CI が消費して git rm するので普段は 0 件", { transient: true }),
+  d("ops.auth-services", "data/ops/auth-services.json", "master", "ops", "data", "ログインや鍵が要る外部サービスの棚卸し (用途・確認の手段・影響する業務・API の有無。秘密の値と状態は持たない)", { schema: "config/schema/ops.auth-services.schema.json" }),
   d("ops.monthly-jobs", "data/ci/monthly-jobs/{name}.json", "state", "ops", "data", "月次ジョブの最終実行"),
   d("ops.releases", "data/releases/{date}-{name}.json", "evidence", "ops", "data", "release の検証証跡", { retain: "releases" }),
   d("instagram.token", "data/sns/instagram-token.json", "state", "channel", "data", "Instagram トークンの更新日と期限 (トークン本体は置かない)"),

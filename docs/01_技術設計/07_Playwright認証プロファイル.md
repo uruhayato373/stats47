@@ -2,7 +2,7 @@
 title: Playwright認証プロファイル
 type: technical-design
 status: adopted
-updated: 2026-11-30
+updated: 2026-12-17
 ---
 
 # Playwright認証プロファイル
@@ -47,6 +47,10 @@ product code、対応format、scope、必要roleまで確認する。
 | A8 の提携申請・広告コード取得 | メディア側の該当 API は見当たらない（A8 の公開 API は広告主・ASP 事業者向けの成果確定／成果連携） | Playwright |
 | afb 成果データ取得 | [公式の成果情報API](https://www.afi-b.com/guide/api-linkage/)と[仕様書](https://drive.google.com/file/d/1-k9l9QA16sNhSzxtX7LK1A2szQx25OY7/view)（2023-12-25版、2026-09-21確認） | 2026-10-19 に A8・楽天へ集約し、stats47 では成果を取得していない。再開するなら Cookie ではなく公式 API を使う。提携操作は別のローカル経路 |
 | もしも | **未確認**（推測で「無い」と書かない） | 現状 Playwright |
+| GSC の除外理由別の件数と URL | [公式の一覧](https://developers.google.com/webmaster-tools/v1/api_reference_index)に無い。URL Inspection は 1 URL ずつで [1 日 2,000 件まで](https://developers.google.com/webmaster-tools/limits) (2026-12-17 確認) | 通常 Chrome の専用 profile |
+| 楽天・KDP・A8 の成果のレポート | 公式の記述を見つけられなかった (2026-12-17 確認) | Playwright |
+
+サービスごとの用途・影響する業務・API の採否の一覧は `data/ops/auth-services.json` が正本で、管理画面 `/ops/auth` に出る。
 
 ### CI 実行について
 
@@ -59,7 +63,7 @@ product code、対応format、scope、必要roleまで確認する。
 
 ログインが要る取得元 (A8・楽天・note・GSC の画面・KDP) は、毎週土曜の週次レビューの最初に Mac が取得する。`npm run weekly:collect` の 1 段目 `scripts/scheduled/measurement-session-refresh.sh` がログインを保ち直し、続けて `measurement-collect-local.sh` が定期実行専用の clone で取得して develop へ記録する。周期と、セッション中のエージェントが記録から読む決まりは `.claude/rules/recorded-measurement-first.md` が正典。
 
-- ログインとセッションは Mac の専用 profile だけが持つ。`bootstrap-session.mjs` が profile から取り出した state を取得元の domain allowlist で絞って `.local/authenticated-measurement/<source>.bootstrap` (mode 600) に置き、`collect.mjs` がそれを一時 Playwright context へ読み込む。state を git・ログ・GitHub Secrets・保管庫へ出さない。
+- ログインとセッションは Mac の専用 profile だけが持つ。`bootstrap-session.mjs` が profile から取り出した state を取得元の domain allowlist で絞って `.local/authenticated-measurement/<source>.bootstrap` (mode 600) に置き、`collect.mjs` がそれを一時 Playwright context へ読み込む。GSC だけは state を書き出さず、専用 profile の一時コピーを通常の Chrome で開く (`native-copy.mjs`。確認と取得で経路が違うと、確認だけ通って取得が拒否されたため)。state を git・ログ・GitHub Secrets・保管庫へ出さない。
 - Cookie は read-only 権限ではなくアカウント操作権限を持ちうるため、実行対象を固定済みの読み取り collector に限定する。投稿・申請・出版・振込・設定変更は対象外。
 - 提供元が本人認証を要求した取得元は、その週は判定不能にする。土曜のレビューの場でオーナーが入り直して取り直すか、次の週を待つ。2FA/CAPTCHA の自動突破や、拒否された認証での再接続の反復は行わない。他の取得元は独立して継続する。
 - 欠測を 0 に置換せず、初回成功だけで継続運用完了にしない。
@@ -101,22 +105,19 @@ noteだけは`node .claude/scripts/measurement/restore.mjs note --inventory-only
 ```bash
 # 週次の取得 (ログインの保ち直し → 取得 → develop への記録)。土曜の週次レビューの最初に回す。
 npm run weekly:collect
-# 切れた取得元に本人が入り直す (2FA を含め、開いたブラウザで最大 10 分待つ。KDP は Reports の認証まで待つ)
-node packages/ops/src/measurement/refresh-session.mjs kdp --wait-human
-# Googleは通常Chromeの専用profileで本人ログイン後、その専用Chromeを Cmd+Q で終了する (--wait は終了まで待つ)。取得時に profile から取り出す。
-node .claude/scripts/google-admin/cli.mjs login --wait
-# Google に実際に入れるかを、取得と同じ経路 (専用 profile の一時コピー) で確かめる。cookie の期限では分からない失敗を見る。
-# 終了した Chrome が残したロックは自動で片付ける。日次タスクが金曜の朝に回し、だめなら通知する。
-node packages/ops/src/measurement/gsc-login-probe.mjs
-# 入り直したあと、ログインの保ち直しと取得だけをやり直す
-bash scripts/scheduled/measurement-session-refresh.sh
+# 切れた取得元に本人が入り直し、失敗した計測だけを取り直す (2FA を含め、開いたブラウザで最大 10 分待つ。KDP は Reports の認証まで待つ)
+npm run auth:recover -- kdp
+# Google は通常 Chrome の専用 profile が開く。本人がログインしたら、その Chrome を Cmd+Q で終了する。
+npm run auth:recover -- gsc
+# 入れるかだけを、取得と同じ経路で確かめる (cookie の期限では分からない失敗を見る)。金曜の朝は日次タスクが 5 つとも回す
+npm run auth:verify -- gsc
 npm run measurement:status -- --check
 npm run measurement:test
 ```
 
 worktreeから既存profileを使う場合だけ、`bootstrap-session.mjs`に`--root /path/to/main-checkout`を指定する (`collect-local.mjs`は`--main-root`で渡す)。同じprofileの別processは閉じる。
 profile からの取り出しはセッションの受け渡しであり、取得成功の証明ではない。取得でaccount assertと実レポートを確認する。
-Googleの通常Chrome profileは一時コピーからexportし、Playwrightの`--password-store=basic` / `--use-mock-keychain`を除外してOSの暗号化方式を維持する。元profileをテスト用既定値で直接開かない。これは保存方式の互換性対策であり、認証拒否・CAPTCHAを回避するものではない。
+Googleの通常Chrome profileは一時コピーを通常のChromeで開き (閉じるときに消す)、Playwrightの`--password-store=basic` / `--use-mock-keychain`を除外してOSの暗号化方式を維持する。元profileをテスト用既定値で直接開かない。これは保存方式の互換性対策であり、認証拒否・CAPTCHAを回避するものではない。
 
 ### Playwright でも取得できないもの（提供側が封じた機能）
 
@@ -212,8 +213,8 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 | 操作 | agent | 根拠 |
 |---|---|---|
 | 保存済みセッション (profile / storage state) での画面操作 | 実行してよい。先に `npm run measurement:status -- --preflight --json` で、そのサービスが `usable` かを確かめる | 値を読まずに済む |
-| セッションが切れたときの再ログイン 1 回 | `refresh-session.mjs <src>` を実行してよい。キーチェーンを読むのはこのスクリプトで、agent は ID・パスワードの値を読まない・出力しない・入力しない | 自動ログインの承認範囲 (本文書「原則」) |
-| 2 段階認証・CAPTCHA・追加確認・失敗印 `.autologin-failed` | 止めて、`refresh-session.mjs <src> --wait-human` をオーナーへ渡す。迂回しない | 人の確認が要る |
+| セッションが切れたときの再ログイン 1 回 | `refresh-session.mjs <src>` を実行してよい (GSC は自動で入り直せないので、オーナーへ渡す)。キーチェーンを読むのはこのスクリプトで、agent は ID・パスワードの値を読まない・出力しない・入力しない | 自動ログインの承認範囲 (本文書「原則」) |
+| 2 段階認証・CAPTCHA・追加確認・失敗印 `.autologin-failed` | 止めて、`npm run auth:recover -- <src>` をオーナーへ渡す。迂回しない | 人の確認が要る |
 | 税務・銀行・規約同意・資格情報の登録 | 行わない (オーナーの作業) | 本文書「禁止事項」 |
 
 - セッションが使えても、公開・送信・申請・出品などの外へ出る操作は、従来どおりオーナーの承認が要る (`todo-standards.md` §7)。
@@ -221,7 +222,22 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 - 計測値を読むための管理画面は、従来どおり土曜の記録から読む (`recorded-measurement-first.md`。hook が止める)。
 - 期限の事前確認は日次タスク (Claude のタスク `stats47-daily` が起こす `daily-task.sh` の朝の枠が `session-preflight.sh` を呼ぶ) が行い、
   期限が近い・切れている・失敗印ありを、その回の 1 通の通知に入れる。同じ枠の前の段が、切れている a8・kdp・note を 1 回だけ入り直す (本文書「原則」)。
-  状態は管理画面 `/ops/auth` の「保存済みセッション」に出る。cookie の期限は上限で、提供元が先に切ることはある。
+  状態は管理画面 `/ops/auth` に出る。cookie の期限は上限で、提供元が先に切ることはあるので、実際の取得の結果が新しければそちらを優先する (`auth-status.mjs`)。
+- **金曜の事前確認**: 金曜の朝だけ、土曜の取得に要る 5 つを取得と同じ経路で実際に開く (`auth-cli.mjs check`)。切れていれば上の表のとおり 1 回だけ入り直す。
+- **失敗印の解除**: 本人が入り直して入れたと確かめたときか、印より後の実際の取得が同じ範囲まで成功したときだけ消える (`fail-mark.mjs`)。note の印は売上の再確認だけを止めるので、
+  閲覧数が取れても消えない。時間の経過・手での一括削除では消さない。
+- **通知**: 同じ内容は毎朝出さず、土曜の取得に要るものは 3 日ごとと金曜、それ以外は 7 日ごとに出し直し、直ったら 1 回知らせる (`auth-notify.mjs`)。
+
+### 復旧の入口 (2026-12-17)
+
+| コマンド | 何をするか |
+|---|---|
+| `npm run auth:status` | 状態の一覧。ブラウザを開かない。`-- --metrics` で成績の表 |
+| `npm run auth:recover -- <取得元>` | 本人が入り直す。入れたと確かめたら、前回失敗した計測だけを取り直す。`--required` で土曜に要るものを全部。`--dry-run` で対象だけ見る |
+| `npm run auth:verify -- <取得元>` | 実際に入れるかだけを見る。ID/PW を読まず、失敗印も変えない |
+
+取得元は `gsc`・`a8`・`kdp`・`rakuten`・`note`・`x`。何度実行しても、入れているものは開かず、成功した計測は取り直さない。
+投稿・広告の申請・出品は、認証が直っても自動で再実行しない (別の承認が要る)。ほかの文書は復旧の手順を写さず、この節を指す。
 
 ## ログイン復旧
 

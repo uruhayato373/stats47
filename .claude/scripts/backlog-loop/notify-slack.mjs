@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 作業の流れの Slack 通知 (判断の依頼・週次の報告・障害)。
+ * 作業の流れの Slack 通知 (判断の依頼・週次の報告・障害・ログインの対応)。
  *
  *   node .claude/scripts/backlog-loop/notify-slack.mjs                          案を表示するだけ (既定)
- *   node .claude/scripts/backlog-loop/notify-slack.mjs --send [--kind decisions|weekly|incidents]
+ *   node .claude/scripts/backlog-loop/notify-slack.mjs --send [--kind decisions|weekly|incidents|auth]
  *
  * webhook は種類ごとの環境変数 (CHANNELS) から読む。値は表示しない。未設定の種類は飛ばして exit 0。
  * 送れたものだけを `.local/slack-notify/sent.json` に記録する。送れなかったものは次の回にもう一度送る。
@@ -16,6 +16,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
 import { buildNotifications, CHANNELS } from '../../../packages/ops/src/management/backlog-notify.mjs';
+import { slackNotifications } from '../../../packages/ops/src/measurement/auth-notify.mjs';
+import { PREFLIGHT_FILE } from '../../../packages/ops/src/measurement/session-states.mjs';
 import { todayJst } from './backlog-store.mjs';
 
 const require = createRequire(import.meta.url);
@@ -98,13 +100,19 @@ async function finishedWeek(today) {
   return isoWeekOf(addDays(today, -7));
 }
 
+/** 認証の状態。毎朝の確認 (session-preflight.mjs --write) が書いた結果を読むだけで、無ければ通知しない */
+export function readAuthState(root = ROOT) {
+  try { return JSON.parse(fs.readFileSync(path.join(root, PREFLIGHT_FILE), 'utf8')).auth ?? null; } catch { return null; }
+}
+
 async function main() {
   const { values } = parseArgs({ options: { send: { type: 'boolean', default: false }, kind: { type: 'string' } } });
   if (values.kind && !CHANNELS[values.kind]) throw new Error(`--kind は ${Object.keys(CHANNELS).join(' / ')}`);
   const today = todayJst();
   const status = readStatus(ROOT, today);
   const options = { formatKpiValue, week: await finishedWeek(today) };
-  const plan = (sent) => buildNotifications(status, options, sent).filter((n) => !values.kind || n.kind === values.kind);
+  const auth = readAuthState();
+  const plan = (sent) => [...buildNotifications(status, options, sent), ...(auth ? slackNotifications(auth, sent) : [])].filter((n) => !values.kind || n.kind === values.kind);
 
   if (!values.send) {
     const notifications = plan(readSent());

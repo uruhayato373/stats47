@@ -4,45 +4,41 @@
  *
  * 毎朝の事前確認 (session-preflight.mjs) は認証 cookie の名前と期限を読むだけなので、期限内でも取得が
  * `auth_required` や `native_profile_open` で止まることがある (2026-12-05。cookie は 2028 年まで有効と出ていた)。
- * ここは bootstrap-session.mjs と同じやり方 (専用プロファイルの一時コピーを headless の Chrome で開く) で
- * Search Console を開き、ログイン画面へ飛ばされるかだけを見る。金曜の朝の日次タスクが呼び、だめなら通知するので、
- * 土曜の無人の取得の前にオーナーが入り直せる。
+ * ここは取得 (export-coverage-playwright.mjs) と同じ部品 native-copy.mjs で専用プロファイルの一時コピーを開き、
+ * ログインしているか・対象のプロパティを見られるかを gsc-access.mjs で分ける。金曜の事前確認 (auth-cli.mjs check) と、
+ * `google-admin/cli.mjs login` (入り直しが要るかの判定と、入り直した後の確認) が呼ぶ。
  *
  * 守ること:
  *   - 元のプロファイルを直接開かない (既定の起動で開くと認証 cookie が消える。GOOGLE-ADMIN-PROFILE-WIPE-01)
- *   - ログインしない・入力しない。画面の数字を読まない (到達した URL だけを見る)
+ *   - ログインしない・入力しない。画面の数字を読まない (URL と、ログイン済みの印・プロパティ名の有無だけを見る)
  *   - 終了した Chrome の残したロックだけを片付ける。開いている Chrome は止めない
  *
  * Usage: gsc-login-probe.mjs [--notify] [--root PATH]
  *   終了コード: 0 = ログインできている / 1 = 入り直しか確認が要る
  */
-import { cpSync, existsSync, mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { GSC_PROPERTY } from '../../../types/mirror/site-config.cjs';
+import { classifyGscPage, classifyLanding, readGscSignals } from './gsc-access.mjs';
+import { copyNativeProfile, nativeCopyOptions } from './native-copy.mjs';
 import { clearStaleProfileLock, profileLockState } from './native-profile.mjs';
 
-const PROFILE = '.local/playwright-google-admin-profile';
-const CHECK_URL = 'https://search.google.com/search-console?resource_id=sc-domain%3Astats47.jp';
-const LOGIN_COMMAND = 'cd ~/stats47 && node .claude/scripts/google-admin/cli.mjs login --wait';
-/** bootstrap-session.mjs の一時コピーと同じ除外 (ロックとキャッシュを写さない) */
-const COPY_SKIP = /(?:^|\/)(?:Singleton[^/]*|Cache|Code Cache|GPUCache|Crashpad)(?:\/|$)/;
+export { classifyLanding };
 
-/**
- * 到達した URL から分ける。Search Console に居れば ok、Google のログイン・確認の画面なら auth_required。
- * 未ログインで開くと紹介ページ `/search-console/about` に着く (2026-12-06 に一時コピーで確認) ので、これも auth_required。
- */
-export function classifyLanding(url) {
-  const text = String(url ?? '');
-  if (/accounts\.google\.com|ServiceLogin|signin\/v2|challenge\//.test(text)) return 'auth_required';
-  if (/^https:\/\/search\.google\.com\/search-console\/about/.test(text)) return 'auth_required';
-  if (/^https:\/\/search\.google\.com\/search-console/.test(text)) return 'ok';
-  return 'undetermined';
-}
+export const GSC_PROFILE = '.local/playwright-google-admin-profile';
+const CHECK_URL = `https://search.google.com/search-console?resource_id=${encodeURIComponent(GSC_PROPERTY)}`;
+/** GSC の入り直し。refresh-session.mjs は gsc を扱わない (Google は自動操作のブラウザでのログインを受け付けない) */
+export const GSC_LOGIN_COMMAND = 'node .claude/scripts/google-admin/cli.mjs login --wait';
+
 
 const REASONS = {
-  ok: 'Search Console を開けた',
+  ok: 'Search Console の対象プロパティを開けた',
   auth_required: 'Google のログイン画面へ飛ばされた。入り直しが要る',
+  human_2fa: 'Google が 2 段階認証などの本人確認を求めている',
+  permission_denied: 'ログインはできているが、対象プロパティを見る権限がない',
+  account_mismatch: '対象と違うプロパティが開いた。別のアカウントの可能性がある',
+  network_error: '通信に失敗した。ログインが切れた証拠ではない',
   profile_open: '専用プロファイルの Chrome が開いたまま。Cmd+Q で終了する',
   session_missing: '専用プロファイルが無い。ログインが要る',
   undetermined: '開いた画面を判定できなかった',
@@ -51,39 +47,40 @@ const REASONS = {
 
 /**
  * @typedef {{ source: 'gsc', status: string, reason: string, clearedStaleLock: boolean, recover?: string }} GscProbeResult
- * @param {{ root: string, open?: (profileCopy: string, url: string) => Promise<string>, lockOptions?: { host?: string, isAlive?: (pid: number) => boolean } }} options
- *   open は一時コピーを開いて到達した URL を返す (テストで差し替える)。lockOptions はロックの判定の差し替え (テスト用)
+ * @param {{ root: string, open?: (profileCopy: string, url: string) => Promise<string | { url: string, signals: any }>, lockOptions?: { host?: string, isAlive?: (pid: number) => boolean } }} options
+ *   open は一時コピーを開いて到達した URL と画面の印を返す (テストで差し替える)。lockOptions はロックの判定の差し替え (テスト用)
  * @returns {Promise<GscProbeResult>}
  */
 export async function probeGscLogin({ root, open = openHeadless, lockOptions = {} }) {
-  const profile = join(root, PROFILE);
+  const profile = join(root, GSC_PROFILE);
   /** @type {(status: keyof typeof REASONS, extra?: { clearedStaleLock?: boolean, reason?: string }) => GscProbeResult} */
   const result = (status, extra = {}) => ({ source: 'gsc', status, reason: REASONS[status], clearedStaleLock: false,
-    ...(status === 'ok' ? {} : { recover: LOGIN_COMMAND }), ...extra });
+    ...(status === 'ok' ? {} : { recover: `cd ~/stats47 && ${GSC_LOGIN_COMMAND}` }), ...extra });
   if (!existsSync(profile)) return result('session_missing');
   const clearedStaleLock = clearStaleProfileLock(profile, lockOptions);
   if (profileLockState(profile, lockOptions) !== 'none') return result('profile_open', { clearedStaleLock });
-  const copy = mkdtempSync(join(tmpdir(), 'stats47-gsc-probe-'));
+  const copy = copyNativeProfile(profile, lockOptions);
   try {
-    cpSync(profile, copy, { recursive: true, filter: (path) => !COPY_SKIP.test(path) });
-    return result(classifyLanding(await open(copy, CHECK_URL)), { clearedStaleLock });
+    const opened = await open(copy.dir, CHECK_URL);
+    const status = typeof opened === 'string' ? classifyLanding(opened) : classifyGscPage({ ...opened, property: GSC_PROPERTY });
+    return result(status, { clearedStaleLock });
   } catch (error) {
-    return result('probe_failed', { clearedStaleLock, reason: `${REASONS.probe_failed}: ${String(error.message ?? error).split('\n')[0]}` });
+    const message = String(error.message ?? error).split('\n')[0];
+    const status = /net::ERR_|ENOTFOUND|ECONN|Timeout/.test(message) ? 'network_error' : 'probe_failed';
+    return result(status, { clearedStaleLock, reason: `${REASONS[status]}: ${message}` });
   } finally {
-    rmSync(copy, { recursive: true, force: true });
+    copy.remove();
   }
 }
 
 async function openHeadless(profileCopy, url) {
   const { chromium } = await import('playwright');
-  const context = await chromium.launchPersistentContext(profileCopy, {
-    channel: 'chrome', headless: true, ignoreDefaultArgs: ['--password-store=basic', '--use-mock-keychain'],
-  });
+  const context = await chromium.launchPersistentContext(profileCopy, nativeCopyOptions());
   try {
     const page = context.pages()[0] || await context.newPage();
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
-    return page.url().split('?')[0];
+    return { url: page.url(), signals: await readGscSignals(page, GSC_PROPERTY) };
   } finally {
     await context.close().catch(() => {});
   }

@@ -32,6 +32,7 @@ updated: 2026-12-15
 - **観測** 12/04・11 は取得０件。12/15 [再計測](https://github.com/uruhayato373/stats47/actions/runs/49529522555) で session invalidated、[更新](https://github.com/uruhayato373/stats47/actions/runs/49529897123) も code=190。再現は `gh run view 49529522555 --log-failed`。秘密値は記録しない。
 - **停止条件** sns-metrics-weekly の再計測と２リンクの実機照合が未確認、対象IDの不一致・重複、予定超過なら配信しない。X の再予約・通常配信・自動繰り越しは禁止。
 - **完了条件** 再認証先・媒体ID・取得行を確認し、既存の1198・1200だけを使用。各公開URLと外部ID・指標を元の行に照合する。投稿が０件なら欠測を明記し、初回配信前に権限確認、公開後に指標取得を検証する。
+- **観測 (2026-12-17)** 2026-12-17: 反応の計測の記録が目安 (10 日) より古くなると、管理画面 /ops/auth と毎朝の通知に出るようにした。トークンの再発行と GitHub Secrets の更新はオーナーの作業のまま
 
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
@@ -733,6 +734,7 @@ updated: 2026-12-15
   - 11-21 の `weekly:collect` で、note の `revenueStatus` が `verification_required` でないこと、GSC が pass になることを確かめる (未確認)。
 - **棚卸し (2026-11-22)**: 11-21 の土曜の計測でも、KDP は「Reports の再ログインが通らなかった」、note は `login_failed` (売上管理の画面) で止まった。A8 と楽天は通った。
 - **Mac mini のサービスアカウント鍵 (2026-12-06・済み)**: オーナーの指示で `ststs47-mac@stats47.iam.gserviceaccount.com` に新しい鍵 (キー ID `0474f982349e…`) を作り、リポジトリ直下の `stats47-f6b5dae19196.json` (コードが読む名前・権限 600・gitignore 済み) に置いた。GA4 と GSC の照会が通ることを確かめた。旧鍵 `f6b5dae19196…` は Console で有効のまま。前の Mac を使わないなら削除する (オーナー判断)。
+- **観測 (2026-12-17)** 2026-12-17: 上の .claude/scripts/measurement/refresh-session.mjs は存在しない。A8 と note は npm run auth:recover -- a8 / note で本人が入り直す (失敗の印は入れたと確かめたときに消える)。止まっている業務は A8 の成果の取得と note の売上。確認は 2026-12-19 の取得
 
 ### [INCOME-SOURCES-LEDGER-01] stats47 の AdSense と KDP の月次受取を vault の収入台帳に載せ、給与以外の収入源の比率に入れる
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-30] [領域:管理] [待ち:ログイン]
@@ -1049,6 +1051,7 @@ updated: 2026-12-15
 - **② の再観測 (2026-12-12・W49 週次レビュー)**: `data/cloudflare/snapshots/2026-12-10.json` の googlebot が `unavailable` のまま。トークンに zone analytics の読み取り権限が無い状態が続いている。
 - **観測 (2026-12-15)** Google の入り直しを待つカードが 4 枚ある (GSC-404-VALUE-TRIAGE-01・GSC-MESSAGE-TRIAGE-01・GSC-DATASET-NESTED-SCHEMA-01・GSC-ROBOTS-INDEXED-01)。画面の記録は 12-02 が最後で、12-12 の取得は auth_required だった。12-19 の土曜の取得の前に入り直すと 4 枚とも確かめられる
 - **変更 (2026-12-16)** 12-12 の GSC は auth_required、12-14 の Cloudflare googlebot.status は unavailable。12-19 の週次取得前にオーナーが GSC に再ログインし、別途 Cloudflare の読み取り権限を確認する。取得後は /site/index-coverage の送信済み最終取得日と認証表示、翌日の日次集計を確認する。どちらも未取得を 0 にしない。
+- **観測 (2026-12-17)** 2026-12-17: ① の復旧コマンドを訂正。上の refresh-session.mjs gsc は対応しておらず動かない。オーナーは npm run auth:recover -- gsc を実行する (ログイン・確認・取り直しまで続く)。完了の確認は 2026-12-19 の取得で data/authenticated/latest.json の gsc が pass
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]

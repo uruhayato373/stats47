@@ -18,7 +18,8 @@ import { chromium } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { measurementContext, unattended } from '../measurement/browser-session.mjs';
+import { unattended } from '../measurement/browser-session.mjs';
+import { openNativeCopy } from '../measurement/native-copy.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..", "..");
@@ -100,8 +101,13 @@ export function adminLaunchOptions({ acceptDownloads = false, headless = false }
 
 export async function launchAdminContext({ acceptDownloads = false } = {}) {
   if (unattended()) {
-    const context = await measurementContext('gsc', { acceptDownloads });
-    return { context, page: await context.newPage() };
+    // 土曜の取得。確認 (gsc-login-probe.mjs) と同じ、専用プロファイルの一時コピー + 同じ Chrome で開く。
+    // cookie を書き出して同梱の Chromium に読ませる経路は、数日で auth_required になったのでやめた (2026-12-17)
+    if (process.env.MEASUREMENT_BROWSER_SOURCE !== 'gsc') throw new Error('session_source_mismatch');
+    const profile = process.env.MEASUREMENT_NATIVE_PROFILE;
+    if (!profile) throw new Error('session_missing');
+    const context = await openNativeCopy(profile, { acceptDownloads });
+    return { context, page: context.pages()[0] ?? await context.newPage() };
   }
   fs.mkdirSync(PROFILE_DIR, { recursive: true });
   const context = await chromium.launchPersistentContext(PROFILE_DIR, adminLaunchOptions({ acceptDownloads }));

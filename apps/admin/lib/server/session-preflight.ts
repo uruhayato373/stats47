@@ -2,6 +2,7 @@ import "server-only";
 
 import {
   ALERT_STATES,
+  AUTH_STATES,
   PREFLIGHT_FILE,
   STATE_LABELS,
   formatJst,
@@ -9,11 +10,11 @@ import {
 import { fileExists, readJson, wrap } from "./state-io";
 
 /**
- * 保存済みセッションの事前確認の最新結果 (読み取り専用)。書き手は launchd の scripts/scheduled/session-preflight.sh
+ * 保存済みセッションの事前確認の最新結果 (読み取り専用)。書き手は毎朝の定例 (daily-task.mjs)
  * (`packages/ops/src/measurement/session-preflight.mjs --write`)。管理画面はブラウザもプロファイルも開かず、この JSON だけを読む。
  * 結果が無ければ ran: false (画面は「未実行」)。
  */
-export type SessionState = "valid" | "expiring" | "expired" | "autologin_failed" | "unknown";
+export type SessionState = keyof typeof AUTH_STATES;
 
 export interface SessionPreflightRow {
   source: string;

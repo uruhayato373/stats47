@@ -80,6 +80,13 @@
       ]
     },
     {
+      "name": "MEASUREMENT_NATIVE_PROFILE",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "MEASUREMENT_BROWSER_STATE_PATH",
       "visibility": "server",
       "contexts": [

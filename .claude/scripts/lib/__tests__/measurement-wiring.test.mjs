@@ -20,9 +20,6 @@ test('native session export refuses a live or dangling Chrome lock without modif
     assert.equal(readFileSync(lock, 'utf8'), 'locked');
     rmSync(lock);
     assert.doesNotThrow(() => assertClosedNativeProfile(profile));
-    const bootstrap = readFileSync(new URL('../../measurement/bootstrap-session.mjs', import.meta.url), 'utf8');
-    assert.ok(bootstrap.indexOf('assertClosedNativeProfile(profile)') < bootstrap.indexOf('cpSync(profile, temporaryProfile'),
-      'check before copying an incomplete native profile');
   } finally { rmSync(profile, { recursive: true, force: true }); }
 });
 

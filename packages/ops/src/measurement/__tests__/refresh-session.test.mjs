@@ -15,7 +15,7 @@ test('failed automatic login stays paused; explicit human recovery saves only a 
   let opens = 0, checks = 0, validState = true;
   const page = {
     goto: async () => {}, url: () => LOGIN.note.checkUrl, waitForTimeout: async () => {},
-    evaluate: async () => ({ hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true }),
+    evaluate: async (fn) => String(fn).includes('stats/sales') ? 'ok' : { hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true },
   };
   const chromiumImpl = { launchPersistentContext: async () => {
     opens++;

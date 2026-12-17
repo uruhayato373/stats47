@@ -152,15 +152,10 @@ META_PAGE_ID_DOBOKUNOTE=1094537940409154
 
 ## Token 更新スケジュール
 
-long-lived Token は 60 日有効。期限切れ前に refresh が必要:
-
-| Token | 更新スクリプト案 | cron |
-|---|---|---|
-| `IG_TOKEN_STATS47JP` | `node refresh-instagram-token.cjs --account stats47jp` | 月次 |
-| `IG_TOKEN_DOBOKUNOTE` | 同上 | 月次 |
-| `META_PAGE_TOKEN_*` | `node refresh-meta-page-token.cjs --account *` | 月次 |
-
-`.github/workflows/meta-tokens-monthly.yml` で毎月 1 日に refresh + 失敗時通知。
+stats47jp のトークンは `.github/workflows/instagram-token-refresh.yml` が毎週水曜に延長する。長期トークンは 60 日有効で、
+[発行から 24 時間以上たち、まだ切れていないものだけ延長できる](https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token) (2026-12-17 確認)。
+無効になったトークン (code 190) は延長できず、本人が発行し直して GitHub Secrets を更新する。計測の記録が止まると、管理画面 `/ops/auth` と毎朝の通知に出る。
+上の Phase 4〜7 のスクリプトは未実装の案で、存在しない。
 
 ## トラブルシューティング
 

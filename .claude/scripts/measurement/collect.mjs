@@ -22,6 +22,9 @@ const source = sourceFor(name);
 // 取り出したもの (--bootstrap) だけを使い、保管庫にはセッションを置かない。
 // --vault: 証跡・販売台帳の候補・直近の試行を private R2 の保管庫へ書く (restore.mjs が読む)。付けなければ手元の試し実行。
 const vaultWrites = process.argv.includes('--vault');
+// --native-profile: 素の Chrome でログインした専用プロファイル (gsc)。一時コピーを開くだけで、元には触れない
+const nativeIndex = process.argv.indexOf('--native-profile');
+const nativeProfile = nativeIndex < 0 ? null : process.argv[nativeIndex + 1];
 const now = new Date().toISOString();
 const runId = process.env.GITHUB_RUN_ID || String(Date.now());
 const runAttempt = Number(process.env.GITHUB_RUN_ATTEMPT || 1);
@@ -53,7 +56,7 @@ async function command(script, args = [], timeout = 360000, acceptedCodes = []) 
   try {
     const { stdout, stderr } = await run(process.execPath, [script, ...args], { cwd: ROOT, env: {
       ...process.env, MEASUREMENT_BROWSER_SOURCE: name,
-      MEASUREMENT_BROWSER_STATE_PATH: join(work, 'state.json'),
+      ...(nativeProfile ? { MEASUREMENT_NATIVE_PROFILE: nativeProfile } : { MEASUREMENT_BROWSER_STATE_PATH: join(work, 'state.json') }),
     }, timeout, maxBuffer: 12 * 1024 * 1024 });
     logs += stdout + stderr;
   } catch (error) {
@@ -63,7 +66,9 @@ async function command(script, args = [], timeout = 360000, acceptedCodes = []) 
   }
 }
 try {
-  if (source.transport !== 'api') {
+  if (source.transport === 'native-copy') {
+    if (!nativeProfile || !existsSync(nativeProfile)) throw new Error('session_missing');
+  } else {
     const index = process.argv.indexOf('--bootstrap');
     const path = index < 0 ? null : process.argv[index + 1];
     if (!path) throw new Error('session_missing');

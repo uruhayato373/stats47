@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 /** Export only a named service's dedicated session to a private local file for collect.mjs; never to stdout or off this machine. */
-import { existsSync, readFileSync, writeFileSync, mkdirSync, mkdtempSync, cpSync, rmSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
-import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
@@ -10,7 +9,6 @@ import { chromium } from 'playwright';
 import { createInterface } from 'node:readline/promises';
 import { sourceFor, scopedState } from '../../../packages/ops/src/measurement/sources.mjs';
 import { openKdpReports } from '../../../packages/ops/src/measurement/kdp-reports.mjs';
-import { assertClosedNativeProfile } from '../../../packages/ops/src/measurement/native-profile.mjs';
 
 const [sourceName, ...args] = process.argv.slice(2);
 if (!sourceName || args.includes('--help')) {
@@ -19,10 +17,9 @@ if (!sourceName || args.includes('--help')) {
 }
 const source = sourceFor(sourceName);
 if (args.includes('--reports') && (sourceName !== 'kdp' || !args.includes('--login'))) throw new Error('reports_requires_kdp_login');
-// 自動操作のブラウザ (Playwright) を拒否するサービスは、普通の Chrome で専用プロファイルにログインし、閉じてから取り出す。
-// Google (gsc)
-const NATIVE_PROFILE_SOURCES = new Set(['gsc']);
-if (sourceName === 'gsc' && args.includes('--login')) throw new Error('google_login_requires_native_chrome: run google-admin/cli.mjs login, close that Chrome, then export with --from-profile');
+// gsc は cookie を書き出さない。専用プロファイルの一時コピーを素の Chrome で開く (packages/ops/src/measurement/native-copy.mjs)。
+// 書き出した cookie を同梱の Chromium に読ませる経路は、数日で auth_required になった (2026-12-05・12-12)
+if (source.transport === 'native-copy') throw new Error(`no_bootstrap_for_${sourceName}: the collector opens a disposable copy of the native profile`);
 const rootArg = args.indexOf('--root');
 const root = resolve(rootArg < 0 ? process.cwd() : args[rootArg + 1]);
 const privateDir = join(root, '.local/authenticated-measurement');
@@ -45,23 +42,12 @@ else {
   const login = args.includes('--login');
   if (!existsSync(profile) && !login) throw new Error('session_missing');
   if (login && !process.stdin.isTTY) throw new Error('login_requires_interactive_terminal');
-  // A normal Chrome profile uses the OS keychain, unlike Playwright's test profile.
-  // Export from a disposable copy: opening with incompatible defaults must never
-  // discard the user's original encrypted cookies.
-  const nativeProfile = NATIVE_PROFILE_SOURCES.has(sourceName);
-  if (nativeProfile) assertClosedNativeProfile(profile);
-  const temporaryProfile = nativeProfile ? mkdtempSync(join(tmpdir(), 'stats47-measurement-profile-')) : null;
   let context;
   try {
-    if (temporaryProfile) cpSync(profile, temporaryProfile, { recursive: true,
-      filter: path => !/(?:^|\/)(?:Singleton[^/]*|Cache|Code Cache|GPUCache|Crashpad)(?:\/|$)/.test(path) });
-    context = await chromium.launchPersistentContext(temporaryProfile ?? profile, {
-      channel: 'chrome', headless: !login,
-      ...(nativeProfile ? { ignoreDefaultArgs: ['--password-store=basic', '--use-mock-keychain'] } : {}),
-    });
+    context = await chromium.launchPersistentContext(profile, { channel: 'chrome', headless: !login });
     if (login) {
       const urls = { a8: 'https://pub.a8.net/',
-        note: 'https://note.com/settings/account', gsc: 'https://search.google.com/search-console?resource_id=sc-domain%3Astats47.jp',
+        note: 'https://note.com/settings/account',
         kdp: 'https://kdp.amazon.co.jp/ja_JP/bookshelf',
         rakuten: 'https://affiliate.rakuten.co.jp/report/summary' };
       const page = context.pages()[0] || await context.newPage();
@@ -75,10 +61,7 @@ else {
     state = await context.storageState({ indexedDB: true });
     if (login && stateFile) writeFileSync(stateFile, JSON.stringify(scopedState(sourceName, state)), { mode: 0o600 });
   }
-  finally {
-    try { await context?.close(); }
-    finally { if (temporaryProfile) rmSync(temporaryProfile, { recursive: true, force: true }); }
-  }
+  finally { await context?.close(); }
 }
 const bundle = { schemaVersion: 1, source: sourceName, capturedAt: new Date().toISOString(), state: scopedState(sourceName, state) };
 if (sourceName === 'kdp') {

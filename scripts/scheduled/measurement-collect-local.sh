@@ -6,6 +6,8 @@
 # 取得・要約・コミットする。プロファイル・.env.local・保管庫の鍵は $PROJECT_DIR のものを使う。
 # 記録コミットには CI を止める印を付けない (付けると develop→main の PR の検査が止まる。.claude/rules/branch-workflow.md)。
 #
+# 引数: 取得元の名前 (a8 note など) を渡すと、その取得元だけを取り直す (npm run auth:recover が失敗した分だけを渡す)。無ければ全部
+#
 # 初回: git clone --branch develop https://github.com/uruhayato373/stats47.git ~/stats47-measurement && (cd ~/stats47-measurement && npm ci)
 
 source "$(dirname "$0")/_common.sh"
@@ -27,7 +29,7 @@ fi
 
 # 取得が途中で落ちても、記録と通知の段まで進む (_common.sh の set -e で止めると Issue が作られない)
 COLLECT_RC=0
-node .claude/scripts/measurement/collect-local.mjs --main-root "$PROJECT_DIR" || COLLECT_RC=$?
+node .claude/scripts/measurement/collect-local.mjs --main-root "$PROJECT_DIR" "$@" || COLLECT_RC=$?
 if [ "$COLLECT_RC" != 0 ]; then
   printf 'Mac の取得 (collect-local.mjs) が rc=%s で止まった。記録は更新していない可能性がある。\n' "$COLLECT_RC" > /tmp/authenticated-measurement-summary.md
 fi

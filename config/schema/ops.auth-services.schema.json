@@ -1,0 +1,216 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "外部サービスの認証の棚卸し",
+  "description": "data/ops/auth-services.json の形状契約。秘密の値・ログイン ID を置く項目は無く、知らない項目は拒む。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "services"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1,
+      "description": "形の版"
+    },
+    "description": {
+      "type": "string",
+      "description": "この台帳の役割"
+    },
+    "services": {
+      "type": "array",
+      "description": "サービスの一覧",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "status",
+          "purpose",
+          "method",
+          "secretStore",
+          "browser",
+          "sessions",
+          "weekly",
+          "writes",
+          "expiry",
+          "verify",
+          "autoRenew",
+          "human",
+          "jobs",
+          "owner",
+          "schedule",
+          "api"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "サービスの ID",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "label": {
+            "type": "string",
+            "description": "表示名"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "paused",
+              "retired",
+              "unused"
+            ],
+            "description": "使用中・休止・撤退・未使用"
+          },
+          "purpose": {
+            "type": "string",
+            "description": "用途"
+          },
+          "method": {
+            "enum": [
+              "browser",
+              "browser-native",
+              "service-account",
+              "oauth",
+              "api-key",
+              "webhook",
+              "cli",
+              "app",
+              "none"
+            ],
+            "description": "認証の方式"
+          },
+          "secretStore": {
+            "type": "string",
+            "description": "資格情報の置き場 (値は書かない)"
+          },
+          "browser": {
+            "type": "boolean",
+            "description": "ブラウザーのログインに頼るか"
+          },
+          "sessions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "台帳 agent.auth-credentials の sessions の ID"
+          },
+          "measurement": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "認証付き計測の取得元 (revenue.authenticated の source)"
+          },
+          "evidence": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "最後に成功した取得を読む、日付や週の名前が付いた記録の置き場",
+            "additionalProperties": false,
+            "required": [
+              "dir",
+              "maxAgeDays"
+            ],
+            "properties": {
+              "dir": {
+                "type": "string",
+                "description": "フォルダ"
+              },
+              "maxAgeDays": {
+                "type": "number",
+                "description": "この日数より古ければ確認が要る"
+              }
+            }
+          },
+          "weekly": {
+            "type": "boolean",
+            "description": "土曜の取得に要るか"
+          },
+          "writes": {
+            "type": "boolean",
+            "description": "外部への書き込み (投稿・申請・出品) があるか。復旧しても自動では再実行しない"
+          },
+          "expiry": {
+            "type": "string",
+            "description": "期限の考え方"
+          },
+          "verify": {
+            "type": "string",
+            "description": "入れるかの確かめ方"
+          },
+          "autoRenew": {
+            "type": "string",
+            "description": "自動の更新・入り直し"
+          },
+          "human": {
+            "type": "string",
+            "description": "本人の対応が要る場面"
+          },
+          "jobs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "切れると止まる業務"
+          },
+          "owner": {
+            "type": "string",
+            "description": "担当のスキル・エージェント"
+          },
+          "schedule": {
+            "type": "string",
+            "description": "定期実行"
+          },
+          "api": {
+            "type": "object",
+            "description": "公式 API の有無と採否",
+            "additionalProperties": false,
+            "required": [
+              "use",
+              "note"
+            ],
+            "properties": {
+              "use": {
+                "enum": [
+                  "in-use",
+                  "none",
+                  "paid",
+                  "candidate",
+                  "unknown"
+                ],
+                "description": "使用中・無い・有料・候補・未確認"
+              },
+              "note": {
+                "type": "string",
+                "description": "判断の根拠"
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "公式の URL"
+              },
+              "checkedAt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "確かめた日"
+              }
+            }
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "関連するバックログの ID (開いているものだけを画面に出す)"
+          }
+        }
+      }
+    }
+  }
+}

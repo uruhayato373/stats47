@@ -3,7 +3,9 @@ export const SOURCES = {
   // もしも・afb は 2026-10-19 に A8・楽天へ集約して取得元から外した (ASP-CONSOLIDATE-A8-RAKUTEN-01)
   a8: { domains: ['a8.net'], profile: 'playwright-a8-profile', state: 'playwright-a8-state.json', capability: 'site-outcomes' },
   note: { domains: ['note.com'], profile: 'playwright-note-profile', capability: 'dashboard-metrics' },
-  gsc: { domains: ['google.com'], profile: 'playwright-google-admin-profile', capability: 'verified-coverage-export' },
+  gsc: { domains: ['google.com'], profile: 'playwright-google-admin-profile', capability: 'verified-coverage-export',
+    // cookie を書き出さず、専用プロファイルの一時コピーを同じ Chrome で開く (native-copy.mjs)
+    transport: 'native-copy' },
   kdp: { domains: ['amazon.co.jp', 'amazon.com'], profile: 'playwright-kdp-profile', capability: 'publication-daily-and-monthly-royalties' },
   // 楽天アフィリエイト (2026-10-01): 管理画面の JSON API を読む。SSO は login.account.rakuten.com のため rakuten.com も含める
   rakuten: { domains: ['rakuten.co.jp', 'rakuten.com'], profile: 'playwright-rakuten-profile', state: 'playwright-rakuten-state.json', capability: 'monthly-outcomes' },
@@ -38,6 +40,9 @@ export function failureCode(message = '') {
   if (/session_missing|secret_missing/.test(message)) return 'session_missing';
   if (/auth_required|login_required|未ログイン|ログイン待|not-signed-in|session_expired/.test(message)) return 'auth_required';
   if (/account_mismatch|別アカウント|口座不一致|サイト帰属|不一致.*site|site ID不一致/.test(message)) return 'account_mismatch';
+  if (/permission_denied/.test(message)) return 'permission_denied';
+  if (/native_profile_open/.test(message)) return 'profile_in_use';
+  if (/net::ERR_|ENOTFOUND|ECONNRESET|ECONNREFUSED/.test(message)) return 'network_error';
   if (/Timeout|timeout|ETIMEDOUT/.test(message)) return 'timeout';
   if (/AccessDenied|vault_|SignatureDoesNotMatch|InvalidAccessKey/.test(message)) return 'storage_error';
   if (/catalog_missing|collection_incomplete|report_incomplete|report_schema_changed|publication_status_incomplete|reject_rows/.test(message)) return 'report_incomplete';

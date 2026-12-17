@@ -13,8 +13,9 @@
  *   - ID/PW は `credential-store.mjs` からだけ読む。ログ・引数・ファイルへ出さない
  *   - CAPTCHA / 追加確認は突破しない。human_required で止めて通知する。2FA は認証アプリ方式 (TOTP) の秘密鍵が
  *     `stats47-measurement-<source>-totp` に登録されている場合だけ、コードを計算して入力する (本人口座の正規の 2FA)
- *   - ログイン失敗は 1 回で止め、失敗印を残して以後の自動試行をしない (アカウントロック回避)。
- *     人が確認して失敗印を消すまで再試行しない
+ *   - ログイン失敗は 1 回で止め、失敗印を残して以後の自動試行をしない (アカウントロック回避)。印の形と解除の条件は fail-mark.mjs
+ *   - 通信の失敗と提供元の障害 (HTTP 5xx) は、画面を開く所だけを間を空けて数回やり直す。ID/PW は送り直さず、印も書かない
+ *   - 入力欄が見つからず ID/PW を送れなかったときは「ID/PW が違う」と扱わない (ui_changed)
  *
  * 登録 (オーナーが各マシンで 1 回だけ。Windows の cmdkey と TOTP の登録は `credential-store.mjs` の冒頭):
  *   security add-generic-password -s stats47-measurement-a8 -a <ログインID> -w
@@ -28,7 +29,8 @@
  * どこかで 2FA (/ap/mfa)・追加確認 (/ap/cvf)・CAPTCHA が出たら human_required で止める。
  * 「ログインしたままにする」を付けて 2FA の再要求を減らす。2FA が毎回出る口座では自動化できない。
  *
- * Usage: refresh-session.mjs SOURCE... [--headed] [--wait-human]
+ * Usage: refresh-session.mjs SOURCE... [--headed] [--wait-human | --verify-only]
+ *   --verify-only: 保存済みのセッションで入れるかを見るだけ。ID/PW を読まず、入り直さない
  *   --wait-human: 資格情報ストアを使わず、開いたブラウザで人がログインするのを最大 10 分待つ
  */
 import { appendFileSync, existsSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs';
@@ -37,6 +39,8 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { scopedState } from './sources.mjs';
 import { readCredential, totpCode } from './credential-store.mjs';
+import { recordAuthEvent } from './auth-events.mjs';
+import { failMarkPath, writeFailMark } from './fail-mark.mjs';
 
 export const LOGIN = {
   a8: {
@@ -141,6 +145,42 @@ export function classifyLoginOutcome(source, { url, hasPassword, hasChallenge, h
   return 'login_failed';
 }
 
+/** 人の確認が要る画面を、2 段階認証・本人確認と CAPTCHA に分ける */
+export function challengeCause(url, signals) {
+  return signals?.challengeKind === 'captcha' || /captcha/i.test(String(url)) ? 'captcha' : 'human_2fa';
+}
+
+const NETWORK_ERROR = /net::ERR_|NS_ERROR|ENOTFOUND|ECONN|EAI_AGAIN|Timeout \d+ms|timeout/i;
+/** 例外の文から状態を決める。文そのものは記録に残さない */
+export function errorState(message) {
+  if (/ProcessSingleton|profile appears to be in use|already running|user data directory is already in use/i.test(message)) return 'profile_in_use';
+  return NETWORK_ERROR.test(message) ? 'network_error' : 'error';
+}
+
+/** 画面を開く回数の上限と、やり直すまでの待ち (ms)。ID/PW を送った後の画面には使わない */
+export const OPEN_WAITS_MS = [5000, 20000];
+/**
+ * 画面を開く。通信の失敗と 5xx だけを間を空けてやり直す。
+ * @returns {Promise<'ok' | 'network_error' | 'service_outage'>}
+ */
+export async function openPage(page, url) {
+  for (let attempt = 0; ; attempt++) {
+    let problem;
+    try {
+      const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      const status = typeof response?.status === 'function' ? response.status() : 200;
+      if (status < 500) return 'ok';
+      problem = /** @type {const} */ ('service_outage');
+    } catch (error) {
+      // 通信以外の例外 (遷移の打ち切りなど) は、従来どおり今の画面を読んで判定する
+      if (!NETWORK_ERROR.test(String(error?.message))) return 'ok';
+      problem = /** @type {const} */ ('network_error');
+    }
+    if (attempt >= OPEN_WAITS_MS.length) return problem;
+    await page.waitForTimeout(OPEN_WAITS_MS[attempt]);
+  }
+}
+
 /** undetermined が何回続いたら失敗印を書くか (パスワードの送信は 1 回の実行で 1 回なので、送信は最大この回数) */
 export const UNDETERMINED_LIMIT = 2;
 /** 描画を待つ回数 (1 秒ごと)。waitReady の取得元だけが使う */
@@ -178,18 +218,20 @@ async function pageSignals(page) {
     const text = document.body?.innerText ?? '';
     // 見えない reCAPTCHA (size=invisible・右下のバッジ) はログイン画面に常に置かれるので確認画面に数えない。
     // ココナラで、ログインが通らず画面に留まると必ず human_required になり、止まった本当の理由が見えなかった (2026-10-02)
-    const hasChallenge = [...document.querySelectorAll('iframe[src*="recaptcha"], iframe[src*="hcaptcha"], iframe[src*="turnstile"]')]
-      .some((frame) => !/[?&]size=invisible\b/.test(frame.getAttribute('src') || ''))
-      || /認証コード|ワンタイム|確認コード|私はロボットではありません|画像認証|2段階認証|文字を入力してください/.test(text);
+    const captchaFrame = [...document.querySelectorAll('iframe[src*="recaptcha"], iframe[src*="hcaptcha"], iframe[src*="turnstile"]')]
+      .some((frame) => !/[?&]size=invisible\b/.test(frame.getAttribute('src') || ''));
+    const captchaText = /私はロボットではありません|画像認証|文字を入力してください/.test(text);
+    const hasChallenge = captchaFrame || captchaText || /認証コード|ワンタイム|確認コード|2段階認証/.test(text);
     const main = document.querySelector('main');
     const hasReady = !hasPassword && !!main && (main.innerText ?? '').trim().length > 0;
-    return { hasPassword, hasChallenge, hasReady };
+    return { hasPassword, hasChallenge, hasReady, challengeKind: captchaFrame || captchaText ? 'captcha' : hasChallenge ? 'code' : null };
   }).catch(() => ({ hasPassword: null, hasChallenge: false, hasReady: false }));
 }
 
 /**
  * ID/PW を入れて送信する。1 画面 (A8・もしも) と、メール → 次へ → パスワードの 2 段階 (Amazon) の両方に対応する。
  * 入力欄が見えないときは入れない (Reports 側で「パスワードだけ」を求められる場合がある)。
+ * @returns {Promise<boolean>} ID/PW を実際に送ったか
  */
 async function submitCredential(page, conf, cred) {
   const visible = (sel) => page.locator(sel).first().isVisible().catch(() => false);
@@ -200,13 +242,14 @@ async function submitCredential(page, conf, cred) {
       await page.waitForSelector(conf.password, { state: 'visible', timeout: 30000 }).catch(() => {});
     }
   }
-  if (!(await visible(conf.password))) return;
+  if (!(await visible(conf.password))) return false;
   await page.fill(conf.password, cred.password);
   if (conf.remember && await visible(conf.remember)) await page.check(conf.remember).catch(() => {});
   if (conf.submitByEnter) await page.press(conf.password, 'Enter');
   else await page.click(conf.submit);
   await page.waitForLoadState('domcontentloaded', { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(5000);
+  return true;
 }
 
 /**
@@ -273,14 +316,27 @@ async function afterKdpLogin(page, cred, { waitHuman = false } = {}) {
   }
 }
 
-export async function refresh(source, { root, headed, waitHuman, chromiumImpl = null, readCredentialImpl = readCredential }) {
+/** 1 取得元のログインを保つ。結果は認証の出来事として残す (auth-events.mjs) */
+export async function refresh(source, options) {
+  let result;
+  try { result = await refreshSource(source, options); }
+  catch (error) {
+    recordAuthEvent(options.root, { source, kind: options.verifyOnly ? 'verify' : 'login', outcome: errorState(String(error?.message)) });
+    throw error;
+  }
+  recordAuthEvent(options.root, { source, kind: options.verifyOnly ? 'verify' : 'login', outcome: result.cause ?? result.status,
+    by: result.loggedInBy ?? (options.waitHuman ? 'human' : 'auto') });
+  return result;
+}
+
+async function refreshSource(source, { root, headed, waitHuman, verifyOnly = false, chromiumImpl = null, readCredentialImpl = readCredential }) {
   const chromium = chromiumImpl ?? (await import('playwright')).chromium;
   const conf = LOGIN[source];
   const privateDir = join(root, '.local/authenticated-measurement');
   mkdirSync(privateDir, { recursive: true, mode: 0o700 });
-  const failMark = join(privateDir, `${source}.autologin-failed`);
+  const failMark = failMarkPath(root, source);
   const undeterminedCount = join(privateDir, `${source}.undetermined-count`);
-  if (existsSync(failMark) && !waitHuman) return { source, status: 'blocked', reason: `前回の自動ログインが失敗したため停止中。確認後に ${failMark} を削除する` };
+  if (existsSync(failMark) && !waitHuman && !verifyOnly) return { source, status: 'blocked', reason: `前回の自動ログインが失敗したため停止中。npm run auth:recover -- ${source} で本人が入り直すと解除される` };
 
   const context = await chromium.launchPersistentContext(join(root, '.local', `playwright-${source}-profile`), {
     ...(conf.bundledChromium
@@ -296,8 +352,14 @@ export async function refresh(source, { root, headed, waitHuman, chromiumImpl = 
       if (Array.isArray(saved.cookies) && saved.cookies.length) await context.addCookies(saved.cookies).catch(() => {});
     }
     const page = context.pages()[0] ?? await context.newPage();
-    await page.goto(conf.checkUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+    const opened = await openPage(page, conf.checkUrl);
+    if (opened !== 'ok') return { source, status: opened, reason: opened === 'service_outage' ? '提供元がエラーを返している。ID/PW は送っていない' : '通信に失敗した。ID/PW は送っていない' };
     const before = await waitForSignals(page, conf);
+    if (verifyOnly) {
+      const state = classifyLoginOutcome(source, { url: page.url(), ...before });
+      if (state === 'ok' && !before.hasChallenge) return { source, status: 'ok', loggedInBy: 'session' };
+      return { source, status: state === 'undetermined' ? 'undetermined' : 'session_expired', reason: '保存済みのセッションでは入れなかった (ID/PW は送っていない)' };
+    }
     if (classifyLoginOutcome(source, { url: page.url(), ...before }) !== 'ok' || before.hasChallenge) {
       const cred = waitHuman ? null : readCredentialImpl(source);
       if (!cred && waitHuman) {
@@ -309,15 +371,18 @@ export async function refresh(source, { root, headed, waitHuman, chromiumImpl = 
         while (Date.now() < deadline && !ok) {
           await page.waitForTimeout(3000);
           const signals = await pageSignals(page);
-          ok = classifyLoginOutcome(source, { url: page.url(), ...signals }) === 'ok' && !signals.hasChallenge;
+          ok = classifyLoginOutcome(source, { url: page.url(), ...signals }) === 'ok' && !signals.hasChallenge
+            // 画面が通って見えても、その先の権限 (note の売上) が開いていなければ終わりにしない
+            && !(conf.verifySession && (await conf.verifySession(page)) === 'verification_required');
         }
         if (!ok) return { source, status: 'human_timeout', reason: '10 分以内にログインを検知できなかった' };
       }
       if (!cred && !waitHuman) return { source, status: 'no_credential', reason: `資格情報ストアに stats47-measurement-${source} がない` };
       if (cred) {
       loggedInBy = 'credential-store';
-      await page.goto(conf.loginUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
-      await submitCredential(page, conf, cred);
+      const reached = await openPage(page, conf.loginUrl);
+      if (reached !== 'ok') return { source, status: reached, reason: 'ログイン画面を開けなかった。ID/PW は送っていない' };
+      const submitted = await submitCredential(page, conf, cred);
       await passTotpIfOffered(page, conf, cred);
       // 送信直後の画面と、画面に出たエラー文を控える。checkUrl を開き直したあとの画面ではログイン画面へ戻されて
       // 送信の結果が写らない (ココナラで、パスワード欄が空の画面しか残らなかった。2026-10-02)
@@ -332,25 +397,34 @@ export async function refresh(source, { root, headed, waitHuman, chromiumImpl = 
       if (conf.challengeSelector && await page.locator(conf.challengeSelector).first().isVisible().catch(() => false)) signals.hasChallenge = true;
       let status = classifyLoginOutcome(source, { url: page.url(), ...signals });
       if (status === 'ok' && conf.verifySession && (await conf.verifySession(page)) === 'verification_required') status = 'login_failed';
+      // 入力欄が見つからず送っていない・送信の後に回線が切れた。どちらも ID/PW が違う証拠ではないので、判定できない画面と同じに数える
+      // (回数の上限があるので、切れるたびに送り直し続けることはない)
+      const notSubmitted = status === 'login_failed' && !submitted;
+      const connectionLost = status === 'login_failed' && submitted && /^chrome-error:/.test(page.url());
+      if (notSubmitted || connectionLost) status = 'undetermined';
+      const unclear = connectionLost ? 'network_error' : 'ui_changed';
       if (status === 'undetermined') {
         const count = Number(existsSync(undeterminedCount) ? readFileSync(undeterminedCount, 'utf8') : 0) + 1;
         const shot = join(privateDir, `${source}-login-undetermined.png`);
         if (afterSubmit.shot) writeFileSync(shot, afterSubmit.shot);
         if (count < UNDETERMINED_LIMIT) {
           writeFileSync(undeterminedCount, String(count), { mode: 0o600 });
-          return { source, status, url: page.url().split('?')[0], screenshot: shot, reason: `送信後の画面を判定できなかった (${count} 回目)。印は書かず、次の実行で試し直す` };
+          return { source, status, cause: notSubmitted || connectionLost ? unclear : 'undetermined', submitted, url: page.url().split('?')[0], screenshot: shot,
+            reason: `${notSubmitted ? 'ID/PW の入力欄が見つからず、送っていない' : '送信後の画面を判定できなかった'} (${count} 回目)。印は書かず、次の実行で試し直す` };
         }
         rmSync(undeterminedCount, { force: true });
-        writeFileSync(failMark, `${new Date().toISOString()} undetermined x${count}\n`, { mode: 0o600 });
-        return { source, status, url: page.url().split('?')[0], screenshot: shot, reason: `送信後の画面を ${count} 回続けて判定できなかったので止めた (失敗印を書いた)` };
+        writeFailMark(root, source, { status: 'undetermined', cause: unclear });
+        return { source, status, cause: unclear, submitted, url: page.url().split('?')[0], screenshot: shot, reason: `送信後の画面を ${count} 回続けて判定できなかったので止めた (失敗印を書いた)` };
       }
       if (status !== 'ok') {
-        writeFileSync(failMark, `${new Date().toISOString()} ${status}\n`, { mode: 0o600 });
+        const cause = status === 'human_required' ? challengeCause(page.url(), signals) : 'auth_failed';
+        writeFailMark(root, source, { status, cause });
         // 止まった画面を残す (パスワード欄は伏せ字で写る)。原因の切り分けに使い、git には入らない (.local)
         const shot = join(privateDir, `${source}-login-${status}.png`);
         if (afterSubmit.shot) writeFileSync(shot, afterSubmit.shot);
         const finalUrl = page.url().split('?')[0];
-        return { source, status, url: finalUrl, afterSubmitUrl: afterSubmit.url, pageErrors: afterSubmit.errors, screenshot: shot, reason: status === 'human_required' ? '2FA/CAPTCHA 等の人の確認が必要' : 'ID/PW が通らなかった (資格情報ストアの値を確認)' };
+        return { source, status, cause, submitted, url: finalUrl, afterSubmitUrl: afterSubmit.url, pageErrors: afterSubmit.errors, screenshot: shot, reason: status === 'human_required' ? '2FA/CAPTCHA 等の人の確認が必要'
+          : conf.verifySession ? 'パスワードの再確認が通らなかった (ログイン自体は別)' : 'ID/PW を送ったが、管理画面に入れなかった' };
       }
       }
     }
@@ -359,7 +433,7 @@ export async function refresh(source, { root, headed, waitHuman, chromiumImpl = 
       const after = await afterKdpLogin(page, waitHuman ? null : readCredentialImpl(source), { waitHuman });
       if (after.status !== 'ok') {
         // 口座不一致・2FA・再ログイン失敗は自動で繰り返さない (アカウントロックと別口座の混入を避ける)
-        if (after.status !== 'reports_auth_required') writeFileSync(failMark, `${new Date().toISOString()} ${after.status}\n`, { mode: 0o600 });
+        if (after.status !== 'reports_auth_required') writeFailMark(root, source, { status: after.status, cause: after.status === 'human_required' ? challengeCause(page.url(), null) : undefined });
         return { source, ...after };
       }
     }
@@ -368,7 +442,10 @@ export async function refresh(source, { root, headed, waitHuman, chromiumImpl = 
   } finally {
     await context.close();
   }
-  if (waitHuman) rmSync(failMark, { force: true });
+  if (waitHuman && existsSync(failMark)) {
+    rmSync(failMark, { force: true });
+    recordAuthEvent(root, { source, kind: 'mark-cleared', outcome: 'ok', by: 'human' });
+  }
   rmSync(undeterminedCount, { force: true });
   return { source, status: 'ok', loggedInBy };
 }
@@ -377,15 +454,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const sources = args.filter((a) => !a.startsWith('--'));
   if (!sources.length || args.includes('--help')) {
-    console.log('Usage: refresh-session.mjs SOURCE... [--headed] [--wait-human]  (SOURCE: a8 | moshimo | kdp | note | x | rakuten)');
+    console.log('Usage: refresh-session.mjs SOURCE... [--headed] [--wait-human | --verify-only]  (SOURCE: a8 | moshimo | kdp | note | x | rakuten)');
     process.exit(0);
   }
   const root = fileURLToPath(new URL('../../../../', import.meta.url));
   let failed = false;
   for (const source of sources) {
-    if (!LOGIN[source]) throw new Error(`unsupported_source: ${source}`);
-    const result = await refresh(source, { root, headed: args.includes('--headed'), waitHuman: args.includes('--wait-human') })
-      .catch((e) => ({ source, status: 'error', reason: String(e.message).slice(0, 160) }));
+    if (!LOGIN[source]) throw new Error(`unsupported_source: ${source}${source === 'gsc' ? ' (Google は node .claude/scripts/google-admin/cli.mjs login --wait で入り直す)' : ''}`);
+    const result = await refresh(source, { root, headed: args.includes('--headed'), waitHuman: args.includes('--wait-human'), verifyOnly: args.includes('--verify-only') })
+      .catch((e) => ({ source, status: errorState(String(e.message)), reason: String(e.message).split('\n')[0].slice(0, 160) }));
     console.log(JSON.stringify(result));
     if (result.status !== 'ok') {
       failed = true;

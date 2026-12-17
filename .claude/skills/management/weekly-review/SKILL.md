@@ -49,8 +49,8 @@ primary_agent: strategy-advisor
 npm run weekly:collect   # = scripts/scheduled/weekly-saturday.sh。ログは ~/Library/Logs/stats47/weekly-saturday.log と <段>.log
 ```
 
-ログインが切れた取得元 (KDP・GSC の画面など) は、その場でオーナーに入り直してもらい、その段だけ取り直す
-(`bash scripts/scheduled/measurement-session-refresh.sh`)。この Mac 以外では取れない (ログインは Mac だけが持つ)。
+ログインが切れた取得元 (KDP・GSC の画面など) は、オーナーに `npm run auth:recover -- --required` を実行してもらう。
+入り直しから、失敗した分だけの取り直しまで続く。この Mac 以外では取れない (ログインは Mac だけが持つ)。
 
 ## Phase 0: NSM snapshot
 
@@ -96,8 +96,9 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 
    ❌ / ⏱ の監査はログを読み、仕組みの故障は Blockers、内容の問題 (リンク切れ・出典・データ品質など) は「課題・ブロッカー」と
    バックログカードへ書く (2026-10-26 から Issue は作らない)。ここで走らせた回の `data/` の記録はレビュー本文と一緒にコミットする。
-1. 認証付き計測の成否を見る (`npm run measurement:status`)。失敗した取得元があれば、オーナーにその場で入り直してもらい、
-   `bash scripts/scheduled/measurement-session-refresh.sh` で取り直す。取り直せない取得元は判定不能として Blockers へ。
+1. 認証付き計測の成否を見る (`npm run measurement:status`)。失敗した取得元があれば、オーナーに
+   `npm run auth:recover -- --required` を実行してもらう (失敗した分だけを取り直す)。`npm run auth:status -- --metrics` の表をレビュー本文に貼る
+   (「記録なし」を 0 や成功と読まない)。取り直せない取得元は判定不能として Blockers へ。
 2. 計測 state を作り直す。02:00 の計測の後に入った認証付き計測を state に入れるため。
 
    ```bash
