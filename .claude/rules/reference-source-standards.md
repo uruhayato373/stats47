@@ -222,7 +222,7 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
 | kind | 渡す先 |
 |---|---|
 | data-source (新しい公的データ) | `open-data.datasets` に既にあればその id。無ければ受け皿カードへ (open-data-curator が台帳へ足すか判断する) |
-| visualization / analysis-angle / tool-technique (見せ方・切り口・道具) | `.claude/todo/backlog.md` の受け皿カード `X-BOOKMARKS-FOLLOWUP-01` に 1 行 (ブログの企画キュー `topic-queue.json` は生成物で手で足した行が消えるため、渡さない) |
+| visualization / analysis-angle / tool-technique (見せ方・切り口・道具) | 既にある記事・地図カードの案・実装の ID を指す。無ければ `npm run backlog` で探して足すか起票し、完了条件を書けないものは `reference` に直す (ブログの企画キュー `topic-queue.json` は生成物で手で足した行が消えるため、渡さない) |
 
 - 収集は毎週土曜の `npm run weekly:collect` (段 x-bookmarks)、判定は週次レビューで `.claude/skills/sns/x-bookmarks/SKILL.md` に従う。
   収集は読み取り専用で、ブックマークの解除・いいね・投稿はしない。
