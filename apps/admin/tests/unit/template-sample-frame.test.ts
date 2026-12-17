@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { SAMPLE_FRAME, fitTitleSize, noteLines, textWidth } from '../../lib/template-sample-frame';
+import { SAMPLE_FRAME, fitTitleSize, noteLines, sampleFrame, textWidth } from '../../lib/template-sample-frame';
+import { findImageTypeCopyDefects } from '../../../../packages/svg-builder/src/lint/svg-lint.mjs';
 import { TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 
 describe('fitTitleSize', () => {
@@ -11,6 +12,12 @@ describe('fitTitleSize', () => {
 
   it('型の文字の下限より小さくしない', () => {
     expect(fitTitleSize('あ'.repeat(60))).toBe(TEMPLATE_MIN_FONT_SIZE);
+  });
+
+  it('ローマ数字・下付き・演算記号を含む題も、公開前の検査が数える幅で枠に収まる', () => {
+    for (const title of ['勤労者世帯の第Ⅴ階級の取り分', '運輸部門のCO₂排出量推計ランキング', '訪日比率（外国人 ÷ 合計）ランキング']) {
+      expect(findImageTypeCopyDefects(sampleFrame({ title, meta: '2024年', source: 'テスト', body: '' })), title).toEqual([]);
+    }
   });
 
   it('短い題は既定の大きさのまま', () => {
