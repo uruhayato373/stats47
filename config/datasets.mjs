@@ -849,6 +849,10 @@ export const DATASETS = [
     ],
   }),
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
+  d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
+  d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
+  d("blog.critic-finding-gates", "data/blog/ledger/critic-finding-gates.json", "ledger", "site", "data", "critic の指摘の型ごとに、機械の検査があるか、無いなら理由", { schema: "data/blog/ledger/critic-finding-gates.schema.json" }),
+  d("blog.critic-finding-gates-schema", "data/blog/ledger/critic-finding-gates.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.articles", "data/blog/ledger/articles.json", "ledger", "site", "data", "ブログ記事の ID 台帳 (slug・題・状態・公開日・更新日・使う指標・タグ・本文の所在)。記事の一覧の正本で、ページの索引 (content.pages の blog) はここから作る。本文と図の実体は R2。sync-content-catalog が R2 の app/blog/all.json を読んだときだけ upsert し、一覧から消えた記事は消さず状態を gone にする", {
     schema: "data/blog/ledger/articles.schema.json",
     refs: [

@@ -35,51 +35,11 @@
         "reason": "[K-S1-01 v8 C03] 出典の行が右端で切れる"
       }
     ],
-    "manufacturing-aichi-dominance/manufacturing-ranking": [
-      {
-        "before": ">　2023年<",
-        "after": ">　2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-heatmap": [
-      {
-        "before": ">2023年<",
-        "after": ">2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/industrial-zone-ranking": [
-      {
-        "before": ">2023年・構成都府県の合計<",
-        "after": ">2023年度・構成都府県の合計<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
     "manufacturing-aichi-dominance/shipment-per-employee-ranking": [
-      {
-        "before": ">　2023年<",
-        "after": ">　2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      },
       {
         "before": "class=\"svg-title\">製造品出荷額等<",
         "after": "class=\"svg-title\">従業者1人当たり製造品出荷額等<",
         "reason": "[K-S1-09 v6 A02] 総額の図と同じ題になっていた"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-trend": [
-      {
-        "before": ">1990〜2023年・全国（47都道府県の合計）<",
-        "after": ">1990〜2023年度・全国（47都道府県の合計）<",
-        "reason": "[K-S1-09 v6 A01] 本文・表・第0章の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-employees-trend": [
-      {
-        "before": ">1990〜2023年（2015年は欠測）・全国（47都道府県の合計）<",
-        "after": ">1990〜2023年度（2015年は欠測）・全国（47都道府県の合計）<",
-        "reason": "[K-S1-09 v6 A01] 本文・表・第0章の「年度」にそろえる"
       }
     ],
     "crime-rate-regional-gap/theft-ranking": [
@@ -115,11 +75,6 @@
         "before": ">地震保険料 × 災害被害額<",
         "after": ">火災・地震保険料支出 × 災害被害額<",
         "reason": "[K-S1-10 N20] 指標は火災・地震保険料の消費支出額"
-      },
-      {
-        "before": ">災害被害額（1人当たり・円・2023年）<",
-        "after": ">災害被害額（1人当たり・円・2023年度）<",
-        "reason": "[K-S1-10 N20] 災害被害額 (社会・人口統計体系) は年度。横軸の家計調査 2024年 は暦年のまま"
       }
     ],
     "communication-cost-burden/comm-cost-summary-findings": [

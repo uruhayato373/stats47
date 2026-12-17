@@ -47,13 +47,13 @@ test('(3) 「N%の県」の並びは値を後ろの県に結び付ける', () =>
   assert.match(wrong[0], /大阪/);
 });
 
-test('(6) 型から作られていない統計の図を quality-gate が知らせる', (t) => {
+test('(6) 型から作られていない統計の図を quality-gate が blocker で止める (一覧に無い図)', (t) => {
   const dir = tmp(t);
   write(path.join(dir, 'article.md'), '---\ntitle: 題\npublished: false\n---\n\n![図](data/a-timeseries.svg)\n');
   write(path.join(dir, 'data/a-timeseries.svg'), '<svg viewBox="0 0 680 420" width="680" height="420"><polyline points="0,0 1,1"/></svg>');
   const out = JSON.parse(spawnSync(process.execPath, [GATE, path.join(dir, 'article.md')], { encoding: 'utf8' }).stdout);
   assert.equal(out.checks.nonTemplateCharts, 1);
-  assert.ok(out.warnings.some((w) => w.includes('型から作られていない統計の図')));
+  assert.ok(out.blockers.some((w) => w.includes('型から作られていない統計の図')));
 });
 
 test('(8) 時系列の倍率の題は県の間の比と照らさない', () => {

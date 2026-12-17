@@ -1185,6 +1185,46 @@ export function checkCorrelationClaims(content, facts) {
   return { blockers, warnings };
 }
 
+// 相関の強さの語。散布図の pearsonR と食い違うと読者が誤読する (CRITIC-PATTERN-RECUR-01、2026-12-17)。
+const WEAK_CORRELATION_RE = /(弱い|緩やかな|ゆるやかな|緩い|ゆるい)相関|ほとんど(?:の)?相関|相関(?:は|が)(?:弱|ほとんど)/;
+const STRONG_CORRELATION_RE = /(強い|はっきりした|明確な)相関|強く相関|相関(?:は|が)強/;
+// 「強い相関とまでは言えない」「弱い相関ではない」の打ち消しは語の向きが逆になるので数えない
+const CORRELATION_NEGATION_RE = /とまでは|とは言え|とは言わ|ほどではな|ではありません|ではない|言えません|言えない|いえません|いえない|わけではな/;
+
+/**
+ * 本文の相関の強さの語 (「緩やかな相関」「強い相関」) を散布図の pearsonR と照合する。
+ * 散布図が複数あるときは全部が同じ側 (|r| >= 0.7 または < 0.3) のときだけ判定する (どの図の話か文から決められないため)。
+ * 判定の境界: |r| >= 0.7 に弱い語、|r| < 0.3 に強い語 = 食い違い。中間の値は語の解釈が割れるので見ない。
+ * 公開中の記事は R2 にあり手元で全件に当てられないので warning に留める (送り箱の記事では誤検知 0 件をテストで固定)。
+ *
+ * @param {string} content
+ * @param {{pearsonR: number}[]} facts
+ * @returns {{blockers: string[], warnings: string[]}}
+ */
+export function checkCorrelationStrengthWords(content, facts) {
+  const blockers = [];
+  const warnings = [];
+  if (!facts.length) return { blockers, warnings };
+  const abs = facts.map((f) => Math.abs(f.pearsonR));
+  const allHigh = abs.every((r) => r >= 0.7);
+  const allLow = abs.every((r) => r < 0.3);
+  if (!allHigh && !allLow) return { blockers, warnings };
+  const body = content.replace(/^---[\s\S]*?\n---\n/, "").replace(/```[\s\S]*?```/g, "");
+  for (const sentence of body.split(/(?<=[。\n])/)) {
+    if (!sentence.includes("相関") || CORRELATION_NEGATION_RE.test(sentence)) continue;
+    const truth = facts.map((f) => f.pearsonR.toFixed(2)).join(" / ");
+    const weak = sentence.match(WEAK_CORRELATION_RE);
+    if (allHigh && weak) {
+      warnings.push(`CORRELATION_STRENGTH_MISMATCH: 本文は「${weak[0]}」と弱く書くが散布図の相関係数は ${truth} (強い)`);
+    }
+    const strong = sentence.match(STRONG_CORRELATION_RE);
+    if (allLow && strong) {
+      warnings.push(`CORRELATION_STRENGTH_MISMATCH: 本文は「${strong[0]}」と強く書くが散布図の相関係数は ${truth} (弱い)`);
+    }
+  }
+  return { blockers, warnings };
+}
+
 /**
  * Article content + data dir を取り、factual cross-check の結果を返す高レベル関数。
  *
@@ -1203,6 +1243,9 @@ export function checkArticleFactual(articleContent, dataDir) {
   const correlation = checkCorrelationClaims(articleContent, loadCorrelationFacts(dataDir));
   blockers.push(...correlation.blockers);
   warnings.push(...correlation.warnings);
+  const strength = checkCorrelationStrengthWords(articleContent, loadCorrelationFacts(dataDir));
+  blockers.push(...strength.blockers);
+  warnings.push(...strength.warnings);
 
   if (groundTruthPrefCount === 0) {
     warnings.push("data/*.json なし — factual cross-check スキップ (rank 整合性未検証)");

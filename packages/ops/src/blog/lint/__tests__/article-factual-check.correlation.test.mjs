@@ -115,3 +115,21 @@ test("順位相関係数は散布図の相関 (ピアソン) と照合しない"
   const bad = checkCorrelationClaims("相関係数はマイナス0.27です。", facts);
   assert.match(bad.warnings[0], /CORRELATION_MISMATCH/);
 });
+
+// ---- CRITIC-PATTERN-RECUR-01: 相関の強さの語と pearsonR の食い違い
+import { checkCorrelationStrengthWords } from "../article-factual-check.mjs";
+
+test("pearsonR 0.908 の散布図を「緩やかな相関」と書くと CORRELATION_STRENGTH_MISMATCH", () => {
+  const r = checkCorrelationStrengthWords(article("投資額と利用者数には緩やかな相関があります。"), [{ pearsonR: 0.908 }]);
+  assert.equal(r.warnings.length, 1);
+  assert.match(r.warnings[0], /CORRELATION_STRENGTH_MISMATCH/);
+});
+
+test("pearsonR 0.1 を「強い相関」と書くと発火し、打ち消し・中間値・照合先なしでは発火しない", () => {
+  assert.equal(checkCorrelationStrengthWords(article("強い相関が見られます。"), [{ pearsonR: 0.1 }]).warnings.length, 1);
+  assert.deepEqual(checkCorrelationStrengthWords(article("強い相関とまでは言えません。"), [{ pearsonR: 0.1 }]).warnings, []);
+  assert.deepEqual(checkCorrelationStrengthWords(article("緩やかな相関があります。"), [{ pearsonR: 0.5 }]).warnings, []);
+  assert.deepEqual(checkCorrelationStrengthWords(article("緩やかな相関があります。"), []).warnings, []);
+  // 複数の散布図で強さが割れるときは文がどの図か決められないので見ない
+  assert.deepEqual(checkCorrelationStrengthWords(article("緩やかな相関があります。"), [{ pearsonR: 0.9 }, { pearsonR: 0.1 }]).warnings, []);
+});

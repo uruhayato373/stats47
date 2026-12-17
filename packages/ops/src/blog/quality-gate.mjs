@@ -62,6 +62,7 @@ import {
   findNonTemplateStatChart,
 } from '../../../svg-builder/src/lint/svg-lint.mjs';
 import { resolveSlugArticle } from './lib/resolve-article.mjs';
+import { loadNonTemplateAllowlist } from './lib/non-template-allowlist.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -659,13 +660,18 @@ for (const base of svgRefs) {
   contentErrors.push(...structural.errors.map((e) => `${base}.svg: ${e}`));
   contentWarnings.push(...structural.warnings.map((w) => `${base}.svg: ${w}`));
 }
-// --validate では error。公開中の旧形式の図が多い (2026-11-29: 123 記事・230 枚) ので、ここでは warning に留める
+// 型から外れた図は公開前に止める (CHART-TYPE-ROLLOUT-01 ③)。公開中の旧形式の図は一覧 (blog.non-template-charts、
+// 縮小専用) に固定した記事だけが通る。新しい図・新しい記事は型で作り直さないと通らない。
 checks.nonTemplateCharts = legacyCharts.length;
-if (legacyCharts.length > 0) {
-  warnings.push(
-    `型から作られていない統計の図 ${legacyCharts.length} 件: ${legacyCharts.slice(0, 3).join(', ')}` +
-      `${legacyCharts.length > 3 ? ' 他' : ''} — generate-article-charts で作り直す (--validate はエラーにする)`
+const nonTemplateAllowed = loadNonTemplateAllowlist(PROJECT_ROOT);
+const legacyNew = legacyCharts.filter((f) => !nonTemplateAllowed.has(`${slug}/${f.replace(/\.svg$/, '')}`));
+if (legacyNew.length > 0) {
+  blockers.push(
+    `型から作られていない統計の図 ${legacyNew.length} 件: ${legacyNew.slice(0, 3).join(', ')}` +
+      `${legacyNew.length > 3 ? ' 他' : ''} — generate-article-charts で型から作り直す (旧形式の一覧 blog.non-template-charts は増やさない)`
   );
+} else if (legacyCharts.length > 0) {
+  warnings.push(`型から作られていない統計の図 ${legacyCharts.length} 件 (一覧に固定された旧形式): ${legacyCharts.slice(0, 3).join(', ')} — 作り直したら一覧から外す`);
 }
 checks.svgContentErrors = contentErrors.length;
 if (contentErrors.length > 0) {

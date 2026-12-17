@@ -38,4 +38,11 @@ describe("fixFigureTemplate", () => {
     const short = '<svg viewBox="0 0 1080 1350"><text x="64" y="120" font-size="72">財政力指数</text><text>出典：総務省</text></svg>';
     expect(fixFigureTemplate(short)).toBe(short);
   });
+  // BLOG-FIGURE-REDRAW-REGRESSION-01 (2026-12-17): 製造品出荷額等・従業者数・1人当たり災害被害額の指標定義は yearFormat が暦年で、公開中の図も「2023年」。
+  it("does not rewrite calendar-year labels of manufacturing-aichi-dominance and the earthquake scatter into 年度", () => {
+    for (const [key, list] of Object.entries(KINDLE_FIGURE_CORRECTIONS)) {
+      if (!key.startsWith("manufacturing-aichi-dominance/") && key !== "earthquake-insurance-prefecture-gap/insurance-damage-scatter") continue;
+      for (const c of list) expect(c.after, key).not.toMatch(/\d年度/);
+    }
+  });
 });

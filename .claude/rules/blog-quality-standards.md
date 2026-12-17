@@ -154,6 +154,7 @@ headless の経路は語彙を critic の prompt に渡し、`write-blog-headles
 
 - **なぜ**: review.md は公開時に消え、REVISE の review.md は再審で上書きされる。2026-10-07 の 22 本の書き直しでは、
   関連記事の紹介・地域のくくり・相関の向きなど同じ型の指摘が毎回 critic の目視で見つかり、規約にも gate にも戻らなかった。
+- 型ごとに機械の検査があるか、無いなら理由は台帳 `blog.critic-finding-gates` にある。型を足したらここにも足す (テストが漏れを止める)。
 - 格上げの手本: 統計表 ID の取り違えを `stats-table-id-lint.mjs` (blocker) にした例。
 
 ## なぜこのルールがあるか
