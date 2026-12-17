@@ -2009,6 +2009,11 @@
       "id": "blog:fewest-hospitals-prefecture",
       "type": "type:reference",
       "reason": "問いの台帳に結びつかない。病院数が最も少ない県を、件数・人口あたり・病院総数・可住地面積あたりで数え直した順位と値で示し、病床数・医師数との関係は相関の向きまでにとどめる。少ない理由は仮説と書く。問いを足したら論文型へ戻す"
+    },
+    {
+      "id": "blog:public-works-debt-burden-prefecture",
+      "type": "type:textbook",
+      "reason": "財政指標 (実質公債費比率・将来負担比率・地方交付税割合) の定義と読み違えやすい点を説明しながら、建設費との関係を確かめる"
     }
   ]
 }

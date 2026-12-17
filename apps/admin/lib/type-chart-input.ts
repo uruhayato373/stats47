@@ -443,6 +443,9 @@ export function sourceAxisYear(source: Record<string, unknown>, axis: 'x' | 'y',
   const direct = source[`${axis}Year`] ?? shaped(source[axis]) ?? shaped(source[`${axis}Metric`]);
   if (/^\d{4}$/.test(String(direct))) return `${direct}年`;
   const year = String(source.year ?? '');
+  // An axis averaged over several years says so; showing only its last year would misdate the figure.
+  const span = new RegExp(`(?:^|${axis}:)(\\d{4})-(\\d{4})(?=/|$)`).exec(year);
+  if (span) return `${span[1]}〜${span[2]}年${label.includes('年度') ? '度' : ''}平均`;
   const tagged = new RegExp(`${axis}:(\\d{4})`).exec(year)?.[1];
   if (tagged) return `${tagged}年`;
   const pair = /^(\d{4})\/(\d{4})$/.exec(year);

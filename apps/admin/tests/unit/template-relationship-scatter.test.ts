@@ -162,6 +162,9 @@ describe('blog scatter as the shared type', () => {
     expect(sourceAxisYear({ xYear: '2023', yYear: '2024' }, 'y', '')).toBe('2024年');
     expect(sourceAxisYear({ year: 'x:2024/y:2023' }, 'x', '')).toBe('2024年');
     expect(sourceAxisYear({ year: '2020/2024' }, 'y', '')).toBe('2024年');
+    expect(sourceAxisYear({ year: 'x:1990-1999/y:2018-2022' }, 'x', '')).toBe('1990〜1999年平均');
+    expect(sourceAxisYear({ year: 'x:1990-1999/y:2018-2022' }, 'y', '年度平均の値')).toBe('2018〜2022年度平均');
+    expect(sourceAxisYear({ year: '2018-2022' }, 'y', '')).toBe('2018〜2022年平均');
     expect(sourceAxisYear({ inputs: [{ year: '2020' }, { year: '2019' }] }, 'y', '')).toBe('2019年');
     expect(sourceAxisYear({ formula: '2021年の値', fetchedAt: '2026-07-16' }, 'x', '')).toBe('2021年');
     expect(sourceAxisYear({ inputs: [{ params: { cdTime: '2021000000' } }] }, 'x', '')).toBe('2021年');
