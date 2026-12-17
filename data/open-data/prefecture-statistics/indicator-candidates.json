@@ -1,3 +1,212 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "id": "08-overseas-travelers",
+      "prefectureCode": "08",
+      "resourceId": "08-statistics-portal",
+      "entryUrl": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/sugata/ibaraki/index.html",
+      "statName": "指標から見た茨城",
+      "indicatorCandidate": "海外渡航者数（千人当たり）",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+    },
+    {
+      "id": "08-specific-health-checkup-rate",
+      "prefectureCode": "08",
+      "resourceId": "08-statistics-portal",
+      "entryUrl": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/sugata/ibaraki/index.html",
+      "statName": "指標から見た茨城",
+      "indicatorCandidate": "特定健康診査受診率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+    },
+    {
+      "id": "21-specific-health-checkup-rate",
+      "prefectureCode": "21",
+      "resourceId": "21-statistics-portal",
+      "entryUrl": "https://www.pref.gifu.lg.jp/uploaded/attachment/490524.pdf",
+      "statName": "100の指標",
+      "indicatorCandidate": "国保特定健康診査受診率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+    },
+    {
+      "id": "21-voluntary-disaster-organization-rate",
+      "prefectureCode": "21",
+      "resourceId": "21-statistics-portal",
+      "entryUrl": "https://www.pref.gifu.lg.jp/uploaded/attachment/490524.pdf",
+      "statName": "100の指標",
+      "indicatorCandidate": "自主防災組織活動カバー率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+    },
+    {
+      "id": "22-childcare-support-base",
+      "prefectureCode": "22",
+      "resourceId": "22-statistics-portal",
+      "entryUrl": "https://toukei.pref.shizuoka.jp/mita/juni.html",
+      "statName": "静岡県の100の指標",
+      "indicatorCandidate": "地域子育て支援拠点事業実施箇所数",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある"
+    },
+    {
+      "id": "22-felt-earthquake-count",
+      "prefectureCode": "22",
+      "resourceId": "22-statistics-portal",
+      "entryUrl": "https://toukei.pref.shizuoka.jp/mita/juni.html",
+      "statName": "静岡県の100の指標",
+      "indicatorCandidate": "有感地震回数",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める"
+    },
+    {
+      "id": "22-overseas-travelers",
+      "prefectureCode": "22",
+      "resourceId": "22-statistics-portal",
+      "entryUrl": "https://toukei.pref.shizuoka.jp/mita/juni.html",
+      "statName": "静岡県の100の指標",
+      "indicatorCandidate": "海外渡航者（出国日本人）数",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+    },
+    {
+      "id": "22-voluntary-disaster-organization-rate",
+      "prefectureCode": "22",
+      "resourceId": "22-statistics-portal",
+      "entryUrl": "https://toukei.pref.shizuoka.jp/mita/juni.html",
+      "statName": "静岡県の100の指標",
+      "indicatorCandidate": "地域の自主防災組織の活動カバー率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+    },
+    {
+      "id": "33-blood-donation",
+      "prefectureCode": "33",
+      "resourceId": "33-statistics-portal",
+      "entryUrl": "https://www.pref.okayama.lg.jp/page/508817.html",
+      "statName": "１０１の指標からみた岡山県",
+      "indicatorCandidate": "献血者数（人口千人当たり）",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある"
+    },
+    {
+      "id": "33-felt-earthquake-count",
+      "prefectureCode": "33",
+      "resourceId": "33-statistics-portal",
+      "entryUrl": "https://www.pref.okayama.lg.jp/page/508817.html",
+      "statName": "１０１の指標からみた岡山県",
+      "indicatorCandidate": "地震観測回数（震度４以上）",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める"
+    },
+    {
+      "id": "33-long-term-care-certification-rate",
+      "prefectureCode": "33",
+      "resourceId": "33-statistics-portal",
+      "entryUrl": "https://www.pref.okayama.lg.jp/page/508817.html",
+      "statName": "１０１の指標からみた岡山県",
+      "indicatorCandidate": "高齢者人口に占める要介護者比率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [
+        "long-term-care-certified-persons"
+      ],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。認定者数の指標は既にあるので、65歳以上人口で割る計算だけで作れる"
+    },
+    {
+      "id": "33-voluntary-disaster-organization-rate",
+      "prefectureCode": "33",
+      "resourceId": "33-statistics-portal",
+      "entryUrl": "https://www.pref.okayama.lg.jp/page/508817.html",
+      "statName": "１０１の指標からみた岡山県",
+      "indicatorCandidate": "自主防災組織率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+    },
+    {
+      "id": "37-blood-donation",
+      "prefectureCode": "37",
+      "resourceId": "37-statistics-portal",
+      "entryUrl": "https://www.pref.kagawa.lg.jp/tokei/sogo/100kagawa.html",
+      "statName": "100の指標からみた香川（令和８年版）",
+      "indicatorCandidate": "献血量",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある"
+    },
+    {
+      "id": "37-childcare-support-base",
+      "prefectureCode": "37",
+      "resourceId": "37-statistics-portal",
+      "entryUrl": "https://www.pref.kagawa.lg.jp/tokei/sogo/100kagawa.html",
+      "statName": "100の指標からみた香川（令和８年版）",
+      "indicatorCandidate": "地域子育て支援拠点設置か所数",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある"
+    },
+    {
+      "id": "37-long-term-care-certification-rate",
+      "prefectureCode": "37",
+      "resourceId": "37-statistics-portal",
+      "entryUrl": "https://www.pref.kagawa.lg.jp/tokei/sogo/100kagawa.html",
+      "statName": "100の指標からみた香川（令和８年版）",
+      "indicatorCandidate": "高齢者人口に占める要介護等認定率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [
+        "long-term-care-certified-persons"
+      ],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。認定者数の指標は既にあるので、65歳以上人口で割る計算だけで作れる"
+    },
+    {
+      "id": "37-overseas-travelers",
+      "prefectureCode": "37",
+      "resourceId": "37-statistics-portal",
+      "entryUrl": "https://www.pref.kagawa.lg.jp/tokei/sogo/100kagawa.html",
+      "statName": "100の指標からみた香川（令和８年版）",
+      "indicatorCandidate": "海外渡航者数",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+    },
+    {
+      "id": "37-specific-health-checkup-rate",
+      "prefectureCode": "37",
+      "resourceId": "37-statistics-portal",
+      "entryUrl": "https://www.pref.kagawa.lg.jp/tokei/sogo/100kagawa.html",
+      "statName": "100の指標からみた香川（令和８年版）",
+      "indicatorCandidate": "特定健康診査実施率",
+      "hasPrefectureGranularity": true,
+      "overlappingMetricKeys": [],
+      "verifiedAt": "2026-12-17",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+    }
+  ]
 }
