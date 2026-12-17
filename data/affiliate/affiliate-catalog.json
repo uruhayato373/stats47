@@ -7,7 +7,8 @@
     "applying": "申請中 (審査待ち)",
     "none": "その ASP では未提携",
     "unavailable": "その ASP に案件自体が無い",
-    "unknown": "未確認 (調べていない。none と区別する)", "rejected": "却下 (審査で否認された。再申請して承認されるまで提携できない)"
+    "unknown": "未確認 (調べていない。none と区別する)",
+    "rejected": "却下 (審査で否認された。再申請して承認されるまで提携できない)"
   },
   "_seedNote": "初期状態は空。実機を見ずに案件を書くと捏造になるため、`affiliate-status.mjs` の実測か `afb-scan.mjs` の走査結果をもとに 1 件ずつ追加する。vertical は apps/web/src/features/ads/constants/affiliate-category.ts の 10 軸から選ぶ。",
   "updatedAt": "2026-11-03T06:20:59.977Z",
@@ -3522,6 +3523,10 @@
               "at": "2026-07-28T12:17:08.680Z",
               "status": "approved",
               "note": "即時承認 (提携中一覧で確認)"
+            },
+            {
+              "at": "2026-12-17T00:00:00.000Z",
+              "note": "ふるさと納税カテゴリ (もしも・afb) の第一候補。moshimo-3830 が 2026-12-14 に終了し、afb-9156 は申請中のため、提携済みはこの 1 件 (GitHub Issue 1378)"
             }
           ],
           "rewardYen": 308
@@ -3575,7 +3580,7 @@
       "asps": {
         "moshimo": {
           "promotionId": "3830",
-          "status": "approved",
+          "status": "unavailable",
           "appliedAt": "2026-07-28T12:17:46.133Z",
           "history": [
             {
@@ -3586,6 +3591,11 @@
               "at": "2026-08-28T03:01:42.345Z",
               "status": "approved",
               "note": "affiliate-status 実機一覧の正一致"
+            },
+            {
+              "at": "2026-12-14T05:00:00.000Z",
+              "status": "unavailable",
+              "note": "もしもの通知メール「一時停止」(2026-12-14 15:34 JST 受信) で、同日 14:00 JST に終了。再開時期は未定。ふるさと納税の第一候補は moshimo-3172。再開の通知が来たら実機一覧で確かめて戻す (GitHub Issue 1378)"
             }
           ],
           "rewardYen": 200
