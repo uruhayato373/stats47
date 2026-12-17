@@ -138,7 +138,7 @@
         "items"
       ],
       "additionalProperties": false,
-      "description": "audit の『県集計の純計・総計を確認』が付く市町村財政の項目の分類。noted=採用可・要注記 (basis.noteText を表示)、hold=保留。数値再現 (basis.reproduction) が済むまで audit の指摘は外さない",
+      "description": "市町村財政の項目 (県の値が市町村の単純合計) の分類。noted=採用可・要注記 (basis.noteText を提案に付け、audit の指摘を外す)、hold=保留 (audit の『県集計の純計・総計を確認』を残す)。noted は市区町村の合計との突き合わせ (comparison) が要る",
       "properties": {
         "basis": {
           "type": "object",
@@ -196,6 +196,13 @@
               },
               "recheck": {
                 "$ref": "#/definitions/recheck"
+              },
+              "comparison": {
+                "enum": [
+                  "equal",
+                  "larger"
+                ],
+                "description": "市区町村の合計との突き合わせ。equal=比べられた全県で一致、larger=県の値が大きい県がある (一部事務組合の分)"
               }
             }
           }

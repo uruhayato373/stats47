@@ -13,7 +13,7 @@ import { resolveSurveyLinkage } from "../../../packages/ranking/src/builders/bui
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
-import { unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
+import { financeNote, unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
@@ -123,7 +123,8 @@ const candidates = pending.map(x => {
   const conflicts = existing[normalize(x.title)] ?? [];
   if (conflicts.length) review.push("既存定義と同名");
   if (sameTitle[normalize(x.title)].length > 1) review.push("候補内で同名");
-  if (x.title.includes("市町村財政")) review.push("県集計の純計・総計を確認");
+  const requiredNote = x.title.includes("市町村財政") ? financeNote(exceptions, x.id) : undefined;
+  if (requiredNote === null) review.push("県集計の純計・総計を確認");
   if (x.levelGap && !reasons.length) {
     const link = links.get(x.id);
     if (!link || link.cityStatsDataId !== m.source.statsDataId || link.cityCat01 !== m.source.cdCat01 ||
@@ -132,6 +133,7 @@ const candidates = pending.map(x => {
     if (!review.length) {
       // 既存の市区町村側の取り込み条件と年範囲をそのまま残す。台帳への自動適用はしない。
       proposals.push({ key: m.key, tableManifest: o.manifest, latestFull: o.latestFull, years: m.years,
+        ...(requiredNote ? { requiredNote } : {}),
         changes: { entities: ["prefecture", "city"], citySource: m.source,
           source: { kind: "estat", statsDataId: x.statsDataId, cdCat01: x.cdCat01,
             displayName: "社会・人口統計体系", url: m.source.url } } });

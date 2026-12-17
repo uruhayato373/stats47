@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { excludedIds, unitAccepted, validateLedger } from '../ssds-level-exceptions.mjs';
+import { excludedIds, financeNote, unitAccepted, validateLedger } from '../ssds-level-exceptions.mjs';
 import { nextBatch, verifiedProposal } from '../expansion-tracking.mjs';
 
 const ledger = JSON.parse(fs.readFileSync(new URL('../../../../../data/estat/ssds-level-exceptions/decisions.json', import.meta.url), 'utf8'));
@@ -58,15 +58,19 @@ test('統合先あり・保留の候補は、検査を通っても次バッチ�
   assert.deepEqual(nextBatch([pilot, gap], a, hashes, '2027-W02', new Set(['p|A'])), []);
 });
 
-test('市町村財政の全指摘が noted か hold に分かれ、純計と推測せず数値再現前は通過させない', () => {
-  assert.equal(ledger.finance.items.length, 63);
-  assert.equal(ledger.finance.items.filter(f => f.decision === 'hold').length, 2);
-  assert.match(ledger.finance.basis.reproduction, /3〜7%/);
+test('市町村財政は、市区町村の合計と突き合わせた項目だけ注記付きで通す', () => {
+  const noted = ledger.finance.items.find(f => f.id === '0000010104|D3201');
+  assert.equal(noted.comparison, 'larger');
+  assert.match(financeNote(ledger, noted.id), /単純合計/);
+  for (const held of ledger.finance.items.filter(f => f.decision === 'hold')) assert.equal(financeNote(ledger, held.id), null);
+  assert.equal(financeNote(ledger, '0000010104|未分類'), null);
+
+  const uncompared = structuredClone(ledger);
+  delete uncompared.finance.items.find(f => f.id === noted.id).comparison;
+  assert.match(validateLedger(uncompared, ctx).join('\n'), /D3201 .*突き合わせずに採用可/);
+
+  const heldId = ledger.finance.items.find(f => f.decision === 'hold').id;
   const dropped = structuredClone(ledger);
-  const removed = dropped.finance.items.pop();
-  assert.match(validateLedger(dropped, ctx).join('\n'), new RegExp(removed.id.replace('|', '\\|') + ': 未分類'));
-  const passed = structuredClone(audit);
-  passed.checks['0000010104|D3201'].issues = [];
-  Object.assign(passed.checks['0000010104|D3201'], { year: '2023', testedYear: '2023', cityTable: 't' });
-  assert.match(validateLedger(ledger, { ...ctx, audit: passed }).join('\n'), /D3201.*検査を通過|D3201.*検査の指摘が無い/);
+  dropped.finance.items = dropped.finance.items.filter(f => f.id !== heldId);
+  assert.ok(validateLedger(dropped, ctx).includes(`財政 ${heldId}: 未分類`));
 });

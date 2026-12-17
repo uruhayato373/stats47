@@ -380,7 +380,7 @@
   "finance": {
     "basis": {
       "statement": "社会・人口統計体系の財政の項目は地方財政状況調査の普通会計 (特別区を市に含め、一部事務組合を含む)。(3) 市町村別財政の合計と (4) 都道府県財政と市町村別財政合計の総計は、地方公共団体相互間の重複額を控除していない単純合計額。純計ではない",
-      "noteText": "市町村の普通会計の単純合計で、都道府県と市町村などの間の重複額は控除していない (地方財政の純計ではない)",
+      "noteText": "市町村の普通会計の単純合計で、一部事務組合の分を含み、都道府県や市町村どうしの重複額は控除していない (市区町村別の値の合計とは一致しない項目がある)",
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/D",
@@ -388,124 +388,150 @@
           "note": "D分野 財政の冒頭: 集計単位 (1)都道府県別 (2)市町村別 (3)市町村別財政の合計 (4)都道府県財政と市町村別財政合計の総計。(3)(4) は重複額を控除しない単純合計。一般財源の定義は『地方財政の純計額では都道府県と市町村の重複額として控除される』と書き、純計と別の集計であることを示す"
         }
       ],
-      "reproduction": "未実施: 1 年分の県別値と市町村値の合計の突き合わせには非公開 R2 の表 0000010104・0000020204 の写しが要る。記録済みの 3〜7% の差の原因は未確認のままで、差率から純計とは推測しない"
+      "reproduction": "2026-12-17 に 2022 年度の表の写し (県 0000010104・市区町村 0000020204) で、47 県の値と市区町村の合計 (特別区を含み、集約行の 13100 と県の行を除く) を突き合わせた。比べられた 58 項目で、県の値が合計より小さい県は 0。16 項目 (地方消費税交付金・一般財源など) は比べられた全県で一致し、42 項目は一部か全部の県で県の値が大きい (歳入決算総額の中央値 +3.8%、清掃費 +28%、消防費 +30%)。市区町村別の値に入らない一部事務組合の分が県の値に足されるという定義と矛盾しない。純計ではない"
     },
     "items": [
       {
         "id": "0000010104|D2209",
         "title": "一般財源（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D2210",
         "title": "投資的経費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3201",
         "title": "歳入決算総額（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320102",
         "title": "地方譲与税（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320103",
         "title": "利子割交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320104",
         "title": "ゴルフ場利用税交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320105",
         "title": "特別地方消費税交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "hold",
+        "reason": "2022 年度に 0 でない値を持つ県が無く、合計と突き合わせられない",
+        "recheck": {
+          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
+          "command": "npm run estat:expansion-audit"
+        }
       },
       {
         "id": "0000010104|D320106",
         "title": "自動車取得税交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320107",
         "title": "軽油引取税交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320109",
         "title": "交通安全対策特別交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320110",
         "title": "分担金及び負担金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320111",
         "title": "使用料（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320113",
         "title": "国庫支出金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320115",
         "title": "県支出金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320116",
         "title": "財産収入（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320117",
         "title": "寄附金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320118",
         "title": "繰入金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320119",
         "title": "繰越金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320120",
         "title": "諸収入（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320122",
         "title": "地方特例交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320123",
         "title": "地方消費税交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320124",
         "title": "自動車税環境性能割交付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D3203001",
         "title": "歳出決算総額（市町村財政・東京都分含む）",
         "decision": "hold",
-        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない。記録済みの 3〜7% の差も原因未確認",
+        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない",
         "recheck": {
           "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
           "command": "npm run estat:expansion-audit"
@@ -514,93 +540,110 @@
       {
         "id": "0000010104|D320301",
         "title": "議会費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320302",
         "title": "総務費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203031",
         "title": "社会福祉費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203032",
         "title": "老人福祉費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203033",
         "title": "児童福祉費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203035",
         "title": "災害救助費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203042",
         "title": "保健衛生費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203043",
         "title": "保健所費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D3203044",
         "title": "清掃費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320305",
         "title": "労働費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203051",
         "title": "失業対策費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320306",
         "title": "農林水産業費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320307",
         "title": "商工費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203082",
         "title": "道路橋りょう費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203085",
         "title": "都市計画費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203086",
         "title": "住宅費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320309",
         "title": "消防費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203099",
         "title": "消防費（東京都・市町村財政合計）",
         "decision": "hold",
-        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない。記録済みの 3〜7% の差も原因未確認",
+        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない",
         "recheck": {
           "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
           "command": "npm run estat:expansion-audit"
@@ -609,112 +652,142 @@
       {
         "id": "0000010104|D3203102",
         "title": "小学校費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203103",
         "title": "中学校費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203104",
         "title": "高等学校費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203105",
         "title": "特別支援学校費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D3203106",
         "title": "幼稚園費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D3203107",
         "title": "社会教育費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D3203108",
         "title": "保健体育費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320311",
         "title": "災害復旧費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320312",
         "title": "公債費（市町村財政）（目的別歳出内訳）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320401",
         "title": "人件費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320402",
         "title": "物件費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320403",
         "title": "維持補修費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320405",
         "title": "補助費等（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320406",
         "title": "普通建設事業費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320407",
         "title": "災害復旧事業費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320408",
         "title": "失業対策事業費（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "equal"
       },
       {
         "id": "0000010104|D320409",
         "title": "公債費（市町村財政）（性質別歳出内訳）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320410",
         "title": "積立金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320411",
         "title": "投資及び出資金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D320412",
         "title": "貸付金（市町村財政）",
-        "decision": "noted"
+        "decision": "noted",
+        "comparison": "larger"
       },
       {
         "id": "0000010104|D4201",
         "title": "住民税（都道府県，市町村財政合計）",
-        "decision": "noted"
+        "decision": "hold",
+        "reason": "市区町村の表に同じ項目コードの値が無く、合計と突き合わせられない",
+        "recheck": {
+          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
+          "command": "npm run estat:expansion-audit"
+        }
       },
       {
         "id": "0000010104|D4202",
         "title": "固定資産税（都道府県，市町村財政合計）",
-        "decision": "noted"
+        "decision": "hold",
+        "reason": "市区町村の表に同じ項目コードの値が無く、合計と突き合わせられない",
+        "recheck": {
+          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
+          "command": "npm run estat:expansion-audit"
+        }
       }
     ]
   }

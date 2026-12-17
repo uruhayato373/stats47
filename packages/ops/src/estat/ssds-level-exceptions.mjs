@@ -53,18 +53,25 @@ export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedPr
     for (const k of c.mergeInto ?? []) if (!metricKeys.has(k)) errors.push(`${at}: 統合先 ${k} が実在しない`);
     if (c.decision === "hold" && !c.recheck?.condition) errors.push(`${at}: 保留に再検査条件が無い`);
   }
-  // 市町村財政: audit が「県集計の純計・総計を確認」を付けた全 ID を、根拠付きで noted か hold に分ける
+  // 市町村財政: 合計との突き合わせが済んだ noted だけ audit の指摘が外れ、hold と未分類には残る
   const flagged = new Set(Object.entries(audit.checks).filter(([, c]) => c.issues.includes(FINANCE_ISSUE)).map(([id]) => id));
   const classified = new Set();
   for (const f of ledger.finance.items) {
-    if (classified.has(f.id)) errors.push(`財政 ${f.id}: 重複`);
+    const at = `財政 ${f.id} ${f.title}`;
+    if (classified.has(f.id)) errors.push(`${at}: 重複`);
     classified.add(f.id);
-    if (!flagged.has(f.id)) errors.push(`財政 ${f.id} ${f.title}: 検査の指摘が無い (台帳が古い)`);
-    if (f.decision === "hold" && (!f.reason || !f.recheck?.condition)) errors.push(`財政 ${f.id} ${f.title}: 保留に理由か再検査条件が無い`);
-    if (f.decision === "noted" && !ledger.finance.basis.noteText) errors.push(`財政 ${f.id}: 注記が無い`);
-    if (verifiedProposal(audit.checks[f.id])) errors.push(`財政 ${f.id} ${f.title}: 数値再現前なのに検査を通過している`);
+    if (f.decision === "noted" && !f.comparison) errors.push(`${at}: 市区町村の合計と突き合わせずに採用可にしている`);
+    if (f.decision === "noted" && flagged.has(f.id)) errors.push(`${at}: 検査の結果が古い (npm run estat:expansion-audit)`);
+    if (f.decision === "hold" && (!f.reason || !f.recheck?.condition)) errors.push(`${at}: 保留に理由か再検査条件が無い`);
+    if (f.decision === "hold" && audit.checks[f.id] && !flagged.has(f.id)) errors.push(`${at}: 保留なのに検査の指摘が無い`);
   }
   for (const id of flagged) if (!classified.has(id)) errors.push(`財政 ${id}: 未分類`);
   if (!ledger.finance.basis.evidence?.length) errors.push("財政: 根拠が無い");
   return errors;
+}
+
+/** 市町村財政の県の値に付ける注記。突き合わせ済み (noted) でなければ null (audit が保留のまま残す) */
+export function financeNote(ledger, id) {
+  const item = ledger.finance.items.find(f => f.id === id);
+  return item?.decision === "noted" ? ledger.finance.basis.noteText : null;
 }
