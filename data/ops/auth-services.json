@@ -322,12 +322,19 @@
       "measurement": null,
       "evidence": {
         "dir": "data/sns/metric-snapshots",
-        "maxAgeDays": 10
+        "maxAgeDays": 10,
+        "part": {
+          "dir": "data/sns/metric-snapshots",
+          "file": "account.json",
+          "field": "publish",
+          "label": "投稿の権限",
+          "job": "Instagram の予約投稿"
+        }
       },
       "weekly": false,
       "writes": true,
       "expiry": "長期トークンは 60 日。発行から 24 時間たち、切れる前なら延長できる",
-      "verify": "水曜の延長の実行結果",
+      "verify": "金曜の計測の実行結果 (投稿が 0 件でもアカウントの記録 account.json が入る)",
       "autoRenew": "水曜に CI が延長する",
       "human": "トークンが無効になったら本人が発行し直す",
       "jobs": [
@@ -338,14 +345,14 @@
       "schedule": "水曜 03:00 の延長・金曜 05:30 の計測",
       "api": {
         "use": "in-use",
-        "note": "切れた・無効になったトークンは延長できず、本人の再発行が要る",
+        "note": "切れた・無効になったトークンは延長できず、本人の再発行が要る。API の版は packages/ops/src/sns/lib/instagram-api.cjs に 1 か所 (v21.0 は 2027-01-21 に期限切れ)",
         "url": "https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token",
-        "checkedAt": "2026-12-17"
+        "checkedAt": "2026-12-18"
       },
       "cards": [
         "SNS-PILOT-IG-AUTH-01"
       ],
-      "fix": "Meta の開発者画面で @stats47jp のトークンを発行し直し、GitHub の Secrets の INSTAGRAM_ACCESS_TOKEN を本人が更新する。次の金曜の計測で反応の記録が入れば完了"
+      "fix": "Meta の開発者画面で @stats47jp のトークンを発行し直し、GitHub の Secrets の INSTAGRAM_ACCESS_TOKEN を本人が更新する。次の金曜の計測でアカウントの記録が入れば完了 (すぐ確かめるなら gh workflow run sns-metrics-weekly.yml)"
     },
     {
       "id": "notebooklm",

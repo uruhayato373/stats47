@@ -332,6 +332,14 @@ test('実際に使えた記録で GitHub と R2 を判定し、権限が足り�
   assert.ok(!JSON.stringify(denied).includes('abc123'), '理由の本文 (トークンの ID を含む) を写さない');
   write({ status: 'ok' });
   assert.equal(run('cloudflare').state, 'valid');
+  // Instagram: 投稿が 0 件でも入るアカウントの記録で、認証と投稿の権限を見る
+  const ig = (permissions) => { mkdirSync(join(root, 'data/sns/metric-snapshots/2026-12-17'), { recursive: true }); writeFileSync(join(root, 'data/sns/metric-snapshots/2026-12-17/account.json'), JSON.stringify({ permissions })); };
+  mkdirSync(join(root, 'data/sns/metric-snapshots/2026-12-17'), { recursive: true });
+  assert.equal(run('instagram').state, 'valid', 'アカウントの記録が無い週は権限について何も言わない');
+  ig({ publish: 'denied', insights: 'ok' });
+  assert.deepEqual([run('instagram').state, run('instagram').who, run('instagram').stoppedJobs], ['scope_blocked', 'owner', ['Instagram の予約投稿']]);
+  ig({ publish: 'ok', insights: 'ok' });
+  assert.equal(run('instagram').state, 'valid');
   // 生の記録が R2 へ移って手元に無いときは、権限が足りているとは言わない
   rmSync(join(root, 'data/cloudflare/snapshots'), { recursive: true });
   assert.match(run('cloudflare').reason, /確かめられない/);

@@ -47,6 +47,9 @@ const COLUMNS = [
   "shares",
   "saves",
   "quotes",
+  // リールだけ (2026-12-18〜)。それより前の行と、ほかの種類の投稿は空
+  "avg_watch_ms",
+  "skip_rate",
 ];
 
 function escape(v) {
@@ -228,6 +231,7 @@ function maxFetchedAt() {
 }
 
 module.exports = {
+  BASE_DIR,
   COLUMNS,
   upsertMetric,
   readByDate,

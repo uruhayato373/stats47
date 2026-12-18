@@ -6,7 +6,7 @@
  * cookie の期限は「まだ切れていない」ことしか示さないので、実際に開いた・取得した結果が新しければそちらを優先する。
  * ブラウザを開かず、ネットワークにも出ない。cookie の値・ID は読まない・出さない。
  */
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { datasetPath } from '../../../../config/datasets.mjs';
@@ -106,8 +106,15 @@ function recordState(service, { root, now, events, dailyRecords }) {
 function deniedPart(part, root) {
   if (!part) return null;
   try {
-    const name = readdirSync(join(root, part.dir)).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort().at(-1);
-    const value = JSON.parse(readFileSync(join(root, part.dir, name), 'utf8'))[part.field];
+    // file があれば日付のフォルダの中のそのファイル (Instagram のアカウントの記録)、無ければ日付の名前の JSON
+    const name = readdirSync(join(root, part.dir)).filter((n) => (part.file ? /^\d{4}-\d{2}-\d{2}$/ : /^\d{4}-\d{2}-\d{2}\.json$/).test(n)).sort().at(-1);
+    if (part.file) {
+      // アカウントの記録が無い週 (2026-12-18 より前) は、権限について何も言わない
+      const file = join(root, part.dir, name, part.file);
+      return existsSync(file) && JSON.parse(readFileSync(file, 'utf8')).permissions?.[part.field] === 'denied' ? part : null;
+    }
+    const json = JSON.parse(readFileSync(join(root, part.dir, name), 'utf8'));
+    const value = json[part.field];
     return value?.status === 'unavailable' && /does not have permission|authz/i.test(String(value.reason)) ? part : null;
   } catch { return 'unread'; }
 }

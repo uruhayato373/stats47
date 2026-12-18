@@ -42,6 +42,7 @@ const { R2_PUBLIC_BASE_URL } = require("../../../types/mirror/site-config.cjs");
 const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 const store = require("./sns-posts-store.cjs");
 const { pilotSlots, matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
+const { IG_GRAPH } = require("./lib/instagram-api.cjs");
 
 const TOKEN = process.env.INSTAGRAM_ACCESS_TOKEN;
 const IG_USER_ID = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
@@ -279,7 +280,7 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
     ...(useCoverUrl && { cover_url: coverUrl }),
   };
   const containerRes = await fetch(
-    `https://graph.instagram.com/v21.0/${IG_USER_ID}/media`,
+    `${IG_GRAPH}/${IG_USER_ID}/media`,
     {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -297,7 +298,7 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
   for (let i = 0; i < 60; i++) {
     await new Promise((r) => setTimeout(r, 5000));
     const statusRes = await fetch(
-      `https://graph.instagram.com/v21.0/${containerId}?fields=status_code&access_token=${TOKEN}`,
+      `${IG_GRAPH}/${containerId}?fields=status_code&access_token=${TOKEN}`,
     );
     const statusJson = await statusRes.json();
     console.log(`  status (${i + 1}/60): ${statusJson.status_code}`);
@@ -310,7 +311,7 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
 
   console.log(`🚀 publish...`);
   const publishRes = await fetch(
-    `https://graph.instagram.com/v21.0/${IG_USER_ID}/media_publish`,
+    `${IG_GRAPH}/${IG_USER_ID}/media_publish`,
     {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -334,7 +335,7 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
 async function fetchPermalink(mediaId) {
   try {
     const res = await fetch(
-      `https://graph.instagram.com/v21.0/${mediaId}?fields=permalink&access_token=${TOKEN}`,
+      `${IG_GRAPH}/${mediaId}?fields=permalink&access_token=${TOKEN}`,
     );
     const json = await res.json();
     return json.permalink || "";
@@ -346,7 +347,7 @@ async function fetchPermalink(mediaId) {
 async function postImage({ contentKey, caption, imageUrl }) {
   console.log(`📦 image container 作成...`);
   const containerRes = await fetch(
-    `https://graph.instagram.com/v21.0/${IG_USER_ID}/media`,
+    `${IG_GRAPH}/${IG_USER_ID}/media`,
     {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -368,7 +369,7 @@ async function postImage({ contentKey, caption, imageUrl }) {
   for (let i = 0; i < 30; i++) {
     await new Promise((r) => setTimeout(r, 3000));
     const statusRes = await fetch(
-      `https://graph.instagram.com/v21.0/${containerId}?fields=status_code&access_token=${TOKEN}`,
+      `${IG_GRAPH}/${containerId}?fields=status_code&access_token=${TOKEN}`,
     );
     const statusJson = await statusRes.json();
     console.log(`  status (${i + 1}/30): ${statusJson.status_code}`);
@@ -381,7 +382,7 @@ async function postImage({ contentKey, caption, imageUrl }) {
 
   console.log(`🚀 publish...`);
   const publishRes = await fetch(
-    `https://graph.instagram.com/v21.0/${IG_USER_ID}/media_publish`,
+    `${IG_GRAPH}/${IG_USER_ID}/media_publish`,
     {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -404,7 +405,7 @@ async function postImage({ contentKey, caption, imageUrl }) {
 async function postCarousel({ caption, imageUrls }) {
   const childIds = [];
   for (const [i, imageUrl] of imageUrls.entries()) {
-    const res = await fetch(`https://graph.instagram.com/v21.0/${IG_USER_ID}/media`, {
+    const res = await fetch(`${IG_GRAPH}/${IG_USER_ID}/media`, {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: new URLSearchParams({
@@ -420,7 +421,7 @@ async function postCarousel({ caption, imageUrls }) {
   }
 
   console.log(`📦 carousel container 作成...`);
-  const containerRes = await fetch(`https://graph.instagram.com/v21.0/${IG_USER_ID}/media`, {
+  const containerRes = await fetch(`${IG_GRAPH}/${IG_USER_ID}/media`, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({
@@ -440,7 +441,7 @@ async function postCarousel({ caption, imageUrls }) {
   for (let i = 0; i < 30; i++) {
     await new Promise((r) => setTimeout(r, 5000));
     const statusRes = await fetch(
-      `https://graph.instagram.com/v21.0/${containerId}?fields=status_code&access_token=${TOKEN}`,
+      `${IG_GRAPH}/${containerId}?fields=status_code&access_token=${TOKEN}`,
     );
     const statusJson = await statusRes.json();
     console.log(`  status (${i + 1}/30): ${statusJson.status_code}`);
@@ -452,7 +453,7 @@ async function postCarousel({ caption, imageUrls }) {
   }
 
   console.log(`🚀 publish...`);
-  const publishRes = await fetch(`https://graph.instagram.com/v21.0/${IG_USER_ID}/media_publish`, {
+  const publishRes = await fetch(`${IG_GRAPH}/${IG_USER_ID}/media_publish`, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ creation_id: containerId, access_token: TOKEN }),
@@ -474,6 +475,18 @@ async function checkPilotVideo(slot, url) {
   verifyBytes(slot.asset, Buffer.from(await res.arrayBuffer()));
 }
 
+/**
+ * 同じ本文の投稿がアカウントに既にあれば止める。公開は通ったのに応答だけ失われた回 (台帳は未記録のまま) の
+ * やり直しで、同じリールを二重に出さないため。一覧を読めないときも出さない。
+ */
+async function assertNotPublished(post, fetcher) {
+  const res = await fetcher(`${IG_GRAPH}/${IG_USER_ID}/media?fields=id,caption&limit=50&access_token=${TOKEN}`);
+  const json = await res.json();
+  if (!res.ok || !Array.isArray(json.data)) throw Error("公開済みの投稿の一覧を読めません。二重投稿を避けるため止めます #" + post.id);
+  const same = json.data.find((m) => m.caption === post.caption);
+  if (same) throw Error(`同じ本文の投稿が既にあります (media ${same.id})。再投稿せず link-ig-media.cjs で台帳に結び付けてください #${post.id}`);
+}
+
 async function main() {
   const entry = await findTodayEntry();
   if (!entry) {
@@ -490,9 +503,10 @@ async function main() {
     if (FORCE_DATE || process.env.IG_FORCE_TIME || process.env.IG_SCHEDULE_FILE)
       throw Error("限定配信の日時・予約表の強制指定はできません");
     assertToken();
-    const account = await fetch(`https://graph.instagram.com/v21.0/${IG_USER_ID}?fields=username&access_token=${TOKEN}`);
+    const account = await fetch(`${IG_GRAPH}/${IG_USER_ID}?fields=username&access_token=${TOKEN}`);
     if (!account.ok || (await account.json()).username !== "stats47jp")
       throw Error("Instagram対象アカウントの照合に失敗しました");
+    if (pilot) await assertNotPublished(pilot.post, fetch);
   }
   // GHA が grep で取得できるよう構造化ログを出力
   // POST_DATE はエントリの予約日。前日分を繰り越したとき実行日で記録すると、次の実行が
@@ -560,7 +574,7 @@ function recordToLedger(entry, { mediaId, permalink }, caption) {
   }
 }
 
-module.exports = { main, checkPilotVideo, carouselUrlsFor, ledgerPostTypeFor, selectDueEntry, shiftDate, isEntryApproved };
+module.exports = { main, assertNotPublished, checkPilotVideo, carouselUrlsFor, ledgerPostTypeFor, selectDueEntry, shiftDate, isEntryApproved };
 
 if (require.main === module) {
   main().catch((err) => {

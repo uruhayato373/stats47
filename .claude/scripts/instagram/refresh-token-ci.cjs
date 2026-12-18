@@ -6,7 +6,7 @@
  *   - トークンを .env.local ではなく環境変数 INSTAGRAM_ACCESS_TOKEN から読む
  *   - .env.local を書き換えない（CI には存在しない）。新トークンは出力ファイルに書き出し、
  *     呼び出し元ワークフローが `gh secret set INSTAGRAM_ACCESS_TOKEN` で GitHub Secret を更新する
- *   - ログには full token を一切出さない（先頭/末尾のみ）
+ *   - ログにも state にもトークンの文字を出さない（長さだけ）
  *
  * 使い方 (GitHub Actions):
  *   INSTAGRAM_ACCESS_TOKEN=<secret> IG_TOKEN_OUT=/tmp/ig-new-token.txt \
@@ -36,7 +36,8 @@ const DRY_RUN = process.argv.includes("--dry-run");
 const OUT_FILE = process.env.IG_TOKEN_OUT || "/tmp/ig-new-token.txt";
 
 function mask(token) {
-  return `${token.slice(0, 8)}…${token.slice(-4)} (len ${token.length})`;
+  // 公開リポジトリの実行ログに残るので、トークンの文字は一切出さない (2026-12-18)
+  return `(len ${token.length})`;
 }
 
 async function main() {
@@ -69,7 +70,13 @@ async function main() {
   const res = await fetch(url);
   const data = await res.json();
   if (data.error) {
+    // 190 = トークンが無効 (失効・パスワード変更・アプリの連携解除)。延長では戻らず、本人の発行し直しが要る。
+    // それ以外は一時的な失敗でありうるので、次の実行で試し直す
+    const invalid = data.error.code === 190;
     console.error(`❌ API Error ${data.error.code ?? ""}: ${data.error.message}`);
+    console.error(invalid
+      ? "::error::Instagram のトークンが無効です。延長では直りません。本人が発行し直して Secret INSTAGRAM_ACCESS_TOKEN を更新してください (管理画面 /ops/auth に手順)"
+      : "::warning::延長に失敗しました。トークン自体は切れるまで使えます。次の実行で試し直します");
     process.exit(1);
   }
   if (!data.access_token) {
@@ -95,8 +102,6 @@ async function main() {
     refreshed_by: "ci:instagram-token-refresh",
     expires_at: expiresAt,
     expires_in_sec: expiresInSec,
-    token_prefix: newToken.slice(0, 8),
-    token_suffix: newToken.slice(-4),
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
   console.log(`  📝 state: ${STATE_FILE}`);
