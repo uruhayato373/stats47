@@ -21,12 +21,12 @@ tasks: [LOCAL-FINANCE-KDP-01]
 
 ### ブログの下書き (published: false)
 
-| slug | 型 | 中身 | quality-gate |
+| slug | 型 | 中身 | 図 (出典は総務省「市町村決算カード」) |
 |---|---|---|---|
-| `settlement-card-five-numbers-municipal` | 教科書型 | 5 比率の意味と全国の中央値・中ほどの半数、将来負担比率の「―」、経常収支比率の上昇、後年度の修正 | 止める指摘 0 |
-| `fiscal-strength-vs-current-balance-municipal` | 教科書型 | 財政力指数と経常収支比率の相関 0.09、財政力指数の 4 グループ比較、3 年間の動き | 止める指摘 0 |
+| `settlement-card-five-numbers-municipal` | 教科書型 | 5 比率の意味と読み方・全国の中央値と中ほどの半数、将来負担比率の「―」、経常収支比率の上昇、後年度の修正 | 将来負担比率「―」の割合 (市・特別区・町村、令和6年度)、経常収支比率の分布の箱ひげ (令和4〜6年度) |
+| `fiscal-strength-vs-current-balance-municipal` | 教科書型 | 財政力指数と経常収支比率の相関 0.09 (弱い正)、財政力指数の 4 区分の比較、3 年間の動き | 散布図 1,741 点 (団体名は出さない、令和6年度)、財政力指数の 4 区分ごとの経常収支比率の箱ひげ (令和6年度) |
 
-公開の前に要るもの: 図 (SVG と source.json・data JSON の 3 点セット。分布のヒストグラムと散布図)、別プロセスの critic の PASS (review.md)、本の公開後の KDP への導線。
+図は `.claude/scripts/analysis/settlement-card-figures.ts` が作ります (分析の図の置き場なので、図の一括の描き直しの対象外)。どちらも quality-gate の止める指摘 0、別プロセスの critic の審査結果は各記事の review.md にあります。公開の前に残るもの: オーナーの確認と公開の判断、本の公開後の KDP への導線 (本文は「本を公開したら案内する」という予告だけで、リンクは置いていません)。
 
 ### 比較ページの仕様案
 
