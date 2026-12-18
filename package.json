@@ -207,6 +207,7 @@
     "fetch-ga4-snapshot": "node .claude/scripts/metrics/fetch-ga4-snapshot.mjs",
     "fetch-adsense-snapshot": "node packages/ops/src/metrics/fetch-adsense-snapshot.mjs",
     "fetch-adsense-page-types": "node .claude/scripts/metrics/fetch-adsense-page-types.mjs",
+    "adsense:surfaces": "node .claude/scripts/metrics/adsense-page-surfaces.mjs",
     "fetch-popular-blog-articles": "node packages/ops/src/metrics/fetch-popular-blog-articles.mjs",
     "metrics:digest": "node .claude/scripts/metrics/update-history-csv.mjs",
     "metrics:adsense-impact": "node packages/ops/src/metrics/measure-adsense-impact.mjs",

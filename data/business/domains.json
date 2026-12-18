@@ -29,6 +29,7 @@
         { "label": "週次レビュー記録", "href": "/plan/reviews/weekly", "kind": "results" },
         { "label": "今月の計画", "href": "/plan/month", "kind": "actions" },
         { "label": "月次レビュー記録", "href": "/plan/reviews/monthly", "kind": "results" },
+        { "label": "分析記録", "href": "/plan/reviews/analyses", "kind": "results" },
         { "label": "年間計画", "href": "/plan/year", "kind": "actions" },
         { "label": "やること（未着手）", "href": "/plan/backlog", "kind": "actions" }
       ]

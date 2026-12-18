@@ -223,6 +223,37 @@ export default function RevenuePage() {
         </Section>
       ) : null}
 
+      <Section title="掲載面別 (直近 4 週の合算)">
+        {hasError(d.pageSurfaces) ? (
+          <ErrorNote error={d.pageSurfaces.error} />
+        ) : d.pageSurfaces === null ? (
+          <p className="text-sm text-muted-foreground">
+            掲載面の履歴 (history-page-surfaces.csv) がありません。未取得で、0 円ではありません。
+          </p>
+        ) : (
+          <div className="flex flex-col gap-2">
+            <p className="text-sm text-muted-foreground">
+              {d.pageSurfaces.weeks[0]}〜{d.pageSurfaces.weeks.at(-1)} の {d.pageSurfaces.weeks.length} 週・GA4 の AdSense
+              連携・全世界。合計 ¥{d.pageSurfaces.total.revenue_yen.toLocaleString()} / {d.pageSurfaces.total.page_views.toLocaleString()} PV。
+              収益の総額は上の AdSense の値を使い、この表は掲載面どうしの比較に使う。同じ数字は npm run adsense:surfaces で出る。
+            </p>
+            <DataTable columns={["掲載面", "ページ種別", "PV", "広告の表示", "収益 (円)", "構成比 (%)", "1,000 PV あたり (円)"]}>
+              {d.pageSurfaces.rows.map((r) => (
+                <Row key={r.surface}>
+                  <Cell nowrap>{r.label}</Cell>
+                  <Cell nowrap muted>{r.page_type_label}</Cell>
+                  <Cell nowrap muted>{r.page_views.toLocaleString()}</Cell>
+                  <Cell nowrap muted>{r.ad_impressions.toLocaleString()}</Cell>
+                  <Cell nowrap>{r.revenue_yen.toLocaleString()}</Cell>
+                  <Cell nowrap muted>{r.revenue_share === "" ? "—" : r.revenue_share}</Cell>
+                  <Cell nowrap muted>{r.revenue_per_1000_pv === "" ? "— (PV なし)" : r.revenue_per_1000_pv}</Cell>
+                </Row>
+              ))}
+            </DataTable>
+          </div>
+        )}
+      </Section>
+
       <Section title="内訳 (最新週)">
         {hasError(d.breakdowns) ? (
           <ErrorNote error={d.breakdowns.error} />

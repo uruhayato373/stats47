@@ -132,6 +132,38 @@ export function upsertPageSurfaceHistory(historyRows, week, snapshotRows) {
   return rows.sort((a, b) => (a.week !== b.week ? (a.week < b.week ? -1 : 1) : Number(b.revenue_yen) - Number(a.revenue_yen) || (a.surface < b.surface ? -1 : 1)));
 }
 
+/**
+ * 掲載面の履歴を直近 N 週で合算する (CLI と管理画面が同じ関数を使う)。
+ * 掲載面ごとの 1 週の値は小さく振れるので、判断は合算で読む。週が N に満たなければある分だけ使い、weeks に実際の週を返す。
+ * 履歴が空なら null (未取得を 0 円の表にしない)。
+ */
+export function summarizePageSurfaceWindow(historyRows, weekCount = 4) {
+  const weeks = [...new Set((historyRows ?? []).map((r) => r.week))].sort().slice(-weekCount);
+  if (weeks.length === 0) return null;
+  const acc = new Map();
+  for (const r of historyRows) {
+    if (!weeks.includes(r.week)) continue;
+    const a = acc.get(r.surface) ?? { surface: r.surface, page_type: r.page_type, page_views: 0, ad_impressions: 0, ad_clicks: 0, revenue_yen: 0 };
+    a.page_views += Number(r.page_views) || 0;
+    a.ad_impressions += Number(r.ad_impressions) || 0;
+    a.ad_clicks += Number(r.ad_clicks) || 0;
+    a.revenue_yen += Number(r.revenue_yen) || 0;
+    acc.set(r.surface, a);
+  }
+  const total = [...acc.values()].reduce((s, a) => ({ page_views: s.page_views + a.page_views, revenue_yen: s.revenue_yen + a.revenue_yen }), { page_views: 0, revenue_yen: 0 });
+  const rows = [...acc.values()]
+    .map((a) => ({
+      ...a,
+      label: PAGE_SURFACE_LABELS[a.surface] ?? a.surface,
+      page_type_label: PAGE_TYPE_LABELS[a.page_type] ?? a.page_type,
+      revenue_yen: round(a.revenue_yen, 2),
+      revenue_share: total.revenue_yen > 0 ? round((a.revenue_yen / total.revenue_yen) * 100, 1) : "",
+      revenue_per_1000_pv: a.page_views > 0 ? round((a.revenue_yen / a.page_views) * 1000, 1) : "",
+    }))
+    .sort((x, y) => y.revenue_yen - x.revenue_yen || (x.surface < y.surface ? -1 : 1));
+  return { weeks, total: { page_views: total.page_views, revenue_yen: round(total.revenue_yen, 2) }, rows };
+}
+
 /** その週の掲載面の表 (Markdown の行)。履歴に週が無ければ空配列 (未取得を 0 円の表にしない) */
 export function markdownPageSurfaceSection(historyRows, week) {
   const cur = (historyRows ?? []).filter((r) => r.week === week);

@@ -13,7 +13,7 @@ import {
   classifyPageSurface,
   classifyPageType,
 } from "../page-type.mjs";
-import { buildPageSurfaceRows, buildPageTypeRows, markdownPageSurfaceSection, upsertPageSurfaceHistory, PAGE_SURFACE_LABELS } from "../lib/adsense-page-types.mjs";
+import { buildPageSurfaceRows, buildPageTypeRows, markdownPageSurfaceSection, summarizePageSurfaceWindow, upsertPageSurfaceHistory, PAGE_SURFACE_LABELS } from "../lib/adsense-page-types.mjs";
 
 const slug = readdirSync(new URL("../../../../../data/themes/catalogs/", import.meta.url)).find((f) => f.endsWith(".json")).slice(0, -5);
 
@@ -97,4 +97,18 @@ test("履歴は同じ週を入れ替え、取得していない週は表を出�
   assert.equal(history.find((r) => r.week === "2026-W49" && r.surface === "survey").page_views, 9);
   assert.deepEqual(markdownPageSurfaceSection(history, "2026-W50"), []);
   assert.ok(markdownPageSurfaceSection(history, "2026-W49").some((l) => l.includes("調査別ページ")));
+});
+
+test("直近 N 週の合算は、足りない週を 0 で埋めず、履歴が無ければ表を作らない", () => {
+  assert.equal(summarizePageSurfaceWindow([]), null);
+  const week = (pv, yen) => buildPageSurfaceRows([{ pagePath: "/survey/census", screenPageViews: String(pv), totalAdRevenue: String(yen) }, { pagePath: "/ranking/a", screenPageViews: "100", totalAdRevenue: "9" }]);
+  let history = null;
+  for (const [w, pv, yen] of [["2026-W45", 1000, 99], ["2026-W46", 10, 1], ["2026-W47", 20, 2], ["2026-W48", 30, 3], ["2026-W49", 40, 4]]) history = upsertPageSurfaceHistory(history, w, week(pv, yen));
+  const sum = summarizePageSurfaceWindow(history, 4);
+  assert.deepEqual(sum.weeks, ["2026-W46", "2026-W47", "2026-W48", "2026-W49"]);
+  const survey = sum.rows.find((r) => r.surface === "survey");
+  assert.deepEqual([survey.page_views, survey.revenue_yen, survey.revenue_per_1000_pv, survey.label], [100, 10, 100, "調査別ページ"]);
+  assert.equal(sum.total.revenue_yen, 46);
+  assert.equal(sum.rows.find((r) => r.surface === "geo-data").revenue_per_1000_pv, "");
+  assert.deepEqual(summarizePageSurfaceWindow(history.filter((r) => r.week === "2026-W49"), 4).weeks, ["2026-W49"]);
 });
