@@ -118,7 +118,7 @@ function readCat01Members(id) {
   if (memberCache.has(id)) return memberCache.get(id);
   let out = null;
   try {
-    const meta = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, "data/estat/meta", `${id}.json`), "utf8"));
+    const meta = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, datasetDir("estat.meta"), `${id}.json`), "utf8"));
     const dim = meta.dimensions?.find((d) => d.id === "cat01");
     if (dim && Array.isArray(dim.sampleValues) && dim.sampleValues.length === dim.valueCount) out = dim.sampleValues;
   } catch { /* 無い・壊れている → null */ }

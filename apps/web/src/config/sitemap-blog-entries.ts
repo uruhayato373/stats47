@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-18
- * 件数: blog 979 / tag 74 / survey 153
+ * 件数: blog 979 / tag 74 / survey 154
  */
 
 export interface SitemapBlogEntry {
@@ -1161,6 +1161,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "local-election-statistics",
   "local-finance",
   "local-gov-staffing-survey",
+  "local-government-code",
   "local-government-gender-equality-policy-status",
   "local-public-employee-salary",
   "local-public-enterprise-accounts-survey",

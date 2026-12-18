@@ -818,6 +818,22 @@
       "published": false
     },
     {
+      "id": "ranking:annual-income-average-all-households",
+      "kind": "ranking",
+      "key": "annual-income-average-all-households",
+      "title": "年間収入平均",
+      "href": "/ranking/annual-income-average-all-households",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-income-average-worker-households",
+      "kind": "ranking",
+      "key": "annual-income-average-worker-households",
+      "title": "年間収入平均",
+      "href": "/ranking/annual-income-average-worker-households",
+      "published": false
+    },
+    {
       "id": "ranking:annual-income-per-household",
       "kind": "ranking",
       "key": "annual-income-per-household",
@@ -1151,6 +1167,14 @@
       "key": "assistant-nurse-count",
       "title": "准看護師数",
       "href": "/ranking/assistant-nurse-count",
+      "published": false
+    },
+    {
+      "id": "ranking:assistant-nurse-count-medical-facilities",
+      "kind": "ranking",
+      "key": "assistant-nurse-count-medical-facilities",
+      "title": "医療施設准看護師数",
+      "href": "/ranking/assistant-nurse-count-medical-facilities",
       "published": false
     },
     {
@@ -7055,6 +7079,14 @@
       "key": "district-park-count",
       "title": "地区公園数",
       "href": "/ranking/district-park-count",
+      "published": false
+    },
+    {
+      "id": "ranking:divorce-rate-per-1000",
+      "kind": "ranking",
+      "key": "divorce-rate-per-1000",
+      "title": "離婚率",
+      "href": "/ranking/divorce-rate-per-1000",
       "published": false
     },
     {

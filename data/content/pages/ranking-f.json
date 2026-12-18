@@ -202,6 +202,14 @@
       "published": false
     },
     {
+      "id": "ranking:feature-phone-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "feature-phone-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/feature-phone-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "ranking:female-class-lecture-count-per-million-female",
       "kind": "ranking",
       "key": "female-class-lecture-count-per-million-female",
@@ -1202,6 +1210,14 @@
       "published": false
     },
     {
+      "id": "ranking:floor-area-per-owner-occupied-dwelling",
+      "kind": "ranking",
+      "key": "floor-area-per-owner-occupied-dwelling",
+      "title": "持ち家の1住宅当たり延べ面積",
+      "href": "/ranking/floor-area-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
       "id": "ranking:floor-area-per-person-company-housing",
       "kind": "ranking",
       "key": "floor-area-per-person-company-housing",
@@ -1279,6 +1295,14 @@
       "key": "floor-area-per-person-public-rented",
       "title": "1人当たり延べ面積",
       "href": "/ranking/floor-area-per-person-public-rented",
+      "published": false
+    },
+    {
+      "id": "ranking:floor-area-per-rented-dwelling",
+      "kind": "ranking",
+      "key": "floor-area-per-rented-dwelling",
+      "title": "借家の1住宅当たり延べ面積",
+      "href": "/ranking/floor-area-per-rented-dwelling",
       "published": false
     },
     {
@@ -1394,11 +1418,27 @@
       "published": true
     },
     {
+      "id": "ranking:food-expenditure-two-or-more-person-households-kakei-survey",
+      "kind": "ranking",
+      "key": "food-expenditure-two-or-more-person-households-kakei-survey",
+      "title": "食料費（二人以上の世帯）",
+      "href": "/ranking/food-expenditure-two-or-more-person-households-kakei-survey",
+      "published": false
+    },
+    {
       "id": "ranking:food-expenditure-worker-households-kakei",
       "kind": "ranking",
       "key": "food-expenditure-worker-households-kakei",
       "title": "食料費",
       "href": "/ranking/food-expenditure-worker-households-kakei",
+      "published": false
+    },
+    {
+      "id": "ranking:food-expenditure-worker-households-national-survey",
+      "kind": "ranking",
+      "key": "food-expenditure-worker-households-national-survey",
+      "title": "食料費（二人以上の世帯のうち勤労者世帯）",
+      "href": "/ranking/food-expenditure-worker-households-national-survey",
       "published": false
     },
     {
@@ -5234,6 +5274,14 @@
       "published": true
     },
     {
+      "id": "ranking:highest-monthly-mean-daily-max-temperature",
+      "kind": "ranking",
+      "key": "highest-monthly-mean-daily-max-temperature",
+      "title": "最高気温",
+      "href": "/ranking/highest-monthly-mean-daily-max-temperature",
+      "published": false
+    },
+    {
       "id": "ranking:hire-taxi-operators",
       "kind": "ranking",
       "key": "hire-taxi-operators",
@@ -8794,6 +8842,14 @@
       "published": false
     },
     {
+      "id": "ranking:late-stage-elderly-medical-expenses-per-person",
+      "kind": "ranking",
+      "key": "late-stage-elderly-medical-expenses-per-person",
+      "title": "1人当たり後期高齢者医療費",
+      "href": "/ranking/late-stage-elderly-medical-expenses-per-person",
+      "published": false
+    },
+    {
       "id": "ranking:laundry-beauty-bath-industry-employees",
       "kind": "ranking",
       "key": "laundry-beauty-bath-industry-employees",
@@ -9440,6 +9496,14 @@
       "title": "平均標高5m以下の地域に住む人口の割合",
       "href": "/ranking/low-elevation-population-ratio-5m",
       "published": true
+    },
+    {
+      "id": "ranking:lowest-monthly-mean-daily-min-temperature",
+      "kind": "ranking",
+      "key": "lowest-monthly-mean-daily-min-temperature",
+      "title": "最低気温",
+      "href": "/ranking/lowest-monthly-mean-daily-min-temperature",
+      "published": false
     },
     {
       "id": "ranking:lowest-temperature",
@@ -10138,6 +10202,14 @@
       "published": true
     },
     {
+      "id": "ranking:marriage-rate-per-1000",
+      "kind": "ranking",
+      "key": "marriage-rate-per-1000",
+      "title": "婚姻率",
+      "href": "/ranking/marriage-rate-per-1000",
+      "published": false
+    },
+    {
       "id": "ranking:marriages",
       "kind": "ranking",
       "key": "marriages",
@@ -10752,6 +10824,14 @@
       "title": "電子レンジ所有数量",
       "href": "/ranking/microwave-ownership-multi-person-households-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:microwave-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "microwave-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/microwave-ownership-two-or-more-person-households",
+      "published": false
     },
     {
       "id": "ranking:middle-aged-employment-rate-45plus",
@@ -11600,6 +11680,14 @@
       "title": "国民健康保険給付金額",
       "href": "/ranking/national-health-insurance-benefits",
       "published": true
+    },
+    {
+      "id": "ranking:national-health-insurance-consultation-rate",
+      "kind": "ranking",
+      "key": "national-health-insurance-consultation-rate",
+      "title": "国民健康保険被保険者受診率",
+      "href": "/ranking/national-health-insurance-consultation-rate",
+      "published": false
     },
     {
       "id": "ranking:national-health-insurance-enrollees-per-1000",

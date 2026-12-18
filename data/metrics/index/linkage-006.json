@@ -2,6 +2,968 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "consumer-price-difference-index-culture-recreation",
+      "pageId": "ranking:consumer-price-difference-index-culture-recreation",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04424"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003441258",
+          "filters": {
+            "cdTab": "40",
+            "cdCat01": "00100"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04424"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0003441258",
+                "cdCat01": "00100",
+                "cdTab": "40"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "50768d91880b7ec2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:consumer-price-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:consumer-price-difference-index-culture-recreation",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:consumer-prices",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "consumer-prices"
+      ]
+    },
+    {
+      "metricKey": "consumer-price-difference-index-education",
+      "pageId": "ranking:consumer-price-difference-index-education",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04423"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003441258",
+          "filters": {
+            "cdTab": "40",
+            "cdCat01": "00090"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04423"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0003441258",
+                "cdCat01": "00090",
+                "cdTab": "40"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "962edb7628f7cc19"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:consumer-price-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:consumer-price-difference-index-education",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:consumer-prices",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "consumer-prices"
+      ]
+    },
+    {
+      "metricKey": "consumer-price-difference-index-food",
+      "pageId": "ranking:consumer-price-difference-index-food",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04416"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003441258",
+          "filters": {
+            "cdTab": "40",
+            "cdCat01": "00020"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04416"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0003441258",
+                "cdCat01": "00020",
+                "cdTab": "40"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6383b567f12f6e90"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:consumer-price-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-price-regional-2026",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:consumer-price-difference-index-food",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:consumer-prices",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "consumer-prices",
+        "real-income"
+      ]
+    },
+    {
       "metricKey": "consumer-price-difference-index-furniture-household",
       "pageId": "ranking:consumer-price-difference-index-furniture-household",
       "title": "消費者物価地域差指数",
@@ -10924,106 +11886,6 @@
       "consumers": [
         {
           "pageId": "ranking:cultivated-land-area-ordinary-field",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cultivated-land-area-paddy",
-      "pageId": null,
-      "title": "耕地面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C310701"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C310701"
-        },
-        "derived": false,
-        "configHash": "22054ddb57ce5980"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cultivated-land-area-paddy",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cultivated-land-area-pasture",
-      "pageId": null,
-      "title": "耕地面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C310705"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C310705"
-        },
-        "derived": false,
-        "configHash": "00162a17d9f6651c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cultivated-land-area-pasture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cultivated-land-area-per-household",
-      "pageId": null,
-      "title": "耕地面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C0410701"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C0410701"
-        },
-        "derived": false,
-        "configHash": "bf4ffec60685b3dd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:farmland-crisis-abandoned-land",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:cultivated-land-area-per-household",
           "kind": "ranking"
         }
       ],

@@ -2658,6 +2658,14 @@
       "published": true
     },
     {
+      "id": "ranking:personal-computer-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "personal-computer-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/personal-computer-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "ranking:personal-effects-group-consumption-expenditure",
       "kind": "ranking",
       "key": "personal-effects-group-consumption-expenditure",
@@ -3152,6 +3160,14 @@
       "title": "ピアノ・電子ピアノ所有数量",
       "href": "/ranking/piano-ownership-multi-person-households-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:piano-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "piano-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/piano-ownership-two-or-more-person-households",
+      "published": false
     },
     {
       "id": "ranking:pickled-chinese-cabbage-consumption-expenditure",
@@ -6130,6 +6146,14 @@
       "published": false
     },
     {
+      "id": "ranking:public-athletics-stadium-count",
+      "kind": "ranking",
+      "key": "public-athletics-stadium-count",
+      "title": "陸上競技場数",
+      "href": "/ranking/public-athletics-stadium-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-bath-consumption-expenditure",
       "kind": "ranking",
       "key": "public-bath-consumption-expenditure",
@@ -8114,6 +8138,14 @@
       "published": true
     },
     {
+      "id": "ranking:room-air-conditioner-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "room-air-conditioner-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/room-air-conditioner-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "ranking:room-aircon-ownership-multi-person-households-per-1000",
       "kind": "ranking",
       "key": "room-aircon-ownership-multi-person-households-per-1000",
@@ -8207,6 +8239,22 @@
       "key": "rooms-per-ordinary-household",
       "title": "1世帯当たり居住室数",
       "href": "/ranking/rooms-per-ordinary-household",
+      "published": false
+    },
+    {
+      "id": "ranking:rooms-per-owner-occupied-dwelling",
+      "kind": "ranking",
+      "key": "rooms-per-owner-occupied-dwelling",
+      "title": "1住宅当たり居住室数",
+      "href": "/ranking/rooms-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
+      "id": "ranking:rooms-per-rented-dwelling",
+      "kind": "ranking",
+      "key": "rooms-per-rented-dwelling",
+      "title": "1住宅当たり居住室数",
+      "href": "/ranking/rooms-per-rented-dwelling",
       "published": false
     },
     {
@@ -8664,6 +8712,30 @@
       "title": "通学用かばん購入数量",
       "href": "/ranking/school-bag-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:school-education-cost-per-pupil-elementary",
+      "kind": "ranking",
+      "key": "school-education-cost-per-pupil-elementary",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/school-education-cost-per-pupil-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:school-education-cost-per-pupil-junior-high",
+      "kind": "ranking",
+      "key": "school-education-cost-per-pupil-junior-high",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/school-education-cost-per-pupil-junior-high",
+      "published": false
+    },
+    {
+      "id": "ranking:school-education-cost-per-pupil-kindergarten",
+      "kind": "ranking",
+      "key": "school-education-cost-per-pupil-kindergarten",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/school-education-cost-per-pupil-kindergarten",
+      "published": false
     },
     {
       "id": "ranking:school-lunch-consumption-expenditure",
@@ -10042,6 +10114,14 @@
       "published": true
     },
     {
+      "id": "ranking:smartphone-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "smartphone-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/smartphone-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "ranking:smartphone-usage-rate-by-sex",
       "kind": "ranking",
       "key": "smartphone-usage-rate-by-sex",
@@ -11146,6 +11226,14 @@
       "published": false
     },
     {
+      "id": "ranking:stereo-cd-radio-cassette-ownership",
+      "kind": "ranking",
+      "key": "stereo-cd-radio-cassette-ownership",
+      "title": "耐久消費財所有数量",
+      "href": "/ranking/stereo-cd-radio-cassette-ownership",
+      "published": false
+    },
+    {
       "id": "ranking:stereo-ownership-all-households",
       "kind": "ranking",
       "key": "stereo-ownership-all-households",
@@ -11538,6 +11626,14 @@
       "published": true
     },
     {
+      "id": "ranking:tablet-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "tablet-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/tablet-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "ranking:tableware-consumption-expenditure",
       "kind": "ranking",
       "key": "tableware-consumption-expenditure",
@@ -11658,6 +11754,14 @@
       "published": false
     },
     {
+      "id": "ranking:tatami-per-owner-occupied-dwelling",
+      "kind": "ranking",
+      "key": "tatami-per-owner-occupied-dwelling",
+      "title": "持ち家の1住宅当たり居住室の畳数",
+      "href": "/ranking/tatami-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
       "id": "ranking:tatami-per-person-main-households",
       "kind": "ranking",
       "key": "tatami-per-person-main-households",
@@ -11695,6 +11799,14 @@
       "key": "tatami-per-person-rented-main-households",
       "title": "1人当たり畳数",
       "href": "/ranking/tatami-per-person-rented-main-households",
+      "published": false
+    },
+    {
+      "id": "ranking:tatami-per-rented-dwelling",
+      "kind": "ranking",
+      "key": "tatami-per-rented-dwelling",
+      "title": "借家の1住宅当たり居住室の畳数",
+      "href": "/ranking/tatami-per-rented-dwelling",
       "published": false
     },
     {
@@ -14480,6 +14592,14 @@
       "title": "ビデオレコーダー・プレイヤー購入数量",
       "href": "/ranking/video-recorder-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:video-recorder-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "video-recorder-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/video-recorder-ownership-two-or-more-person-households",
+      "published": false
     },
     {
       "id": "ranking:vinegar-consumption-expenditure",

@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-17T09:09:27.128Z",
   "masterSurveyCount": 166,
   "ranking": {
-    "metrics": 4811,
-    "activeMetrics": 4666,
-    "applicableMetrics": 4694,
-    "activeApplicableMetrics": 4551,
+    "metrics": 4841,
+    "activeMetrics": 4696,
+    "applicableMetrics": 4724,
+    "activeApplicableMetrics": 4581,
     "notApplicable": 117,
     "activeNotApplicable": 115,
-    "resolved": 4694,
+    "resolved": 4724,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4551,
+    "activeResolved": 4581,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -181,13 +181,13 @@
       "forestry-statistics-handbook": 2,
       "freight-regional-flow-survey": 3,
       "gas-business-statistics": 5,
-      "health-admin-report": 56,
+      "health-admin-report": 57,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
       "hospital-report": 5,
-      "household-survey": 81,
+      "household-survey": 82,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 270,
+      "housing-land-survey": 276,
       "housing-starts-statistics": 24,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
@@ -197,13 +197,13 @@
       "junior-high-athletics-membership-survey": 10,
       "kakei-chousa": 853,
       "labor-market-annual": 26,
-      "late-elderly-medical-annual-report": 3,
+      "late-elderly-medical-annual-report": 4,
       "life-insurance-business-statistics": 9,
       "life-tables": 8,
       "livestock-statistics": 5,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
-      "local-education-expense-survey": 11,
+      "local-education-expense-survey": 14,
       "local-election-results": 4,
       "local-election-statistics": 2,
       "local-finance": 205,
@@ -222,9 +222,9 @@
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
-      "national-health-insurance-annual-report": 9,
+      "national-health-insurance-annual-report": 10,
       "national-health-nutrition-survey": 9,
-      "national-household-survey": 125,
+      "national-household-survey": 137,
       "national-medical-expenditure": 7,
       "natural-conservation-area-data": 1,
       "natural-park-area": 6,
@@ -258,7 +258,7 @@
       "school-health-survey": 12,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 4,
-      "social-education-survey": 104,
+      "social-education-survey": 105,
       "social-life-basic-survey": 117,
       "social-welfare-facility-survey": 130,
       "sole-proprietor-survey": 3,
@@ -272,7 +272,7 @@
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 70,
+      "vital-statistics": 72,
       "voter-registration-statistics": 1,
       "wage-structure-survey": 86,
       "waste-management-survey": 20,
@@ -280,7 +280,7 @@
       "water-pollution-control-law-status": 1,
       "water-pollution-survey": 3,
       "waterworks-statistics": 7,
-      "weather-statistics": 15,
+      "weather-statistics": 17,
       "welfare-admin-report": 37,
       "wind-power-deployment-statistics": 2,
       "wood-supply-demand-report": 6,
@@ -3122,7 +3122,7 @@
     },
     {
       "surveyId": "health-admin-report",
-      "rankingCount": 56,
+      "rankingCount": 57,
       "themeKeys": [
         "healthcare",
         "local-services",
@@ -3162,7 +3162,7 @@
     },
     {
       "surveyId": "household-survey",
-      "rankingCount": 81,
+      "rankingCount": 82,
       "themeKeys": [
         "education-culture",
         "household-assets-debt",
@@ -3201,7 +3201,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 270,
+      "rankingCount": 276,
       "themeKeys": [
         "earthquake-exposure",
         "living-housing",
@@ -3764,7 +3764,7 @@
     },
     {
       "surveyId": "late-elderly-medical-annual-report",
-      "rankingCount": 3,
+      "rankingCount": 4,
       "themeKeys": [
         "aging-society"
       ],
@@ -3825,7 +3825,7 @@
     },
     {
       "surveyId": "local-education-expense-survey",
-      "rankingCount": 11,
+      "rankingCount": 14,
       "themeKeys": [
         "education-culture"
       ],
@@ -4120,7 +4120,7 @@
     },
     {
       "surveyId": "national-health-insurance-annual-report",
-      "rankingCount": 9,
+      "rankingCount": 10,
       "themeKeys": [],
       "blogSlugs": [
         "tuna-consumption-medical-expense-correlation"
@@ -4137,7 +4137,7 @@
     },
     {
       "surveyId": "national-household-survey",
-      "rankingCount": 125,
+      "rankingCount": 137,
       "themeKeys": [
         "communication-access",
         "consumer-prices",
@@ -4750,7 +4750,7 @@
     },
     {
       "surveyId": "social-education-survey",
-      "rankingCount": 104,
+      "rankingCount": 105,
       "themeKeys": [
         "community-participation",
         "cultural-participation",
@@ -4956,7 +4956,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 70,
+      "rankingCount": 72,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -5124,7 +5124,7 @@
     },
     {
       "surveyId": "weather-statistics",
-      "rankingCount": 15,
+      "rankingCount": 17,
       "themeKeys": [
         "climate"
       ],

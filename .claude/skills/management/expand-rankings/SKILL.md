@@ -4,7 +4,7 @@ domain: data
 description: |
   SSDS 由来のランキングを検査を通った候補から継続拡充 (計測は公開後の追加投資の判断に使う。2026-12-18 に公開の関門を外した)するループ。
   build-expansion-queue で候補をスコア → 次バッチ生成 (gen-ssds-configs) → 投入・公開を委譲、で回す。
-  GSC の計測は公開後の追加投資の判断に使う。旧 expand-indicators (Phase 7 で deprecated) の再構築。
+  GSC の計測は公開後の追加投資の判断に使う。旧 expand-indicators (Phase 7 で廃止) の再構築。
   Use when user says "ランキング拡充", "指標追加", "/expand-rankings".
 argument-hint: "[--next <N>] [--measure] [--week YYYY-Www]  (無引数=キュー最新化+状態表示)"
 primary_agent: ranking-expander
