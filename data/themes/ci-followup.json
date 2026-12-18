@@ -1,14 +1,44 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-12",
-  "status": "pass",
+  "observedAt": "2026-12-19",
+  "status": "fail",
   "themeCount": 56,
   "runtime": {
     "expected": 112,
     "checked": 112,
-    "failed": 0
+    "failed": 2
   },
-  "problems": [],
+  "problems": [
+    "household-food-spending/1440:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n",
+    "household-food-spending/1440:http:503",
+    "household-food-spending/1440:incomplete-html",
+    "household-food-spending/1440:invalid-heading",
+    "household-food-spending/1440:network:503",
+    "household-food-spending/1440:prefecture-selector",
+    "household-food-spending/390:horizontal-overflow",
+    "household-food-spending/390:http:503",
+    "household-food-spending/390:incomplete-html",
+    "household-food-spending/390:network:503",
+    "household-food-spending/390:prefecture-selector",
+    "household-food-spending/390:section:household-food-spending-appliances:0",
+    "household-food-spending/390:section:household-food-spending-beyond-food:0",
+    "household-food-spending/390:section:household-food-spending-budget-shares:0",
+    "household-food-spending/390:section:household-food-spending-clothing:0",
+    "household-food-spending/390:section:household-food-spending-dining-out:0",
+    "household-food-spending/390:section:household-food-spending-drinks:0",
+    "household-food-spending/390:section:household-food-spending-education-leisure:0",
+    "household-food-spending/390:section:household-food-spending-grains:0",
+    "household-food-spending/390:section:household-food-spending-health-spending:0",
+    "household-food-spending/390:section:household-food-spending-meat-dairy:0",
+    "household-food-spending/390:section:household-food-spending-other-purchases:0",
+    "household-food-spending/390:section:household-food-spending-pantry:0",
+    "household-food-spending/390:section:household-food-spending-seafood:0",
+    "household-food-spending/390:section:household-food-spending-totals:0",
+    "household-food-spending/390:section:household-food-spending-transport-spending:0",
+    "household-food-spending/390:section:household-food-spending-vegetables-fruit:0",
+    "quality-process:1",
+    "runtime-process:1"
+  ],
   "checkpoints": [
     {
       "experimentId": "THEME-EXP-001",
@@ -5290,7 +5320,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-aging-society",
@@ -5336,7 +5366,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-aging-society",
@@ -5383,7 +5413,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-fishery-marine",
@@ -5393,7 +5423,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-fishery-marine",
@@ -5440,7 +5470,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-fishery-marine",
@@ -5490,7 +5520,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-local-economy",
@@ -5500,7 +5530,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-local-economy",
@@ -5547,7 +5577,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-local-economy",
@@ -5597,7 +5627,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-healthcare",
@@ -5607,7 +5637,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-healthcare",
@@ -5654,7 +5684,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-healthcare",
@@ -5704,7 +5734,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
@@ -5714,7 +5744,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
@@ -5761,7 +5791,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
@@ -5811,7 +5841,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-wages",
@@ -5821,7 +5851,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-wages",
@@ -5868,7 +5898,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-labor-wages",
@@ -5918,7 +5948,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-living-housing",
@@ -5928,7 +5958,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-living-housing",
@@ -5975,7 +6005,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-living-housing",
@@ -6025,7 +6055,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-population-dynamics",
@@ -6035,7 +6065,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-population-dynamics",
@@ -6079,7 +6109,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261007-population-dynamics",
@@ -6126,7 +6156,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-tourism",
@@ -6136,7 +6166,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-tourism",
@@ -6183,7 +6213,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-tourism",
@@ -6233,7 +6263,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-consumer-prices",
@@ -6243,7 +6273,7 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-consumer-prices",
@@ -6289,7 +6319,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-STRUCTURE-20261008-consumer-prices",
@@ -6336,7 +6366,7 @@
           ]
         }
       },
-      "verdict": "pending"
+      "verdict": "insufficient-data"
     },
     {
       "experimentId": "THEME-COPY-20261112-manufacturing",
@@ -7067,8 +7097,8 @@
       "verdict": "pending"
     }
   ],
-  "alertBody": "# テーマ継続確認\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
-  "reviewInputSha256": "3c715354116cecffc89b5121e9a7b5a2feb32844ea83c7286108e1321abb69fa",
+  "alertBody": "# テーマ継続確認\n- household-food-spending/1440:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n\n- household-food-spending/1440:http:503\n- household-food-spending/1440:incomplete-html\n- household-food-spending/1440:invalid-heading\n- household-food-spending/1440:network:503\n- household-food-spending/1440:prefecture-selector\n- household-food-spending/390:horizontal-overflow\n- household-food-spending/390:http:503\n- household-food-spending/390:incomplete-html\n- household-food-spending/390:network:503\n- household-food-spending/390:prefecture-selector\n- household-food-spending/390:section:household-food-spending-appliances:0\n- household-food-spending/390:section:household-food-spending-beyond-food:0\n- household-food-spending/390:section:household-food-spending-budget-shares:0\n- household-food-spending/390:section:household-food-spending-clothing:0\n- household-food-spending/390:section:household-food-spending-dining-out:0\n- household-food-spending/390:section:household-food-spending-drinks:0\n- household-food-spending/390:section:household-food-spending-education-leisure:0\n- household-food-spending/390:section:household-food-spending-grains:0\n- household-food-spending/390:section:household-food-spending-health-spending:0\n- household-food-spending/390:section:household-food-spending-meat-dairy:0\n- household-food-spending/390:section:household-food-spending-other-purchases:0\n- household-food-spending/390:section:household-food-spending-pantry:0\n- household-food-spending/390:section:household-food-spending-seafood:0\n- household-food-spending/390:section:household-food-spending-totals:0\n- household-food-spending/390:section:household-food-spending-transport-spending:0\n- household-food-spending/390:section:household-food-spending-vegetables-fruit:0\n- quality-process:1\n- runtime-process:1\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
+  "reviewInputSha256": "90cc21c2f649e5f1178cbd12ee26f090eee58eafb26b9c796ff53f65d9d63e52",
   "reviewRequired": true,
-  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/48950044659"
+  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/50380268595"
 }
