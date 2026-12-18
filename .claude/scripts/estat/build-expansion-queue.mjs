@@ -27,6 +27,9 @@
  *   node .claude/scripts/estat/build-expansion-queue.mjs                 # 構築/更新 (状態を保ったまま upsert)
  *   node .claude/scripts/estat/build-expansion-queue.mjs --next 30       # 次に生成すべき pending 上位 N (JSONL)
  *   node .claude/scripts/estat/build-expansion-queue.mjs --mark-generated <statsDataId> <cdCat01> <key>
+ *   node .claude/scripts/estat/build-expansion-queue.mjs --mark-withdrawn <statsDataId> <cdCat01> <key> <理由>
+ *   node .claude/scripts/estat/build-expansion-queue.mjs --mark-withdrawn <file.json>   # [{id|statsDataId+cdCat01, key, reason}] をまとめて
+ *     定義から外した候補を台帳 withdrawn に key と理由付きで残す。作り直しても引き継がれ、--next は返さず excluded に回す
  *   node .claude/scripts/estat/build-expansion-queue.mjs --mark-published <key>
  *   node .claude/scripts/estat/build-expansion-queue.mjs --summary       # 集計のみ
  */
@@ -35,7 +38,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
-import { keepTrackedCandidates, nextBatch } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
+import { addWithdrawn, keepTrackedCandidates, nextBatch, withdrawnExclusion, withdrawnIds } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
 import { excludedIds } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { judgeTitle, splitQualifier } from "../../../packages/ops/src/estat/title-collision.mjs";
 import { isOfficialRate } from "../../../packages/data-configs/src/estat/ssds-rate-name.mjs";
@@ -44,7 +47,8 @@ import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../..
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..", "..", "..");
 const CAND_FILE = path.join(ROOT, `${datasetDir("estat.candidates")}/ssds-candidates.json`);
-const QUEUE_FILE = path.join(ROOT, `${datasetDir("estat.candidates")}/expansion-queue.json`);
+// EXPANSION_QUEUE_FILE はテスト用の差し替え (本番の台帳を触らずに CLI を検証する)
+const QUEUE_FILE = process.env.EXPANSION_QUEUE_FILE || path.join(ROOT, `${datasetDir("estat.candidates")}/expansion-queue.json`);
 const METRICS_DIR = path.join(ROOT, datasetDir("metrics.definitions"));
 const LEVEL_LINKS_FILE = path.join(ROOT, datasetPath("estat.ssds-level-links"));
 /** 都道府県版の取りこぼしを、需要の点数 (最大 8 前後 + 流入の加点 10) より必ず上に並べるための加点 */
@@ -116,6 +120,8 @@ function buildQueue() {
   const known = loadKnown();
   const prev = fs.existsSync(QUEUE_FILE) ? JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8")) : { queue: [] };
   const prevById = new Map((prev.queue || []).map((e) => [e.id, e]));
+  // 取り下げ台帳は作り直しでも引き継ぐ (定義から消えた候補の key と理由を失わない)
+  const withdrawn = prev.withdrawn ?? [];
 
   // 都道府県の項目 → その項目を市区町村だけで公開している指標の key
   const levelGapOf = prefPairToCityMetric(findLevelGaps(ex.sources, JSON.parse(fs.readFileSync(LEVEL_LINKS_FILE, "utf8")).links));
@@ -131,11 +137,13 @@ function buildQueue() {
     // 生成済み ((statsDataId,cdCat01) に config 有り) は dedup に関わらず必ず追跡する
     const generated = ex.pairs.has(id);
     const cityMetricKey = levelGapOf.get(id) ?? null;
+    const gone = withdrawnExclusion(withdrawn, id, title, generated);
+    if (gone) { excluded.push(gone); continue; }
     let subtitleHint = splitQualifier(title).qualifier;
     // 取りこぼしは題名の重複判定を通さない (同じ題名の市区町村の指標そのものが相手なので、必ず重複に見える)
     if (!generated && !cityMetricKey) {
       const verdict = judgeTitle(title, ex.titles, seenTitles);
-      if (!verdict.keep) { excluded.push({ id, title, reason: verdict.reason, against: verdict.against }); continue; }
+      if (!verdict.keep) { excluded.push({ id, title, key: ex.pairToKey.get(id) ?? null, reason: verdict.reason, against: verdict.against }); continue; }
       subtitleHint = verdict.subtitle;
     }
     seenTitles.add(title);
@@ -194,10 +202,12 @@ function buildQueue() {
       totalCandidates: entries.length, byStatus,
       addablePending: entries.filter((e) => e.status === "candidate" && !e.fine).length,
       levelGapPending: entries.filter((e) => e.status === "candidate" && e.levelGap).length,
-      excludedByTitle: excluded.length,
+      excludedByTitle: excluded.filter((x) => !x.withdrawnAt).length,
+      withdrawn: withdrawn.length,
       categoryTraffic: catTraffic,
     },
     queue: entries,
+    withdrawn,
     excluded,
   };
   fs.writeFileSync(QUEUE_FILE, JSON.stringify(out, null, 1));
@@ -212,6 +222,23 @@ if (args[0] === "--mark-generated") {
   const e = q.queue.find((x) => x.id === `${sid}|${cat}`);
   if (e) { e.status = "generated"; e.key = key; e.gsc = null; delete e.trackedSince; fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1)); console.log(`generated: ${key}`); }
   else console.error("not found:", sid, cat);
+} else if (args[0] === "--mark-withdrawn") {
+  const items = fs.existsSync(args[1] ?? "")
+    ? JSON.parse(fs.readFileSync(args[1], "utf8")).map((x) => ({ id: x.id ?? `${x.statsDataId}|${x.cdCat01}`, key: x.key, reason: x.reason }))
+    : [{ id: `${args[1]}|${args[2]}`, key: args[3], reason: args.slice(4).join(" ") }];
+  const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
+  try { q.withdrawn = addWithdrawn(q.withdrawn, items, now); } catch (err) { console.error(`❌ ${err.message}`); process.exit(1); }
+  const ids = withdrawnIds(q.withdrawn);
+  q.excluded ??= [];
+  for (const it of items) {
+    const e = q.queue.find((x) => x.id === it.id);
+    q.queue = q.queue.filter((x) => x.id !== it.id);
+    q.excluded = q.excluded.filter((x) => x.id !== it.id);
+    q.excluded.push({ ...(withdrawnExclusion(q.withdrawn, it.id, e?.title ?? null, false)) });
+    console.log(`withdrawn: ${it.id} (${it.key})`);
+  }
+  q.summary.withdrawn = ids.size;
+  fs.writeFileSync(QUEUE_FILE, JSON.stringify(q, null, 1));
 } else if (args[0] === "--mark-published") {
   const key = args[1];
   const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
@@ -228,7 +255,7 @@ if (args[0] === "--mark-generated") {
   const next = (preview ? q.queue.filter(e => e.status === "candidate" && !e.fine)
     : nextBatch(q.queue, read("estat.expansion-audit"),
       new Map(read("estat.table-snapshots").tables.map(t => [t.statsDataId, t.manifestSha256])), week,
-      excludedIds(read("estat.ssds-level-exceptions")))).slice(0, n);
+      new Set([...excludedIds(read("estat.ssds-level-exceptions")), ...withdrawnIds(q.withdrawn)]))).slice(0, n);
   for (const e of next) console.log(JSON.stringify(e));
   console.error(`\n${preview ? "検査前の候補" : "検査済みの候補"}: ${next.length} 件`);
 } else if (args[0] === "--summary") {

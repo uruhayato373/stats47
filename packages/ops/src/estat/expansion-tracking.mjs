@@ -55,3 +55,26 @@ export function nextBatch(queue, audit, hashes, _week, held = new Set()) {
     return e.levelGap ? verifiedProposal(check) : !!check?.year && !check.issues.length;
   });
 }
+
+// 取り下げ台帳: 定義から外した候補の「かつての key と理由」を、キューの作り直しで失わないために残す。
+// key は生成済みの定義の有無から毎回導かれるので、定義が消えると null に戻り、あとから照合できなくなる。
+// items は { id, key, reason }。同じ id は新しい内容で置き換える (at は取り下げた日時)。
+export function addWithdrawn(ledger, items, at) {
+  const byId = new Map((ledger ?? []).map(w => [w.id, w]));
+  for (const { id, key, reason } of items) {
+    if (!/^[^|\s]+\|[^|\s]+$/.test(id ?? '')) throw new Error(`取り下げの id は「統計表ID|cdCat01」の形で書く: ${id}`);
+    if (!key || !reason) throw new Error(`取り下げには key と理由が要る: ${id}`);
+    byId.set(id, { id, key, reason, at });
+  }
+  return [...byId.values()];
+}
+
+export function withdrawnIds(ledger) {
+  return new Set((ledger ?? []).map(w => w.id));
+}
+
+// 作り直しのとき、取り下げ済みで、いま定義に居ない候補を除外の行に回す。定義に居る (再生成された) ものは追跡を優先する。
+export function withdrawnExclusion(ledger, id, title, generated) {
+  const w = !generated && (ledger ?? []).find(x => x.id === id);
+  return w ? { id, title, key: w.key, reason: `取り下げ済み: ${w.reason}`, against: null, withdrawnAt: w.at } : null;
+}
