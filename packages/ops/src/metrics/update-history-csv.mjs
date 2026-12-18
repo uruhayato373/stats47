@@ -58,6 +58,11 @@ import {
   PAGE_TYPES_HISTORY_FILE,
   PAGE_TYPE_HISTORY_FIELDS,
   markdownPageTypeSection,
+  PAGE_SURFACES_SNAPSHOT_FILE,
+  PAGE_SURFACES_HISTORY_FILE,
+  PAGE_SURFACE_HISTORY_FIELDS,
+  upsertPageSurfaceHistory,
+  markdownPageSurfaceSection,
 } from "./lib/adsense-page-types.mjs";
 import { loadCodeAdSlots } from "./lib/code-ad-slots.mjs";
 import { DEMAND_LATEST_FILE, readWeekSnapshot, snapshotDetailCoverage, writeGscDemand } from "./lib/gsc-demand.mjs";
@@ -445,7 +450,18 @@ function writeAdsensePageTypeHistory(stateDir, snapDir, week) {
   return rows;
 }
 
-export function markdownAdsense(history, latest, deviceHistory, stateDir = null, pageTypeHistory = null) {
+/** 掲載面の履歴を upsert し、全履歴を返す。その週の snapshot が無ければ履歴を変えずに返す (無ければ null) */
+export function writeAdsensePageSurfaceHistory(stateDir, snapDir, week) {
+  const path = join(stateDir, PAGE_SURFACES_HISTORY_FILE);
+  const history = existsSync(path) ? (readCsv(path)?.rows ?? []) : null;
+  const snap = readCsv(join(snapDir, PAGE_SURFACES_SNAPSHOT_FILE));
+  if (!snap || snap.rows.length === 0) return history;
+  const rows = upsertPageSurfaceHistory(history, week, snap.rows);
+  writeFileSync(path, toCsv(rows, [...PAGE_SURFACE_HISTORY_FIELDS]), "utf-8");
+  return rows;
+}
+
+export function markdownAdsense(history, latest, deviceHistory, stateDir = null, pageTypeHistory = null, pageSurfaceHistory = null) {
   const prev = history.length >= 2 ? history[history.length - 2] : null;
   const arrow = (cur, prv, betterLow) => {
     if (!prv) return "";
@@ -547,6 +563,7 @@ export function markdownAdsense(history, latest, deviceHistory, stateDir = null,
   }
 
   if (pageTypeHistory) lines.push(...markdownPageTypeSection(pageTypeHistory, latest.week));
+  if (pageSurfaceHistory) lines.push(...markdownPageSurfaceSection(pageSurfaceHistory, latest.week));
 
   // 履歴リンクは実在するファイルだけ出す (docs のリンク検査に壊れ参照を残さない)。
   // stateDir 未指定 (テスト等) では従来どおり全件出す。
@@ -604,7 +621,8 @@ function updateAdsense(week) {
   const breakdowns = writeAdsenseBreakdownHistories(stateDir, snapDir, week);
   const units = writeAdsenseUnitHistory(stateDir, snapDir, week);
   const pageTypeHistory = writeAdsensePageTypeHistory(stateDir, snapDir, week);
-  writeFileSync(join(stateDir, "LATEST.md"), markdownAdsense(history, row, deviceHistory, stateDir, pageTypeHistory), "utf-8");
+  const pageSurfaceHistory = writeAdsensePageSurfaceHistory(stateDir, snapDir, week);
+  writeFileSync(join(stateDir, "LATEST.md"), markdownAdsense(history, row, deviceHistory, stateDir, pageTypeHistory, pageSurfaceHistory), "utf-8");
   console.log(
     `[adsense] updated history.csv (${history.length} weeks) and LATEST.md` +
       (deviceHistory ? ` + history-devices.csv (${deviceHistory.length} rows)` : "") +

@@ -9,10 +9,13 @@
  * Usage:
  *   node .claude/scripts/metrics/fetch-adsense-page-types.mjs [YYYY-Www] [--dry-run]
  *   --dry-run: GA4 を呼ばず、期間と出力先だけを表示する
+ *   --surfaces-only: 掲載面 (page-surfaces.csv) だけを書き、掲載面の履歴へ入れる。過去の週の取り直し用で、
+ *     記録済みのページ種別 (page-types.csv・history-page-types.csv) は書き換えない。親ごとの合計が記録済みの
+ *     ページ種別と合わないときは差を表示する (GA4 が後から値を直した週)
  *
  * 認証: ../../../packages/ops/src/google/google-client.cjs (GOOGLE_SERVICE_ACCOUNT_KEY_JSON env または stats47-*.json)。Property: env GA4_PROPERTY_ID。
  */
-import { writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -22,7 +25,14 @@ import {
   GA4_PAGE_TYPE_METRICS,
   PAGE_TYPE_FIELDS,
   PAGE_TYPES_SNAPSHOT_FILE,
+  PAGE_TYPES_HISTORY_FILE,
+  PAGE_SURFACE_FIELDS,
+  PAGE_SURFACE_HISTORY_FIELDS,
+  PAGE_SURFACES_SNAPSHOT_FILE,
+  PAGE_SURFACES_HISTORY_FILE,
   buildPageTypeRows,
+  buildPageSurfaceRows,
+  upsertPageSurfaceHistory,
 } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
 import { GA4_PROPERTY_ID } from "../../../packages/types/mirror/site-config.cjs";
 import { createGa4DataClient } from "../../../packages/ops/src/google/google-client.cjs";
@@ -74,10 +84,42 @@ async function main() {
     throw new Error("GA4 がページの行を 1 件も返さなかった。AdSense と GA4 のリンク・期間・権限を確認する");
   }
   const rows = buildPageTypeRows(ga4Rows);
+  const surfaceRows = buildPageSurfaceRows(ga4Rows);
   mkdirSync(outDir, { recursive: true });
+  writeFileSync(join(outDir, PAGE_SURFACES_SNAPSHOT_FILE), toCsv(surfaceRows, [...PAGE_SURFACE_FIELDS]));
+  if (process.argv.includes("--surfaces-only")) {
+    backfillSurfaceHistory(week, rows, surfaceRows);
+    return;
+  }
   writeFileSync(outPath, toCsv(rows, [...PAGE_TYPE_FIELDS]));
   const total = rows.reduce((s, r) => s + Number(r.revenue_yen), 0);
   console.log(`[adsense-page-types] ${ga4Rows.length} ページ → ページ種別 ${rows.length} 行 (収益の合計 ¥${total.toFixed(0)})`);
+}
+
+/** 最小の CSV 読み (この 2 つの履歴は引用符を使わない) */
+function readPlainCsv(path) {
+  if (!existsSync(path)) return [];
+  const [head, ...lines] = readFileSync(path, "utf8").trim().split("\n");
+  const cols = head.split(",");
+  return lines.filter(Boolean).map((l) => Object.fromEntries(l.split(",").map((v, i) => [cols[i], v])));
+}
+
+/** 過去の週の掲載面を履歴へ入れ、記録済みのページ種別との差を表示する (ページ種別の記録は書き換えない) */
+function backfillSurfaceHistory(week, typeRows, surfaceRows) {
+  const stateDir = join(PROJECT_ROOT, datasetDir("adsense.snapshots"), "..");
+  const historyPath = join(stateDir, PAGE_SURFACES_HISTORY_FILE);
+  const rows = upsertPageSurfaceHistory(readPlainCsv(historyPath), week, surfaceRows);
+  writeFileSync(historyPath, toCsv(rows, [...PAGE_SURFACE_HISTORY_FIELDS]));
+  const recorded = new Map(readPlainCsv(join(stateDir, PAGE_TYPES_HISTORY_FILE)).filter((r) => r.week === week).map((r) => [r.page_type, r]));
+  if (recorded.size === 0) console.log(`[adsense-page-types] ${week}: 記録済みのページ種別が無いので照合しない`);
+  for (const t of typeRows) {
+    const rec = recorded.get(t.page_type);
+    if (!rec) continue;
+    const dPv = t.page_views - Number(rec.page_views);
+    const dYen = t.revenue_yen - Number(rec.revenue_yen);
+    if (dPv !== 0 || Math.abs(dYen) >= 0.01) console.log(`[adsense-page-types] ${week} ${t.page_type}: 取り直しと記録の差 PV ${dPv >= 0 ? "+" : ""}${dPv} / 収益 ${dYen >= 0 ? "+" : ""}${dYen.toFixed(2)} 円`);
+  }
+  console.log(`[adsense-page-types] ${week}: 掲載面 ${surfaceRows.length} 行を履歴へ入れた (${PAGE_SURFACES_HISTORY_FILE})`);
 }
 
 const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
