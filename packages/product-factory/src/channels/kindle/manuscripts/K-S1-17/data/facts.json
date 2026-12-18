@@ -30,7 +30,7 @@
     "thresholds": "総務省「早期健全化基準と財政再生基準」https://www.soumu.go.jp/iken/zaisei/kenzenka/index3.html（2026-12-19 確認）",
     "definitions": "総務省「指標の説明」https://www.soumu.go.jp/main_content/000391565.pdf（財政力指数は基準財政収入額÷基準財政需要額の過去3年間の平均値。2026-12-19 確認）",
     "license": "公共データ利用規約 1.0（https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html）。出典と加工の旨を書く",
-    "inputs": 150
+    "inputs": 151
   },
   "thresholds": {
     "source": "総務省「早期健全化基準と財政再生基準」https://www.soumu.go.jp/iken/zaisei/kenzenka/index3.html（2026-12-19 確認）",
@@ -3682,6 +3682,22 @@
     {
       "file": "figures/f6-pref-rdsr-vs-fbr.svg",
       "caption": "図6 都道府県の実質公債費比率と将来負担比率（令和6年度）"
+    },
+    {
+      "file": "figures/m1-fsi-median-map.svg",
+      "caption": "地図1 県内の市町村の財政力指数の中央値（令和6年度）"
+    },
+    {
+      "file": "figures/m2-cbr-median-map.svg",
+      "caption": "地図2 県内の市町村の経常収支比率の中央値（令和6年度）"
+    },
+    {
+      "file": "figures/m3-pref-rdsr-map.svg",
+      "caption": "地図3 都道府県そのものの実質公債費比率（令和6年度）"
+    },
+    {
+      "file": "figures/m4-pref-fbr-map.svg",
+      "caption": "地図4 都道府県そのものの将来負担比率（令和6年度）"
     }
   ]
 }

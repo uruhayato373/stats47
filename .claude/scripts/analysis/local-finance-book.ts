@@ -28,6 +28,7 @@ import { renderStackedChart, type StackedChart } from "../../../apps/admin/lib/t
 import { renderGroupBoxplotChart, type GroupBoxplotChart } from "../../../apps/admin/lib/template-group-boxplot";
 import { renderRelationshipScatterChart, type ScatterChart } from "../../../apps/admin/lib/template-relationship-scatter";
 import { CHART_THEMES } from "../../../apps/remotion/src/features/data-cards/chart-theme";
+import { generateChoroplethSvg } from "../../../packages/svg-builder/src/charts/choropleth";
 import { parseKenzenkaBaseFigures } from "../../../packages/ops/src/open-data/lib/parse-settlement-card.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -250,6 +251,19 @@ add("f5-cbr-by-fsi-group", "図5 財政力指数の区分ごとの経常収支�
 const prefSc: ScatterChart = { title: "都道府県の実質公債費比率と将来負担比率", meta: "令和6年度・47都道府県", source: "総務省「令和6年度 健全化判断比率の基礎数値（都道府県）」", level: "prefecture", labelNames: [], namedOnly: true,
   xLabel: "実質公債費比率（％）", yLabel: "将来負担比率（％）", points: prefOwn.map((p) => ({ code: `${p.prefCode}000`, name: p.prefName, x: p.realDebtServiceRatio!, y: p.futureBurdenRatio! })) };
 add("f6-pref-rdsr-vs-fbr", "図6 都道府県の実質公債費比率と将来負担比率（令和6年度）", renderRelationshipScatterChart(prefSc, CHART_THEMES.light));
+// タイル地図: 47都道府県を同じ大きさのマスで並べ、値で色を付ける。順位の一覧は出さない (良し悪しを言わない約束)
+const tile = (name: string, caption: string, title: string, subtitle: string, unit: string, d: number, items: { code: string; name: string; value: number | null }[]) =>
+  add(name, caption, generateChoroplethSvg(items.filter((x) => x.value !== null).map((x) => ({ code: x.code, name: x.name, value: x.value! })),
+    { title, subtitle, unit, scheme: "Blues", showRankList: false, formatValue: (v) => v.toFixed(d), legendLabels: ["低い", "高い"] }));
+const PREF_SRC = "総務省「令和6年度 健全化判断比率の基礎数値（都道府県）」";
+tile("m1-fsi-median-map", "地図1 県内の市町村の財政力指数の中央値（令和6年度）", "県内の市町村の財政力指数（中央値）", `令和6年度・出典：${src(["2024"])}`, "", 2,
+  prefectures.map((p) => ({ code: p.prefCode, name: p.prefName, value: p.medians.fiscalStrengthIndex })));
+tile("m2-cbr-median-map", "地図2 県内の市町村の経常収支比率の中央値（令和6年度）", "県内の市町村の経常収支比率（中央値）", `令和6年度・単位：％・出典：${src(["2024"])}`, "%", 1,
+  prefectures.map((p) => ({ code: p.prefCode, name: p.prefName, value: p.medians.currentBalanceRatio })));
+tile("m3-pref-rdsr-map", "地図3 都道府県そのものの実質公債費比率（令和6年度）", "都道府県そのものの実質公債費比率", `令和6年度・単位：％・出典：${PREF_SRC}`, "%", 1,
+  prefOwn.map((p) => ({ code: p.prefCode, name: p.prefName, value: p.realDebtServiceRatio })));
+tile("m4-pref-fbr-map", "地図4 都道府県そのものの将来負担比率（令和6年度）", "都道府県そのものの将来負担比率", `令和6年度・単位：％・出典：${PREF_SRC}`, "%", 1,
+  prefOwn.map((p) => ({ code: p.prefCode, name: p.prefName, value: p.futureBurdenRatio })));
 mkdirSync(join(OUT, "figures"), { recursive: true });
 for (const f of figures) writeFileSync(join(OUT, "figures", `${f.name}.svg`), f.svg);
 
@@ -263,7 +277,11 @@ const lines: string[] = [
   "「同じ型の全国の中央値より高い団体」は、市（特別区を含む）か町村かと、市町村類型の組み合わせごとに全国の中央値を取り、県内の各団体と比べて数えたものです。財政力指数は高いほど自前の財源の割合が大きく、経常収支比率と実質公債費比率は高いほど毎年の決まった支出や借金の返済の割合が大きいことを表します。どちらの向きも、それだけで良い・悪いを決めるものではありません。",
   "",
   "表の後の「解説欄」は、その県の議員や住民が自分の県の事情を書き込むための欄です。本書では数字の位置を示すところまでにとどめ、理由の説明はしていません。県内の市町村ごとの値は、表の下の短いURLから入口ページを開き、自分の町のページで確かめてください。",
+  "",  "## 47都道府県を地図で見る",
   "",
+  "県ごとの表に入る前に、4つの値を地図で並べます。地図は47都道府県を同じ大きさのマスで並べたもので、色が濃いほど値が大きいことを表します。色の濃さは値の大小を示すだけで、良い・悪いを示すものではありません。地図1と地図2は県内の市町村の中央値、地図3と地図4は都道府県そのものの値です。",
+  "",
+  ...figures.filter((f) => f.name.startsWith("m")).flatMap((f) => [`![${f.caption}](figures/${f.name}.svg)`, ""]),
 ];
 const pct = (n: number, d: number) => `${Math.round((n / d) * 100)}％`;
 for (const p of prefectures) {
@@ -273,7 +291,7 @@ for (const p of prefectures) {
     "| 項目 | この県 | 全国 |",
     "|---|---|---|",
     `| 団体の数 | ${p.count}（${kindText}） | 1,741 |`,
-    `| 多い類型 | ${p.topTypes.map((t) => `${t.type} ${t.count}`).join("、")} | ― |`,
+    `| 多い類型 | ${p.topTypes.map((t) => `${t.type}（${t.count}団体）`).join("、")} | ― |`,
     `| 財政力指数の中央値（最小〜最大） | ${fmt(p.medians.fiscalStrengthIndex, 2)}（${p.fsiRange[0].toFixed(2)}〜${p.fsiRange[1].toFixed(2)}） | ${nat.fiscalStrengthIndex.median} |`,
     `| 経常収支比率の中央値（最小〜最大） | ${fmt(p.medians.currentBalanceRatio)}％（${p.cbrRange[0].toFixed(1)}〜${p.cbrRange[1].toFixed(1)}） | ${nat.currentBalanceRatio.median}％ |`,
     `| 経常収支比率95％以上の団体 | ${p.cbrAtOrAbove95}（${pct(p.cbrAtOrAbove95, p.count)}） | ${nationalFacts.cbrAtOrAbove95}（${pct(nationalFacts.cbrAtOrAbove95, MUNICIPALITIES)}） |`,
@@ -282,9 +300,11 @@ for (const p of prefectures) {
     `| 将来負担比率が「―」の団体 | ${p.futureBurdenDash}（${pct(p.futureBurdenDash, p.count)}） | ${nationalFacts.futureBurdenDash}（${pct(nationalFacts.futureBurdenDash, MUNICIPALITIES)}） |`,
     `| 同じ型の全国の中央値より高い団体（財政力指数・経常収支比率・実質公債費比率） | ${p.aboveSameTypeMedian.fiscalStrengthIndex}・${p.aboveSameTypeMedian.currentBalanceRatio}・${p.aboveSameTypeMedian.realDebtServiceRatio} | ― |`,
     `| 経常収支比率の中央値の動き（令和4→6年度） | ${fmt(p.cbrMedian2022)}％→${fmt(p.medians.currentBalanceRatio)}％（上がった団体${p.cbrRose2022to2024}） | ${nationalFacts.cbrMedianTrend[0]}％→${nationalFacts.cbrMedianTrend[2]}％ |`,
-    `| 県そのものの実質公債費比率・将来負担比率 | ${fmt(p.own.realDebtServiceRatio)}％・${fmt(p.own.futureBurdenRatio)}％ | 都道府県の中央値 ${prefOwnStats.realDebtServiceRatio.median}％・${prefOwnStats.futureBurdenRatio.median}％ |`,
+    `| 県そのものの実質公債費比率・将来負担比率 | ${fmt(p.own.realDebtServiceRatio)}％・${fmt(p.own.futureBurdenRatio)}％ | 都道府県の中央値 ${fmt(prefOwnStats.realDebtServiceRatio.median)}％・${fmt(prefOwnStats.futureBurdenRatio.median)}％ |`,
     "",
-    `出典：総務省「令和4・6年度市町村決算カード」「令和6年度 健全化判断比率の基礎数値」から作成。自分の町の数字を見る：stats47.jp/book/zaisei/p${p.prefCode}`,
+    `<book-note>出典：総務省「令和4・6年度市町村決算カード」「令和6年度 健全化判断比率の基礎数値」から作成</book-note>`,
+    "",
+    `自分の町の数字を見る：stats47.jp/book/zaisei/p${p.prefCode}`,
     "",
     `解説欄（人が書く）：${p.needsOwnerReview ? "書き手の勤め先の県のため、数字の位置を示すまでにし、解説は書かない。" : "未記入"}`,
     "",

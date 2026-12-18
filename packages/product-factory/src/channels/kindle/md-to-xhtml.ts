@@ -2,7 +2,7 @@
  * ブログ / 書き下ろし markdown → EPUB 用 XHTML 変換 (決定的・ブログ記法サブセット)。
  *
  * 対応: 見出し (#/##/###)、段落、箇条書き (-)、強調 (**)、画像 (![alt](images/..))、
- *       callout (> [!NOTE]/[!TIP]/[!WARNING])。
+ *       callout (> [!NOTE]/[!TIP]/[!WARNING])、1 行の小さな注記 (<book-note>出典…</book-note>)。
  * 除去: <source-link>/<data-source>/<ad-slot>/<affiliate-banner> (書籍内に CTA・外部リンクを撒かない)。
  * 商品の決定的な数値表は pipe 形式に対応。出力は整形式 XHTML (要素は self-close/escape)。
  */
@@ -124,6 +124,15 @@ export function mdToXhtml(mdRaw: string, imgResolver?: (src: string) => string):
       flush();
       const level = Math.min(h[1].length + 1, 6); // # は章タイトルより下げて h2 起点
       out.push(`<h${level}>${inline(h[2])}</h${level}>`);
+      i += 1;
+      continue;
+    }
+
+    // 小さな注記 <book-note>…</book-note> (出典の行など。本文より小さく左揃えで出す)
+    const note = trimmed.match(/^<book-note>([\s\S]*)<\/book-note>$/);
+    if (note) {
+      flush();
+      out.push(`<p class="note">${inline(note[1]).trim()}</p>`);
       i += 1;
       continue;
     }
