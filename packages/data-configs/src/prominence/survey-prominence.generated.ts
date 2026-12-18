@@ -1231,16 +1231,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "ソフトテニス部"
       },
       {
-        "rankingKey": "junior-high-club-per100-track-and-field",
-        "title": "中学部活動 100人あたり部員数",
-        "readerLabel": "中学部活動100人あたり部員数",
-        "subtitle": "陸上競技部"
-      },
-      {
         "rankingKey": "junior-high-club-per100-badminton",
         "title": "中学部活動 100人あたり部員数",
         "readerLabel": "中学部活動100人あたり部員数",
         "subtitle": "バドミントン部"
+      },
+      {
+        "rankingKey": "junior-high-club-per100-kendo",
+        "title": "中学部活動 100人あたり部員数",
+        "readerLabel": "中学部活動100人あたり部員数",
+        "subtitle": "剣道部"
       }
     ]
   },
@@ -1760,15 +1760,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "選挙区制"
       },
       {
-        "rankingKey": "voter-turnout-council-proportional",
-        "title": "参議院議員選挙投票率（比例代表）",
-        "readerLabel": "参議院議員選挙投票率（比例代表）",
-        "subtitle": "比例代表制"
-      },
-      {
         "rankingKey": "voter-turnout-house-proportional",
         "title": "衆議院議員選挙投票率（比例代表）",
         "readerLabel": "衆議院議員選挙投票率（比例代表）",
+        "subtitle": "比例代表制"
+      },
+      {
+        "rankingKey": "voter-turnout-council-proportional",
+        "title": "参議院議員選挙投票率（比例代表）",
+        "readerLabel": "参議院議員選挙投票率（比例代表）",
         "subtitle": "比例代表制"
       }
     ]
@@ -1777,16 +1777,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "national-health-insurance-enrollees-per-1000",
-        "title": "国民健康保険被保険者数",
-        "readerLabel": "国民健康保険被保険者数",
-        "subtitle": "人口千人当たり"
-      },
-      {
         "rankingKey": "nhi-insured-persons",
         "title": "国民健康保険被保険者数",
         "readerLabel": "国民健康保険被保険者数",
         "subtitle": "総数"
+      },
+      {
+        "rankingKey": "national-health-insurance-enrollees-per-1000",
+        "title": "国民健康保険被保険者数",
+        "readerLabel": "国民健康保険被保険者数",
+        "subtitle": "人口千人当たり"
       },
       {
         "rankingKey": "national-health-insurance-medical-expense-per-person",
@@ -2385,12 +2385,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "population",
     "representatives": [
       {
-        "rankingKey": "resident-registry-households-japanese",
-        "title": "住民基本台帳世帯数",
-        "readerLabel": "住民基本台帳世帯数",
-        "subtitle": "日本人"
-      },
-      {
         "rankingKey": "resident-registry-population-japanese",
         "title": "住民基本台帳の日本人人口",
         "readerLabel": "住民基本台帳の日本人人口",
@@ -2400,6 +2394,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "resident-registry-population-total",
         "title": "住民基本台帳の総人口",
         "readerLabel": "住民基本台帳の総人口"
+      },
+      {
+        "rankingKey": "resident-registry-households-japanese",
+        "title": "住民基本台帳世帯数",
+        "readerLabel": "住民基本台帳世帯数",
+        "subtitle": "日本人"
       }
     ]
   },
@@ -2877,14 +2877,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "infrastructure",
     "representatives": [
       {
-        "rankingKey": "sewerage-coverage-rate",
-        "title": "下水道処理人口普及率",
-        "readerLabel": "下水道処理人口普及率"
-      },
-      {
         "rankingKey": "sewage-treatment-coverage-rate",
         "title": "汚水処理人口普及率",
         "readerLabel": "汚水処理人口普及率"
+      },
+      {
+        "rankingKey": "sewerage-coverage-rate",
+        "title": "下水道処理人口普及率",
+        "readerLabel": "下水道処理人口普及率"
       }
     ]
   },
