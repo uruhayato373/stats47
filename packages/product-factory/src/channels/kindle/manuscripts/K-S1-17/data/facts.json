@@ -1,0 +1,3687 @@
+{
+  "generatedBy": ".claude/scripts/analysis/local-finance-book.ts",
+  "note": "本文に書く数字はこのファイルの値だけ。照合の記録は data/reviews/analyses/2026-12-18-local-finance-verification.md",
+  "sources": {
+    "cards": [
+      {
+        "name": "総務省「令和4年度市町村決算カード」",
+        "url": "https://www.soumu.go.jp/iken/zaisei/card-23.html"
+      },
+      {
+        "name": "総務省「令和5年度市町村決算カード」",
+        "url": "https://www.soumu.go.jp/iken/zaisei/card-24.html"
+      },
+      {
+        "name": "総務省「令和6年度市町村決算カード」",
+        "url": "https://www.soumu.go.jp/iken/zaisei/card-25.html"
+      }
+    ],
+    "prefectureBase": {
+      "name": "総務省「令和6年度 健全化判断比率の基礎数値（都道府県）」",
+      "url": "https://www.soumu.go.jp/main_content/001056372.xlsm",
+      "sha256": "7954b6fbef6e94207bcaf6b225a6fc19d5f7ed067ae51426ab6e9817acea4272"
+    },
+    "gazette": {
+      "name": "総務省「令和6年度決算に基づく健全化判断比率・資金不足比率の概要」",
+      "url": "https://www.soumu.go.jp/main_content/001060123.xlsx",
+      "sha256": "978ca62e812e03ccabfefdeef13ddc0274512fa6658dd010db728bd6d732c464",
+      "checked": "都道府県の実質公債費比率・将来負担比率が基礎数値と47団体とも一致"
+    },
+    "thresholds": "総務省「早期健全化基準と財政再生基準」https://www.soumu.go.jp/iken/zaisei/kenzenka/index3.html（2026-12-19 確認）",
+    "definitions": "総務省「指標の説明」https://www.soumu.go.jp/main_content/000391565.pdf（財政力指数は基準財政収入額÷基準財政需要額の過去3年間の平均値。2026-12-19 確認）",
+    "license": "公共データ利用規約 1.0（https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html）。出典と加工の旨を書く",
+    "inputs": 150
+  },
+  "thresholds": {
+    "source": "総務省「早期健全化基準と財政再生基準」https://www.soumu.go.jp/iken/zaisei/kenzenka/index3.html（2026-12-19 確認）",
+    "realDeficitRatio": {
+      "municipalEarly": "財政規模に応じ11.25〜15％",
+      "municipalRebuild": "20％",
+      "prefectureEarly": "3.75％",
+      "prefectureRebuild": "5％"
+    },
+    "consolidatedDeficitRatio": {
+      "municipalEarly": "財政規模に応じ16.25〜20％",
+      "municipalRebuild": "30％",
+      "prefectureEarly": "8.75％",
+      "prefectureRebuild": "15％"
+    },
+    "realDebtServiceRatio": {
+      "early": 25,
+      "rebuild": 35
+    },
+    "futureBurdenRatio": {
+      "municipalEarly": 350,
+      "prefectureAndDesignatedCityEarly": 400,
+      "rebuild": "設けられていない"
+    }
+  },
+  "national": {
+    "municipalities": 1741,
+    "byYear": {
+      "2022": {
+        "fiscalStrengthIndex": {
+          "n": 1741,
+          "median": 0.44,
+          "q1": 0.27,
+          "q3": 0.67,
+          "min": 0.06,
+          "max": 2.02
+        },
+        "currentBalanceRatio": {
+          "n": 1741,
+          "median": 89.5,
+          "q1": 85.1,
+          "q3": 93,
+          "min": 44.5,
+          "max": 124.1
+        },
+        "realDebtServiceRatio": {
+          "n": 1741,
+          "median": 7.3,
+          "q1": 4.8,
+          "q3": 9.6,
+          "min": -6.8,
+          "max": 67.4
+        },
+        "futureBurdenRatio": {
+          "n": 842,
+          "median": 35.9,
+          "q1": 17.25,
+          "q3": 65.05,
+          "min": 0,
+          "max": 234.4
+        },
+        "realBalanceRatio": {
+          "n": 1741,
+          "median": 7.2,
+          "q1": 4.8,
+          "q3": 10.2,
+          "min": -0.1,
+          "max": 63.4
+        }
+      },
+      "2023": {
+        "fiscalStrengthIndex": {
+          "n": 1741,
+          "median": 0.44,
+          "q1": 0.27,
+          "q3": 0.66,
+          "min": 0.06,
+          "max": 1.94
+        },
+        "currentBalanceRatio": {
+          "n": 1741,
+          "median": 90.7,
+          "q1": 86.8,
+          "q3": 94.2,
+          "min": 47.8,
+          "max": 126.4
+        },
+        "realDebtServiceRatio": {
+          "n": 1741,
+          "median": 7.5,
+          "q1": 5,
+          "q3": 9.7,
+          "min": -6.9,
+          "max": 67.2
+        },
+        "futureBurdenRatio": {
+          "n": 787,
+          "median": 34,
+          "q1": 17.45,
+          "q3": 63.45,
+          "min": 0,
+          "max": 256.1
+        },
+        "realBalanceRatio": {
+          "n": 1741,
+          "median": 6.2,
+          "q1": 4,
+          "q3": 9,
+          "min": 0,
+          "max": 77.6
+        }
+      },
+      "2024": {
+        "fiscalStrengthIndex": {
+          "n": 1741,
+          "median": 0.44,
+          "q1": 0.27,
+          "q3": 0.66,
+          "min": 0.06,
+          "max": 1.99
+        },
+        "currentBalanceRatio": {
+          "n": 1741,
+          "median": 91.5,
+          "q1": 87.3,
+          "q3": 94.8,
+          "min": 52.8,
+          "max": 129.8
+        },
+        "realDebtServiceRatio": {
+          "n": 1741,
+          "median": 7.6,
+          "q1": 5,
+          "q3": 9.8,
+          "min": -7.4,
+          "max": 68.1
+        },
+        "futureBurdenRatio": {
+          "n": 799,
+          "median": 35.5,
+          "q1": 17.3,
+          "q3": 61.25,
+          "min": 0,
+          "max": 245.6
+        },
+        "realBalanceRatio": {
+          "n": 1741,
+          "median": 6,
+          "q1": 3.7,
+          "q3": 9,
+          "min": 0,
+          "max": 123.1
+        }
+      }
+    },
+    "cbrMedianTrend": [
+      89.5,
+      90.7,
+      91.5
+    ],
+    "cbrRose2022to2024": 1301,
+    "cbrAtOrAbove95": 415,
+    "cbrAtOrAbove100": 32,
+    "futureBurdenDash": 942,
+    "realDeficitCount": 0,
+    "consolidatedDeficitCount": 0,
+    "atOrAboveEarlyRdsr": [
+      "北海道夕張市（68.1％）"
+    ],
+    "atOrAboveEarlyFbr": 0,
+    "correlationFsiCbr": {
+      "2022": 0.11,
+      "2023": 0.11,
+      "2024": 0.09
+    },
+    "spearmanFsiCbr2024": 0.22,
+    "fsiGroups2024": [
+      {
+        "group": 1,
+        "bounds": [
+          0.27,
+          0.44,
+          0.66
+        ],
+        "count": 422,
+        "cbrRose2022to2024": 303,
+        "cbrMedian": 88.65
+      },
+      {
+        "group": 2,
+        "bounds": [
+          0.27,
+          0.44,
+          0.66
+        ],
+        "count": 436,
+        "cbrRose2022to2024": 312,
+        "cbrMedian": 91.35
+      },
+      {
+        "group": 3,
+        "bounds": [
+          0.27,
+          0.44,
+          0.66
+        ],
+        "count": 441,
+        "cbrRose2022to2024": 339,
+        "cbrMedian": 92.5
+      },
+      {
+        "group": 4,
+        "bounds": [
+          0.27,
+          0.44,
+          0.66
+        ],
+        "count": 442,
+        "cbrRose2022to2024": 347,
+        "cbrMedian": 92.85
+      }
+    ],
+    "byKind": {
+      "市": {
+        "count": 792,
+        "futureBurdenDash": 340,
+        "medians": {
+          "fiscalStrengthIndex": 0.6,
+          "currentBalanceRatio": 93.95,
+          "realDebtServiceRatio": 7.05,
+          "futureBurdenRatio": 40,
+          "realBalanceRatio": 5.6
+        }
+      },
+      "特別区": {
+        "count": 23,
+        "futureBurdenDash": 23,
+        "medians": {
+          "fiscalStrengthIndex": 0.53,
+          "currentBalanceRatio": 78.7,
+          "realDebtServiceRatio": -1.5,
+          "futureBurdenRatio": null,
+          "realBalanceRatio": 6.5
+        }
+      },
+      "町": {
+        "count": 743,
+        "futureBurdenDash": 429,
+        "medians": {
+          "fiscalStrengthIndex": 0.32,
+          "currentBalanceRatio": 89.7,
+          "realDebtServiceRatio": 8.2,
+          "futureBurdenRatio": 29.1,
+          "realBalanceRatio": 6.4
+        }
+      },
+      "村": {
+        "count": 183,
+        "futureBurdenDash": 150,
+        "medians": {
+          "fiscalStrengthIndex": 0.2,
+          "currentBalanceRatio": 86.4,
+          "realDebtServiceRatio": 7.5,
+          "futureBurdenRatio": 32.4,
+          "realBalanceRatio": 8
+        }
+      }
+    },
+    "typeGroups": {
+      "市|政令指定都市": {
+        "count": 20,
+        "fiscalStrengthIndex": 0.81,
+        "currentBalanceRatio": 98.2,
+        "realDebtServiceRatio": 6,
+        "futureBurdenRatio": 93.1,
+        "realBalanceRatio": 1.65
+      },
+      "市|中核市": {
+        "count": 62,
+        "fiscalStrengthIndex": 0.76,
+        "currentBalanceRatio": 94.3,
+        "realDebtServiceRatio": 5.05,
+        "futureBurdenRatio": 46.5,
+        "realBalanceRatio": 3.95
+      },
+      "市|Ⅲ－３": {
+        "count": 62,
+        "fiscalStrengthIndex": 0.73,
+        "currentBalanceRatio": 95.25,
+        "realDebtServiceRatio": 4.3,
+        "futureBurdenRatio": 23.8,
+        "realBalanceRatio": 4.9
+      },
+      "市|Ⅱ－３": {
+        "count": 108,
+        "fiscalStrengthIndex": 0.69,
+        "currentBalanceRatio": 94.05,
+        "realDebtServiceRatio": 5.25,
+        "futureBurdenRatio": 35,
+        "realBalanceRatio": 5.95
+      },
+      "市|Ⅳ－３": {
+        "count": 36,
+        "fiscalStrengthIndex": 0.88,
+        "currentBalanceRatio": 94.8,
+        "realDebtServiceRatio": 3.65,
+        "futureBurdenRatio": 28.7,
+        "realBalanceRatio": 5.95
+      },
+      "市|Ⅳ－１": {
+        "count": 3,
+        "fiscalStrengthIndex": 0.55,
+        "currentBalanceRatio": 94,
+        "realDebtServiceRatio": 6.9,
+        "futureBurdenRatio": 29.65,
+        "realBalanceRatio": 3
+      },
+      "市|Ⅲ－１": {
+        "count": 10,
+        "fiscalStrengthIndex": 0.45,
+        "currentBalanceRatio": 94.1,
+        "realDebtServiceRatio": 8.5,
+        "futureBurdenRatio": 58.5,
+        "realBalanceRatio": 6.3
+      },
+      "市|Ⅰ－１": {
+        "count": 132,
+        "fiscalStrengthIndex": 0.36,
+        "currentBalanceRatio": 93.6,
+        "realDebtServiceRatio": 8.9,
+        "futureBurdenRatio": 46.2,
+        "realBalanceRatio": 5.4
+      },
+      "市|Ⅱ－１": {
+        "count": 46,
+        "fiscalStrengthIndex": 0.44,
+        "currentBalanceRatio": 94.7,
+        "realDebtServiceRatio": 8.1,
+        "futureBurdenRatio": 43.05,
+        "realBalanceRatio": 5.75
+      },
+      "市|Ⅰ－３": {
+        "count": 52,
+        "fiscalStrengthIndex": 0.42,
+        "currentBalanceRatio": 94.55,
+        "realDebtServiceRatio": 8.25,
+        "futureBurdenRatio": 39.45,
+        "realBalanceRatio": 6.7
+      },
+      "町村|Ⅳ－２": {
+        "count": 59,
+        "fiscalStrengthIndex": 0.45,
+        "currentBalanceRatio": 89.8,
+        "realDebtServiceRatio": 7.7,
+        "futureBurdenRatio": 23.9,
+        "realBalanceRatio": 6.7
+      },
+      "町村|Ⅰ－０": {
+        "count": 151,
+        "fiscalStrengthIndex": 0.17,
+        "currentBalanceRatio": 85.3,
+        "realDebtServiceRatio": 7.8,
+        "futureBurdenRatio": 26.2,
+        "realBalanceRatio": 5.4
+      },
+      "町村|Ⅱ－２": {
+        "count": 77,
+        "fiscalStrengthIndex": 0.29,
+        "currentBalanceRatio": 88.8,
+        "realDebtServiceRatio": 8.4,
+        "futureBurdenRatio": 30.2,
+        "realBalanceRatio": 7.7
+      },
+      "町村|Ⅰ－１": {
+        "count": 45,
+        "fiscalStrengthIndex": 0.18,
+        "currentBalanceRatio": 84.4,
+        "realDebtServiceRatio": 7.7,
+        "futureBurdenRatio": 21.35,
+        "realBalanceRatio": 8.3
+      },
+      "町村|Ⅰ－２": {
+        "count": 94,
+        "fiscalStrengthIndex": 0.16,
+        "currentBalanceRatio": 89.4,
+        "realDebtServiceRatio": 7.8,
+        "futureBurdenRatio": 33.7,
+        "realBalanceRatio": 7.3
+      },
+      "町村|Ⅴ－２": {
+        "count": 99,
+        "fiscalStrengthIndex": 0.62,
+        "currentBalanceRatio": 91.7,
+        "realDebtServiceRatio": 6.7,
+        "futureBurdenRatio": 28.3,
+        "realBalanceRatio": 6.4
+      },
+      "町村|Ⅲ－０": {
+        "count": 32,
+        "fiscalStrengthIndex": 0.29,
+        "currentBalanceRatio": 91.2,
+        "realDebtServiceRatio": 9.95,
+        "futureBurdenRatio": 38.3,
+        "realBalanceRatio": 6.1
+      },
+      "町村|Ⅳ－０": {
+        "count": 14,
+        "fiscalStrengthIndex": 0.3,
+        "currentBalanceRatio": 90.7,
+        "realDebtServiceRatio": 8.8,
+        "futureBurdenRatio": 50.6,
+        "realBalanceRatio": 4.5
+      },
+      "町村|Ⅱ－１": {
+        "count": 81,
+        "fiscalStrengthIndex": 0.31,
+        "currentBalanceRatio": 87.8,
+        "realDebtServiceRatio": 8.8,
+        "futureBurdenRatio": 37.2,
+        "realBalanceRatio": 7.3
+      },
+      "町村|Ⅱ－０": {
+        "count": 79,
+        "fiscalStrengthIndex": 0.23,
+        "currentBalanceRatio": 89.4,
+        "realDebtServiceRatio": 9,
+        "futureBurdenRatio": 22,
+        "realBalanceRatio": 5.5
+      },
+      "町村|Ⅲ－２": {
+        "count": 68,
+        "fiscalStrengthIndex": 0.37,
+        "currentBalanceRatio": 89.8,
+        "realDebtServiceRatio": 8.15,
+        "futureBurdenRatio": 38.8,
+        "realBalanceRatio": 6.6
+      },
+      "町村|Ⅴ－０": {
+        "count": 4,
+        "fiscalStrengthIndex": 0.35,
+        "currentBalanceRatio": 92,
+        "realDebtServiceRatio": 10.9,
+        "futureBurdenRatio": 25.8,
+        "realBalanceRatio": 4.8
+      },
+      "市|Ⅰ－０": {
+        "count": 25,
+        "fiscalStrengthIndex": 0.4,
+        "currentBalanceRatio": 93.1,
+        "realDebtServiceRatio": 8.8,
+        "futureBurdenRatio": 35.5,
+        "realBalanceRatio": 5.6
+      },
+      "町村|Ⅲ－１": {
+        "count": 55,
+        "fiscalStrengthIndex": 0.4,
+        "currentBalanceRatio": 89.7,
+        "realDebtServiceRatio": 8.3,
+        "futureBurdenRatio": 21.1,
+        "realBalanceRatio": 7.4
+      },
+      "市|Ⅰ－２": {
+        "count": 82,
+        "fiscalStrengthIndex": 0.53,
+        "currentBalanceRatio": 92.4,
+        "realDebtServiceRatio": 8.55,
+        "futureBurdenRatio": 51.4,
+        "realBalanceRatio": 6.35
+      },
+      "市|Ⅱ－２": {
+        "count": 79,
+        "fiscalStrengthIndex": 0.66,
+        "currentBalanceRatio": 93.6,
+        "realDebtServiceRatio": 6.9,
+        "futureBurdenRatio": 37.7,
+        "realBalanceRatio": 6.5
+      },
+      "町村|Ⅳ－１": {
+        "count": 31,
+        "fiscalStrengthIndex": 0.45,
+        "currentBalanceRatio": 89.4,
+        "realDebtServiceRatio": 7.8,
+        "futureBurdenRatio": 37.1,
+        "realBalanceRatio": 7
+      },
+      "市|Ⅲ－２": {
+        "count": 29,
+        "fiscalStrengthIndex": 0.75,
+        "currentBalanceRatio": 92.5,
+        "realDebtServiceRatio": 4.7,
+        "futureBurdenRatio": 37.9,
+        "realBalanceRatio": 7
+      },
+      "市|Ⅱ－０": {
+        "count": 7,
+        "fiscalStrengthIndex": 0.64,
+        "currentBalanceRatio": 93,
+        "realDebtServiceRatio": 7,
+        "futureBurdenRatio": 39.4,
+        "realBalanceRatio": 5.6
+      },
+      "町村|Ⅴ－１": {
+        "count": 37,
+        "fiscalStrengthIndex": 0.67,
+        "currentBalanceRatio": 88.4,
+        "realDebtServiceRatio": 6.8,
+        "futureBurdenRatio": 27.5,
+        "realBalanceRatio": 7.1
+      },
+      "市|Ⅳ－２": {
+        "count": 16,
+        "fiscalStrengthIndex": 0.79,
+        "currentBalanceRatio": 92,
+        "realDebtServiceRatio": 2.65,
+        "futureBurdenRatio": 22.65,
+        "realBalanceRatio": 6.3
+      },
+      "市|施行時特例市": {
+        "count": 23,
+        "fiscalStrengthIndex": 0.9,
+        "currentBalanceRatio": 95.5,
+        "realDebtServiceRatio": 4.8,
+        "futureBurdenRatio": 32.2,
+        "realBalanceRatio": 6.7
+      },
+      "市|特別区": {
+        "count": 23,
+        "fiscalStrengthIndex": 0.53,
+        "currentBalanceRatio": 78.7,
+        "realDebtServiceRatio": -1.5,
+        "futureBurdenRatio": null,
+        "realBalanceRatio": 6.5
+      }
+    },
+    "typeGroupCount": 33,
+    "revisions": {
+      "description": "後年度の修正: 前の年度の値が、次の年度のカードの前年度欄で違う値になっていた件数 (団体×指標)。取り込みは止めず一覧に出す",
+      "counts": {
+        "2022->2023": 7,
+        "2023->2024": 20
+      }
+    }
+  },
+  "prefectureOwn": {
+    "stats": {
+      "realDebtServiceRatio": {
+        "n": 47,
+        "median": 11,
+        "q1": 9.3,
+        "q3": 12.5,
+        "min": 1.2,
+        "max": 20
+      },
+      "futureBurdenRatio": {
+        "n": 47,
+        "median": 159.7,
+        "q1": 130.4,
+        "q3": 198.55,
+        "min": 13.6,
+        "max": 311.3
+      },
+      "realDeficitCount": 0,
+      "consolidatedDeficitCount": 0,
+      "atOrAboveEarlyRdsr": 0,
+      "atOrAboveEarlyFbr": 0,
+      "rankingNote": "都道府県の値は位置を示すだけで、順位で良し悪しを言わない"
+    },
+    "values": [
+      {
+        "prefCode": "01",
+        "prefName": "北海道",
+        "realDebtServiceRatio": 20,
+        "futureBurdenRatio": 307,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "02",
+        "prefName": "青森県",
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 58,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "03",
+        "prefName": "岩手県",
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 196.8,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "04",
+        "prefName": "宮城県",
+        "realDebtServiceRatio": 10,
+        "futureBurdenRatio": 130.8,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "05",
+        "prefName": "秋田県",
+        "realDebtServiceRatio": 14.3,
+        "futureBurdenRatio": 232.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "06",
+        "prefName": "山形県",
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 212.2,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "07",
+        "prefName": "福島県",
+        "realDebtServiceRatio": 6,
+        "futureBurdenRatio": 115.3,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "08",
+        "prefName": "茨城県",
+        "realDebtServiceRatio": 9.6,
+        "futureBurdenRatio": 157.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "09",
+        "prefName": "栃木県",
+        "realDebtServiceRatio": 9.4,
+        "futureBurdenRatio": 102.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "10",
+        "prefName": "群馬県",
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 130,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "11",
+        "prefName": "埼玉県",
+        "realDebtServiceRatio": 11,
+        "futureBurdenRatio": 146.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "12",
+        "prefName": "千葉県",
+        "realDebtServiceRatio": 7.6,
+        "futureBurdenRatio": 101.3,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "13",
+        "prefName": "東京都",
+        "realDebtServiceRatio": 1.2,
+        "futureBurdenRatio": 13.6,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "14",
+        "prefName": "神奈川県",
+        "realDebtServiceRatio": 8.6,
+        "futureBurdenRatio": 54.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "15",
+        "prefName": "新潟県",
+        "realDebtServiceRatio": 18.6,
+        "futureBurdenRatio": 287,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "16",
+        "prefName": "富山県",
+        "realDebtServiceRatio": 13.9,
+        "futureBurdenRatio": 203,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "17",
+        "prefName": "石川県",
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 182,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "18",
+        "prefName": "福井県",
+        "realDebtServiceRatio": 11.6,
+        "futureBurdenRatio": 146.6,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "19",
+        "prefName": "山梨県",
+        "realDebtServiceRatio": 10.7,
+        "futureBurdenRatio": 164.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "20",
+        "prefName": "長野県",
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 147.1,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "21",
+        "prefName": "岐阜県",
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 224.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "22",
+        "prefName": "静岡県",
+        "realDebtServiceRatio": 14.3,
+        "futureBurdenRatio": 234.1,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "23",
+        "prefName": "愛知県",
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 152,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "24",
+        "prefName": "三重県",
+        "realDebtServiceRatio": 11.3,
+        "futureBurdenRatio": 164.4,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "25",
+        "prefName": "滋賀県",
+        "realDebtServiceRatio": 11.2,
+        "futureBurdenRatio": 178.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "26",
+        "prefName": "京都府",
+        "realDebtServiceRatio": 17.1,
+        "futureBurdenRatio": 257.2,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "27",
+        "prefName": "大阪府",
+        "realDebtServiceRatio": 10.2,
+        "futureBurdenRatio": 110.1,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "28",
+        "prefName": "兵庫県",
+        "realDebtServiceRatio": 17.1,
+        "futureBurdenRatio": 311.3,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "29",
+        "prefName": "奈良県",
+        "realDebtServiceRatio": 8.8,
+        "futureBurdenRatio": 102,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "30",
+        "prefName": "和歌山県",
+        "realDebtServiceRatio": 10.8,
+        "futureBurdenRatio": 200.3,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "31",
+        "prefName": "鳥取県",
+        "realDebtServiceRatio": 9.5,
+        "futureBurdenRatio": 132.8,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "32",
+        "prefName": "島根県",
+        "realDebtServiceRatio": 7,
+        "futureBurdenRatio": 157.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "33",
+        "prefName": "岡山県",
+        "realDebtServiceRatio": 10.9,
+        "futureBurdenRatio": 157.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "34",
+        "prefName": "広島県",
+        "realDebtServiceRatio": 14.8,
+        "futureBurdenRatio": 188.7,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "35",
+        "prefName": "山口県",
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 160.8,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "36",
+        "prefName": "徳島県",
+        "realDebtServiceRatio": 12.7,
+        "futureBurdenRatio": 146.6,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "37",
+        "prefName": "香川県",
+        "realDebtServiceRatio": 10.9,
+        "futureBurdenRatio": 159.7,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "38",
+        "prefName": "愛媛県",
+        "realDebtServiceRatio": 11,
+        "futureBurdenRatio": 111.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "39",
+        "prefName": "高知県",
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 178.4,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "40",
+        "prefName": "福岡県",
+        "realDebtServiceRatio": 11.9,
+        "futureBurdenRatio": 245.3,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "41",
+        "prefName": "佐賀県",
+        "realDebtServiceRatio": 10.6,
+        "futureBurdenRatio": 137.2,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "42",
+        "prefName": "長崎県",
+        "realDebtServiceRatio": 11.3,
+        "futureBurdenRatio": 172.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "43",
+        "prefName": "熊本県",
+        "realDebtServiceRatio": 8.9,
+        "futureBurdenRatio": 212.5,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "44",
+        "prefName": "大分県",
+        "realDebtServiceRatio": 10.5,
+        "futureBurdenRatio": 161.9,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "45",
+        "prefName": "宮崎県",
+        "realDebtServiceRatio": 11.6,
+        "futureBurdenRatio": 107.6,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "46",
+        "prefName": "鹿児島県",
+        "realDebtServiceRatio": 11.1,
+        "futureBurdenRatio": 190.1,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      },
+      {
+        "prefCode": "47",
+        "prefName": "沖縄県",
+        "realDebtServiceRatio": 7.5,
+        "futureBurdenRatio": 24.2,
+        "realDeficitRatio": null,
+        "consolidatedDeficitRatio": null
+      }
+    ]
+  },
+  "prefectures": [
+    {
+      "prefCode": "01",
+      "prefName": "北海道",
+      "count": 179,
+      "kinds": {
+        "市": 35,
+        "特別区": 0,
+        "町": 129,
+        "村": 15
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 67
+        },
+        {
+          "type": "Ⅱ－０",
+          "count": 27
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 16
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.23,
+        "currentBalanceRatio": 88,
+        "realDebtServiceRatio": 9,
+        "futureBurdenRatio": 34.2,
+        "realBalanceRatio": 4.3
+      },
+      "fsiRange": [
+        0.08,
+        1.39
+      ],
+      "cbrRange": [
+        52.8,
+        125.6
+      ],
+      "cbrAtOrAbove95": 22,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 86,
+      "futureBurdenValued": 93,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 60,
+        "currentBalanceRatio": 68,
+        "realDebtServiceRatio": 112
+      },
+      "cbrRose2022to2024": 114,
+      "cbrMedian2022": 86.3,
+      "correlationFsiCbr": 0.07,
+      "own": {
+        "realDebtServiceRatio": 20,
+        "futureBurdenRatio": 307
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "02",
+      "prefName": "青森県",
+      "count": 40,
+      "kinds": {
+        "市": 10,
+        "特別区": 0,
+        "町": 22,
+        "村": 8
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 10
+        },
+        {
+          "type": "Ⅱ－０",
+          "count": 8
+        },
+        {
+          "type": "Ⅲ－０",
+          "count": 5
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.29,
+        "currentBalanceRatio": 92.25,
+        "realDebtServiceRatio": 9.45,
+        "futureBurdenRatio": 61.5,
+        "realBalanceRatio": 4.35
+      },
+      "fsiRange": [
+        0.1,
+        1.68
+      ],
+      "cbrRange": [
+        72.1,
+        99.3
+      ],
+      "cbrAtOrAbove95": 3,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 19,
+      "futureBurdenValued": 21,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 15,
+        "currentBalanceRatio": 19,
+        "realDebtServiceRatio": 25
+      },
+      "cbrRose2022to2024": 27,
+      "cbrMedian2022": 90.55,
+      "correlationFsiCbr": 0.12,
+      "own": {
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 58
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "03",
+      "prefName": "岩手県",
+      "count": 33,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 15,
+        "村": 4
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 5
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.34,
+        "currentBalanceRatio": 93.9,
+        "realDebtServiceRatio": 10.4,
+        "futureBurdenRatio": 43.1,
+        "realBalanceRatio": 5.7
+      },
+      "fsiRange": [
+        0.14,
+        0.95
+      ],
+      "cbrRange": [
+        81.2,
+        99.6
+      ],
+      "cbrAtOrAbove95": 11,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 12,
+      "futureBurdenValued": 21,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 10,
+        "currentBalanceRatio": 25,
+        "realDebtServiceRatio": 26
+      },
+      "cbrRose2022to2024": 24,
+      "cbrMedian2022": 91.8,
+      "correlationFsiCbr": 0.1,
+      "own": {
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 196.8
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "04",
+      "prefName": "宮城県",
+      "count": 35,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 20,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 7
+        },
+        {
+          "type": "Ⅴ－２",
+          "count": 6
+        },
+        {
+          "type": "Ⅱ－３",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.49,
+        "currentBalanceRatio": 95.3,
+        "realDebtServiceRatio": 6.7,
+        "futureBurdenRatio": 45.35,
+        "realBalanceRatio": 5.1
+      },
+      "fsiRange": [
+        0.28,
+        1.06
+      ],
+      "cbrRange": [
+        84.3,
+        103.2
+      ],
+      "cbrAtOrAbove95": 18,
+      "cbrAtOrAbove100": 6,
+      "futureBurdenDash": 23,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 18,
+        "currentBalanceRatio": 30,
+        "realDebtServiceRatio": 12
+      },
+      "cbrRose2022to2024": 30,
+      "cbrMedian2022": 92.6,
+      "correlationFsiCbr": 0.34,
+      "own": {
+        "realDebtServiceRatio": 10,
+        "futureBurdenRatio": 130.8
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "05",
+      "prefName": "秋田県",
+      "count": 25,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 9,
+        "村": 3
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 6
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 4
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.32,
+        "currentBalanceRatio": 93.3,
+        "realDebtServiceRatio": 8.4,
+        "futureBurdenRatio": 49.1,
+        "realBalanceRatio": 6.8
+      },
+      "fsiRange": [
+        0.12,
+        0.65
+      ],
+      "cbrRange": [
+        79.2,
+        99.7
+      ],
+      "cbrAtOrAbove95": 6,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 9,
+      "futureBurdenValued": 16,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 4,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 19,
+      "cbrMedian2022": 91.9,
+      "correlationFsiCbr": 0.4,
+      "own": {
+        "realDebtServiceRatio": 14.3,
+        "futureBurdenRatio": 232.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "06",
+      "prefName": "山形県",
+      "count": 35,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 19,
+        "村": 3
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 9
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 6
+        },
+        {
+          "type": "Ⅲ－１",
+          "count": 5
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.31,
+        "currentBalanceRatio": 91.6,
+        "realDebtServiceRatio": 10.3,
+        "futureBurdenRatio": 42.25,
+        "realBalanceRatio": 7.8
+      },
+      "fsiRange": [
+        0.15,
+        0.74
+      ],
+      "cbrRange": [
+        79.5,
+        98.8
+      ],
+      "cbrAtOrAbove95": 7,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 13,
+      "futureBurdenValued": 22,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 7,
+        "currentBalanceRatio": 23,
+        "realDebtServiceRatio": 25
+      },
+      "cbrRose2022to2024": 20,
+      "cbrMedian2022": 90.3,
+      "correlationFsiCbr": 0.4,
+      "own": {
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 212.2
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "07",
+      "prefName": "福島県",
+      "count": 59,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 31,
+        "村": 15
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 17
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 9
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 8
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.37,
+        "currentBalanceRatio": 90,
+        "realDebtServiceRatio": 6.9,
+        "futureBurdenRatio": 48.4,
+        "realBalanceRatio": 8.1
+      },
+      "fsiRange": [
+        0.09,
+        1.59
+      ],
+      "cbrRange": [
+        57.3,
+        127.4
+      ],
+      "cbrAtOrAbove95": 10,
+      "cbrAtOrAbove100": 3,
+      "futureBurdenDash": 36,
+      "futureBurdenValued": 23,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 37,
+        "currentBalanceRatio": 29,
+        "realDebtServiceRatio": 24
+      },
+      "cbrRose2022to2024": 41,
+      "cbrMedian2022": 87.6,
+      "correlationFsiCbr": -0.29,
+      "own": {
+        "realDebtServiceRatio": 6,
+        "futureBurdenRatio": 115.3
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "08",
+      "prefName": "茨城県",
+      "count": 44,
+      "kinds": {
+        "市": 32,
+        "特別区": 0,
+        "町": 10,
+        "村": 2
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 5
+        },
+        {
+          "type": "Ⅱ－３",
+          "count": 5
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.66,
+        "currentBalanceRatio": 93,
+        "realDebtServiceRatio": 7.05,
+        "futureBurdenRatio": 38.7,
+        "realBalanceRatio": 7.3
+      },
+      "fsiRange": [
+        0.32,
+        1.36
+      ],
+      "cbrRange": [
+        84.1,
+        99.9
+      ],
+      "cbrAtOrAbove95": 12,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 15,
+      "futureBurdenValued": 29,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 33,
+        "currentBalanceRatio": 22,
+        "realDebtServiceRatio": 16
+      },
+      "cbrRose2022to2024": 35,
+      "cbrMedian2022": 90.75,
+      "correlationFsiCbr": 0.51,
+      "own": {
+        "realDebtServiceRatio": 9.6,
+        "futureBurdenRatio": 157.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "09",
+      "prefName": "栃木県",
+      "count": 25,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 11,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅲ－１",
+          "count": 5
+        },
+        {
+          "type": "Ⅴ－１",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.69,
+        "currentBalanceRatio": 91.4,
+        "realDebtServiceRatio": 6.8,
+        "futureBurdenRatio": 23.35,
+        "realBalanceRatio": 9
+      },
+      "fsiRange": [
+        0.37,
+        0.98
+      ],
+      "cbrRange": [
+        80.3,
+        98.5
+      ],
+      "cbrAtOrAbove95": 6,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 17,
+      "futureBurdenValued": 8,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 16,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 8
+      },
+      "cbrRose2022to2024": 20,
+      "cbrMedian2022": 89.6,
+      "correlationFsiCbr": 0.03,
+      "own": {
+        "realDebtServiceRatio": 9.4,
+        "futureBurdenRatio": 102.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "10",
+      "prefName": "群馬県",
+      "count": 35,
+      "kinds": {
+        "市": 12,
+        "特別区": 0,
+        "町": 15,
+        "村": 8
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 5
+        },
+        {
+          "type": "Ⅲ－１",
+          "count": 5
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.58,
+        "currentBalanceRatio": 94.1,
+        "realDebtServiceRatio": 6.3,
+        "futureBurdenRatio": 35.5,
+        "realBalanceRatio": 6.7
+      },
+      "fsiRange": [
+        0.13,
+        0.94
+      ],
+      "cbrRange": [
+        79,
+        129.8
+      ],
+      "cbrAtOrAbove95": 15,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 24,
+      "futureBurdenValued": 11,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 26,
+        "currentBalanceRatio": 25,
+        "realDebtServiceRatio": 9
+      },
+      "cbrRose2022to2024": 27,
+      "cbrMedian2022": 91,
+      "correlationFsiCbr": 0.42,
+      "own": {
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 130
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "11",
+      "prefName": "埼玉県",
+      "count": 63,
+      "kinds": {
+        "市": 40,
+        "特別区": 0,
+        "町": 22,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－３",
+          "count": 14
+        },
+        {
+          "type": "Ⅲ－３",
+          "count": 9
+        },
+        {
+          "type": "Ⅴ－２",
+          "count": 8
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.76,
+        "currentBalanceRatio": 92.4,
+        "realDebtServiceRatio": 5.5,
+        "futureBurdenRatio": 21.05,
+        "realBalanceRatio": 9.1
+      },
+      "fsiRange": [
+        0.18,
+        1.22
+      ],
+      "cbrRange": [
+        78.5,
+        100.7
+      ],
+      "cbrAtOrAbove95": 14,
+      "cbrAtOrAbove100": 2,
+      "futureBurdenDash": 29,
+      "futureBurdenValued": 34,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 45,
+        "currentBalanceRatio": 26,
+        "realDebtServiceRatio": 29
+      },
+      "cbrRose2022to2024": 50,
+      "cbrMedian2022": 90.8,
+      "correlationFsiCbr": 0.45,
+      "own": {
+        "realDebtServiceRatio": 11,
+        "futureBurdenRatio": 146.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "12",
+      "prefName": "千葉県",
+      "count": 54,
+      "kinds": {
+        "市": 37,
+        "特別区": 0,
+        "町": 16,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅳ－３",
+          "count": 9
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 8
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 5
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.64,
+        "currentBalanceRatio": 92.7,
+        "realDebtServiceRatio": 6.05,
+        "futureBurdenRatio": 32.15,
+        "realBalanceRatio": 6.55
+      },
+      "fsiRange": [
+        0.27,
+        1.48
+      ],
+      "cbrRange": [
+        74.5,
+        102.1
+      ],
+      "cbrAtOrAbove95": 17,
+      "cbrAtOrAbove100": 2,
+      "futureBurdenDash": 24,
+      "futureBurdenValued": 30,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 44,
+        "currentBalanceRatio": 28,
+        "realDebtServiceRatio": 16
+      },
+      "cbrRose2022to2024": 44,
+      "cbrMedian2022": 90.95,
+      "correlationFsiCbr": -0.09,
+      "own": {
+        "realDebtServiceRatio": 7.6,
+        "futureBurdenRatio": 101.3
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "13",
+      "prefName": "東京都",
+      "count": 62,
+      "kinds": {
+        "市": 26,
+        "特別区": 23,
+        "町": 5,
+        "村": 8
+      },
+      "topTypes": [
+        {
+          "type": "特別区",
+          "count": 23
+        },
+        {
+          "type": "Ⅳ－３",
+          "count": 10
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 9
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.68,
+        "currentBalanceRatio": 85,
+        "realDebtServiceRatio": 0.7,
+        "futureBurdenRatio": 17.95,
+        "realBalanceRatio": 7.15
+      },
+      "fsiRange": [
+        0.11,
+        1.57
+      ],
+      "cbrRange": [
+        64.6,
+        99.3
+      ],
+      "cbrAtOrAbove95": 9,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 54,
+      "futureBurdenValued": 8,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 42,
+        "currentBalanceRatio": 25,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 44,
+      "cbrMedian2022": 82.95,
+      "correlationFsiCbr": 0.29,
+      "own": {
+        "realDebtServiceRatio": 1.2,
+        "futureBurdenRatio": 13.6
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "14",
+      "prefName": "神奈川県",
+      "count": 33,
+      "kinds": {
+        "市": 19,
+        "特別区": 0,
+        "町": 13,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅴ－２",
+          "count": 5
+        },
+        {
+          "type": "施行時特例市",
+          "count": 5
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.83,
+        "currentBalanceRatio": 96.7,
+        "realDebtServiceRatio": 4.9,
+        "futureBurdenRatio": 36.2,
+        "realBalanceRatio": 7.4
+      },
+      "fsiRange": [
+        0.38,
+        1.3
+      ],
+      "cbrRange": [
+        81.8,
+        101.5
+      ],
+      "cbrAtOrAbove95": 22,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 10,
+      "futureBurdenValued": 23,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 28,
+        "currentBalanceRatio": 24,
+        "realDebtServiceRatio": 13
+      },
+      "cbrRose2022to2024": 24,
+      "cbrMedian2022": 94.4,
+      "correlationFsiCbr": 0.26,
+      "own": {
+        "realDebtServiceRatio": 8.6,
+        "futureBurdenRatio": 54.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "15",
+      "prefName": "新潟県",
+      "count": 30,
+      "kinds": {
+        "市": 20,
+        "特別区": 0,
+        "町": 6,
+        "村": 4
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 6
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 6
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 5
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.43,
+        "currentBalanceRatio": 93.1,
+        "realDebtServiceRatio": 10.5,
+        "futureBurdenRatio": 61.8,
+        "realBalanceRatio": 7.45
+      },
+      "fsiRange": [
+        0.09,
+        1.45
+      ],
+      "cbrRange": [
+        70.5,
+        98.6
+      ],
+      "cbrAtOrAbove95": 7,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 5,
+      "futureBurdenValued": 25,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 8,
+        "currentBalanceRatio": 13,
+        "realDebtServiceRatio": 25
+      },
+      "cbrRose2022to2024": 19,
+      "cbrMedian2022": 90.25,
+      "correlationFsiCbr": -0.35,
+      "own": {
+        "realDebtServiceRatio": 18.6,
+        "futureBurdenRatio": 287
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "16",
+      "prefName": "富山県",
+      "count": 15,
+      "kinds": {
+        "市": 10,
+        "特別区": 0,
+        "町": 4,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 8
+        },
+        {
+          "type": "Ⅴ－１",
+          "count": 2
+        },
+        {
+          "type": "Ⅱ－３",
+          "count": 1
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.56,
+        "currentBalanceRatio": 89.5,
+        "realDebtServiceRatio": 11,
+        "futureBurdenRatio": 58.55,
+        "realBalanceRatio": 6.6
+      },
+      "fsiRange": [
+        0.32,
+        0.8
+      ],
+      "cbrRange": [
+        85.5,
+        96.3
+      ],
+      "cbrAtOrAbove95": 1,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 3,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 7,
+        "currentBalanceRatio": 4,
+        "realDebtServiceRatio": 14
+      },
+      "cbrRose2022to2024": 14,
+      "cbrMedian2022": 88.9,
+      "correlationFsiCbr": -0.23,
+      "own": {
+        "realDebtServiceRatio": 13.9,
+        "futureBurdenRatio": 203
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "17",
+      "prefName": "石川県",
+      "count": 19,
+      "kinds": {
+        "市": 11,
+        "特別区": 0,
+        "町": 8,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 2
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.5,
+        "currentBalanceRatio": 93.4,
+        "realDebtServiceRatio": 8.2,
+        "futureBurdenRatio": 50.2,
+        "realBalanceRatio": 4.7
+      },
+      "fsiRange": [
+        0.19,
+        0.85
+      ],
+      "cbrRange": [
+        87.4,
+        99.2
+      ],
+      "cbrAtOrAbove95": 3,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 5,
+      "futureBurdenValued": 14,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 5,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 12
+      },
+      "cbrRose2022to2024": 14,
+      "cbrMedian2022": 91.3,
+      "correlationFsiCbr": -0.12,
+      "own": {
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 182
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "18",
+      "prefName": "福井県",
+      "count": 17,
+      "kinds": {
+        "市": 9,
+        "特別区": 0,
+        "町": 8,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 5
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅲ－２",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.55,
+        "currentBalanceRatio": 93.5,
+        "realDebtServiceRatio": 8.3,
+        "futureBurdenRatio": 35.5,
+        "realBalanceRatio": 7.6
+      },
+      "fsiRange": [
+        0.14,
+        1.65
+      ],
+      "cbrRange": [
+        60.6,
+        99.5
+      ],
+      "cbrAtOrAbove95": 7,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 8,
+      "futureBurdenValued": 9,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 9,
+        "currentBalanceRatio": 11,
+        "realDebtServiceRatio": 9
+      },
+      "cbrRose2022to2024": 11,
+      "cbrMedian2022": 91.9,
+      "correlationFsiCbr": -0.77,
+      "own": {
+        "realDebtServiceRatio": 11.6,
+        "futureBurdenRatio": 146.6
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "19",
+      "prefName": "山梨県",
+      "count": 27,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 8,
+        "村": 6
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 9
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 6
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.48,
+        "currentBalanceRatio": 90.1,
+        "realDebtServiceRatio": 8.4,
+        "futureBurdenRatio": 29.1,
+        "realBalanceRatio": 9.1
+      },
+      "fsiRange": [
+        0.07,
+        1.2
+      ],
+      "cbrRange": [
+        74.8,
+        97.8
+      ],
+      "cbrAtOrAbove95": 3,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 18,
+      "futureBurdenValued": 9,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 15,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 15
+      },
+      "cbrRose2022to2024": 23,
+      "cbrMedian2022": 86.7,
+      "correlationFsiCbr": 0.05,
+      "own": {
+        "realDebtServiceRatio": 10.7,
+        "futureBurdenRatio": 164.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "20",
+      "prefName": "長野県",
+      "count": 77,
+      "kinds": {
+        "市": 19,
+        "特別区": 0,
+        "町": 23,
+        "村": 35
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 15
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 14
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 13
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.33,
+        "currentBalanceRatio": 85.1,
+        "realDebtServiceRatio": 7.8,
+        "futureBurdenRatio": 30.85,
+        "realBalanceRatio": 5.5
+      },
+      "fsiRange": [
+        0.11,
+        1.6
+      ],
+      "cbrRange": [
+        63.1,
+        95.2
+      ],
+      "cbrAtOrAbove95": 1,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 57,
+      "futureBurdenValued": 20,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 49,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 34
+      },
+      "cbrRose2022to2024": 56,
+      "cbrMedian2022": 84,
+      "correlationFsiCbr": 0.1,
+      "own": {
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 147.1
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "21",
+      "prefName": "岐阜県",
+      "count": 42,
+      "kinds": {
+        "市": 21,
+        "特別区": 0,
+        "町": 19,
+        "村": 2
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 9
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 7
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.57,
+        "currentBalanceRatio": 89.05,
+        "realDebtServiceRatio": 6.7,
+        "futureBurdenRatio": 34.2,
+        "realBalanceRatio": 7.35
+      },
+      "fsiRange": [
+        0.16,
+        0.88
+      ],
+      "cbrRange": [
+        70.5,
+        99.1
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 28,
+      "futureBurdenValued": 14,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 24,
+        "currentBalanceRatio": 8,
+        "realDebtServiceRatio": 18
+      },
+      "cbrRose2022to2024": 31,
+      "cbrMedian2022": 87.3,
+      "correlationFsiCbr": 0.24,
+      "own": {
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 224.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "22",
+      "prefName": "静岡県",
+      "count": 35,
+      "kinds": {
+        "市": 23,
+        "特別区": 0,
+        "町": 12,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 8
+        },
+        {
+          "type": "Ⅲ－２",
+          "count": 5
+        },
+        {
+          "type": "Ⅰ－３",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.81,
+        "currentBalanceRatio": 89.8,
+        "realDebtServiceRatio": 5.7,
+        "futureBurdenRatio": 20.7,
+        "realBalanceRatio": 7
+      },
+      "fsiRange": [
+        0.26,
+        1.16
+      ],
+      "cbrRange": [
+        81.7,
+        95.5
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 14,
+      "futureBurdenValued": 21,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 29,
+        "currentBalanceRatio": 7,
+        "realDebtServiceRatio": 9
+      },
+      "cbrRose2022to2024": 30,
+      "cbrMedian2022": 87.6,
+      "correlationFsiCbr": 0.32,
+      "own": {
+        "realDebtServiceRatio": 14.3,
+        "futureBurdenRatio": 234.1
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "23",
+      "prefName": "愛知県",
+      "count": 54,
+      "kinds": {
+        "市": 38,
+        "特別区": 0,
+        "町": 14,
+        "村": 2
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 12
+        },
+        {
+          "type": "Ⅱ－３",
+          "count": 6
+        },
+        {
+          "type": "Ⅴ－２",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.89,
+        "currentBalanceRatio": 91.3,
+        "realDebtServiceRatio": 2.55,
+        "futureBurdenRatio": 21.6,
+        "realBalanceRatio": 7.2
+      },
+      "fsiRange": [
+        0.18,
+        1.99
+      ],
+      "cbrRange": [
+        65,
+        101.2
+      ],
+      "cbrAtOrAbove95": 8,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 31,
+      "futureBurdenValued": 23,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 50,
+        "currentBalanceRatio": 19,
+        "realDebtServiceRatio": 5
+      },
+      "cbrRose2022to2024": 48,
+      "cbrMedian2022": 88.35,
+      "correlationFsiCbr": -0.53,
+      "own": {
+        "realDebtServiceRatio": 13.4,
+        "futureBurdenRatio": 152
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "24",
+      "prefName": "三重県",
+      "count": 29,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 15,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅲ－２",
+          "count": 4
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅴ－１",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.53,
+        "currentBalanceRatio": 89.3,
+        "realDebtServiceRatio": 7.1,
+        "futureBurdenRatio": 22.5,
+        "realBalanceRatio": 5.3
+      },
+      "fsiRange": [
+        0.19,
+        1.16
+      ],
+      "cbrRange": [
+        66.6,
+        103
+      ],
+      "cbrAtOrAbove95": 8,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 17,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 16,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 12
+      },
+      "cbrRose2022to2024": 20,
+      "cbrMedian2022": 89.3,
+      "correlationFsiCbr": -0.05,
+      "own": {
+        "realDebtServiceRatio": 11.3,
+        "futureBurdenRatio": 164.4
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "25",
+      "prefName": "滋賀県",
+      "count": 19,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 6,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 6
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅲ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.64,
+        "currentBalanceRatio": 92.8,
+        "realDebtServiceRatio": 5.8,
+        "futureBurdenRatio": 32.35,
+        "realBalanceRatio": 5.1
+      },
+      "fsiRange": [
+        0.36,
+        0.99
+      ],
+      "cbrRange": [
+        80.4,
+        97.4
+      ],
+      "cbrAtOrAbove95": 3,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 11,
+      "futureBurdenValued": 8,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 10,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 6
+      },
+      "cbrRose2022to2024": 16,
+      "cbrMedian2022": 89.2,
+      "correlationFsiCbr": -0.12,
+      "own": {
+        "realDebtServiceRatio": 11.2,
+        "futureBurdenRatio": 178.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "26",
+      "prefName": "京都府",
+      "count": 26,
+      "kinds": {
+        "市": 15,
+        "特別区": 0,
+        "町": 10,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－３",
+          "count": 8
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.57,
+        "currentBalanceRatio": 95.85,
+        "realDebtServiceRatio": 9.95,
+        "futureBurdenRatio": 65.35,
+        "realBalanceRatio": 2.75
+      },
+      "fsiRange": [
+        0.1,
+        1.16
+      ],
+      "cbrRange": [
+        79.6,
+        104.6
+      ],
+      "cbrAtOrAbove95": 14,
+      "cbrAtOrAbove100": 3,
+      "futureBurdenDash": 10,
+      "futureBurdenValued": 16,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 10,
+        "currentBalanceRatio": 16,
+        "realDebtServiceRatio": 17
+      },
+      "cbrRose2022to2024": 21,
+      "cbrMedian2022": 93.3,
+      "correlationFsiCbr": 0.03,
+      "own": {
+        "realDebtServiceRatio": 17.1,
+        "futureBurdenRatio": 257.2
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "27",
+      "prefName": "大阪府",
+      "count": 43,
+      "kinds": {
+        "市": 33,
+        "特別区": 0,
+        "町": 9,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－３",
+          "count": 11
+        },
+        {
+          "type": "Ⅲ－３",
+          "count": 10
+        },
+        {
+          "type": "中核市",
+          "count": 7
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.67,
+        "currentBalanceRatio": 96.8,
+        "realDebtServiceRatio": 4,
+        "futureBurdenRatio": 30.7,
+        "realBalanceRatio": 2.1
+      },
+      "fsiRange": [
+        0.25,
+        1.28
+      ],
+      "cbrRange": [
+        70.8,
+        103
+      ],
+      "cbrAtOrAbove95": 29,
+      "cbrAtOrAbove100": 7,
+      "futureBurdenDash": 31,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 16,
+        "currentBalanceRatio": 34,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 29,
+      "cbrMedian2022": 94.9,
+      "correlationFsiCbr": -0.24,
+      "own": {
+        "realDebtServiceRatio": 10.2,
+        "futureBurdenRatio": 110.1
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "28",
+      "prefName": "兵庫県",
+      "count": 41,
+      "kinds": {
+        "市": 29,
+        "特別区": 0,
+        "町": 12,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 7
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 4
+        },
+        {
+          "type": "中核市",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.62,
+        "currentBalanceRatio": 93.6,
+        "realDebtServiceRatio": 8,
+        "futureBurdenRatio": 38.3,
+        "realBalanceRatio": 3.1
+      },
+      "fsiRange": [
+        0.23,
+        1.09
+      ],
+      "cbrRange": [
+        83.6,
+        98.7
+      ],
+      "cbrAtOrAbove95": 12,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 18,
+      "futureBurdenValued": 23,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 18,
+        "currentBalanceRatio": 23,
+        "realDebtServiceRatio": 26
+      },
+      "cbrRose2022to2024": 29,
+      "cbrMedian2022": 92.3,
+      "correlationFsiCbr": 0.13,
+      "own": {
+        "realDebtServiceRatio": 17.1,
+        "futureBurdenRatio": 311.3
+      },
+      "needsOwnerReview": true
+    },
+    {
+      "prefCode": "29",
+      "prefName": "奈良県",
+      "count": 39,
+      "kinds": {
+        "市": 12,
+        "特別区": 0,
+        "町": 15,
+        "村": 12
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 11
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 7
+        },
+        {
+          "type": "Ⅴ－２",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.38,
+        "currentBalanceRatio": 92.2,
+        "realDebtServiceRatio": 8,
+        "futureBurdenRatio": 49.7,
+        "realBalanceRatio": 6.8
+      },
+      "fsiRange": [
+        0.12,
+        0.72
+      ],
+      "cbrRange": [
+        76.1,
+        99.8
+      ],
+      "cbrAtOrAbove95": 10,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 17,
+      "futureBurdenValued": 22,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 6,
+        "currentBalanceRatio": 19,
+        "realDebtServiceRatio": 23
+      },
+      "cbrRose2022to2024": 28,
+      "cbrMedian2022": 90.7,
+      "correlationFsiCbr": 0.46,
+      "own": {
+        "realDebtServiceRatio": 8.8,
+        "futureBurdenRatio": 102
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "30",
+      "prefName": "和歌山県",
+      "count": 30,
+      "kinds": {
+        "市": 9,
+        "特別区": 0,
+        "町": 20,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 5
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 4
+        },
+        {
+          "type": "Ⅱ－０",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.33,
+        "currentBalanceRatio": 94.15,
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 33,
+        "realBalanceRatio": 5.9
+      },
+      "fsiRange": [
+        0.13,
+        0.76
+      ],
+      "cbrRange": [
+        77.7,
+        102.8
+      ],
+      "cbrAtOrAbove95": 13,
+      "cbrAtOrAbove100": 2,
+      "futureBurdenDash": 18,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 13,
+        "currentBalanceRatio": 23,
+        "realDebtServiceRatio": 21
+      },
+      "cbrRose2022to2024": 18,
+      "cbrMedian2022": 92.15,
+      "correlationFsiCbr": 0.26,
+      "own": {
+        "realDebtServiceRatio": 10.8,
+        "futureBurdenRatio": 200.3
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "31",
+      "prefName": "鳥取県",
+      "count": 19,
+      "kinds": {
+        "市": 4,
+        "特別区": 0,
+        "町": 14,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅲ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.27,
+        "currentBalanceRatio": 92.3,
+        "realDebtServiceRatio": 9.3,
+        "futureBurdenRatio": 36.3,
+        "realBalanceRatio": 4.3
+      },
+      "fsiRange": [
+        0.14,
+        0.65
+      ],
+      "cbrRange": [
+        81.1,
+        99.6
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 6,
+      "futureBurdenValued": 13,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 5,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 14
+      },
+      "cbrRose2022to2024": 16,
+      "cbrMedian2022": 88.9,
+      "correlationFsiCbr": -0.2,
+      "own": {
+        "realDebtServiceRatio": 9.5,
+        "futureBurdenRatio": 132.8
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "32",
+      "prefName": "島根県",
+      "count": 19,
+      "kinds": {
+        "市": 8,
+        "特別区": 0,
+        "町": 10,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－２",
+          "count": 6
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 2
+        },
+        {
+          "type": "Ⅰ－３",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.19,
+        "currentBalanceRatio": 93.6,
+        "realDebtServiceRatio": 11.1,
+        "futureBurdenRatio": 72.8,
+        "realBalanceRatio": 3.1
+      },
+      "fsiRange": [
+        0.07,
+        0.57
+      ],
+      "cbrRange": [
+        82.5,
+        97.6
+      ],
+      "cbrAtOrAbove95": 3,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 1,
+      "futureBurdenValued": 18,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 0,
+        "currentBalanceRatio": 11,
+        "realDebtServiceRatio": 18
+      },
+      "cbrRose2022to2024": 14,
+      "cbrMedian2022": 89.8,
+      "correlationFsiCbr": -0.08,
+      "own": {
+        "realDebtServiceRatio": 7,
+        "futureBurdenRatio": 157.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "33",
+      "prefName": "岡山県",
+      "count": 27,
+      "kinds": {
+        "市": 15,
+        "特別区": 0,
+        "町": 10,
+        "村": 2
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 7
+        },
+        {
+          "type": "Ⅲ－１",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.4,
+        "currentBalanceRatio": 89.2,
+        "realDebtServiceRatio": 8.1,
+        "futureBurdenRatio": 28.8,
+        "realBalanceRatio": 7
+      },
+      "fsiRange": [
+        0.12,
+        0.82
+      ],
+      "cbrRange": [
+        81.8,
+        98.4
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 17,
+      "futureBurdenValued": 10,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 9,
+        "currentBalanceRatio": 7,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 21,
+      "cbrMedian2022": 86.9,
+      "correlationFsiCbr": 0.05,
+      "own": {
+        "realDebtServiceRatio": 10.9,
+        "futureBurdenRatio": 157.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "34",
+      "prefName": "広島県",
+      "count": 23,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 9,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.52,
+        "currentBalanceRatio": 93.7,
+        "realDebtServiceRatio": 8.1,
+        "futureBurdenRatio": 44.7,
+        "realBalanceRatio": 2.7
+      },
+      "fsiRange": [
+        0.2,
+        0.86
+      ],
+      "cbrRange": [
+        81.2,
+        98.6
+      ],
+      "cbrAtOrAbove95": 10,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 9,
+      "futureBurdenValued": 14,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 7,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 16
+      },
+      "cbrRose2022to2024": 16,
+      "cbrMedian2022": 94.4,
+      "correlationFsiCbr": -0.13,
+      "own": {
+        "realDebtServiceRatio": 14.8,
+        "futureBurdenRatio": 188.7
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "35",
+      "prefName": "山口県",
+      "count": 19,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 6,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅲ－２",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.54,
+        "currentBalanceRatio": 95.3,
+        "realDebtServiceRatio": 8.3,
+        "futureBurdenRatio": 42,
+        "realBalanceRatio": 5.8
+      },
+      "fsiRange": [
+        0.11,
+        0.83
+      ],
+      "cbrRange": [
+        76.4,
+        98.4
+      ],
+      "cbrAtOrAbove95": 10,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 6,
+      "futureBurdenValued": 13,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 8,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 15,
+      "cbrMedian2022": 93.8,
+      "correlationFsiCbr": 0.32,
+      "own": {
+        "realDebtServiceRatio": 9.2,
+        "futureBurdenRatio": 160.8
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "36",
+      "prefName": "徳島県",
+      "count": 24,
+      "kinds": {
+        "市": 8,
+        "特別区": 0,
+        "町": 15,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 4
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.33,
+        "currentBalanceRatio": 92.8,
+        "realDebtServiceRatio": 6.6,
+        "futureBurdenRatio": 33.2,
+        "realBalanceRatio": 5.35
+      },
+      "fsiRange": [
+        0.15,
+        0.82
+      ],
+      "cbrRange": [
+        77.8,
+        99.9
+      ],
+      "cbrAtOrAbove95": 8,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 17,
+      "futureBurdenValued": 7,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 11,
+        "currentBalanceRatio": 15,
+        "realDebtServiceRatio": 7
+      },
+      "cbrRose2022to2024": 20,
+      "cbrMedian2022": 90.25,
+      "correlationFsiCbr": 0.08,
+      "own": {
+        "realDebtServiceRatio": 12.7,
+        "futureBurdenRatio": 146.6
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "37",
+      "prefName": "香川県",
+      "count": 17,
+      "kinds": {
+        "市": 8,
+        "特別区": 0,
+        "町": 9,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅲ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 2
+        },
+        {
+          "type": "Ⅰ－３",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.49,
+        "currentBalanceRatio": 91.4,
+        "realDebtServiceRatio": 8,
+        "futureBurdenRatio": 26.9,
+        "realBalanceRatio": 6.9
+      },
+      "fsiRange": [
+        0.29,
+        0.78
+      ],
+      "cbrRange": [
+        79.1,
+        98.3
+      ],
+      "cbrAtOrAbove95": 5,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 9,
+      "futureBurdenValued": 8,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 5,
+        "currentBalanceRatio": 10,
+        "realDebtServiceRatio": 10
+      },
+      "cbrRose2022to2024": 11,
+      "cbrMedian2022": 90.5,
+      "correlationFsiCbr": -0.07,
+      "own": {
+        "realDebtServiceRatio": 10.9,
+        "futureBurdenRatio": 159.7
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "38",
+      "prefName": "愛媛県",
+      "count": 20,
+      "kinds": {
+        "市": 11,
+        "特別区": 0,
+        "町": 9,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 4
+        },
+        {
+          "type": "Ⅱ－０",
+          "count": 2
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.38,
+        "currentBalanceRatio": 91.4,
+        "realDebtServiceRatio": 8,
+        "futureBurdenRatio": 35.4,
+        "realBalanceRatio": 7.15
+      },
+      "fsiRange": [
+        0.15,
+        0.77
+      ],
+      "cbrRange": [
+        86.2,
+        100.5
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 7,
+      "futureBurdenValued": 13,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 6,
+        "currentBalanceRatio": 8,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 16,
+      "cbrMedian2022": 89.45,
+      "correlationFsiCbr": -0.18,
+      "own": {
+        "realDebtServiceRatio": 11,
+        "futureBurdenRatio": 111.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "39",
+      "prefName": "高知県",
+      "count": 34,
+      "kinds": {
+        "市": 11,
+        "特別区": 0,
+        "町": 17,
+        "村": 6
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 12
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 11
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.2,
+        "currentBalanceRatio": 92.4,
+        "realDebtServiceRatio": 9.15,
+        "futureBurdenRatio": 34.9,
+        "realBalanceRatio": 3.2
+      },
+      "fsiRange": [
+        0.11,
+        0.63
+      ],
+      "cbrRange": [
+        77.6,
+        99.5
+      ],
+      "cbrAtOrAbove95": 9,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 22,
+      "futureBurdenValued": 12,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 11,
+        "currentBalanceRatio": 23,
+        "realDebtServiceRatio": 21
+      },
+      "cbrRose2022to2024": 31,
+      "cbrMedian2022": 88.75,
+      "correlationFsiCbr": 0.13,
+      "own": {
+        "realDebtServiceRatio": 12.3,
+        "futureBurdenRatio": 178.4
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "40",
+      "prefName": "福岡県",
+      "count": 60,
+      "kinds": {
+        "市": 29,
+        "特別区": 0,
+        "町": 29,
+        "村": 2
+      },
+      "topTypes": [
+        {
+          "type": "Ⅴ－２",
+          "count": 10
+        },
+        {
+          "type": "Ⅱ－３",
+          "count": 7
+        },
+        {
+          "type": "Ⅱ－１",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.52,
+        "currentBalanceRatio": 92.15,
+        "realDebtServiceRatio": 6.85,
+        "futureBurdenRatio": 20.1,
+        "realBalanceRatio": 6.3
+      },
+      "fsiRange": [
+        0.12,
+        1.31
+      ],
+      "cbrRange": [
+        80.1,
+        105.8
+      ],
+      "cbrAtOrAbove95": 15,
+      "cbrAtOrAbove100": 1,
+      "futureBurdenDash": 43,
+      "futureBurdenValued": 17,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 25,
+        "currentBalanceRatio": 31,
+        "realDebtServiceRatio": 24
+      },
+      "cbrRose2022to2024": 46,
+      "cbrMedian2022": 90.85,
+      "correlationFsiCbr": -0.29,
+      "own": {
+        "realDebtServiceRatio": 11.9,
+        "futureBurdenRatio": 245.3
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "41",
+      "prefName": "佐賀県",
+      "count": 20,
+      "kinds": {
+        "市": 10,
+        "特別区": 0,
+        "町": 10,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－２",
+          "count": 4
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅳ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.43,
+        "currentBalanceRatio": 92.35,
+        "realDebtServiceRatio": 9.25,
+        "futureBurdenRatio": 67.55,
+        "realBalanceRatio": 5.85
+      },
+      "fsiRange": [
+        0.26,
+        1.42
+      ],
+      "cbrRange": [
+        83,
+        98.5
+      ],
+      "cbrAtOrAbove95": 4,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 16,
+      "futureBurdenValued": 4,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 9,
+        "currentBalanceRatio": 11,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 14,
+      "cbrMedian2022": 89.85,
+      "correlationFsiCbr": -0.55,
+      "own": {
+        "realDebtServiceRatio": 10.6,
+        "futureBurdenRatio": 137.2
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "42",
+      "prefName": "長崎県",
+      "count": 21,
+      "kinds": {
+        "市": 13,
+        "特別区": 0,
+        "町": 8,
+        "村": 0
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－１",
+          "count": 8
+        },
+        {
+          "type": "Ⅲ－２",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 2
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.36,
+        "currentBalanceRatio": 92.4,
+        "realDebtServiceRatio": 8.1,
+        "futureBurdenRatio": 27.35,
+        "realBalanceRatio": 5.1
+      },
+      "fsiRange": [
+        0.1,
+        0.66
+      ],
+      "cbrRange": [
+        81.4,
+        99.4
+      ],
+      "cbrAtOrAbove95": 6,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 15,
+      "futureBurdenValued": 6,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 6,
+        "currentBalanceRatio": 12,
+        "realDebtServiceRatio": 10
+      },
+      "cbrRose2022to2024": 18,
+      "cbrMedian2022": 90.2,
+      "correlationFsiCbr": 0.55,
+      "own": {
+        "realDebtServiceRatio": 11.3,
+        "futureBurdenRatio": 172.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "43",
+      "prefName": "熊本県",
+      "count": 45,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 23,
+        "村": 8
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－１",
+          "count": 7
+        },
+        {
+          "type": "Ⅰ－０",
+          "count": 6
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.34,
+        "currentBalanceRatio": 91.8,
+        "realDebtServiceRatio": 8.9,
+        "futureBurdenRatio": 30.5,
+        "realBalanceRatio": 8.1
+      },
+      "fsiRange": [
+        0.15,
+        0.95
+      ],
+      "cbrRange": [
+        79.1,
+        99.6
+      ],
+      "cbrAtOrAbove95": 14,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 28,
+      "futureBurdenValued": 17,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 17,
+        "currentBalanceRatio": 26,
+        "realDebtServiceRatio": 28
+      },
+      "cbrRose2022to2024": 38,
+      "cbrMedian2022": 88.4,
+      "correlationFsiCbr": 0.34,
+      "own": {
+        "realDebtServiceRatio": 8.9,
+        "futureBurdenRatio": 212.5
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "44",
+      "prefName": "大分県",
+      "count": 18,
+      "kinds": {
+        "市": 14,
+        "特別区": 0,
+        "町": 3,
+        "村": 1
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 3
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅱ－２",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.37,
+        "currentBalanceRatio": 95,
+        "realDebtServiceRatio": 5.8,
+        "futureBurdenRatio": 35.9,
+        "realBalanceRatio": 5.15
+      },
+      "fsiRange": [
+        0.1,
+        0.86
+      ],
+      "cbrRange": [
+        89.3,
+        98.9
+      ],
+      "cbrAtOrAbove95": 9,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 12,
+      "futureBurdenValued": 6,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 2,
+        "currentBalanceRatio": 15,
+        "realDebtServiceRatio": 3
+      },
+      "cbrRose2022to2024": 15,
+      "cbrMedian2022": 94.35,
+      "correlationFsiCbr": 0.53,
+      "own": {
+        "realDebtServiceRatio": 10.5,
+        "futureBurdenRatio": 161.9
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "45",
+      "prefName": "宮崎県",
+      "count": 26,
+      "kinds": {
+        "市": 9,
+        "特別区": 0,
+        "町": 14,
+        "村": 3
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 8
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 3
+        },
+        {
+          "type": "Ⅱ－０",
+          "count": 3
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.39,
+        "currentBalanceRatio": 92.15,
+        "realDebtServiceRatio": 7.65,
+        "futureBurdenRatio": 35.45,
+        "realBalanceRatio": 4.7
+      },
+      "fsiRange": [
+        0.14,
+        0.75
+      ],
+      "cbrRange": [
+        81.2,
+        99.9
+      ],
+      "cbrAtOrAbove95": 5,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 18,
+      "futureBurdenValued": 8,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 10,
+        "currentBalanceRatio": 14,
+        "realDebtServiceRatio": 11
+      },
+      "cbrRose2022to2024": 23,
+      "cbrMedian2022": 89.65,
+      "correlationFsiCbr": 0.16,
+      "own": {
+        "realDebtServiceRatio": 11.6,
+        "futureBurdenRatio": 107.6
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "46",
+      "prefName": "鹿児島県",
+      "count": 43,
+      "kinds": {
+        "市": 19,
+        "特別区": 0,
+        "町": 20,
+        "村": 4
+      },
+      "topTypes": [
+        {
+          "type": "Ⅱ－０",
+          "count": 12
+        },
+        {
+          "type": "Ⅰ－１",
+          "count": 10
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 4
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.28,
+        "currentBalanceRatio": 90.6,
+        "realDebtServiceRatio": 8.9,
+        "futureBurdenRatio": 10.65,
+        "realBalanceRatio": 6.5
+      },
+      "fsiRange": [
+        0.06,
+        0.69
+      ],
+      "cbrRange": [
+        75.4,
+        94.7
+      ],
+      "cbrAtOrAbove95": 0,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 33,
+      "futureBurdenValued": 10,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 8,
+        "currentBalanceRatio": 13,
+        "realDebtServiceRatio": 25
+      },
+      "cbrRose2022to2024": 24,
+      "cbrMedian2022": 89.5,
+      "correlationFsiCbr": -0.05,
+      "own": {
+        "realDebtServiceRatio": 11.1,
+        "futureBurdenRatio": 190.1
+      },
+      "needsOwnerReview": false
+    },
+    {
+      "prefCode": "47",
+      "prefName": "沖縄県",
+      "count": 41,
+      "kinds": {
+        "市": 11,
+        "特別区": 0,
+        "町": 11,
+        "村": 19
+      },
+      "topTypes": [
+        {
+          "type": "Ⅰ－０",
+          "count": 7
+        },
+        {
+          "type": "Ⅰ－２",
+          "count": 7
+        },
+        {
+          "type": "Ⅴ－２",
+          "count": 6
+        }
+      ],
+      "medians": {
+        "fiscalStrengthIndex": 0.39,
+        "currentBalanceRatio": 89.1,
+        "realDebtServiceRatio": 7.3,
+        "futureBurdenRatio": 30.2,
+        "realBalanceRatio": 7.6
+      },
+      "fsiRange": [
+        0.07,
+        0.84
+      ],
+      "cbrRange": [
+        74.3,
+        98.9
+      ],
+      "cbrAtOrAbove95": 6,
+      "cbrAtOrAbove100": 0,
+      "futureBurdenDash": 21,
+      "futureBurdenValued": 20,
+      "aboveSameTypeMedian": {
+        "fiscalStrengthIndex": 14,
+        "currentBalanceRatio": 17,
+        "realDebtServiceRatio": 22
+      },
+      "cbrRose2022to2024": 37,
+      "cbrMedian2022": 85.3,
+      "correlationFsiCbr": -0.12,
+      "own": {
+        "realDebtServiceRatio": 7.5,
+        "futureBurdenRatio": 24.2
+      },
+      "needsOwnerReview": false
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/f1-cbr-by-year.svg",
+      "caption": "図1 経常収支比率の分布（令和4〜6年度）"
+    },
+    {
+      "file": "figures/f2-cbr-by-kind.svg",
+      "caption": "図2 市・特別区・町・村ごとの経常収支比率（令和6年度）"
+    },
+    {
+      "file": "figures/f3-future-burden-dash.svg",
+      "caption": "図3 将来負担比率が「―」の団体の割合（令和6年度）"
+    },
+    {
+      "file": "figures/f4-fsi-vs-cbr.svg",
+      "caption": "図4 財政力指数と経常収支比率（令和6年度）"
+    },
+    {
+      "file": "figures/f5-cbr-by-fsi-group.svg",
+      "caption": "図5 財政力指数の区分ごとの経常収支比率（令和6年度）"
+    },
+    {
+      "file": "figures/f6-pref-rdsr-vs-fbr.svg",
+      "caption": "図6 都道府県の実質公債費比率と将来負担比率（令和6年度）"
+    }
+  ]
+}

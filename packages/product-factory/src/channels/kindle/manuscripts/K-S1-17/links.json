@@ -1,0 +1,631 @@
+{
+  "generatedBy": ".claude/scripts/analysis/local-finance-book.ts",
+  "base": "https://stats47.jp/book/zaisei",
+  "shortForm": "stats47.jp/book/zaisei/<章番号|p県コード>",
+  "measurement": "本の中のリンクとQRはすべて /book/zaisei/ の下に向ける。GA4 のページの閲覧数（/book/zaisei/ で始まるパス）が本からの流入の数になる。クエリ文字列は使わない（URL 原則）",
+  "status": "案（入口ページは未公開。公開はオーナーの承認が要る）",
+  "chapters": [
+    {
+      "path": "1",
+      "chapter": "第1章 決算カードとは何か",
+      "to": [
+        {
+          "label": "全国の市区町村の財政を比べる",
+          "url": "https://stats47.jp/municipalities/themes/local-finance"
+        },
+        {
+          "label": "決算カードの5つの数字の読み方（記事）",
+          "url": "https://stats47.jp/blog/settlement-card-five-numbers-municipal"
+        }
+      ]
+    },
+    {
+      "path": "2",
+      "chapter": "第2章 カードの見方",
+      "to": [
+        {
+          "label": "自分の町の財政のページ",
+          "url": "https://stats47.jp/areas/<県コード>000/cities/<市区町村コード>/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "3",
+      "chapter": "第3章 財政力指数",
+      "to": [
+        {
+          "label": "財政力指数（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/fiscal-strength-index"
+        }
+      ]
+    },
+    {
+      "path": "4",
+      "chapter": "第4章 経常収支比率",
+      "to": [
+        {
+          "label": "経常収支比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/current-balance-ratio-city"
+        }
+      ]
+    },
+    {
+      "path": "5",
+      "chapter": "第5章 健全化判断比率と基準",
+      "to": [
+        {
+          "label": "実質公債費比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/real-public-debt-service-ratio-city"
+        },
+        {
+          "label": "将来負担比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/future-burden-ratio-city"
+        },
+        {
+          "label": "実質収支比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/real-balance-ratio-city"
+        }
+      ]
+    },
+    {
+      "path": "6",
+      "chapter": "第6章 読み違えやすい点",
+      "to": [
+        {
+          "label": "将来負担比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/future-burden-ratio-city"
+        }
+      ]
+    },
+    {
+      "path": "7",
+      "chapter": "第7章 同じ型のまちと比べる",
+      "to": [
+        {
+          "label": "自分の町の財政のページ",
+          "url": "https://stats47.jp/areas/<県コード>000/cities/<市区町村コード>/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "8",
+      "chapter": "第8章 2つの比率は別物",
+      "to": [
+        {
+          "label": "財政力指数と経常収支比率（記事）",
+          "url": "https://stats47.jp/blog/fiscal-strength-vs-current-balance-municipal"
+        }
+      ]
+    },
+    {
+      "path": "9",
+      "chapter": "第9章 全国の3年間の動き",
+      "to": [
+        {
+          "label": "経常収支比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/current-balance-ratio-city"
+        }
+      ]
+    },
+    {
+      "path": "10",
+      "chapter": "第10章 県そのものの財政",
+      "to": [
+        {
+          "label": "都道府県の実質公債費比率",
+          "url": "https://stats47.jp/ranking/real-public-debt-service-ratio"
+        },
+        {
+          "label": "都道府県の将来負担比率",
+          "url": "https://stats47.jp/ranking/future-burden-ratio"
+        }
+      ]
+    },
+    {
+      "path": "11",
+      "chapter": "第11章 都道府県ごとの要約",
+      "to": [
+        {
+          "label": "県のページ（県内の市町村の財政）",
+          "url": "https://stats47.jp/areas/<県コード>000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "12",
+      "chapter": "第12章 県の読み方の例",
+      "to": [
+        {
+          "label": "県のページ（県内の市町村の財政）",
+          "url": "https://stats47.jp/areas/<県コード>000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "13",
+      "chapter": "第13章 自分のまちのカードを読む手順",
+      "to": [
+        {
+          "label": "自分の町の財政のページ",
+          "url": "https://stats47.jp/areas/<県コード>000/cities/<市区町村コード>/local-finance"
+        },
+        {
+          "label": "総務省 市町村決算カード（原本）",
+          "url": "https://www.soumu.go.jp/iken/zaisei/card-25.html"
+        }
+      ]
+    }
+  ],
+  "prefectures": [
+    {
+      "path": "p01",
+      "prefName": "北海道",
+      "to": [
+        {
+          "label": "北海道の市町村の財政",
+          "url": "https://stats47.jp/areas/01000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p02",
+      "prefName": "青森県",
+      "to": [
+        {
+          "label": "青森県の市町村の財政",
+          "url": "https://stats47.jp/areas/02000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p03",
+      "prefName": "岩手県",
+      "to": [
+        {
+          "label": "岩手県の市町村の財政",
+          "url": "https://stats47.jp/areas/03000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p04",
+      "prefName": "宮城県",
+      "to": [
+        {
+          "label": "宮城県の市町村の財政",
+          "url": "https://stats47.jp/areas/04000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p05",
+      "prefName": "秋田県",
+      "to": [
+        {
+          "label": "秋田県の市町村の財政",
+          "url": "https://stats47.jp/areas/05000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p06",
+      "prefName": "山形県",
+      "to": [
+        {
+          "label": "山形県の市町村の財政",
+          "url": "https://stats47.jp/areas/06000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p07",
+      "prefName": "福島県",
+      "to": [
+        {
+          "label": "福島県の市町村の財政",
+          "url": "https://stats47.jp/areas/07000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p08",
+      "prefName": "茨城県",
+      "to": [
+        {
+          "label": "茨城県の市町村の財政",
+          "url": "https://stats47.jp/areas/08000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p09",
+      "prefName": "栃木県",
+      "to": [
+        {
+          "label": "栃木県の市町村の財政",
+          "url": "https://stats47.jp/areas/09000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p10",
+      "prefName": "群馬県",
+      "to": [
+        {
+          "label": "群馬県の市町村の財政",
+          "url": "https://stats47.jp/areas/10000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p11",
+      "prefName": "埼玉県",
+      "to": [
+        {
+          "label": "埼玉県の市町村の財政",
+          "url": "https://stats47.jp/areas/11000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p12",
+      "prefName": "千葉県",
+      "to": [
+        {
+          "label": "千葉県の市町村の財政",
+          "url": "https://stats47.jp/areas/12000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p13",
+      "prefName": "東京都",
+      "to": [
+        {
+          "label": "東京都の市町村の財政",
+          "url": "https://stats47.jp/areas/13000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p14",
+      "prefName": "神奈川県",
+      "to": [
+        {
+          "label": "神奈川県の市町村の財政",
+          "url": "https://stats47.jp/areas/14000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p15",
+      "prefName": "新潟県",
+      "to": [
+        {
+          "label": "新潟県の市町村の財政",
+          "url": "https://stats47.jp/areas/15000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p16",
+      "prefName": "富山県",
+      "to": [
+        {
+          "label": "富山県の市町村の財政",
+          "url": "https://stats47.jp/areas/16000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p17",
+      "prefName": "石川県",
+      "to": [
+        {
+          "label": "石川県の市町村の財政",
+          "url": "https://stats47.jp/areas/17000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p18",
+      "prefName": "福井県",
+      "to": [
+        {
+          "label": "福井県の市町村の財政",
+          "url": "https://stats47.jp/areas/18000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p19",
+      "prefName": "山梨県",
+      "to": [
+        {
+          "label": "山梨県の市町村の財政",
+          "url": "https://stats47.jp/areas/19000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p20",
+      "prefName": "長野県",
+      "to": [
+        {
+          "label": "長野県の市町村の財政",
+          "url": "https://stats47.jp/areas/20000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p21",
+      "prefName": "岐阜県",
+      "to": [
+        {
+          "label": "岐阜県の市町村の財政",
+          "url": "https://stats47.jp/areas/21000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p22",
+      "prefName": "静岡県",
+      "to": [
+        {
+          "label": "静岡県の市町村の財政",
+          "url": "https://stats47.jp/areas/22000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p23",
+      "prefName": "愛知県",
+      "to": [
+        {
+          "label": "愛知県の市町村の財政",
+          "url": "https://stats47.jp/areas/23000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p24",
+      "prefName": "三重県",
+      "to": [
+        {
+          "label": "三重県の市町村の財政",
+          "url": "https://stats47.jp/areas/24000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p25",
+      "prefName": "滋賀県",
+      "to": [
+        {
+          "label": "滋賀県の市町村の財政",
+          "url": "https://stats47.jp/areas/25000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p26",
+      "prefName": "京都府",
+      "to": [
+        {
+          "label": "京都府の市町村の財政",
+          "url": "https://stats47.jp/areas/26000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p27",
+      "prefName": "大阪府",
+      "to": [
+        {
+          "label": "大阪府の市町村の財政",
+          "url": "https://stats47.jp/areas/27000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p28",
+      "prefName": "兵庫県",
+      "to": [
+        {
+          "label": "兵庫県の市町村の財政",
+          "url": "https://stats47.jp/areas/28000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p29",
+      "prefName": "奈良県",
+      "to": [
+        {
+          "label": "奈良県の市町村の財政",
+          "url": "https://stats47.jp/areas/29000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p30",
+      "prefName": "和歌山県",
+      "to": [
+        {
+          "label": "和歌山県の市町村の財政",
+          "url": "https://stats47.jp/areas/30000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p31",
+      "prefName": "鳥取県",
+      "to": [
+        {
+          "label": "鳥取県の市町村の財政",
+          "url": "https://stats47.jp/areas/31000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p32",
+      "prefName": "島根県",
+      "to": [
+        {
+          "label": "島根県の市町村の財政",
+          "url": "https://stats47.jp/areas/32000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p33",
+      "prefName": "岡山県",
+      "to": [
+        {
+          "label": "岡山県の市町村の財政",
+          "url": "https://stats47.jp/areas/33000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p34",
+      "prefName": "広島県",
+      "to": [
+        {
+          "label": "広島県の市町村の財政",
+          "url": "https://stats47.jp/areas/34000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p35",
+      "prefName": "山口県",
+      "to": [
+        {
+          "label": "山口県の市町村の財政",
+          "url": "https://stats47.jp/areas/35000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p36",
+      "prefName": "徳島県",
+      "to": [
+        {
+          "label": "徳島県の市町村の財政",
+          "url": "https://stats47.jp/areas/36000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p37",
+      "prefName": "香川県",
+      "to": [
+        {
+          "label": "香川県の市町村の財政",
+          "url": "https://stats47.jp/areas/37000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p38",
+      "prefName": "愛媛県",
+      "to": [
+        {
+          "label": "愛媛県の市町村の財政",
+          "url": "https://stats47.jp/areas/38000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p39",
+      "prefName": "高知県",
+      "to": [
+        {
+          "label": "高知県の市町村の財政",
+          "url": "https://stats47.jp/areas/39000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p40",
+      "prefName": "福岡県",
+      "to": [
+        {
+          "label": "福岡県の市町村の財政",
+          "url": "https://stats47.jp/areas/40000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p41",
+      "prefName": "佐賀県",
+      "to": [
+        {
+          "label": "佐賀県の市町村の財政",
+          "url": "https://stats47.jp/areas/41000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p42",
+      "prefName": "長崎県",
+      "to": [
+        {
+          "label": "長崎県の市町村の財政",
+          "url": "https://stats47.jp/areas/42000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p43",
+      "prefName": "熊本県",
+      "to": [
+        {
+          "label": "熊本県の市町村の財政",
+          "url": "https://stats47.jp/areas/43000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p44",
+      "prefName": "大分県",
+      "to": [
+        {
+          "label": "大分県の市町村の財政",
+          "url": "https://stats47.jp/areas/44000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p45",
+      "prefName": "宮崎県",
+      "to": [
+        {
+          "label": "宮崎県の市町村の財政",
+          "url": "https://stats47.jp/areas/45000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p46",
+      "prefName": "鹿児島県",
+      "to": [
+        {
+          "label": "鹿児島県の市町村の財政",
+          "url": "https://stats47.jp/areas/46000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "p47",
+      "prefName": "沖縄県",
+      "to": [
+        {
+          "label": "沖縄県の市町村の財政",
+          "url": "https://stats47.jp/areas/47000/local-finance"
+        }
+      ]
+    }
+  ]
+}
