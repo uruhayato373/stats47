@@ -2,45 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "establishments-accommodation-food-services",
-      "pageId": null,
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210719"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210719"
-        },
-        "derived": false,
-        "configHash": "ee7963bf1ecbfad4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-accommodation-food-services",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:establishments-accommodation-food-services",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "establishments-compound-services",
       "pageId": null,
       "title": "事業所数",
@@ -7556,6 +7517,38 @@
       "themes": [
         "safety"
       ]
+    },
+    {
+      "metricKey": "fire-dispatch-for-building-fire-count-per-100k",
+      "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
+      "title": "火災のための消防機関出動回数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010211",
+          "filters": {
+            "cdCat01": "#K01402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010211",
+          "cdCat01": "#K01402"
+        },
+        "derived": false,
+        "configHash": "286cb11747e2ef84"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

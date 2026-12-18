@@ -2,38 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "fire-dispatch-for-building-fire-count-per-100k",
-      "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
-      "title": "火災のための消防機関出動回数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K01402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K01402"
-        },
-        "derived": false,
-        "configHash": "286cb11747e2ef84"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "fire-earthquake-insurance-consumption-expenditure",
       "pageId": "ranking:fire-earthquake-insurance-consumption-expenditure",
       "title": "火災・地震保険料消費支出額",
@@ -7858,40 +7826,6 @@
       "themes": []
     },
     {
-      "metricKey": "fixed-asset-tax-prefectural-tax",
-      "pageId": null,
-      "title": "固定資産税",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D420201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D420201"
-        },
-        "derived": false,
-        "configHash": "2ea782a6a5ac0fa1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fixed-asset-tax-prefectural-tax",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "flavor-seasoning-consumption-expenditure",
       "pageId": "ranking:flavor-seasoning-consumption-expenditure",
       "title": "風味調味料消費支出額",
@@ -10924,6 +10858,74 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "flush-toilet-housing-ratio",
+      "pageId": "ranking:flush-toilet-housing-ratio",
+      "title": "水洗トイレのある住宅比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H02302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H02302"
+        },
+        "derived": false,
+        "configHash": "eac7b616c8d39465"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:flush-toilet-housing-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flush-toilet-population-ratio",
+      "pageId": "ranking:flush-toilet-population-ratio",
+      "title": "水洗化人口比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H05306"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H05306"
+        },
+        "derived": false,
+        "configHash": "49913f5bb9aeb84c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:sewage-treatment-coverage-rate-vs-flush-toilet-population",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:flush-toilet-population-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

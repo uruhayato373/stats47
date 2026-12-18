@@ -1299,7 +1299,6 @@ import { entertainmentGoodsRepairConsumptionExpenditure } from "../../../data/me
 import { entertainmentRentalConsumptionExpenditure } from "../../../data/metrics/entertainment-rental-consumption-expenditure";
 import { environmentPollutionTestCount } from "../../../data/metrics/environment-pollution-test-count";
 import { environmentalSanitationExpensesPrefecture } from "../../../data/metrics/environmental-sanitation-expenses-prefecture";
-import { equivalentFinancialAssetsBalanceSavingsBalanceGiniCoefficient } from "../../../data/metrics/equivalent-financial-assets-balance-savings-balance-gini-coefficient";
 import { establishmentRatio14EmployeesPrivate } from "../../../data/metrics/establishment-ratio-1-4-employees-private";
 import { establishmentRatio1029EmployeesPrivate } from "../../../data/metrics/establishment-ratio-10-29-employees-private";
 import { establishmentRatio100299EmployeesPrivate } from "../../../data/metrics/establishment-ratio-100-299-employees-private";
@@ -1467,7 +1466,6 @@ import { fitTransitionInstalledCapacity } from "../../../data/metrics/fit-transi
 import { fiveYearResidenceOtherPrefecture } from "../../../data/metrics/five-year-residence-other-prefecture";
 import { fiveYearResidenceSameAddress } from "../../../data/metrics/five-year-residence-same-address";
 import { fixedAssetTaxMunicipal } from "../../../data/metrics/fixed-asset-tax-municipal";
-import { fixedAssetTaxPrefecturalTax } from "../../../data/metrics/fixed-asset-tax-prefectural-tax";
 import { flavorSeasoningConsumptionExpenditure } from "../../../data/metrics/flavor-seasoning-consumption-expenditure";
 import { floodAffectedMunicipalities } from "../../../data/metrics/flood-affected-municipalities";
 import { floodAffectedRivers } from "../../../data/metrics/flood-affected-rivers";
@@ -2288,7 +2286,6 @@ import { judoTherapistCount } from "../../../data/metrics/judo-therapist-count";
 import { judoTherapistRate } from "../../../data/metrics/judo-therapist-rate";
 import { juniorCollegeAndUniversityEntrants } from "../../../data/metrics/junior-college-and-university-entrants";
 import { juniorCollegeCapacityIndex } from "../../../data/metrics/junior-college-capacity-index";
-import { juniorCollegeCountNational } from "../../../data/metrics/junior-college-count-national";
 import { juniorCollegeCountPer100k } from "../../../data/metrics/junior-college-count-per-100k";
 import { juniorCollegeCountPrivate } from "../../../data/metrics/junior-college-count-private";
 import { juniorCollegeCountPublic } from "../../../data/metrics/junior-college-count-public";
@@ -2300,11 +2297,9 @@ import { juniorCollegeGraduatesEmployed } from "../../../data/metrics/junior-col
 import { juniorCollegeGraduatesHomemakerOrUndecided } from "../../../data/metrics/junior-college-graduates-homemaker-or-undecided";
 import { juniorCollegeGraduates } from "../../../data/metrics/junior-college-graduates";
 import { juniorCollegeNewGraduatesUnemploymentRate } from "../../../data/metrics/junior-college-new-graduates-unemployment-rate";
-import { juniorCollegeStudentsNational } from "../../../data/metrics/junior-college-students-national";
 import { juniorCollegeStudentsPrivate } from "../../../data/metrics/junior-college-students-private";
 import { juniorCollegeStudentsPublic } from "../../../data/metrics/junior-college-students-public";
 import { juniorCollegeStudents } from "../../../data/metrics/junior-college-students";
-import { juniorCollegeTeachersNational } from "../../../data/metrics/junior-college-teachers-national";
 import { juniorCollegeTeachersPrivate } from "../../../data/metrics/junior-college-teachers-private";
 import { juniorCollegeTeachersPublic } from "../../../data/metrics/junior-college-teachers-public";
 import { juniorCollegeTeachers } from "../../../data/metrics/junior-college-teachers";
@@ -2421,7 +2416,6 @@ import { laborForcePopulationMale } from "../../../data/metrics/labor-force-popu
 import { laborForcePopulationRatioMan } from "../../../data/metrics/labor-force-population-ratio-man";
 import { laborForcePopulationRatioWoman } from "../../../data/metrics/labor-force-population-ratio-woman";
 import { lakeCount } from "../../../data/metrics/lake-count";
-import { landHouseBorrowingWorkerHouseholds } from "../../../data/metrics/land-house-borrowing-worker-households";
 import { landHouseDebtRepaymentWorkerHouseholds } from "../../../data/metrics/land-house-debt-repayment-worker-households";
 import { landProductivityPerHa } from "../../../data/metrics/land-productivity-per-ha";
 import { landRentConsumptionExpenditure } from "../../../data/metrics/land-rent-consumption-expenditure";
@@ -2713,11 +2707,8 @@ import { miscellaneousIncomePrefecture } from "../../../data/metrics/miscellaneo
 import { miscellaneousRevenueMunicipal } from "../../../data/metrics/miscellaneous-revenue-municipal";
 import { miscellaneousSchoolCountPer100k } from "../../../data/metrics/miscellaneous-school-count-per-100k";
 import { miscellaneousSchoolCount } from "../../../data/metrics/miscellaneous-school-count";
-import { miscellaneousSchoolEducationCostPerStudent } from "../../../data/metrics/miscellaneous-school-education-cost-per-student";
-import { miscellaneousSchoolStudentsAgricultureRelated } from "../../../data/metrics/miscellaneous-school-students-agriculture-related";
 import { miscellaneousSchoolStudentsBusinessRelated } from "../../../data/metrics/miscellaneous-school-students-business-related";
 import { miscellaneousSchoolStudentsCultureLiberalArtsRelated } from "../../../data/metrics/miscellaneous-school-students-culture-liberal-arts-related";
-import { miscellaneousSchoolStudentsEducationWelfareRelated } from "../../../data/metrics/miscellaneous-school-students-education-welfare-related";
 import { miscellaneousSchoolStudentsHomeEconomicsRelated } from "../../../data/metrics/miscellaneous-school-students-home-economics-related";
 import { miscellaneousSchoolStudentsHygieneRelated } from "../../../data/metrics/miscellaneous-school-students-hygiene-related";
 import { miscellaneousSchoolStudentsIndustryRelated } from "../../../data/metrics/miscellaneous-school-students-industry-related";
@@ -2881,7 +2872,6 @@ import { newJobApplicationsGeneral } from "../../../data/metrics/new-job-applica
 import { newOwnerOccupiedHousingRatio } from "../../../data/metrics/new-owner-occupied-housing-ratio";
 import { newOwnerOccupiedStarts } from "../../../data/metrics/new-owner-occupied-starts";
 import { newRentalHousingStartsPublic } from "../../../data/metrics/new-rental-housing-starts-public";
-import { newRentalHousingStartsUrbanRenaissanceAgency } from "../../../data/metrics/new-rental-housing-starts-urban-renaissance-agency";
 import { newRentalStarts } from "../../../data/metrics/new-rental-starts";
 import { newRentedHousingRatio } from "../../../data/metrics/new-rented-housing-ratio";
 import { newWorkers } from "../../../data/metrics/new-workers";
@@ -4320,7 +4310,6 @@ import { specializedSchoolStudents } from "../../../data/metrics/specialized-sch
 import { specialtySupermarkets } from "../../../data/metrics/specialty-supermarkets";
 import { specificHealthCheckupParticipationRate } from "../../../data/metrics/specific-health-checkup-participation-rate";
 import { specificHealthGuidanceCompletionRate } from "../../../data/metrics/specific-health-guidance-completion-rate";
-import { specifiedDustEmissionFacilityCount } from "../../../data/metrics/specified-dust-emission-facility-count";
 import { specifiedSmallMopedCount } from "../../../data/metrics/specified-small-moped-count";
 import { spinachConsumptionExpenditure } from "../../../data/metrics/spinach-consumption-expenditure";
 import { spinachConsumptionQuantity } from "../../../data/metrics/spinach-consumption-quantity";
@@ -4468,7 +4457,6 @@ import { taxpayerCountIncome } from "../../../data/metrics/taxpayer-count-income
 import { taxpayerRatioPerPrefResident } from "../../../data/metrics/taxpayer-ratio-per-pref-resident";
 import { teaDrinkConsumptionExpenditure } from "../../../data/metrics/tea-drink-consumption-expenditure";
 import { teaGroupConsumptionExpenditure } from "../../../data/metrics/tea-group-consumption-expenditure";
-import { technicalCollegeEducationCostPerStudent } from "../../../data/metrics/technical-college-education-cost-per-student";
 import { telephoneSubscriptionCountPer1000 } from "../../../data/metrics/telephone-subscription-count-per-1000";
 import { telephoneSubscriptionCount } from "../../../data/metrics/telephone-subscription-count";
 import { televisionConsumptionExpenditure } from "../../../data/metrics/television-consumption-expenditure";
@@ -4702,7 +4690,6 @@ import { unemploymentMeasuresProjectExpensesPrefecture } from "../../../data/met
 import { unemploymentRateMan } from "../../../data/metrics/unemployment-rate-man";
 import { unemploymentRateWoman } from "../../../data/metrics/unemployment-rate-woman";
 import { unemploymentRate } from "../../../data/metrics/unemployment-rate";
-import { unemploymentReliefProjectExpenseMunicipal } from "../../../data/metrics/unemployment-relief-project-expense-municipal";
 import { unionHealthInsuranceAssociationCount } from "../../../data/metrics/union-health-insurance-association-count";
 import { unionHealthInsuranceBenefitAmountDependents } from "../../../data/metrics/union-health-insurance-benefit-amount-dependents";
 import { unionHealthInsuranceBenefitAmountInsured } from "../../../data/metrics/union-health-insurance-benefit-amount-insured";
@@ -6282,7 +6269,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "entertainment-rental-consumption-expenditure": entertainmentRentalConsumptionExpenditure,
   "environment-pollution-test-count": environmentPollutionTestCount,
   "environmental-sanitation-expenses-prefecture": environmentalSanitationExpensesPrefecture,
-  "equivalent-financial-assets-balance-savings-balance-gini-coefficient": equivalentFinancialAssetsBalanceSavingsBalanceGiniCoefficient,
   "establishment-ratio-1-4-employees-private": establishmentRatio14EmployeesPrivate,
   "establishment-ratio-10-29-employees-private": establishmentRatio1029EmployeesPrivate,
   "establishment-ratio-100-299-employees-private": establishmentRatio100299EmployeesPrivate,
@@ -6450,7 +6436,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "five-year-residence-other-prefecture": fiveYearResidenceOtherPrefecture,
   "five-year-residence-same-address": fiveYearResidenceSameAddress,
   "fixed-asset-tax-municipal": fixedAssetTaxMunicipal,
-  "fixed-asset-tax-prefectural-tax": fixedAssetTaxPrefecturalTax,
   "flavor-seasoning-consumption-expenditure": flavorSeasoningConsumptionExpenditure,
   "flood-affected-municipalities": floodAffectedMunicipalities,
   "flood-affected-rivers": floodAffectedRivers,
@@ -7271,7 +7256,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "judo-therapist-rate": judoTherapistRate,
   "junior-college-and-university-entrants": juniorCollegeAndUniversityEntrants,
   "junior-college-capacity-index": juniorCollegeCapacityIndex,
-  "junior-college-count-national": juniorCollegeCountNational,
   "junior-college-count-per-100k": juniorCollegeCountPer100k,
   "junior-college-count-private": juniorCollegeCountPrivate,
   "junior-college-count-public": juniorCollegeCountPublic,
@@ -7283,11 +7267,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "junior-college-graduates-homemaker-or-undecided": juniorCollegeGraduatesHomemakerOrUndecided,
   "junior-college-graduates": juniorCollegeGraduates,
   "junior-college-new-graduates-unemployment-rate": juniorCollegeNewGraduatesUnemploymentRate,
-  "junior-college-students-national": juniorCollegeStudentsNational,
   "junior-college-students-private": juniorCollegeStudentsPrivate,
   "junior-college-students-public": juniorCollegeStudentsPublic,
   "junior-college-students": juniorCollegeStudents,
-  "junior-college-teachers-national": juniorCollegeTeachersNational,
   "junior-college-teachers-private": juniorCollegeTeachersPrivate,
   "junior-college-teachers-public": juniorCollegeTeachersPublic,
   "junior-college-teachers": juniorCollegeTeachers,
@@ -7404,7 +7386,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "labor-force-population-ratio-man": laborForcePopulationRatioMan,
   "labor-force-population-ratio-woman": laborForcePopulationRatioWoman,
   "lake-count": lakeCount,
-  "land-house-borrowing-worker-households": landHouseBorrowingWorkerHouseholds,
   "land-house-debt-repayment-worker-households": landHouseDebtRepaymentWorkerHouseholds,
   "land-productivity-per-ha": landProductivityPerHa,
   "land-rent-consumption-expenditure": landRentConsumptionExpenditure,
@@ -7696,11 +7677,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "miscellaneous-revenue-municipal": miscellaneousRevenueMunicipal,
   "miscellaneous-school-count-per-100k": miscellaneousSchoolCountPer100k,
   "miscellaneous-school-count": miscellaneousSchoolCount,
-  "miscellaneous-school-education-cost-per-student": miscellaneousSchoolEducationCostPerStudent,
-  "miscellaneous-school-students-agriculture-related": miscellaneousSchoolStudentsAgricultureRelated,
   "miscellaneous-school-students-business-related": miscellaneousSchoolStudentsBusinessRelated,
   "miscellaneous-school-students-culture-liberal-arts-related": miscellaneousSchoolStudentsCultureLiberalArtsRelated,
-  "miscellaneous-school-students-education-welfare-related": miscellaneousSchoolStudentsEducationWelfareRelated,
   "miscellaneous-school-students-home-economics-related": miscellaneousSchoolStudentsHomeEconomicsRelated,
   "miscellaneous-school-students-hygiene-related": miscellaneousSchoolStudentsHygieneRelated,
   "miscellaneous-school-students-industry-related": miscellaneousSchoolStudentsIndustryRelated,
@@ -7864,7 +7842,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "new-owner-occupied-housing-ratio": newOwnerOccupiedHousingRatio,
   "new-owner-occupied-starts": newOwnerOccupiedStarts,
   "new-rental-housing-starts-public": newRentalHousingStartsPublic,
-  "new-rental-housing-starts-urban-renaissance-agency": newRentalHousingStartsUrbanRenaissanceAgency,
   "new-rental-starts": newRentalStarts,
   "new-rented-housing-ratio": newRentedHousingRatio,
   "new-workers": newWorkers,
@@ -9303,7 +9280,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "specialty-supermarkets": specialtySupermarkets,
   "specific-health-checkup-participation-rate": specificHealthCheckupParticipationRate,
   "specific-health-guidance-completion-rate": specificHealthGuidanceCompletionRate,
-  "specified-dust-emission-facility-count": specifiedDustEmissionFacilityCount,
   "specified-small-moped-count": specifiedSmallMopedCount,
   "spinach-consumption-expenditure": spinachConsumptionExpenditure,
   "spinach-consumption-quantity": spinachConsumptionQuantity,
@@ -9451,7 +9427,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "taxpayer-ratio-per-pref-resident": taxpayerRatioPerPrefResident,
   "tea-drink-consumption-expenditure": teaDrinkConsumptionExpenditure,
   "tea-group-consumption-expenditure": teaGroupConsumptionExpenditure,
-  "technical-college-education-cost-per-student": technicalCollegeEducationCostPerStudent,
   "telephone-subscription-count-per-1000": telephoneSubscriptionCountPer1000,
   "telephone-subscription-count": telephoneSubscriptionCount,
   "television-consumption-expenditure": televisionConsumptionExpenditure,
@@ -9685,7 +9660,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "unemployment-rate-man": unemploymentRateMan,
   "unemployment-rate-woman": unemploymentRateWoman,
   "unemployment-rate": unemploymentRate,
-  "unemployment-relief-project-expense-municipal": unemploymentReliefProjectExpenseMunicipal,
   "union-health-insurance-association-count": unionHealthInsuranceAssociationCount,
   "union-health-insurance-benefit-amount-dependents": unionHealthInsuranceBenefitAmountDependents,
   "union-health-insurance-benefit-amount-insured": unionHealthInsuranceBenefitAmountInsured,

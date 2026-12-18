@@ -826,54 +826,6 @@
       "published": true
     },
     {
-      "id": "municipality-ranking:compulsory-education-school-count",
-      "kind": "municipality-ranking",
-      "key": "compulsory-education-school-count",
-      "title": "義務教育学校数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-education-school-count",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:compulsory-education-school-teachers",
-      "kind": "municipality-ranking",
-      "key": "compulsory-education-school-teachers",
-      "title": "義務教育学校教員数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-education-school-teachers",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:compulsory-school-first-stage-classes",
-      "kind": "municipality-ranking",
-      "key": "compulsory-school-first-stage-classes",
-      "title": "義務教育学校前期課程学級数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-school-first-stage-classes",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:compulsory-school-first-stage-pupils",
-      "kind": "municipality-ranking",
-      "key": "compulsory-school-first-stage-pupils",
-      "title": "義務教育学校前期課程児童数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-school-first-stage-pupils",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:compulsory-school-second-stage-classes",
-      "kind": "municipality-ranking",
-      "key": "compulsory-school-second-stage-classes",
-      "title": "義務教育学校後期課程学級数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-school-second-stage-classes",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:compulsory-school-second-stage-students",
-      "kind": "municipality-ranking",
-      "key": "compulsory-school-second-stage-students",
-      "title": "義務教育学校後期課程生徒数の市区町村ランキング",
-      "href": "/municipalities/ranking/compulsory-school-second-stage-students",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:consolidated-real-deficit-ratio-municipal",
       "kind": "municipality-ranking",
       "key": "consolidated-real-deficit-ratio-municipal",
@@ -2498,14 +2450,6 @@
       "published": false
     },
     {
-      "id": "municipality-ranking:equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-      "kind": "municipality-ranking",
-      "key": "equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-      "title": "等価金融資産残高の市区町村ランキング",
-      "href": "/municipalities/ranking/equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:establishments-accommodation-food-services",
       "kind": "municipality-ranking",
       "key": "establishments-accommodation-food-services",
@@ -3802,14 +3746,6 @@
       "published": true
     },
     {
-      "id": "municipality-ranking:land-house-borrowing-worker-households",
-      "kind": "municipality-ranking",
-      "key": "land-house-borrowing-worker-households",
-      "title": "土地家屋借入金の市区町村ランキング",
-      "href": "/municipalities/ranking/land-house-borrowing-worker-households",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:land-house-debt-repayment-worker-households",
       "kind": "municipality-ranking",
       "key": "land-house-debt-repayment-worker-households",
@@ -3928,14 +3864,6 @@
       "title": "軽自動車及び小型特殊自動車台数の市区町村ランキング",
       "href": "/municipalities/ranking/light-and-small-special-vehicle-count",
       "published": true
-    },
-    {
-      "id": "municipality-ranking:light-oil-delivery-tax-grant-municipal",
-      "kind": "municipality-ranking",
-      "key": "light-oil-delivery-tax-grant-municipal",
-      "title": "軽油引取税交付金の市区町村ランキング",
-      "href": "/municipalities/ranking/light-oil-delivery-tax-grant-municipal",
-      "published": false
     },
     {
       "id": "municipality-ranking:loans-expense-municipal",
@@ -4440,14 +4368,6 @@
       "title": "90cc超の原動機付自転車台数の市区町村ランキング",
       "href": "/municipalities/ranking/moped-count-over-90cc",
       "published": true
-    },
-    {
-      "id": "municipality-ranking:mother-father-welfare-facility-count-basic",
-      "kind": "municipality-ranking",
-      "key": "mother-father-welfare-facility-count-basic",
-      "title": "母子・父子福祉施設数の市区町村ランキング",
-      "href": "/municipalities/ranking/mother-father-welfare-facility-count-basic",
-      "published": false
     },
     {
       "id": "municipality-ranking:motorcycle-count",
@@ -6730,14 +6650,6 @@
       "published": true
     },
     {
-      "id": "municipality-ranking:public-health-center-expense-municipal",
-      "kind": "municipality-ranking",
-      "key": "public-health-center-expense-municipal",
-      "title": "保健所費の市区町村ランキング",
-      "href": "/municipalities/ranking/public-health-center-expense-municipal",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:public-health-expense-municipal",
       "kind": "municipality-ranking",
       "key": "public-health-expense-municipal",
@@ -7770,14 +7682,6 @@
       "published": false
     },
     {
-      "id": "municipality-ranking:special-needs-school-expense-municipal",
-      "kind": "municipality-ranking",
-      "key": "special-needs-school-expense-municipal",
-      "title": "特別支援学校費の市区町村ランキング",
-      "href": "/municipalities/ranking/special-needs-school-expense-municipal",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:special-nursing-home-capacity",
       "kind": "municipality-ranking",
       "key": "special-nursing-home-capacity",
@@ -8130,14 +8034,6 @@
       "published": true
     },
     {
-      "id": "municipality-ranking:total-waste-self-treated",
-      "kind": "municipality-ranking",
-      "key": "total-waste-self-treated",
-      "title": "ごみ総排出量の市区町村ランキング",
-      "href": "/municipalities/ranking/total-waste-self-treated",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:traffic-accident-count",
       "kind": "municipality-ranking",
       "key": "traffic-accident-count",
@@ -8290,28 +8186,12 @@
       "published": true
     },
     {
-      "id": "municipality-ranking:unemployment-measures-expense-municipal",
-      "kind": "municipality-ranking",
-      "key": "unemployment-measures-expense-municipal",
-      "title": "失業対策費の市区町村ランキング",
-      "href": "/municipalities/ranking/unemployment-measures-expense-municipal",
-      "published": false
-    },
-    {
       "id": "municipality-ranking:unemployment-rate",
       "kind": "municipality-ranking",
       "key": "unemployment-rate",
       "title": "完全失業率の市区町村ランキング",
       "href": "/municipalities/ranking/unemployment-rate",
       "published": true
-    },
-    {
-      "id": "municipality-ranking:unemployment-relief-project-expense-municipal",
-      "kind": "municipality-ranking",
-      "key": "unemployment-relief-project-expense-municipal",
-      "title": "失業対策事業費の市区町村ランキング",
-      "href": "/municipalities/ranking/unemployment-relief-project-expense-municipal",
-      "published": false
     },
     {
       "id": "municipality-ranking:unoccupied-dwellings",
@@ -8640,14 +8520,6 @@
       "title": "売上金額（民営・卸売業、小売業）の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-retail-private-sales",
       "published": true
-    },
-    {
-      "id": "municipality-ranking:women-protection-facility-count-basic",
-      "kind": "municipality-ranking",
-      "key": "women-protection-facility-count-basic",
-      "title": "婦人保護施設数の市区町村ランキング",
-      "href": "/municipalities/ranking/women-protection-facility-count-basic",
-      "published": false
     },
     {
       "id": "municipality-ranking:wooden-dwellings",

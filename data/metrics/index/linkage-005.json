@@ -4446,10 +4446,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-education-school-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-education-school-count",
           "kind": "ranking"
         }
@@ -4517,10 +4513,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-education-school-teachers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-education-school-teachers",
           "kind": "ranking"
         }
@@ -4555,10 +4547,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-school-first-stage-classes",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-school-first-stage-classes",
           "kind": "ranking"
@@ -4595,10 +4583,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-school-first-stage-pupils",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-school-first-stage-pupils",
           "kind": "ranking"
         }
@@ -4634,10 +4618,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-school-second-stage-classes",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-school-second-stage-classes",
           "kind": "ranking"
         }
@@ -4672,10 +4652,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-school-second-stage-students",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-school-second-stage-students",
           "kind": "ranking"

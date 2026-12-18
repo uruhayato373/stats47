@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-17T09:09:27.128Z",
   "masterSurveyCount": 166,
   "ranking": {
-    "metrics": 4824,
-    "activeMetrics": 4679,
-    "applicableMetrics": 4707,
-    "activeApplicableMetrics": 4564,
+    "metrics": 4811,
+    "activeMetrics": 4666,
+    "applicableMetrics": 4694,
+    "activeApplicableMetrics": 4551,
     "notApplicable": 117,
     "activeNotApplicable": 115,
-    "resolved": 4707,
+    "resolved": 4694,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4564,
+    "activeResolved": 4551,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -142,7 +142,7 @@
       "agricultural-income-statistics": 3,
       "agriculture-forestry-census": 29,
       "agriculture-management-survey": 10,
-      "air-pollution-control-law-status": 3,
+      "air-pollution-control-law-status": 2,
       "area-survey": 6,
       "boj-statistics": 6,
       "buried-cultural-property-statistics": 1,
@@ -185,10 +185,10 @@
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
       "hospital-report": 5,
-      "household-survey": 82,
+      "household-survey": 81,
       "housing-finance-user-survey": 1,
       "housing-land-survey": 270,
-      "housing-starts-statistics": 25,
+      "housing-starts-statistics": 24,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 33,
@@ -203,10 +203,10 @@
       "livestock-statistics": 5,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
-      "local-education-expense-survey": 13,
+      "local-education-expense-survey": 11,
       "local-election-results": 4,
       "local-election-statistics": 2,
-      "local-finance": 207,
+      "local-finance": 205,
       "local-gov-staffing-survey": 8,
       "local-government-gender-equality-policy-status": 2,
       "local-public-employee-salary": 10,
@@ -218,13 +218,13 @@
       "minimum-wage": 1,
       "mlit-ksj": 4,
       "motor-vehicle-transport-statistics": 4,
-      "municipal-settlement-survey": 98,
+      "municipal-settlement-survey": 97,
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
       "national-health-insurance-annual-report": 9,
       "national-health-nutrition-survey": 9,
-      "national-household-survey": 126,
+      "national-household-survey": 125,
       "national-medical-expenditure": 7,
       "natural-conservation-area-data": 1,
       "natural-park-area": 6,
@@ -246,7 +246,7 @@
       "prefectural-energy-consumption-statistics": 6,
       "prefectural-food-self-sufficiency": 1,
       "prefectural-land-price-survey": 7,
-      "prefectural-settlement-survey": 127,
+      "prefectural-settlement-survey": 126,
       "public-assistance-survey": 40,
       "public-facilities-status-survey": 6,
       "regional-health-promotion-report": 49,
@@ -254,7 +254,7 @@
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
       "road-statistics": 26,
-      "school-basic-survey": 232,
+      "school-basic-survey": 227,
       "school-health-survey": 12,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 4,
@@ -2484,7 +2484,7 @@
     },
     {
       "surveyId": "air-pollution-control-law-status",
-      "rankingCount": 3,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": [
         "pollution-complaints-regional-map",
@@ -3162,7 +3162,7 @@
     },
     {
       "surveyId": "household-survey",
-      "rankingCount": 82,
+      "rankingCount": 81,
       "themeKeys": [
         "education-culture",
         "household-assets-debt",
@@ -3238,7 +3238,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 25,
+      "rankingCount": 24,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -3825,7 +3825,7 @@
     },
     {
       "surveyId": "local-education-expense-survey",
-      "rankingCount": 13,
+      "rankingCount": 11,
       "themeKeys": [
         "education-culture"
       ],
@@ -3855,7 +3855,7 @@
     },
     {
       "surveyId": "local-finance",
-      "rankingCount": 207,
+      "rankingCount": 205,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -4075,7 +4075,7 @@
     },
     {
       "surveyId": "municipal-settlement-survey",
-      "rankingCount": 98,
+      "rankingCount": 97,
       "themeKeys": [
         "land-property-market",
         "local-finance"
@@ -4137,7 +4137,7 @@
     },
     {
       "surveyId": "national-household-survey",
-      "rankingCount": 126,
+      "rankingCount": 125,
       "themeKeys": [
         "communication-access",
         "consumer-prices",
@@ -4490,7 +4490,7 @@
     },
     {
       "surveyId": "prefectural-settlement-survey",
-      "rankingCount": 127,
+      "rankingCount": 126,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -4675,7 +4675,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 232,
+      "rankingCount": 227,
       "themeKeys": [
         "education-culture",
         "population-dynamics",

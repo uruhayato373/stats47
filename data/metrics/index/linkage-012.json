@@ -6024,42 +6024,6 @@
       "themes": []
     },
     {
-      "metricKey": "equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-      "pageId": null,
-      "title": "等価金融資産残高",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7502"
-        },
-        "derived": false,
-        "configHash": "c4ded60ee78ae285"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:equivalent-financial-assets-balance-savings-balance-gini-coefficient",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "establishment-ratio-1-4-employees-private",
       "pageId": "ranking:establishment-ratio-1-4-employees-private",
       "title": "従業者1～4人の事業所割合",
@@ -6416,6 +6380,45 @@
       "consumers": [
         {
           "pageId": "ranking:establishment-ratio-5-9-employees-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "establishments-accommodation-food-services",
+      "pageId": null,
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210719"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210719"
+        },
+        "derived": false,
+        "configHash": "ee7963bf1ecbfad4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:establishments-accommodation-food-services",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:establishments-accommodation-food-services",
           "kind": "ranking"
         }
       ],

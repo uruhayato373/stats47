@@ -2,80 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "girls-school-uniform-consumption-expenditure",
-      "pageId": "ranking:girls-school-uniform-consumption-expenditure",
-      "title": "女子用学校制服消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050220060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050220060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9751f4b9873401d6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:girls-school-uniform-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "girls-school-uniform-consumption-quantity",
-      "pageId": "ranking:girls-school-uniform-consumption-quantity",
-      "title": "女子用学校制服購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050220060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050220060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a072b12808474af3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:girls-school-uniform-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "gloves-consumption-expenditure",
       "pageId": "ranking:gloves-consumption-expenditure",
       "title": "手袋消費支出額",
@@ -7546,6 +7472,65 @@
       "consumers": [
         {
           "pageId": "ranking:health-center-environmental-inspection-guidance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-expenses-prefecture",
+      "pageId": "ranking:health-center-expenses-prefecture",
+      "title": "保健所費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3103046"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3103046"
+        },
+        "derived": false,
+        "configHash": "f6718aac1b165327"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-checkup-blood-pressure-medication-rate",
+      "pageId": "ranking:health-checkup-blood-pressure-medication-rate",
+      "title": "血圧を下げる薬を使っている人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711941.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "442123256f8d169e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-blood-pressure-medication-rate",
           "kind": "ranking"
         }
       ],
