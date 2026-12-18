@@ -105,7 +105,7 @@
     },
     {
       "metricKey": "stimulant-control-arrestees",
-      "pageId": null,
+      "pageId": "ranking:stimulant-control-arrestees",
       "title": "覚醒剤取締検挙人員",
       "sources": [
         {
@@ -140,7 +140,7 @@
     },
     {
       "metricKey": "stomach-cancer-screening-recipients-workplace",
-      "pageId": null,
+      "pageId": "ranking:stomach-cancer-screening-recipients-workplace",
       "title": "胃がん検診受診者数",
       "sources": [
         {
@@ -1595,7 +1595,7 @@
     },
     {
       "metricKey": "subcontractor-completed-work-building",
-      "pageId": null,
+      "pageId": "ranking:subcontractor-completed-work-building",
       "title": "下請完成工事高",
       "sources": [
         {
@@ -1629,7 +1629,7 @@
     },
     {
       "metricKey": "subcontractor-completed-work-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:subcontractor-completed-work-civil-engineering",
       "title": "下請完成工事高",
       "sources": [
         {
@@ -1663,7 +1663,7 @@
     },
     {
       "metricKey": "subcontractor-completed-work-machinery",
-      "pageId": null,
+      "pageId": "ranking:subcontractor-completed-work-machinery",
       "title": "下請完成工事高",
       "sources": [
         {
@@ -1697,7 +1697,7 @@
     },
     {
       "metricKey": "subsidies-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:subsidies-expense-municipal",
       "title": "補助費等",
       "sources": [
         {
@@ -1783,7 +1783,7 @@
     },
     {
       "metricKey": "subsistence-farm-households",
-      "pageId": null,
+      "pageId": "ranking:subsistence-farm-households",
       "title": "自給的農家数",
       "sources": [
         {
@@ -3034,7 +3034,7 @@
     },
     {
       "metricKey": "sunshine-hours-annual",
-      "pageId": null,
+      "pageId": "ranking:sunshine-hours-annual",
       "title": "日照時間",
       "sources": [
         {
@@ -3764,7 +3764,7 @@
     },
     {
       "metricKey": "swimming-pool-count-private",
-      "pageId": null,
+      "pageId": "ranking:swimming-pool-count-private",
       "title": "水泳プール数（屋内、屋外）",
       "sources": [
         {
@@ -4939,7 +4939,7 @@
     },
     {
       "metricKey": "tatami-per-dwelling",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-dwelling",
       "title": "1住宅当たり居住室の畳数",
       "sources": [
         {
@@ -5084,7 +5084,7 @@
     },
     {
       "metricKey": "tatami-per-household-member-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-household-member-households-in-non-dwelling-building",
       "title": "世帯１人当たり居住室の畳数",
       "sources": [
         {
@@ -5116,7 +5116,7 @@
     },
     {
       "metricKey": "tatami-per-household-ordinary-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-household-ordinary-households-in-non-dwelling-building",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5148,7 +5148,7 @@
     },
     {
       "metricKey": "tatami-per-household-ordinary-households-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-household-ordinary-households-sharing-dwelling",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5180,7 +5180,7 @@
     },
     {
       "metricKey": "tatami-per-household-sharing-households",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-household-sharing-households",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5212,7 +5212,7 @@
     },
     {
       "metricKey": "tatami-per-main-household",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-main-household",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5259,7 +5259,7 @@
     },
     {
       "metricKey": "tatami-per-main-household-owner",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-main-household-owner",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5306,7 +5306,7 @@
     },
     {
       "metricKey": "tatami-per-main-household-rented",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-main-household-rented",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5353,7 +5353,7 @@
     },
     {
       "metricKey": "tatami-per-ordinary-household",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-ordinary-household",
       "title": "1世帯当たり畳数",
       "sources": [
         {
@@ -5436,7 +5436,7 @@
     },
     {
       "metricKey": "tatami-per-person-main-households",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-person-main-households",
       "title": "1人当たり畳数",
       "sources": [
         {
@@ -5500,7 +5500,7 @@
     },
     {
       "metricKey": "tatami-per-person-owner-occupied-main-households",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-person-owner-occupied-main-households",
       "title": "1人当たり畳数",
       "sources": [
         {
@@ -5564,7 +5564,7 @@
     },
     {
       "metricKey": "tatami-per-person-rented-main-households",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-person-rented-main-households",
       "title": "1人当たり畳数",
       "sources": [
         {
@@ -7867,7 +7867,7 @@
     },
     {
       "metricKey": "temporary-occupant-dwellings",
-      "pageId": null,
+      "pageId": "ranking:temporary-occupant-dwellings",
       "title": "一時現在者のみ住宅数",
       "sources": [
         {
@@ -7955,7 +7955,7 @@
     },
     {
       "metricKey": "tennis-court-count-private",
-      "pageId": null,
+      "pageId": "ranking:tennis-court-count-private",
       "title": "庭球場数（屋内、屋外）",
       "sources": [
         {
@@ -8157,7 +8157,7 @@
     },
     {
       "metricKey": "tertiary-industry-employees-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:tertiary-industry-employees-economic-census-basic",
       "title": "第3次産業従業者数",
       "sources": [
         {
@@ -8196,7 +8196,7 @@
     },
     {
       "metricKey": "tertiary-industry-employees-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:tertiary-industry-employees-establishment-enterprise-census",
       "title": "第3次産業従業者数",
       "sources": [
         {

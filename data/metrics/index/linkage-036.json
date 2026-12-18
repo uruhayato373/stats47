@@ -67,7 +67,7 @@
     },
     {
       "metricKey": "primary-industry-employees-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:primary-industry-employees-economic-census-basic",
       "title": "第1次産業従業者数",
       "sources": [
         {
@@ -106,7 +106,7 @@
     },
     {
       "metricKey": "primary-industry-employees-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
       "title": "第1次産業従業者数",
       "sources": [
         {
@@ -141,7 +141,7 @@
     },
     {
       "metricKey": "primary-industry-establishments-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:primary-industry-establishments-economic-census-basic",
       "title": "第1次産業事業所数",
       "sources": [
         {
@@ -180,7 +180,7 @@
     },
     {
       "metricKey": "primary-industry-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:primary-industry-establishments-establishment-enterprise-census",
       "title": "第1次産業事業所数",
       "sources": [
         {
@@ -215,7 +215,7 @@
     },
     {
       "metricKey": "primary-industry-workers",
-      "pageId": null,
+      "pageId": "ranking:primary-industry-workers",
       "title": "第1次産業就業者数",
       "sources": [
         {
@@ -762,7 +762,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-building",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-building",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -796,7 +796,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-civil-engineering",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -830,7 +830,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-machinery",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-machinery",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -864,7 +864,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-private-sector",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-private-sector",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -898,7 +898,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-private-sector-building",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-building",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -932,7 +932,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-private-sector-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-civil-engineering",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -966,7 +966,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-private-sector-machinery",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-machinery",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -1000,7 +1000,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-public-sector-building",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-building",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -1034,7 +1034,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-public-sector-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-civil-engineering",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -1068,7 +1068,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-public-sector-machinery",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-machinery",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -1243,7 +1243,7 @@
     },
     {
       "metricKey": "private-employees",
-      "pageId": null,
+      "pageId": "ranking:private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -1290,7 +1290,7 @@
     },
     {
       "metricKey": "private-employees-company",
-      "pageId": null,
+      "pageId": "ranking:private-employees-company",
       "title": "従業者数",
       "sources": [
         {
@@ -1337,7 +1337,7 @@
     },
     {
       "metricKey": "private-employees-corporate",
-      "pageId": null,
+      "pageId": "ranking:private-employees-corporate",
       "title": "従業者数",
       "sources": [
         {
@@ -1384,7 +1384,7 @@
     },
     {
       "metricKey": "private-employees-individual",
-      "pageId": null,
+      "pageId": "ranking:private-employees-individual",
       "title": "従業者数",
       "sources": [
         {
@@ -1431,7 +1431,7 @@
     },
     {
       "metricKey": "private-employees-non-company-corporation",
-      "pageId": null,
+      "pageId": "ranking:private-employees-non-company-corporation",
       "title": "従業者数",
       "sources": [
         {
@@ -1478,7 +1478,7 @@
     },
     {
       "metricKey": "private-employees-size-1-4",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-1-4",
       "title": "従業者数",
       "sources": [
         {
@@ -1525,7 +1525,7 @@
     },
     {
       "metricKey": "private-employees-size-10-29",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-10-29",
       "title": "従業者数",
       "sources": [
         {
@@ -1572,7 +1572,7 @@
     },
     {
       "metricKey": "private-employees-size-30-49",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-30-49",
       "title": "従業者数",
       "sources": [
         {
@@ -1619,7 +1619,7 @@
     },
     {
       "metricKey": "private-employees-size-5-9",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-5-9",
       "title": "従業者数",
       "sources": [
         {
@@ -1666,7 +1666,7 @@
     },
     {
       "metricKey": "private-employees-size-50-99",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-50-99",
       "title": "従業者数",
       "sources": [
         {
@@ -1931,7 +1931,7 @@
     },
     {
       "metricKey": "private-establishments",
-      "pageId": null,
+      "pageId": "ranking:private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -1982,7 +1982,7 @@
     },
     {
       "metricKey": "private-establishments-company",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-company",
       "title": "事業所数",
       "sources": [
         {
@@ -2033,7 +2033,7 @@
     },
     {
       "metricKey": "private-establishments-corporate",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-corporate",
       "title": "事業所数",
       "sources": [
         {
@@ -2084,7 +2084,7 @@
     },
     {
       "metricKey": "private-establishments-individual",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-individual",
       "title": "事業所数",
       "sources": [
         {
@@ -2135,7 +2135,7 @@
     },
     {
       "metricKey": "private-establishments-non-company-corporation",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-non-company-corporation",
       "title": "事業所数",
       "sources": [
         {
@@ -2186,7 +2186,7 @@
     },
     {
       "metricKey": "private-establishments-size-1-4",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-1-4",
       "title": "事業所数",
       "sources": [
         {
@@ -2237,7 +2237,7 @@
     },
     {
       "metricKey": "private-establishments-size-10-29",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-10-29",
       "title": "事業所数",
       "sources": [
         {
@@ -2288,7 +2288,7 @@
     },
     {
       "metricKey": "private-establishments-size-30-49",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-30-49",
       "title": "事業所数",
       "sources": [
         {
@@ -2339,7 +2339,7 @@
     },
     {
       "metricKey": "private-establishments-size-5-9",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-5-9",
       "title": "事業所数",
       "sources": [
         {
@@ -2390,7 +2390,7 @@
     },
     {
       "metricKey": "private-establishments-size-50-99",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-50-99",
       "title": "事業所数",
       "sources": [
         {
@@ -2716,7 +2716,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-amount",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-amount",
       "title": "民間生命保険保有契約保険金額",
       "sources": [
         {
@@ -2750,7 +2750,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-amount-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-amount-individual",
       "title": "民間生命保険保有契約保険金額",
       "sources": [
         {
@@ -2784,7 +2784,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-count-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-count-individual",
       "title": "民間生命保険保有契約件数",
       "sources": [
         {
@@ -2819,7 +2819,7 @@
     },
     {
       "metricKey": "private-life-insurance-new-contract-amount-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-new-contract-amount-individual",
       "title": "民間生命保険新契約保険金額",
       "sources": [
         {
@@ -2853,7 +2853,7 @@
     },
     {
       "metricKey": "private-life-insurance-new-contract-count-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-new-contract-count-individual",
       "title": "民間生命保険新契約件数",
       "sources": [
         {
@@ -3829,7 +3829,7 @@
     },
     {
       "metricKey": "private-rented-dwellings",
-      "pageId": null,
+      "pageId": "ranking:private-rented-dwellings",
       "title": "民営借家数",
       "sources": [
         {
@@ -4400,7 +4400,7 @@
     },
     {
       "metricKey": "private-waterworks-served-population",
-      "pageId": null,
+      "pageId": "ranking:private-waterworks-served-population",
       "title": "専用水道給水人口",
       "sources": [
         {
@@ -4619,7 +4619,7 @@
     },
     {
       "metricKey": "production-process-laborers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:production-process-laborers-upto2005",
       "title": "生産工程・労務作業者数",
       "sources": [
         {
@@ -4654,7 +4654,7 @@
     },
     {
       "metricKey": "production-process-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:production-process-workers-from2010",
       "title": "生産工程従事者数",
       "sources": [
         {
@@ -4689,7 +4689,7 @@
     },
     {
       "metricKey": "professional-services-private-employees",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -4736,7 +4736,7 @@
     },
     {
       "metricKey": "professional-services-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -4787,7 +4787,7 @@
     },
     {
       "metricKey": "professional-services-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -4834,7 +4834,7 @@
     },
     {
       "metricKey": "professional-services-private-sales",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -4881,7 +4881,7 @@
     },
     {
       "metricKey": "professional-technical-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-workers-from2010",
       "title": "専門的・技術的職業従事者数",
       "sources": [
         {
@@ -4916,7 +4916,7 @@
     },
     {
       "metricKey": "professional-technical-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-workers-upto2005",
       "title": "専門的・技術的職業従事者数",
       "sources": [
         {
@@ -5588,7 +5588,7 @@
     },
     {
       "metricKey": "property-income-municipal",
-      "pageId": null,
+      "pageId": "ranking:property-income-municipal",
       "title": "財産収入",
       "sources": [
         {
@@ -5670,7 +5670,7 @@
     },
     {
       "metricKey": "prosthesis-issuance-decision-count",
-      "pageId": null,
+      "pageId": "ranking:prosthesis-issuance-decision-count",
       "title": "身体障害者補装具交付決定件数",
       "sources": [
         {

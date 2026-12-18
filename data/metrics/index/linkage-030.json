@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "occupation-company-executive-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-company-executive-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -50,7 +50,7 @@
     },
     {
       "metricKey": "occupation-engineer-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-engineer-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -97,7 +97,7 @@
     },
     {
       "metricKey": "occupation-factory-owner-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-factory-owner-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -144,7 +144,7 @@
     },
     {
       "metricKey": "occupation-home-based-piecework-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-home-based-piecework-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -191,7 +191,7 @@
     },
     {
       "metricKey": "occupation-manager-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-manager-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -238,7 +238,7 @@
     },
     {
       "metricKey": "occupation-manual-labor-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-manual-labor-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -285,7 +285,7 @@
     },
     {
       "metricKey": "occupation-personal-service-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-personal-service-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -332,7 +332,7 @@
     },
     {
       "metricKey": "occupation-professional-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-professional-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -379,7 +379,7 @@
     },
     {
       "metricKey": "occupation-sales-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-sales-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -426,7 +426,7 @@
     },
     {
       "metricKey": "occupation-security-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-security-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -473,7 +473,7 @@
     },
     {
       "metricKey": "occupation-service-business-owner-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-service-business-owner-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -520,7 +520,7 @@
     },
     {
       "metricKey": "occupation-shop-owner-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-shop-owner-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -567,7 +567,7 @@
     },
     {
       "metricKey": "occupation-skilled-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-skilled-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -614,7 +614,7 @@
     },
     {
       "metricKey": "occupation-teacher-clergy-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-teacher-clergy-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -661,7 +661,7 @@
     },
     {
       "metricKey": "occupation-writer-artist-entertainer-workers",
-      "pageId": null,
+      "pageId": "ranking:occupation-writer-artist-entertainer-workers",
       "title": "職業別就業者数",
       "sources": [
         {
@@ -742,7 +742,7 @@
     },
     {
       "metricKey": "occupied-dwellings",
-      "pageId": null,
+      "pageId": "ranking:occupied-dwellings",
       "title": "居住世帯あり住宅数",
       "sources": [
         {
@@ -2308,7 +2308,7 @@
     },
     {
       "metricKey": "ordinary-construction-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:ordinary-construction-expense-municipal",
       "title": "普通建設事業費",
       "sources": [
         {
@@ -2588,7 +2588,7 @@
     },
     {
       "metricKey": "ordinary-household-members",
-      "pageId": null,
+      "pageId": "ranking:ordinary-household-members",
       "title": "普通世帯人員",
       "sources": [
         {
@@ -2635,7 +2635,7 @@
     },
     {
       "metricKey": "ordinary-household-members-outside-dwellings",
-      "pageId": null,
+      "pageId": "ranking:ordinary-household-members-outside-dwellings",
       "title": "住宅以外の建物に居住の普通世帯人員",
       "sources": [
         {
@@ -2682,7 +2682,7 @@
     },
     {
       "metricKey": "ordinary-households",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households",
       "title": "普通世帯数",
       "sources": [
         {
@@ -2729,7 +2729,7 @@
     },
     {
       "metricKey": "ordinary-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の普通世帯数",
       "sources": [
         {
@@ -2764,7 +2764,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-1000-2000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-1000-2000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2803,7 +2803,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-2000m-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-2000m-plus",
       "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2842,7 +2842,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-250-500m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-250-500m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2881,7 +2881,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2920,7 +2920,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-under-250m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-under-250m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2959,7 +2959,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-100-200m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-100-200m",
       "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2998,7 +2998,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-1000m-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-1000m-plus",
       "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -3037,7 +3037,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-200-500m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-200-500m",
       "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -3076,7 +3076,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-500-1000m",
       "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -3115,7 +3115,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-under-100m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-under-100m",
       "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -3154,7 +3154,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-current-site",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-current-site",
       "title": "現住居敷地所有普通世帯数",
       "sources": [
         {
@@ -3189,7 +3189,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-dwelling",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-dwelling",
       "title": "現住居以外の住宅所有普通世帯数",
       "sources": [
         {
@@ -3224,7 +3224,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -3259,7 +3259,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land-non-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -3294,7 +3294,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-owner-occupied",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -3329,7 +3329,7 @@
     },
     {
       "metricKey": "ordinary-households-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-sharing-dwelling",
       "title": "住宅に同居の普通世帯数",
       "sources": [
         {
@@ -3364,7 +3364,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3399,7 +3399,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3434,7 +3434,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3469,7 +3469,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3504,7 +3504,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3539,7 +3539,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3574,7 +3574,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3609,7 +3609,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3644,7 +3644,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3679,7 +3679,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3748,7 +3748,7 @@
     },
     {
       "metricKey": "ordinary-tax-municipal-tax",
-      "pageId": null,
+      "pageId": "ranking:ordinary-tax-municipal-tax",
       "title": "普通税",
       "sources": [
         {
@@ -3782,7 +3782,7 @@
     },
     {
       "metricKey": "ordinary-tax-prefectural-tax",
-      "pageId": null,
+      "pageId": "ranking:ordinary-tax-prefectural-tax",
       "title": "普通税",
       "sources": [
         {
@@ -4780,7 +4780,7 @@
     },
     {
       "metricKey": "other-building-type-dwellings",
-      "pageId": null,
+      "pageId": "ranking:other-building-type-dwellings",
       "title": "その他の建て方住宅数",
       "sources": [
         {
@@ -5950,7 +5950,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-all-households",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-all-households",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5986,7 +5986,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-multi-person-households-kakei",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -6022,7 +6022,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-multi-person-households-national-survey",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -6090,7 +6090,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-worker-households",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-worker-households",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -6126,7 +6126,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-worker-households-kakei",
       "title": "その他の消費支出",
       "sources": [
         {

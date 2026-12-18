@@ -1194,7 +1194,7 @@
     },
     {
       "metricKey": "head-employment-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:head-employment-income-worker-households",
       "title": "世帯主の勤め先収入",
       "sources": [
         {
@@ -1230,7 +1230,7 @@
     },
     {
       "metricKey": "health-center-environmental-inspection-guidance-count",
-      "pageId": null,
+      "pageId": "ranking:health-center-environmental-inspection-guidance-count",
       "title": "保健所の環境衛生監視員等による調査及び監視指導延施設数",
       "sources": [
         {
@@ -2205,7 +2205,7 @@
     },
     {
       "metricKey": "health-checkup-recipients-health-center",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-recipients-health-center",
       "title": "健康診断受診者数",
       "sources": [
         {
@@ -2240,7 +2240,7 @@
     },
     {
       "metricKey": "health-checkup-recipients-lifestyle-diseases",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-recipients-lifestyle-diseases",
       "title": "健康診断受診者数（保健所及び市区町村実施分）",
       "sources": [
         {
@@ -2275,7 +2275,7 @@
     },
     {
       "metricKey": "health-checkup-recipients-municipality",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-recipients-municipality",
       "title": "健康診断受診者数",
       "sources": [
         {
@@ -2310,7 +2310,7 @@
     },
     {
       "metricKey": "health-checkup-recipients-tuberculosis",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-recipients-tuberculosis",
       "title": "健康診断受診者数（保健所及び市区町村実施分）",
       "sources": [
         {
@@ -2454,7 +2454,7 @@
     },
     {
       "metricKey": "health-impairment-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:health-impairment-teachers-public",
       "title": "病弱・身体虚弱担当教員数",
       "sources": [
         {
@@ -2563,7 +2563,7 @@
     },
     {
       "metricKey": "health-physical-education-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:health-physical-education-expense-municipal",
       "title": "保健体育費",
       "sources": [
         {
@@ -2960,7 +2960,7 @@
     },
     {
       "metricKey": "healthcare-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:healthcare-expenditure-multi-person-households-kakei",
       "title": "保健医療費",
       "sources": [
         {
@@ -2996,7 +2996,7 @@
     },
     {
       "metricKey": "healthcare-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:healthcare-expenditure-multi-person-households-national-survey",
       "title": "保健医療費",
       "sources": [
         {
@@ -3064,7 +3064,7 @@
     },
     {
       "metricKey": "healthcare-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:healthcare-expenditure-worker-households-kakei",
       "title": "保健医療費",
       "sources": [
         {
@@ -3100,7 +3100,7 @@
     },
     {
       "metricKey": "healthcare-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:healthcare-expenditure-worker-households-national-survey",
       "title": "保健医療費",
       "sources": [
         {
@@ -3136,7 +3136,7 @@
     },
     {
       "metricKey": "healthcare-worker-households",
-      "pageId": null,
+      "pageId": "ranking:healthcare-worker-households",
       "title": "保健医療",
       "sources": [
         {
@@ -4010,7 +4010,7 @@
     },
     {
       "metricKey": "hearing-impaired-infant-day-facility-count",
-      "pageId": null,
+      "pageId": "ranking:hearing-impaired-infant-day-facility-count",
       "title": "難聴幼児通園施設数",
       "sources": [
         {
@@ -4045,7 +4045,7 @@
     },
     {
       "metricKey": "hearing-impairment-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:hearing-impairment-teachers-public",
       "title": "聴覚障害担当教員数",
       "sources": [
         {
@@ -5523,7 +5523,7 @@
     },
     {
       "metricKey": "high-school-classes-public",
-      "pageId": null,
+      "pageId": "ranking:high-school-classes-public",
       "title": "高等学校学級数",
       "sources": [
         {
@@ -5780,7 +5780,7 @@
     },
     {
       "metricKey": "high-school-correspondence-education-cost-per-student",
-      "pageId": null,
+      "pageId": "ranking:high-school-correspondence-education-cost-per-student",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -6051,7 +6051,7 @@
     },
     {
       "metricKey": "high-school-count-combined",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-combined",
       "title": "高等学校数",
       "sources": [
         {
@@ -6086,7 +6086,7 @@
     },
     {
       "metricKey": "high-school-count-daytime-course",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-daytime-course",
       "title": "高等学校数",
       "sources": [
         {
@@ -6121,7 +6121,7 @@
     },
     {
       "metricKey": "high-school-count-national",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-national",
       "title": "高等学校数",
       "sources": [
         {
@@ -6156,7 +6156,7 @@
     },
     {
       "metricKey": "high-school-count-part-time-course",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-part-time-course",
       "title": "高等学校数",
       "sources": [
         {
@@ -6457,7 +6457,7 @@
     },
     {
       "metricKey": "high-school-count-private",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-private",
       "title": "高等学校数",
       "sources": [
         {
@@ -6492,7 +6492,7 @@
     },
     {
       "metricKey": "high-school-count-public",
-      "pageId": null,
+      "pageId": "ranking:high-school-count-public",
       "title": "高等学校数",
       "sources": [
         {
@@ -6527,7 +6527,7 @@
     },
     {
       "metricKey": "high-school-daytime-course-education-cost-per-student",
-      "pageId": null,
+      "pageId": "ranking:high-school-daytime-course-education-cost-per-student",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -6599,7 +6599,7 @@
     },
     {
       "metricKey": "high-school-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:high-school-expense-municipal",
       "title": "高等学校費",
       "sources": [
         {
@@ -6681,7 +6681,7 @@
     },
     {
       "metricKey": "high-school-graduates",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates",
       "title": "高等学校卒業者数",
       "sources": [
         {
@@ -6716,7 +6716,7 @@
     },
     {
       "metricKey": "high-school-graduates-advancing",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-advancing",
       "title": "高等学校卒業者のうち進学者数",
       "sources": [
         {
@@ -6751,7 +6751,7 @@
     },
     {
       "metricKey": "high-school-graduates-advancing-to-junior-college",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-advancing-to-junior-college",
       "title": "高等学校卒業者のうち短期大学進学者数",
       "sources": [
         {
@@ -6786,7 +6786,7 @@
     },
     {
       "metricKey": "high-school-graduates-advancing-to-university",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-advancing-to-university",
       "title": "高等学校卒業者のうち大学進学者数",
       "sources": [
         {
@@ -6821,7 +6821,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed",
       "title": "高等学校卒業者のうち就職者数",
       "sources": [
         {
@@ -6856,7 +6856,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-prefecture",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-prefecture",
       "title": "高等学校卒業者の就職者のうち県内就職者数",
       "sources": [
         {
@@ -6891,7 +6891,7 @@
     },
     {
       "metricKey": "high-school-graduates-entering-vocational-school",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-entering-vocational-school",
       "title": "高等学校卒業者のうち専修学校等入学者数",
       "sources": [
         {
@@ -6926,7 +6926,7 @@
     },
     {
       "metricKey": "high-school-graduates-homemaker-overseas-or-undecided",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-homemaker-overseas-or-undecided",
       "title": "高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
       "sources": [
         {
@@ -7223,7 +7223,7 @@
     },
     {
       "metricKey": "high-school-graduates-wishing-to-advance-new-graduates",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-wishing-to-advance-new-graduates",
       "title": "高等学校卒業者の進学希望者数",
       "sources": [
         {
@@ -7322,7 +7322,7 @@
     },
     {
       "metricKey": "high-school-part-time-course-education-cost-per-student",
-      "pageId": null,
+      "pageId": "ranking:high-school-part-time-course-education-cost-per-student",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -7401,7 +7401,7 @@
     },
     {
       "metricKey": "high-school-students-correspondence",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-correspondence",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7436,7 +7436,7 @@
     },
     {
       "metricKey": "high-school-students-daytime-course",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-daytime-course",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7471,7 +7471,7 @@
     },
     {
       "metricKey": "high-school-students-national",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-national",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7506,7 +7506,7 @@
     },
     {
       "metricKey": "high-school-students-part-time-course",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-part-time-course",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7573,7 +7573,7 @@
     },
     {
       "metricKey": "high-school-students-private",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-private",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7608,7 +7608,7 @@
     },
     {
       "metricKey": "high-school-students-public",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-public",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -7897,7 +7897,7 @@
     },
     {
       "metricKey": "high-school-teachers",
-      "pageId": null,
+      "pageId": "ranking:high-school-teachers",
       "title": "高等学校教員数",
       "sources": [
         {
@@ -7932,7 +7932,7 @@
     },
     {
       "metricKey": "high-school-teachers-school-nurse",
-      "pageId": null,
+      "pageId": "ranking:high-school-teachers-school-nurse",
       "title": "高等学校教員数",
       "sources": [
         {
@@ -7967,7 +7967,7 @@
     },
     {
       "metricKey": "high-school-tuition-aid-recipients",
-      "pageId": null,
+      "pageId": "ranking:high-school-tuition-aid-recipients",
       "title": "高等学校等就学費受給人員",
       "sources": [
         {

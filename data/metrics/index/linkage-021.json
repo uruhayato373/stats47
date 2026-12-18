@@ -3149,7 +3149,7 @@
     },
     {
       "metricKey": "households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の世帯数",
       "sources": [
         {
@@ -3184,7 +3184,7 @@
     },
     {
       "metricKey": "households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-agricultural-income",
       "title": "農業収入が主な世帯数",
       "sources": [
         {
@@ -3223,7 +3223,7 @@
     },
     {
       "metricKey": "households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-non-agricultural-business-income",
       "title": "農業収入以外の事業収入が主な世帯数",
       "sources": [
         {
@@ -3262,7 +3262,7 @@
     },
     {
       "metricKey": "households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-other-income",
       "title": "その他の収入が主な世帯数",
       "sources": [
         {
@@ -3301,7 +3301,7 @@
     },
     {
       "metricKey": "households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-pension",
       "title": "恩給・年金が主な世帯数",
       "sources": [
         {
@@ -3340,7 +3340,7 @@
     },
     {
       "metricKey": "households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-remittances",
       "title": "仕送りが主な世帯数",
       "sources": [
         {
@@ -3379,7 +3379,7 @@
     },
     {
       "metricKey": "households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-sideline-income",
       "title": "内職収入が主な世帯数",
       "sources": [
         {
@@ -3418,7 +3418,7 @@
     },
     {
       "metricKey": "households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-wages",
       "title": "賃金・給料が主な世帯数",
       "sources": [
         {
@@ -4105,7 +4105,7 @@
     },
     {
       "metricKey": "households-with-65plus-relatives-only",
-      "pageId": null,
+      "pageId": "ranking:households-with-65plus-relatives-only",
       "title": "65歳以上の世帯員のいる親族のみの世帯数",
       "sources": [
         {
@@ -5469,7 +5469,7 @@
     },
     {
       "metricKey": "housing-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-multi-person-households-kakei",
       "title": "住居費",
       "sources": [
         {
@@ -5505,7 +5505,7 @@
     },
     {
       "metricKey": "housing-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-multi-person-households-national-survey",
       "title": "住居費",
       "sources": [
         {
@@ -5610,7 +5610,7 @@
     },
     {
       "metricKey": "housing-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-worker-households-kakei",
       "title": "住居費",
       "sources": [
         {
@@ -5646,7 +5646,7 @@
     },
     {
       "metricKey": "housing-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-worker-households-national-survey",
       "title": "住居費",
       "sources": [
         {
@@ -5682,7 +5682,7 @@
     },
     {
       "metricKey": "housing-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:housing-expense-municipal",
       "title": "住宅費",
       "sources": [
         {
@@ -6411,7 +6411,7 @@
     },
     {
       "metricKey": "housing-worker-households",
-      "pageId": null,
+      "pageId": "ranking:housing-worker-households",
       "title": "住居",
       "sources": [
         {
@@ -6694,7 +6694,7 @@
     },
     {
       "metricKey": "hybrid-electric-car-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:hybrid-electric-car-ownership-multi-person-households",
       "title": "ハイブリッド・電気自動車（国産）所有数量",
       "sources": [
         {
@@ -6803,7 +6803,7 @@
     },
     {
       "metricKey": "immigration-control-act-referral-count",
-      "pageId": null,
+      "pageId": "ranking:immigration-control-act-referral-count",
       "title": "出入国管理及び難民認定法の送致件数",
       "sources": [
         {
@@ -6838,7 +6838,7 @@
     },
     {
       "metricKey": "immigration-control-act-referral-persons",
-      "pageId": null,
+      "pageId": "ranking:immigration-control-act-referral-persons",
       "title": "出入国管理及び難民認定法の送致人員",
       "sources": [
         {
@@ -7170,7 +7170,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-in-prefecture-junior-college",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-junior-college",
       "title": "当該県の高校出身者で当該県の短期大学入学者数",
       "sources": [
         {
@@ -7205,7 +7205,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-in-prefecture-university",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-university",
       "title": "当該県の高校出身者で当該県の大学入学者数",
       "sources": [
         {
@@ -7240,7 +7240,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-junior-college",
       "title": "当該県の高校出身者で他県の短期大学入学者数",
       "sources": [
         {
@@ -7275,7 +7275,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-other-prefecture-university",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-university",
       "title": "当該県の高校出身者で他県の大学入学者数",
       "sources": [
         {
@@ -7968,7 +7968,7 @@
     },
     {
       "metricKey": "income-from-outside-prefecture-real",
-      "pageId": null,
+      "pageId": "ranking:income-from-outside-prefecture-real",
       "title": "県外からの所得",
       "sources": [
         {
@@ -9277,7 +9277,7 @@
     },
     {
       "metricKey": "induced-housing-standard-households",
-      "pageId": null,
+      "pageId": "ranking:induced-housing-standard-households",
       "title": "誘導居住面積水準以上の主世帯数",
       "sources": [
         {
@@ -9324,7 +9324,7 @@
     },
     {
       "metricKey": "industrial-and-quasi-industrial-area",
-      "pageId": null,
+      "pageId": "ranking:industrial-and-quasi-industrial-area",
       "title": "工業・準工業地域面積",
       "sources": [
         {
@@ -9403,7 +9403,7 @@
     },
     {
       "metricKey": "industrial-district-area",
-      "pageId": null,
+      "pageId": "ranking:industrial-district-area",
       "title": "工業地域面積",
       "sources": [
         {
@@ -10170,7 +10170,7 @@
     },
     {
       "metricKey": "industrial-water-volume-freshwater",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-volume-freshwater",
       "title": "工業用水量",
       "sources": [
         {
@@ -10202,7 +10202,7 @@
     },
     {
       "metricKey": "industrial-water-volume-seawater",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-volume-seawater",
       "title": "工業用水量",
       "sources": [
         {
@@ -10564,7 +10564,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -10599,7 +10599,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count-health-center",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -10634,7 +10634,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count-municipality",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -10669,7 +10669,7 @@
     },
     {
       "metricKey": "infant-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:infant-home-capacity",
       "title": "乳児院定員数",
       "sources": [
         {
@@ -10704,7 +10704,7 @@
     },
     {
       "metricKey": "infant-home-count",
-      "pageId": null,
+      "pageId": "ranking:infant-home-count",
       "title": "乳児院数",
       "sources": [
         {
@@ -10739,7 +10739,7 @@
     },
     {
       "metricKey": "infant-home-residents",
-      "pageId": null,
+      "pageId": "ranking:infant-home-residents",
       "title": "乳児院在所者数",
       "sources": [
         {
@@ -10774,7 +10774,7 @@
     },
     {
       "metricKey": "infant-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:infant-home-staff-count-fulltime",
       "title": "乳児院従事者数",
       "sources": [
         {
@@ -10809,7 +10809,7 @@
     },
     {
       "metricKey": "infant-home-visit-count",
-      "pageId": null,
+      "pageId": "ranking:infant-home-visit-count",
       "title": "乳幼児訪問指導数",
       "sources": [
         {
@@ -10844,7 +10844,7 @@
     },
     {
       "metricKey": "infant-home-visit-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:infant-home-visit-count-municipality",
       "title": "乳幼児訪問指導数",
       "sources": [
         {
@@ -11109,7 +11109,7 @@
     },
     {
       "metricKey": "infectious-disease-bed-count",
-      "pageId": null,
+      "pageId": "ranking:infectious-disease-bed-count",
       "title": "感染症病床数",
       "sources": [
         {
@@ -11144,7 +11144,7 @@
     },
     {
       "metricKey": "inflow-population-from-other-prefectures",
-      "pageId": null,
+      "pageId": "ranking:inflow-population-from-other-prefectures",
       "title": "流入人口",
       "sources": [
         {
@@ -11227,7 +11227,7 @@
     },
     {
       "metricKey": "inflow-population-within-prefecture",
-      "pageId": null,
+      "pageId": "ranking:inflow-population-within-prefecture",
       "title": "流入人口",
       "sources": [
         {
@@ -11609,7 +11609,7 @@
     },
     {
       "metricKey": "information-communication-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:information-communication-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {

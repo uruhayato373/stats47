@@ -984,7 +984,7 @@
     },
     {
       "metricKey": "inn-hotel-rooms",
-      "pageId": null,
+      "pageId": "ranking:inn-hotel-rooms",
       "title": "旅館営業施設客室数",
       "sources": [
         {
@@ -1019,7 +1019,7 @@
     },
     {
       "metricKey": "inns-hotels",
-      "pageId": null,
+      "pageId": "ranking:inns-hotels",
       "title": "旅館営業施設数",
       "sources": [
         {
@@ -1054,7 +1054,7 @@
     },
     {
       "metricKey": "inpatient-days-general-hospital",
-      "pageId": null,
+      "pageId": "ranking:inpatient-days-general-hospital",
       "title": "在院患者延数",
       "sources": [
         {
@@ -1089,7 +1089,7 @@
     },
     {
       "metricKey": "inpatient-days-psychiatric-hospital",
-      "pageId": null,
+      "pageId": "ranking:inpatient-days-psychiatric-hospital",
       "title": "在院患者延数",
       "sources": [
         {
@@ -1941,7 +1941,7 @@
     },
     {
       "metricKey": "insurance-premiums-worker-households",
-      "pageId": null,
+      "pageId": "ranking:insurance-premiums-worker-households",
       "title": "保険料",
       "sources": [
         {
@@ -1977,7 +1977,7 @@
     },
     {
       "metricKey": "insurance-proceeds-worker-households",
-      "pageId": null,
+      "pageId": "ranking:insurance-proceeds-worker-households",
       "title": "保険金",
       "sources": [
         {
@@ -2013,7 +2013,7 @@
     },
     {
       "metricKey": "integrated-childcare-center-education-cost-per-student",
-      "pageId": null,
+      "pageId": "ranking:integrated-childcare-center-education-cost-per-student",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -2045,7 +2045,7 @@
     },
     {
       "metricKey": "integrated-ece-center-enrolled-children",
-      "pageId": null,
+      "pageId": "ranking:integrated-ece-center-enrolled-children",
       "title": "認定こども園在所児数",
       "sources": [
         {
@@ -2368,7 +2368,7 @@
     },
     {
       "metricKey": "intellectual-disability-certificates-issued",
-      "pageId": null,
+      "pageId": "ranking:intellectual-disability-certificates-issued",
       "title": "知的障害者療育手帳交付数",
       "sources": [
         {
@@ -3266,7 +3266,7 @@
     },
     {
       "metricKey": "intellectual-disability-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:intellectual-disability-teachers-public",
       "title": "知的障害担当教員数",
       "sources": [
         {
@@ -3301,7 +3301,7 @@
     },
     {
       "metricKey": "intellectually-disabled-children-day-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-children-day-facility-capacity",
       "title": "知的障害児通園施設定員数",
       "sources": [
         {
@@ -3336,7 +3336,7 @@
     },
     {
       "metricKey": "intellectually-disabled-children-day-facility-count",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-children-day-facility-count",
       "title": "知的障害児通園施設数",
       "sources": [
         {
@@ -3371,7 +3371,7 @@
     },
     {
       "metricKey": "intellectually-disabled-children-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-children-facility-capacity",
       "title": "知的障害児施設定員数",
       "sources": [
         {
@@ -3406,7 +3406,7 @@
     },
     {
       "metricKey": "intellectually-disabled-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-children-facility-count",
       "title": "知的障害児施設数",
       "sources": [
         {
@@ -3441,7 +3441,7 @@
     },
     {
       "metricKey": "intellectually-disabled-children-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-children-facility-residents",
       "title": "知的障害児施設在所者数",
       "sources": [
         {
@@ -3476,7 +3476,7 @@
     },
     {
       "metricKey": "intellectually-disabled-etc-job-placement-count",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-etc-job-placement-count",
       "title": "知的障害者等就職件数",
       "sources": [
         {
@@ -3511,7 +3511,7 @@
     },
     {
       "metricKey": "intellectually-disabled-job-placement-count",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-job-placement-count",
       "title": "知的障害者就職件数",
       "sources": [
         {
@@ -3546,7 +3546,7 @@
     },
     {
       "metricKey": "intellectually-disabled-support-facility-count",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-support-facility-count",
       "title": "知的障害者援護施設数",
       "sources": [
         {
@@ -3585,7 +3585,7 @@
     },
     {
       "metricKey": "intellectually-disabled-support-facility-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-support-facility-staff-count-dedicated",
       "title": "知的障害者援護施設従事者数",
       "sources": [
         {
@@ -3620,7 +3620,7 @@
     },
     {
       "metricKey": "intellectually-disabled-support-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:intellectually-disabled-support-facility-staff-count-fulltime",
       "title": "知的障害者援護施設従事者数",
       "sources": [
         {
@@ -3655,7 +3655,7 @@
     },
     {
       "metricKey": "interest-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:interest-tax-grant-municipal",
       "title": "利子割交付金",
       "sources": [
         {
@@ -5150,7 +5150,7 @@
     },
     {
       "metricKey": "inventory-increase-nominal",
-      "pageId": null,
+      "pageId": "ranking:inventory-increase-nominal",
       "title": "在庫品増加",
       "sources": [
         {
@@ -5184,7 +5184,7 @@
     },
     {
       "metricKey": "inventory-increase-real",
-      "pageId": null,
+      "pageId": "ranking:inventory-increase-real",
       "title": "在庫品増加",
       "sources": [
         {
@@ -5253,7 +5253,7 @@
     },
     {
       "metricKey": "investment-expenditure-municipal",
-      "pageId": null,
+      "pageId": "ranking:investment-expenditure-municipal",
       "title": "投資的経費",
       "sources": [
         {
@@ -5561,7 +5561,7 @@
     },
     {
       "metricKey": "investments-and-capital-municipal",
-      "pageId": null,
+      "pageId": "ranking:investments-and-capital-municipal",
       "title": "投資及び出資金",
       "sources": [
         {
@@ -6965,7 +6965,7 @@
     },
     {
       "metricKey": "job-change-seekers",
-      "pageId": null,
+      "pageId": "ranking:job-change-seekers",
       "title": "転職希望者数",
       "sources": [
         {
@@ -7000,7 +7000,7 @@
     },
     {
       "metricKey": "job-change-seekers-job-hunting",
-      "pageId": null,
+      "pageId": "ranking:job-change-seekers-job-hunting",
       "title": "転職希望者数",
       "sources": [
         {
@@ -7035,7 +7035,7 @@
     },
     {
       "metricKey": "job-changers-employment-structure-survey",
-      "pageId": null,
+      "pageId": "ranking:job-changers-employment-structure-survey",
       "title": "転職者数",
       "sources": [
         {
@@ -7070,7 +7070,7 @@
     },
     {
       "metricKey": "job-leavers",
-      "pageId": null,
+      "pageId": "ranking:job-leavers",
       "title": "離職者数",
       "sources": [
         {
@@ -7105,7 +7105,7 @@
     },
     {
       "metricKey": "job-placement-fulfilled-count-general",
-      "pageId": null,
+      "pageId": "ranking:job-placement-fulfilled-count-general",
       "title": "充足数",
       "sources": [
         {
@@ -7140,7 +7140,7 @@
     },
     {
       "metricKey": "job-placements-general-annual-total",
-      "pageId": null,
+      "pageId": "ranking:job-placements-general-annual-total",
       "title": "就職件数（一般）",
       "sources": [
         {
@@ -7409,7 +7409,7 @@
     },
     {
       "metricKey": "jr-freight-shipped-excl-container",
-      "pageId": null,
+      "pageId": "ranking:jr-freight-shipped-excl-container",
       "title": "ＪＲ貨物発送量",
       "sources": [
         {
@@ -7679,7 +7679,7 @@
     },
     {
       "metricKey": "judo-kendo-hall-count-private",
-      "pageId": null,
+      "pageId": "ranking:judo-kendo-hall-count-private",
       "title": "柔道・剣道・柔剣道場数",
       "sources": [
         {
@@ -7714,7 +7714,7 @@
     },
     {
       "metricKey": "judo-kendo-hall-count-public",
-      "pageId": null,
+      "pageId": "ranking:judo-kendo-hall-count-public",
       "title": "柔道・剣道・柔剣道場数",
       "sources": [
         {
@@ -7815,7 +7815,7 @@
     },
     {
       "metricKey": "junior-college-and-university-entrants",
-      "pageId": null,
+      "pageId": "ranking:junior-college-and-university-entrants",
       "title": "短期大学・大学入学者数",
       "sources": [
         {
@@ -8143,7 +8143,7 @@
     },
     {
       "metricKey": "junior-college-count-private",
-      "pageId": null,
+      "pageId": "ranking:junior-college-count-private",
       "title": "短期大学数",
       "sources": [
         {
@@ -8178,7 +8178,7 @@
     },
     {
       "metricKey": "junior-college-count-public",
-      "pageId": null,
+      "pageId": "ranking:junior-college-count-public",
       "title": "短期大学数",
       "sources": [
         {
@@ -8213,7 +8213,7 @@
     },
     {
       "metricKey": "junior-college-entrants",
-      "pageId": null,
+      "pageId": "ranking:junior-college-entrants",
       "title": "短期大学入学者数",
       "sources": [
         {
@@ -8248,7 +8248,7 @@
     },
     {
       "metricKey": "junior-college-entrants-from-in-prefecture-high-school",
-      "pageId": null,
+      "pageId": "ranking:junior-college-entrants-from-in-prefecture-high-school",
       "title": "当該県の高校出身者である短期大学入学者数",
       "sources": [
         {
@@ -8283,7 +8283,7 @@
     },
     {
       "metricKey": "junior-college-graduates",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates",
       "title": "短期大学卒業者数",
       "sources": [
         {
@@ -8318,7 +8318,7 @@
     },
     {
       "metricKey": "junior-college-graduates-advancing",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates-advancing",
       "title": "短期大学卒業者のうち進学者数",
       "sources": [
         {
@@ -8353,7 +8353,7 @@
     },
     {
       "metricKey": "junior-college-graduates-employed",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates-employed",
       "title": "短期大学卒業者のうち就職者数",
       "sources": [
         {

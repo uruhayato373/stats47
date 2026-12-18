@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "education-attainment-junior-college",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-junior-college",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -600,7 +600,7 @@
     },
     {
       "metricKey": "education-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-multi-person-households-kakei",
       "title": "教育費",
       "sources": [
         {
@@ -636,7 +636,7 @@
     },
     {
       "metricKey": "education-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-multi-person-households-national-survey",
       "title": "教育費",
       "sources": [
         {
@@ -1167,7 +1167,7 @@
     },
     {
       "metricKey": "education-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-worker-households-kakei",
       "title": "教育費",
       "sources": [
         {
@@ -1203,7 +1203,7 @@
     },
     {
       "metricKey": "education-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-worker-households-national-survey",
       "title": "教育費",
       "sources": [
         {
@@ -1325,7 +1325,7 @@
     },
     {
       "metricKey": "education-learning-support-private-employees",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -1372,7 +1372,7 @@
     },
     {
       "metricKey": "education-learning-support-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -1423,7 +1423,7 @@
     },
     {
       "metricKey": "education-learning-support-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -1470,7 +1470,7 @@
     },
     {
       "metricKey": "education-learning-support-private-sales",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -1517,7 +1517,7 @@
     },
     {
       "metricKey": "education-related-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-multi-person-households-national-survey",
       "title": "教育関係費",
       "sources": [
         {
@@ -1553,7 +1553,7 @@
     },
     {
       "metricKey": "education-related-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-worker-households-kakei",
       "title": "教育関係費",
       "sources": [
         {
@@ -1589,7 +1589,7 @@
     },
     {
       "metricKey": "education-related-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-worker-households-national-survey",
       "title": "教育関係費",
       "sources": [
         {
@@ -1625,7 +1625,7 @@
     },
     {
       "metricKey": "education-worker-households",
-      "pageId": null,
+      "pageId": "ranking:education-worker-households",
       "title": "教育",
       "sources": [
         {
@@ -1884,7 +1884,7 @@
     },
     {
       "metricKey": "elderly-care-support-center-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-care-support-center-count",
       "title": "老人介護支援センター数",
       "sources": [
         {
@@ -1923,7 +1923,7 @@
     },
     {
       "metricKey": "elderly-class-lecture-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-class-lecture-count",
       "title": "高齢者学級・講座数",
       "sources": [
         {
@@ -1990,7 +1990,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2029,7 +2029,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2068,7 +2068,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2107,7 +2107,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2146,7 +2146,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-remittances",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2185,7 +2185,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-sideline-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2224,7 +2224,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-wages",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2983,7 +2983,7 @@
     },
     {
       "metricKey": "elderly-couple-only-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-only-households-in-dwellings",
       "title": "住宅に住む高齢夫婦世帯数",
       "sources": [
         {
@@ -3018,7 +3018,7 @@
     },
     {
       "metricKey": "elderly-couple-with-unmarried-under18-households",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-with-unmarried-under18-households",
       "title": "高齢夫婦世帯数",
       "sources": [
         {
@@ -3119,7 +3119,7 @@
     },
     {
       "metricKey": "elderly-equipment-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-equipment-dwellings",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3166,7 +3166,7 @@
     },
     {
       "metricKey": "elderly-friendly-apartment-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-friendly-apartment-dwellings",
       "title": "高齢者対応型共同住宅数",
       "sources": [
         {
@@ -3277,7 +3277,7 @@
     },
     {
       "metricKey": "elderly-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-capacity",
       "title": "老人ホーム定員数",
       "sources": [
         {
@@ -3312,7 +3312,7 @@
     },
     {
       "metricKey": "elderly-home-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-count",
       "title": "老人ホーム数",
       "sources": [
         {
@@ -3351,7 +3351,7 @@
     },
     {
       "metricKey": "elderly-home-residents",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-residents",
       "title": "老人ホーム在所者数",
       "sources": [
         {
@@ -3386,7 +3386,7 @@
     },
     {
       "metricKey": "elderly-home-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-staff-count-dedicated",
       "title": "老人ホーム従事者数",
       "sources": [
         {
@@ -3421,7 +3421,7 @@
     },
     {
       "metricKey": "elderly-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-staff-count-fulltime",
       "title": "老人ホーム従事者数",
       "sources": [
         {
@@ -4024,7 +4024,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-count",
       "title": "老人憩の家数",
       "sources": [
         {
@@ -4063,7 +4063,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
       "title": "老人憩の家従事者数",
       "sources": [
         {
@@ -4098,7 +4098,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
       "title": "老人憩の家従事者数",
       "sources": [
         {
@@ -4377,7 +4377,7 @@
     },
     {
       "metricKey": "elderly-welfare-center-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
       "title": "老人福祉センター従事者数",
       "sources": [
         {
@@ -4412,7 +4412,7 @@
     },
     {
       "metricKey": "elderly-welfare-center-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
       "title": "老人福祉センター従事者数",
       "sources": [
         {
@@ -4483,7 +4483,7 @@
     },
     {
       "metricKey": "elderly-welfare-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-expense-municipal",
       "title": "老人福祉費",
       "sources": [
         {
@@ -4564,7 +4564,7 @@
     },
     {
       "metricKey": "elderly-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-facility-count",
       "title": "老人福祉施設数",
       "sources": [
         {
@@ -4611,7 +4611,7 @@
     },
     {
       "metricKey": "elderly-welfare-related-facility-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-related-facility-count",
       "title": "老人福祉関係施設数",
       "sources": [
         {
@@ -6429,7 +6429,7 @@
     },
     {
       "metricKey": "elementary-school-classes-multi-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-multi-grade-public",
       "title": "小学校学級数（複式学級）",
       "sources": [
         {
@@ -6464,7 +6464,7 @@
     },
     {
       "metricKey": "elementary-school-classes-national",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-national",
       "title": "小学校学級数",
       "sources": [
         {
@@ -6499,7 +6499,7 @@
     },
     {
       "metricKey": "elementary-school-classes-private",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-private",
       "title": "小学校学級数",
       "sources": [
         {
@@ -6534,7 +6534,7 @@
     },
     {
       "metricKey": "elementary-school-classes-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-public",
       "title": "小学校学級数",
       "sources": [
         {
@@ -6569,7 +6569,7 @@
     },
     {
       "metricKey": "elementary-school-classes-single-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-single-grade-public",
       "title": "小学校学級数（単式学級）",
       "sources": [
         {
@@ -6604,7 +6604,7 @@
     },
     {
       "metricKey": "elementary-school-classes-special-needs-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-special-needs-public",
       "title": "小学校学級数（特別支援学級）",
       "sources": [
         {
@@ -6890,7 +6890,7 @@
     },
     {
       "metricKey": "elementary-school-count-national",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-national",
       "title": "小学校数",
       "sources": [
         {
@@ -7191,7 +7191,7 @@
     },
     {
       "metricKey": "elementary-school-count-private",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-private",
       "title": "小学校数",
       "sources": [
         {
@@ -7226,7 +7226,7 @@
     },
     {
       "metricKey": "elementary-school-count-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-public",
       "title": "小学校数",
       "sources": [
         {
@@ -7261,7 +7261,7 @@
     },
     {
       "metricKey": "elementary-school-deferred-schooling",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-deferred-schooling",
       "title": "小学校就学猶予者数",
       "sources": [
         {
@@ -7530,7 +7530,7 @@
     },
     {
       "metricKey": "elementary-school-exempted-from-schooling",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-exempted-from-schooling",
       "title": "小学校就学免除者数",
       "sources": [
         {
@@ -7565,7 +7565,7 @@
     },
     {
       "metricKey": "elementary-school-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-expense-municipal",
       "title": "小学校費",
       "sources": [
         {
@@ -7647,7 +7647,7 @@
     },
     {
       "metricKey": "elementary-school-first-grade-pupils",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-first-grade-pupils",
       "title": "小学校児童数",
       "sources": [
         {

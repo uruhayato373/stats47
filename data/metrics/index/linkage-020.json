@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "historical-park-count",
-      "pageId": null,
+      "pageId": "ranking:historical-park-count",
       "title": "歴史公園数",
       "sources": [
         {
@@ -6000,7 +6000,7 @@
     },
     {
       "metricKey": "home-care-service-benefit-cost",
-      "pageId": null,
+      "pageId": "ranking:home-care-service-benefit-cost",
       "title": "居宅介護（支援）サービス介護給付",
       "sources": [
         {
@@ -6034,7 +6034,7 @@
     },
     {
       "metricKey": "home-care-service-benefit-count",
-      "pageId": null,
+      "pageId": "ranking:home-care-service-benefit-count",
       "title": "居宅介護（支援）サービス介護給付",
       "sources": [
         {
@@ -6069,7 +6069,7 @@
     },
     {
       "metricKey": "home-care-service-benefit-payment",
-      "pageId": null,
+      "pageId": "ranking:home-care-service-benefit-payment",
       "title": "居宅介護（支援）サービス介護給付",
       "sources": [
         {
@@ -6103,7 +6103,7 @@
     },
     {
       "metricKey": "home-care-support-office-count",
-      "pageId": null,
+      "pageId": "ranking:home-care-support-office-count",
       "title": "居宅介護支援事業所数",
       "sources": [
         {
@@ -6138,7 +6138,7 @@
     },
     {
       "metricKey": "home-care-support-users",
-      "pageId": null,
+      "pageId": "ranking:home-care-support-users",
       "title": "居宅介護支援事業利用者数",
       "sources": [
         {
@@ -6612,7 +6612,7 @@
     },
     {
       "metricKey": "home-helper-count",
-      "pageId": null,
+      "pageId": "ranking:home-helper-count",
       "title": "訪問介護員（ホームヘルパー）数",
       "sources": [
         {
@@ -7386,7 +7386,7 @@
     },
     {
       "metricKey": "home-visit-bathing-office-count",
-      "pageId": null,
+      "pageId": "ranking:home-visit-bathing-office-count",
       "title": "訪問入浴介護事業所数",
       "sources": [
         {
@@ -7421,7 +7421,7 @@
     },
     {
       "metricKey": "home-visit-bathing-users",
-      "pageId": null,
+      "pageId": "ranking:home-visit-bathing-users",
       "title": "訪問入浴介護利用者数",
       "sources": [
         {
@@ -7456,7 +7456,7 @@
     },
     {
       "metricKey": "home-visit-care-office-count",
-      "pageId": null,
+      "pageId": "ranking:home-visit-care-office-count",
       "title": "訪問介護事業所数",
       "sources": [
         {
@@ -7491,7 +7491,7 @@
     },
     {
       "metricKey": "home-visit-care-users",
-      "pageId": null,
+      "pageId": "ranking:home-visit-care-users",
       "title": "訪問介護利用者数",
       "sources": [
         {
@@ -7526,7 +7526,7 @@
     },
     {
       "metricKey": "home-visit-nursing-station-count",
-      "pageId": null,
+      "pageId": "ranking:home-visit-nursing-station-count",
       "title": "訪問看護ステーション数",
       "sources": [
         {
@@ -7561,7 +7561,7 @@
     },
     {
       "metricKey": "home-visit-nursing-station-users",
-      "pageId": null,
+      "pageId": "ranking:home-visit-nursing-station-users",
       "title": "訪問看護ステーション利用者数",
       "sources": [
         {
@@ -7981,7 +7981,7 @@
     },
     {
       "metricKey": "hospital-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-assistant-nurse-count",
       "title": "病院准看護師数",
       "sources": [
         {
@@ -8055,7 +8055,7 @@
     },
     {
       "metricKey": "hospital-bed-count-city",
-      "pageId": null,
+      "pageId": "ranking:hospital-bed-count-city",
       "title": "病院病床数",
       "sources": [
         {
@@ -8102,7 +8102,7 @@
     },
     {
       "metricKey": "hospital-bed-count-public-interest-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:hospital-bed-count-public-interest-medical-institutions",
       "title": "病院病床数",
       "sources": [
         {
@@ -8137,7 +8137,7 @@
     },
     {
       "metricKey": "hospital-bed-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:hospital-bed-count-public-medical-institutions",
       "title": "病院病床数",
       "sources": [
         {
@@ -8172,7 +8172,7 @@
     },
     {
       "metricKey": "hospital-count-100-199-beds",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-100-199-beds",
       "title": "病床規模別病院数",
       "sources": [
         {
@@ -8207,7 +8207,7 @@
     },
     {
       "metricKey": "hospital-count-20-49-beds",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-20-49-beds",
       "title": "病床規模別病院数",
       "sources": [
         {
@@ -8242,7 +8242,7 @@
     },
     {
       "metricKey": "hospital-count-200-299-beds",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-200-299-beds",
       "title": "病床規模別病院数",
       "sources": [
         {
@@ -8277,7 +8277,7 @@
     },
     {
       "metricKey": "hospital-count-300plus-beds",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-300plus-beds",
       "title": "病床規模別病院数",
       "sources": [
         {
@@ -8312,7 +8312,7 @@
     },
     {
       "metricKey": "hospital-count-50-99-beds",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-50-99-beds",
       "title": "病床規模別病院数",
       "sources": [
         {
@@ -8347,7 +8347,7 @@
     },
     {
       "metricKey": "hospital-count-city",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-city",
       "title": "病院数",
       "sources": [
         {
@@ -8394,7 +8394,7 @@
     },
     {
       "metricKey": "hospital-count-public-interest-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-public-interest-medical-institutions",
       "title": "病院数",
       "sources": [
         {
@@ -8429,7 +8429,7 @@
     },
     {
       "metricKey": "hospital-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:hospital-count-public-medical-institutions",
       "title": "病院数",
       "sources": [
         {
@@ -8464,7 +8464,7 @@
     },
     {
       "metricKey": "hospital-dentist-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:hospital-dentist-count-fulltime",
       "title": "病院歯科医師数",
       "sources": [
         {
@@ -8499,7 +8499,7 @@
     },
     {
       "metricKey": "hospital-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-nurse-count",
       "title": "病院看護師数",
       "sources": [
         {
@@ -8534,7 +8534,7 @@
     },
     {
       "metricKey": "hospital-pharmacist-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-pharmacist-count",
       "title": "病院薬剤師数",
       "sources": [
         {
@@ -8569,7 +8569,7 @@
     },
     {
       "metricKey": "hospital-physician-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:hospital-physician-count-fulltime",
       "title": "病院医師数",
       "sources": [
         {
@@ -8636,7 +8636,7 @@
     },
     {
       "metricKey": "hospitals-with-long-term-care-beds",
-      "pageId": null,
+      "pageId": "ranking:hospitals-with-long-term-care-beds",
       "title": "療養病床を有する病院数",
       "sources": [
         {
@@ -9065,7 +9065,7 @@
     },
     {
       "metricKey": "household-head-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:household-head-income-annual-income",
       "title": "世帯主収入",
       "sources": [
         {
@@ -9437,7 +9437,7 @@
     },
     {
       "metricKey": "household-members-outside-dwellings",
-      "pageId": null,
+      "pageId": "ranking:household-members-outside-dwellings",
       "title": "住宅以外の建物に居住の世帯人員",
       "sources": [
         {
@@ -9484,7 +9484,7 @@
     },
     {
       "metricKey": "household-members-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:household-members-with-65plus",
       "title": "65歳以上の世帯員のいる世帯人員数",
       "sources": [
         {

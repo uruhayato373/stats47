@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "furniture-household-retail-floor-area",
-      "pageId": null,
+      "pageId": "ranking:furniture-household-retail-floor-area",
       "title": "家具・じゅう器・家庭用機械器具小売業売場面積",
       "sources": [
         {
@@ -107,7 +107,7 @@
     },
     {
       "metricKey": "furniture-household-worker-households",
-      "pageId": null,
+      "pageId": "ranking:furniture-household-worker-households",
       "title": "家具・家事用品",
       "sources": [
         {
@@ -4892,7 +4892,7 @@
     },
     {
       "metricKey": "gateball-croquet-court-count-private",
-      "pageId": null,
+      "pageId": "ranking:gateball-croquet-court-count-private",
       "title": "ゲートボール・クロッケー場数",
       "sources": [
         {
@@ -4927,7 +4927,7 @@
     },
     {
       "metricKey": "gateball-croquet-court-count-public",
-      "pageId": null,
+      "pageId": "ranking:gateball-croquet-court-count-public",
       "title": "ゲートボール・クロッケー場数",
       "sources": [
         {
@@ -5494,7 +5494,7 @@
     },
     {
       "metricKey": "general-affairs-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:general-affairs-expense-municipal",
       "title": "総務費",
       "sources": [
         {
@@ -5576,7 +5576,7 @@
     },
     {
       "metricKey": "general-clinic-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-assistant-nurse-count",
       "title": "一般診療所准看護師数",
       "sources": [
         {
@@ -5611,7 +5611,7 @@
     },
     {
       "metricKey": "general-clinic-bed-count-public-interest-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
       "title": "一般診療所病床数",
       "sources": [
         {
@@ -5646,7 +5646,7 @@
     },
     {
       "metricKey": "general-clinic-bed-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
       "title": "一般診療所病床数",
       "sources": [
         {
@@ -5758,7 +5758,7 @@
     },
     {
       "metricKey": "general-clinic-count-allergy",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-allergy",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5793,7 +5793,7 @@
     },
     {
       "metricKey": "general-clinic-count-anal-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-anal-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5828,7 +5828,7 @@
     },
     {
       "metricKey": "general-clinic-count-anesthesiology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-anesthesiology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5863,7 +5863,7 @@
     },
     {
       "metricKey": "general-clinic-count-breast-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-breast-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5898,7 +5898,7 @@
     },
     {
       "metricKey": "general-clinic-count-bronchoesophageal-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-bronchoesophageal-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5933,7 +5933,7 @@
     },
     {
       "metricKey": "general-clinic-count-bronchoesophagology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-bronchoesophagology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -5968,7 +5968,7 @@
     },
     {
       "metricKey": "general-clinic-count-cardiology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-cardiology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6003,7 +6003,7 @@
     },
     {
       "metricKey": "general-clinic-count-cardiovascular-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-cardiovascular-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6038,7 +6038,7 @@
     },
     {
       "metricKey": "general-clinic-count-cardiovascular-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6073,7 +6073,7 @@
     },
     {
       "metricKey": "general-clinic-count-clinical-laboratory",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-clinical-laboratory",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6108,7 +6108,7 @@
     },
     {
       "metricKey": "general-clinic-count-cosmetic-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-cosmetic-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6143,7 +6143,7 @@
     },
     {
       "metricKey": "general-clinic-count-dermatology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-dermatology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6178,7 +6178,7 @@
     },
     {
       "metricKey": "general-clinic-count-diabetes-metabolic-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-diabetes-metabolic-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6213,7 +6213,7 @@
     },
     {
       "metricKey": "general-clinic-count-emergency-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-emergency-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6248,7 +6248,7 @@
     },
     {
       "metricKey": "general-clinic-count-gastroenterological-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-gastroenterological-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6283,7 +6283,7 @@
     },
     {
       "metricKey": "general-clinic-count-gastroenterological-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-gastroenterological-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6318,7 +6318,7 @@
     },
     {
       "metricKey": "general-clinic-count-gastroenterology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-gastroenterology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6353,7 +6353,7 @@
     },
     {
       "metricKey": "general-clinic-count-gynecology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-gynecology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6388,7 +6388,7 @@
     },
     {
       "metricKey": "general-clinic-count-hematology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-hematology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6423,7 +6423,7 @@
     },
     {
       "metricKey": "general-clinic-count-infectious-disease-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-infectious-disease-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6458,7 +6458,7 @@
     },
     {
       "metricKey": "general-clinic-count-internal-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-internal-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6493,7 +6493,7 @@
     },
     {
       "metricKey": "general-clinic-count-nephrology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-nephrology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6528,7 +6528,7 @@
     },
     {
       "metricKey": "general-clinic-count-neurological-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-neurological-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6563,7 +6563,7 @@
     },
     {
       "metricKey": "general-clinic-count-neurology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-neurology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6598,7 +6598,7 @@
     },
     {
       "metricKey": "general-clinic-count-neurosurgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-neurosurgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6633,7 +6633,7 @@
     },
     {
       "metricKey": "general-clinic-count-obstetrics",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-obstetrics",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6668,7 +6668,7 @@
     },
     {
       "metricKey": "general-clinic-count-obstetrics-gynecology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-obstetrics-gynecology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6703,7 +6703,7 @@
     },
     {
       "metricKey": "general-clinic-count-ophthalmology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-ophthalmology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6738,7 +6738,7 @@
     },
     {
       "metricKey": "general-clinic-count-orthopedics",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-orthopedics",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6773,7 +6773,7 @@
     },
     {
       "metricKey": "general-clinic-count-otolaryngology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-otolaryngology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6808,7 +6808,7 @@
     },
     {
       "metricKey": "general-clinic-count-pathology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-pathology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6843,7 +6843,7 @@
     },
     {
       "metricKey": "general-clinic-count-pediatric-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-pediatric-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -6878,7 +6878,7 @@
     },
     {
       "metricKey": "general-clinic-count-pediatrics",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-pediatrics",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7181,7 +7181,7 @@
     },
     {
       "metricKey": "general-clinic-count-plastic-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-plastic-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7216,7 +7216,7 @@
     },
     {
       "metricKey": "general-clinic-count-proctology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-proctology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7251,7 +7251,7 @@
     },
     {
       "metricKey": "general-clinic-count-psychiatry",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-psychiatry",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7286,7 +7286,7 @@
     },
     {
       "metricKey": "general-clinic-count-psychosomatic-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-psychosomatic-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7321,7 +7321,7 @@
     },
     {
       "metricKey": "general-clinic-count-radiology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-radiology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7356,7 +7356,7 @@
     },
     {
       "metricKey": "general-clinic-count-rehabilitation",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-rehabilitation",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7391,7 +7391,7 @@
     },
     {
       "metricKey": "general-clinic-count-respiratory",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-respiratory",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7426,7 +7426,7 @@
     },
     {
       "metricKey": "general-clinic-count-respiratory-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-respiratory-medicine",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7461,7 +7461,7 @@
     },
     {
       "metricKey": "general-clinic-count-respiratory-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-respiratory-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7496,7 +7496,7 @@
     },
     {
       "metricKey": "general-clinic-count-rheumatology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-rheumatology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7531,7 +7531,7 @@
     },
     {
       "metricKey": "general-clinic-count-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-surgery",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7566,7 +7566,7 @@
     },
     {
       "metricKey": "general-clinic-count-urology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-urology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7601,7 +7601,7 @@
     },
     {
       "metricKey": "general-clinic-count-venereology",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-count-venereology",
       "title": "診療科目別一般診療所数",
       "sources": [
         {
@@ -7636,7 +7636,7 @@
     },
     {
       "metricKey": "general-clinic-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-nurse-count",
       "title": "一般診療所看護師数",
       "sources": [
         {
@@ -7671,7 +7671,7 @@
     },
     {
       "metricKey": "general-clinic-physician-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:general-clinic-physician-count-fulltime",
       "title": "一般診療所医師数",
       "sources": [
         {
@@ -7854,7 +7854,7 @@
     },
     {
       "metricKey": "general-hospital-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-assistant-nurse-count",
       "title": "一般病院准看護師数",
       "sources": [
         {

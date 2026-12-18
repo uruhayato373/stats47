@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "building-fire-burned-floor-area",
-      "pageId": null,
+      "pageId": "ranking:building-fire-burned-floor-area",
       "title": "建物焼損床面積",
       "sources": [
         {
@@ -335,7 +335,7 @@
     },
     {
       "metricKey": "building-fire-damage-amount",
-      "pageId": null,
+      "pageId": "ranking:building-fire-damage-amount",
       "title": "建物火災損害額",
       "sources": [
         {
@@ -435,7 +435,7 @@
     },
     {
       "metricKey": "bullying-recognized-cases",
-      "pageId": null,
+      "pageId": "ranking:bullying-recognized-cases",
       "title": "都道府県別いじめ認知件数等",
       "sources": [
         {
@@ -470,7 +470,7 @@
     },
     {
       "metricKey": "bullying-resolved-cases",
-      "pageId": null,
+      "pageId": "ranking:bullying-resolved-cases",
       "title": "都道府県別いじめの現在の状況",
       "sources": [
         {
@@ -3105,7 +3105,7 @@
     },
     {
       "metricKey": "business-sideline-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-annual-income",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -3141,7 +3141,7 @@
     },
     {
       "metricKey": "business-sideline-income-excl-agri-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-excl-agri-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -3177,7 +3177,7 @@
     },
     {
       "metricKey": "business-sideline-income-incl-agri-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-incl-agri-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -3213,7 +3213,7 @@
     },
     {
       "metricKey": "business-sideline-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -4565,7 +4565,7 @@
     },
     {
       "metricKey": "campground-count-private",
-      "pageId": null,
+      "pageId": "ranking:campground-count-private",
       "title": "キャンプ場数",
       "sources": [
         {
@@ -4836,7 +4836,7 @@
     },
     {
       "metricKey": "car-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:car-ownership-multi-person-households",
       "title": "自動車所有数量",
       "sources": [
         {
@@ -5840,7 +5840,7 @@
     },
     {
       "metricKey": "care-home-yogo-capacity",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-capacity",
       "title": "養護老人ホーム定員数",
       "sources": [
         {
@@ -5887,7 +5887,7 @@
     },
     {
       "metricKey": "care-home-yogo-count",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-count",
       "title": "養護老人ホーム数",
       "sources": [
         {
@@ -5934,7 +5934,7 @@
     },
     {
       "metricKey": "care-home-yogo-residents",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-residents",
       "title": "養護老人ホーム在所者数",
       "sources": [
         {
@@ -7479,7 +7479,7 @@
     },
     {
       "metricKey": "carryover-municipal",
-      "pageId": null,
+      "pageId": "ranking:carryover-municipal",
       "title": "繰越金",
       "sources": [
         {
@@ -7575,7 +7575,7 @@
     },
     {
       "metricKey": "cemetery-park-count",
-      "pageId": null,
+      "pageId": "ranking:cemetery-park-count",
       "title": "墓園数",
       "sources": [
         {
@@ -8843,7 +8843,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-0-2",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-0-2",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8878,7 +8878,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-13-15",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-13-15",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8913,7 +8913,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-16-18",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-16-18",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8948,7 +8948,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-3-6",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-3-6",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8983,7 +8983,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-7-12",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-7-12",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -9018,7 +9018,7 @@
     },
     {
       "metricKey": "child-care-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-capacity",
       "title": "児童養護施設定員数",
       "sources": [
         {
@@ -9053,7 +9053,7 @@
     },
     {
       "metricKey": "child-care-home-count",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-count",
       "title": "児童養護施設数",
       "sources": [
         {
@@ -9088,7 +9088,7 @@
     },
     {
       "metricKey": "child-care-home-residents",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-residents",
       "title": "児童養護施設在所者数",
       "sources": [
         {
@@ -9123,7 +9123,7 @@
     },
     {
       "metricKey": "child-care-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-staff-count-fulltime",
       "title": "児童養護施設従事者数",
       "sources": [
         {
@@ -9876,7 +9876,7 @@
     },
     {
       "metricKey": "child-welfare-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-expense-municipal",
       "title": "児童福祉費",
       "sources": [
         {
@@ -10151,7 +10151,7 @@
     },
     {
       "metricKey": "child-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-count",
       "title": "児童福祉施設等数",
       "sources": [
         {
@@ -10198,7 +10198,7 @@
     },
     {
       "metricKey": "child-welfare-facility-count-basic-excl-nursery",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
       "title": "児童福祉施設等数（基本票）",
       "sources": [
         {
@@ -10265,7 +10265,7 @@
     },
     {
       "metricKey": "child-welfare-facility-staff-count-excl-nursery-dedicated",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
       "title": "児童福祉施設従事者数（保育所、児童館、児童遊園を除く）",
       "sources": [
         {
@@ -10836,7 +10836,7 @@
     },
     {
       "metricKey": "children-self-reliance-support-facility-count",
-      "pageId": null,
+      "pageId": "ranking:children-self-reliance-support-facility-count",
       "title": "児童自立支援施設数",
       "sources": [
         {
@@ -10871,7 +10871,7 @@
     },
     {
       "metricKey": "children-self-reliance-support-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:children-self-reliance-support-facility-residents",
       "title": "児童自立支援施設在所者数",
       "sources": [
         {

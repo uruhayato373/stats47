@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "geriatric-health-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-capacity",
       "title": "介護老人保健施設定員数",
       "sources": [
         {
@@ -50,7 +50,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-count",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-count",
       "title": "介護老人保健施設数",
       "sources": [
         {
@@ -97,7 +97,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-nurse-count",
       "title": "介護老人保健施設看護師数",
       "sources": [
         {
@@ -132,7 +132,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-physician-count",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-physician-count",
       "title": "介護老人保健施設医師数",
       "sources": [
         {
@@ -816,7 +816,7 @@
     },
     {
       "metricKey": "golf-course-count-private",
-      "pageId": null,
+      "pageId": "ranking:golf-course-count-private",
       "title": "ゴルフ場数",
       "sources": [
         {
@@ -1088,7 +1088,7 @@
     },
     {
       "metricKey": "golf-course-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:golf-course-tax-grant-municipal",
       "title": "ゴルフ場利用税交付金",
       "sources": [
         {
@@ -1135,7 +1135,7 @@
     },
     {
       "metricKey": "golf-driving-range-count-private",
-      "pageId": null,
+      "pageId": "ranking:golf-driving-range-count-private",
       "title": "ゴルフ練習場数",
       "sources": [
         {
@@ -1170,7 +1170,7 @@
     },
     {
       "metricKey": "golf-driving-range-count-public",
-      "pageId": null,
+      "pageId": "ranking:golf-driving-range-count-public",
       "title": "ゴルフ練習場数",
       "sources": [
         {
@@ -1711,7 +1711,7 @@
     },
     {
       "metricKey": "goods-services-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:goods-services-expense-municipal",
       "title": "物件費",
       "sources": [
         {
@@ -2045,7 +2045,7 @@
     },
     {
       "metricKey": "grade-separated-crossing-count",
-      "pageId": null,
+      "pageId": "ranking:grade-separated-crossing-count",
       "title": "立体横断施設数",
       "sources": [
         {
@@ -2254,7 +2254,7 @@
     },
     {
       "metricKey": "grassland-area-non-forest",
-      "pageId": null,
+      "pageId": "ranking:grassland-area-non-forest",
       "title": "森林以外の草生地面積",
       "sources": [
         {
@@ -3635,7 +3635,7 @@
     },
     {
       "metricKey": "greenway-area",
-      "pageId": null,
+      "pageId": "ranking:greenway-area",
       "title": "緑道面積",
       "sources": [
         {
@@ -4353,7 +4353,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-electricity-gas-water",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-electricity-gas-water",
       "title": "県内総生産額",
       "sources": [
         {
@@ -4547,7 +4547,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-government-service-producers",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-government-service-producers",
       "title": "県内総生産額",
       "sources": [
         {
@@ -4581,7 +4581,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-government-service-producers-electricity-gas-water",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-government-service-producers-electricity-gas-water",
       "title": "県内総生産額",
       "sources": [
         {
@@ -4615,7 +4615,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-government-service-producers-public-administration",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
       "title": "県内総生産額",
       "sources": [
         {
@@ -4649,7 +4649,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-government-service-producers-services",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-government-service-producers-services",
       "title": "県内総生産額",
       "sources": [
         {
@@ -4715,7 +4715,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-industry",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-industry",
       "title": "県内総生産額",
       "sources": [
         {
@@ -5075,7 +5075,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-private-nonprofit-service-producers",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-private-nonprofit-service-producers",
       "title": "県内総生産額",
       "sources": [
         {
@@ -5109,7 +5109,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-professional-scientific-support",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-professional-scientific-support",
       "title": "県内総生産額",
       "sources": [
         {
@@ -5271,7 +5271,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-services",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-services",
       "title": "県内総生産額",
       "sources": [
         {
@@ -5337,7 +5337,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-transport",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-transport",
       "title": "県内総生産額",
       "sources": [
         {
@@ -5557,7 +5557,7 @@
     },
     {
       "metricKey": "gymnasium-count-private",
-      "pageId": null,
+      "pageId": "ranking:gymnasium-count-private",
       "title": "体育館数",
       "sources": [
         {
@@ -5592,7 +5592,7 @@
     },
     {
       "metricKey": "gymnasium-count-public",
-      "pageId": null,
+      "pageId": "ranking:gymnasium-count-public",
       "title": "体育館数",
       "sources": [
         {

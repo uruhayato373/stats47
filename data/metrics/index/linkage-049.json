@@ -1431,7 +1431,7 @@
     },
     {
       "metricKey": "wholesale-employees",
-      "pageId": null,
+      "pageId": "ranking:wholesale-employees",
       "title": "卸売業従業者数",
       "sources": [
         {
@@ -1478,7 +1478,7 @@
     },
     {
       "metricKey": "wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:wholesale-establishments",
       "title": "卸売業事業所数",
       "sources": [
         {
@@ -1517,7 +1517,7 @@
     },
     {
       "metricKey": "wholesale-inventory-value",
-      "pageId": null,
+      "pageId": "ranking:wholesale-inventory-value",
       "title": "卸売業商品手持額",
       "sources": [
         {
@@ -1551,7 +1551,7 @@
     },
     {
       "metricKey": "wholesale-private-employees",
-      "pageId": null,
+      "pageId": "ranking:wholesale-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -1598,7 +1598,7 @@
     },
     {
       "metricKey": "wholesale-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:wholesale-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -1649,7 +1649,7 @@
     },
     {
       "metricKey": "wholesale-retail-private-employees",
-      "pageId": null,
+      "pageId": "ranking:wholesale-retail-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -1696,7 +1696,7 @@
     },
     {
       "metricKey": "wholesale-retail-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:wholesale-retail-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -1747,7 +1747,7 @@
     },
     {
       "metricKey": "wholesale-retail-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:wholesale-retail-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -2565,7 +2565,7 @@
     },
     {
       "metricKey": "within-prefecture-job-placements-general-annual-total",
-      "pageId": null,
+      "pageId": "ranking:within-prefecture-job-placements-general-annual-total",
       "title": "県内就職件数（一般）",
       "sources": [
         {
@@ -2600,7 +2600,7 @@
     },
     {
       "metricKey": "women-class-lecture-count",
-      "pageId": null,
+      "pageId": "ranking:women-class-lecture-count",
       "title": "女性学級・講座数",
       "sources": [
         {
@@ -2635,7 +2635,7 @@
     },
     {
       "metricKey": "women-education-facility-count",
-      "pageId": null,
+      "pageId": "ranking:women-education-facility-count",
       "title": "女性教育施設数",
       "sources": [
         {
@@ -2670,7 +2670,7 @@
     },
     {
       "metricKey": "women-protection-facility-count-basic",
-      "pageId": null,
+      "pageId": "ranking:women-protection-facility-count-basic",
       "title": "婦人保護施設数",
       "sources": [
         {
@@ -4515,7 +4515,7 @@
     },
     {
       "metricKey": "wooden-dwellings-non-fireproof",
-      "pageId": null,
+      "pageId": "ranking:wooden-dwellings-non-fireproof",
       "title": "木造住宅数",
       "sources": [
         {
@@ -5529,7 +5529,7 @@
     },
     {
       "metricKey": "work-seekers",
-      "pageId": null,
+      "pageId": "ranking:work-seekers",
       "title": "就業希望者数",
       "sources": [
         {
@@ -5564,7 +5564,7 @@
     },
     {
       "metricKey": "work-suspension-seekers",
-      "pageId": null,
+      "pageId": "ranking:work-suspension-seekers",
       "title": "就業休止希望者数",
       "sources": [
         {
@@ -5689,7 +5689,7 @@
     },
     {
       "metricKey": "workers-compensation-insurance-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:workers-compensation-insurance-benefit-amount",
       "title": "労働者災害補償保険給付支給額",
       "sources": [
         {
@@ -5723,7 +5723,7 @@
     },
     {
       "metricKey": "workers-compensation-insurance-benefit-case-count",
-      "pageId": null,
+      "pageId": "ranking:workers-compensation-insurance-benefit-case-count",
       "title": "労働者災害補償保険給付件数",
       "sources": [
         {
@@ -5794,7 +5794,7 @@
     },
     {
       "metricKey": "workers-compensation-insurance-covered-workers",
-      "pageId": null,
+      "pageId": "ranking:workers-compensation-insurance-covered-workers",
       "title": "労働者災害補償保険適用労働者数",
       "sources": [
         {
@@ -5829,7 +5829,7 @@
     },
     {
       "metricKey": "workers-compensation-insurance-covered-workplace-count",
-      "pageId": null,
+      "pageId": "ranking:workers-compensation-insurance-covered-workplace-count",
       "title": "労働者災害補償保険適用事業場数",
       "sources": [
         {
@@ -5864,7 +5864,7 @@
     },
     {
       "metricKey": "workers-general-per-10-persons",
-      "pageId": null,
+      "pageId": "ranking:workers-general-per-10-persons",
       "title": "労働者数",
       "sources": [
         {
@@ -5896,7 +5896,7 @@
     },
     {
       "metricKey": "workers-general-upto2019",
-      "pageId": null,
+      "pageId": "ranking:workers-general-upto2019",
       "title": "労働者数（一般）",
       "sources": [
         {
@@ -5928,7 +5928,7 @@
     },
     {
       "metricKey": "workers-in-other-municipality-same-prefecture",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-municipality-same-prefecture",
       "title": "県内他市区町村で従業している就業者数",
       "sources": [
         {
@@ -5975,7 +5975,7 @@
     },
     {
       "metricKey": "workers-in-other-municipality-same-prefecture-female",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-municipality-same-prefecture-female",
       "title": "県内他市区町村で従業している就業者数",
       "sources": [
         {
@@ -6022,7 +6022,7 @@
     },
     {
       "metricKey": "workers-in-other-municipality-same-prefecture-male",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-municipality-same-prefecture-male",
       "title": "県内他市区町村で従業している就業者数",
       "sources": [
         {
@@ -6069,7 +6069,7 @@
     },
     {
       "metricKey": "workers-in-other-prefecture",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-prefecture",
       "title": "他県で従業している就業者数",
       "sources": [
         {
@@ -6116,7 +6116,7 @@
     },
     {
       "metricKey": "workers-in-other-prefecture-female",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-prefecture-female",
       "title": "他県で従業している就業者数",
       "sources": [
         {
@@ -6163,7 +6163,7 @@
     },
     {
       "metricKey": "workers-in-other-prefecture-male",
-      "pageId": null,
+      "pageId": "ranking:workers-in-other-prefecture-male",
       "title": "他県で従業している就業者数",
       "sources": [
         {
@@ -6257,7 +6257,7 @@
     },
     {
       "metricKey": "workers-in-own-municipality-female",
-      "pageId": null,
+      "pageId": "ranking:workers-in-own-municipality-female",
       "title": "自市区町村で従業している就業者数",
       "sources": [
         {
@@ -6304,7 +6304,7 @@
     },
     {
       "metricKey": "workers-in-own-municipality-male",
-      "pageId": null,
+      "pageId": "ranking:workers-in-own-municipality-male",
       "title": "自市区町村で従業している就業者数",
       "sources": [
         {
@@ -6351,7 +6351,7 @@
     },
     {
       "metricKey": "workers-living-in-other-prefecture",
-      "pageId": null,
+      "pageId": "ranking:workers-living-in-other-prefecture",
       "title": "他県に常住している就業者数",
       "sources": [
         {
@@ -7753,7 +7753,7 @@
     },
     {
       "metricKey": "youth-class-lecture-count",
-      "pageId": null,
+      "pageId": "ranking:youth-class-lecture-count",
       "title": "青少年学級・講座数",
       "sources": [
         {
@@ -7820,7 +7820,7 @@
     },
     {
       "metricKey": "youth-education-facility-count",
-      "pageId": null,
+      "pageId": "ranking:youth-education-facility-count",
       "title": "青少年教育施設数",
       "sources": [
         {
@@ -7887,7 +7887,7 @@
     },
     {
       "metricKey": "zoo-botanical-park-count",
-      "pageId": null,
+      "pageId": "ranking:zoo-botanical-park-count",
       "title": "動植物公園数",
       "sources": [
         {

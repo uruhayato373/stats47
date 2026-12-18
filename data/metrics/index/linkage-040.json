@@ -199,7 +199,7 @@
     },
     {
       "metricKey": "road-traffic-act-violation-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:road-traffic-act-violation-clearance-count",
       "title": "道路交通法違反検挙総件数",
       "sources": [
         {
@@ -1271,7 +1271,7 @@
     },
     {
       "metricKey": "rooms-per-household-ordinary-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-household-ordinary-households-in-non-dwelling-building",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1303,7 +1303,7 @@
     },
     {
       "metricKey": "rooms-per-household-ordinary-households-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-household-ordinary-households-sharing-dwelling",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1335,7 +1335,7 @@
     },
     {
       "metricKey": "rooms-per-household-sharing-households",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-household-sharing-households",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1367,7 +1367,7 @@
     },
     {
       "metricKey": "rooms-per-main-household",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-main-household",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1414,7 +1414,7 @@
     },
     {
       "metricKey": "rooms-per-main-household-owner",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-main-household-owner",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1461,7 +1461,7 @@
     },
     {
       "metricKey": "rooms-per-main-household-rented",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-main-household-rented",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -1508,7 +1508,7 @@
     },
     {
       "metricKey": "rooms-per-ordinary-household",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-ordinary-household",
       "title": "1世帯当たり居住室数",
       "sources": [
         {
@@ -2391,7 +2391,7 @@
     },
     {
       "metricKey": "row-houses",
-      "pageId": null,
+      "pageId": "ranking:row-houses",
       "title": "長屋建住宅数",
       "sources": [
         {
@@ -2438,7 +2438,7 @@
     },
     {
       "metricKey": "row-houses-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:row-houses-non-wooden",
       "title": "長屋建住宅数",
       "sources": [
         {
@@ -2485,7 +2485,7 @@
     },
     {
       "metricKey": "row-houses-wooden",
-      "pageId": null,
+      "pageId": "ranking:row-houses-wooden",
       "title": "長屋建住宅数",
       "sources": [
         {
@@ -3402,7 +3402,7 @@
     },
     {
       "metricKey": "sales-private-electricity-gas-heat-water",
-      "pageId": null,
+      "pageId": "ranking:sales-private-electricity-gas-heat-water",
       "title": "売上金額",
       "sources": [
         {
@@ -3440,7 +3440,7 @@
     },
     {
       "metricKey": "sales-private-retail",
-      "pageId": null,
+      "pageId": "ranking:sales-private-retail",
       "title": "売上金額",
       "sources": [
         {
@@ -3474,7 +3474,7 @@
     },
     {
       "metricKey": "sales-private-wholesale",
-      "pageId": null,
+      "pageId": "ranking:sales-private-wholesale",
       "title": "売上金額",
       "sources": [
         {
@@ -3508,7 +3508,7 @@
     },
     {
       "metricKey": "sales-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:sales-workers-from2010",
       "title": "販売従事者数",
       "sources": [
         {
@@ -3543,7 +3543,7 @@
     },
     {
       "metricKey": "sales-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:sales-workers-upto2005",
       "title": "販売従事者数",
       "sources": [
         {
@@ -5186,7 +5186,7 @@
     },
     {
       "metricKey": "sanitation-total-population",
-      "pageId": null,
+      "pageId": "ranking:sanitation-total-population",
       "title": "し尿処理の対象人口",
       "sources": [
         {
@@ -6295,7 +6295,7 @@
     },
     {
       "metricKey": "savings-balance-gini-coefficient-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:savings-balance-gini-coefficient-multi-person-households",
       "title": "貯蓄現在高のジニ係数",
       "sources": [
         {
@@ -6331,7 +6331,7 @@
     },
     {
       "metricKey": "savings-balance-gini-coefficient-worker-households",
-      "pageId": null,
+      "pageId": "ranking:savings-balance-gini-coefficient-worker-households",
       "title": "貯蓄現在高のジニ係数",
       "sources": [
         {
@@ -6367,7 +6367,7 @@
     },
     {
       "metricKey": "savings-balance-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:savings-balance-multi-person-households",
       "title": "貯蓄現在高",
       "sources": [
         {
@@ -6403,7 +6403,7 @@
     },
     {
       "metricKey": "savings-balance-worker-households",
-      "pageId": null,
+      "pageId": "ranking:savings-balance-worker-households",
       "title": "貯蓄現在高",
       "sources": [
         {
@@ -7341,7 +7341,7 @@
     },
     {
       "metricKey": "scenic-park-count",
-      "pageId": null,
+      "pageId": "ranking:scenic-park-count",
       "title": "風致公園数",
       "sources": [
         {
@@ -9102,7 +9102,7 @@
     },
     {
       "metricKey": "secondary-education-school-count",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-count",
       "title": "中等教育学校数",
       "sources": [
         {

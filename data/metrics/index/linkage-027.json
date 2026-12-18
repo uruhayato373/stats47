@@ -741,7 +741,7 @@
     },
     {
       "metricKey": "minicar-count",
-      "pageId": null,
+      "pageId": "ranking:minicar-count",
       "title": "ミニカー台数",
       "sources": [
         {
@@ -788,7 +788,7 @@
     },
     {
       "metricKey": "minimum-housing-standard-households",
-      "pageId": null,
+      "pageId": "ranking:minimum-housing-standard-households",
       "title": "最低居住面積水準以上の主世帯数",
       "sources": [
         {
@@ -1462,7 +1462,7 @@
     },
     {
       "metricKey": "mining-private-employees",
-      "pageId": null,
+      "pageId": "ranking:mining-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -1509,7 +1509,7 @@
     },
     {
       "metricKey": "mining-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:mining-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -1560,7 +1560,7 @@
     },
     {
       "metricKey": "mining-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:mining-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -1607,7 +1607,7 @@
     },
     {
       "metricKey": "mining-private-sales",
-      "pageId": null,
+      "pageId": "ranking:mining-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -1730,7 +1730,7 @@
     },
     {
       "metricKey": "miscellaneous-revenue-municipal",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-revenue-municipal",
       "title": "諸収入",
       "sources": [
         {
@@ -1884,7 +1884,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-business-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-business-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -1919,7 +1919,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-culture-liberal-arts-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-culture-liberal-arts-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -1954,7 +1954,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-home-economics-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-home-economics-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -1989,7 +1989,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-hygiene-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-hygiene-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -2024,7 +2024,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-industry-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-industry-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -2059,7 +2059,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-medical-related",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-medical-related",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -3513,7 +3513,7 @@
     },
     {
       "metricKey": "monthly-active-job-openings-general-annual-total",
-      "pageId": null,
+      "pageId": "ranking:monthly-active-job-openings-general-annual-total",
       "title": "月間有効求人数（一般）",
       "sources": [
         {
@@ -3548,7 +3548,7 @@
     },
     {
       "metricKey": "monthly-active-job-seekers-general-annual-total",
-      "pageId": null,
+      "pageId": "ranking:monthly-active-job-seekers-general-annual-total",
       "title": "月間有効求職者数（一般）",
       "sources": [
         {
@@ -4766,7 +4766,7 @@
     },
     {
       "metricKey": "moped-count-50-90cc",
-      "pageId": null,
+      "pageId": "ranking:moped-count-50-90cc",
       "title": "50cc超90cc以下の原動機付自転車台数",
       "sources": [
         {
@@ -4813,7 +4813,7 @@
     },
     {
       "metricKey": "moped-count-50cc-or-less",
-      "pageId": null,
+      "pageId": "ranking:moped-count-50cc-or-less",
       "title": "50cc以下の原動機付自転車台数",
       "sources": [
         {
@@ -4860,7 +4860,7 @@
     },
     {
       "metricKey": "moped-count-over-90cc",
-      "pageId": null,
+      "pageId": "ranking:moped-count-over-90cc",
       "title": "90cc超の原動機付自転車台数",
       "sources": [
         {
@@ -4907,7 +4907,7 @@
     },
     {
       "metricKey": "mother-child-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:mother-child-households-in-dwellings",
       "title": "住宅に住む母子世帯数",
       "sources": [
         {
@@ -4942,7 +4942,7 @@
     },
     {
       "metricKey": "mother-child-support-facility-count",
-      "pageId": null,
+      "pageId": "ranking:mother-child-support-facility-count",
       "title": "母子生活支援施設数",
       "sources": [
         {
@@ -4977,7 +4977,7 @@
     },
     {
       "metricKey": "mother-child-support-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:mother-child-support-facility-residents",
       "title": "母子生活支援施設在所者数",
       "sources": [
         {
@@ -5012,7 +5012,7 @@
     },
     {
       "metricKey": "mother-child-support-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:mother-child-support-facility-staff-count-fulltime",
       "title": "母子生活支援施設従事者数",
       "sources": [
         {
@@ -5047,7 +5047,7 @@
     },
     {
       "metricKey": "mother-father-welfare-facility-count-basic",
-      "pageId": null,
+      "pageId": "ranking:mother-father-welfare-facility-count-basic",
       "title": "母子・父子福祉施設数",
       "sources": [
         {
@@ -5361,7 +5361,7 @@
     },
     {
       "metricKey": "motorcycle-scooter-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:motorcycle-scooter-ownership-multi-person-households",
       "title": "オートバイ・スクーター所有数量",
       "sources": [
         {
@@ -6556,7 +6556,7 @@
     },
     {
       "metricKey": "multipurpose-sports-ground-count-private",
-      "pageId": null,
+      "pageId": "ranking:multipurpose-sports-ground-count-private",
       "title": "多目的運動広場数",
       "sources": [
         {
@@ -6591,7 +6591,7 @@
     },
     {
       "metricKey": "multipurpose-sports-ground-count-public",
-      "pageId": null,
+      "pageId": "ranking:multipurpose-sports-ground-count-public",
       "title": "多目的運動広場数",
       "sources": [
         {
@@ -7096,7 +7096,7 @@
     },
     {
       "metricKey": "municipal-tax-assessed",
-      "pageId": null,
+      "pageId": "ranking:municipal-tax-assessed",
       "title": "市町村税徴収決定済額",
       "sources": [
         {
@@ -7143,7 +7143,7 @@
     },
     {
       "metricKey": "municipal-tax-collected",
-      "pageId": null,
+      "pageId": "ranking:municipal-tax-collected",
       "title": "市町村税収納済額",
       "sources": [
         {
@@ -7837,7 +7837,7 @@
     },
     {
       "metricKey": "museum-facility-count",
-      "pageId": null,
+      "pageId": "ranking:museum-facility-count",
       "title": "博物館数",
       "sources": [
         {
@@ -7872,7 +7872,7 @@
     },
     {
       "metricKey": "museum-like-facility-count",
-      "pageId": null,
+      "pageId": "ranking:museum-like-facility-count",
       "title": "博物館類似施設数",
       "sources": [
         {
@@ -8125,7 +8125,7 @@
     },
     {
       "metricKey": "museum-staff",
-      "pageId": null,
+      "pageId": "ranking:museum-staff",
       "title": "博物館職員数",
       "sources": [
         {
@@ -8160,7 +8160,7 @@
     },
     {
       "metricKey": "museum-staff-full-time",
-      "pageId": null,
+      "pageId": "ranking:museum-staff-full-time",
       "title": "博物館職員数",
       "sources": [
         {
@@ -9465,7 +9465,7 @@
     },
     {
       "metricKey": "national-health-insurance-benefit-count",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-benefit-count",
       "title": "国民健康保険給付件数",
       "sources": [
         {

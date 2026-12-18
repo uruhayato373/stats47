@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "elementary-school-long-term-absent-pupils-illness-30-days-plus",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-long-term-absent-pupils-illness-30-days-plus",
       "title": "小学校長期欠席児童数（病気）",
       "sources": [
         {
@@ -38,7 +38,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-multi-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-multi-grade-public",
       "title": "小学校児童数（複式学級）",
       "sources": [
         {
@@ -73,7 +73,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-national",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-national",
       "title": "小学校児童数",
       "sources": [
         {
@@ -108,7 +108,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-private",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-private",
       "title": "小学校児童数",
       "sources": [
         {
@@ -143,7 +143,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-public",
       "title": "小学校児童数",
       "sources": [
         {
@@ -178,7 +178,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-single-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-single-grade-public",
       "title": "小学校児童数（単式学級）",
       "sources": [
         {
@@ -213,7 +213,7 @@
     },
     {
       "metricKey": "elementary-school-pupils-special-needs-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-pupils-special-needs-public",
       "title": "小学校児童数（特別支援学級）",
       "sources": [
         {
@@ -248,7 +248,7 @@
     },
     {
       "metricKey": "elementary-school-returnee-pupils",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-returnee-pupils",
       "title": "小学校帰国児童数",
       "sources": [
         {
@@ -604,7 +604,7 @@
     },
     {
       "metricKey": "elementary-school-teachers-school-nurse",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-teachers-school-nurse",
       "title": "小学校教員数",
       "sources": [
         {
@@ -1850,7 +1850,7 @@
     },
     {
       "metricKey": "emergency-medical-system-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:emergency-medical-system-hospital-count",
       "title": "救急医療体制病院数",
       "sources": [
         {
@@ -1885,7 +1885,7 @@
     },
     {
       "metricKey": "emigrants-japanese",
-      "pageId": null,
+      "pageId": "ranking:emigrants-japanese",
       "title": "出国者数",
       "sources": [
         {
@@ -1920,7 +1920,7 @@
     },
     {
       "metricKey": "emotionally-disturbed-children-short-term-treatment-facility-count",
-      "pageId": null,
+      "pageId": "ranking:emotionally-disturbed-children-short-term-treatment-facility-count",
       "title": "情緒障害児短期治療施設数",
       "sources": [
         {
@@ -2975,7 +2975,7 @@
     },
     {
       "metricKey": "employed-persons",
-      "pageId": null,
+      "pageId": "ranking:employed-persons",
       "title": "就業者数",
       "sources": [
         {
@@ -3022,7 +3022,7 @@
     },
     {
       "metricKey": "employed-persons-65plus",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-65plus",
       "title": "就業者数",
       "sources": [
         {
@@ -3069,7 +3069,7 @@
     },
     {
       "metricKey": "employed-persons-accommodation-food-services-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-accommodation-food-services-from2010",
       "title": "就業者数（宿泊業、飲食サービス業）",
       "sources": [
         {
@@ -3104,7 +3104,7 @@
     },
     {
       "metricKey": "employed-persons-agriculture-forestry-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
       "title": "就業者数（農業、林業）",
       "sources": [
         {
@@ -3139,7 +3139,7 @@
     },
     {
       "metricKey": "employed-persons-agriculture-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-agriculture-upto2005",
       "title": "就業者数（農業）",
       "sources": [
         {
@@ -3174,7 +3174,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-agriculture-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-agriculture-upto2005",
       "title": "従業地による就業者数（農業）",
       "sources": [
         {
@@ -3209,7 +3209,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-compound-services-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-compound-services-upto2005",
       "title": "従業地による就業者数（複合サービス事業）",
       "sources": [
         {
@@ -3244,7 +3244,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-construction-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-construction-upto2005",
       "title": "従業地による就業者数（建設業）",
       "sources": [
         {
@@ -3279,7 +3279,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-eating-lodging-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-eating-lodging-upto2005",
       "title": "従業地による就業者数（飲食店、宿泊業）",
       "sources": [
         {
@@ -3314,7 +3314,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-education-learning-support-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-education-learning-support-upto2005",
       "title": "従業地による就業者数（教育、学習支援業）",
       "sources": [
         {
@@ -3349,7 +3349,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-finance-insurance-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-finance-insurance-upto2005",
       "title": "従業地による就業者数（金融・保険業）",
       "sources": [
         {
@@ -3384,7 +3384,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-fishery-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
       "title": "従業地による就業者数（漁業）",
       "sources": [
         {
@@ -3419,7 +3419,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-forestry-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
       "title": "従業地による就業者数（林業）",
       "sources": [
         {
@@ -3454,7 +3454,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-information-communication-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
       "title": "従業地による就業者数（情報通信業）",
       "sources": [
         {
@@ -3489,7 +3489,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-manufacturing-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
       "title": "従業地による就業者数（製造業）",
       "sources": [
         {
@@ -3524,7 +3524,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-medical-welfare-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-medical-welfare-upto2005",
       "title": "従業地による就業者数（医療・福祉）",
       "sources": [
         {
@@ -3559,7 +3559,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-mining-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-mining-upto2005",
       "title": "従業地による就業者数（鉱業）",
       "sources": [
         {
@@ -3594,7 +3594,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-public-administration-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-public-administration-upto2005",
       "title": "従業地による就業者数（公務（他に分類されないもの））",
       "sources": [
         {
@@ -3629,7 +3629,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-real-estate-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-real-estate-upto2005",
       "title": "従業地による就業者数（不動産業）",
       "sources": [
         {
@@ -3664,7 +3664,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-services-nec-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-services-nec-upto2005",
       "title": "従業地による就業者数（サービス業（他に分類されないもの））",
       "sources": [
         {
@@ -3699,7 +3699,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-transport-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-transport-upto2005",
       "title": "従業地による就業者数（運輸業）",
       "sources": [
         {
@@ -3734,7 +3734,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-unclassifiable-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-unclassifiable-upto2005",
       "title": "従業地による就業者数（分類不能の産業）",
       "sources": [
         {
@@ -3769,7 +3769,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-utilities-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-utilities-upto2005",
       "title": "従業地による就業者数（電気・ガス・熱供給・水道業）",
       "sources": [
         {
@@ -3804,7 +3804,7 @@
     },
     {
       "metricKey": "employed-persons-by-workplace-wholesale-retail-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-by-workplace-wholesale-retail-upto2005",
       "title": "従業地による就業者数（卸売・小売業）",
       "sources": [
         {
@@ -3839,7 +3839,7 @@
     },
     {
       "metricKey": "employed-persons-compound-services-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-compound-services-from2010",
       "title": "就業者数（複合サービス事業）",
       "sources": [
         {
@@ -3874,7 +3874,7 @@
     },
     {
       "metricKey": "employed-persons-construction-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-construction-from2010",
       "title": "就業者数（建設業）",
       "sources": [
         {
@@ -3909,7 +3909,7 @@
     },
     {
       "metricKey": "employed-persons-construction-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-construction-upto2005",
       "title": "就業者数（建設業）",
       "sources": [
         {
@@ -3944,7 +3944,7 @@
     },
     {
       "metricKey": "employed-persons-eating-lodging-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-eating-lodging-upto2005",
       "title": "就業者数（飲食店、宿泊業）",
       "sources": [
         {
@@ -3979,7 +3979,7 @@
     },
     {
       "metricKey": "employed-persons-education-learning-support-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-education-learning-support-from2010",
       "title": "就業者数（教育、学習支援業）",
       "sources": [
         {
@@ -4014,7 +4014,7 @@
     },
     {
       "metricKey": "employed-persons-education-learning-support-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-education-learning-support-upto2005",
       "title": "就業者数（教育、学習支援業）",
       "sources": [
         {
@@ -4049,7 +4049,7 @@
     },
     {
       "metricKey": "employed-persons-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-female",
       "title": "就業者数",
       "sources": [
         {
@@ -4096,7 +4096,7 @@
     },
     {
       "metricKey": "employed-persons-finance-insurance-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-finance-insurance-from2010",
       "title": "就業者数（金融業、保険業）",
       "sources": [
         {
@@ -4131,7 +4131,7 @@
     },
     {
       "metricKey": "employed-persons-finance-insurance-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-finance-insurance-upto2005",
       "title": "就業者数（金融・保険業）",
       "sources": [
         {
@@ -4166,7 +4166,7 @@
     },
     {
       "metricKey": "employed-persons-fishery-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-fishery-from2010",
       "title": "就業者数（漁業）",
       "sources": [
         {
@@ -4201,7 +4201,7 @@
     },
     {
       "metricKey": "employed-persons-fishery-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-fishery-upto2005",
       "title": "就業者数（漁業）",
       "sources": [
         {
@@ -4236,7 +4236,7 @@
     },
     {
       "metricKey": "employed-persons-forestry-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-forestry-upto2005",
       "title": "就業者数（林業）",
       "sources": [
         {
@@ -4271,7 +4271,7 @@
     },
     {
       "metricKey": "employed-persons-information-communication-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-information-communication-from2010",
       "title": "就業者数（情報通信業）",
       "sources": [
         {
@@ -4306,7 +4306,7 @@
     },
     {
       "metricKey": "employed-persons-information-communication-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-information-communication-upto2005",
       "title": "就業者数（情報通信業）",
       "sources": [
         {
@@ -4341,7 +4341,7 @@
     },
     {
       "metricKey": "employed-persons-living-related-entertainment-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-living-related-entertainment-from2010",
       "title": "就業者数（生活関連サービス業、娯楽業）",
       "sources": [
         {
@@ -4376,7 +4376,7 @@
     },
     {
       "metricKey": "employed-persons-mainly-working",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-mainly-working",
       "title": "就業者数",
       "sources": [
         {
@@ -4423,7 +4423,7 @@
     },
     {
       "metricKey": "employed-persons-male",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-male",
       "title": "就業者数",
       "sources": [
         {
@@ -4470,7 +4470,7 @@
     },
     {
       "metricKey": "employed-persons-manufacturing-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-manufacturing-from2010",
       "title": "就業者数（製造業）",
       "sources": [
         {
@@ -4505,7 +4505,7 @@
     },
     {
       "metricKey": "employed-persons-manufacturing-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-manufacturing-upto2005",
       "title": "就業者数（製造業）",
       "sources": [
         {
@@ -4540,7 +4540,7 @@
     },
     {
       "metricKey": "employed-persons-medical-welfare-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-medical-welfare-from2010",
       "title": "就業者数（医療、福祉）",
       "sources": [
         {
@@ -4575,7 +4575,7 @@
     },
     {
       "metricKey": "employed-persons-medical-welfare-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-medical-welfare-upto2005",
       "title": "就業者数（医療、福祉）",
       "sources": [
         {
@@ -4610,7 +4610,7 @@
     },
     {
       "metricKey": "employed-persons-mining-quarrying-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-mining-quarrying-from2010",
       "title": "就業者数（鉱業、採石業、砂利採取業）",
       "sources": [
         {
@@ -4645,7 +4645,7 @@
     },
     {
       "metricKey": "employed-persons-mining-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-mining-upto2005",
       "title": "就業者数（鉱業）",
       "sources": [
         {
@@ -4680,7 +4680,7 @@
     },
     {
       "metricKey": "employed-persons-on-leave",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-on-leave",
       "title": "就業者数",
       "sources": [
         {
@@ -4727,7 +4727,7 @@
     },
     {
       "metricKey": "employed-persons-public-administration-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-public-administration-from2010",
       "title": "就業者数（公務（他に分類されるものを除く））",
       "sources": [
         {
@@ -4762,7 +4762,7 @@
     },
     {
       "metricKey": "employed-persons-public-administration-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-public-administration-upto2005",
       "title": "就業者数（公務（他に分類されない））",
       "sources": [
         {
@@ -4797,7 +4797,7 @@
     },
     {
       "metricKey": "employed-persons-real-estate-leasing-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-real-estate-leasing-from2010",
       "title": "就業者数（不動産業、物品賃貸業）",
       "sources": [
         {
@@ -4832,7 +4832,7 @@
     },
     {
       "metricKey": "employed-persons-real-estate-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-real-estate-upto2005",
       "title": "就業者数（不動産業）",
       "sources": [
         {
@@ -4867,7 +4867,7 @@
     },
     {
       "metricKey": "employed-persons-scientific-research-professional-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-scientific-research-professional-from2010",
       "title": "就業者数（学術研究、専門・技術サービス業）",
       "sources": [
         {
@@ -4902,7 +4902,7 @@
     },
     {
       "metricKey": "employed-persons-services-nec-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-services-nec-from2010",
       "title": "就業者数（サービス業（他に分類されないもの））",
       "sources": [
         {
@@ -4937,7 +4937,7 @@
     },
     {
       "metricKey": "employed-persons-services-nec-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-services-nec-upto2005",
       "title": "就業者数（サービス業（他に分類されない））",
       "sources": [
         {
@@ -4972,7 +4972,7 @@
     },
     {
       "metricKey": "employed-persons-services-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-services-upto2005",
       "title": "就業者数（サービス事業）",
       "sources": [
         {
@@ -5007,7 +5007,7 @@
     },
     {
       "metricKey": "employed-persons-transport-postal-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-transport-postal-from2010",
       "title": "就業者数（運輸業、郵便業）",
       "sources": [
         {
@@ -5042,7 +5042,7 @@
     },
     {
       "metricKey": "employed-persons-transport-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-transport-upto2005",
       "title": "就業者数（運輸業）",
       "sources": [
         {
@@ -5077,7 +5077,7 @@
     },
     {
       "metricKey": "employed-persons-unclassifiable-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-unclassifiable-from2010",
       "title": "就業者数（分類不能の産業）",
       "sources": [
         {
@@ -5112,7 +5112,7 @@
     },
     {
       "metricKey": "employed-persons-unclassifiable-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-unclassifiable-upto2005",
       "title": "就業者数（分類不能の産業）",
       "sources": [
         {
@@ -5147,7 +5147,7 @@
     },
     {
       "metricKey": "employed-persons-utilities-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-utilities-from2010",
       "title": "就業者数（電気・ガス・熱供給・水道業）",
       "sources": [
         {
@@ -5182,7 +5182,7 @@
     },
     {
       "metricKey": "employed-persons-utilities-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-utilities-upto2005",
       "title": "就業者数（電気・ガス・熱供給・水道業）",
       "sources": [
         {
@@ -5217,7 +5217,7 @@
     },
     {
       "metricKey": "employed-persons-while-studying",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-while-studying",
       "title": "就業者数",
       "sources": [
         {
@@ -5264,7 +5264,7 @@
     },
     {
       "metricKey": "employed-persons-wholesale-retail-from2010",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-wholesale-retail-from2010",
       "title": "就業者数（卸売業、小売業）",
       "sources": [
         {
@@ -5299,7 +5299,7 @@
     },
     {
       "metricKey": "employed-persons-wholesale-retail-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
       "title": "就業者数（卸売・小売業）",
       "sources": [
         {
@@ -5334,7 +5334,7 @@
     },
     {
       "metricKey": "employed-persons-with-housework",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-with-housework",
       "title": "就業者数",
       "sources": [
         {
@@ -5381,7 +5381,7 @@
     },
     {
       "metricKey": "employed-persons-within-prefecture",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-within-prefecture",
       "title": "県内就業者数",
       "sources": [
         {
@@ -5448,7 +5448,7 @@
     },
     {
       "metricKey": "employee-head-households",
-      "pageId": null,
+      "pageId": "ranking:employee-head-households",
       "title": "家計を主に支える者が雇用者である世帯数",
       "sources": [
         {
@@ -5495,7 +5495,7 @@
     },
     {
       "metricKey": "employee-head-households-commute-30-60min",
-      "pageId": null,
+      "pageId": "ranking:employee-head-households-commute-30-60min",
       "title": "家計を主に支える者が雇用者である世帯数",
       "sources": [
         {
@@ -5542,7 +5542,7 @@
     },
     {
       "metricKey": "employee-head-households-commute-60-90min",
-      "pageId": null,
+      "pageId": "ranking:employee-head-households-commute-60-90min",
       "title": "家計を主に支える者が雇用者である世帯数",
       "sources": [
         {
@@ -5589,7 +5589,7 @@
     },
     {
       "metricKey": "employee-head-households-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:employee-head-households-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である世帯数",
       "sources": [
         {

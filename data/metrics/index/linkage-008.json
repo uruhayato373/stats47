@@ -308,7 +308,7 @@
     },
     {
       "metricKey": "dental-clinic-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-assistant-nurse-count",
       "title": "歯科診療所准看護師数",
       "sources": [
         {
@@ -343,7 +343,7 @@
     },
     {
       "metricKey": "dental-clinic-bed-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-bed-count",
       "title": "歯科診療所病床数",
       "sources": [
         {
@@ -455,7 +455,7 @@
     },
     {
       "metricKey": "dental-clinic-count-dentistry",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-dentistry",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -490,7 +490,7 @@
     },
     {
       "metricKey": "dental-clinic-count-oral-surgery",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-oral-surgery",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -525,7 +525,7 @@
     },
     {
       "metricKey": "dental-clinic-count-orthodontics",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-orthodontics",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -560,7 +560,7 @@
     },
     {
       "metricKey": "dental-clinic-count-pediatric-dentistry",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-pediatric-dentistry",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -659,7 +659,7 @@
     },
     {
       "metricKey": "dental-clinic-dentist-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-dentist-count-fulltime",
       "title": "歯科診療所歯科医師数",
       "sources": [
         {
@@ -694,7 +694,7 @@
     },
     {
       "metricKey": "dental-clinic-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-nurse-count",
       "title": "歯科診療所看護師数",
       "sources": [
         {
@@ -960,7 +960,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-infants",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -995,7 +995,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-other",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -1030,7 +1030,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-pregnant",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -1446,7 +1446,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1481,7 +1481,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-health-center",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-health-center",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1516,7 +1516,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-infants",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1551,7 +1551,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-other",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1586,7 +1586,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1978,7 +1978,7 @@
     },
     {
       "metricKey": "dentists-medical-facilities",
-      "pageId": null,
+      "pageId": "ranking:dentists-medical-facilities",
       "title": "医療施設歯科医師数",
       "sources": [
         {
@@ -2025,7 +2025,7 @@
     },
     {
       "metricKey": "department-general-supermarkets-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:department-general-supermarkets-establishment-census",
       "title": "百貨店、総合スーパー数",
       "sources": [
         {
@@ -2810,7 +2810,7 @@
     },
     {
       "metricKey": "deposit-withdrawals-worker-households",
-      "pageId": null,
+      "pageId": "ranking:deposit-withdrawals-worker-households",
       "title": "預貯金引出",
       "sources": [
         {
@@ -2846,7 +2846,7 @@
     },
     {
       "metricKey": "deposits-liquid-time-worker-households",
-      "pageId": null,
+      "pageId": "ranking:deposits-liquid-time-worker-households",
       "title": "預貯金",
       "sources": [
         {
@@ -2882,7 +2882,7 @@
     },
     {
       "metricKey": "deposits-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:deposits-multi-person-households",
       "title": "預貯金",
       "sources": [
         {
@@ -3408,7 +3408,7 @@
     },
     {
       "metricKey": "designated-emergency-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:designated-emergency-clinic-count",
       "title": "救急告示一般診療所数",
       "sources": [
         {
@@ -3443,7 +3443,7 @@
     },
     {
       "metricKey": "designated-emergency-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:designated-emergency-hospital-count",
       "title": "救急告示病院数",
       "sources": [
         {
@@ -3946,7 +3946,7 @@
     },
     {
       "metricKey": "desktop-pc-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:desktop-pc-ownership-multi-person-households",
       "title": "パソコン（デスクトップ型）所有数量",
       "sources": [
         {
@@ -4022,7 +4022,7 @@
     },
     {
       "metricKey": "detached-houses",
-      "pageId": null,
+      "pageId": "ranking:detached-houses",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -4069,7 +4069,7 @@
     },
     {
       "metricKey": "detached-houses-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:detached-houses-non-wooden",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -4116,7 +4116,7 @@
     },
     {
       "metricKey": "detached-houses-wooden",
-      "pageId": null,
+      "pageId": "ranking:detached-houses-wooden",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -4740,7 +4740,7 @@
     },
     {
       "metricKey": "disabled-children-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-capacity",
       "title": "心身障害児施設定員数",
       "sources": [
         {
@@ -4775,7 +4775,7 @@
     },
     {
       "metricKey": "disabled-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-count",
       "title": "心身障害児施設数",
       "sources": [
         {
@@ -4810,7 +4810,7 @@
     },
     {
       "metricKey": "disabled-children-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-residents",
       "title": "心身障害児施設在所者数",
       "sources": [
         {
@@ -4845,7 +4845,7 @@
     },
     {
       "metricKey": "disabled-children-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-staff-count-fulltime",
       "title": "心身障害児施設従事者数",
       "sources": [
         {
@@ -5110,7 +5110,7 @@
     },
     {
       "metricKey": "disabled-job-placement-count",
-      "pageId": null,
+      "pageId": "ranking:disabled-job-placement-count",
       "title": "障害者就職件数",
       "sources": [
         {
@@ -5673,7 +5673,7 @@
     },
     {
       "metricKey": "disaster-recovery-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-recovery-expense-municipal",
       "title": "災害復旧費",
       "sources": [
         {
@@ -5948,7 +5948,7 @@
     },
     {
       "metricKey": "disaster-recovery-project-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-recovery-project-expense-municipal",
       "title": "災害復旧事業費",
       "sources": [
         {
@@ -6030,7 +6030,7 @@
     },
     {
       "metricKey": "disaster-relief-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-relief-expense-municipal",
       "title": "災害救助費",
       "sources": [
         {
@@ -6345,7 +6345,7 @@
     },
     {
       "metricKey": "discharged-patients-general-hospital",
-      "pageId": null,
+      "pageId": "ranking:discharged-patients-general-hospital",
       "title": "退院患者数",
       "sources": [
         {
@@ -6380,7 +6380,7 @@
     },
     {
       "metricKey": "discharged-patients-psychiatric-hospital",
-      "pageId": null,
+      "pageId": "ranking:discharged-patients-psychiatric-hospital",
       "title": "退院患者数",
       "sources": [
         {
@@ -6415,7 +6415,7 @@
     },
     {
       "metricKey": "dispatched-workers",
-      "pageId": null,
+      "pageId": "ranking:dispatched-workers",
       "title": "雇用者数",
       "sources": [
         {
@@ -6927,7 +6927,7 @@
     },
     {
       "metricKey": "disposable-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:disposable-income-worker-households-national-survey",
       "title": "可処分所得",
       "sources": [
         {
@@ -6963,7 +6963,7 @@
     },
     {
       "metricKey": "district-park-count",
-      "pageId": null,
+      "pageId": "ranking:district-park-count",
       "title": "地区公園数",
       "sources": [
         {
@@ -8717,7 +8717,7 @@
     },
     {
       "metricKey": "donations-received-municipal",
-      "pageId": null,
+      "pageId": "ranking:donations-received-municipal",
       "title": "寄附金",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "kindergarten-teachers-school-nurse",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-teachers-school-nurse",
       "title": "幼稚園教員数",
       "sources": [
         {
@@ -38,7 +38,7 @@
     },
     {
       "metricKey": "kindergarten-teachers-teaching-assistant",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-teachers-teaching-assistant",
       "title": "幼稚園教員数",
       "sources": [
         {
@@ -901,7 +901,7 @@
     },
     {
       "metricKey": "labor-accident-severity-rate",
-      "pageId": null,
+      "pageId": "ranking:labor-accident-severity-rate",
       "title": "労働災害強度率",
       "sources": [
         {
@@ -1000,7 +1000,7 @@
     },
     {
       "metricKey": "labor-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:labor-expense-municipal",
       "title": "労働費",
       "sources": [
         {
@@ -1129,7 +1129,7 @@
     },
     {
       "metricKey": "labor-force-population-female",
-      "pageId": null,
+      "pageId": "ranking:labor-force-population-female",
       "title": "労働力人口",
       "sources": [
         {
@@ -1176,7 +1176,7 @@
     },
     {
       "metricKey": "labor-force-population-male",
-      "pageId": null,
+      "pageId": "ranking:labor-force-population-male",
       "title": "労働力人口",
       "sources": [
         {
@@ -1900,7 +1900,7 @@
     },
     {
       "metricKey": "land-house-debt-repayment-worker-households",
-      "pageId": null,
+      "pageId": "ranking:land-house-debt-repayment-worker-households",
       "title": "土地家屋借金返済",
       "sources": [
         {
@@ -2013,7 +2013,7 @@
     },
     {
       "metricKey": "landfill-disposal-site-capacity",
-      "pageId": null,
+      "pageId": "ranking:landfill-disposal-site-capacity",
       "title": "最終処分場埋立容量",
       "sources": [
         {
@@ -3390,7 +3390,7 @@
     },
     {
       "metricKey": "laptop-pc-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:laptop-pc-ownership-multi-person-households",
       "title": "パソコン（ノート型（モバイル・ネットブックを含む））所有数量",
       "sources": [
         {
@@ -3426,7 +3426,7 @@
     },
     {
       "metricKey": "large-retail-store-count",
-      "pageId": null,
+      "pageId": "ranking:large-retail-store-count",
       "title": "大型小売店数",
       "sources": [
         {
@@ -3553,7 +3553,7 @@
     },
     {
       "metricKey": "large-retail-stores-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:large-retail-stores-establishment-census",
       "title": "大型小売店数",
       "sources": [
         {
@@ -3592,7 +3592,7 @@
     },
     {
       "metricKey": "large-scale-park-area",
-      "pageId": null,
+      "pageId": "ranking:large-scale-park-area",
       "title": "大規模公園面積",
       "sources": [
         {
@@ -4151,7 +4151,7 @@
     },
     {
       "metricKey": "late-stage-elderly-insured-count",
-      "pageId": null,
+      "pageId": "ranking:late-stage-elderly-insured-count",
       "title": "後期高齢者医療被保険者数",
       "sources": [
         {
@@ -4186,7 +4186,7 @@
     },
     {
       "metricKey": "late-stage-elderly-medical-expenses",
-      "pageId": null,
+      "pageId": "ranking:late-stage-elderly-medical-expenses",
       "title": "後期高齢者医療費",
       "sources": [
         {
@@ -5148,7 +5148,7 @@
     },
     {
       "metricKey": "laundry-business-count",
-      "pageId": null,
+      "pageId": "ranking:laundry-business-count",
       "title": "クリーニング業数",
       "sources": [
         {
@@ -5843,7 +5843,7 @@
     },
     {
       "metricKey": "leisure-pool-count-private",
-      "pageId": null,
+      "pageId": "ranking:leisure-pool-count-private",
       "title": "レジャープール数",
       "sources": [
         {
@@ -5878,7 +5878,7 @@
     },
     {
       "metricKey": "leisure-pool-count-public",
-      "pageId": null,
+      "pageId": "ranking:leisure-pool-count-public",
       "title": "レジャープール数",
       "sources": [
         {
@@ -6246,7 +6246,7 @@
     },
     {
       "metricKey": "liabilities-balance-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:liabilities-balance-multi-person-households",
       "title": "負債現在高",
       "sources": [
         {
@@ -6282,7 +6282,7 @@
     },
     {
       "metricKey": "liabilities-balance-multi-person-households-per-household",
-      "pageId": null,
+      "pageId": "ranking:liabilities-balance-multi-person-households-per-household",
       "title": "負債現在高",
       "sources": [
         {
@@ -6318,7 +6318,7 @@
     },
     {
       "metricKey": "liabilities-balance-worker-households",
-      "pageId": null,
+      "pageId": "ranking:liabilities-balance-worker-households",
       "title": "負債現在高",
       "sources": [
         {
@@ -6973,7 +6973,7 @@
     },
     {
       "metricKey": "library-borrowers",
-      "pageId": null,
+      "pageId": "ranking:library-borrowers",
       "title": "図書館帯出者数",
       "sources": [
         {
@@ -8792,7 +8792,7 @@
     },
     {
       "metricKey": "library-staff-full-time",
-      "pageId": null,
+      "pageId": "ranking:library-staff-full-time",
       "title": "図書館職員数",
       "sources": [
         {
@@ -9703,7 +9703,7 @@
     },
     {
       "metricKey": "life-expectancy-at-birth-female",
-      "pageId": null,
+      "pageId": "ranking:life-expectancy-at-birth-female",
       "title": "平均余命",
       "sources": [
         {
@@ -9750,7 +9750,7 @@
     },
     {
       "metricKey": "life-expectancy-at-birth-male",
-      "pageId": null,
+      "pageId": "ranking:life-expectancy-at-birth-male",
       "title": "平均余命",
       "sources": [
         {
@@ -9797,7 +9797,7 @@
     },
     {
       "metricKey": "lifelong-learning-corporation-count",
-      "pageId": null,
+      "pageId": "ranking:lifelong-learning-corporation-count",
       "title": "生涯学習・社会教育関係法人数",
       "sources": [
         {
@@ -9832,7 +9832,7 @@
     },
     {
       "metricKey": "light-and-small-special-vehicle-count",
-      "pageId": null,
+      "pageId": "ranking:light-and-small-special-vehicle-count",
       "title": "軽自動車及び小型特殊自動車台数",
       "sources": [
         {
@@ -9916,7 +9916,7 @@
     },
     {
       "metricKey": "light-oil-delivery-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:light-oil-delivery-tax-grant-municipal",
       "title": "軽油引取税交付金",
       "sources": [
         {
@@ -9987,7 +9987,7 @@
     },
     {
       "metricKey": "lighting-electricity-consumption",
-      "pageId": null,
+      "pageId": "ranking:lighting-electricity-consumption",
       "title": "電灯使用電力量",
       "sources": [
         {
@@ -10169,7 +10169,7 @@
     },
     {
       "metricKey": "loans-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:loans-expense-municipal",
       "title": "貸付金",
       "sources": [
         {
@@ -10879,7 +10879,7 @@
     },
     {
       "metricKey": "local-consumption-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-consumption-tax-grant-municipal",
       "title": "地方消費税交付金",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "employee-head-households-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:employee-head-households-commute-under-30min",
       "title": "家計を主に支える者が雇用者である世帯数",
       "sources": [
         {
@@ -636,7 +636,7 @@
     },
     {
       "metricKey": "employees-accommodation-food-services",
-      "pageId": null,
+      "pageId": "ranking:employees-accommodation-food-services",
       "title": "従業者数",
       "sources": [
         {
@@ -675,7 +675,7 @@
     },
     {
       "metricKey": "employees-agriculture-forestry",
-      "pageId": null,
+      "pageId": "ranking:employees-agriculture-forestry",
       "title": "従業者数",
       "sources": [
         {
@@ -714,7 +714,7 @@
     },
     {
       "metricKey": "employees-census",
-      "pageId": null,
+      "pageId": "ranking:employees-census",
       "title": "雇用者数",
       "sources": [
         {
@@ -761,7 +761,7 @@
     },
     {
       "metricKey": "employees-compound-services",
-      "pageId": null,
+      "pageId": "ranking:employees-compound-services",
       "title": "従業者数",
       "sources": [
         {
@@ -800,7 +800,7 @@
     },
     {
       "metricKey": "employees-construction",
-      "pageId": null,
+      "pageId": "ranking:employees-construction",
       "title": "従業者数",
       "sources": [
         {
@@ -839,7 +839,7 @@
     },
     {
       "metricKey": "employees-continuous-employment",
-      "pageId": null,
+      "pageId": "ranking:employees-continuous-employment",
       "title": "雇用者数",
       "sources": [
         {
@@ -874,7 +874,7 @@
     },
     {
       "metricKey": "employees-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:employees-economic-census-basic",
       "title": "従業者数",
       "sources": [
         {
@@ -913,7 +913,7 @@
     },
     {
       "metricKey": "employees-education-learning-support",
-      "pageId": null,
+      "pageId": "ranking:employees-education-learning-support",
       "title": "従業者数",
       "sources": [
         {
@@ -952,7 +952,7 @@
     },
     {
       "metricKey": "employees-electricity-gas-heat-water",
-      "pageId": null,
+      "pageId": "ranking:employees-electricity-gas-heat-water",
       "title": "従業者数",
       "sources": [
         {
@@ -991,7 +991,7 @@
     },
     {
       "metricKey": "employees-employment-structure-survey",
-      "pageId": null,
+      "pageId": "ranking:employees-employment-structure-survey",
       "title": "雇用者数",
       "sources": [
         {
@@ -1026,7 +1026,7 @@
     },
     {
       "metricKey": "employees-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1065,7 +1065,7 @@
     },
     {
       "metricKey": "employees-excl-public",
-      "pageId": null,
+      "pageId": "ranking:employees-excl-public",
       "title": "従業者数",
       "sources": [
         {
@@ -1104,7 +1104,7 @@
     },
     {
       "metricKey": "employees-finance-insurance",
-      "pageId": null,
+      "pageId": "ranking:employees-finance-insurance",
       "title": "従業者数",
       "sources": [
         {
@@ -1143,7 +1143,7 @@
     },
     {
       "metricKey": "employees-fisheries",
-      "pageId": null,
+      "pageId": "ranking:employees-fisheries",
       "title": "従業者数",
       "sources": [
         {
@@ -1182,7 +1182,7 @@
     },
     {
       "metricKey": "employees-information-communication",
-      "pageId": null,
+      "pageId": "ranking:employees-information-communication",
       "title": "従業者数",
       "sources": [
         {
@@ -1221,7 +1221,7 @@
     },
     {
       "metricKey": "employees-local-government",
-      "pageId": null,
+      "pageId": "ranking:employees-local-government",
       "title": "従業者数",
       "sources": [
         {
@@ -1260,7 +1260,7 @@
     },
     {
       "metricKey": "employees-manufacturing",
-      "pageId": null,
+      "pageId": "ranking:employees-manufacturing",
       "title": "従業者数",
       "sources": [
         {
@@ -1299,7 +1299,7 @@
     },
     {
       "metricKey": "employees-medical-welfare",
-      "pageId": null,
+      "pageId": "ranking:employees-medical-welfare",
       "title": "従業者数",
       "sources": [
         {
@@ -1338,7 +1338,7 @@
     },
     {
       "metricKey": "employees-mining-quarrying",
-      "pageId": null,
+      "pageId": "ranking:employees-mining-quarrying",
       "title": "従業者数",
       "sources": [
         {
@@ -1377,7 +1377,7 @@
     },
     {
       "metricKey": "employees-municipal-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:employees-municipal-economic-census-basic",
       "title": "従業者数",
       "sources": [
         {
@@ -1416,7 +1416,7 @@
     },
     {
       "metricKey": "employees-municipal-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-municipal-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1451,7 +1451,7 @@
     },
     {
       "metricKey": "employees-national-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:employees-national-economic-census-basic",
       "title": "従業者数",
       "sources": [
         {
@@ -1490,7 +1490,7 @@
     },
     {
       "metricKey": "employees-national-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-national-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1525,7 +1525,7 @@
     },
     {
       "metricKey": "employees-national-local-government-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:employees-national-local-government-economic-census-basic",
       "title": "従業者数",
       "sources": [
         {
@@ -1564,7 +1564,7 @@
     },
     {
       "metricKey": "employees-national-local-government-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1599,7 +1599,7 @@
     },
     {
       "metricKey": "employees-non-agriculture",
-      "pageId": null,
+      "pageId": "ranking:employees-non-agriculture",
       "title": "従業者数",
       "sources": [
         {
@@ -1638,7 +1638,7 @@
     },
     {
       "metricKey": "employees-non-agriculture-excl-public",
-      "pageId": null,
+      "pageId": "ranking:employees-non-agriculture-excl-public",
       "title": "従業者数",
       "sources": [
         {
@@ -1677,7 +1677,7 @@
     },
     {
       "metricKey": "employees-other-services",
-      "pageId": null,
+      "pageId": "ranking:employees-other-services",
       "title": "従業者数",
       "sources": [
         {
@@ -1716,7 +1716,7 @@
     },
     {
       "metricKey": "employees-pension-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-beneficiary-count",
       "title": "厚生年金保険受給権者数",
       "sources": [
         {
@@ -1751,7 +1751,7 @@
     },
     {
       "metricKey": "employees-pension-covered-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-covered-establishment-count",
       "title": "厚生年金保険適用事業所数",
       "sources": [
         {
@@ -1786,7 +1786,7 @@
     },
     {
       "metricKey": "employees-pension-insured-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-insured-count",
       "title": "厚生年金保険被保険者数",
       "sources": [
         {
@@ -1821,7 +1821,7 @@
     },
     {
       "metricKey": "employees-personal-services-entertainment",
-      "pageId": null,
+      "pageId": "ranking:employees-personal-services-entertainment",
       "title": "従業者数",
       "sources": [
         {
@@ -1860,7 +1860,7 @@
     },
     {
       "metricKey": "employees-prefecture-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:employees-prefecture-economic-census-basic",
       "title": "従業者数",
       "sources": [
         {
@@ -1899,7 +1899,7 @@
     },
     {
       "metricKey": "employees-prefecture-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-prefecture-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1934,7 +1934,7 @@
     },
     {
       "metricKey": "employees-private-company-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-private-company-establishments-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -1969,7 +1969,7 @@
     },
     {
       "metricKey": "employees-private-corporate-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-private-corporate-establishments-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -2004,7 +2004,7 @@
     },
     {
       "metricKey": "employees-private-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-private-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -2039,7 +2039,7 @@
     },
     {
       "metricKey": "employees-private-independent-agencies-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-private-independent-agencies-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -2074,7 +2074,7 @@
     },
     {
       "metricKey": "employees-private-individual-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:employees-private-individual-establishments-establishment-enterprise-census",
       "title": "従業者数",
       "sources": [
         {
@@ -2109,7 +2109,7 @@
     },
     {
       "metricKey": "employees-private-size-100-299",
-      "pageId": null,
+      "pageId": "ranking:employees-private-size-100-299",
       "title": "従業者数",
       "sources": [
         {
@@ -2144,7 +2144,7 @@
     },
     {
       "metricKey": "employees-private-size-300plus",
-      "pageId": null,
+      "pageId": "ranking:employees-private-size-300plus",
       "title": "従業者数",
       "sources": [
         {
@@ -2179,7 +2179,7 @@
     },
     {
       "metricKey": "employees-professional-scientific-technical",
-      "pageId": null,
+      "pageId": "ranking:employees-professional-scientific-technical",
       "title": "従業者数",
       "sources": [
         {
@@ -2218,7 +2218,7 @@
     },
     {
       "metricKey": "employees-public-administration-other",
-      "pageId": null,
+      "pageId": "ranking:employees-public-administration-other",
       "title": "従業者数",
       "sources": [
         {
@@ -2257,7 +2257,7 @@
     },
     {
       "metricKey": "employees-real-estate-leasing",
-      "pageId": null,
+      "pageId": "ranking:employees-real-estate-leasing",
       "title": "従業者数",
       "sources": [
         {
@@ -2296,7 +2296,7 @@
     },
     {
       "metricKey": "employees-retail",
-      "pageId": null,
+      "pageId": "ranking:employees-retail",
       "title": "従業者数",
       "sources": [
         {
@@ -2335,7 +2335,7 @@
     },
     {
       "metricKey": "employees-temporary-employment",
-      "pageId": null,
+      "pageId": "ranking:employees-temporary-employment",
       "title": "雇用者数",
       "sources": [
         {
@@ -2370,7 +2370,7 @@
     },
     {
       "metricKey": "employees-transport-postal",
-      "pageId": null,
+      "pageId": "ranking:employees-transport-postal",
       "title": "従業者数",
       "sources": [
         {
@@ -3109,7 +3109,7 @@
     },
     {
       "metricKey": "employees-wholesale",
-      "pageId": null,
+      "pageId": "ranking:employees-wholesale",
       "title": "従業者数",
       "sources": [
         {
@@ -3148,7 +3148,7 @@
     },
     {
       "metricKey": "employees-wholesale-retail",
-      "pageId": null,
+      "pageId": "ranking:employees-wholesale-retail",
       "title": "従業者数",
       "sources": [
         {
@@ -3187,7 +3187,7 @@
     },
     {
       "metricKey": "employer-housing-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:employer-housing-floor-area-starts",
       "title": "着工新設給与住宅床面積",
       "sources": [
         {
@@ -3234,7 +3234,7 @@
     },
     {
       "metricKey": "employer-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:employer-housing-starts",
       "title": "着工新設給与住宅数",
       "sources": [
         {
@@ -3281,7 +3281,7 @@
     },
     {
       "metricKey": "employer-provided-dwellings",
-      "pageId": null,
+      "pageId": "ranking:employer-provided-dwellings",
       "title": "給与住宅数",
       "sources": [
         {
@@ -3328,7 +3328,7 @@
     },
     {
       "metricKey": "employers-with-employees",
-      "pageId": null,
+      "pageId": "ranking:employers-with-employees",
       "title": "雇人のある業主数",
       "sources": [
         {
@@ -3375,7 +3375,7 @@
     },
     {
       "metricKey": "employment-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:employment-income-annual-income",
       "title": "勤め先収入",
       "sources": [
         {
@@ -3411,7 +3411,7 @@
     },
     {
       "metricKey": "employment-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:employment-income-worker-households",
       "title": "勤め先収入",
       "sources": [
         {
@@ -3447,7 +3447,7 @@
     },
     {
       "metricKey": "employment-income-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:employment-income-worker-households-kakei",
       "title": "勤め先収入",
       "sources": [
         {
@@ -3483,7 +3483,7 @@
     },
     {
       "metricKey": "employment-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:employment-income-worker-households-national-survey",
       "title": "勤め先収入",
       "sources": [
         {
@@ -3519,7 +3519,7 @@
     },
     {
       "metricKey": "employment-insurance-basic-allowance-amount",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-basic-allowance-amount",
       "title": "雇用保険基本手当支給額",
       "sources": [
         {
@@ -3553,7 +3553,7 @@
     },
     {
       "metricKey": "employment-insurance-basic-allowance-eligibility-decisions",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-basic-allowance-eligibility-decisions",
       "title": "雇用保険基本手当受給資格決定件数",
       "sources": [
         {
@@ -3588,7 +3588,7 @@
     },
     {
       "metricKey": "employment-insurance-basic-allowance-first-time-recipients",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-basic-allowance-first-time-recipients",
       "title": "雇用保険基本手当初回受給者数",
       "sources": [
         {
@@ -3623,7 +3623,7 @@
     },
     {
       "metricKey": "employment-insurance-basic-allowance-recipients",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-basic-allowance-recipients",
       "title": "雇用保険基本手当受給者実人員",
       "sources": [
         {
@@ -3690,7 +3690,7 @@
     },
     {
       "metricKey": "employment-insurance-covered-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-covered-establishment-count",
       "title": "雇用保険適用事業所数",
       "sources": [
         {
@@ -3789,7 +3789,7 @@
     },
     {
       "metricKey": "employment-insurance-daily-worker-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-daily-worker-benefit-amount",
       "title": "雇用保険（日雇）給付支給額",
       "sources": [
         {
@@ -3823,7 +3823,7 @@
     },
     {
       "metricKey": "employment-insurance-daily-worker-insured-count",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-daily-worker-insured-count",
       "title": "雇用保険（日雇）労働被保険者数",
       "sources": [
         {
@@ -3858,7 +3858,7 @@
     },
     {
       "metricKey": "employment-insurance-daily-worker-recipients",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-daily-worker-recipients",
       "title": "雇用保険（日雇）受給者実人員",
       "sources": [
         {
@@ -3893,7 +3893,7 @@
     },
     {
       "metricKey": "employment-insurance-insured-count",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-insured-count",
       "title": "雇用保険被保険者数",
       "sources": [
         {
@@ -3928,7 +3928,7 @@
     },
     {
       "metricKey": "employment-insurance-job-seeker-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
       "title": "雇用保険求職者給付支給額",
       "sources": [
         {
@@ -6015,7 +6015,7 @@
     },
     {
       "metricKey": "enrolled-students-elementary-school-junior-high-school",
-      "pageId": null,
+      "pageId": "ranking:enrolled-students-elementary-school-junior-high-school",
       "title": "在学者数",
       "sources": [
         {
@@ -6050,7 +6050,7 @@
     },
     {
       "metricKey": "enrolled-students-high-school",
-      "pageId": null,
+      "pageId": "ranking:enrolled-students-high-school",
       "title": "在学者数",
       "sources": [
         {
@@ -6085,7 +6085,7 @@
     },
     {
       "metricKey": "enrolled-students-junior-college-technical-college",
-      "pageId": null,
+      "pageId": "ranking:enrolled-students-junior-college-technical-college",
       "title": "在学者数",
       "sources": [
         {
@@ -6120,7 +6120,7 @@
     },
     {
       "metricKey": "enrolled-students-university-graduate-school",
-      "pageId": null,
+      "pageId": "ranking:enrolled-students-university-graduate-school",
       "title": "在学者数",
       "sources": [
         {
@@ -6484,7 +6484,7 @@
     },
     {
       "metricKey": "environment-pollution-test-count",
-      "pageId": null,
+      "pageId": "ranking:environment-pollution-test-count",
       "title": "環境・公害関係検査件数",
       "sources": [
         {

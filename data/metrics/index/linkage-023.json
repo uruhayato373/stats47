@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "junior-college-graduates-homemaker-or-undecided",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates-homemaker-or-undecided",
       "title": "短期大学卒業者のうち家事手伝い・進路未定者数",
       "sources": [
         {
@@ -70,7 +70,7 @@
     },
     {
       "metricKey": "junior-college-students",
-      "pageId": null,
+      "pageId": "ranking:junior-college-students",
       "title": "短期大学学生数",
       "sources": [
         {
@@ -105,7 +105,7 @@
     },
     {
       "metricKey": "junior-college-students-private",
-      "pageId": null,
+      "pageId": "ranking:junior-college-students-private",
       "title": "短期大学学生数",
       "sources": [
         {
@@ -140,7 +140,7 @@
     },
     {
       "metricKey": "junior-college-students-public",
-      "pageId": null,
+      "pageId": "ranking:junior-college-students-public",
       "title": "短期大学学生数",
       "sources": [
         {
@@ -175,7 +175,7 @@
     },
     {
       "metricKey": "junior-college-teachers",
-      "pageId": null,
+      "pageId": "ranking:junior-college-teachers",
       "title": "短期大学教員数",
       "sources": [
         {
@@ -210,7 +210,7 @@
     },
     {
       "metricKey": "junior-college-teachers-private",
-      "pageId": null,
+      "pageId": "ranking:junior-college-teachers-private",
       "title": "短期大学教員数",
       "sources": [
         {
@@ -245,7 +245,7 @@
     },
     {
       "metricKey": "junior-college-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:junior-college-teachers-public",
       "title": "短期大学教員数",
       "sources": [
         {
@@ -2539,7 +2539,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-multi-grade-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-multi-grade-public",
       "title": "中学校学級数（複式学級）",
       "sources": [
         {
@@ -2574,7 +2574,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-national",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-national",
       "title": "中学校学級数",
       "sources": [
         {
@@ -2609,7 +2609,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-private",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-private",
       "title": "中学校学級数",
       "sources": [
         {
@@ -2644,7 +2644,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-public",
       "title": "中学校学級数",
       "sources": [
         {
@@ -2679,7 +2679,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-single-grade-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-single-grade-public",
       "title": "中学校学級数（単式学級）",
       "sources": [
         {
@@ -2714,7 +2714,7 @@
     },
     {
       "metricKey": "junior-high-school-classes-special-needs-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-classes-special-needs-public",
       "title": "中学校学級数（特別支援学級）",
       "sources": [
         {
@@ -2988,7 +2988,7 @@
     },
     {
       "metricKey": "junior-high-school-count-national",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-count-national",
       "title": "中学校数",
       "sources": [
         {
@@ -3289,7 +3289,7 @@
     },
     {
       "metricKey": "junior-high-school-count-private",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-count-private",
       "title": "中学校数",
       "sources": [
         {
@@ -3324,7 +3324,7 @@
     },
     {
       "metricKey": "junior-high-school-count-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-count-public",
       "title": "中学校数",
       "sources": [
         {
@@ -3359,7 +3359,7 @@
     },
     {
       "metricKey": "junior-high-school-deferred-schooling",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-deferred-schooling",
       "title": "中学校就学猶予者数",
       "sources": [
         {
@@ -3434,7 +3434,7 @@
     },
     {
       "metricKey": "junior-high-school-exempted-from-schooling",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-exempted-from-schooling",
       "title": "中学校就学免除者数",
       "sources": [
         {
@@ -3469,7 +3469,7 @@
     },
     {
       "metricKey": "junior-high-school-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-expense-municipal",
       "title": "中学校費",
       "sources": [
         {
@@ -3551,7 +3551,7 @@
     },
     {
       "metricKey": "junior-high-school-graduate-count",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduate-count",
       "title": "中学校卒業者数",
       "sources": [
         {
@@ -3586,7 +3586,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-advancing",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-advancing",
       "title": "中学校卒業者のうち進学者数",
       "sources": [
         {
@@ -3621,7 +3621,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-employed",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-employed",
       "title": "中学校卒業者のうち就職者数",
       "sources": [
         {
@@ -3656,7 +3656,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-entering-vocational-school",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-entering-vocational-school",
       "title": "中学校卒業者のうち専修学校等入学者数",
       "sources": [
         {
@@ -3691,7 +3691,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-wishing-to-advance",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-wishing-to-advance",
       "title": "中学校卒業者の進学希望者数",
       "sources": [
         {
@@ -4206,7 +4206,7 @@
     },
     {
       "metricKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-long-term-absent-students-illness-30-days-plus",
       "title": "中学校長期欠席生徒数（病気）",
       "sources": [
         {
@@ -4241,7 +4241,7 @@
     },
     {
       "metricKey": "junior-high-school-returnee-students",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-returnee-students",
       "title": "中学校帰国生徒数",
       "sources": [
         {
@@ -4325,7 +4325,7 @@
     },
     {
       "metricKey": "junior-high-school-students-multi-grade-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-students-multi-grade-public",
       "title": "中学校生徒数（複式学級）",
       "sources": [
         {
@@ -4396,7 +4396,7 @@
     },
     {
       "metricKey": "junior-high-school-students-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-students-public",
       "title": "中学校生徒数",
       "sources": [
         {
@@ -4431,7 +4431,7 @@
     },
     {
       "metricKey": "junior-high-school-students-single-grade-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-students-single-grade-public",
       "title": "中学校生徒数（単式学級）",
       "sources": [
         {
@@ -4466,7 +4466,7 @@
     },
     {
       "metricKey": "junior-high-school-students-special-needs-public",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-students-special-needs-public",
       "title": "中学校生徒数（特別支援学級）",
       "sources": [
         {
@@ -4548,7 +4548,7 @@
     },
     {
       "metricKey": "junior-high-school-teachers-school-nurse",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-teachers-school-nurse",
       "title": "中学校教員数",
       "sources": [
         {
@@ -4950,7 +4950,7 @@
     },
     {
       "metricKey": "juvenile-fraud-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:juvenile-fraud-crime-arrestees",
       "title": "少年知能犯検挙人員",
       "sources": [
         {
@@ -4985,7 +4985,7 @@
     },
     {
       "metricKey": "juvenile-law-violators-guided",
-      "pageId": null,
+      "pageId": "ranking:juvenile-law-violators-guided",
       "title": "触法少年補導人員",
       "sources": [
         {
@@ -5020,7 +5020,7 @@
     },
     {
       "metricKey": "juvenile-serious-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:juvenile-serious-crime-arrestees",
       "title": "少年凶悪犯検挙人員",
       "sources": [
         {
@@ -5055,7 +5055,7 @@
     },
     {
       "metricKey": "juvenile-sex-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:juvenile-sex-crime-arrestees",
       "title": "少年風俗犯検挙人員",
       "sources": [
         {
@@ -5090,7 +5090,7 @@
     },
     {
       "metricKey": "juvenile-theft-arrestees",
-      "pageId": null,
+      "pageId": "ranking:juvenile-theft-arrestees",
       "title": "少年窃盗犯検挙人員",
       "sources": [
         {
@@ -5157,7 +5157,7 @@
     },
     {
       "metricKey": "juvenile-violent-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:juvenile-violent-crime-arrestees",
       "title": "少年粗暴犯検挙人員",
       "sources": [
         {
@@ -7082,7 +7082,7 @@
     },
     {
       "metricKey": "kindergarten-capacity",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-capacity",
       "title": "幼稚園定員数",
       "sources": [
         {
@@ -7117,7 +7117,7 @@
     },
     {
       "metricKey": "kindergarten-capacity-national",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-capacity-national",
       "title": "幼稚園定員数",
       "sources": [
         {
@@ -7152,7 +7152,7 @@
     },
     {
       "metricKey": "kindergarten-capacity-private",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-capacity-private",
       "title": "幼稚園定員数",
       "sources": [
         {
@@ -7187,7 +7187,7 @@
     },
     {
       "metricKey": "kindergarten-capacity-public",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-capacity-public",
       "title": "幼稚園定員数",
       "sources": [
         {
@@ -7222,7 +7222,7 @@
     },
     {
       "metricKey": "kindergarten-classes",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-classes",
       "title": "幼稚園学級数",
       "sources": [
         {
@@ -7257,7 +7257,7 @@
     },
     {
       "metricKey": "kindergarten-classes-national",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-classes-national",
       "title": "幼稚園学級数",
       "sources": [
         {
@@ -7292,7 +7292,7 @@
     },
     {
       "metricKey": "kindergarten-classes-private",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-classes-private",
       "title": "幼稚園学級数",
       "sources": [
         {
@@ -7327,7 +7327,7 @@
     },
     {
       "metricKey": "kindergarten-classes-public",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-classes-public",
       "title": "幼稚園学級数",
       "sources": [
         {
@@ -7362,7 +7362,7 @@
     },
     {
       "metricKey": "kindergarten-completers",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-completers",
       "title": "幼稚園修了者数",
       "sources": [
         {
@@ -7397,7 +7397,7 @@
     },
     {
       "metricKey": "kindergarten-count-city",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-count-city",
       "title": "幼稚園数",
       "sources": [
         {
@@ -7664,7 +7664,7 @@
     },
     {
       "metricKey": "kindergarten-count-public",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-count-public",
       "title": "幼稚園数",
       "sources": [
         {
@@ -7763,7 +7763,7 @@
     },
     {
       "metricKey": "kindergarten-enrolled-children-public",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-enrolled-children-public",
       "title": "幼稚園在園者数",
       "sources": [
         {
@@ -7798,7 +7798,7 @@
     },
     {
       "metricKey": "kindergarten-enrollment-city",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-enrollment-city",
       "title": "幼稚園在園者数",
       "sources": [
         {
@@ -7845,7 +7845,7 @@
     },
     {
       "metricKey": "kindergarten-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-expense-municipal",
       "title": "幼稚園費",
       "sources": [
         {

@@ -422,7 +422,7 @@
     },
     {
       "metricKey": "annual-income",
-      "pageId": null,
+      "pageId": "ranking:annual-income",
       "title": "年間収入",
       "sources": [
         {
@@ -2958,7 +2958,7 @@
     },
     {
       "metricKey": "apartment-dwellings",
-      "pageId": null,
+      "pageId": "ranking:apartment-dwellings",
       "title": "共同住宅数",
       "sources": [
         {
@@ -3005,7 +3005,7 @@
     },
     {
       "metricKey": "apartment-dwellings-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:apartment-dwellings-non-wooden",
       "title": "共同住宅数",
       "sources": [
         {
@@ -3052,7 +3052,7 @@
     },
     {
       "metricKey": "apartment-dwellings-wooden",
-      "pageId": null,
+      "pageId": "ranking:apartment-dwellings-wooden",
       "title": "共同住宅数",
       "sources": [
         {
@@ -3131,7 +3131,7 @@
     },
     {
       "metricKey": "apartment-with-elevator-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:apartment-with-elevator-non-wooden",
       "title": "エレベーター付き共同住宅数",
       "sources": [
         {
@@ -3166,7 +3166,7 @@
     },
     {
       "metricKey": "apparel-retail-floor-area",
-      "pageId": null,
+      "pageId": "ranking:apparel-retail-floor-area",
       "title": "織物・衣服・身の回り品小売業売場面積",
       "sources": [
         {
@@ -3265,7 +3265,7 @@
     },
     {
       "metricKey": "apparel-retail-stores-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:apparel-retail-stores-establishment-census",
       "title": "織物・衣服・身の回り品小売店数",
       "sources": [
         {
@@ -3300,7 +3300,7 @@
     },
     {
       "metricKey": "apparel-store-count",
-      "pageId": null,
+      "pageId": "ranking:apparel-store-count",
       "title": "織物・衣服・身の回り品小売店数",
       "sources": [
         {
@@ -5248,7 +5248,7 @@
     },
     {
       "metricKey": "assembly-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:assembly-expense-municipal",
       "title": "議会費",
       "sources": [
         {
@@ -5330,7 +5330,7 @@
     },
     {
       "metricKey": "assessed-residential-land-area",
-      "pageId": null,
+      "pageId": "ranking:assessed-residential-land-area",
       "title": "評価総地積",
       "sources": [
         {
@@ -5377,7 +5377,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-field",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-field",
       "title": "評価総地積",
       "sources": [
         {
@@ -5409,7 +5409,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-forest",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-forest",
       "title": "評価総地積",
       "sources": [
         {
@@ -5441,7 +5441,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-other",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-other",
       "title": "評価総地積",
       "sources": [
         {
@@ -5473,7 +5473,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-paddy",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-paddy",
       "title": "評価総地積",
       "sources": [
         {
@@ -5505,7 +5505,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-ranch",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-ranch",
       "title": "評価総地積",
       "sources": [
         {
@@ -5537,7 +5537,7 @@
     },
     {
       "metricKey": "assessed-total-land-area-wasteland",
-      "pageId": null,
+      "pageId": "ranking:assessed-total-land-area-wasteland",
       "title": "評価総地積",
       "sources": [
         {
@@ -5834,7 +5834,7 @@
     },
     {
       "metricKey": "assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:assistant-nurse-count",
       "title": "准看護師数",
       "sources": [
         {
@@ -6154,7 +6154,7 @@
     },
     {
       "metricKey": "athletics-stadium-count-private",
-      "pageId": null,
+      "pageId": "ranking:athletics-stadium-count-private",
       "title": "陸上競技場数",
       "sources": [
         {
@@ -6410,7 +6410,7 @@
     },
     {
       "metricKey": "autistic-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:autistic-children-facility-count",
       "title": "自閉症児施設数",
       "sources": [
         {
@@ -6445,7 +6445,7 @@
     },
     {
       "metricKey": "auto-bicycle-retail-floor-area",
-      "pageId": null,
+      "pageId": "ranking:auto-bicycle-retail-floor-area",
       "title": "自動車・自転車小売業売場面積",
       "sources": [
         {
@@ -6826,7 +6826,7 @@
     },
     {
       "metricKey": "autolock-apartment-main-households",
-      "pageId": null,
+      "pageId": "ranking:autolock-apartment-main-households",
       "title": "オートロック式共同住宅に住む世帯数",
       "sources": [
         {
@@ -6873,7 +6873,7 @@
     },
     {
       "metricKey": "autolock-apartment-ordinary-households",
-      "pageId": null,
+      "pageId": "ranking:autolock-apartment-ordinary-households",
       "title": "オートロック式共同住宅に住む世帯数",
       "sources": [
         {
@@ -6967,7 +6967,7 @@
     },
     {
       "metricKey": "automobile-acquisition-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:automobile-acquisition-tax-grant-municipal",
       "title": "自動車取得税交付金",
       "sources": [
         {
@@ -7014,7 +7014,7 @@
     },
     {
       "metricKey": "automobile-environmental-tax-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:automobile-environmental-tax-grant-municipal",
       "title": "自動車税環境性能割交付金",
       "sources": [
         {
@@ -8480,7 +8480,7 @@
     },
     {
       "metricKey": "average-job-tenure",
-      "pageId": null,
+      "pageId": "ranking:average-job-tenure",
       "title": "平均勤続年数",
       "sources": [
         {
@@ -11002,7 +11002,7 @@
     },
     {
       "metricKey": "avg-general-household-size",
-      "pageId": null,
+      "pageId": "ranking:avg-general-household-size",
       "title": "一般世帯平均人員数",
       "sources": [
         {

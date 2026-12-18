@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "special-law-offense-arrestees",
-      "pageId": null,
+      "pageId": "ranking:special-law-offense-arrestees",
       "title": "特別法犯検挙人員",
       "sources": [
         {
@@ -70,7 +70,7 @@
     },
     {
       "metricKey": "special-needs-school-classes-elementary-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-classes-elementary-division-public",
       "title": "特別支援学校学級数（小学部）",
       "sources": [
         {
@@ -105,7 +105,7 @@
     },
     {
       "metricKey": "special-needs-school-classes-high-school-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-classes-high-school-division-public",
       "title": "特別支援学校学級数（高等部）",
       "sources": [
         {
@@ -140,7 +140,7 @@
     },
     {
       "metricKey": "special-needs-school-classes-junior-high-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-classes-junior-high-division-public",
       "title": "特別支援学校学級数（中学部）",
       "sources": [
         {
@@ -175,7 +175,7 @@
     },
     {
       "metricKey": "special-needs-school-classes-kindergarten-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-classes-kindergarten-division-public",
       "title": "特別支援学校学級数（幼稚部）",
       "sources": [
         {
@@ -210,7 +210,7 @@
     },
     {
       "metricKey": "special-needs-school-classes-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-classes-public",
       "title": "特別支援学校学級数",
       "sources": [
         {
@@ -245,7 +245,7 @@
     },
     {
       "metricKey": "special-needs-school-count",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-count",
       "title": "特別支援学校数",
       "sources": [
         {
@@ -280,7 +280,7 @@
     },
     {
       "metricKey": "special-needs-school-count-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-count-public",
       "title": "特別支援学校数",
       "sources": [
         {
@@ -315,7 +315,7 @@
     },
     {
       "metricKey": "special-needs-school-education-cost-per-student",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-education-cost-per-student",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -347,7 +347,7 @@
     },
     {
       "metricKey": "special-needs-school-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-expense-municipal",
       "title": "特別支援学校費",
       "sources": [
         {
@@ -381,7 +381,7 @@
     },
     {
       "metricKey": "special-needs-school-high-school-division-graduates-advancing-to-junior-college",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-junior-college",
       "title": "特別支援学校（高等部）卒業者のうち短期大学進学者数",
       "sources": [
         {
@@ -416,7 +416,7 @@
     },
     {
       "metricKey": "special-needs-school-high-school-division-graduates-advancing-to-university",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-university",
       "title": "特別支援学校（高等部）卒業者のうち大学進学者数",
       "sources": [
         {
@@ -451,7 +451,7 @@
     },
     {
       "metricKey": "special-needs-school-students-elementary-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-students-elementary-division-public",
       "title": "特別支援学校生徒数（小学部）",
       "sources": [
         {
@@ -486,7 +486,7 @@
     },
     {
       "metricKey": "special-needs-school-students-high-school-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-students-high-school-division-public",
       "title": "特別支援学校生徒数（高等部）",
       "sources": [
         {
@@ -521,7 +521,7 @@
     },
     {
       "metricKey": "special-needs-school-students-junior-high-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-students-junior-high-division-public",
       "title": "特別支援学校生徒数（中学部）",
       "sources": [
         {
@@ -556,7 +556,7 @@
     },
     {
       "metricKey": "special-needs-school-students-kindergarten-division-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-students-kindergarten-division-public",
       "title": "特別支援学校生徒数（幼稚部）",
       "sources": [
         {
@@ -591,7 +591,7 @@
     },
     {
       "metricKey": "special-needs-school-students-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-students-public",
       "title": "特別支援学校生徒数",
       "sources": [
         {
@@ -626,7 +626,7 @@
     },
     {
       "metricKey": "special-needs-school-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:special-needs-school-teachers-public",
       "title": "特別支援学校教員数",
       "sources": [
         {
@@ -661,7 +661,7 @@
     },
     {
       "metricKey": "special-nursing-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:special-nursing-home-capacity",
       "title": "介護老人福祉施設定員数",
       "sources": [
         {
@@ -755,7 +755,7 @@
     },
     {
       "metricKey": "special-park-count",
-      "pageId": null,
+      "pageId": "ranking:special-park-count",
       "title": "特殊公園数",
       "sources": [
         {
@@ -966,7 +966,7 @@
     },
     {
       "metricKey": "specialty-supermarkets",
-      "pageId": null,
+      "pageId": "ranking:specialty-supermarkets",
       "title": "専門スーパー数",
       "sources": [
         {
@@ -1453,7 +1453,7 @@
     },
     {
       "metricKey": "specified-small-moped-count",
-      "pageId": null,
+      "pageId": "ranking:specified-small-moped-count",
       "title": "特定小型原動機付自転車台数",
       "sources": [
         {
@@ -2611,7 +2611,7 @@
     },
     {
       "metricKey": "sports-park-area",
-      "pageId": null,
+      "pageId": "ranking:sports-park-area",
       "title": "運動公園面積",
       "sources": [
         {
@@ -5188,7 +5188,7 @@
     },
     {
       "metricKey": "spouse-employment-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:spouse-employment-income-worker-households",
       "title": "世帯主の配偶者の勤め先収入",
       "sources": [
         {
@@ -5256,7 +5256,7 @@
     },
     {
       "metricKey": "spouse-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:spouse-income-annual-income",
       "title": "世帯主の配偶者の収入",
       "sources": [
         {
@@ -5292,7 +5292,7 @@
     },
     {
       "metricKey": "spouse-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:spouse-income-worker-households",
       "title": "世帯主の配偶者の収入",
       "sources": [
         {
@@ -6065,7 +6065,7 @@
     },
     {
       "metricKey": "standard-land-price-commercial",
-      "pageId": null,
+      "pageId": "ranking:standard-land-price-commercial",
       "title": "標準価格",
       "sources": [
         {
@@ -6101,7 +6101,7 @@
     },
     {
       "metricKey": "standard-land-price-residential",
-      "pageId": null,
+      "pageId": "ranking:standard-land-price-residential",
       "title": "標準価格",
       "sources": [
         {
@@ -6342,7 +6342,7 @@
     },
     {
       "metricKey": "started-building-construction-cost",
-      "pageId": null,
+      "pageId": "ranking:started-building-construction-cost",
       "title": "着工建築物工事費予定額",
       "sources": [
         {
@@ -6376,7 +6376,7 @@
     },
     {
       "metricKey": "started-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:started-building-floor-area",
       "title": "着工建築物床面積",
       "sources": [
         {
@@ -7035,7 +7035,7 @@
     },
     {
       "metricKey": "steel-frame-dwellings",
-      "pageId": null,
+      "pageId": "ranking:steel-frame-dwellings",
       "title": "鉄骨造住宅数",
       "sources": [
         {
@@ -7582,7 +7582,7 @@
     },
     {
       "metricKey": "stereo-ownership-all-households",
-      "pageId": null,
+      "pageId": "ranking:stereo-ownership-all-households",
       "title": "ステレオ所有数量",
       "sources": [
         {

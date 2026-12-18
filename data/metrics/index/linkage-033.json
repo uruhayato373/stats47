@@ -2965,7 +2965,7 @@
     },
     {
       "metricKey": "personal-services-entertainment-private-employees",
-      "pageId": null,
+      "pageId": "ranking:personal-services-entertainment-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -3012,7 +3012,7 @@
     },
     {
       "metricKey": "personal-services-entertainment-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:personal-services-entertainment-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -3063,7 +3063,7 @@
     },
     {
       "metricKey": "personal-services-entertainment-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:personal-services-entertainment-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -3110,7 +3110,7 @@
     },
     {
       "metricKey": "personal-services-entertainment-private-sales",
-      "pageId": null,
+      "pageId": "ranking:personal-services-entertainment-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -3580,7 +3580,7 @@
     },
     {
       "metricKey": "personnel-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:personnel-expense-municipal",
       "title": "人件費",
       "sources": [
         {
@@ -3935,7 +3935,7 @@
     },
     {
       "metricKey": "persons-with-subjective-symptoms",
-      "pageId": null,
+      "pageId": "ranking:persons-with-subjective-symptoms",
       "title": "有訴者数",
       "sources": [
         {
@@ -4052,7 +4052,7 @@
     },
     {
       "metricKey": "pharmaceutical-company-pharmacist-count",
-      "pageId": null,
+      "pageId": "ranking:pharmaceutical-company-pharmacist-count",
       "title": "主な従事先が医薬品関係企業である薬剤師数",
       "sources": [
         {
@@ -4488,7 +4488,7 @@
     },
     {
       "metricKey": "pharmacists-pharmacies-medical-facilities",
-      "pageId": null,
+      "pageId": "ranking:pharmacists-pharmacies-medical-facilities",
       "title": "薬局・医療施設薬剤師数",
       "sources": [
         {
@@ -4864,7 +4864,7 @@
     },
     {
       "metricKey": "pharmacy-free-municipality-count",
-      "pageId": null,
+      "pageId": "ranking:pharmacy-free-municipality-count",
       "title": "無薬局町村数",
       "sources": [
         {
@@ -4899,7 +4899,7 @@
     },
     {
       "metricKey": "pharmacy-pharmacist-count",
-      "pageId": null,
+      "pageId": "ranking:pharmacy-pharmacist-count",
       "title": "薬局薬剤師数",
       "sources": [
         {
@@ -4971,7 +4971,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-hearing-balance",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-hearing-balance",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -5006,7 +5006,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-internal",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-internal",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -5306,7 +5306,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-limb",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-limb",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -5341,7 +5341,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-speech-mastication",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-speech-mastication",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -5376,7 +5376,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-visual",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-visual",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -5411,7 +5411,7 @@
     },
     {
       "metricKey": "physical-disability-participation-facility-count",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-participation-facility-count",
       "title": "身体障害者社会参加支援施設数",
       "sources": [
         {
@@ -5810,7 +5810,7 @@
     },
     {
       "metricKey": "physical-disability-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-teachers-public",
       "title": "肢体不自由担当教員数",
       "sources": [
         {
@@ -6099,7 +6099,7 @@
     },
     {
       "metricKey": "physically-disabled-children-care-facility-count",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-care-facility-count",
       "title": "肢体不自由児療護施設数",
       "sources": [
         {
@@ -6134,7 +6134,7 @@
     },
     {
       "metricKey": "physically-disabled-children-care-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-care-facility-residents",
       "title": "肢体不自由児療護施設在所者数",
       "sources": [
         {
@@ -6169,7 +6169,7 @@
     },
     {
       "metricKey": "physically-disabled-children-care-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-care-guidance-count-health-center",
       "title": "身体障害児療育指導数",
       "sources": [
         {
@@ -6204,7 +6204,7 @@
     },
     {
       "metricKey": "physically-disabled-children-day-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-day-facility-capacity",
       "title": "肢体不自由児通園施設定員数",
       "sources": [
         {
@@ -6239,7 +6239,7 @@
     },
     {
       "metricKey": "physically-disabled-children-day-facility-count",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-day-facility-count",
       "title": "肢体不自由児通園施設数",
       "sources": [
         {
@@ -6274,7 +6274,7 @@
     },
     {
       "metricKey": "physically-disabled-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-children-facility-count",
       "title": "肢体不自由児施設数",
       "sources": [
         {
@@ -6309,7 +6309,7 @@
     },
     {
       "metricKey": "physically-disabled-job-placement-count",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-job-placement-count",
       "title": "身体障害者就職件数",
       "sources": [
         {
@@ -6344,7 +6344,7 @@
     },
     {
       "metricKey": "physically-disabled-rehabilitation-facility-count",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-count",
       "title": "身体障害者更生援護施設数",
       "sources": [
         {
@@ -6383,7 +6383,7 @@
     },
     {
       "metricKey": "physically-disabled-rehabilitation-facility-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
       "title": "身体障害者更生援護施設従事者数",
       "sources": [
         {
@@ -6418,7 +6418,7 @@
     },
     {
       "metricKey": "physically-disabled-rehabilitation-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
       "title": "身体障害者更生援護施設従事者数",
       "sources": [
         {
@@ -6934,7 +6934,7 @@
     },
     {
       "metricKey": "physicians-medical-facilities",
-      "pageId": null,
+      "pageId": "ranking:physicians-medical-facilities",
       "title": "医療施設医師数",
       "sources": [
         {

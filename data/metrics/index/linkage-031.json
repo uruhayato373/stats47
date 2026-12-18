@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "other-consumption-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-worker-households-national-survey",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -265,7 +265,7 @@
     },
     {
       "metricKey": "other-elderly-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:other-elderly-welfare-facility-count",
       "title": "その他の老人福祉施設数",
       "sources": [
         {
@@ -1941,7 +1941,7 @@
     },
     {
       "metricKey": "other-member-employment-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:other-member-employment-income-worker-households",
       "title": "他の世帯員の勤め先収入",
       "sources": [
         {
@@ -1977,7 +1977,7 @@
     },
     {
       "metricKey": "other-member-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:other-member-income-annual-income",
       "title": "他の世帯員収入",
       "sources": [
         {
@@ -2440,7 +2440,7 @@
     },
     {
       "metricKey": "other-owned-dwellings",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings",
       "title": "現住居以外の所有住宅数",
       "sources": [
         {
@@ -2475,7 +2475,7 @@
     },
     {
       "metricKey": "other-owned-dwellings-for-relatives",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings-for-relatives",
       "title": "現住居以外の所有住宅数",
       "sources": [
         {
@@ -2510,7 +2510,7 @@
     },
     {
       "metricKey": "other-owned-dwellings-main-households-for-relatives",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings-main-households-for-relatives",
       "title": "現住居以外の所有住宅数（主世帯）",
       "sources": [
         {
@@ -2545,7 +2545,7 @@
     },
     {
       "metricKey": "other-owned-dwellings-main-households-for-rent",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings-main-households-for-rent",
       "title": "現住居以外の所有住宅数（主世帯）",
       "sources": [
         {
@@ -2580,7 +2580,7 @@
     },
     {
       "metricKey": "other-owned-dwellings-main-households-second-home-villa-vacant",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
       "title": "現住居以外の所有住宅数（主世帯）（二次的住宅・別荘用）",
       "sources": [
         {
@@ -2615,7 +2615,7 @@
     },
     {
       "metricKey": "other-owned-dwellings-second-home-villa-vacant",
-      "pageId": null,
+      "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
       "title": "現住居以外の所有住宅数（二次的住宅・別荘用）",
       "sources": [
         {
@@ -2761,7 +2761,7 @@
     },
     {
       "metricKey": "other-prefecture-job-placements-general",
-      "pageId": null,
+      "pageId": "ranking:other-prefecture-job-placements-general",
       "title": "他県への就職件数",
       "sources": [
         {
@@ -3137,7 +3137,7 @@
     },
     {
       "metricKey": "other-regular-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:other-regular-income-worker-households",
       "title": "他の経常収入",
       "sources": [
         {
@@ -3173,7 +3173,7 @@
     },
     {
       "metricKey": "other-regular-income-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:other-regular-income-worker-households-kakei",
       "title": "他の経常収入",
       "sources": [
         {
@@ -3209,7 +3209,7 @@
     },
     {
       "metricKey": "other-regular-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:other-regular-income-worker-households-national-survey",
       "title": "他の経常収入",
       "sources": [
         {
@@ -3245,7 +3245,7 @@
     },
     {
       "metricKey": "other-relative-household-members-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:other-relative-household-members-with-65plus",
       "title": "65歳以上の親族のいるその他の親族世帯人員数",
       "sources": [
         {
@@ -3280,7 +3280,7 @@
     },
     {
       "metricKey": "other-relative-households-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:other-relative-households-with-65plus",
       "title": "65歳以上の親族のいるその他の親族世帯数",
       "sources": [
         {
@@ -3389,7 +3389,7 @@
     },
     {
       "metricKey": "other-residential-land-holdings-main-households",
-      "pageId": null,
+      "pageId": "ranking:other-residential-land-holdings-main-households",
       "title": "現住居敷地以外の宅地など所有件数",
       "sources": [
         {
@@ -3424,7 +3424,7 @@
     },
     {
       "metricKey": "other-residential-land-holdings-main-households-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:other-residential-land-holdings-main-households-owner-occupied",
       "title": "現住居敷地以外の宅地など所有件数（主世帯）",
       "sources": [
         {
@@ -3459,7 +3459,7 @@
     },
     {
       "metricKey": "other-residential-land-holdings-main-households-rented",
-      "pageId": null,
+      "pageId": "ranking:other-residential-land-holdings-main-households-rented",
       "title": "現住居敷地以外の宅地など所有件数（主世帯）",
       "sources": [
         {
@@ -3494,7 +3494,7 @@
     },
     {
       "metricKey": "other-residential-land-holdings-non-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:other-residential-land-holdings-non-owner-occupied",
       "title": "現住居敷地以外の宅地など所有件数",
       "sources": [
         {
@@ -3529,7 +3529,7 @@
     },
     {
       "metricKey": "other-residential-land-holdings-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:other-residential-land-holdings-owner-occupied",
       "title": "現住居敷地以外の宅地など所有件数",
       "sources": [
         {
@@ -3564,7 +3564,7 @@
     },
     {
       "metricKey": "other-retail-floor-area",
-      "pageId": null,
+      "pageId": "ranking:other-retail-floor-area",
       "title": "その他の小売業売場面積",
       "sources": [
         {
@@ -3599,7 +3599,7 @@
     },
     {
       "metricKey": "other-retail-store-count",
-      "pageId": null,
+      "pageId": "ranking:other-retail-store-count",
       "title": "その他の小売店数",
       "sources": [
         {
@@ -3905,7 +3905,7 @@
     },
     {
       "metricKey": "other-services-private-employees",
-      "pageId": null,
+      "pageId": "ranking:other-services-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -3952,7 +3952,7 @@
     },
     {
       "metricKey": "other-services-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:other-services-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -4003,7 +4003,7 @@
     },
     {
       "metricKey": "other-services-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:other-services-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -4050,7 +4050,7 @@
     },
     {
       "metricKey": "other-services-private-sales",
-      "pageId": null,
+      "pageId": "ranking:other-services-private-sales",
       "title": "売上金額",
       "sources": [
         {

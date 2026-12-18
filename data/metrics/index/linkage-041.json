@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "secondary-education-school-lower-classes-public",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-lower-classes-public",
       "title": "中等教育学校前期課程学級数",
       "sources": [
         {
@@ -38,7 +38,7 @@
     },
     {
       "metricKey": "secondary-education-school-lower-students",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-lower-students",
       "title": "中等教育学校前期課程生徒数",
       "sources": [
         {
@@ -73,7 +73,7 @@
     },
     {
       "metricKey": "secondary-education-school-teachers",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-teachers",
       "title": "中等教育学校教員数",
       "sources": [
         {
@@ -108,7 +108,7 @@
     },
     {
       "metricKey": "secondary-education-school-upper-classes-public",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-upper-classes-public",
       "title": "中等教育学校後期課程学級数",
       "sources": [
         {
@@ -143,7 +143,7 @@
     },
     {
       "metricKey": "secondary-education-school-upper-graduates-advancing-to-junior-college",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-junior-college",
       "title": "中等教育学校後期課程卒業者のうち短期大学進学者数",
       "sources": [
         {
@@ -178,7 +178,7 @@
     },
     {
       "metricKey": "secondary-education-school-upper-graduates-advancing-to-university",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-university",
       "title": "中等教育学校後期課程卒業者のうち大学進学者数",
       "sources": [
         {
@@ -213,7 +213,7 @@
     },
     {
       "metricKey": "secondary-education-school-upper-students",
-      "pageId": null,
+      "pageId": "ranking:secondary-education-school-upper-students",
       "title": "中等教育学校後期課程生徒数",
       "sources": [
         {
@@ -288,7 +288,7 @@
     },
     {
       "metricKey": "secondary-industry-employees-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-employees-economic-census-basic",
       "title": "第2次産業従業者数",
       "sources": [
         {
@@ -327,7 +327,7 @@
     },
     {
       "metricKey": "secondary-industry-employees-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-employees-establishment-enterprise-census",
       "title": "第2次産業従業者数",
       "sources": [
         {
@@ -505,7 +505,7 @@
     },
     {
       "metricKey": "secondary-industry-establishments-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-establishments-economic-census-basic",
       "title": "第2次産業事業所数",
       "sources": [
         {
@@ -544,7 +544,7 @@
     },
     {
       "metricKey": "secondary-industry-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-establishments-establishment-enterprise-census",
       "title": "第2次産業事業所数",
       "sources": [
         {
@@ -583,7 +583,7 @@
     },
     {
       "metricKey": "secondary-industry-workers",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-workers",
       "title": "第2次産業就業者数",
       "sources": [
         {
@@ -630,7 +630,7 @@
     },
     {
       "metricKey": "secondary-job-business-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:secondary-job-business-income-worker-households",
       "title": "本業以外の勤め先・事業・内職収入",
       "sources": [
         {
@@ -892,7 +892,7 @@
     },
     {
       "metricKey": "securities-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:securities-multi-person-households",
       "title": "有価証券",
       "sources": [
         {
@@ -1178,7 +1178,7 @@
     },
     {
       "metricKey": "security-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:security-workers-from2010",
       "title": "保安職業従事者数",
       "sources": [
         {
@@ -1213,7 +1213,7 @@
     },
     {
       "metricKey": "security-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:security-workers-upto2005",
       "title": "保安職業従事者数",
       "sources": [
         {
@@ -1248,7 +1248,7 @@
     },
     {
       "metricKey": "seismic-retrofit-owner-houses-since-2014",
-      "pageId": null,
+      "pageId": "ranking:seismic-retrofit-owner-houses-since-2014",
       "title": "耐震改修工事をした持ち家数",
       "sources": [
         {
@@ -1295,7 +1295,7 @@
     },
     {
       "metricKey": "seismic-retrofit-owner-houses-since-2019",
-      "pageId": null,
+      "pageId": "ranking:seismic-retrofit-owner-houses-since-2019",
       "title": "耐震改修工事をした持ち家数",
       "sources": [
         {
@@ -1335,7 +1335,7 @@
     },
     {
       "metricKey": "self-employed-and-family-workers",
-      "pageId": null,
+      "pageId": "ranking:self-employed-and-family-workers",
       "title": "自営業主及び家族従業者数",
       "sources": [
         {
@@ -1382,7 +1382,7 @@
     },
     {
       "metricKey": "self-employed-count",
-      "pageId": null,
+      "pageId": "ranking:self-employed-count",
       "title": "自営業主数",
       "sources": [
         {
@@ -1417,7 +1417,7 @@
     },
     {
       "metricKey": "self-employed-without-employees",
-      "pageId": null,
+      "pageId": "ranking:self-employed-without-employees",
       "title": "雇人のない業主数",
       "sources": [
         {
@@ -2024,7 +2024,7 @@
     },
     {
       "metricKey": "senior-club-count",
-      "pageId": null,
+      "pageId": "ranking:senior-club-count",
       "title": "老人クラブ数",
       "sources": [
         {
@@ -2059,7 +2059,7 @@
     },
     {
       "metricKey": "senior-club-members",
-      "pageId": null,
+      "pageId": "ranking:senior-club-members",
       "title": "老人クラブ会員数",
       "sources": [
         {
@@ -2158,7 +2158,7 @@
     },
     {
       "metricKey": "senior-welfare-center-count",
-      "pageId": null,
+      "pageId": "ranking:senior-welfare-center-count",
       "title": "老人福祉センター数",
       "sources": [
         {
@@ -2269,7 +2269,7 @@
     },
     {
       "metricKey": "septic-tank-flush-rate",
-      "pageId": null,
+      "pageId": "ranking:septic-tank-flush-rate",
       "title": "水洗化率",
       "sources": [
         {
@@ -2316,7 +2316,7 @@
     },
     {
       "metricKey": "serious-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:serious-crime-arrestees",
       "title": "凶悪犯検挙人員",
       "sources": [
         {
@@ -2351,7 +2351,7 @@
     },
     {
       "metricKey": "serious-crime-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:serious-crime-clearance-count",
       "title": "凶悪犯検挙件数",
       "sources": [
         {
@@ -2619,7 +2619,7 @@
     },
     {
       "metricKey": "service-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:service-workers-from2010",
       "title": "サービス職業従事者数",
       "sources": [
         {
@@ -2654,7 +2654,7 @@
     },
     {
       "metricKey": "service-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:service-workers-upto2005",
       "title": "サービス職業従事者数",
       "sources": [
         {
@@ -2689,7 +2689,7 @@
     },
     {
       "metricKey": "severely-disabled-children-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:severely-disabled-children-facility-capacity",
       "title": "重症心身障害児施設定員数",
       "sources": [
         {
@@ -2724,7 +2724,7 @@
     },
     {
       "metricKey": "severely-disabled-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:severely-disabled-children-facility-count",
       "title": "重症心身障害児施設数",
       "sources": [
         {
@@ -3960,7 +3960,7 @@
     },
     {
       "metricKey": "sewerage-treatment-area-population",
-      "pageId": null,
+      "pageId": "ranking:sewerage-treatment-area-population",
       "title": "下水道処理区域人口",
       "sources": [
         {
@@ -3995,7 +3995,7 @@
     },
     {
       "metricKey": "sex-crime-arrestees",
-      "pageId": null,
+      "pageId": "ranking:sex-crime-arrestees",
       "title": "風俗犯検挙人員",
       "sources": [
         {
@@ -4030,7 +4030,7 @@
     },
     {
       "metricKey": "sex-crime-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:sex-crime-clearance-count",
       "title": "風俗犯検挙件数",
       "sources": [
         {
@@ -4842,7 +4842,7 @@
     },
     {
       "metricKey": "share-of-national-population",
-      "pageId": null,
+      "pageId": "ranking:share-of-national-population",
       "title": "全国総人口に占める人口割合",
       "sources": [
         {
@@ -4909,7 +4909,7 @@
     },
     {
       "metricKey": "sharing-household-members",
-      "pageId": null,
+      "pageId": "ranking:sharing-household-members",
       "title": "同居世帯人員",
       "sources": [
         {
@@ -4944,7 +4944,7 @@
     },
     {
       "metricKey": "sharing-households",
-      "pageId": null,
+      "pageId": "ranking:sharing-households",
       "title": "同居世帯数",
       "sources": [
         {
@@ -6111,7 +6111,7 @@
     },
     {
       "metricKey": "shop-combined-dwellings",
-      "pageId": null,
+      "pageId": "ranking:shop-combined-dwellings",
       "title": "店舗その他の併用住宅数",
       "sources": [
         {
@@ -6158,7 +6158,7 @@
     },
     {
       "metricKey": "short-stay-care-capacity",
-      "pageId": null,
+      "pageId": "ranking:short-stay-care-capacity",
       "title": "短期入所生活介護定員数",
       "sources": [
         {
@@ -6193,7 +6193,7 @@
     },
     {
       "metricKey": "short-stay-care-office-count",
-      "pageId": null,
+      "pageId": "ranking:short-stay-care-office-count",
       "title": "短期入所生活介護事業所数",
       "sources": [
         {
@@ -6228,7 +6228,7 @@
     },
     {
       "metricKey": "short-stay-care-staff-count",
-      "pageId": null,
+      "pageId": "ranking:short-stay-care-staff-count",
       "title": "短期入所生活介護従事者数",
       "sources": [
         {
@@ -6263,7 +6263,7 @@
     },
     {
       "metricKey": "short-stay-care-users",
-      "pageId": null,
+      "pageId": "ranking:short-stay-care-users",
       "title": "短期入所生活介護利用者数",
       "sources": [
         {
@@ -6298,7 +6298,7 @@
     },
     {
       "metricKey": "short-stay-recuperation-office-count-geriatric-health-facility",
-      "pageId": null,
+      "pageId": "ranking:short-stay-recuperation-office-count-geriatric-health-facility",
       "title": "短期入所療養介護事業所数",
       "sources": [
         {
@@ -6333,7 +6333,7 @@
     },
     {
       "metricKey": "short-stay-recuperation-office-count-medical-facility",
-      "pageId": null,
+      "pageId": "ranking:short-stay-recuperation-office-count-medical-facility",
       "title": "短期入所療養介護事業所数",
       "sources": [
         {
@@ -6368,7 +6368,7 @@
     },
     {
       "metricKey": "short-stay-recuperation-users-geriatric-health-facility",
-      "pageId": null,
+      "pageId": "ranking:short-stay-recuperation-users-geriatric-health-facility",
       "title": "短期入所療養介護利用者数",
       "sources": [
         {
@@ -6403,7 +6403,7 @@
     },
     {
       "metricKey": "short-stay-recuperation-users-medical-facility",
-      "pageId": null,
+      "pageId": "ranking:short-stay-recuperation-users-medical-facility",
       "title": "短期入所療養介護利用者数",
       "sources": [
         {
@@ -7238,7 +7238,7 @@
     },
     {
       "metricKey": "side-job-workers-commercial-farms",
-      "pageId": null,
+      "pageId": "ranking:side-job-workers-commercial-farms",
       "title": "兼業従事者数",
       "sources": [
         {
@@ -7273,7 +7273,7 @@
     },
     {
       "metricKey": "side-job-workers-mainly-regular-employment-commercial-farms",
-      "pageId": null,
+      "pageId": "ranking:side-job-workers-mainly-regular-employment-commercial-farms",
       "title": "兼業従事者数",
       "sources": [
         {
@@ -7308,7 +7308,7 @@
     },
     {
       "metricKey": "side-job-workers-mainly-seasonal-work-commercial-farms",
-      "pageId": null,
+      "pageId": "ranking:side-job-workers-mainly-seasonal-work-commercial-farms",
       "title": "兼業従事者数",
       "sources": [
         {
@@ -7343,7 +7343,7 @@
     },
     {
       "metricKey": "side-job-workers-mainly-self-employed-commercial-farms",
-      "pageId": null,
+      "pageId": "ranking:side-job-workers-mainly-self-employed-commercial-farms",
       "title": "兼業従事者数",
       "sources": [
         {
@@ -7477,7 +7477,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -7516,7 +7516,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {

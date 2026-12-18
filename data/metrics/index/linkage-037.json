@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "prosthesis-repair-burden-amount",
-      "pageId": null,
+      "pageId": "ranking:prosthesis-repair-burden-amount",
       "title": "身体障害者補装具修理負担額",
       "sources": [
         {
@@ -37,7 +37,7 @@
     },
     {
       "metricKey": "prosthesis-repair-burden-amount-public-funded",
-      "pageId": null,
+      "pageId": "ranking:prosthesis-repair-burden-amount-public-funded",
       "title": "身体障害者補装具修理負担額",
       "sources": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "metricKey": "prosthesis-repair-decision-count",
-      "pageId": null,
+      "pageId": "ranking:prosthesis-repair-decision-count",
       "title": "身体障害者補装具修理決定件数",
       "sources": [
         {
@@ -106,7 +106,7 @@
     },
     {
       "metricKey": "prostitution-offense-arrestees",
-      "pageId": null,
+      "pageId": "ranking:prostitution-offense-arrestees",
       "title": "売春事犯の検挙人員",
       "sources": [
         {
@@ -141,7 +141,7 @@
     },
     {
       "metricKey": "prostitution-offense-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:prostitution-offense-clearance-count",
       "title": "売春事犯の検挙件数",
       "sources": [
         {
@@ -176,7 +176,7 @@
     },
     {
       "metricKey": "protection-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:protection-facility-capacity",
       "title": "保護施設定員数",
       "sources": [
         {
@@ -211,7 +211,7 @@
     },
     {
       "metricKey": "protection-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:protection-facility-residents",
       "title": "保護施設在所者数",
       "sources": [
         {
@@ -246,7 +246,7 @@
     },
     {
       "metricKey": "protection-facility-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:protection-facility-staff-count-dedicated",
       "title": "保護施設従事者数（医療保護施設を除く）",
       "sources": [
         {
@@ -281,7 +281,7 @@
     },
     {
       "metricKey": "protective-facility-count",
-      "pageId": null,
+      "pageId": "ranking:protective-facility-count",
       "title": "保護施設数",
       "sources": [
         {
@@ -436,7 +436,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-assistant-nurse-count",
       "title": "精神科病院准看護師数",
       "sources": [
         {
@@ -507,7 +507,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-bed-count",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-bed-count",
       "title": "精神科病院病床数",
       "sources": [
         {
@@ -542,7 +542,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-bed-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
       "title": "精神科病院病床数",
       "sources": [
         {
@@ -920,7 +920,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-count-public-medical-institutions",
       "title": "精神科病院数",
       "sources": [
         {
@@ -955,7 +955,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-inpatients-per-doctor-per-day",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-inpatients-per-doctor-per-day",
       "title": "精神科病院在院患者数",
       "sources": [
         {
@@ -987,7 +987,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-inpatients-per-nurse-per-day",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
       "title": "精神科病院在院患者数",
       "sources": [
         {
@@ -1019,7 +1019,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-nurse-count",
       "title": "精神科病院看護師数",
       "sources": [
         {
@@ -1054,7 +1054,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-outpatients-per-doctor-per-day",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-outpatients-per-doctor-per-day",
       "title": "精神科病院外来患者数",
       "sources": [
         {
@@ -1086,7 +1086,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-physician-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-physician-count-fulltime",
       "title": "精神科病院医師数",
       "sources": [
         {
@@ -1217,7 +1217,7 @@
     },
     {
       "metricKey": "public-assistance-actual-households-elderly",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-actual-households-elderly",
       "title": "現に保護を受けた生活保護被保護実世帯数",
       "sources": [
         {
@@ -1252,7 +1252,7 @@
     },
     {
       "metricKey": "public-assistance-actual-households-receiving",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-actual-households-receiving",
       "title": "現に保護を受けた生活保護被保護実世帯数",
       "sources": [
         {
@@ -1287,7 +1287,7 @@
     },
     {
       "metricKey": "public-assistance-actual-households-sick-disabled",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-actual-households-sick-disabled",
       "title": "現に保護を受けた生活保護被保護実世帯数",
       "sources": [
         {
@@ -1322,7 +1322,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1357,7 +1357,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-education",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-education",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1392,7 +1392,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-funeral",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-funeral",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1427,7 +1427,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-housing",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-housing",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1462,7 +1462,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-livelihood-support",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-livelihood-support",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1497,7 +1497,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-living",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-living",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1532,7 +1532,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-maternity",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-maternity",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1567,7 +1567,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-medical",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-medical",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1602,7 +1602,7 @@
     },
     {
       "metricKey": "public-assistance-aided-households-nursing-care",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-households-nursing-care",
       "title": "生活保護扶助世帯数",
       "sources": [
         {
@@ -1637,7 +1637,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1672,7 +1672,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-education",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-education",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1707,7 +1707,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-funeral",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-funeral",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1742,7 +1742,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-housing",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-housing",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1777,7 +1777,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-livelihood-support",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-livelihood-support",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1812,7 +1812,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-living",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-living",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1847,7 +1847,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-maternity",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-maternity",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1882,7 +1882,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-medical",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-medical",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -1917,7 +1917,7 @@
     },
     {
       "metricKey": "public-assistance-aided-persons-nursing-care",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-aided-persons-nursing-care",
       "title": "生活保護扶助人員",
       "sources": [
         {
@@ -2588,7 +2588,7 @@
     },
     {
       "metricKey": "public-assistance-medical-aid-only-households",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-medical-aid-only-households",
       "title": "現に保護を受けた医療扶助単給世帯数",
       "sources": [
         {
@@ -2738,7 +2738,7 @@
     },
     {
       "metricKey": "public-assistance-started-households",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-started-households",
       "title": "保護開始世帯数",
       "sources": [
         {
@@ -2773,7 +2773,7 @@
     },
     {
       "metricKey": "public-assistance-started-households-elderly",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-started-households-elderly",
       "title": "保護開始世帯数",
       "sources": [
         {
@@ -2808,7 +2808,7 @@
     },
     {
       "metricKey": "public-assistance-started-households-other",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-started-households-other",
       "title": "保護開始世帯数",
       "sources": [
         {
@@ -2843,7 +2843,7 @@
     },
     {
       "metricKey": "public-assistance-started-households-single-mother",
-      "pageId": null,
+      "pageId": "ranking:public-assistance-started-households-single-mother",
       "title": "保護開始世帯数",
       "sources": [
         {
@@ -4224,7 +4224,7 @@
     },
     {
       "metricKey": "public-hall-count-city",
-      "pageId": null,
+      "pageId": "ranking:public-hall-count-city",
       "title": "公民館数",
       "sources": [
         {
@@ -4505,7 +4505,7 @@
     },
     {
       "metricKey": "public-health-center-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:public-health-center-expense-municipal",
       "title": "保健所費",
       "sources": [
         {
@@ -4539,7 +4539,7 @@
     },
     {
       "metricKey": "public-health-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:public-health-expense-municipal",
       "title": "保健衛生費",
       "sources": [
         {
@@ -5268,7 +5268,7 @@
     },
     {
       "metricKey": "public-museum-count",
-      "pageId": null,
+      "pageId": "ranking:public-museum-count",
       "title": "公立博物館数",
       "sources": [
         {
@@ -5303,7 +5303,7 @@
     },
     {
       "metricKey": "public-nursery-enrolled-children",
-      "pageId": null,
+      "pageId": "ranking:public-nursery-enrolled-children",
       "title": "公営保育所等在所児数",
       "sources": [
         {
@@ -5350,7 +5350,7 @@
     },
     {
       "metricKey": "public-nursery-facility-count",
-      "pageId": null,
+      "pageId": "ranking:public-nursery-facility-count",
       "title": "公営保育所等数",
       "sources": [
         {

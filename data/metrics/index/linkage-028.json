@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "national-health-insurance-medical-cost-count-treatment",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-medical-cost-count-treatment",
       "title": "国民健康保険医療費件数",
       "sources": [
         {
@@ -42,7 +42,7 @@
     },
     {
       "metricKey": "national-health-insurance-medical-cost-treatment",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-medical-cost-treatment",
       "title": "国民健康保険医療費金額",
       "sources": [
         {
@@ -116,7 +116,7 @@
     },
     {
       "metricKey": "national-health-insurance-treatment-cost-per-insured",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-treatment-cost-per-insured",
       "title": "国民健康保険被保険者1人当たり診療費",
       "sources": [
         {
@@ -497,7 +497,7 @@
     },
     {
       "metricKey": "national-medical-expenses-general-inpatient",
-      "pageId": null,
+      "pageId": "ranking:national-medical-expenses-general-inpatient",
       "title": "国民医療費（一般診療）",
       "sources": [
         {
@@ -531,7 +531,7 @@
     },
     {
       "metricKey": "national-medical-expenses-general-outpatient",
-      "pageId": null,
+      "pageId": "ranking:national-medical-expenses-general-outpatient",
       "title": "国民医療費（一般診療）",
       "sources": [
         {
@@ -565,7 +565,7 @@
     },
     {
       "metricKey": "national-medical-expenses-medical-outpatient",
-      "pageId": null,
+      "pageId": "ranking:national-medical-expenses-medical-outpatient",
       "title": "国民医療費（医科診療）",
       "sources": [
         {
@@ -642,7 +642,7 @@
     },
     {
       "metricKey": "national-pension-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:national-pension-beneficiary-count",
       "title": "国民年金受給権者数",
       "sources": [
         {
@@ -677,7 +677,7 @@
     },
     {
       "metricKey": "national-pension-benefit-total-amount",
-      "pageId": null,
+      "pageId": "ranking:national-pension-benefit-total-amount",
       "title": "国民年金受給権者年金総額",
       "sources": [
         {
@@ -711,7 +711,7 @@
     },
     {
       "metricKey": "national-pension-category1-insured-count",
-      "pageId": null,
+      "pageId": "ranking:national-pension-category1-insured-count",
       "title": "国民年金第1号被保険者数",
       "sources": [
         {
@@ -746,7 +746,7 @@
     },
     {
       "metricKey": "national-pension-category3-insured-count",
-      "pageId": null,
+      "pageId": "ranking:national-pension-category3-insured-count",
       "title": "国民年金第3号被保険者数",
       "sources": [
         {
@@ -881,7 +881,7 @@
     },
     {
       "metricKey": "national-pension-insured-count",
-      "pageId": null,
+      "pageId": "ranking:national-pension-insured-count",
       "title": "国民年金被保険者数",
       "sources": [
         {
@@ -1202,7 +1202,7 @@
     },
     {
       "metricKey": "national-tax-assessed-amount",
-      "pageId": null,
+      "pageId": "ranking:national-tax-assessed-amount",
       "title": "国税徴収決定済額",
       "sources": [
         {
@@ -1574,7 +1574,7 @@
     },
     {
       "metricKey": "national-treasury-disbursements-municipal",
-      "pageId": null,
+      "pageId": "ranking:national-treasury-disbursements-municipal",
       "title": "国庫支出金",
       "sources": [
         {
@@ -4482,7 +4482,7 @@
     },
     {
       "metricKey": "neighborhood-commercial-district-area",
-      "pageId": null,
+      "pageId": "ranking:neighborhood-commercial-district-area",
       "title": "近隣商業地域面積",
       "sources": [
         {
@@ -4529,7 +4529,7 @@
     },
     {
       "metricKey": "neighborhood-park-area",
-      "pageId": null,
+      "pageId": "ranking:neighborhood-park-area",
       "title": "近隣公園面積",
       "sources": [
         {
@@ -4771,7 +4771,7 @@
     },
     {
       "metricKey": "net-value-added-private-non-agriculture-excl-public",
-      "pageId": null,
+      "pageId": "ranking:net-value-added-private-non-agriculture-excl-public",
       "title": "純付加価値額",
       "sources": [
         {
@@ -4805,7 +4805,7 @@
     },
     {
       "metricKey": "net-value-added-private-retail",
-      "pageId": null,
+      "pageId": "ranking:net-value-added-private-retail",
       "title": "純付加価値額",
       "sources": [
         {
@@ -4839,7 +4839,7 @@
     },
     {
       "metricKey": "net-value-added-private-wholesale",
-      "pageId": null,
+      "pageId": "ranking:net-value-added-private-wholesale",
       "title": "純付加価値額",
       "sources": [
         {
@@ -6363,7 +6363,7 @@
     },
     {
       "metricKey": "new-inpatients-general-hospital",
-      "pageId": null,
+      "pageId": "ranking:new-inpatients-general-hospital",
       "title": "新入院患者数",
       "sources": [
         {
@@ -6398,7 +6398,7 @@
     },
     {
       "metricKey": "new-inpatients-psychiatric-hospital",
-      "pageId": null,
+      "pageId": "ranking:new-inpatients-psychiatric-hospital",
       "title": "新入院患者数",
       "sources": [
         {
@@ -6433,7 +6433,7 @@
     },
     {
       "metricKey": "new-job-applications-general",
-      "pageId": null,
+      "pageId": "ranking:new-job-applications-general",
       "title": "新規求職申込件数",
       "sources": [
         {
@@ -6745,7 +6745,7 @@
     },
     {
       "metricKey": "new-rental-housing-starts-public",
-      "pageId": null,
+      "pageId": "ranking:new-rental-housing-starts-public",
       "title": "着工新設貸家数",
       "sources": [
         {
@@ -7053,7 +7053,7 @@
     },
     {
       "metricKey": "new-workers",
-      "pageId": null,
+      "pageId": "ranking:new-workers",
       "title": "新規就業者数",
       "sources": [
         {
@@ -7125,7 +7125,7 @@
     },
     {
       "metricKey": "nhi-insured-persons",
-      "pageId": null,
+      "pageId": "ranking:nhi-insured-persons",
       "title": "国民健康保険被保険者数",
       "sources": [
         {
@@ -7435,7 +7435,7 @@
     },
     {
       "metricKey": "night-soil-treatment-volume",
-      "pageId": null,
+      "pageId": "ranking:night-soil-treatment-volume",
       "title": "し尿処理量",
       "sources": [
         {
@@ -7514,7 +7514,7 @@
     },
     {
       "metricKey": "non-agri-worker-households-head-mainly-employee",
-      "pageId": null,
+      "pageId": "ranking:non-agri-worker-households-head-mainly-employee",
       "title": "非農林漁業就業者世帯数",
       "sources": [
         {
@@ -7553,7 +7553,7 @@
     },
     {
       "metricKey": "non-agri-worker-households-nonagri-employee",
-      "pageId": null,
+      "pageId": "ranking:non-agri-worker-households-nonagri-employee",
       "title": "非農林漁業就業者世帯数",
       "sources": [
         {
@@ -7592,7 +7592,7 @@
     },
     {
       "metricKey": "non-agri-worker-households-nonagri-owner",
-      "pageId": null,
+      "pageId": "ranking:non-agri-worker-households-nonagri-owner",
       "title": "非農林漁業就業者世帯数",
       "sources": [
         {
@@ -7631,7 +7631,7 @@
     },
     {
       "metricKey": "non-agri-worker-households-nonagri-owner-employee",
-      "pageId": null,
+      "pageId": "ranking:non-agri-worker-households-nonagri-owner-employee",
       "title": "非農林漁業就業者世帯数",
       "sources": [
         {
@@ -7670,7 +7670,7 @@
     },
     {
       "metricKey": "non-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:non-agricultural-income",
       "title": "農外所得",
       "sources": [
         {
@@ -7742,7 +7742,7 @@
     },
     {
       "metricKey": "non-agriculture-excl-public-private-employees",
-      "pageId": null,
+      "pageId": "ranking:non-agriculture-excl-public-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -7789,7 +7789,7 @@
     },
     {
       "metricKey": "non-agriculture-excl-public-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:non-agriculture-excl-public-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -7840,7 +7840,7 @@
     },
     {
       "metricKey": "non-agriculture-excl-public-private-sales",
-      "pageId": null,
+      "pageId": "ranking:non-agriculture-excl-public-private-sales",
       "title": "売上金額",
       "sources": [
         {

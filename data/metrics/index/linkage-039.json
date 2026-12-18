@@ -269,7 +269,7 @@
     },
     {
       "metricKey": "regular-employees",
-      "pageId": null,
+      "pageId": "ranking:regular-employees",
       "title": "雇用者数",
       "sources": [
         {
@@ -316,7 +316,7 @@
     },
     {
       "metricKey": "regular-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:regular-income-worker-households",
       "title": "経常収入",
       "sources": [
         {
@@ -352,7 +352,7 @@
     },
     {
       "metricKey": "regular-income-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:regular-income-worker-households-kakei",
       "title": "経常収入",
       "sources": [
         {
@@ -388,7 +388,7 @@
     },
     {
       "metricKey": "regular-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:regular-income-worker-households-national-survey",
       "title": "経常収入",
       "sources": [
         {
@@ -424,7 +424,7 @@
     },
     {
       "metricKey": "reinforced-concrete-dwellings",
-      "pageId": null,
+      "pageId": "ranking:reinforced-concrete-dwellings",
       "title": "鉄筋・鉄骨コンクリート造住宅数",
       "sources": [
         {
@@ -471,7 +471,7 @@
     },
     {
       "metricKey": "relatives-only-household-members-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:relatives-only-household-members-with-65plus",
       "title": "65歳以上の世帯員のいる親族のみの世帯人員数",
       "sources": [
         {
@@ -1489,7 +1489,7 @@
     },
     {
       "metricKey": "remote-area-nursery-count",
-      "pageId": null,
+      "pageId": "ranking:remote-area-nursery-count",
       "title": "へき地保育所数",
       "sources": [
         {
@@ -1528,7 +1528,7 @@
     },
     {
       "metricKey": "remote-area-nursery-enrolled-children",
-      "pageId": null,
+      "pageId": "ranking:remote-area-nursery-enrolled-children",
       "title": "へき地保育所在所児数",
       "sources": [
         {
@@ -1808,7 +1808,7 @@
     },
     {
       "metricKey": "rent-and-fees-per-tatami",
-      "pageId": null,
+      "pageId": "ranking:rent-and-fees-per-tatami",
       "title": "専用住宅の1畳当たり家賃・間代",
       "sources": [
         {
@@ -1840,7 +1840,7 @@
     },
     {
       "metricKey": "rent-and-fees-per-tatami-private-rented-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:rent-and-fees-per-tatami-private-rented-non-wooden",
       "title": "専用住宅の1畳当たり家賃・間代",
       "sources": [
         {
@@ -1872,7 +1872,7 @@
     },
     {
       "metricKey": "rent-and-fees-per-tatami-private-rented-wooden",
-      "pageId": null,
+      "pageId": "ranking:rent-and-fees-per-tatami-private-rented-wooden",
       "title": "専用住宅の1畳当たり家賃・間代",
       "sources": [
         {
@@ -1904,7 +1904,7 @@
     },
     {
       "metricKey": "rent-and-fees-per-tatami-public-rented",
-      "pageId": null,
+      "pageId": "ranking:rent-and-fees-per-tatami-public-rented",
       "title": "専用住宅の1畳当たり家賃・間代",
       "sources": [
         {
@@ -1977,7 +1977,7 @@
     },
     {
       "metricKey": "rent-per-3-3m2-private-rental",
-      "pageId": null,
+      "pageId": "ranking:rent-per-3-3m2-private-rental",
       "title": "3.3m2当たり家賃",
       "sources": [
         {
@@ -2009,7 +2009,7 @@
     },
     {
       "metricKey": "rent-per-3-3m2-public-rental",
-      "pageId": null,
+      "pageId": "ranking:rent-per-3-3m2-public-rental",
       "title": "3.3m2当たり家賃",
       "sources": [
         {
@@ -2041,7 +2041,7 @@
     },
     {
       "metricKey": "rent-per-tatami-company-housing",
-      "pageId": null,
+      "pageId": "ranking:rent-per-tatami-company-housing",
       "title": "専用住宅の1畳当たり家賃",
       "sources": [
         {
@@ -2073,7 +2073,7 @@
     },
     {
       "metricKey": "rent-per-tatami-exclusive-dwellings",
-      "pageId": null,
+      "pageId": "ranking:rent-per-tatami-exclusive-dwellings",
       "title": "専用住宅の1畳当たり家賃",
       "sources": [
         {
@@ -2120,7 +2120,7 @@
     },
     {
       "metricKey": "rent-per-tatami-private-rented",
-      "pageId": null,
+      "pageId": "ranking:rent-per-tatami-private-rented",
       "title": "専用住宅の1畳当たり家賃",
       "sources": [
         {
@@ -2152,7 +2152,7 @@
     },
     {
       "metricKey": "rent-per-tatami-public-rented",
-      "pageId": null,
+      "pageId": "ranking:rent-per-tatami-public-rented",
       "title": "専用住宅の1畳当たり家賃",
       "sources": [
         {
@@ -2415,7 +2415,7 @@
     },
     {
       "metricKey": "rental-housing-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:rental-housing-floor-area-starts",
       "title": "着工新設貸家床面積",
       "sources": [
         {
@@ -2462,7 +2462,7 @@
     },
     {
       "metricKey": "rented-dwellings",
-      "pageId": null,
+      "pageId": "ranking:rented-dwellings",
       "title": "借家数",
       "sources": [
         {
@@ -2824,7 +2824,7 @@
     },
     {
       "metricKey": "reserve-fund-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:reserve-fund-expense-municipal",
       "title": "積立金",
       "sources": [
         {
@@ -3353,7 +3353,7 @@
     },
     {
       "metricKey": "resident-foreigners-korea",
-      "pageId": null,
+      "pageId": "ranking:resident-foreigners-korea",
       "title": "在留外国人数",
       "sources": [
         {
@@ -3388,7 +3388,7 @@
     },
     {
       "metricKey": "resident-foreigners-north-korea",
-      "pageId": null,
+      "pageId": "ranking:resident-foreigners-north-korea",
       "title": "在留外国人数",
       "sources": [
         {
@@ -3423,7 +3423,7 @@
     },
     {
       "metricKey": "resident-registry-households-japanese",
-      "pageId": null,
+      "pageId": "ranking:resident-registry-households-japanese",
       "title": "住民基本台帳世帯数",
       "sources": [
         {
@@ -3517,7 +3517,7 @@
     },
     {
       "metricKey": "resident-registry-population-japanese-female",
-      "pageId": null,
+      "pageId": "ranking:resident-registry-population-japanese-female",
       "title": "住民基本台帳の日本人人口",
       "sources": [
         {
@@ -3564,7 +3564,7 @@
     },
     {
       "metricKey": "resident-registry-population-japanese-male",
-      "pageId": null,
+      "pageId": "ranking:resident-registry-population-japanese-male",
       "title": "住民基本台帳の日本人人口",
       "sources": [
         {
@@ -3611,7 +3611,7 @@
     },
     {
       "metricKey": "resident-registry-population-total",
-      "pageId": null,
+      "pageId": "ranking:resident-registry-population-total",
       "title": "住民基本台帳の総人口",
       "sources": [
         {
@@ -3793,7 +3793,7 @@
     },
     {
       "metricKey": "residential-district-area",
-      "pageId": null,
+      "pageId": "ranking:residential-district-area",
       "title": "住居地域面積",
       "sources": [
         {
@@ -3840,7 +3840,7 @@
     },
     {
       "metricKey": "residential-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:residential-floor-area-starts",
       "title": "着工居住用建築物床面積",
       "sources": [
         {
@@ -5205,7 +5205,7 @@
     },
     {
       "metricKey": "residential-telephone-subscriptions",
-      "pageId": null,
+      "pageId": "ranking:residential-telephone-subscriptions",
       "title": "電話加入数",
       "sources": [
         {
@@ -5561,7 +5561,7 @@
     },
     {
       "metricKey": "restaurants-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:restaurants-establishment-census",
       "title": "飲食店数",
       "sources": [
         {
@@ -6145,7 +6145,7 @@
     },
     {
       "metricKey": "retail-floor-space",
-      "pageId": null,
+      "pageId": "ranking:retail-floor-space",
       "title": "売場面積",
       "sources": [
         {
@@ -6226,7 +6226,7 @@
     },
     {
       "metricKey": "retail-private-employees",
-      "pageId": null,
+      "pageId": "ranking:retail-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -6273,7 +6273,7 @@
     },
     {
       "metricKey": "retail-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:retail-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -6965,7 +6965,7 @@
     },
     {
       "metricKey": "retail-stores-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:retail-stores-establishment-census",
       "title": "小売店数",
       "sources": [
         {
@@ -8041,7 +8041,7 @@
     },
     {
       "metricKey": "road-bridge-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:road-bridge-expense-municipal",
       "title": "道路橋りょう費",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "single-elderly-60plus-households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-other-income",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -42,7 +42,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-pension",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -81,7 +81,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-remittances",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -120,7 +120,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-sideline-income",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -159,7 +159,7 @@
     },
     {
       "metricKey": "single-elderly-60plus-households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-60plus-households-mainly-wages",
       "title": "60歳以上高齢単身世帯数",
       "sources": [
         {
@@ -198,7 +198,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-agricultural-income",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -237,7 +237,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-non-agricultural-business-income",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -276,7 +276,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-other-income",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -315,7 +315,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-pension",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -354,7 +354,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-remittances",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -393,7 +393,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-sideline-income",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -432,7 +432,7 @@
     },
     {
       "metricKey": "single-elderly-65plus-households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:single-elderly-65plus-households-mainly-wages",
       "title": "65歳以上高齢単身世帯数",
       "sources": [
         {
@@ -955,7 +955,7 @@
     },
     {
       "metricKey": "single-father-households-1-child",
-      "pageId": null,
+      "pageId": "ranking:single-father-households-1-child",
       "title": "子供が1人の父子世帯数",
       "sources": [
         {
@@ -1006,7 +1006,7 @@
     },
     {
       "metricKey": "single-father-households-2-children",
-      "pageId": null,
+      "pageId": "ranking:single-father-households-2-children",
       "title": "子供が2人の父子世帯数",
       "sources": [
         {
@@ -1057,7 +1057,7 @@
     },
     {
       "metricKey": "single-father-households-3plus-children",
-      "pageId": null,
+      "pageId": "ranking:single-father-households-3plus-children",
       "title": "子供が3人以上の父子世帯数",
       "sources": [
         {
@@ -1108,7 +1108,7 @@
     },
     {
       "metricKey": "single-household-members-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:single-household-members-with-65plus",
       "title": "65歳以上の親族のいる単独世帯人員数",
       "sources": [
         {
@@ -1611,7 +1611,7 @@
     },
     {
       "metricKey": "single-households-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:single-households-with-65plus",
       "title": "65歳以上の世帯員のいる単独世帯数",
       "sources": [
         {
@@ -2310,7 +2310,7 @@
     },
     {
       "metricKey": "single-mother-households-3plus-children",
-      "pageId": null,
+      "pageId": "ranking:single-mother-households-3plus-children",
       "title": "子供が3人以上の母子世帯数",
       "sources": [
         {
@@ -3729,7 +3729,7 @@
     },
     {
       "metricKey": "single-mother-households-not-in-labor-force",
-      "pageId": null,
+      "pageId": "ranking:single-mother-households-not-in-labor-force",
       "title": "母子世帯・非労働力人口",
       "sources": [
         {
@@ -3764,7 +3764,7 @@
     },
     {
       "metricKey": "single-mother-households-unemployed",
-      "pageId": null,
+      "pageId": "ranking:single-mother-households-unemployed",
       "title": "母子世帯・完全失業者数",
       "sources": [
         {
@@ -5234,7 +5234,7 @@
     },
     {
       "metricKey": "site-area-per-dwelling-detached",
-      "pageId": null,
+      "pageId": "ranking:site-area-per-dwelling-detached",
       "title": "1住宅当たり敷地面積",
       "sources": [
         {
@@ -5266,7 +5266,7 @@
     },
     {
       "metricKey": "site-area-per-dwelling-detached-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:site-area-per-dwelling-detached-owner-occupied",
       "title": "1住宅当たり敷地面積",
       "sources": [
         {
@@ -5298,7 +5298,7 @@
     },
     {
       "metricKey": "site-area-per-dwelling-row-house",
-      "pageId": null,
+      "pageId": "ranking:site-area-per-dwelling-row-house",
       "title": "1住宅当たり敷地面積",
       "sources": [
         {
@@ -5330,7 +5330,7 @@
     },
     {
       "metricKey": "site-area-per-dwelling-row-house-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:site-area-per-dwelling-row-house-owner-occupied",
       "title": "1住宅当たり敷地面積",
       "sources": [
         {
@@ -5431,7 +5431,7 @@
     },
     {
       "metricKey": "sixth-industry-entities-farm-direct-sales-outlets",
-      "pageId": null,
+      "pageId": "ranking:sixth-industry-entities-farm-direct-sales-outlets",
       "title": "6次産業農業生産関連事業体数",
       "sources": [
         {
@@ -5466,7 +5466,7 @@
     },
     {
       "metricKey": "sixth-industry-sales-farm-direct-sales-outlets",
-      "pageId": null,
+      "pageId": "ranking:sixth-industry-sales-farm-direct-sales-outlets",
       "title": "6次産業農業生産関連事業体年間販売金額",
       "sources": [
         {
@@ -6180,7 +6180,7 @@
     },
     {
       "metricKey": "small-scale-nursery-count",
-      "pageId": null,
+      "pageId": "ranking:small-scale-nursery-count",
       "title": "小規模保育事業所数",
       "sources": [
         {
@@ -6215,7 +6215,7 @@
     },
     {
       "metricKey": "small-scale-nursery-enrolled-children",
-      "pageId": null,
+      "pageId": "ranking:small-scale-nursery-enrolled-children",
       "title": "小規模保育事業所在所児数",
       "sources": [
         {
@@ -6250,7 +6250,7 @@
     },
     {
       "metricKey": "small-waterworks-served-population",
-      "pageId": null,
+      "pageId": "ranking:small-waterworks-served-population",
       "title": "簡易水道給水人口",
       "sources": [
         {
@@ -7087,7 +7087,7 @@
     },
     {
       "metricKey": "social-education-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:social-education-expense-municipal",
       "title": "社会教育費",
       "sources": [
         {
@@ -7168,7 +7168,7 @@
     },
     {
       "metricKey": "social-education-staff",
-      "pageId": null,
+      "pageId": "ranking:social-education-staff",
       "title": "社会教育関係職員数",
       "sources": [
         {
@@ -7203,7 +7203,7 @@
     },
     {
       "metricKey": "social-education-staff-full-time",
-      "pageId": null,
+      "pageId": "ranking:social-education-staff-full-time",
       "title": "社会教育関係職員数",
       "sources": [
         {
@@ -7238,7 +7238,7 @@
     },
     {
       "metricKey": "social-education-supervisors",
-      "pageId": null,
+      "pageId": "ranking:social-education-supervisors",
       "title": "社会教育主事数",
       "sources": [
         {
@@ -7273,7 +7273,7 @@
     },
     {
       "metricKey": "social-education-supervisors-full-time",
-      "pageId": null,
+      "pageId": "ranking:social-education-supervisors-full-time",
       "title": "社会教育主事数",
       "sources": [
         {
@@ -7883,7 +7883,7 @@
     },
     {
       "metricKey": "social-sports-staff",
-      "pageId": null,
+      "pageId": "ranking:social-sports-staff",
       "title": "社会体育担当職員数",
       "sources": [
         {
@@ -7918,7 +7918,7 @@
     },
     {
       "metricKey": "social-sports-staff-full-time",
-      "pageId": null,
+      "pageId": "ranking:social-sports-staff-full-time",
       "title": "社会体育担当職員数",
       "sources": [
         {
@@ -7985,7 +7985,7 @@
     },
     {
       "metricKey": "social-welfare-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:social-welfare-expense-municipal",
       "title": "社会福祉費",
       "sources": [
         {
@@ -8066,7 +8066,7 @@
     },
     {
       "metricKey": "social-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:social-welfare-facility-count",
       "title": "社会福祉施設数",
       "sources": [
         {
@@ -8101,7 +8101,7 @@
     },
     {
       "metricKey": "social-welfare-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:social-welfare-facility-staff-count-fulltime",
       "title": "社会福祉施設従事者数",
       "sources": [
         {
@@ -8906,7 +8906,7 @@
     },
     {
       "metricKey": "solar-power-system-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:solar-power-system-ownership-multi-person-households",
       "title": "太陽光発電システム所有数量",
       "sources": [
         {
@@ -8942,7 +8942,7 @@
     },
     {
       "metricKey": "solar-water-heater-dwellings",
-      "pageId": null,
+      "pageId": "ranking:solar-water-heater-dwellings",
       "title": "太陽熱温水機器等のある住宅数",
       "sources": [
         {
@@ -9469,7 +9469,7 @@
     },
     {
       "metricKey": "special-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:special-income-worker-households",
       "title": "特別収入",
       "sources": [
         {

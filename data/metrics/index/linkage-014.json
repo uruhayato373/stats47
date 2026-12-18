@@ -991,7 +991,7 @@
     },
     {
       "metricKey": "fire-incident-count",
-      "pageId": null,
+      "pageId": "ranking:fire-incident-count",
       "title": "出火件数",
       "sources": [
         {
@@ -1090,7 +1090,7 @@
     },
     {
       "metricKey": "fire-insurance-claims-paid-amount",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-claims-paid-amount",
       "title": "火災保険保険金支払金額",
       "sources": [
         {
@@ -1124,7 +1124,7 @@
     },
     {
       "metricKey": "fire-insurance-claims-paid-count",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-claims-paid-count",
       "title": "火災保険保険金支払件数",
       "sources": [
         {
@@ -1223,7 +1223,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-claims-paid-amount",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount",
       "title": "火災保険住宅物件・一般物件保険金支払金額",
       "sources": [
         {
@@ -1257,7 +1257,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-claims-paid-count",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-claims-paid-count",
       "title": "火災保険住宅物件・一般物件保険金支払件数",
       "sources": [
         {
@@ -1292,7 +1292,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-new-contract-count",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-new-contract-count",
       "title": "火災保険住宅物件・一般物件新契約件数",
       "sources": [
         {
@@ -1327,7 +1327,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-new-contract-count-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-new-contract-count-1-year",
       "title": "火災保険住宅物件・一般物件新契約件数",
       "sources": [
         {
@@ -1362,7 +1362,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-new-contract-insured-amount",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-new-contract-insured-amount",
       "title": "火災保険住宅物件・一般物件新契約保険金額",
       "sources": [
         {
@@ -1396,7 +1396,7 @@
     },
     {
       "metricKey": "fire-insurance-new-contract-count-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-new-contract-count-1-year",
       "title": "火災保険新契約件数",
       "sources": [
         {
@@ -1431,7 +1431,7 @@
     },
     {
       "metricKey": "fire-insurance-new-contract-insured-amount",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-new-contract-insured-amount",
       "title": "火災保険新契約保険金額",
       "sources": [
         {
@@ -1465,7 +1465,7 @@
     },
     {
       "metricKey": "fire-insurance-new-contracts",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-new-contracts",
       "title": "火災保険新契約件数",
       "sources": [
         {
@@ -1596,7 +1596,7 @@
     },
     {
       "metricKey": "fire-service-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:fire-service-expense-municipal",
       "title": "消防費",
       "sources": [
         {
@@ -1715,7 +1715,7 @@
     },
     {
       "metricKey": "fireproof-wooden-dwellings",
-      "pageId": null,
+      "pageId": "ranking:fireproof-wooden-dwellings",
       "title": "防火木造住宅数",
       "sources": [
         {
@@ -2518,7 +2518,7 @@
     },
     {
       "metricKey": "fisheries-private-employees",
-      "pageId": null,
+      "pageId": "ranking:fisheries-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -2565,7 +2565,7 @@
     },
     {
       "metricKey": "fisheries-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:fisheries-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -10395,7 +10395,7 @@
     },
     {
       "metricKey": "floor-area-per-household-company-housing",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-company-housing",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10427,7 +10427,7 @@
     },
     {
       "metricKey": "floor-area-per-household-corporation-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-corporation-rented",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10459,7 +10459,7 @@
     },
     {
       "metricKey": "floor-area-per-household-general-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-general-households-in-dwellings",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10491,7 +10491,7 @@
     },
     {
       "metricKey": "floor-area-per-household-main-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-main-households",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10523,7 +10523,7 @@
     },
     {
       "metricKey": "floor-area-per-household-mother-child-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-mother-child-households",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10555,7 +10555,7 @@
     },
     {
       "metricKey": "floor-area-per-household-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-owner-occupied",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10587,7 +10587,7 @@
     },
     {
       "metricKey": "floor-area-per-household-private-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-private-rented",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10619,7 +10619,7 @@
     },
     {
       "metricKey": "floor-area-per-household-public-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-household-public-rented",
       "title": "1世帯当たり延べ面積",
       "sources": [
         {
@@ -10687,7 +10687,7 @@
     },
     {
       "metricKey": "floor-area-per-person-company-housing",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-company-housing",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10719,7 +10719,7 @@
     },
     {
       "metricKey": "floor-area-per-person-corporation-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-corporation-rented",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10751,7 +10751,7 @@
     },
     {
       "metricKey": "floor-area-per-person-elderly-couple-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-elderly-couple-households",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10783,7 +10783,7 @@
     },
     {
       "metricKey": "floor-area-per-person-elderly-single-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-elderly-single-households",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10815,7 +10815,7 @@
     },
     {
       "metricKey": "floor-area-per-person-general-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-general-households-in-dwellings",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10847,7 +10847,7 @@
     },
     {
       "metricKey": "floor-area-per-person-main-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-main-households",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10879,7 +10879,7 @@
     },
     {
       "metricKey": "floor-area-per-person-mother-child-households",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-mother-child-households",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10911,7 +10911,7 @@
     },
     {
       "metricKey": "floor-area-per-person-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-owner-occupied",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10943,7 +10943,7 @@
     },
     {
       "metricKey": "floor-area-per-person-private-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-private-rented",
       "title": "1人当たり延べ面積",
       "sources": [
         {
@@ -10975,7 +10975,7 @@
     },
     {
       "metricKey": "floor-area-per-person-public-rented",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-person-public-rented",
       "title": "1人当たり延べ面積",
       "sources": [
         {

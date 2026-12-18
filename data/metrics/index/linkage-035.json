@@ -2875,7 +2875,7 @@
     },
     {
       "metricKey": "population-not-working-or-studying",
-      "pageId": null,
+      "pageId": "ranking:population-not-working-or-studying",
       "title": "従業も通学もしていない人口",
       "sources": [
         {
@@ -2922,7 +2922,7 @@
     },
     {
       "metricKey": "population-working-studying-in-own-municipality",
-      "pageId": null,
+      "pageId": "ranking:population-working-studying-in-own-municipality",
       "title": "自市区町村で従業・通学している人口",
       "sources": [
         {
@@ -4739,7 +4739,7 @@
     },
     {
       "metricKey": "postal-life-insurance-in-force-amount",
-      "pageId": null,
+      "pageId": "ranking:postal-life-insurance-in-force-amount",
       "title": "簡易生命保険保有契約保険金額",
       "sources": [
         {
@@ -4773,7 +4773,7 @@
     },
     {
       "metricKey": "postal-life-insurance-new-contract-count",
-      "pageId": null,
+      "pageId": "ranking:postal-life-insurance-new-contract-count",
       "title": "簡易生命保険新契約件数",
       "sources": [
         {
@@ -5734,7 +5734,7 @@
     },
     {
       "metricKey": "precipitation-annual",
-      "pageId": null,
+      "pageId": "ranking:precipitation-annual",
       "title": "降水量",
       "sources": [
         {
@@ -5766,7 +5766,7 @@
     },
     {
       "metricKey": "precipitation-days-annual",
-      "pageId": null,
+      "pageId": "ranking:precipitation-days-annual",
       "title": "降水日数",
       "sources": [
         {
@@ -6923,7 +6923,7 @@
     },
     {
       "metricKey": "prefectural-disbursements-municipal",
-      "pageId": null,
+      "pageId": "ranking:prefectural-disbursements-municipal",
       "title": "県支出金",
       "sources": [
         {
@@ -8385,7 +8385,7 @@
     },
     {
       "metricKey": "prefectural-inhabitant-tax",
-      "pageId": null,
+      "pageId": "ranking:prefectural-inhabitant-tax",
       "title": "都道府県民税",
       "sources": [
         {
@@ -9143,7 +9143,7 @@
     },
     {
       "metricKey": "prefectural-tax-assessed-amount",
-      "pageId": null,
+      "pageId": "ranking:prefectural-tax-assessed-amount",
       "title": "都道府県税徴収決定済額",
       "sources": [
         {
@@ -9177,7 +9177,7 @@
     },
     {
       "metricKey": "prefectural-tax-collected-amount",
-      "pageId": null,
+      "pageId": "ranking:prefectural-tax-collected-amount",
       "title": "都道府県税収納済額",
       "sources": [
         {
@@ -9437,7 +9437,7 @@
     },
     {
       "metricKey": "pregnancy-notification-count",
-      "pageId": null,
+      "pageId": "ranking:pregnancy-notification-count",
       "title": "妊娠の届出数",
       "sources": [
         {
@@ -9472,7 +9472,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-health-guidance-count",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-health-guidance-count",
       "title": "妊産婦保健指導数",
       "sources": [
         {
@@ -9507,7 +9507,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-health-guidance-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-health-guidance-count-municipality",
       "title": "妊産婦保健指導数",
       "sources": [
         {
@@ -9542,7 +9542,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-home-visit-count",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-home-visit-count",
       "title": "妊産婦訪問指導数",
       "sources": [
         {
@@ -9577,7 +9577,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-home-visit-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-home-visit-count-municipality",
       "title": "妊産婦訪問指導数",
       "sources": [
         {

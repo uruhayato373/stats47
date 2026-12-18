@@ -469,7 +469,7 @@
     },
     {
       "metricKey": "unclassifiable-occupation-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:unclassifiable-occupation-workers-from2010",
       "title": "分類不能の職業従事者数",
       "sources": [
         {
@@ -504,7 +504,7 @@
     },
     {
       "metricKey": "unclassifiable-occupation-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:unclassifiable-occupation-workers-upto2005",
       "title": "分類不能の職業従事者数",
       "sources": [
         {
@@ -580,7 +580,7 @@
     },
     {
       "metricKey": "unemployed-persons",
-      "pageId": null,
+      "pageId": "ranking:unemployed-persons",
       "title": "完全失業者数",
       "sources": [
         {
@@ -627,7 +627,7 @@
     },
     {
       "metricKey": "unemployed-persons-female",
-      "pageId": null,
+      "pageId": "ranking:unemployed-persons-female",
       "title": "完全失業者数",
       "sources": [
         {
@@ -674,7 +674,7 @@
     },
     {
       "metricKey": "unemployed-persons-male",
-      "pageId": null,
+      "pageId": "ranking:unemployed-persons-male",
       "title": "完全失業者数",
       "sources": [
         {
@@ -721,7 +721,7 @@
     },
     {
       "metricKey": "unemployment-measures-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:unemployment-measures-expense-municipal",
       "title": "失業対策費",
       "sources": [
         {
@@ -1713,7 +1713,7 @@
     },
     {
       "metricKey": "union-health-insurance-association-count",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-association-count",
       "title": "組合管掌健康保険組合数",
       "sources": [
         {
@@ -1748,7 +1748,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1782,7 +1782,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount-dependents",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount-dependents",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1816,7 +1816,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount-insured",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1850,7 +1850,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount-treatment",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount-treatment",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1884,7 +1884,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount-treatment-dependents",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount-treatment-dependents",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1918,7 +1918,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-amount-treatment-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-amount-treatment-insured",
       "title": "組合管掌健康保険給付金額",
       "sources": [
         {
@@ -1952,7 +1952,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -1987,7 +1987,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-dependents",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count-dependents",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -2022,7 +2022,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count-insured",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -2057,7 +2057,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-treatment",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count-treatment",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -2092,7 +2092,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-treatment-dependents",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count-treatment-dependents",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -2127,7 +2127,7 @@
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-treatment-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-benefit-case-count-treatment-insured",
       "title": "組合管掌健康保険給付件数",
       "sources": [
         {
@@ -2162,7 +2162,7 @@
     },
     {
       "metricKey": "union-health-insurance-dependents-count",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-dependents-count",
       "title": "組合管掌健康保険被扶養者数",
       "sources": [
         {
@@ -2197,7 +2197,7 @@
     },
     {
       "metricKey": "union-health-insurance-insured-count",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-insured-count",
       "title": "組合管掌健康保険被保険者数",
       "sources": [
         {
@@ -2232,7 +2232,7 @@
     },
     {
       "metricKey": "union-health-insurance-visit-amount-per-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-visit-amount-per-insured",
       "title": "組合管掌健康保険1人当たり受診金額",
       "sources": [
         {
@@ -2264,7 +2264,7 @@
     },
     {
       "metricKey": "union-health-insurance-visit-rate-dependents",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-visit-rate-dependents",
       "title": "組合管掌健康保険受診率",
       "sources": [
         {
@@ -2296,7 +2296,7 @@
     },
     {
       "metricKey": "union-health-insurance-visit-rate-insured",
-      "pageId": null,
+      "pageId": "ranking:union-health-insurance-visit-rate-insured",
       "title": "組合管掌健康保険受診率",
       "sources": [
         {
@@ -2593,7 +2593,7 @@
     },
     {
       "metricKey": "university-count-national",
-      "pageId": null,
+      "pageId": "ranking:university-count-national",
       "title": "大学数",
       "sources": [
         {
@@ -2854,7 +2854,7 @@
     },
     {
       "metricKey": "university-count-private",
-      "pageId": null,
+      "pageId": "ranking:university-count-private",
       "title": "大学数",
       "sources": [
         {
@@ -2889,7 +2889,7 @@
     },
     {
       "metricKey": "university-count-public",
-      "pageId": null,
+      "pageId": "ranking:university-count-public",
       "title": "大学数",
       "sources": [
         {
@@ -2924,7 +2924,7 @@
     },
     {
       "metricKey": "university-entrants",
-      "pageId": null,
+      "pageId": "ranking:university-entrants",
       "title": "大学入学者数",
       "sources": [
         {
@@ -2959,7 +2959,7 @@
     },
     {
       "metricKey": "university-entrants-from-in-prefecture-high-school",
-      "pageId": null,
+      "pageId": "ranking:university-entrants-from-in-prefecture-high-school",
       "title": "当該県の高校出身者である大学入学者数",
       "sources": [
         {
@@ -2994,7 +2994,7 @@
     },
     {
       "metricKey": "university-graduate-count",
-      "pageId": null,
+      "pageId": "ranking:university-graduate-count",
       "title": "大学卒業者数",
       "sources": [
         {
@@ -3029,7 +3029,7 @@
     },
     {
       "metricKey": "university-graduates-advancing",
-      "pageId": null,
+      "pageId": "ranking:university-graduates-advancing",
       "title": "大学卒業者のうち進学者数",
       "sources": [
         {
@@ -3064,7 +3064,7 @@
     },
     {
       "metricKey": "university-graduates-employed",
-      "pageId": null,
+      "pageId": "ranking:university-graduates-employed",
       "title": "大学卒業者のうち就職者数",
       "sources": [
         {
@@ -3099,7 +3099,7 @@
     },
     {
       "metricKey": "university-graduates-homemaker-or-undecided",
-      "pageId": null,
+      "pageId": "ranking:university-graduates-homemaker-or-undecided",
       "title": "大学卒業者のうち家事手伝い・進路未定者数",
       "sources": [
         {
@@ -3202,7 +3202,7 @@
     },
     {
       "metricKey": "university-pharmacist-count",
-      "pageId": null,
+      "pageId": "ranking:university-pharmacist-count",
       "title": "主な従事先が大学である薬剤師数",
       "sources": [
         {
@@ -3491,7 +3491,7 @@
     },
     {
       "metricKey": "university-students",
-      "pageId": null,
+      "pageId": "ranking:university-students",
       "title": "大学学生数",
       "sources": [
         {
@@ -3526,7 +3526,7 @@
     },
     {
       "metricKey": "university-students-national",
-      "pageId": null,
+      "pageId": "ranking:university-students-national",
       "title": "大学学生数",
       "sources": [
         {
@@ -3561,7 +3561,7 @@
     },
     {
       "metricKey": "university-students-private",
-      "pageId": null,
+      "pageId": "ranking:university-students-private",
       "title": "大学学生数",
       "sources": [
         {
@@ -3596,7 +3596,7 @@
     },
     {
       "metricKey": "university-students-public",
-      "pageId": null,
+      "pageId": "ranking:university-students-public",
       "title": "大学学生数",
       "sources": [
         {
@@ -3631,7 +3631,7 @@
     },
     {
       "metricKey": "university-teachers",
-      "pageId": null,
+      "pageId": "ranking:university-teachers",
       "title": "大学教員数",
       "sources": [
         {
@@ -3666,7 +3666,7 @@
     },
     {
       "metricKey": "university-teachers-national",
-      "pageId": null,
+      "pageId": "ranking:university-teachers-national",
       "title": "大学教員数",
       "sources": [
         {
@@ -3701,7 +3701,7 @@
     },
     {
       "metricKey": "university-teachers-private",
-      "pageId": null,
+      "pageId": "ranking:university-teachers-private",
       "title": "大学教員数",
       "sources": [
         {
@@ -3736,7 +3736,7 @@
     },
     {
       "metricKey": "university-teachers-public",
-      "pageId": null,
+      "pageId": "ranking:university-teachers-public",
       "title": "大学教員数",
       "sources": [
         {
@@ -4107,7 +4107,7 @@
     },
     {
       "metricKey": "unoccupied-dwellings",
-      "pageId": null,
+      "pageId": "ranking:unoccupied-dwellings",
       "title": "居住世帯なし住宅数",
       "sources": [
         {
@@ -4194,7 +4194,7 @@
     },
     {
       "metricKey": "urban-green-space-area",
-      "pageId": null,
+      "pageId": "ranking:urban-green-space-area",
       "title": "都市緑地面積",
       "sources": [
         {
@@ -5040,7 +5040,7 @@
     },
     {
       "metricKey": "urbanization-area",
-      "pageId": null,
+      "pageId": "ranking:urbanization-area",
       "title": "市街化区域面積",
       "sources": [
         {
@@ -5087,7 +5087,7 @@
     },
     {
       "metricKey": "urbanization-control-area-city",
-      "pageId": null,
+      "pageId": "ranking:urbanization-control-area-city",
       "title": "市街化調整区域面積",
       "sources": [
         {
@@ -5360,7 +5360,7 @@
     },
     {
       "metricKey": "usage-fees-municipal",
-      "pageId": null,
+      "pageId": "ranking:usage-fees-municipal",
       "title": "使用料",
       "sources": [
         {
@@ -5442,7 +5442,7 @@
     },
     {
       "metricKey": "use-district-area",
-      "pageId": null,
+      "pageId": "ranking:use-district-area",
       "title": "用途地域面積",
       "sources": [
         {
@@ -5489,7 +5489,7 @@
     },
     {
       "metricKey": "usual-workers-count",
-      "pageId": null,
+      "pageId": "ranking:usual-workers-count",
       "title": "有業者数",
       "sources": [
         {
@@ -5524,7 +5524,7 @@
     },
     {
       "metricKey": "usual-workers-mainly-working",
-      "pageId": null,
+      "pageId": "ranking:usual-workers-mainly-working",
       "title": "有業者数・仕事が主な者",
       "sources": [
         {
@@ -5559,7 +5559,7 @@
     },
     {
       "metricKey": "usual-workers-secondary-work",
-      "pageId": null,
+      "pageId": "ranking:usual-workers-secondary-work",
       "title": "有業者数・仕事は従な者",
       "sources": [
         {
@@ -5832,7 +5832,7 @@
     },
     {
       "metricKey": "utilities-expenditure-all-households",
-      "pageId": null,
+      "pageId": "ranking:utilities-expenditure-all-households",
       "title": "光熱・水道費",
       "sources": [
         {
@@ -5868,7 +5868,7 @@
     },
     {
       "metricKey": "utilities-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:utilities-expenditure-multi-person-households-kakei",
       "title": "光熱・水道費",
       "sources": [
         {
@@ -5904,7 +5904,7 @@
     },
     {
       "metricKey": "utilities-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:utilities-expenditure-multi-person-households-national-survey",
       "title": "光熱・水道費",
       "sources": [
         {
@@ -6056,7 +6056,7 @@
     },
     {
       "metricKey": "utilities-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:utilities-expenditure-worker-households-kakei",
       "title": "光熱・水道費",
       "sources": [
         {
@@ -6092,7 +6092,7 @@
     },
     {
       "metricKey": "utilities-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:utilities-expenditure-worker-households-national-survey",
       "title": "光熱・水道費",
       "sources": [
         {
@@ -6128,7 +6128,7 @@
     },
     {
       "metricKey": "utilities-private-employees",
-      "pageId": null,
+      "pageId": "ranking:utilities-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -6175,7 +6175,7 @@
     },
     {
       "metricKey": "utilities-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:utilities-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -6226,7 +6226,7 @@
     },
     {
       "metricKey": "utilities-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:utilities-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -6273,7 +6273,7 @@
     },
     {
       "metricKey": "utilities-worker-households",
-      "pageId": null,
+      "pageId": "ranking:utilities-worker-households",
       "title": "光熱・水道",
       "sources": [
         {

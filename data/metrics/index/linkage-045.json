@@ -39,7 +39,7 @@
     },
     {
       "metricKey": "tertiary-industry-establishments-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:tertiary-industry-establishments-economic-census-basic",
       "title": "第3次産業事業所数",
       "sources": [
         {
@@ -78,7 +78,7 @@
     },
     {
       "metricKey": "tertiary-industry-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:tertiary-industry-establishments-establishment-enterprise-census",
       "title": "第3次産業事業所数",
       "sources": [
         {
@@ -164,7 +164,7 @@
     },
     {
       "metricKey": "testing-and-inspection-count",
-      "pageId": null,
+      "pageId": "ranking:testing-and-inspection-count",
       "title": "試験検査件数",
       "sources": [
         {
@@ -316,7 +316,7 @@
     },
     {
       "metricKey": "theft-arrestees",
-      "pageId": null,
+      "pageId": "ranking:theft-arrestees",
       "title": "窃盗犯検挙人員",
       "sources": [
         {
@@ -351,7 +351,7 @@
     },
     {
       "metricKey": "theft-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:theft-clearance-count",
       "title": "窃盗犯検挙件数",
       "sources": [
         {
@@ -2589,7 +2589,7 @@
     },
     {
       "metricKey": "three-wheeled-light-vehicle-count",
-      "pageId": null,
+      "pageId": "ranking:three-wheeled-light-vehicle-count",
       "title": "軽自動車台数",
       "sources": [
         {
@@ -4031,7 +4031,7 @@
     },
     {
       "metricKey": "total-dwellings",
-      "pageId": null,
+      "pageId": "ranking:total-dwellings",
       "title": "総住宅数",
       "sources": [
         {
@@ -4934,7 +4934,7 @@
     },
     {
       "metricKey": "total-guest-nights-business-hotel",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-business-hotel",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -4969,7 +4969,7 @@
     },
     {
       "metricKey": "total-guest-nights-city-hotel",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-city-hotel",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -5004,7 +5004,7 @@
     },
     {
       "metricKey": "total-guest-nights-in-prefecture",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-in-prefecture",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -5039,7 +5039,7 @@
     },
     {
       "metricKey": "total-guest-nights-out-of-prefecture",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-out-of-prefecture",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -5074,7 +5074,7 @@
     },
     {
       "metricKey": "total-guest-nights-resort-hotel",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-resort-hotel",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -5109,7 +5109,7 @@
     },
     {
       "metricKey": "total-guest-nights-ryokan",
-      "pageId": null,
+      "pageId": "ranking:total-guest-nights-ryokan",
       "title": "延べ宿泊者数",
       "sources": [
         {
@@ -5144,7 +5144,7 @@
     },
     {
       "metricKey": "total-household-members-housing-survey",
-      "pageId": null,
+      "pageId": "ranking:total-household-members-housing-survey",
       "title": "総世帯人員",
       "sources": [
         {
@@ -5191,7 +5191,7 @@
     },
     {
       "metricKey": "total-households-housing-survey",
-      "pageId": null,
+      "pageId": "ranking:total-households-housing-survey",
       "title": "総世帯数",
       "sources": [
         {

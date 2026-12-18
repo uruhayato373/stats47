@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "local-special-grant-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-special-grant-municipal",
       "title": "地方特例交付金",
       "sources": [
         {
@@ -417,7 +417,7 @@
     },
     {
       "metricKey": "local-transfer-tax-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-transfer-tax-municipal",
       "title": "地方譲与税",
       "sources": [
         {
@@ -746,7 +746,7 @@
     },
     {
       "metricKey": "long-term-care-insurance-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-insurance-benefit-amount",
       "title": "介護保険給付",
       "sources": [
         {
@@ -780,7 +780,7 @@
     },
     {
       "metricKey": "long-term-care-insurance-benefit-count",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-insurance-benefit-count",
       "title": "介護保険給付",
       "sources": [
         {
@@ -815,7 +815,7 @@
     },
     {
       "metricKey": "long-term-care-medical-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-medical-facility-capacity",
       "title": "介護療養型医療施設定員数",
       "sources": [
         {
@@ -850,7 +850,7 @@
     },
     {
       "metricKey": "long-term-care-medical-facility-count",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-medical-facility-count",
       "title": "介護療養型医療施設数",
       "sources": [
         {
@@ -917,7 +917,7 @@
     },
     {
       "metricKey": "long-term-care-medical-facility-inpatients",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-medical-facility-inpatients",
       "title": "介護療養型医療施設在院者数",
       "sources": [
         {
@@ -952,7 +952,7 @@
     },
     {
       "metricKey": "long-term-care-medical-facility-staff-fulltime",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-medical-facility-staff-fulltime",
       "title": "介護療養型医療施設従事者数",
       "sources": [
         {
@@ -987,7 +987,7 @@
     },
     {
       "metricKey": "long-term-ill-children-care-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:long-term-ill-children-care-guidance-count-health-center",
       "title": "長期療養児療育指導数",
       "sources": [
         {
@@ -1532,7 +1532,7 @@
     },
     {
       "metricKey": "low-birth-weight-births-under-2500g",
-      "pageId": null,
+      "pageId": "ranking:low-birth-weight-births-under-2500g",
       "title": "2500ｇ未満の出生数",
       "sources": [
         {
@@ -1603,7 +1603,7 @@
     },
     {
       "metricKey": "low-cost-care-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:low-cost-care-home-capacity",
       "title": "軽費老人ホーム定員数",
       "sources": [
         {
@@ -1650,7 +1650,7 @@
     },
     {
       "metricKey": "low-cost-care-home-count",
-      "pageId": null,
+      "pageId": "ranking:low-cost-care-home-count",
       "title": "軽費老人ホーム数",
       "sources": [
         {
@@ -1697,7 +1697,7 @@
     },
     {
       "metricKey": "low-cost-care-home-residents",
-      "pageId": null,
+      "pageId": "ranking:low-cost-care-home-residents",
       "title": "軽費老人ホーム在所者数",
       "sources": [
         {
@@ -2030,7 +2030,7 @@
     },
     {
       "metricKey": "lung-cancer-screening-recipients-workplace",
-      "pageId": null,
+      "pageId": "ranking:lung-cancer-screening-recipients-workplace",
       "title": "肺がん検診受診者数",
       "sources": [
         {
@@ -2065,7 +2065,7 @@
     },
     {
       "metricKey": "machinery-store-count",
-      "pageId": null,
+      "pageId": "ranking:machinery-store-count",
       "title": "機械器具小売店数",
       "sources": [
         {
@@ -2565,7 +2565,7 @@
     },
     {
       "metricKey": "main-household-members-housing-survey",
-      "pageId": null,
+      "pageId": "ranking:main-household-members-housing-survey",
       "title": "主世帯人員",
       "sources": [
         {
@@ -2713,7 +2713,7 @@
     },
     {
       "metricKey": "main-households-housing-survey",
-      "pageId": null,
+      "pageId": "ranking:main-households-housing-survey",
       "title": "主世帯数",
       "sources": [
         {
@@ -2752,7 +2752,7 @@
     },
     {
       "metricKey": "main-households-meeting-guided-housing-standard",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-guided-housing-standard",
       "title": "誘導居住水準以上の主世帯数",
       "sources": [
         {
@@ -2787,7 +2787,7 @@
     },
     {
       "metricKey": "main-households-meeting-guided-housing-standard-couple-only",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-guided-housing-standard-couple-only",
       "title": "誘導居住水準以上の主世帯数",
       "sources": [
         {
@@ -2822,7 +2822,7 @@
     },
     {
       "metricKey": "main-households-meeting-guided-housing-standard-couple-with-minor-and-elderly",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-guided-housing-standard-couple-with-minor-and-elderly",
       "title": "誘導居住水準以上の主世帯数",
       "sources": [
         {
@@ -2857,7 +2857,7 @@
     },
     {
       "metricKey": "main-households-meeting-guided-housing-standard-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-guided-housing-standard-owner-occupied",
       "title": "誘導居住水準以上の主世帯数",
       "sources": [
         {
@@ -2892,7 +2892,7 @@
     },
     {
       "metricKey": "main-households-meeting-guided-housing-standard-rented",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-guided-housing-standard-rented",
       "title": "誘導居住水準以上の主世帯数",
       "sources": [
         {
@@ -2927,7 +2927,7 @@
     },
     {
       "metricKey": "main-households-meeting-minimum-housing-standard",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-minimum-housing-standard",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -2962,7 +2962,7 @@
     },
     {
       "metricKey": "main-households-meeting-minimum-housing-standard-couple-only",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-minimum-housing-standard-couple-only",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -2997,7 +2997,7 @@
     },
     {
       "metricKey": "main-households-meeting-minimum-housing-standard-couple-with-minor-and-elderly",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-minimum-housing-standard-couple-with-minor-and-elderly",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -3032,7 +3032,7 @@
     },
     {
       "metricKey": "main-households-meeting-minimum-housing-standard-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-minimum-housing-standard-owner-occupied",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -3067,7 +3067,7 @@
     },
     {
       "metricKey": "main-households-meeting-minimum-housing-standard-rented",
-      "pageId": null,
+      "pageId": "ranking:main-households-meeting-minimum-housing-standard-rented",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -3102,7 +3102,7 @@
     },
     {
       "metricKey": "main-households-nearest-elderly-day-service-1000-2000m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-elderly-day-service-1000-2000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3141,7 +3141,7 @@
     },
     {
       "metricKey": "main-households-nearest-elderly-day-service-2000m-plus",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-elderly-day-service-2000m-plus",
       "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3180,7 +3180,7 @@
     },
     {
       "metricKey": "main-households-nearest-elderly-day-service-250-500m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-elderly-day-service-250-500m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3219,7 +3219,7 @@
     },
     {
       "metricKey": "main-households-nearest-elderly-day-service-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-elderly-day-service-500-1000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3258,7 +3258,7 @@
     },
     {
       "metricKey": "main-households-nearest-elderly-day-service-under-250m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-elderly-day-service-under-250m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3297,7 +3297,7 @@
     },
     {
       "metricKey": "main-households-nearest-nursery-100-200m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-nursery-100-200m",
       "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3336,7 +3336,7 @@
     },
     {
       "metricKey": "main-households-nearest-nursery-1000m-plus",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-nursery-1000m-plus",
       "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3375,7 +3375,7 @@
     },
     {
       "metricKey": "main-households-nearest-nursery-200-500m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-nursery-200-500m",
       "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3414,7 +3414,7 @@
     },
     {
       "metricKey": "main-households-nearest-nursery-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-nursery-500-1000m",
       "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3453,7 +3453,7 @@
     },
     {
       "metricKey": "main-households-nearest-nursery-under-100m",
-      "pageId": null,
+      "pageId": "ranking:main-households-nearest-nursery-under-100m",
       "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる主世帯数",
       "sources": [
         {
@@ -3492,7 +3492,7 @@
     },
     {
       "metricKey": "main-households-owning-current-site",
-      "pageId": null,
+      "pageId": "ranking:main-households-owning-current-site",
       "title": "現住居敷地所有主世帯数",
       "sources": [
         {
@@ -3527,7 +3527,7 @@
     },
     {
       "metricKey": "main-households-owning-other-dwelling",
-      "pageId": null,
+      "pageId": "ranking:main-households-owning-other-dwelling",
       "title": "現住居以外の住宅所有主世帯数",
       "sources": [
         {
@@ -3562,7 +3562,7 @@
     },
     {
       "metricKey": "main-households-owning-other-residential-land",
-      "pageId": null,
+      "pageId": "ranking:main-households-owning-other-residential-land",
       "title": "現住居敷地以外の宅地など所有主世帯数",
       "sources": [
         {
@@ -3597,7 +3597,7 @@
     },
     {
       "metricKey": "main-households-owning-other-residential-land-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:main-households-owning-other-residential-land-owner-occupied",
       "title": "現住居敷地以外の宅地など所有主世帯数",
       "sources": [
         {
@@ -3632,7 +3632,7 @@
     },
     {
       "metricKey": "main-households-owning-other-residential-land-rented",
-      "pageId": null,
+      "pageId": "ranking:main-households-owning-other-residential-land-rented",
       "title": "現住居敷地以外の宅地など所有主世帯数",
       "sources": [
         {
@@ -3667,7 +3667,7 @@
     },
     {
       "metricKey": "main-households-with-65plus",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-65plus",
       "title": "65歳以上の世帯員のいる主世帯数",
       "sources": [
         {
@@ -3714,7 +3714,7 @@
     },
     {
       "metricKey": "main-households-with-employee-head",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-employee-head",
       "title": "家計を主に支える者が雇用者である主世帯数",
       "sources": [
         {
@@ -3753,7 +3753,7 @@
     },
     {
       "metricKey": "main-households-with-employee-head-commute-30-60min",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-employee-head-commute-30-60min",
       "title": "家計を主に支える者が雇用者である主世帯数",
       "sources": [
         {
@@ -3792,7 +3792,7 @@
     },
     {
       "metricKey": "main-households-with-employee-head-commute-60-90min",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-employee-head-commute-60-90min",
       "title": "家計を主に支える者が雇用者である主世帯数",
       "sources": [
         {
@@ -3831,7 +3831,7 @@
     },
     {
       "metricKey": "main-households-with-employee-head-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-employee-head-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である主世帯数",
       "sources": [
         {
@@ -3870,7 +3870,7 @@
     },
     {
       "metricKey": "main-households-with-employee-head-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:main-households-with-employee-head-commute-under-30min",
       "title": "家計を主に支える者が雇用者である主世帯数",
       "sources": [
         {
@@ -3909,7 +3909,7 @@
     },
     {
       "metricKey": "main-road-length",
-      "pageId": null,
+      "pageId": "ranking:main-road-length",
       "title": "道路実延長",
       "sources": [
         {
@@ -4221,7 +4221,7 @@
     },
     {
       "metricKey": "maintenance-operators",
-      "pageId": null,
+      "pageId": "ranking:maintenance-operators",
       "title": "事業者",
       "sources": [
         {
@@ -4256,7 +4256,7 @@
     },
     {
       "metricKey": "maintenance-repair-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:maintenance-repair-expense-municipal",
       "title": "維持補修費",
       "sources": [
         {
@@ -4837,7 +4837,7 @@
     },
     {
       "metricKey": "male-parttime-wage-upto2019",
-      "pageId": null,
+      "pageId": "ranking:male-parttime-wage-upto2019",
       "title": "男性パートタイムの給与",
       "sources": [
         {
@@ -4904,7 +4904,7 @@
     },
     {
       "metricKey": "male-parttime-workers-count-upto2019",
-      "pageId": null,
+      "pageId": "ranking:male-parttime-workers-count-upto2019",
       "title": "男性パートタイム労働者数",
       "sources": [
         {
@@ -5452,7 +5452,7 @@
     },
     {
       "metricKey": "managerial-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:managerial-workers-from2010",
       "title": "管理的職業従事者数",
       "sources": [
         {
@@ -5487,7 +5487,7 @@
     },
     {
       "metricKey": "managerial-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:managerial-workers-upto2005",
       "title": "管理的職業従事者数",
       "sources": [
         {
@@ -6826,7 +6826,7 @@
     },
     {
       "metricKey": "manufacturing-gross-value-added",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-gross-value-added",
       "title": "製造業の粗付加価値額",
       "sources": [
         {
@@ -7415,7 +7415,7 @@
     },
     {
       "metricKey": "manufacturing-private-employees",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -7462,7 +7462,7 @@
     },
     {
       "metricKey": "manufacturing-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-private-establishments",
       "title": "事業所数",
       "sources": [
         {

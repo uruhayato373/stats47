@@ -40,7 +40,7 @@
     },
     {
       "metricKey": "other-social-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:other-social-welfare-facility-count",
       "title": "その他の社会福祉施設等数",
       "sources": [
         {
@@ -321,7 +321,7 @@
     },
     {
       "metricKey": "other-structure-dwellings",
-      "pageId": null,
+      "pageId": "ranking:other-structure-dwellings",
       "title": "その他の構造住宅数",
       "sources": [
         {
@@ -368,7 +368,7 @@
     },
     {
       "metricKey": "other-supermarkets",
-      "pageId": null,
+      "pageId": "ranking:other-supermarkets",
       "title": "その他のスーパー数",
       "sources": [
         {
@@ -1589,7 +1589,7 @@
     },
     {
       "metricKey": "outflow-population-within-prefecture",
-      "pageId": null,
+      "pageId": "ranking:outflow-population-within-prefecture",
       "title": "県内他市区町村への流出人口",
       "sources": [
         {
@@ -1670,7 +1670,7 @@
     },
     {
       "metricKey": "outpatient-patient-days-general-hospital",
-      "pageId": null,
+      "pageId": "ranking:outpatient-patient-days-general-hospital",
       "title": "外来患者延数",
       "sources": [
         {
@@ -1705,7 +1705,7 @@
     },
     {
       "metricKey": "outpatient-patient-days-psychiatric-hospital",
-      "pageId": null,
+      "pageId": "ranking:outpatient-patient-days-psychiatric-hospital",
       "title": "外来患者延数",
       "sources": [
         {
@@ -2020,7 +2020,7 @@
     },
     {
       "metricKey": "outpatient-visitors",
-      "pageId": null,
+      "pageId": "ranking:outpatient-visitors",
       "title": "通院者数",
       "sources": [
         {
@@ -2462,7 +2462,7 @@
     },
     {
       "metricKey": "owner-and-for-sale-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:owner-and-for-sale-housing-starts",
       "title": "着工新設持家・分譲住宅数",
       "sources": [
         {
@@ -2509,7 +2509,7 @@
     },
     {
       "metricKey": "owner-housing-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:owner-housing-floor-area-starts",
       "title": "着工新設持家床面積",
       "sources": [
         {
@@ -2556,7 +2556,7 @@
     },
     {
       "metricKey": "owner-occupied-dwellings",
-      "pageId": null,
+      "pageId": "ranking:owner-occupied-dwellings",
       "title": "持ち家数",
       "sources": [
         {
@@ -2603,7 +2603,7 @@
     },
     {
       "metricKey": "owner-occupied-dwellings-seismic-retrofit-since-2009",
-      "pageId": null,
+      "pageId": "ranking:owner-occupied-dwellings-seismic-retrofit-since-2009",
       "title": "耐震改修工事をした持ち家数",
       "sources": [
         {
@@ -3525,7 +3525,7 @@
     },
     {
       "metricKey": "paid-nursing-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:paid-nursing-home-capacity",
       "title": "有料老人ホーム定員数",
       "sources": [
         {
@@ -3604,7 +3604,7 @@
     },
     {
       "metricKey": "paid-nursing-home-count",
-      "pageId": null,
+      "pageId": "ranking:paid-nursing-home-count",
       "title": "有料老人ホーム数",
       "sources": [
         {
@@ -3683,7 +3683,7 @@
     },
     {
       "metricKey": "paid-nursing-home-residents",
-      "pageId": null,
+      "pageId": "ranking:paid-nursing-home-residents",
       "title": "有料老人ホーム在所者数",
       "sources": [
         {
@@ -3897,7 +3897,7 @@
     },
     {
       "metricKey": "part-time-farms-commercial-farms",
-      "pageId": null,
+      "pageId": "ranking:part-time-farms-commercial-farms",
       "title": "兼業農家数",
       "sources": [
         {
@@ -3936,7 +3936,7 @@
     },
     {
       "metricKey": "part-time-workers",
-      "pageId": null,
+      "pageId": "ranking:part-time-workers",
       "title": "雇用者数",
       "sources": [
         {
@@ -3983,7 +3983,7 @@
     },
     {
       "metricKey": "parttime-job-placements-regular",
-      "pageId": null,
+      "pageId": "ranking:parttime-job-placements-regular",
       "title": "パートタイム就職件数",
       "sources": [
         {
@@ -4018,7 +4018,7 @@
     },
     {
       "metricKey": "parttime-job-placements-temporary",
-      "pageId": null,
+      "pageId": "ranking:parttime-job-placements-temporary",
       "title": "パートタイム就職件数",
       "sources": [
         {
@@ -4053,7 +4053,7 @@
     },
     {
       "metricKey": "parttime-monthly-active-job-seekers-regular-annual-total",
-      "pageId": null,
+      "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
       "title": "パートタイム月間有効求職者数（常用）",
       "sources": [
         {
@@ -4088,7 +4088,7 @@
     },
     {
       "metricKey": "parttime-monthly-active-job-seekers-temporary-annual-total",
-      "pageId": null,
+      "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
       "title": "パートタイム月間有効求職者数（臨時）",
       "sources": [
         {
@@ -4123,7 +4123,7 @@
     },
     {
       "metricKey": "parttime-new-job-applications-regular",
-      "pageId": null,
+      "pageId": "ranking:parttime-new-job-applications-regular",
       "title": "パートタイム新規求職申込件数",
       "sources": [
         {
@@ -4158,7 +4158,7 @@
     },
     {
       "metricKey": "parttime-new-job-applications-temporary",
-      "pageId": null,
+      "pageId": "ranking:parttime-new-job-applications-temporary",
       "title": "パートタイム新規求職申込件数",
       "sources": [
         {
@@ -5146,7 +5146,7 @@
     },
     {
       "metricKey": "paved-road-length-general-prefectural-road",
-      "pageId": null,
+      "pageId": "ranking:paved-road-length-general-prefectural-road",
       "title": "舗装道路実延長",
       "sources": [
         {
@@ -5181,7 +5181,7 @@
     },
     {
       "metricKey": "paved-road-length-main-prefectural-road",
-      "pageId": null,
+      "pageId": "ranking:paved-road-length-main-prefectural-road",
       "title": "舗装道路実延長",
       "sources": [
         {
@@ -5216,7 +5216,7 @@
     },
     {
       "metricKey": "paved-road-length-national-highway",
-      "pageId": null,
+      "pageId": "ranking:paved-road-length-national-highway",
       "title": "舗装道路実延長",
       "sources": [
         {
@@ -5930,7 +5930,7 @@
     },
     {
       "metricKey": "penal-code-offense-arrestees",
-      "pageId": null,
+      "pageId": "ranking:penal-code-offense-arrestees",
       "title": "刑法犯検挙人員",
       "sources": [
         {
@@ -5965,7 +5965,7 @@
     },
     {
       "metricKey": "penal-code-offense-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:penal-code-offense-clearance-count",
       "title": "刑法犯検挙件数",
       "sources": [
         {

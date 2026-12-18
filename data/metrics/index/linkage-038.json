@@ -454,7 +454,7 @@
     },
     {
       "metricKey": "public-rented-dwellings",
-      "pageId": null,
+      "pageId": "ranking:public-rented-dwellings",
       "title": "公営の借家数",
       "sources": [
         {
@@ -1276,7 +1276,7 @@
     },
     {
       "metricKey": "public-ur-corporation-rented-dwellings",
-      "pageId": null,
+      "pageId": "ranking:public-ur-corporation-rented-dwellings",
       "title": "公的借家数",
       "sources": [
         {
@@ -2826,7 +2826,7 @@
     },
     {
       "metricKey": "quasi-household-members",
-      "pageId": null,
+      "pageId": "ranking:quasi-household-members",
       "title": "準世帯人員",
       "sources": [
         {
@@ -2873,7 +2873,7 @@
     },
     {
       "metricKey": "quasi-household-members-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:quasi-household-members-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の準世帯人員",
       "sources": [
         {
@@ -2908,7 +2908,7 @@
     },
     {
       "metricKey": "quasi-household-members-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:quasi-household-members-sharing-dwelling",
       "title": "住宅に同居の準世帯人員",
       "sources": [
         {
@@ -2943,7 +2943,7 @@
     },
     {
       "metricKey": "quasi-households",
-      "pageId": null,
+      "pageId": "ranking:quasi-households",
       "title": "準世帯数",
       "sources": [
         {
@@ -2990,7 +2990,7 @@
     },
     {
       "metricKey": "quasi-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:quasi-households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の準世帯数",
       "sources": [
         {
@@ -3025,7 +3025,7 @@
     },
     {
       "metricKey": "quasi-households-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:quasi-households-sharing-dwelling",
       "title": "住宅に同居の準世帯数",
       "sources": [
         {
@@ -3060,7 +3060,7 @@
     },
     {
       "metricKey": "quasi-industrial-district-area",
-      "pageId": null,
+      "pageId": "ranking:quasi-industrial-district-area",
       "title": "準工業地域面積",
       "sources": [
         {
@@ -5523,7 +5523,7 @@
     },
     {
       "metricKey": "real-estate-leasing-private-employees",
-      "pageId": null,
+      "pageId": "ranking:real-estate-leasing-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -5570,7 +5570,7 @@
     },
     {
       "metricKey": "real-estate-leasing-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:real-estate-leasing-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -5621,7 +5621,7 @@
     },
     {
       "metricKey": "real-estate-leasing-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:real-estate-leasing-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -5668,7 +5668,7 @@
     },
     {
       "metricKey": "real-estate-leasing-private-sales",
-      "pageId": null,
+      "pageId": "ranking:real-estate-leasing-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -5993,7 +5993,7 @@
     },
     {
       "metricKey": "receipts-other-than-actual-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:receipts-other-than-actual-income-worker-households",
       "title": "実収入以外の受取",
       "sources": [
         {
@@ -6029,7 +6029,7 @@
     },
     {
       "metricKey": "reception-set-ownership",
-      "pageId": null,
+      "pageId": "ranking:reception-set-ownership",
       "title": "応接セット所有数量",
       "sources": [
         {
@@ -6296,7 +6296,7 @@
     },
     {
       "metricKey": "recreation-goods-expenditure-all-households",
-      "pageId": null,
+      "pageId": "ranking:recreation-goods-expenditure-all-households",
       "title": "教養娯楽用品費",
       "sources": [
         {
@@ -6332,7 +6332,7 @@
     },
     {
       "metricKey": "recreation-goods-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:recreation-goods-expenditure-worker-households-kakei",
       "title": "教養娯楽用品費",
       "sources": [
         {
@@ -6368,7 +6368,7 @@
     },
     {
       "metricKey": "recreation-goods-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:recreation-goods-multi-person-households-kakei",
       "title": "教養娯楽用品",
       "sources": [
         {
@@ -6404,7 +6404,7 @@
     },
     {
       "metricKey": "recreation-services-expenditure-all-households",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-expenditure-all-households",
       "title": "教養娯楽サービス費",
       "sources": [
         {
@@ -6440,7 +6440,7 @@
     },
     {
       "metricKey": "recreation-services-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-expenditure-multi-person-households-kakei",
       "title": "教養娯楽サービス費",
       "sources": [
         {
@@ -6476,7 +6476,7 @@
     },
     {
       "metricKey": "recreation-services-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-expenditure-multi-person-households-national-survey",
       "title": "教養娯楽サービス費",
       "sources": [
         {
@@ -6512,7 +6512,7 @@
     },
     {
       "metricKey": "recreation-services-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-expenditure-worker-households-kakei",
       "title": "教養娯楽サービス費",
       "sources": [
         {
@@ -6548,7 +6548,7 @@
     },
     {
       "metricKey": "recreation-services-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-expenditure-worker-households-national-survey",
       "title": "教養娯楽サービス費",
       "sources": [
         {
@@ -6584,7 +6584,7 @@
     },
     {
       "metricKey": "recreation-services-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-multi-person-households",
       "title": "教養娯楽サービス",
       "sources": [
         {
@@ -6620,7 +6620,7 @@
     },
     {
       "metricKey": "recreation-services-worker-households",
-      "pageId": null,
+      "pageId": "ranking:recreation-services-worker-households",
       "title": "教養娯楽サービス",
       "sources": [
         {
@@ -9029,7 +9029,7 @@
     },
     {
       "metricKey": "regional-park-area",
-      "pageId": null,
+      "pageId": "ranking:regional-park-area",
       "title": "広域公園面積",
       "sources": [
         {
@@ -9064,7 +9064,7 @@
     },
     {
       "metricKey": "regional-park-count",
-      "pageId": null,
+      "pageId": "ranking:regional-park-count",
       "title": "広域公園数",
       "sources": [
         {
@@ -9757,7 +9757,7 @@
     },
     {
       "metricKey": "registered-foreign-population-asia",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-asia",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9792,7 +9792,7 @@
     },
     {
       "metricKey": "registered-foreign-population-brazil",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-brazil",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9827,7 +9827,7 @@
     },
     {
       "metricKey": "registered-foreign-population-china",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-china",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9862,7 +9862,7 @@
     },
     {
       "metricKey": "registered-foreign-population-europe",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-europe",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9897,7 +9897,7 @@
     },
     {
       "metricKey": "registered-foreign-population-korea",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-korea",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9932,7 +9932,7 @@
     },
     {
       "metricKey": "registered-foreign-population-north-america",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-north-america",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -9967,7 +9967,7 @@
     },
     {
       "metricKey": "registered-foreign-population-peru",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-peru",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -10002,7 +10002,7 @@
     },
     {
       "metricKey": "registered-foreign-population-philippines",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-philippines",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -10037,7 +10037,7 @@
     },
     {
       "metricKey": "registered-foreign-population-south-america",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-south-america",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -10072,7 +10072,7 @@
     },
     {
       "metricKey": "registered-foreign-population-thailand",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-thailand",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -10107,7 +10107,7 @@
     },
     {
       "metricKey": "registered-foreign-population-uk",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-uk",
       "title": "外国人登録人口",
       "sources": [
         {
@@ -10142,7 +10142,7 @@
     },
     {
       "metricKey": "registered-foreign-population-usa",
-      "pageId": null,
+      "pageId": "ranking:registered-foreign-population-usa",
       "title": "外国人登録人口",
       "sources": [
         {
