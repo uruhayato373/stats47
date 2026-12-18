@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@stats47/types";
 import { resolvePageContext } from "../../../../web/src/lib/analytics/page-context";
 import { browserPages, PAGE_TEMPLATES } from "@stats47/ops/page-quality/templates";
 import { buttonVariants, Collapsible, CollapsibleContent, CollapsibleTrigger } from "@stats47/components";
@@ -110,9 +111,9 @@ export function Findings({ status, reason }: { status?: string; reason?: string 
             const base = f.template.split("--")[0];
             const label = labels.get(base) ?? base;
             const url = f.url ?? samples.get(f.template);
-            const href = url?.startsWith("/") ? `https://stats47.jp${url}` : url;
-            const group = href?.startsWith("https://stats47.jp/")
-              ? resolvePageContext(href.slice("https://stats47.jp".length)).content_group
+            const href = url?.startsWith("/") ? `${SITE.origin}${url}` : url;
+            const group = href?.startsWith(`${SITE.origin}/`)
+              ? resolvePageContext(href.slice(SITE.origin.length)).content_group
               : null;
             const metric = reasons[f.reason] ?? f.reason;
             const layout = layouts[base];
@@ -120,11 +121,11 @@ export function Findings({ status, reason }: { status?: string; reason?: string 
               id: f.key,
               cells: [
                 <div key="page" className="flex flex-col gap-1 text-sm">
-                  {href?.startsWith("https://stats47.jp/") ? (
+                  {href?.startsWith(`${SITE.origin}/`) ? (
                     <a href={href} target="_blank" rel="noreferrer" className="underline underline-offset-4">
                       {label}
                       {!f.url && "（代表例）"}
-                      <span className="block break-all text-xs">{href.slice("https://stats47.jp".length)}</span>
+                      <span className="block break-all text-xs">{href.slice(SITE.origin.length)}</span>
                     </a>
                   ) : (
                     f.template
