@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "source": "ga4",
+  "weekId": "2026-W50",
+  "anchor": "2026-12-13",
+  "delayDays": 1,
+  "generatedAt": "2026-12-18T21:25:26.583Z",
+  "jpFinalized7d": {
+    "periodStart": "2026-12-06",
+    "periodEnd": "2026-12-12",
+    "windowDays": 7,
+    "isFinalized": true,
+    "generatedAt": "2026-12-18T21:25:26.583Z",
+    "source": "ga4",
+    "limitations": [
+      "取得遅延 1 日を考慮 (anchor=2026-12-13)",
+      "KPI は country=Japan の clean slice。raw (無フィルタ) は pollution 監視専用で KPI へ混ぜない",
+      "activeUsers は期間内 user dedup 値 (日別行の合算ではない)"
+    ],
+    "kpis": {
+      "activeUsers": 5026,
+      "sessions": 6020,
+      "engagedSessions": 4198,
+      "pageviews": 10718,
+      "engagementRate": 0.6973421926910299
+    },
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    }
+  },
+  "jpPrevious7d": {
+    "periodStart": "2026-11-29",
+    "periodEnd": "2026-12-05",
+    "windowDays": 7,
+    "isFinalized": true,
+    "generatedAt": "2026-12-18T21:25:26.583Z",
+    "source": "ga4",
+    "limitations": [
+      "取得遅延 1 日を考慮 (anchor=2026-12-13)",
+      "KPI は country=Japan の clean slice。raw (無フィルタ) は pollution 監視専用で KPI へ混ぜない",
+      "activeUsers は期間内 user dedup 値 (日別行の合算ではない)"
+    ],
+    "kpis": {
+      "activeUsers": 5023,
+      "sessions": 6048,
+      "engagedSessions": 4242,
+      "pageviews": 11397,
+      "engagementRate": 0.7013888888888888
+    },
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    }
+  },
+  "pollution": {
+    "periodStart": "2026-12-06",
+    "periodEnd": "2026-12-12",
+    "windowDays": 7,
+    "isFinalized": true,
+    "generatedAt": "2026-12-18T21:25:26.583Z",
+    "source": "ga4",
+    "limitations": [
+      "raw (無フィルタ) − Japan-only の残余 = overseas/(not set) 汚染量の推定"
+    ],
+    "rawSessions": 10982,
+    "jpSessions": 6020,
+    "pollutedSessions": 4962,
+    "pollutedPct": 45.2
+  },
+  "wow": {
+    "activeUsers": {
+      "delta": 3,
+      "pct": 0.1
+    },
+    "sessions": {
+      "delta": -28,
+      "pct": -0.5
+    },
+    "engagedSessions": {
+      "delta": -44,
+      "pct": -1
+    },
+    "pageviews": {
+      "delta": -679,
+      "pct": -6
+    },
+    "engagementRate": {
+      "delta": -0.004,
+      "pct": -0.6
+    }
+  },
+  "wowBlockedReason": null
+}

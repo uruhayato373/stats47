@@ -1,40 +1,40 @@
-# GSC カバレッジ是正 — 2026-W47 (2026-12-19)
+# GSC カバレッジ是正 — 2026-W51 (2026-12-19)
 
 > SSOT: `data/gsc/coverage-remediation/coverage-remediation-queue.json` / 正典: `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md`
-> 元の集計は更新待ちです。URL検査との同期日を集計の取得日として使わないでください。
-> 入力観測日: 2026-11-21 / 入力週齢: 4 週
+> 入力観測日: 2026-12-17 / 入力週齢: 0 週
 
 ## GSC カテゴリ別総件数 (UI export)
 
 | カテゴリ | 件数 | 扱い |
 |---|---:|---|
-| 見つからない(404) | 11734 | 現行サイトマップ・内部リンク・過去の流入を確認。代替のない廃止は404/410を維持 |
-| 登録済み | 8611 | 概要グラフの最新値。増やす対象 |
-| 代替canonical | 4688 | 正常 |
-| noindex 除外 | 4603 | 送信済みの対象は現在の指定と最終クロール日を照合 |
-| クロール済-未登録 | 4280 | Google判断。live は observe-after-fix |
-| robots ブロック | 3596 | 配信資産と公開ページを分け、現行ページの遮断を確認 |
-| リダイレクト | 3269 | 転送元の掲載・リンクと転送先を確認 |
-| 検出-未登録 | 692 | クロール待ち |
-| ソフト404 | 209 | live は content-check |
-| duplicate-no-user-canonical | 80 |  |
-| robots-blocked-indexed | 17 |  |
-| サーバーエラー5xx | 13 | 実測で fix/解消判定 |
-| redirect-error | 8 |  |
-| duplicate-google-chose-other | 8 |  |
+| noindex 除外 | 45702 | 送信済みの対象は現在の指定と最終クロール日を照合 |
+| 登録済み | 12294 | 概要グラフの最新値。増やす対象 |
+| 見つからない(404) | 10278 | 現行サイトマップ・内部リンク・過去の流入を確認。代替のない廃止は404/410を維持 |
+| リダイレクト | 10038 | 転送元の掲載・リンクと転送先を確認 |
+| クロール済-未登録 | 5040 | Google判断。live は observe-after-fix |
+| 代替canonical | 4390 | 正常 |
+| robots ブロック | 2697 | 配信資産と公開ページを分け、現行ページの遮断を確認 |
+| 検出-未登録 | 432 | クロール待ち |
+| ソフト404 | 86 | live は content-check |
+| robots-blocked-indexed | 69 |  |
+| サーバーエラー5xx | 11 | 実測で fix/解消判定 |
+| duplicate-no-user-canonical | 11 |  |
+| duplicate-google-chose-other | 5 |  |
+| redirect-error | 3 |  |
 
 ## 是正キュー (本番 HTTP 実測ベース)
 
-- 追跡 URL: **2914** / 要対応 pending: **610**
-- URL Inspection で登録を確認して done にした URL: **72** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
+- 追跡 URL: **2529** / 要対応 pending: **534**
+- URL Inspection で登録を確認して done にした URL: **0** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
 
 | action | 分類総数 | pending | 意味 |
 |---|---:|---:|---|
-| observe-after-fix | 682 | 610 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
-| sitemap-gap | 927 | 0 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
-| none | 1305 | 0 | 意図的/解消済=放置 |
+| observe-after-fix | 504 | 504 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
+| sitemap-gap | 29 | 29 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
+| recheck | 1 | 1 | timeout=再測定 |
+| none | 1995 | 0 | 意図的/解消済=放置 |
 
-- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**610 URL**) → 修正後に url-inspection-daily.cjs で観測
+- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**504 URL**) → 修正後に url-inspection-daily.cjs で観測
 
 ## 次サイクル
 

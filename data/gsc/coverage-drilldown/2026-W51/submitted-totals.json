@@ -1,0 +1,47 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-17",
+  "view": "ALL_SUBMITTED_URLS",
+  "status": "captured",
+  "index_status": {
+    "date": "2026-12-14",
+    "indexed": 8447,
+    "not_indexed": 1105
+  },
+  "totals": {
+    "not-found-404": 35,
+    "server-error-5xx": 5,
+    "discovered-not-indexed": 432,
+    "crawled-not-indexed": 97,
+    "noindex-excluded": 533,
+    "redirect-error": 3,
+    "soft-404": 0,
+    "robots-blocked": 0,
+    "redirect": 0,
+    "duplicate-google-chose-other": 0
+  },
+  "raw": {
+    "見つかりませんでした（404）": 35,
+    "サーバーエラー（5xx）": 5,
+    "検出 - インデックス未登録": 432,
+    "クロール済み - インデックス未登録": 97,
+    "noindex タグによって除外されました": 533,
+    "リダイレクト エラー": 3,
+    "ソフト 404": 0,
+    "robots.txt によりブロックされました": 0,
+    "ページにリダイレクトがあります": 0,
+    "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました": 0
+  },
+  "validation": {
+    "not-found-404": "失敗しました",
+    "server-error-5xx": "失敗しました",
+    "discovered-not-indexed": "開始前",
+    "crawled-not-indexed": "開始前",
+    "noindex-excluded": "開始",
+    "redirect-error": "開始",
+    "soft-404": "該当なし",
+    "robots-blocked": "合格",
+    "redirect": "該当なし",
+    "duplicate-google-chose-other": "該当なし"
+  }
+}

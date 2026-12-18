@@ -67,6 +67,27 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
+
+タグ: [インフラ・計測] [種類:改善] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261219.txt] [起票:2026-12-19] [領域:サイト]
+
+- **自動起票**: `sync-coverage-backlog.mjs` が是正キュー (`data/gsc/coverage-remediation/coverage-remediation-queue.json`) の pending から作った。対象 URL の一覧は `data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261219.txt`。手順の正典は `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md` Phase 4。
+- **対象**:
+  - https://stats47.jp/api/geo/history/airport/pref/06.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-14)
+  - https://stats47.jp/api/geo/history/airport/pref/11.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-15)
+  - https://stats47.jp/api/geo/history/airport/pref/13.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-15)
+  - https://stats47.jp/api/geo/history/airport/pref/18.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-13)
+  - https://stats47.jp/api/geo/history/airport/pref/21.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-15)
+  - https://stats47.jp/api/geo/history/airport/pref/29.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-13)
+  - https://stats47.jp/api/geo/history/airport/pref/40.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-15)
+  - https://stats47.jp/api/geo/history/airport/pref/42.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-14)
+  - https://stats47.jp/api/geo/history/airport/region/kinki.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-13)
+  - https://stats47.jp/api/geo/history/expressway/national.topojson (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-12-15)
+- **次**: 200 を返すが sitemap に無く、Google も登録していない。sitemap の生成元 (`apps/web/src/app/sitemap.ts` と参照している config) で除外している理由を読み、`--probe <url>` で本文量を見て、検索に出す価値があれば sitemap へ載せ、薄い・重複なら noindex にする。同じ種類の URL は同じ規則で揃える。
+- **記録**: 直した URL は `node .claude/scripts/gsc/build-coverage-queue.mjs --mark-in-progress <url> --note "<何を変えたか>"`、対応不要と判断した URL は `--mark-by-design <url> --note "<理由>"`。まとめて付けるときは `@data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261219.txt` を渡す。本番反映後は日次の URL Inspection が登録を確かめて done にする。
+- **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
+
 ### [LOCAL-FINANCE-METRICS-01] 市区町村の財政 5 指標を、決算カードと健全化判断比率から最新年度まで延ばす
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/open-data/__tests__/settlement-card.test.mjs] [起票:2026-12-18] [領域:データ] [待ち:判断]
 

@@ -53,22 +53,22 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "総面積が最も広い県は？"
       },
       {
-        "rankingKey": "annual-sunshine-duration",
-        "title": "年間日照時間",
-        "readerLabel": "日照時間",
-        "hook": "日照時間が最も長い県は？"
-      },
-      {
         "rankingKey": "habitable-area",
         "title": "可住地面積",
         "readerLabel": "可住地面積",
         "hook": "可住地面積が最も広い県は？"
       },
       {
-        "rankingKey": "area-ratio-of-total",
-        "title": "面積割合",
-        "readerLabel": "面積割合",
-        "hook": "面積割合が最も高い県は？"
+        "rankingKey": "annual-precipitation-days",
+        "title": "年間降水日数",
+        "readerLabel": "年間降水日数",
+        "hook": "年間降水日数が最も多い県は？"
+      },
+      {
+        "rankingKey": "annual-sunshine-duration",
+        "title": "年間日照時間",
+        "readerLabel": "日照時間",
+        "hook": "日照時間が最も長い県は？"
       },
       {
         "rankingKey": "average-temperature",
@@ -77,10 +77,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "年平均気温が最も高い県は？"
       },
       {
-        "rankingKey": "major-lake-area",
-        "title": "主要湖沼面積",
-        "readerLabel": "主要湖沼面積",
-        "hook": "主要湖沼面積が最も広い県は？"
+        "rankingKey": "habitable-area-ratio",
+        "title": "可住地面積割合",
+        "readerLabel": "可住地面積割合",
+        "hook": "可住地面積割合が最も高い県は？"
       }
     ]
   },
@@ -122,11 +122,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "可住地面積1km²当たり人口密度が最も高い県は？"
       },
       {
-        "rankingKey": "average-age-of-first-marriage-wife",
-        "title": "平均初婚年齢（妻）",
-        "readerLabel": "平均初婚年齢（妻）",
-        "subtitle": "妻の年齢",
-        "hook": "平均初婚年齢（妻）が最も高い県は？"
+        "rankingKey": "single-mother-households",
+        "title": "母子世帯数",
+        "readerLabel": "母子世帯数",
+        "hook": "母子世帯数が最も多い県は？"
       }
     ]
   },
@@ -148,10 +147,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "第1次産業就業者比率が最も高い県は？"
       },
       {
-        "rankingKey": "employed-persons-mainly-working",
+        "rankingKey": "employed-persons",
         "title": "就業者数",
         "readerLabel": "就業者数",
-        "subtitle": "主に仕事",
+        "subtitle": "総数",
         "hook": "就業者数が最も多い県は？"
       },
       {
@@ -195,12 +194,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "サバ類漁獲量が最も多い県は？"
       },
       {
-        "rankingKey": "fishery-species-catch-pacific-saury",
-        "title": "サンマ漁獲量",
-        "readerLabel": "サンマ漁獲量",
-        "hook": "サンマ漁獲量が最も多い県は？"
-      },
-      {
         "rankingKey": "fishery-species-catch-snow-crab",
         "title": "ズワイガニ漁獲量",
         "readerLabel": "ズワイガニ漁獲量",
@@ -213,10 +206,16 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "マグロ類漁獲量が最も多い県は？"
       },
       {
-        "rankingKey": "fishery-species-catch-yellowtail",
-        "title": "ブリ類漁獲量",
-        "readerLabel": "ブリ類漁獲量",
-        "hook": "ブリ類漁獲量が最も多い県は？"
+        "rankingKey": "food-self-sufficiency-rate-calorie",
+        "title": "食料自給率（カロリーベース）",
+        "readerLabel": "食料自給率（カロリーベース）",
+        "hook": "食料自給率（カロリーベース）が最も高い県は？"
+      },
+      {
+        "rankingKey": "agricultural-output",
+        "title": "農業産出額",
+        "readerLabel": "農業産出額",
+        "hook": "農業産出額が最も多い県は？"
       }
     ]
   },
@@ -326,6 +325,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "納豆への支出が最も多い都市は？"
       },
       {
+        "rankingKey": "per-taxpayer-taxable-income",
+        "title": "課税対象所得",
+        "readerLabel": "課税対象所得",
+        "subtitle": "所得割の納税義務者1人当たり",
+        "hook": "課税対象所得が最も高い県は？"
+      },
+      {
         "rankingKey": "bread-consumption-quantity",
         "title": "パン消費量",
         "readerLabel": "パン消費量",
@@ -337,12 +343,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "豚肉消費量",
         "readerLabel": "豚肉消費量",
         "hook": "豚肉消費量が最も多い都市は？"
-      },
-      {
-        "rankingKey": "rice-consumption-quantity",
-        "title": "米消費量",
-        "readerLabel": "米消費量",
-        "hook": "米消費量が最も多い都市は？"
       },
       {
         "rankingKey": "icecream-consumption-expenditure",
@@ -383,13 +383,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "着工新設持家数が最も多い県は？"
       },
       {
-        "rankingKey": "new-rental-starts",
-        "title": "着工新設貸家数",
-        "readerLabel": "着工新設貸家数",
-        "subtitle": "総数",
-        "hook": "着工新設貸家数が最も多い県は？"
-      },
-      {
         "rankingKey": "ordinary-construction-expenses-prefecture",
         "title": "普通建設事業費",
         "readerLabel": "普通建設事業費",
@@ -402,6 +395,12 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "持ち家住宅の延べ面積",
         "subtitle": "1住宅当たり",
         "hook": "持ち家住宅の延べ面積が最も広い県は？"
+      },
+      {
+        "rankingKey": "owner-occupied-housing-ratio",
+        "title": "持ち家比率",
+        "readerLabel": "持ち家比率",
+        "hook": "持ち家比率が最も高い県は？"
       }
     ]
   },
@@ -429,23 +428,23 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "発電電力量が最も多い県は？"
       },
       {
-        "rankingKey": "utilities-expenditure-ratio-multi-person-households",
-        "title": "光熱・水道費割合",
-        "readerLabel": "光熱・水道費割合",
-        "hook": "光熱・水道費割合が最も高い都市は？"
-      },
-      {
         "rankingKey": "electricity-demand",
         "title": "電力需要量",
         "readerLabel": "電力需要量",
         "hook": "電力需要量が最も多い県は？"
       },
       {
-        "rankingKey": "wind-power-turbine-count",
-        "title": "風力発電導入量（設置基数）",
-        "readerLabel": "風力発電導入量（設置基数）",
-        "subtitle": "風車台数",
-        "hook": "風力発電導入量（設置基数）が最も多い県は？"
+        "rankingKey": "wind-power-capacity",
+        "title": "風力発電導入量（設備容量）",
+        "readerLabel": "風力発電導入量（設備容量）",
+        "subtitle": "発電容量",
+        "hook": "風力発電導入量（設備容量）が最も多い県は？"
+      },
+      {
+        "rankingKey": "utilities-expenditure-ratio-multi-person-households",
+        "title": "光熱・水道費割合",
+        "readerLabel": "光熱・水道費割合",
+        "hook": "光熱・水道費割合が最も高い都市は？"
       }
     ]
   },
@@ -521,13 +520,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "中学校生徒数が最も多い県は？"
       },
       {
-        "rankingKey": "high-school-count",
-        "title": "高等学校数",
-        "readerLabel": "高等学校数",
-        "subtitle": "総数",
-        "hook": "高等学校数が最も多い県は？"
-      },
-      {
         "rankingKey": "elementary-school-count",
         "title": "小学校数",
         "readerLabel": "小学校数",
@@ -535,11 +527,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "小学校数が最も多い県は？"
       },
       {
-        "rankingKey": "junior-high-school-count",
-        "title": "中学校数",
-        "readerLabel": "中学校数",
+        "rankingKey": "high-school-count",
+        "title": "高等学校数",
+        "readerLabel": "高等学校数",
         "subtitle": "総数",
-        "hook": "中学校数が最も多い県は？"
+        "hook": "高等学校数が最も多い県は？"
+      },
+      {
+        "rankingKey": "high-school-students",
+        "title": "高等学校生徒数",
+        "readerLabel": "高等学校生徒数",
+        "subtitle": "総数",
+        "hook": "高等学校生徒数が最も多い県は？"
       }
     ]
   },
@@ -556,11 +555,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "地方交付税が最も多い県は？"
       },
       {
-        "rankingKey": "local-bonds-prefecture",
-        "title": "地方債",
-        "readerLabel": "地方債",
+        "rankingKey": "municipal-general-administration-staff",
+        "title": "一般行政部門職員数",
+        "readerLabel": "一般行政部門職員数",
+        "subtitle": "市町村",
+        "hook": "一般行政部門職員数が最も多い県は？"
+      },
+      {
+        "rankingKey": "local-tax-prefecture",
+        "title": "地方税",
+        "readerLabel": "地方税",
         "subtitle": "都道府県財政",
-        "hook": "地方債が最も多い県は？"
+        "hook": "地方税が最も多い県は？"
       },
       {
         "rankingKey": "national-treasury-disbursement-prefecture",
@@ -581,13 +587,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "警察職 平均給与月額",
         "readerLabel": "警察職平均給与月額",
         "hook": "警察職平均給与月額が最も多い県は？"
-      },
-      {
-        "rankingKey": "municipal-general-administration-staff",
-        "title": "一般行政部門職員数",
-        "readerLabel": "一般行政部門職員数",
-        "subtitle": "市町村",
-        "hook": "一般行政部門職員数が最も多い県は？"
       }
     ]
   },
@@ -611,6 +610,12 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "警察官数が最も多い県は？"
       },
       {
+        "rankingKey": "waste-recycling-rate",
+        "title": "ごみのリサイクル率",
+        "readerLabel": "ごみのリサイクル率",
+        "hook": "ごみのリサイクル率が最も高い県は？"
+      },
+      {
         "rankingKey": "drug-enforcement-arrest-count",
         "title": "覚醒剤取締検挙件数",
         "readerLabel": "覚醒剤取締検挙件数",
@@ -624,16 +629,11 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "火災死亡者数が最も多い県は？"
       },
       {
-        "rankingKey": "garbage-final-disposal",
-        "title": "ごみ最終処分量",
-        "readerLabel": "ごみ最終処分量",
-        "hook": "ごみ最終処分量が最も多い県は？"
-      },
-      {
-        "rankingKey": "serious-crime-per-100k",
-        "title": "凶悪犯認知件数",
-        "readerLabel": "凶悪犯認知件数",
-        "hook": "凶悪犯認知件数が最も多い県は？"
+        "rankingKey": "fire-department-count-per-100-km2",
+        "title": "消防署数",
+        "readerLabel": "消防署数",
+        "subtitle": "可住地面積100km²当たり",
+        "hook": "消防署数が最も多い県は？"
       }
     ]
   },
@@ -643,18 +643,11 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
     "count": 745,
     "representatives": [
       {
-        "rankingKey": "general-hospital-count",
-        "title": "一般病院数",
-        "readerLabel": "一般病院数",
+        "rankingKey": "households-on-public-assistance",
+        "title": "生活保護被保護実世帯数",
+        "readerLabel": "生活保護被保護実世帯数",
         "subtitle": "総数",
-        "hook": "一般病院数が最も多い県は？"
-      },
-      {
-        "rankingKey": "physical-disability-certificates-issued",
-        "title": "身体障害者手帳交付数",
-        "readerLabel": "身体障害者手帳交付数",
-        "subtitle": "総数",
-        "hook": "身体障害者手帳交付数が最も多い県は？"
+        "hook": "生活保護被保護実世帯数が最も多い県は？"
       },
       {
         "rankingKey": "psychiatric-bed-count",
@@ -670,11 +663,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "死亡数が最も多い県は？"
       },
       {
-        "rankingKey": "households-on-public-assistance",
-        "title": "生活保護被保護実世帯数",
-        "readerLabel": "生活保護被保護実世帯数",
+        "rankingKey": "general-hospital-count",
+        "title": "一般病院数",
+        "readerLabel": "一般病院数",
         "subtitle": "総数",
-        "hook": "生活保護被保護実世帯数が最も多い県は？"
+        "hook": "一般病院数が最も多い県は？"
+      },
+      {
+        "rankingKey": "nhi-insured-persons",
+        "title": "国民健康保険被保険者数",
+        "readerLabel": "国民健康保険被保険者数",
+        "subtitle": "総数",
+        "hook": "国民健康保険被保険者数が最も多い県は？"
       },
       {
         "rankingKey": "nursery-waiting-children-count",
@@ -717,28 +717,29 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "主要道路舗装率が最も高い県は？"
       },
       {
-        "rankingKey": "port-cargo-export",
-        "title": "輸出貨物量（港湾統計）",
-        "readerLabel": "輸出貨物量（港湾統計）",
-        "hook": "輸出貨物量（港湾統計）が最も多い県は？"
-      },
-      {
         "rankingKey": "port-container-count",
         "title": "コンテナ取扱個数（港湾統計）",
         "readerLabel": "コンテナ取扱個数（港湾統計）",
         "hook": "コンテナ取扱個数（港湾統計）が最も多い県は？"
       },
       {
-        "rankingKey": "sewage-flush-toilet-population",
-        "title": "下水道によるトイレ水洗化人口",
-        "readerLabel": "下水道によるトイレ水洗化人口",
-        "hook": "下水道によるトイレ水洗化人口が最も多い県は？"
+        "rankingKey": "commuters-to-other-prefecture",
+        "title": "他県への通勤・通学者数",
+        "readerLabel": "他県への通勤・通学者数",
+        "subtitle": "総数",
+        "hook": "他県への通勤・通学者数が最も多い県は？"
       },
       {
         "rankingKey": "water-supply-population",
         "title": "上水道給水人口",
         "readerLabel": "上水道給水人口",
         "hook": "上水道給水人口が最も多い県は？"
+      },
+      {
+        "rankingKey": "water-supply-annual-volume",
+        "title": "上水道年間給水量",
+        "readerLabel": "上水道年間給水量",
+        "hook": "上水道年間給水量が最も多い県は？"
       }
     ]
   },
@@ -775,16 +776,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "交通・通信費割合が最も高い都市は？"
       },
       {
-        "rankingKey": "information-private-employees",
-        "title": "情報通信業従業者数（民営）",
-        "readerLabel": "情報通信業従業者数（民営）",
-        "hook": "情報通信業従業者数（民営）が最も多い県は？"
-      },
-      {
         "rankingKey": "information-private-establishments",
         "title": "情報通信業事業所数（民営）",
         "readerLabel": "情報通信業事業所数（民営）",
         "hook": "情報通信業事業所数（民営）が最も多い県は？"
+      },
+      {
+        "rankingKey": "information-communication-expenditure",
+        "title": "情報通信関係費",
+        "readerLabel": "情報通信関係費",
+        "subtitle": "固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計",
+        "hook": "情報通信関係費が最も多い都市は？"
       }
     ]
   }
@@ -854,11 +856,12 @@ export const HOME_FEATURED_PROMINENCE: ReadonlyArray<HomeFeaturedProminence> =
     "order": 7
   },
   {
-    "rankingKey": "fishery-species-catch-bonito",
-    "title": "カツオ漁獲量",
-    "readerLabel": "カツオ漁獲量",
-    "hook": "カツオ漁獲量が最も多い県は？",
-    "categoryKey": "agriculture",
+    "rankingKey": "local-allocation-tax-prefecture",
+    "title": "地方交付税",
+    "readerLabel": "地方交付税",
+    "subtitle": "都道府県財政",
+    "hook": "地方交付税が最も多い県は？",
+    "categoryKey": "administrativefinancial",
     "order": 8
   }
 ];
@@ -873,29 +876,29 @@ export const HOME_FEATURED_PROMINENCE: ReadonlyArray<HomeFeaturedProminence> =
 export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   [
   "total-area-excluding-northern-territories-and-takeshima",
-  "annual-sunshine-duration",
   "habitable-area",
-  "area-ratio-of-total",
+  "annual-precipitation-days",
+  "annual-sunshine-duration",
   "average-temperature",
-  "major-lake-area",
+  "habitable-area-ratio",
   "births",
   "total-population",
   "young-population-ratio",
   "births-third-child-plus",
   "population-density-per-km2-inhabitable-area",
-  "average-age-of-first-marriage-wife",
+  "single-mother-households",
   "turnover-rate",
   "employed-people-ratio-primary",
-  "employed-persons-mainly-working",
+  "employed-persons",
   "labor-force-population-city",
   "workers-by-place-of-work",
   "workers-in-own-municipality",
   "fishery-species-catch-bonito",
   "fishery-species-catch-mackerel",
-  "fishery-species-catch-pacific-saury",
   "fishery-species-catch-snow-crab",
   "fishery-species-catch-tuna",
-  "fishery-species-catch-yellowtail",
+  "food-self-sufficiency-rate-calorie",
+  "agricultural-output",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
@@ -909,23 +912,23 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "manufacturing-establishment-site-area",
   "restaurant-count",
   "natto-consumption-expenditure",
+  "per-taxpayer-taxable-income",
   "bread-consumption-quantity",
   "pork-consumption-quantity",
-  "rice-consumption-quantity",
   "icecream-consumption-expenditure",
   "bread-consumption-expenditure",
   "new-condo-starts",
   "new-housing-starts",
   "new-owner-occupied-starts",
-  "new-rental-starts",
   "ordinary-construction-expenses-prefecture",
   "floor-area-per-dwelling-owner",
+  "owner-occupied-housing-ratio",
   "final-disposal-site-remaining-capacity",
   "gasoline-sales-volume",
   "electricity-generation-capacity",
-  "utilities-expenditure-ratio-multi-person-households",
   "electricity-demand",
-  "wind-power-turbine-count",
+  "wind-power-capacity",
+  "utilities-expenditure-ratio-multi-person-households",
   "room-utilization-rate",
   "kei-car-count",
   "moped-count",
@@ -935,40 +938,40 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "avg-height-high-school-2nd-male",
   "elementary-school-children-count",
   "junior-high-school-students-count",
-  "high-school-count",
   "elementary-school-count",
-  "junior-high-school-count",
+  "high-school-count",
+  "high-school-students",
   "local-allocation-tax-prefecture",
-  "local-bonds-prefecture",
+  "municipal-general-administration-staff",
+  "local-tax-prefecture",
   "national-treasury-disbursement-prefecture",
   "public-assistance-purpose-expense-municipal",
   "avg-salary-police-prefecture",
-  "municipal-general-administration-staff",
   "garbage-total-output",
   "police-officer-count",
+  "waste-recycling-rate",
   "drug-enforcement-arrest-count",
   "fire-deaths-per-100k",
-  "garbage-final-disposal",
-  "serious-crime-per-100k",
-  "general-hospital-count",
-  "physical-disability-certificates-issued",
+  "fire-department-count-per-100-km2",
+  "households-on-public-assistance",
   "psychiatric-bed-count",
   "death-count",
-  "households-on-public-assistance",
+  "general-hospital-count",
+  "nhi-insured-persons",
   "nursery-waiting-children-count",
   "resident-foreigner-china",
   "road-expressway-length",
   "main-road-paving-rate",
-  "port-cargo-export",
   "port-container-count",
-  "sewage-flush-toilet-population",
+  "commuters-to-other-prefecture",
   "water-supply-population",
+  "water-supply-annual-volume",
   "public-phone-count",
   "post-office-count",
   "telephone-subscription-count",
   "transport-communication-expenditure-ratio-multi-person-households",
-  "information-private-employees",
-  "information-private-establishments"
+  "information-private-establishments",
+  "information-communication-expenditure"
 ];
 
 /**
@@ -979,21 +982,21 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
  */
 export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   {
-  "active-job-opening-ratio": 0.7563,
+  "active-job-opening-ratio": 0.7,
   "agricultural-output": 0.8313,
-  "ambulance-hospital-arrival-time": 0.6875,
+  "ambulance-hospital-arrival-time": 0.6313,
   "annual-income-per-household": 0.4438,
   "annual-precipitation": 0.775,
-  "annual-sunshine-duration": 0.8875,
+  "annual-sunshine-duration": 0.8313,
   "average-age-of-first-marriage-husband": 0.6287,
-  "average-age-of-first-marriage-wife": 0.8675,
+  "average-age-of-first-marriage-wife": 0.8113,
   "average-height-high-school-second-grade-female": 0.8175,
   "average-relative-humidity": 0.55,
   "average-temperature": 0.8313,
   "average-weight-high-school-second-grade-female": 0.705,
   "average-weight-high-school-second-grade-male": 0.48,
   "avg-height-high-school-2nd-male": 1,
-  "beef-cattle-count": 0.6313,
+  "beef-cattle-count": 0.575,
   "beef-consumption-quantity": 0.8841,
   "certified-childcare-center-count-per-100k-0-5": 0.6725,
   "chicken-consumption-expenditure": 0.775,
@@ -1001,38 +1004,38 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "cleaning-shop-count-per-100k": 0.775,
   "consumer-price-difference-index-housing": 0.7325,
   "consumer-price-difference-index-overall": 0.7325,
-  "consumption-expenditure-multi-person-households-per-month": 0.8313,
+  "consumption-expenditure-multi-person-households-per-month": 0.775,
   "criminal-arrest-rate": 0.7188,
   "crude-birth-rate": 0.8313,
   "crude-death-rate": 0.55,
   "cultivated-land-area-ratio": 0.55,
-  "culture-recreation-expenditure-ratio-multi-person-households": 0.8313,
-  "current-savings-balance-multi-person-households": 0.2688,
-  "dairy-cattle-count": 0.6875,
-  "education-expenditure-ratio-multi-person-households": 0.775,
-  "elderly-couple-only-household-ratio": 0.6092,
+  "culture-recreation-expenditure-ratio-multi-person-households": 0.775,
+  "current-savings-balance-multi-person-households": 0.3251,
+  "dairy-cattle-count": 0.6313,
+  "education-expenditure-ratio-multi-person-households": 0.7188,
+  "elderly-couple-only-household-ratio": 0.5529,
   "employee-ratio-10-29-employee-establishments-private": 0.4762,
   "engel-coefficient": 0.8278,
-  "female-scheduled-earnings": 0.6113,
+  "female-scheduled-earnings": 0.5551,
   "final-energy-consumption-per-capita": 0.5164,
-  "financial-debt-balance": 0.3875,
+  "financial-debt-balance": 0.3313,
   "floor-area-per-dwelling-owner": 0.785,
   "food-expenditure-ratio-multi-person-households": 0.6625,
   "food-self-sufficiency-rate-calorie": 0.8566,
   "forest-area-ratio": 0.4049,
-  "fresh-udon-soba-consumption-expenditure": 0.775,
+  "fresh-udon-soba-consumption-expenditure": 0.7188,
   "future-population-change-rate-2050": 0.5188,
-  "gas-station-count-per-100km": 0.7188,
+  "gas-station-count-per-100km": 0.6625,
   "green-tea-consumption-expenditure": 0.7188,
   "healthy-life-expectancy-female": 0.6288,
-  "healthy-life-expectancy-male": 0.5026,
-  "households": 0.7351,
-  "kindergarten-count-per-100k-3-5": 0.775,
+  "healthy-life-expectancy-male": 0.5588,
+  "households": 0.6788,
+  "kindergarten-count-per-100k-3-5": 0.6487,
   "layer-hen-count": 0.575,
   "library-count-per-million": 0.6675,
   "life-expectancy-0-female": 0.6162,
   "life-expectancy-0-male": 0.5462,
-  "male-scheduled-earnings": 0.4988,
+  "male-scheduled-earnings": 0.4426,
   "manufacturing-establishments": 0.9437,
   "manufacturing-industry-added-value": 0.8313,
   "manufacturing-shipment-amount": 1,
@@ -1042,10 +1045,10 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "museum-count-per-million": 0.7789,
   "nature-park-area-ratio": 0.55,
   "owner-occupied-housing-ratio": 0.785,
-  "per-capita-prefectural-income-h27": 0.565,
-  "pig-count": 0.6875,
+  "per-capita-prefectural-income-h27": 0.635,
+  "pig-count": 0.6313,
   "population-density-per-km2-total-area": 0.8313,
-  "residential-land-price-change-rate": 0.6625,
+  "residential-land-price-change-rate": 0.6063,
   "rice-harvest-volume": 0.6487,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.7188,
@@ -1053,7 +1056,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "salt-intake-male-age-adjusted": 0.3863,
   "self-financing-ratio": 0.5313,
   "sewage-treatment-coverage-rate": 0.6313,
-  "sex-ratio-total": 0.5413,
+  "sex-ratio-total": 0.6113,
   "single-person-household-ratio": 0.7287,
   "suicide-rate-per-100k": 0.5308,
   "taxpayer-ratio-per-pref-resident": 0.55,
@@ -1061,12 +1064,12 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "total-fertility-rate": 0.775,
   "total-overnight-guests": 0.7601,
   "total-overnight-guests-foreign": 0.7039,
-  "total-population": 1,
-  "total-production-in-the-prefecture": 0.6276,
+  "total-population": 0.9437,
+  "total-production-in-the-prefecture": 0.5713,
   "traffic-accident-count": 0.775,
   "transport-communication-expenditure-ratio-multi-person-households": 0.7188,
   "unemployment-rate": 0.7287,
-  "vegetable-intake-female-age-adjusted": 0.4988,
-  "vegetable-intake-male-age-adjusted": 0.4425,
-  "water-supply-population-ratio-2012on": 0.5159
+  "vegetable-intake-female-age-adjusted": 0.4425,
+  "vegetable-intake-male-age-adjusted": 0.3863,
+  "water-supply-population-ratio-2012on": 0.4459
 };

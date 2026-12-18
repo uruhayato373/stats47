@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "week": "2026-W49",
-  "asOf": "2026-12-06",
-  "generatedAt": "2026-12-12T09:09:32.832Z",
+  "week": "2026-W50",
+  "asOf": "2026-12-13",
+  "generatedAt": "2026-12-18T21:28:10.071Z",
   "sources": {
     "ga4": {
       "status": "ok",
-      "periodStart": "2026-11-08",
-      "periodEnd": "2026-12-05",
+      "periodStart": "2026-11-15",
+      "periodEnd": "2026-12-12",
       "detail": "transitions=ok landing=ok events=ok pages-clean=ok"
     },
     "customDimensions": {
@@ -21,15 +21,15 @@
     },
     "improvements": {
       "status": "ok",
-      "detail": "active 15 件"
+      "detail": "active 16 件"
     },
     "effectVerdicts": {
       "status": "ok",
-      "detail": "verdicts-2026-W49.json"
+      "detail": "verdicts-2026-W50.json"
     }
   },
   "kpiTree": {
-    "compareWeek": "2026-W45",
+    "compareWeek": "2026-W46",
     "nodes": [
       {
         "id": "weekly-revenue",
@@ -40,11 +40,11 @@
         "unit": "円/月換算",
         "source": "data/",
         "focus": false,
-        "status": "partial",
-        "value": null,
+        "status": "ok",
+        "value": "1101",
         "previous": null,
-        "note": "判定できた分 ¥1,197。note 判定不能 (2026-10 の締め額が読めない) / A8 判定不能 (認証切れ。再ログインが必要)",
-        "compareWeek": "2026-W45",
+        "note": "Kindle 判定不能 (日別の観測 1/7 日) / 楽天 判定不能 (最終記録 2026-12-02 が 11 日前 (上限 10 日)。週次レビューで記録する)",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -59,8 +59,8 @@
         "status": "unmeasurable",
         "value": null,
         "previous": null,
-        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note 判定不能（2026-10 の締め額が読めない）",
-        "compareWeek": "2026-W45",
+        "note": "KDP 判定不能（日別の観測 1/7 日） / note ¥0・0 件（日別の明細 7 日分）",
+        "compareWeek": "2026-W46",
         "improvements": [
           "MUNI-PRODUCT-CARD-EFFECT-01",
           "PRODUCT-REFERRAL-OBS-01"
@@ -81,9 +81,9 @@
         },
         "focus": true,
         "status": "ok",
-        "value": "15344",
-        "previous": "18592",
-        "compareWeek": "2026-W45",
+        "value": "13228",
+        "previous": "19931",
+        "compareWeek": "2026-W46",
         "improvements": [
           "OPENDATA-RANKING-EFFECT-01",
           "OPENDATA-NDB-EFFECT-01",
@@ -93,7 +93,8 @@
           "MUNI-AI-CONTENT-OBS-03",
           "AREA-THEME-COMMENTARY-OBS-01",
           "AREA-THEME-COMMENTARY-OBS-02",
-          "MUNI-CITY-PAGE-SNIPPET-OBS-01"
+          "MUNI-CITY-PAGE-SNIPPET-OBS-01",
+          "CULTURE-RANKINGS-EFFECT-01"
         ]
       },
       {
@@ -111,9 +112,9 @@
         },
         "focus": true,
         "status": "ok",
-        "value": "51947",
-        "previous": "56533",
-        "compareWeek": "2026-W45",
+        "value": "46155",
+        "previous": "60944",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -126,10 +127,10 @@
         "source": "data/adsense/history.csv + data/ga4/history-finalized7d.csv",
         "focus": false,
         "status": "ok",
-        "value": "74.5",
-        "previous": "20",
-        "note": "28 日の AdSense 収益 ¥3,871",
-        "compareWeek": "2026-W45",
+        "value": "89.1",
+        "previous": "30.2",
+        "note": "28 日の AdSense 収益 ¥4,114",
+        "compareWeek": "2026-W46",
         "improvements": [
           "ADSENSE-PLACEMENT-01",
           "ADSENSE-DESKTOP-AUTOADS-01"
@@ -145,28 +146,12 @@
         "source": "GA4 internal-transitions.csv (referrer 集計)",
         "focus": true,
         "status": "ok",
-        "value": "7.3%",
-        "previous": "7.2%",
-        "compareWeek": "2026-W48",
+        "value": "8.1%",
+        "previous": "7.3%",
+        "compareWeek": "2026-W49",
         "improvements": [
           "RELATED-ARTICLES-EFFECT-01"
         ]
-      },
-      {
-        "id": "affiliate-yield",
-        "label": "アフィリエイト収益効率",
-        "tier": "driver",
-        "cadence": "weekly",
-        "measurementStatus": "partially-measured",
-        "unit": "円/1,000 viewable imp",
-        "source": "GA4 ga4-affiliate-history.csv + ASP 確定成果",
-        "focus": false,
-        "status": "stale",
-        "value": "GA4 7日 imp 48・click 0",
-        "previous": null,
-        "note": "最終観測 2026-11-28。収益効率 (確定収益/1,000 imp) は ASP 成果と合わせて NSM 節で判定する",
-        "compareWeek": "2026-W45",
-        "improvements": []
       },
       {
         "id": "work-context-sessions",
@@ -178,9 +163,9 @@
         "source": "GA4 landing-context.csv",
         "focus": true,
         "status": "ok",
-        "value": "4052",
-        "previous": "4717",
-        "compareWeek": "2026-W45",
+        "value": "3305",
+        "previous": "5872",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -194,9 +179,9 @@
         "focus": false,
         "status": "ok",
         "value": "100.0% (2655/2655)",
-        "previous": "87.4%",
+        "previous": "100.0%",
         "note": "監査 2026-12-11",
-        "compareWeek": "2026-W48",
+        "compareWeek": "2026-W49",
         "improvements": []
       },
       {
@@ -209,9 +194,9 @@
         "source": "data/{psi,cloudflare}/history.csv",
         "focus": false,
         "status": "ok",
-        "value": "PSI モバイル中央値 61・Workers error 0.0%",
+        "value": "PSI モバイル中央値 66.5・Workers error 0.0%",
         "previous": null,
-        "compareWeek": "2026-W45",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -224,9 +209,9 @@
         "source": "data/cloudflare/ + claude-usage/history.csv",
         "focus": false,
         "status": "ok",
-        "value": "閾値違反 15 件・R2 保存 86.312 GB",
+        "value": "閾値違反 0 件・R2 保存 66.57 GB",
         "previous": null,
-        "compareWeek": "2026-W45",
+        "compareWeek": "2026-W46",
         "improvements": [
           "CF-CPU-URL-01"
         ]
@@ -240,11 +225,11 @@
         "unit": "%",
         "source": "GSC 送信済みページの週次記録 (gsc.coverage-submitted)",
         "focus": false,
-        "status": "ok",
+        "status": "stale",
         "value": "86.8%",
         "previous": "84.6%",
-        "note": "2026-W49・登録済み 8,189・未登録 1,249",
-        "compareWeek": "2026-W45",
+        "note": "2026-W49・登録済み 8,189・未登録 1,249・最終取得 2026-12-02",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -257,15 +242,15 @@
         "source": "data/measurement-cycle/latest.json",
         "focus": false,
         "status": "degraded",
-        "value": "7/11",
+        "value": "8/11",
         "previous": null,
-        "note": "欠測・古い・認証切れ: affiliate, sns, a8(auth_required), gsc(auth_required)",
-        "compareWeek": "2026-W45",
+        "note": "欠測・古い・認証切れ: affiliate, sns, note(report_incomplete)",
+        "compareWeek": "2026-W46",
         "improvements": []
       }
     ],
     "improvements": {
-      "active": 3,
+      "active": 4,
       "maxActive": 5,
       "unlinked": [],
       "noTarget": [
@@ -282,7 +267,8 @@
         "AREA-THEME-COMMENTARY-OBS-02",
         "MUNI-CITY-PAGE-SNIPPET-OBS-01",
         "MUNI-PRODUCT-CARD-EFFECT-01",
-        "PRODUCT-REFERRAL-OBS-01"
+        "PRODUCT-REFERRAL-OBS-01",
+        "CULTURE-RANKINGS-EFFECT-01"
       ]
     },
     "focusWithoutImprovements": [
@@ -291,7 +277,7 @@
     ]
   },
   "engine": {
-    "verdictsWeek": "2026-W49",
+    "verdictsWeek": "2026-W50",
     "byDomain": {
       "adsense": {
         "subjects": 1,
@@ -301,9 +287,17 @@
       }
     },
     "gsc": {
-      "active": 0,
+      "active": 1,
       "judgeable": 0,
-      "missing": [],
+      "missing": [
+        {
+          "id": "CULTURE-RANKINGS-EFFECT-01",
+          "missing": [
+            "[gsc-page: /path]",
+            "[target: +N clicks]"
+          ]
+        }
+      ],
       "outOfScope": [
         "OPENDATA-RANKING-EFFECT-01",
         "OPENDATA-NDB-EFFECT-01",
@@ -320,51 +314,45 @@
   "operations": {
     "psi": {
       "status": "ok",
-      "latestDate": "2026-12-04",
+      "latestDate": "2026-12-12",
       "daysInWindow": 1,
-      "mobileMedianScore": 61,
-      "urlsWithErrors": 25,
-      "urlsMeasured": 38,
+      "mobileMedianScore": 66.5,
+      "urlsWithErrors": 48,
+      "urlsMeasured": 76,
       "measurementFailures": 0,
       "worstMobile": [
         {
           "url": "https://stats47.jp/ranking/total-population",
-          "score": 17,
-          "lcpMs": 11936
+          "score": 29,
+          "lcpMs": 10317
         },
         {
-          "url": "https://stats47.jp/ranking/future-population-change-rate-2050",
-          "score": 38,
-          "lcpMs": 4051
+          "url": "https://stats47.jp/areas/47000",
+          "score": 31,
+          "lcpMs": 4828
         },
         {
-          "url": "https://stats47.jp/",
-          "score": 47,
-          "lcpMs": 5551
+          "url": "https://stats47.jp/areas/27000",
+          "score": 34,
+          "lcpMs": 4826
         }
       ]
     },
     "cloudflare": {
       "status": "ok",
-      "latestDate": "2026-12-05",
-      "daysInWindow": 5,
-      "workersRequests": 382360,
+      "latestDate": "2026-12-13",
+      "daysInWindow": 7,
+      "workersRequests": 856610,
       "workersErrorRate": 0.0003,
-      "r2ClassAOps": 70894,
-      "r2ClassBOps": 3049211,
-      "r2EgressMb": 516166,
-      "r2StorageGb": 86.312,
-      "workersCpuMsPerDay": 19487196,
-      "workersCpuMonthlyUsd": 16.09,
+      "r2ClassAOps": 88304,
+      "r2ClassBOps": 5137679,
+      "r2EgressMb": 998696,
+      "r2StorageGb": 66.57,
+      "workersCpuMsPerDay": null,
+      "workersCpuMonthlyUsd": null,
       "topRoutes": null,
-      "violationsBySeverity": {
-        "info": 15
-      },
-      "violationTitles": [
-        "R2 account storage > 18GB",
-        "stats47 bucket storage > 12.5GB",
-        "R2 egress > 5GB/日"
-      ]
+      "violationsBySeverity": {},
+      "violationTitles": []
     },
     "sns": {
       "status": "missing",
@@ -382,167 +370,167 @@
   },
   "journey": {
     "blogToRanking": {
-      "pageViews": 674,
-      "fromPageViews": 9195,
-      "rate": 0.0733
+      "pageViews": 632,
+      "fromPageViews": 7835,
+      "rate": 0.0807
     },
     "themesToRanking": {
-      "pageViews": 198,
-      "fromPageViews": 1290,
-      "rate": 0.1535
+      "pageViews": 169,
+      "fromPageViews": 1161,
+      "rate": 0.1456
     },
     "themesToBlog": {
       "pageViews": 43,
-      "fromPageViews": 1290,
-      "rate": 0.0333
+      "fromPageViews": 1161,
+      "rate": 0.037
     },
     "topCrossSection": [
       {
         "from": "search",
         "to": "ranking",
-        "pageViews": 917
+        "pageViews": 801
       },
       {
         "from": "ranking",
         "to": "search",
-        "pageViews": 839
+        "pageViews": 727
       },
       {
         "from": "blog",
         "to": "ranking",
-        "pageViews": 674
+        "pageViews": 632
       },
       {
         "from": "ranking",
         "to": "category",
-        "pageViews": 628
+        "pageViews": 573
       },
       {
         "from": "ranking",
         "to": "areas",
-        "pageViews": 560
+        "pageViews": 517
       },
       {
         "from": "category",
         "to": "ranking",
-        "pageViews": 488
+        "pageViews": 474
       },
       {
         "from": "municipalities",
         "to": "areas",
-        "pageViews": 465
+        "pageViews": 466
       },
       {
         "from": "ranking",
         "to": "blog",
-        "pageViews": 456
+        "pageViews": 457
       }
     ]
   },
   "navCoverage": {
-    "internalTransitions": 20118,
-    "navClicks": 16286,
-    "labeledClicks": 11398,
-    "coverage": 0.5666,
-    "unlabeledShare": 0.3001,
+    "internalTransitions": 17439,
+    "navClicks": 13544,
+    "labeledClicks": 10719,
+    "coverage": 0.6147,
+    "unlabeledShare": 0.2086,
     "topUnlabeled": [
       {
         "label": "ranking",
-        "clicks": 1800
-      },
-      {
-        "label": "municipalities",
-        "clicks": 761
-      },
-      {
-        "label": "geo",
-        "clicks": 582
+        "clicks": 1478
       },
       {
         "label": "areas",
-        "clicks": 490
+        "clicks": 434
       },
       {
         "label": "themes",
-        "clicks": 427
+        "clicks": 300
+      },
+      {
+        "label": "municipalities",
+        "clicks": 190
       },
       {
         "label": "home",
-        "clicks": 261
+        "clicks": 154
       },
       {
         "label": "blog",
-        "clicks": 219
+        "clicks": 131
       },
       {
-        "label": "api",
-        "clicks": 151
+        "label": "survey",
+        "clicks": 56
+      },
+      {
+        "label": "category",
+        "clicks": 28
       }
     ]
   },
   "workContext": {
     "baseline": {
-      "sessions": 16076,
-      "desktopShare": 0.547,
-      "workdayHoursShare": 0.5
+      "sessions": 14020,
+      "desktopShare": 0.539,
+      "workdayHoursShare": 0.494
     },
-    "qualifyingSessions": 4052,
+    "qualifyingSessions": 3305,
     "top": [
       {
         "landingPage": "/",
-        "sessions": 497,
-        "desktopShare": 0.857,
-        "workdayHoursShare": 0.55,
-        "avgEngagementSec": 110.5
+        "sessions": 399,
+        "desktopShare": 0.854,
+        "workdayHoursShare": 0.546,
+        "avgEngagementSec": 96.3
       },
       {
         "landingPage": "/ranking/habitable-area-ratio",
-        "sessions": 239,
-        "desktopShare": 0.833,
-        "workdayHoursShare": 0.983,
-        "avgEngagementSec": 43.4
+        "sessions": 183,
+        "desktopShare": 0.825,
+        "workdayHoursShare": 0.989,
+        "avgEngagementSec": 44.8
       },
       {
         "landingPage": "/ranking/inbound-visitors-by-destination",
-        "sessions": 310,
-        "desktopShare": 0.735,
-        "workdayHoursShare": 0.626,
-        "avgEngagementSec": 71.1
-      },
-      {
-        "landingPage": "/blog/automotive-industry-transformation-map",
-        "sessions": 227,
-        "desktopShare": 0.855,
-        "workdayHoursShare": 0.704,
-        "avgEngagementSec": 49.6
+        "sessions": 283,
+        "desktopShare": 0.763,
+        "workdayHoursShare": 0.587,
+        "avgEngagementSec": 72.1
       },
       {
         "landingPage": "/geo/datasets/A52",
-        "sessions": 139,
-        "desktopShare": 0.986,
+        "sessions": 120,
+        "desktopShare": 0.983,
         "workdayHoursShare": 0.815,
-        "avgEngagementSec": 68.9
+        "avgEngagementSec": 64.3
       },
       {
-        "landingPage": "/ranking",
-        "sessions": 112,
-        "desktopShare": 0.929,
-        "workdayHoursShare": 0.633,
-        "avgEngagementSec": 127.4
+        "landingPage": "/blog/automotive-industry-transformation-map",
+        "sessions": 109,
+        "desktopShare": 0.844,
+        "workdayHoursShare": 0.678,
+        "avgEngagementSec": 62.4
       },
       {
         "landingPage": "/ranking/agricultural-output",
-        "sessions": 107,
+        "sessions": 108,
         "desktopShare": 0.944,
-        "workdayHoursShare": 0.615,
-        "avgEngagementSec": 80.4
+        "workdayHoursShare": 0.585,
+        "avgEngagementSec": 79.3
       },
       {
-        "landingPage": "/ranking/specific-health-checkup-participation-rate",
-        "sessions": 138,
-        "desktopShare": 0.71,
-        "workdayHoursShare": 0.621,
-        "avgEngagementSec": 39.6
+        "landingPage": "/ranking",
+        "sessions": 93,
+        "desktopShare": 0.914,
+        "workdayHoursShare": 0.627,
+        "avgEngagementSec": 122.4
+      },
+      {
+        "landingPage": "/blog/rice-harvest-volume-prefecture-gap",
+        "sessions": 78,
+        "desktopShare": 0.846,
+        "workdayHoursShare": 0.69,
+        "avgEngagementSec": 87.3
       }
     ]
   },
@@ -551,13 +539,19 @@
     "groups": []
   },
   "adminAudit": {
-    "previousWeek": "2026-W48",
-    "customDimensions": null,
-    "keyEvents": null,
+    "previousWeek": "2026-W49",
+    "customDimensions": {
+      "added": [],
+      "removed": []
+    },
+    "keyEvents": {
+      "added": [],
+      "removed": []
+    },
     "problems": []
   },
   "improvements": {
-    "active": 15,
+    "active": 16,
     "overdue": []
   }
 }
