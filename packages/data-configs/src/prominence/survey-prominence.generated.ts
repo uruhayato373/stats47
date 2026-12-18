@@ -51,7 +51,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "accommodation-survey": {
-    "categoryKey": "tourism",
+    "categoryKey": "educationsports",
     "representatives": [
       {
         "rankingKey": "total-overnight-guests",
@@ -128,7 +128,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "agriculture-forestry-census": {
-    "categoryKey": "agriculture",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "agricultural-farm-count",
@@ -148,7 +148,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "agriculture-management-survey": {
-    "categoryKey": "agriculture",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "total-farm-household-income",
@@ -259,7 +259,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "census": {
-    "categoryKey": "population",
+    "categoryKey": "laborwage",
     "representatives": [
       {
         "rankingKey": "unmarried-ratio-male-40-44",
@@ -349,7 +349,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "commercial-statistics": {
-    "categoryKey": "commercial",
+    "categoryKey": "infrastructure",
     "representatives": [
       {
         "rankingKey": "book-magazine-retail-annual-sales",
@@ -409,7 +409,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "construction-work-statistics": {
-    "categoryKey": "construction",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "construction-industry-count",
@@ -500,7 +500,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "economic-census-activity": {
-    "categoryKey": "commercial",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -522,7 +522,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "economic-census-basic": {
-    "categoryKey": "commercial",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "number-of-establishments-economic-census-basic-survey",
@@ -578,6 +578,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "electricity-demand",
         "title": "電力需要量",
         "readerLabel": "電力需要量"
+      },
+      {
+        "rankingKey": "lighting-electricity-consumption",
+        "title": "電灯使用電力量",
+        "readerLabel": "電灯使用電力量"
       }
     ]
   },
@@ -659,7 +664,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "establishment-enterprise-census": {
-    "categoryKey": "commercial",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "number-of-establishments-establishment-corporate-statistics",
@@ -786,7 +791,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "fixed-asset-tax-land-statistics": {
-    "categoryKey": "administrativefinancial",
+    "categoryKey": "landweather",
     "representatives": [
       {
         "rankingKey": "total-assessed-land-area",
@@ -801,10 +806,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "課税対象土地"
       },
       {
-        "rankingKey": "total-assessed-land-area-ratio-field",
-        "title": "評価総地積割合",
-        "readerLabel": "評価総地積割合",
-        "subtitle": "畑"
+        "rankingKey": "assessed-residential-land-area",
+        "title": "評価総地積",
+        "readerLabel": "評価総地積",
+        "subtitle": "宅地"
       }
     ]
   },
@@ -829,7 +834,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "foreign-residents-statistics": {
-    "categoryKey": "international",
+    "categoryKey": "population",
     "representatives": [
       {
         "rankingKey": "resident-foreigner-population",
@@ -899,6 +904,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "air-cargo-transport",
         "title": "航空貨物輸送量",
         "readerLabel": "航空貨物輸送量"
+      },
+      {
+        "rankingKey": "jr-freight-shipped-excl-container",
+        "title": "ＪＲ貨物発送量",
+        "readerLabel": "ＪＲ貨物発送量",
+        "subtitle": "コンテナを除く"
       }
     ]
   },
@@ -1018,7 +1029,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "housing-land-survey": {
-    "categoryKey": "construction",
+    "categoryKey": "infrastructure",
     "representatives": [
       {
         "rankingKey": "owner-occupied-housing-ratio",
@@ -1084,13 +1095,25 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "industrial-statistics": {
-    "categoryKey": "energy",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "industrial-water-usage",
         "title": "工業用水量",
         "readerLabel": "工業用水量",
         "subtitle": "総数"
+      },
+      {
+        "rankingKey": "industrial-water-volume-freshwater",
+        "title": "工業用水量",
+        "readerLabel": "工業用水量",
+        "subtitle": "淡水"
+      },
+      {
+        "rankingKey": "industrial-water-volume-seawater",
+        "title": "工業用水量",
+        "readerLabel": "工業用水量",
+        "subtitle": "海水"
       }
     ]
   },
@@ -1230,11 +1253,22 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "後期高齢者医療費",
         "readerLabel": "後期高齢者医療費",
         "subtitle": "被保険者1人当たり"
+      },
+      {
+        "rankingKey": "late-stage-elderly-insured-count",
+        "title": "後期高齢者医療被保険者数",
+        "readerLabel": "後期高齢者医療被保険者数"
+      },
+      {
+        "rankingKey": "late-stage-elderly-medical-expenses",
+        "title": "後期高齢者医療費",
+        "readerLabel": "後期高齢者医療費",
+        "subtitle": "総数"
       }
     ]
   },
   "life-insurance-business-statistics": {
-    "categoryKey": "economy",
+    "categoryKey": "safetyenvironment",
     "representatives": [
       {
         "rankingKey": "private-life-insurance-contracts",
@@ -1247,6 +1281,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "民間生命保険保険金額",
         "readerLabel": "民間生命保険保険金額",
         "subtitle": "1契約当たり"
+      },
+      {
+        "rankingKey": "private-life-insurance-in-force-amount",
+        "title": "民間生命保険保有契約保険金額",
+        "readerLabel": "民間生命保険保有契約保険金額",
+        "subtitle": "総数"
       }
     ]
   },
@@ -1260,16 +1300,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "女性 0歳時点（平均寿命）"
       },
       {
+        "rankingKey": "life-expectancy-at-birth-male",
+        "title": "平均余命",
+        "readerLabel": "平均余命",
+        "subtitle": "0歳・男"
+      },
+      {
         "rankingKey": "life-expectancy-0-male",
         "title": "平均余命",
         "readerLabel": "平均余命",
         "subtitle": "男性 0歳時点（平均寿命）"
-      },
-      {
-        "rankingKey": "life-expectancy-65-male",
-        "title": "平均余命",
-        "readerLabel": "平均余命",
-        "subtitle": "男性 65歳時点"
       }
     ]
   },
@@ -1489,7 +1529,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "local-tax": {
-    "categoryKey": "tourism",
+    "categoryKey": "infrastructure",
     "representatives": [
       {
         "rankingKey": "per-taxpayer-taxable-income",
@@ -1523,6 +1563,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "long-term-care-certified-persons",
         "title": "要支援・要介護認定者数",
         "readerLabel": "要支援・要介護認定者数"
+      },
+      {
+        "rankingKey": "facility-care-service-benefit-cost",
+        "title": "施設介護サービス介護給付",
+        "readerLabel": "施設介護サービス介護給付",
+        "subtitle": "費用額"
       }
     ]
   },
@@ -1601,6 +1647,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "hire-taxi-operators",
         "title": "ハイヤー・タクシー事業者",
         "readerLabel": "ハイヤー・タクシー事業者"
+      },
+      {
+        "rankingKey": "general-warehouse-annual-inbound",
+        "title": "普通営業倉庫年間入庫量",
+        "readerLabel": "普通営業倉庫年間入庫量"
       }
     ]
   },
@@ -1693,16 +1744,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "人口千人当たり"
       },
       {
+        "rankingKey": "nhi-insured-persons",
+        "title": "国民健康保険被保険者数",
+        "readerLabel": "国民健康保険被保険者数",
+        "subtitle": "総数"
+      },
+      {
         "rankingKey": "national-health-insurance-medical-expense-per-person",
         "title": "国民健康保険診療費",
         "readerLabel": "国民健康保険診療費",
         "subtitle": "被保険者1人当たり"
-      },
-      {
-        "rankingKey": "national-health-insurance-visit-rate-per-1000",
-        "title": "国民健康保険受診率",
-        "readerLabel": "国民健康保険受診率",
-        "subtitle": "被保険者千人当たり"
       }
     ]
   },
@@ -1762,6 +1813,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "national-medical-expense-per-person",
         "title": "1人当たりの国民医療費",
         "readerLabel": "1人当たりの国民医療費"
+      },
+      {
+        "rankingKey": "medical-expenses-per-capita",
+        "title": "1人当たりの医療費",
+        "readerLabel": "1人当たりの医療費"
       }
     ]
   },
@@ -2129,7 +2185,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "prefectural-land-price-survey": {
-    "categoryKey": "construction",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "standard-price-change-rate-residential",
@@ -2290,15 +2346,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "population",
     "representatives": [
       {
+        "rankingKey": "resident-registry-households-japanese",
+        "title": "住民基本台帳世帯数",
+        "readerLabel": "住民基本台帳世帯数",
+        "subtitle": "日本人"
+      },
+      {
         "rankingKey": "resident-registry-population-japanese",
         "title": "住民基本台帳の日本人人口",
         "readerLabel": "住民基本台帳の日本人人口",
         "subtitle": "総数"
       },
       {
-        "rankingKey": "foreign-resident-population",
-        "title": "住民基本台帳人口（外国人）",
-        "readerLabel": "住民基本台帳人口（外国人）"
+        "rankingKey": "resident-registry-population-total",
+        "title": "住民基本台帳の総人口",
+        "readerLabel": "住民基本台帳の総人口"
       }
     ]
   },
@@ -2426,6 +2488,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "6次産業農業生産関連事業体年間販売金額",
         "readerLabel": "6次産業農業生産関連事業体年間販売金額",
         "subtitle": "農産加工"
+      },
+      {
+        "rankingKey": "sixth-industry-entities-farm-direct-sales-outlets",
+        "title": "6次産業農業生産関連事業体数",
+        "readerLabel": "6次産業農業生産関連事業体数",
+        "subtitle": "農産物直売所"
       }
     ]
   },
@@ -2916,7 +2984,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "workers-compensation-annual-report": {
-    "categoryKey": "safetyenvironment",
+    "categoryKey": "socialsecurity",
     "representatives": [
       {
         "rankingKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
@@ -2927,6 +2995,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "workers-compensation-insurance-benefits-rate",
         "title": "労働者災害補償保険給付率",
         "readerLabel": "労働者災害補償保険給付率"
+      },
+      {
+        "rankingKey": "workers-compensation-insurance-benefit-amount",
+        "title": "労働者災害補償保険給付支給額",
+        "readerLabel": "労働者災害補償保険給付支給額"
       }
     ]
   },

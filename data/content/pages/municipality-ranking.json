@@ -2778,6 +2778,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:floor-area-per-owner-occupied-dwelling",
+      "kind": "municipality-ranking",
+      "key": "floor-area-per-owner-occupied-dwelling",
+      "title": "持ち家の1住宅当たり延べ面積の市区町村ランキング",
+      "href": "/municipalities/ranking/floor-area-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:floor-area-per-rented-dwelling",
+      "kind": "municipality-ranking",
+      "key": "floor-area-per-rented-dwelling",
+      "title": "借家の1住宅当たり延べ面積の市区町村ランキング",
+      "href": "/municipalities/ranking/floor-area-per-rented-dwelling",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:floor-heating-ownership-multi-person-households",
       "kind": "municipality-ranking",
       "key": "floor-heating-ownership-multi-person-households",
@@ -4504,6 +4520,14 @@
       "title": "国民健康保険給付金額の市区町村ランキング",
       "href": "/municipalities/ranking/national-health-insurance-benefits",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-consultation-rate",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-consultation-rate",
+      "title": "国民健康保険被保険者受診率の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-consultation-rate",
+      "published": false
     },
     {
       "id": "municipality-ranking:national-health-insurance-medical-cost-count-treatment",
@@ -7226,6 +7250,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:rooms-per-owner-occupied-dwelling",
+      "kind": "municipality-ranking",
+      "key": "rooms-per-owner-occupied-dwelling",
+      "title": "1住宅当たり居住室数の市区町村ランキング",
+      "href": "/municipalities/ranking/rooms-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rooms-per-rented-dwelling",
+      "kind": "municipality-ranking",
+      "key": "rooms-per-rented-dwelling",
+      "title": "1住宅当たり居住室数の市区町村ランキング",
+      "href": "/municipalities/ranking/rooms-per-rented-dwelling",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:row-houses",
       "kind": "municipality-ranking",
       "key": "row-houses",
@@ -7864,6 +7904,22 @@
       "title": "1世帯当たり畳数（普通世帯）の市区町村ランキング",
       "href": "/municipalities/ranking/tatami-per-ordinary-household",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:tatami-per-owner-occupied-dwelling",
+      "kind": "municipality-ranking",
+      "key": "tatami-per-owner-occupied-dwelling",
+      "title": "持ち家の1住宅当たり居住室の畳数の市区町村ランキング",
+      "href": "/municipalities/ranking/tatami-per-owner-occupied-dwelling",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tatami-per-rented-dwelling",
+      "kind": "municipality-ranking",
+      "key": "tatami-per-rented-dwelling",
+      "title": "借家の1住宅当たり居住室の畳数の市区町村ランキング",
+      "href": "/municipalities/ranking/tatami-per-rented-dwelling",
+      "published": false
     },
     {
       "id": "municipality-ranking:taxable-income-total",

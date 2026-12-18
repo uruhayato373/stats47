@@ -2,8 +2,1005 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "primary-activity-avg-time-female",
+      "pageId": "ranking:primary-activity-avg-time-female",
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010213",
+          "filters": {
+            "cdCat01": "#M01102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010213",
+          "cdCat01": "#M01102"
+        },
+        "derived": false,
+        "configHash": "7ada2542dd36671d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-activity-avg-time-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-activity-avg-time-male",
+      "pageId": "ranking:primary-activity-avg-time-male",
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010213",
+          "filters": {
+            "cdCat01": "#M01101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010213",
+          "cdCat01": "#M01101"
+        },
+        "derived": false,
+        "configHash": "edbe69c9606675c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-activity-avg-time-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-employees-economic-census-basic",
+      "pageId": "ranking:primary-industry-employees-economic-census-basic",
+      "title": "第1次産業従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2210"
+        },
+        "derived": false,
+        "configHash": "d9d5300e4f67f9b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:primary-industry-employees-economic-census-basic",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:primary-industry-employees-economic-census-basic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-employees-establishment-enterprise-census",
+      "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
+      "title": "第1次産業従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2206"
+        },
+        "derived": false,
+        "configHash": "89a7aae79b7ebabc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-establishments-economic-census-basic",
+      "pageId": "ranking:primary-industry-establishments-economic-census-basic",
+      "title": "第1次産業事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2110"
+        },
+        "derived": false,
+        "configHash": "57141781283425f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:primary-industry-establishments-economic-census-basic",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:primary-industry-establishments-economic-census-basic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-establishments-establishment-enterprise-census",
+      "pageId": "ranking:primary-industry-establishments-establishment-enterprise-census",
+      "title": "第1次産業事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2106"
+        },
+        "derived": false,
+        "configHash": "ceaf92185e6f9703"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-industry-establishments-establishment-enterprise-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-workers",
+      "pageId": "ranking:primary-industry-workers",
+      "title": "第1次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2201"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F2201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2201"
+        },
+        "derived": false,
+        "configHash": "8fc8adf2b999c5fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:primary-industry-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-wages",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:primary-industry-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-school-commute-time-weekday",
+      "pageId": "ranking:primary-school-commute-time-weekday",
+      "title": "小学生の通勤・通学の総平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003457319",
+          "filters": {
+            "cdTab": "202108A07B06",
+            "cdCat01": "2",
+            "cdCat02": "0",
+            "cdCat03": "1",
+            "cdCat04": "0",
+            "cdCat05": "04"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003457319",
+          "cdCat01": "2",
+          "cdCat02": "0",
+          "cdCat03": "1",
+          "cdCat04": "0",
+          "cdCat05": "04",
+          "cdTab": "202108A07B06"
+        },
+        "derived": false,
+        "configHash": "62459285a36dee9e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:primary-school-commute-time-weekday",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:daily-time-use",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "daily-time-use"
+      ]
+    },
+    {
+      "metricKey": "prime-contractor-completed-construction",
+      "pageId": "ranking:prime-contractor-completed-construction",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3304"
+        },
+        "derived": false,
+        "configHash": "b21d928b450d59e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:construction-industry",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:prime-contractor-completed-construction",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:construction-industry",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "construction-industry"
+      ]
+    },
+    {
+      "metricKey": "prime-contractor-completed-construction-public",
+      "pageId": "ranking:prime-contractor-completed-construction-public",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330420"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330420"
+        },
+        "derived": false,
+        "configHash": "c049de29a346dbb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-construction-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-building",
+      "pageId": "ranking:prime-contractor-completed-work-building",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330402"
+        },
+        "derived": false,
+        "configHash": "9bba3bd1f25c3236"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-building",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-civil-engineering",
+      "pageId": "ranking:prime-contractor-completed-work-civil-engineering",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330401"
+        },
+        "derived": false,
+        "configHash": "b816d266cdb73551"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-civil-engineering",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-machinery",
+      "pageId": "ranking:prime-contractor-completed-work-machinery",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330403"
+        },
+        "derived": false,
+        "configHash": "befac29c4a84fe27"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-machinery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-private-sector",
+      "pageId": "ranking:prime-contractor-completed-work-private-sector",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330410"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330410"
+        },
+        "derived": false,
+        "configHash": "097cffa83e2642f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-private-sector",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-private-sector-building",
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-building",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330412"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330412"
+        },
+        "derived": false,
+        "configHash": "17e4fbd2d8fa5419"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-private-sector-building",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-private-sector-civil-engineering",
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-civil-engineering",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330411"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330411"
+        },
+        "derived": false,
+        "configHash": "f2ea138d6354ce0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-private-sector-civil-engineering",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prime-contractor-completed-work-private-sector-machinery",
+      "pageId": "ranking:prime-contractor-completed-work-private-sector-machinery",
+      "title": "元請完成工事高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C330413"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C330413"
+        },
+        "derived": false,
+        "configHash": "ea96daff371a0c4c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prime-contractor-completed-work-private-sector-machinery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prime-contractor-completed-work-public-sector-building",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-building",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -37,7 +1034,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-public-sector-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-civil-engineering",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -71,7 +1068,7 @@
     },
     {
       "metricKey": "prime-contractor-completed-work-public-sector-machinery",
-      "pageId": null,
+      "pageId": "ranking:prime-contractor-completed-work-public-sector-machinery",
       "title": "元請完成工事高",
       "sources": [
         {
@@ -246,7 +1243,7 @@
     },
     {
       "metricKey": "private-employees",
-      "pageId": null,
+      "pageId": "ranking:private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -293,7 +1290,7 @@
     },
     {
       "metricKey": "private-employees-company",
-      "pageId": null,
+      "pageId": "ranking:private-employees-company",
       "title": "従業者数",
       "sources": [
         {
@@ -340,7 +1337,7 @@
     },
     {
       "metricKey": "private-employees-corporate",
-      "pageId": null,
+      "pageId": "ranking:private-employees-corporate",
       "title": "従業者数",
       "sources": [
         {
@@ -387,7 +1384,7 @@
     },
     {
       "metricKey": "private-employees-individual",
-      "pageId": null,
+      "pageId": "ranking:private-employees-individual",
       "title": "従業者数",
       "sources": [
         {
@@ -434,7 +1431,7 @@
     },
     {
       "metricKey": "private-employees-non-company-corporation",
-      "pageId": null,
+      "pageId": "ranking:private-employees-non-company-corporation",
       "title": "従業者数",
       "sources": [
         {
@@ -481,7 +1478,7 @@
     },
     {
       "metricKey": "private-employees-size-1-4",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-1-4",
       "title": "従業者数",
       "sources": [
         {
@@ -528,7 +1525,7 @@
     },
     {
       "metricKey": "private-employees-size-10-29",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-10-29",
       "title": "従業者数",
       "sources": [
         {
@@ -575,7 +1572,7 @@
     },
     {
       "metricKey": "private-employees-size-30-49",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-30-49",
       "title": "従業者数",
       "sources": [
         {
@@ -622,7 +1619,7 @@
     },
     {
       "metricKey": "private-employees-size-5-9",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-5-9",
       "title": "従業者数",
       "sources": [
         {
@@ -669,7 +1666,7 @@
     },
     {
       "metricKey": "private-employees-size-50-99",
-      "pageId": null,
+      "pageId": "ranking:private-employees-size-50-99",
       "title": "従業者数",
       "sources": [
         {
@@ -934,7 +1931,7 @@
     },
     {
       "metricKey": "private-establishments",
-      "pageId": null,
+      "pageId": "ranking:private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -985,7 +1982,7 @@
     },
     {
       "metricKey": "private-establishments-company",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-company",
       "title": "事業所数",
       "sources": [
         {
@@ -1036,7 +2033,7 @@
     },
     {
       "metricKey": "private-establishments-corporate",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-corporate",
       "title": "事業所数",
       "sources": [
         {
@@ -1087,7 +2084,7 @@
     },
     {
       "metricKey": "private-establishments-individual",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-individual",
       "title": "事業所数",
       "sources": [
         {
@@ -1138,7 +2135,7 @@
     },
     {
       "metricKey": "private-establishments-non-company-corporation",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-non-company-corporation",
       "title": "事業所数",
       "sources": [
         {
@@ -1189,7 +2186,7 @@
     },
     {
       "metricKey": "private-establishments-size-1-4",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-1-4",
       "title": "事業所数",
       "sources": [
         {
@@ -1240,7 +2237,7 @@
     },
     {
       "metricKey": "private-establishments-size-10-29",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-10-29",
       "title": "事業所数",
       "sources": [
         {
@@ -1291,7 +2288,7 @@
     },
     {
       "metricKey": "private-establishments-size-30-49",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-30-49",
       "title": "事業所数",
       "sources": [
         {
@@ -1342,7 +2339,7 @@
     },
     {
       "metricKey": "private-establishments-size-5-9",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-5-9",
       "title": "事業所数",
       "sources": [
         {
@@ -1393,7 +2390,7 @@
     },
     {
       "metricKey": "private-establishments-size-50-99",
-      "pageId": null,
+      "pageId": "ranking:private-establishments-size-50-99",
       "title": "事業所数",
       "sources": [
         {
@@ -1719,7 +2716,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-amount",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-amount",
       "title": "民間生命保険保有契約保険金額",
       "sources": [
         {
@@ -1753,7 +2750,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-amount-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-amount-individual",
       "title": "民間生命保険保有契約保険金額",
       "sources": [
         {
@@ -1787,7 +2784,7 @@
     },
     {
       "metricKey": "private-life-insurance-in-force-count-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-in-force-count-individual",
       "title": "民間生命保険保有契約件数",
       "sources": [
         {
@@ -1822,7 +2819,7 @@
     },
     {
       "metricKey": "private-life-insurance-new-contract-amount-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-new-contract-amount-individual",
       "title": "民間生命保険新契約保険金額",
       "sources": [
         {
@@ -1856,7 +2853,7 @@
     },
     {
       "metricKey": "private-life-insurance-new-contract-count-individual",
-      "pageId": null,
+      "pageId": "ranking:private-life-insurance-new-contract-count-individual",
       "title": "民間生命保険新契約件数",
       "sources": [
         {
@@ -2832,7 +3829,7 @@
     },
     {
       "metricKey": "private-rented-dwellings",
-      "pageId": null,
+      "pageId": "ranking:private-rented-dwellings",
       "title": "民営借家数",
       "sources": [
         {
@@ -3403,7 +4400,7 @@
     },
     {
       "metricKey": "private-waterworks-served-population",
-      "pageId": null,
+      "pageId": "ranking:private-waterworks-served-population",
       "title": "専用水道給水人口",
       "sources": [
         {
@@ -3622,7 +4619,7 @@
     },
     {
       "metricKey": "production-process-laborers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:production-process-laborers-upto2005",
       "title": "生産工程・労務作業者数",
       "sources": [
         {
@@ -3657,7 +4654,7 @@
     },
     {
       "metricKey": "production-process-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:production-process-workers-from2010",
       "title": "生産工程従事者数",
       "sources": [
         {
@@ -3692,7 +4689,7 @@
     },
     {
       "metricKey": "professional-services-private-employees",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -3739,7 +4736,7 @@
     },
     {
       "metricKey": "professional-services-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -3790,7 +4787,7 @@
     },
     {
       "metricKey": "professional-services-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -3837,7 +4834,7 @@
     },
     {
       "metricKey": "professional-services-private-sales",
-      "pageId": null,
+      "pageId": "ranking:professional-services-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -3884,7 +4881,7 @@
     },
     {
       "metricKey": "professional-technical-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-workers-from2010",
       "title": "専門的・技術的職業従事者数",
       "sources": [
         {
@@ -3919,7 +4916,7 @@
     },
     {
       "metricKey": "professional-technical-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-workers-upto2005",
       "title": "専門的・技術的職業従事者数",
       "sources": [
         {
@@ -4591,7 +5588,7 @@
     },
     {
       "metricKey": "property-income-municipal",
-      "pageId": null,
+      "pageId": "ranking:property-income-municipal",
       "title": "財産収入",
       "sources": [
         {
@@ -4673,7 +5670,7 @@
     },
     {
       "metricKey": "prosthesis-issuance-decision-count",
-      "pageId": null,
+      "pageId": "ranking:prosthesis-issuance-decision-count",
       "title": "身体障害者補装具交付決定件数",
       "sources": [
         {
@@ -4701,697 +5698,6 @@
       "consumers": [
         {
           "pageId": "ranking:prosthesis-issuance-decision-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prosthesis-repair-burden-amount",
-      "pageId": null,
-      "title": "身体障害者補装具修理負担額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J1213"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J1213"
-        },
-        "derived": false,
-        "configHash": "25137a09cda87916"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prosthesis-repair-burden-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prosthesis-repair-burden-amount-public-funded",
-      "pageId": null,
-      "title": "身体障害者補装具修理負担額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J121301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J121301"
-        },
-        "derived": false,
-        "configHash": "d50330b477ab59ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prosthesis-repair-burden-amount-public-funded",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prosthesis-repair-decision-count",
-      "pageId": null,
-      "title": "身体障害者補装具修理決定件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J1212"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J1212"
-        },
-        "derived": false,
-        "configHash": "6b4c157c33de1ae7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prosthesis-repair-decision-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prostitution-offense-arrestees",
-      "pageId": null,
-      "title": "売春事犯の検挙人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K4306"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K4306"
-        },
-        "derived": false,
-        "configHash": "5269c9fb8a347538"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prostitution-offense-arrestees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prostitution-offense-clearance-count",
-      "pageId": null,
-      "title": "売春事犯の検挙件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K4305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K4305"
-        },
-        "derived": false,
-        "configHash": "a5fe7540d1078693"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prostitution-offense-clearance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "protection-facility-capacity",
-      "pageId": null,
-      "title": "保護施設定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2202"
-        },
-        "derived": false,
-        "configHash": "6320970a7b003f55"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:protection-facility-capacity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "protection-facility-residents",
-      "pageId": null,
-      "title": "保護施設在所者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2205"
-        },
-        "derived": false,
-        "configHash": "fb9584bd7458494e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:protection-facility-residents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "protection-facility-staff-count-dedicated",
-      "pageId": null,
-      "title": "保護施設従事者数（医療保護施設を除く）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2209"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2209"
-        },
-        "derived": false,
-        "configHash": "56310f41fe0b09aa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:protection-facility-staff-count-dedicated",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "protective-facility-count",
-      "pageId": null,
-      "title": "保護施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2221"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J2221"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2221"
-        },
-        "derived": false,
-        "configHash": "6a1ff753a107db20"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:protective-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:healthcare",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:protective-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-bed-count",
-      "pageId": "ranking:psychiatric-bed-count",
-      "title": "精神病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521130"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004048415",
-          "filters": {
-            "cdCat02": "1",
-            "cdCat03": "2"
-          },
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521130"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2024
-              ],
-              "estatParams": {
-                "statsDataId": "0004048415",
-                "cdCat02": "1",
-                "cdCat03": "2"
-              },
-              "areaAxis": {
-                "axis": "cat01",
-                "scheme": "name"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "2b410d67e525f9ce"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:psychiatric-bed-count-vs-elementary-school-count",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:psychiatric-bed-count-vs-neighborhood-park-count",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:psychiatric-bed-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-bed-count-per-100k",
-      "pageId": null,
-      "title": "精神病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0910205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0910205"
-        },
-        "derived": false,
-        "configHash": "5d88e18cb5abe2c7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-bed-count-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-assistant-nurse-count",
-      "pageId": null,
-      "title": "精神科病院准看護師数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I651112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I651112"
-        },
-        "derived": false,
-        "configHash": "eb0af19970c2fea6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-hospital-assistant-nurse-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-avg-length-of-stay",
-      "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
-      "title": "精神科病院平均在院日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I10205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I10205"
-        },
-        "derived": false,
-        "configHash": "54690563cc8ac7f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:psychiatric-hospital-avg-length-of-stay-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-count",
-      "pageId": null,
-      "title": "精神科病院病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521120"
-        },
-        "derived": false,
-        "configHash": "8e49de4819fc4143"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-count-public-medical-institutions",
-      "pageId": null,
-      "title": "精神科病院病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521121"
-        },
-        "derived": false,
-        "configHash": "f4033581523f618e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-occupancy-rate",
-      "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
-      "title": "精神科病院病床利用率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I10204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I10204"
-        },
-        "derived": false,
-        "configHash": "927e8ccaaec882f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:psychiatric-hospital-bed-occupancy-rate-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-count",
-      "pageId": "ranking:psychiatric-hospital-count",
-      "title": "精神科病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I510110"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004048408",
-          "filters": {
-            "cdCat01": "1",
-            "cdCat03": "2"
-          },
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I510110"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2024
-              ],
-              "estatParams": {
-                "statsDataId": "0004048408",
-                "cdCat01": "1",
-                "cdCat03": "2"
-              },
-              "areaAxis": {
-                "axis": "cat02",
-                "scheme": "name"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "ffb17fbffc68347a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "psychiatric-hospital-count-per-100k",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:fewest-hospitals-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:psychiatric-hospital-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:healthcare",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-count",
           "kind": "ranking"
         }
       ],

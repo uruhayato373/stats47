@@ -460,4 +460,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           METRIC: ${{ steps.plan.outputs.metric }}
-        run: gh workflow run data-refresh.yml --repo "$GITHUB_REPOSITORY" --ref main -f metric="$METRIC" -f dry_run=false -f snapshot_scope=auto
+        run: |
+          # workflow_dispatch の入力は合計 65,535 文字まで。2026-12-18 に約 2,000 指標のキーを並べて HTTP 422
+          # (inputs are too large) で落ちた (run 50241807596)。長いときは metric を空で渡す。空は data-refresh.yml が
+          # 「設定の記録 (configHash) が R2 と違う有効な指標」と e-Stat 側で更新のあった表の指標を自分で選ぶ (変えた指標を含む上位集合)。
+          if [ "${#METRIC}" -gt 60000 ]; then
+            echo "指標のキーが ${#METRIC} 文字で入力の上限に近いので、metric を空にして自動選択で起動する"
+            METRIC=""
+          fi
+          gh workflow run data-refresh.yml --repo "$GITHUB_REPOSITORY" --ref main -f metric="$METRIC" -f dry_run=false -f snapshot_scope=auto

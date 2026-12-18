@@ -614,7 +614,7 @@
     },
     {
       "metricKey": "accommodation-capacity-utilization-rate",
-      "pageId": null,
+      "pageId": "ranking:accommodation-capacity-utilization-rate",
       "title": "定員稼働率",
       "sources": [
         {
@@ -881,7 +881,7 @@
     },
     {
       "metricKey": "accommodation-food-services-private-employees",
-      "pageId": null,
+      "pageId": "ranking:accommodation-food-services-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -928,7 +928,7 @@
     },
     {
       "metricKey": "accommodation-food-services-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:accommodation-food-services-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -979,7 +979,7 @@
     },
     {
       "metricKey": "accommodation-food-services-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:accommodation-food-services-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -1026,7 +1026,7 @@
     },
     {
       "metricKey": "accommodation-food-services-private-sales",
-      "pageId": null,
+      "pageId": "ranking:accommodation-food-services-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -2143,7 +2143,7 @@
     },
     {
       "metricKey": "actual-expenditure-worker-households",
-      "pageId": null,
+      "pageId": "ranking:actual-expenditure-worker-households",
       "title": "実支出",
       "sources": [
         {
@@ -2179,7 +2179,7 @@
     },
     {
       "metricKey": "actual-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:actual-expenditure-worker-households-kakei",
       "title": "実支出",
       "sources": [
         {
@@ -2215,7 +2215,7 @@
     },
     {
       "metricKey": "actual-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:actual-expenditure-worker-households-national-survey",
       "title": "実支出",
       "sources": [
         {
@@ -2251,7 +2251,7 @@
     },
     {
       "metricKey": "actual-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:actual-income-worker-households",
       "title": "実収入",
       "sources": [
         {
@@ -2287,7 +2287,7 @@
     },
     {
       "metricKey": "actual-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:actual-income-worker-households-national-survey",
       "title": "実収入",
       "sources": [
         {
@@ -2323,7 +2323,7 @@
     },
     {
       "metricKey": "actual-income-worker-households-per-household-per-month",
-      "pageId": null,
+      "pageId": "ranking:actual-income-worker-households-per-household-per-month",
       "title": "実収入",
       "sources": [
         {
@@ -2888,7 +2888,7 @@
     },
     {
       "metricKey": "additional-work-seekers",
-      "pageId": null,
+      "pageId": "ranking:additional-work-seekers",
       "title": "追加就業希望者数",
       "sources": [
         {
@@ -2923,7 +2923,7 @@
     },
     {
       "metricKey": "additional-work-seekers-job-hunting",
-      "pageId": null,
+      "pageId": "ranking:additional-work-seekers-job-hunting",
       "title": "追加就業希望者数",
       "sources": [
         {
@@ -2958,7 +2958,7 @@
     },
     {
       "metricKey": "administrative-area-population",
-      "pageId": null,
+      "pageId": "ranking:administrative-area-population",
       "title": "行政区域内人口",
       "sources": [
         {
@@ -3062,7 +3062,7 @@
     },
     {
       "metricKey": "adult-general-class-lecture-count",
-      "pageId": null,
+      "pageId": "ranking:adult-general-class-lecture-count",
       "title": "成人一般学級・講座数",
       "sources": [
         {
@@ -3752,7 +3752,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-agri-employee",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-agri-employee",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -3791,7 +3791,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-agri-employee-mixed",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-agri-employee-mixed",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -3830,7 +3830,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-agri-owner",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-agri-owner",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -3869,7 +3869,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-agri-owner-mixed",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-agri-owner-mixed",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -3908,7 +3908,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-nonagri-employee-mixed",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-nonagri-employee-mixed",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -3947,7 +3947,7 @@
     },
     {
       "metricKey": "agri-forestry-fishery-worker-households-nonagri-owner-mixed",
-      "pageId": null,
+      "pageId": "ranking:agri-forestry-fishery-worker-households-nonagri-owner-mixed",
       "title": "農林漁業就業者世帯数",
       "sources": [
         {
@@ -4449,7 +4449,7 @@
     },
     {
       "metricKey": "agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:agricultural-income",
       "title": "農業所得",
       "sources": [
         {
@@ -5492,7 +5492,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fisheries-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fisheries-expense-municipal",
       "title": "農林水産業費",
       "sources": [
         {
@@ -5578,7 +5578,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fisheries-private-employees",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fisheries-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -5625,7 +5625,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fisheries-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fisheries-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -5676,7 +5676,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fisheries-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fisheries-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -5723,7 +5723,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fisheries-private-sales",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fisheries-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -5770,7 +5770,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fishery-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fishery-workers-from2010",
       "title": "農林漁業従事者数",
       "sources": [
         {
@@ -5805,7 +5805,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fishery-workers-upto2005",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fishery-workers-upto2005",
       "title": "農林漁業作業者数",
       "sources": [
         {
@@ -5840,7 +5840,7 @@
     },
     {
       "metricKey": "agriculture-forestry-private-employees",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -5887,7 +5887,7 @@
     },
     {
       "metricKey": "agriculture-forestry-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -8925,7 +8925,7 @@
     },
     {
       "metricKey": "ambulance-dispatch-count",
-      "pageId": null,
+      "pageId": "ranking:ambulance-dispatch-count",
       "title": "救急出動件数",
       "sources": [
         {
@@ -9370,7 +9370,7 @@
     },
     {
       "metricKey": "ambulance-response-count-inter-hospital-transfer",
-      "pageId": null,
+      "pageId": "ranking:ambulance-response-count-inter-hospital-transfer",
       "title": "救急出場件数",
       "sources": [
         {

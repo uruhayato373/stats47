@@ -43,7 +43,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "landweather",
     "categoryName": "国土・気象",
-    "count": 41,
+    "count": 63,
     "representatives": [
       {
         "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 146,
+    "count": 227,
     "representatives": [
       {
         "rankingKey": "births",
@@ -133,7 +133,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 125,
+    "count": 321,
     "representatives": [
       {
         "rankingKey": "turnover-rate",
@@ -146,6 +146,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "第1次産業就業者比率",
         "readerLabel": "第1次産業就業者比率",
         "hook": "第1次産業就業者比率が最も高い県は？"
+      },
+      {
+        "rankingKey": "employed-persons-mainly-working",
+        "title": "就業者数",
+        "readerLabel": "就業者数",
+        "subtitle": "主に仕事",
+        "hook": "就業者数が最も多い県は？"
       },
       {
         "rankingKey": "labor-force-population-city",
@@ -167,19 +174,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "自市区町村で従業している就業者数",
         "subtitle": "総数",
         "hook": "自市区町村で従業している就業者数が最も多い県は？"
-      },
-      {
-        "rankingKey": "active-job-opening-ratio",
-        "title": "有効求人倍率",
-        "readerLabel": "有効求人倍率",
-        "hook": "有効求人倍率が最も高い県は？"
       }
     ]
   },
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 74,
+    "count": 76,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -222,7 +223,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 7,
+    "count": 9,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -269,7 +270,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 72,
+    "count": 81,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -316,7 +317,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1020,
+    "count": 1468,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -361,7 +362,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 84,
+    "count": 169,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -496,7 +497,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 279,
+    "count": 549,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -545,7 +546,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 146,
+    "count": 214,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -593,7 +594,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 132,
+    "count": 211,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -639,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 267,
+    "count": 738,
     "representatives": [
       {
         "rankingKey": "general-hospital-count",
@@ -700,7 +701,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 57,
+    "count": 318,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -885,10 +886,10 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "average-age-of-first-marriage-wife",
   "turnover-rate",
   "employed-people-ratio-primary",
+  "employed-persons-mainly-working",
   "labor-force-population-city",
   "workers-by-place-of-work",
   "workers-in-own-municipality",
-  "active-job-opening-ratio",
   "fishery-species-catch-bonito",
   "fishery-species-catch-mackerel",
   "fishery-species-catch-pacific-saury",

@@ -2,6 +2,2661 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "household-survey-culture-recreation-expenditure",
+      "pageId": "ranking:household-survey-culture-recreation-expenditure",
+      "title": "教養娯楽支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720109"
+        },
+        "derived": false,
+        "configHash": "bdad36832158f488"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-culture-recreation-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-education-expenditure",
+      "pageId": "ranking:household-survey-education-expenditure",
+      "title": "教育支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720108"
+        },
+        "derived": false,
+        "configHash": "c5967602f4b832f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:cc-estat-09-radar-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-survey-education-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-food-expenditure",
+      "pageId": "ranking:household-survey-food-expenditure",
+      "title": "食料支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720101"
+        },
+        "derived": false,
+        "configHash": "d5a5b2abd2c762a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-food-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:consumer-prices",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "consumer-prices",
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-furniture-household-goods-expenditure",
+      "pageId": "ranking:household-survey-furniture-household-goods-expenditure",
+      "title": "家具・家事用品支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720104"
+        },
+        "derived": false,
+        "configHash": "7f6a4df6ae3ec0bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-furniture-household-goods-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-healthcare-expenditure",
+      "pageId": "ranking:household-survey-healthcare-expenditure",
+      "title": "保健医療支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720106"
+        },
+        "derived": false,
+        "configHash": "06d464705edb2a6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-healthcare-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-housing-expenditure",
+      "pageId": "ranking:household-survey-housing-expenditure",
+      "title": "住居支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720102"
+        },
+        "derived": false,
+        "configHash": "ba759e94ab81eec7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-housing-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-other-expenditure",
+      "pageId": "ranking:household-survey-other-expenditure",
+      "title": "その他の消費支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720110"
+        },
+        "derived": false,
+        "configHash": "d594e86139b6f556"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-other-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-survey-transport-communication-expenditure",
+      "pageId": "ranking:household-survey-transport-communication-expenditure",
+      "title": "交通・通信支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720107"
+        },
+        "derived": false,
+        "configHash": "c390e349cde93482"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-transport-communication-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:regional-transport",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income",
+        "regional-transport"
+      ]
+    },
+    {
+      "metricKey": "household-survey-utilities-expenditure",
+      "pageId": "ranking:household-survey-utilities-expenditure",
+      "title": "光熱・水道支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720103"
+        },
+        "derived": false,
+        "configHash": "0632e01d098405fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:consumer-prices",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-survey-utilities-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:consumer-prices",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "consumer-prices",
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "household-types-by-area",
+      "pageId": "ranking:household-types-by-area",
+      "title": "家族類型別普通世帯数（総数）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003355518",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003355518",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "00"
+        },
+        "derived": false,
+        "configHash": "98eda0314c8fa1bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:household-types-by-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "household-utensils-group-consumption-expenditure",
       "pageId": "ranking:household-utensils-group-consumption-expenditure",
       "title": "家事雑貨消費支出額",
@@ -494,7 +3149,7 @@
     },
     {
       "metricKey": "households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の世帯数",
       "sources": [
         {
@@ -529,7 +3184,7 @@
     },
     {
       "metricKey": "households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-agricultural-income",
       "title": "農業収入が主な世帯数",
       "sources": [
         {
@@ -568,7 +3223,7 @@
     },
     {
       "metricKey": "households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-non-agricultural-business-income",
       "title": "農業収入以外の事業収入が主な世帯数",
       "sources": [
         {
@@ -607,7 +3262,7 @@
     },
     {
       "metricKey": "households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-other-income",
       "title": "その他の収入が主な世帯数",
       "sources": [
         {
@@ -646,7 +3301,7 @@
     },
     {
       "metricKey": "households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-pension",
       "title": "恩給・年金が主な世帯数",
       "sources": [
         {
@@ -685,7 +3340,7 @@
     },
     {
       "metricKey": "households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-remittances",
       "title": "仕送りが主な世帯数",
       "sources": [
         {
@@ -724,7 +3379,7 @@
     },
     {
       "metricKey": "households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-sideline-income",
       "title": "内職収入が主な世帯数",
       "sources": [
         {
@@ -763,7 +3418,7 @@
     },
     {
       "metricKey": "households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:households-mainly-wages",
       "title": "賃金・給料が主な世帯数",
       "sources": [
         {
@@ -1450,7 +4105,7 @@
     },
     {
       "metricKey": "households-with-65plus-relatives-only",
-      "pageId": null,
+      "pageId": "ranking:households-with-65plus-relatives-only",
       "title": "65歳以上の世帯員のいる親族のみの世帯数",
       "sources": [
         {
@@ -2814,7 +5469,7 @@
     },
     {
       "metricKey": "housing-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-multi-person-households-kakei",
       "title": "住居費",
       "sources": [
         {
@@ -2850,7 +5505,7 @@
     },
     {
       "metricKey": "housing-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-multi-person-households-national-survey",
       "title": "住居費",
       "sources": [
         {
@@ -2955,7 +5610,7 @@
     },
     {
       "metricKey": "housing-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-worker-households-kakei",
       "title": "住居費",
       "sources": [
         {
@@ -2991,7 +5646,7 @@
     },
     {
       "metricKey": "housing-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-expenditure-worker-households-national-survey",
       "title": "住居費",
       "sources": [
         {
@@ -3027,7 +5682,7 @@
     },
     {
       "metricKey": "housing-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:housing-expense-municipal",
       "title": "住宅費",
       "sources": [
         {
@@ -3756,7 +6411,7 @@
     },
     {
       "metricKey": "housing-worker-households",
-      "pageId": null,
+      "pageId": "ranking:housing-worker-households",
       "title": "住居",
       "sources": [
         {
@@ -4039,7 +6694,7 @@
     },
     {
       "metricKey": "hybrid-electric-car-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:hybrid-electric-car-ownership-multi-person-households",
       "title": "ハイブリッド・電気自動車（国産）所有数量",
       "sources": [
         {
@@ -4148,7 +6803,7 @@
     },
     {
       "metricKey": "immigration-control-act-referral-count",
-      "pageId": null,
+      "pageId": "ranking:immigration-control-act-referral-count",
       "title": "出入国管理及び難民認定法の送致件数",
       "sources": [
         {
@@ -4183,7 +6838,7 @@
     },
     {
       "metricKey": "immigration-control-act-referral-persons",
-      "pageId": null,
+      "pageId": "ranking:immigration-control-act-referral-persons",
       "title": "出入国管理及び難民認定法の送致人員",
       "sources": [
         {
@@ -4515,7 +7170,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-in-prefecture-junior-college",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-junior-college",
       "title": "当該県の高校出身者で当該県の短期大学入学者数",
       "sources": [
         {
@@ -4550,7 +7205,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-in-prefecture-university",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-university",
       "title": "当該県の高校出身者で当該県の大学入学者数",
       "sources": [
         {
@@ -4585,7 +7240,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-junior-college",
       "title": "当該県の高校出身者で他県の短期大学入学者数",
       "sources": [
         {
@@ -4620,7 +7275,7 @@
     },
     {
       "metricKey": "in-prefecture-graduates-entering-other-prefecture-university",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-university",
       "title": "当該県の高校出身者で他県の大学入学者数",
       "sources": [
         {
@@ -5313,7 +7968,7 @@
     },
     {
       "metricKey": "income-from-outside-prefecture-real",
-      "pageId": null,
+      "pageId": "ranking:income-from-outside-prefecture-real",
       "title": "県外からの所得",
       "sources": [
         {
@@ -6622,7 +9277,7 @@
     },
     {
       "metricKey": "induced-housing-standard-households",
-      "pageId": null,
+      "pageId": "ranking:induced-housing-standard-households",
       "title": "誘導居住面積水準以上の主世帯数",
       "sources": [
         {
@@ -6669,7 +9324,7 @@
     },
     {
       "metricKey": "industrial-and-quasi-industrial-area",
-      "pageId": null,
+      "pageId": "ranking:industrial-and-quasi-industrial-area",
       "title": "工業・準工業地域面積",
       "sources": [
         {
@@ -6748,7 +9403,7 @@
     },
     {
       "metricKey": "industrial-district-area",
-      "pageId": null,
+      "pageId": "ranking:industrial-district-area",
       "title": "工業地域面積",
       "sources": [
         {
@@ -7515,7 +10170,7 @@
     },
     {
       "metricKey": "industrial-water-volume-freshwater",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-volume-freshwater",
       "title": "工業用水量",
       "sources": [
         {
@@ -7547,7 +10202,7 @@
     },
     {
       "metricKey": "industrial-water-volume-seawater",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-volume-seawater",
       "title": "工業用水量",
       "sources": [
         {
@@ -7909,7 +10564,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -7944,7 +10599,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count-health-center",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -7979,7 +10634,7 @@
     },
     {
       "metricKey": "infant-health-guidance-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:infant-health-guidance-count-municipality",
       "title": "乳幼児保健指導数",
       "sources": [
         {
@@ -8014,7 +10669,7 @@
     },
     {
       "metricKey": "infant-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:infant-home-capacity",
       "title": "乳児院定員数",
       "sources": [
         {
@@ -8049,7 +10704,7 @@
     },
     {
       "metricKey": "infant-home-count",
-      "pageId": null,
+      "pageId": "ranking:infant-home-count",
       "title": "乳児院数",
       "sources": [
         {
@@ -8084,7 +10739,7 @@
     },
     {
       "metricKey": "infant-home-residents",
-      "pageId": null,
+      "pageId": "ranking:infant-home-residents",
       "title": "乳児院在所者数",
       "sources": [
         {
@@ -8119,7 +10774,7 @@
     },
     {
       "metricKey": "infant-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:infant-home-staff-count-fulltime",
       "title": "乳児院従事者数",
       "sources": [
         {
@@ -8154,7 +10809,7 @@
     },
     {
       "metricKey": "infant-home-visit-count",
-      "pageId": null,
+      "pageId": "ranking:infant-home-visit-count",
       "title": "乳幼児訪問指導数",
       "sources": [
         {
@@ -8189,7 +10844,7 @@
     },
     {
       "metricKey": "infant-home-visit-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:infant-home-visit-count-municipality",
       "title": "乳幼児訪問指導数",
       "sources": [
         {
@@ -8454,7 +11109,7 @@
     },
     {
       "metricKey": "infectious-disease-bed-count",
-      "pageId": null,
+      "pageId": "ranking:infectious-disease-bed-count",
       "title": "感染症病床数",
       "sources": [
         {
@@ -8489,7 +11144,7 @@
     },
     {
       "metricKey": "inflow-population-from-other-prefectures",
-      "pageId": null,
+      "pageId": "ranking:inflow-population-from-other-prefectures",
       "title": "流入人口",
       "sources": [
         {
@@ -8572,7 +11227,7 @@
     },
     {
       "metricKey": "inflow-population-within-prefecture",
-      "pageId": null,
+      "pageId": "ranking:inflow-population-within-prefecture",
       "title": "流入人口",
       "sources": [
         {
@@ -8954,7 +11609,7 @@
     },
     {
       "metricKey": "information-communication-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:information-communication-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -8994,1169 +11649,6 @@
         },
         {
           "pageId": "ranking:information-communication-private-net-value-added",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "information-communication-private-sales",
-      "pageId": "ranking:information-communication-private-sales",
-      "title": "売上金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C610109"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C610109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C610109"
-        },
-        "derived": false,
-        "configHash": "a9e048fae700b9b1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:information-communication-private-sales",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:information-communication-private-sales",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "information-private-employees",
-      "pageId": "ranking:information-private-employees",
-      "title": "情報通信業従業者数（民営）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220839"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220839"
-        },
-        "derived": false,
-        "configHash": "c8dac245a4e68e9e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "municipality-ranking:information-private-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:information-private-employees",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:information-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "information-industry"
-      ]
-    },
-    {
-      "metricKey": "information-private-establishments",
-      "pageId": "ranking:information-private-establishments",
-      "title": "情報通信業事業所数（民営）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210839"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210839"
-        },
-        "derived": false,
-        "configHash": "e56a42ae882b21d9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:information-private-establishments-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:information-private-establishments",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:business-demography",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:information-private-establishments",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:information-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "information-industry"
-      ]
-    },
-    {
-      "metricKey": "inland-aquaculture-harvest",
-      "pageId": "ranking:inland-aquaculture-harvest",
-      "title": "内水面養殖業収獲量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C312202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C312202"
-        },
-        "derived": false,
-        "configHash": "f61941b77919bfc8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:inland-aquaculture-harvest",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:fishery-marine",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "fishery-marine"
-      ]
-    },
-    {
-      "metricKey": "inland-fishery-catch",
-      "pageId": "ranking:inland-fishery-catch",
-      "title": "内水面漁業漁獲量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C312102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C312102"
-        },
-        "derived": false,
-        "configHash": "17e384c8a8a3ac23"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:inland-fishery-catch",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:fishery-marine",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "fishery-marine"
-      ]
-    },
-    {
-      "metricKey": "inn-hotel-rooms",
-      "pageId": null,
-      "title": "旅館営業施設客室数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3802"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3802"
-        },
-        "derived": false,
-        "configHash": "a7ff1c5af65f3ad5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:inn-hotel-rooms",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inns-hotels",
-      "pageId": null,
-      "title": "旅館営業施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3801"
-        },
-        "derived": false,
-        "configHash": "8ca4bef50ff16012"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:inns-hotels",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inpatient-days-general-hospital",
-      "pageId": null,
-      "title": "在院患者延数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821104"
-        },
-        "derived": false,
-        "configHash": "66c059a9935ca54e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:inpatient-days-general-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inpatient-days-psychiatric-hospital",
-      "pageId": null,
-      "title": "在院患者延数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821204"
-        },
-        "derived": false,
-        "configHash": "4c519a52bd0c511d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:inpatient-days-psychiatric-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inpatient-rate-by-bedtype",
-      "pageId": null,
-      "title": "入院受療率（病床総数）（患者調査）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004002555",
-          "filters": {
-            "cdCat01": "1",
-            "cdCat02": "1",
-            "cdCat04": "01"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004002555",
-          "cdCat01": "1",
-          "cdCat02": "1",
-          "cdCat04": "01"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat03",
-            "scheme": "seq-pref"
-          }
-        },
-        "derived": true,
-        "configHash": "a693a14ef6d13d75"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:inpatient-rate-by-bedtype",
           "kind": "ranking"
         }
       ],

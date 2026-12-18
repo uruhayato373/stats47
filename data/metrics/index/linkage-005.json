@@ -2,6 +2,111 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "community-center-staff",
+      "pageId": "ranking:community-center-staff",
+      "title": "公民館職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1202"
+        },
+        "derived": false,
+        "configHash": "6861dbbe210389b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-staff",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-staff-full-time",
+      "pageId": "ranking:community-center-staff-full-time",
+      "title": "公民館職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120201"
+        },
+        "derived": false,
+        "configHash": "5526b383598da3bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-staff-full-time",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-venues-holding-meetings",
+      "pageId": "ranking:community-center-venues-holding-meetings",
+      "title": "公民館諸集会実施館数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1203"
+        },
+        "derived": false,
+        "configHash": "65471e23b0daf934"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-venues-holding-meetings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-sports-facility-count-per-million",
       "pageId": "ranking:community-sports-facility-count-per-million",
       "title": "社会体育施設数",
@@ -1967,7 +2072,7 @@
     },
     {
       "metricKey": "commuters-by-company-school-bus",
-      "pageId": null,
+      "pageId": "ranking:commuters-by-company-school-bus",
       "title": "自宅外通勤・通学者数",
       "sources": [
         {
@@ -2014,7 +2119,7 @@
     },
     {
       "metricKey": "commuters-by-other-means",
-      "pageId": null,
+      "pageId": "ranking:commuters-by-other-means",
       "title": "自宅外通勤・通学者数",
       "sources": [
         {
@@ -2061,7 +2166,7 @@
     },
     {
       "metricKey": "commuters-by-taxi",
-      "pageId": null,
+      "pageId": "ranking:commuters-by-taxi",
       "title": "自宅外通勤・通学者数",
       "sources": [
         {
@@ -2108,7 +2213,7 @@
     },
     {
       "metricKey": "commuters-from-other-municipalities",
-      "pageId": null,
+      "pageId": "ranking:commuters-from-other-municipalities",
       "title": "他市区町村からの通勤者数",
       "sources": [
         {
@@ -2155,7 +2260,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipalities",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipalities",
       "title": "他市区町村への通勤者数",
       "sources": [
         {
@@ -2206,7 +2311,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipalities-female",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipalities-female",
       "title": "他市区町村への通勤者数",
       "sources": [
         {
@@ -2253,7 +2358,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipalities-male",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipalities-male",
       "title": "他市区町村への通勤者数",
       "sources": [
         {
@@ -2300,7 +2405,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2347,7 +2452,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-bicycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bicycle",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2382,7 +2487,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-bus",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bus",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2417,7 +2522,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-company-school-bus",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-company-school-bus",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2452,7 +2557,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-motorcycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-motorcycle",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2487,7 +2592,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-on-foot-only",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-on-foot-only",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2522,7 +2627,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-other",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-other",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2557,7 +2662,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-private-car",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-private-car",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2592,7 +2697,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-taxi",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-taxi",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2627,7 +2732,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-three-plus-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-three-plus-modes",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2662,7 +2767,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-train",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-train",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2697,7 +2802,7 @@
     },
     {
       "metricKey": "commuters-to-other-municipality-same-prefecture-two-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture-two-modes",
       "title": "県内他市区町村への通勤・通学者数",
       "sources": [
         {
@@ -2779,7 +2884,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-bicycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-bicycle",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2814,7 +2919,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-bus",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-bus",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2849,7 +2954,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-company-school-bus",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-company-school-bus",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2884,7 +2989,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-motorcycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-motorcycle",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2919,7 +3024,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-other",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-other",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2954,7 +3059,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-taxi",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-taxi",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -2989,7 +3094,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-three-plus-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-three-plus-modes",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -3024,7 +3129,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-train",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-train",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -3059,7 +3164,7 @@
     },
     {
       "metricKey": "commuters-to-other-prefecture-two-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-to-other-prefecture-two-modes",
       "title": "他県への通勤・通学者数",
       "sources": [
         {
@@ -3335,7 +3440,7 @@
     },
     {
       "metricKey": "commuters-using-three-plus-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-using-three-plus-modes",
       "title": "自宅外通勤・通学者数",
       "sources": [
         {
@@ -3382,7 +3487,7 @@
     },
     {
       "metricKey": "commuters-using-two-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-using-two-modes",
       "title": "自宅外通勤・通学者数",
       "sources": [
         {
@@ -3429,7 +3534,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3476,7 +3581,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-bicycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-bicycle",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3511,7 +3616,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-motorcycle",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-motorcycle",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3546,7 +3651,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-other",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-other",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3581,7 +3686,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-taxi",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-taxi",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3616,7 +3721,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-three-plus-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-three-plus-modes",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3651,7 +3756,7 @@
     },
     {
       "metricKey": "commuters-within-own-municipality-two-modes",
-      "pageId": null,
+      "pageId": "ranking:commuters-within-own-municipality-two-modes",
       "title": "自市区町村内通勤・通学者数",
       "sources": [
         {
@@ -3686,7 +3791,7 @@
     },
     {
       "metricKey": "company-executives",
-      "pageId": null,
+      "pageId": "ranking:company-executives",
       "title": "役員数",
       "sources": [
         {
@@ -3881,7 +3986,7 @@
     },
     {
       "metricKey": "compound-services-private-employees",
-      "pageId": null,
+      "pageId": "ranking:compound-services-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -3928,7 +4033,7 @@
     },
     {
       "metricKey": "compound-services-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:compound-services-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -3979,7 +4084,7 @@
     },
     {
       "metricKey": "compound-services-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:compound-services-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -4026,7 +4131,7 @@
     },
     {
       "metricKey": "compound-services-private-sales",
-      "pageId": null,
+      "pageId": "ranking:compound-services-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -4073,7 +4178,7 @@
     },
     {
       "metricKey": "comprehensive-park-area",
-      "pageId": null,
+      "pageId": "ranking:comprehensive-park-area",
       "title": "総合公園面積",
       "sources": [
         {
@@ -4143,7 +4248,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-claims-paid-amount",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-claims-paid-amount",
       "title": "自動車損害賠償責任保険保険金支払金額",
       "sources": [
         {
@@ -4177,7 +4282,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-claims-paid-count",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-claims-paid-count",
       "title": "自動車損害賠償責任保険保険金支払件数",
       "sources": [
         {
@@ -4212,7 +4317,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-new-contract-premiums",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-new-contract-premiums",
       "title": "自動車損害賠償責任保険新契約保険料",
       "sources": [
         {
@@ -4246,7 +4351,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-new-contract-vehicles",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-new-contract-vehicles",
       "title": "自動車損害賠償責任保険新契約台数",
       "sources": [
         {
@@ -4281,7 +4386,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-private-car-claims-paid-amount",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
       "title": "自動車損害賠償責任保険自家用乗用車保険金支払金額",
       "sources": [
         {
@@ -4315,7 +4420,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-private-car-claims-paid-count",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-count",
       "title": "自動車損害賠償責任保険自家用乗用車保険金支払件数",
       "sources": [
         {
@@ -4350,7 +4455,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-private-car-new-contract-premiums",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
       "title": "自動車損害賠償責任保険自家用乗用車新契約保険料",
       "sources": [
         {
@@ -4384,7 +4489,7 @@
     },
     {
       "metricKey": "compulsory-auto-insurance-private-car-new-contract-vehicles",
-      "pageId": null,
+      "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-vehicles",
       "title": "自動車損害賠償責任保険自家用乗用車新契約台数",
       "sources": [
         {
@@ -4419,7 +4524,7 @@
     },
     {
       "metricKey": "compulsory-education-school-count",
-      "pageId": null,
+      "pageId": "ranking:compulsory-education-school-count",
       "title": "義務教育学校数",
       "sources": [
         {
@@ -4486,7 +4591,7 @@
     },
     {
       "metricKey": "compulsory-education-school-teachers",
-      "pageId": null,
+      "pageId": "ranking:compulsory-education-school-teachers",
       "title": "義務教育学校教員数",
       "sources": [
         {
@@ -4521,7 +4626,7 @@
     },
     {
       "metricKey": "compulsory-school-first-stage-classes",
-      "pageId": null,
+      "pageId": "ranking:compulsory-school-first-stage-classes",
       "title": "義務教育学校前期課程学級数",
       "sources": [
         {
@@ -4556,7 +4661,7 @@
     },
     {
       "metricKey": "compulsory-school-first-stage-pupils",
-      "pageId": null,
+      "pageId": "ranking:compulsory-school-first-stage-pupils",
       "title": "義務教育学校前期課程児童数",
       "sources": [
         {
@@ -4591,7 +4696,7 @@
     },
     {
       "metricKey": "compulsory-school-second-stage-classes",
-      "pageId": null,
+      "pageId": "ranking:compulsory-school-second-stage-classes",
       "title": "義務教育学校後期課程学級数",
       "sources": [
         {
@@ -4626,7 +4731,7 @@
     },
     {
       "metricKey": "compulsory-school-second-stage-students",
-      "pageId": null,
+      "pageId": "ranking:compulsory-school-second-stage-students",
       "title": "義務教育学校後期課程生徒数",
       "sources": [
         {
@@ -6631,7 +6736,7 @@
     },
     {
       "metricKey": "construction-mining-workers-from2010",
-      "pageId": null,
+      "pageId": "ranking:construction-mining-workers-from2010",
       "title": "建設・採掘従事者数",
       "sources": [
         {
@@ -6900,7 +7005,7 @@
     },
     {
       "metricKey": "construction-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:construction-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -6951,7 +7056,7 @@
     },
     {
       "metricKey": "construction-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:construction-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -6998,7 +7103,7 @@
     },
     {
       "metricKey": "construction-private-sales",
-      "pageId": null,
+      "pageId": "ranking:construction-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -7551,968 +7656,6 @@
       ],
       "themes": [
         "consumer-prices"
-      ]
-    },
-    {
-      "metricKey": "consumer-price-difference-index-culture-recreation",
-      "pageId": "ranking:consumer-price-difference-index-culture-recreation",
-      "title": "消費者物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04424"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003441258",
-          "filters": {
-            "cdTab": "40",
-            "cdCat01": "00100"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04424"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0003441258",
-                "cdCat01": "00100",
-                "cdTab": "40"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "50768d91880b7ec2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:consumer-price-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:consumer-price-difference-index-culture-recreation",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:consumer-prices",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "consumer-prices"
-      ]
-    },
-    {
-      "metricKey": "consumer-price-difference-index-education",
-      "pageId": "ranking:consumer-price-difference-index-education",
-      "title": "消費者物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04423"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003441258",
-          "filters": {
-            "cdTab": "40",
-            "cdCat01": "00090"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04423"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0003441258",
-                "cdCat01": "00090",
-                "cdTab": "40"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "962edb7628f7cc19"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:consumer-price-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:consumer-price-difference-index-education",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:consumer-prices",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "consumer-prices"
-      ]
-    },
-    {
-      "metricKey": "consumer-price-difference-index-food",
-      "pageId": "ranking:consumer-price-difference-index-food",
-      "title": "消費者物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04416"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003441258",
-          "filters": {
-            "cdTab": "40",
-            "cdCat01": "00020"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04416"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0003441258",
-                "cdCat01": "00020",
-                "cdTab": "40"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "6383b567f12f6e90"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:consumer-price-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:food-price-regional-2026",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:consumer-price-difference-index-food",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:consumer-prices",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:real-income",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "consumer-prices",
-        "real-income"
       ]
     }
   ]

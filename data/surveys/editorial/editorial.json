@@ -2744,6 +2744,14 @@
         {
           "question": "工業用水量が多い都道府県は？",
           "rankingKey": "industrial-water-usage"
+        },
+        {
+          "question": "淡水の工業用水量が多い都道府県は？",
+          "rankingKey": "industrial-water-volume-freshwater"
+        },
+        {
+          "question": "海水の工業用水量が多い都道府県は？",
+          "rankingKey": "industrial-water-volume-seawater"
         }
       ],
       "caveats": [
@@ -2851,6 +2859,10 @@
         {
           "question": "航空貨物輸送量が多い都道府県は？",
           "rankingKey": "air-cargo-transport"
+        },
+        {
+          "question": "コンテナを除くJR貨物の発送量が多い都道府県は？",
+          "rankingKey": "jr-freight-shipped-excl-container"
         }
       ],
       "caveats": [
@@ -2872,6 +2884,14 @@
         {
           "question": "後期高齢者の1人当たり医療費が高い都道府県は？",
           "rankingKey": "late-elderly-medical-expense-per-insured"
+        },
+        {
+          "question": "後期高齢者医療の被保険者数が多い都道府県は？",
+          "rankingKey": "late-stage-elderly-insured-count"
+        },
+        {
+          "question": "後期高齢者医療費の総額が大きい都道府県は？",
+          "rankingKey": "late-stage-elderly-medical-expenses"
         }
       ],
       "caveats": [

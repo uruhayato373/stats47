@@ -2772,6 +2772,101 @@
         ]
       },
       "version": "initial"
+    },
+    {
+      "datasetId": "soumu-settlement-card-municipal-fy2024",
+      "fetch": {
+        "type": "http-index",
+        "indexUrl": "https://www.soumu.go.jp/iken/zaisei/card-25.html",
+        "linkPattern": "/main_content/[0-9]+\\.(pdf|xlsx)$",
+        "maxFiles": 96
+      },
+      "version": "fy2024"
+    },
+    {
+      "datasetId": "soumu-settlement-card-municipal-fy2023",
+      "fetch": {
+        "type": "http-index",
+        "indexUrl": "https://www.soumu.go.jp/iken/zaisei/card-24.html",
+        "linkPattern": "/main_content/[0-9]+\\.(pdf|xlsx)$",
+        "maxFiles": 96
+      },
+      "version": "fy2023"
+    },
+    {
+      "datasetId": "soumu-settlement-card-municipal-fy2022",
+      "fetch": {
+        "type": "http-index",
+        "indexUrl": "https://www.soumu.go.jp/iken/zaisei/card-23.html",
+        "linkPattern": "/main_content/[0-9]+\\.(pdf|xlsx)$",
+        "maxFiles": 96
+      },
+      "version": "fy2022"
+    },
+    {
+      "datasetId": "soumu-kenzenka-base-figures-fy2025",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.soumu.go.jp/main_content/001106523.xlsm",
+          "https://www.soumu.go.jp/main_content/001106524.xlsm"
+        ]
+      },
+      "version": "fy2025"
+    },
+    {
+      "datasetId": "soumu-kenzenka-base-figures-fy2024",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.soumu.go.jp/main_content/001056372.xlsm",
+          "https://www.soumu.go.jp/main_content/001047934.xlsm"
+        ]
+      },
+      "version": "fy2024"
+    },
+    {
+      "datasetId": "soumu-kenzenka-base-figures-fy2023",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.soumu.go.jp/main_content/000984543.xlsm",
+          "https://www.soumu.go.jp/main_content/000984544.xlsm"
+        ]
+      },
+      "version": "fy2023"
+    },
+    {
+      "datasetId": "soumu-kenzenka-gazette-summary",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.soumu.go.jp/main_content/000941189.xls",
+          "https://www.soumu.go.jp/main_content/001001455.xlsx",
+          "https://www.soumu.go.jp/main_content/001060123.xlsx"
+        ]
+      },
+      "version": "fy2022-fy2024"
+    },
+    {
+      "datasetId": "soumu-financial-status-materials-fy2024",
+      "fetch": {
+        "type": "http-index",
+        "indexUrl": "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html",
+        "linkPattern": "/main_content/[0-9]+\\.xlsx$",
+        "maxFiles": 70
+      },
+      "version": "fy2024"
+    },
+    {
+      "datasetId": "soumu-local-finance-white-paper-2026",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.soumu.go.jp/iken/zaisei/r08data/chihouzaisei_2026_jp.pdf"
+        ]
+      },
+      "version": "r08"
     }
   ]
 }

@@ -82,16 +82,62 @@ function splitTitle(full) {
   return { title: base, subtitle: qualifier };
 }
 
+/** 県表の統計表 ID から市区町村表の ID を引く。packages/data-configs/src/ssds/entity-source.ts の prefToCityStatsDataId と同じ規則 (TS なのでここに写す)。市区町村表が無い CC (12・13 など) は null */
+export function cityTableId(prefId) {
+  if (/^000002(02|03)\d{2}$/.test(prefId)) return prefId;
+  const m = /^0000010([12])(\d{2})$/.exec(prefId);
+  if (!m || Number(m[2]) < 1 || Number(m[2]) > 11) return null;
+  return `0000020${m[1] === "1" ? "2" : "3"}${m[2]}`;
+}
+
+/** 項目名の先頭のコード接頭辞 (#A03503_) を落とす。city-source.ts の stripCatCodePrefix と同じ */
+const stripCatCodePrefix = (name) => name.replace(/^#?[A-Za-z0-9]+_/, "").trim();
+
+/**
+ * 市区町村表に、県表の cdCat01 と同じ項目名の項目が 1 件だけあるか。
+ * 取り込み側 (resolveCat01ByName) と同じく、接頭辞を落とした名前の完全一致だけを採る。
+ * @param {{statsDataId: string, cdCat01: string}} s
+ * @param {(id: string) => ({code: string, name: string}[] | null)} readMembers 統計表 ID → cat01 の全項目 (控えが無い・全件でないなら null)
+ * @returns {{city: boolean, reason?: string}} city=false のとき、理由が控えの欠落なら reason を付ける (表が無い・名前が無いのは仕様どおりなので付けない)
+ */
+export function judgeCity(s, readMembers) {
+  const cityId = cityTableId(s.statsDataId);
+  if (!cityId) return { city: false };
+  const pref = readMembers(s.statsDataId)?.find((m) => m.code === s.cdCat01);
+  if (!pref) return { city: false, reason: `県表 ${s.statsDataId} の控えに ${s.cdCat01} が読めない` };
+  const cityMembers = readMembers(cityId);
+  if (!cityMembers) return { city: false, reason: `市区町村表 ${cityId} の控えが無い・読めない` };
+  const want = stripCatCodePrefix(pref.name);
+  const hits = want ? cityMembers.filter((m) => stripCatCodePrefix(m.name) === want) : [];
+  return { city: hits.length === 1 };
+}
+
+const memberCache = new Map();
+/** data/estat/meta/<id>.json の cat01 項目。全件そろっていない (valueCount ≠ 件数) 控えは null */
+function readCat01Members(id) {
+  if (memberCache.has(id)) return memberCache.get(id);
+  let out = null;
+  try {
+    const meta = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, datasetDir("estat.meta"), `${id}.json`), "utf8"));
+    const dim = meta.dimensions?.find((d) => d.id === "cat01");
+    if (dim && Array.isArray(dim.sampleValues) && dim.sampleValues.length === dim.valueCount) out = dim.sampleValues;
+  } catch { /* 無い・壊れている → null */ }
+  memberCache.set(id, out);
+  return out;
+}
+
 function emit(s, title, subtitle, yearFormat) {
   const ident = camel(s.key);
   // 公式の項目名が「…当たり」の率は算式で割り終えている。spec が count / money でも換算を重ねない
   const norm = isOfficialRate(PROJECT_ROOT, s, rateNameCache) ? [] : normOptions(s.norm, s.unit);
+  const cityJudge = judgeCity(s, readCat01Members);
+  if (cityJudge.reason) console.error(`  ! ${s.key}: ${cityJudge.reason}ので entities は prefecture だけにした`);
   const cfg = {
     isActive: true,
     key: s.key, title, ...(subtitle ? { subtitle } : {}), unit: s.unit, category: s.category,
     source: { kind: "estat", statsDataId: s.statsDataId, cdCat01: s.cdCat01,
       displayName: "社会・人口統計体系", url: "https://www.stat.go.jp/data/ssds/index.htm" },
-    entities: ["prefecture", "city"],
+    entities: cityJudge.city ? ["prefecture", "city"] : ["prefecture"],
     years: "all",
     yearFormat,
     visualization: { colorScheme: COLOR[s.category] || "interpolateBlues", colorSchemeType: "sequential",  },
@@ -104,6 +150,9 @@ function emit(s, title, subtitle, yearFormat) {
   else fs.writeFileSync(path.join(DIR, `${s.key}.ts`), bodyStr);
 }
 
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+
+export function main() {
 const BATCH = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 let written = 0, skipped = [];
 const undecided = [];
@@ -135,4 +184,5 @@ if (undecided.length > 0) {
   for (const line of undecided) console.error(`  ✗ ${line}`);
   console.error(`調査の年の呼び方を一次資料で確かめて ${datasetPath("estat.ssds-year-format-decisions")} の surveyNaming (市区町村の指標は cityIndicators) に足してから、もう一度実行する`);
   process.exitCode = 1;
+}
 }

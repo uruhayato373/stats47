@@ -2,6 +2,711 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "occupation-company-executive-workers",
+      "pageId": "ranking:occupation-company-executive-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1303"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1303"
+        },
+        "derived": false,
+        "configHash": "d37893fc574d9bff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-company-executive-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-company-executive-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-engineer-workers",
+      "pageId": "ranking:occupation-engineer-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1308"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1308"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1308"
+        },
+        "derived": false,
+        "configHash": "6238714b01a028d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-engineer-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-engineer-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-factory-owner-workers",
+      "pageId": "ranking:occupation-factory-owner-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1305"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1305"
+        },
+        "derived": false,
+        "configHash": "3bd4d80ebcfb4e65"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-factory-owner-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-factory-owner-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-home-based-piecework-workers",
+      "pageId": "ranking:occupation-home-based-piecework-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1318"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1318"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1318"
+        },
+        "derived": false,
+        "configHash": "fe48f7b0dc16d69b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-home-based-piecework-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-home-based-piecework-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-manager-workers",
+      "pageId": "ranking:occupation-manager-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1311"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1311"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1311"
+        },
+        "derived": false,
+        "configHash": "51eaeae1af59636a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-manager-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-manager-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-manual-labor-workers",
+      "pageId": "ranking:occupation-manual-labor-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1315"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1315"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1315"
+        },
+        "derived": false,
+        "configHash": "a3e9a0cd76cabaf6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-manual-labor-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-manual-labor-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-personal-service-workers",
+      "pageId": "ranking:occupation-personal-service-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1316"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1316"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1316"
+        },
+        "derived": false,
+        "configHash": "dad4de42b8338c9d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-personal-service-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-personal-service-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-professional-workers",
+      "pageId": "ranking:occupation-professional-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1307"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1307"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1307"
+        },
+        "derived": false,
+        "configHash": "342366906aaa2e3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-professional-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-professional-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-sales-workers",
+      "pageId": "ranking:occupation-sales-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1313"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1313"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1313"
+        },
+        "derived": false,
+        "configHash": "adf9adcf48d20fd8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-sales-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-sales-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-security-workers",
+      "pageId": "ranking:occupation-security-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1317"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1317"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1317"
+        },
+        "derived": false,
+        "configHash": "a345c6eb736534f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-security-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-security-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-service-business-owner-workers",
+      "pageId": "ranking:occupation-service-business-owner-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1306"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1306"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1306"
+        },
+        "derived": false,
+        "configHash": "c43ef689f8b8528e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-service-business-owner-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-service-business-owner-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-shop-owner-workers",
+      "pageId": "ranking:occupation-shop-owner-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1304"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1304"
+        },
+        "derived": false,
+        "configHash": "b1e7b5f7c5729838"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-shop-owner-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-shop-owner-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-skilled-workers",
+      "pageId": "ranking:occupation-skilled-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1314"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1314"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1314"
+        },
+        "derived": false,
+        "configHash": "9fe89854467e3a5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-skilled-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-skilled-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-teacher-clergy-workers",
+      "pageId": "ranking:occupation-teacher-clergy-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1309"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1309"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1309"
+        },
+        "derived": false,
+        "configHash": "0b5e02223ae910f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-teacher-clergy-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-teacher-clergy-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-writer-artist-entertainer-workers",
+      "pageId": "ranking:occupation-writer-artist-entertainer-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1310"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1310"
+        },
+        "derived": false,
+        "configHash": "9496f1a8563b7b13"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-writer-artist-entertainer-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-writer-artist-entertainer-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupational-accident-frequency-rate",
       "pageId": "ranking:occupational-accident-frequency-rate",
       "title": "労働災害度数率",
@@ -37,7 +742,7 @@
     },
     {
       "metricKey": "occupied-dwellings",
-      "pageId": null,
+      "pageId": "ranking:occupied-dwellings",
       "title": "居住世帯あり住宅数",
       "sources": [
         {
@@ -1603,7 +2308,7 @@
     },
     {
       "metricKey": "ordinary-construction-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:ordinary-construction-expense-municipal",
       "title": "普通建設事業費",
       "sources": [
         {
@@ -1883,7 +2588,7 @@
     },
     {
       "metricKey": "ordinary-household-members",
-      "pageId": null,
+      "pageId": "ranking:ordinary-household-members",
       "title": "普通世帯人員",
       "sources": [
         {
@@ -1930,7 +2635,7 @@
     },
     {
       "metricKey": "ordinary-household-members-outside-dwellings",
-      "pageId": null,
+      "pageId": "ranking:ordinary-household-members-outside-dwellings",
       "title": "住宅以外の建物に居住の普通世帯人員",
       "sources": [
         {
@@ -1977,7 +2682,7 @@
     },
     {
       "metricKey": "ordinary-households",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households",
       "title": "普通世帯数",
       "sources": [
         {
@@ -2024,7 +2729,7 @@
     },
     {
       "metricKey": "ordinary-households-in-non-dwelling-building",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の普通世帯数",
       "sources": [
         {
@@ -2059,7 +2764,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-1000-2000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-1000-2000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2098,7 +2803,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-2000m-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-2000m-plus",
       "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2137,7 +2842,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-250-500m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-250-500m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2176,7 +2881,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2215,7 +2920,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-elderly-day-service-under-250m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-under-250m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2254,7 +2959,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-100-200m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-100-200m",
       "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2293,7 +2998,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-1000m-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-1000m-plus",
       "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2332,7 +3037,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-200-500m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-200-500m",
       "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2371,7 +3076,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-500-1000m",
       "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2410,7 +3115,7 @@
     },
     {
       "metricKey": "ordinary-households-nearest-nursery-under-100m",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-nearest-nursery-under-100m",
       "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる普通世帯数",
       "sources": [
         {
@@ -2449,7 +3154,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-current-site",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-current-site",
       "title": "現住居敷地所有普通世帯数",
       "sources": [
         {
@@ -2484,7 +3189,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-dwelling",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-dwelling",
       "title": "現住居以外の住宅所有普通世帯数",
       "sources": [
         {
@@ -2519,7 +3224,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -2554,7 +3259,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land-non-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -2589,7 +3294,7 @@
     },
     {
       "metricKey": "ordinary-households-owning-other-residential-land-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-owner-occupied",
       "title": "現住居敷地以外の宅地など所有普通世帯数",
       "sources": [
         {
@@ -2624,7 +3329,7 @@
     },
     {
       "metricKey": "ordinary-households-sharing-dwelling",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-sharing-dwelling",
       "title": "住宅に同居の普通世帯数",
       "sources": [
         {
@@ -2659,7 +3364,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2694,7 +3399,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2729,7 +3434,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2764,7 +3469,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2799,7 +3504,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2834,7 +3539,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2869,7 +3574,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2904,7 +3609,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2939,7 +3644,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -2974,7 +3679,7 @@
     },
     {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
-      "pageId": null,
+      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
       "sources": [
         {
@@ -3043,7 +3748,7 @@
     },
     {
       "metricKey": "ordinary-tax-municipal-tax",
-      "pageId": null,
+      "pageId": "ranking:ordinary-tax-municipal-tax",
       "title": "普通税",
       "sources": [
         {
@@ -3077,7 +3782,7 @@
     },
     {
       "metricKey": "ordinary-tax-prefectural-tax",
-      "pageId": null,
+      "pageId": "ranking:ordinary-tax-prefectural-tax",
       "title": "普通税",
       "sources": [
         {
@@ -4075,7 +4780,7 @@
     },
     {
       "metricKey": "other-building-type-dwellings",
-      "pageId": null,
+      "pageId": "ranking:other-building-type-dwellings",
       "title": "その他の建て方住宅数",
       "sources": [
         {
@@ -5245,7 +5950,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-all-households",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-all-households",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5281,7 +5986,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-multi-person-households-kakei",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5317,7 +6022,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-multi-person-households-national-survey",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5385,7 +6090,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-worker-households",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-worker-households",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5421,7 +6126,7 @@
     },
     {
       "metricKey": "other-consumption-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:other-consumption-expenditure-worker-households-kakei",
       "title": "その他の消費支出",
       "sources": [
         {
@@ -5450,566 +6155,6 @@
         },
         {
           "pageId": "ranking:other-consumption-expenditure-worker-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-consumption-expenditure-worker-households-national-survey",
-      "pageId": null,
-      "title": "その他の消費支出",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L421110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L421110"
-        },
-        "derived": false,
-        "configHash": "af0dc1afccfc19e8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:other-consumption-expenditure-worker-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:other-consumption-expenditure-worker-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-cosmetics-consumption-expenditure",
-      "pageId": "ranking:other-cosmetics-consumption-expenditure",
-      "title": "他の化粧品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100120160",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100120160",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "fad03b7b8843ff40"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:other-cosmetics-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-cosmetics-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-culture-lesson-consumption-expenditure",
-      "pageId": "ranking:other-culture-lesson-consumption-expenditure",
-      "title": "他の教養的月謝消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090430040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090430040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "3dff779efd627fad"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-culture-lesson-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-dairy-consumption-expenditure",
-      "pageId": "ranking:other-dairy-consumption-expenditure",
-      "title": "他の乳製品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010420050",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010420050",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "df9e23008c3b41a3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-dairy-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-dried-vegetables-seaweed-consumption-expenditure",
-      "pageId": "ranking:other-dried-vegetables-seaweed-consumption-expenditure",
-      "title": "他の乾物・海藻消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010520060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010520060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "4f39ebeefa2ea139"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-dried-vegetables-seaweed-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-drink-misc-consumption-expenditure",
-      "pageId": "ranking:other-drink-misc-consumption-expenditure",
-      "title": "他の飲料のその他消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "011030070",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "011030070",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "89cdd5861b441da9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-drink-misc-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-education-fee-consumption-expenditure",
-      "pageId": "ranking:other-education-fee-consumption-expenditure",
-      "title": "他の教育的月謝消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090430020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090430020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a6170d582befd12b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-education-fee-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-elderly-welfare-facility-count",
-      "pageId": null,
-      "title": "その他の老人福祉施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2302"
-        },
-        "derived": false,
-        "configHash": "25fda65ff76fb7e0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:other-elderly-welfare-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-entertainment-durables-consumption-expenditure",
-      "pageId": "ranking:other-entertainment-durables-consumption-expenditure",
-      "title": "他の教養娯楽用耐久財消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090100100",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090100100",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "69c4c199f1de6cce"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-entertainment-durables-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-entertainment-goods-consumption-expenditure",
-      "pageId": "ranking:other-entertainment-goods-consumption-expenditure",
-      "title": "他の教養娯楽用品のその他消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090204090",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090204090",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "694bfeb01229776b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-entertainment-goods-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-entertainment-service-consumption-expenditure",
-      "pageId": "ranking:other-entertainment-service-consumption-expenditure",
-      "title": "他の教養娯楽サービスのその他消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090442130",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090442130",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e70598e9e6251966"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-entertainment-service-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-fabric-yarn-consumption-expenditure",
-      "pageId": "ranking:other-fabric-yarn-consumption-expenditure",
-      "title": "他の生地・糸類消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050500030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050500030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "d060ef6d18cda60e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-fabric-yarn-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-fish-paste-consumption-expenditure",
-      "pageId": "ranking:other-fish-paste-consumption-expenditure",
-      "title": "他の魚肉練製品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010230040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010230040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "70c576541d23a017"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:mie-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-fish-paste-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-footwear-consumption-expenditure",
-      "pageId": "ranking:other-footwear-consumption-expenditure",
-      "title": "他の履物消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050700060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050700060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e205042aa4b66b25"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-footwear-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-fresh-fish-consumption-expenditure",
-      "pageId": "ranking:other-fresh-fish-consumption-expenditure",
-      "title": "他の鮮魚消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010211150",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010211150",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "ba9bf335e828935e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-fresh-fish-consumption-expenditure",
           "kind": "ranking"
         }
       ],

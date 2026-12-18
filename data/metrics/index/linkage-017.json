@@ -2,8 +2,1175 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "general-hospital-count-300plus-beds",
+      "metricKey": "general-hospital-avg-length-of-stay",
+      "pageId": "ranking:general-hospital-avg-length-of-stay",
+      "title": "一般病院平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10105"
+        },
+        "derived": false,
+        "configHash": "43cc4fdcb72efd5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:general-hospital-avg-length-of-stay",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:healthcare",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "healthcare"
+      ]
+    },
+    {
+      "metricKey": "general-hospital-bed-count",
+      "pageId": "ranking:general-hospital-bed-count",
+      "title": "一般病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521110"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004048412",
+          "filters": {
+            "cdCat01": "1",
+            "cdCat03": "3"
+          },
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004048412",
+                "cdCat01": "1",
+                "cdCat03": "3"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "eaefb6310e136c80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-bed-count-per-100k",
       "pageId": null,
+      "title": "一般病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I0910203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I0910203"
+        },
+        "derived": false,
+        "configHash": "45523376f198f7f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area:01000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:02000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:03000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:04000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:05000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:06000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:07000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:08000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:09000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:10000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:11000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:12000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:13000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:14000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:15000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:16000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:17000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:18000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:19000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:20000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:21000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:22000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:23000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:24000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:25000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:26000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:27000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:28000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:29000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:30000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:31000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:32000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:33000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:34000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:35000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:36000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:37000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:38000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:39000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:40000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:41000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:42000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:43000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:44000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:45000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:46000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:47000",
+          "kind": "area"
+        },
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:inpatient-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "product:data-p-05",
+          "kind": "product"
+        },
+        {
+          "pageId": "ranking:general-hospital-bed-count-per-100k",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:healthcare",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "healthcare"
+      ]
+    },
+    {
+      "metricKey": "general-hospital-bed-count-public-interest-medical-institutions",
+      "pageId": "ranking:general-hospital-bed-count-public-interest-medical-institutions",
+      "title": "一般病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521112"
+        },
+        "derived": false,
+        "configHash": "d7fcab23e8a1cc58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-bed-count-public-interest-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-bed-count-public-medical-institutions",
+      "pageId": "ranking:general-hospital-bed-count-public-medical-institutions",
+      "title": "一般病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521111"
+        },
+        "derived": false,
+        "configHash": "927ada70ed206e33"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-bed-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-bed-occupancy-rate",
+      "pageId": "ranking:general-hospital-bed-occupancy-rate",
+      "title": "一般病院病床利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10104"
+        },
+        "derived": false,
+        "configHash": "1a1a35adee9afa9a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:hospital-bed-utilization-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:general-hospital-bed-occupancy-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:healthcare",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "healthcare"
+      ]
+    },
+    {
+      "metricKey": "general-hospital-count",
+      "pageId": "ranking:general-hospital-count",
+      "title": "一般病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510120"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004048408",
+          "filters": {
+            "cdCat01": "1",
+            "cdCat03": "3"
+          },
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510120"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004048408",
+                "cdCat01": "1",
+                "cdCat03": "3"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "27fc22014a158748"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "general-hospital-count-per-100km2",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipalities-without-general-hospitals",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:general-hospital-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:general-hospital-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-count-100-199-beds",
+      "pageId": "ranking:general-hospital-count-100-199-beds",
+      "title": "病床規模別一般病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I520113"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I520113"
+        },
+        "derived": false,
+        "configHash": "33896fa9299d48da"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-count-100-199-beds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-count-200-299-beds",
+      "pageId": "ranking:general-hospital-count-200-299-beds",
+      "title": "病床規模別一般病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I520114"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I520114"
+        },
+        "derived": false,
+        "configHash": "1fd9cd3e8fd234e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-count-200-299-beds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-count-300plus-beds",
+      "pageId": "ranking:general-hospital-count-300plus-beds",
       "title": "病床規模別一般病院数",
       "sources": [
         {
@@ -38,7 +1205,7 @@
     },
     {
       "metricKey": "general-hospital-count-allergy",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-allergy",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -73,7 +1240,7 @@
     },
     {
       "metricKey": "general-hospital-count-anal-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-anal-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -108,7 +1275,7 @@
     },
     {
       "metricKey": "general-hospital-count-anesthesiology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-anesthesiology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -143,7 +1310,7 @@
     },
     {
       "metricKey": "general-hospital-count-breast-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-breast-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -178,7 +1345,7 @@
     },
     {
       "metricKey": "general-hospital-count-bronchoesophageal-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-bronchoesophageal-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -213,7 +1380,7 @@
     },
     {
       "metricKey": "general-hospital-count-bronchoesophagology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-bronchoesophagology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -248,7 +1415,7 @@
     },
     {
       "metricKey": "general-hospital-count-cardiology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-cardiology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -283,7 +1450,7 @@
     },
     {
       "metricKey": "general-hospital-count-cardiovascular-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-cardiovascular-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -318,7 +1485,7 @@
     },
     {
       "metricKey": "general-hospital-count-cardiovascular-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-cardiovascular-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -353,7 +1520,7 @@
     },
     {
       "metricKey": "general-hospital-count-clinical-laboratory",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-clinical-laboratory",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -388,7 +1555,7 @@
     },
     {
       "metricKey": "general-hospital-count-cosmetic-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-cosmetic-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -423,7 +1590,7 @@
     },
     {
       "metricKey": "general-hospital-count-dentistry",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-dentistry",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -458,7 +1625,7 @@
     },
     {
       "metricKey": "general-hospital-count-dermatology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-dermatology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -493,7 +1660,7 @@
     },
     {
       "metricKey": "general-hospital-count-diabetes-metabolic-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-diabetes-metabolic-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -528,7 +1695,7 @@
     },
     {
       "metricKey": "general-hospital-count-emergency-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-emergency-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -563,7 +1730,7 @@
     },
     {
       "metricKey": "general-hospital-count-gastroenterological-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-gastroenterological-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -598,7 +1765,7 @@
     },
     {
       "metricKey": "general-hospital-count-gastroenterological-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-gastroenterological-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -633,7 +1800,7 @@
     },
     {
       "metricKey": "general-hospital-count-gastroenterology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-gastroenterology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -668,7 +1835,7 @@
     },
     {
       "metricKey": "general-hospital-count-gynecology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-gynecology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -703,7 +1870,7 @@
     },
     {
       "metricKey": "general-hospital-count-hematology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-hematology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -738,7 +1905,7 @@
     },
     {
       "metricKey": "general-hospital-count-infectious-disease-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-infectious-disease-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -773,7 +1940,7 @@
     },
     {
       "metricKey": "general-hospital-count-internal-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-internal-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -808,7 +1975,7 @@
     },
     {
       "metricKey": "general-hospital-count-nephrology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-nephrology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -843,7 +2010,7 @@
     },
     {
       "metricKey": "general-hospital-count-neurological-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-neurological-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -878,7 +2045,7 @@
     },
     {
       "metricKey": "general-hospital-count-neurology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-neurology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -913,7 +2080,7 @@
     },
     {
       "metricKey": "general-hospital-count-neurosurgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-neurosurgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -948,7 +2115,7 @@
     },
     {
       "metricKey": "general-hospital-count-obstetrics",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-obstetrics",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -983,7 +2150,7 @@
     },
     {
       "metricKey": "general-hospital-count-obstetrics-gynecology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-obstetrics-gynecology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1018,7 +2185,7 @@
     },
     {
       "metricKey": "general-hospital-count-ophthalmology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-ophthalmology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1053,7 +2220,7 @@
     },
     {
       "metricKey": "general-hospital-count-oral-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-oral-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1088,7 +2255,7 @@
     },
     {
       "metricKey": "general-hospital-count-orthodontics",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-orthodontics",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1123,7 +2290,7 @@
     },
     {
       "metricKey": "general-hospital-count-orthopedics",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-orthopedics",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1158,7 +2325,7 @@
     },
     {
       "metricKey": "general-hospital-count-otolaryngology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-otolaryngology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1193,7 +2360,7 @@
     },
     {
       "metricKey": "general-hospital-count-pathology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-pathology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1228,7 +2395,7 @@
     },
     {
       "metricKey": "general-hospital-count-pediatric-dentistry",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-pediatric-dentistry",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1263,7 +2430,7 @@
     },
     {
       "metricKey": "general-hospital-count-pediatric-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-pediatric-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1298,7 +2465,7 @@
     },
     {
       "metricKey": "general-hospital-count-pediatrics",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-pediatrics",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1799,7 +2966,7 @@
     },
     {
       "metricKey": "general-hospital-count-plastic-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-plastic-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1834,7 +3001,7 @@
     },
     {
       "metricKey": "general-hospital-count-proctology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-proctology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1869,7 +3036,7 @@
     },
     {
       "metricKey": "general-hospital-count-psychiatry",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-psychiatry",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1904,7 +3071,7 @@
     },
     {
       "metricKey": "general-hospital-count-psychosomatic-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -1939,7 +3106,7 @@
     },
     {
       "metricKey": "general-hospital-count-public-interest-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-public-interest-medical-institutions",
       "title": "一般病院数",
       "sources": [
         {
@@ -1974,7 +3141,7 @@
     },
     {
       "metricKey": "general-hospital-count-public-medical-institutions",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-public-medical-institutions",
       "title": "一般病院数",
       "sources": [
         {
@@ -2009,7 +3176,7 @@
     },
     {
       "metricKey": "general-hospital-count-radiology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-radiology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2044,7 +3211,7 @@
     },
     {
       "metricKey": "general-hospital-count-rehabilitation",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-rehabilitation",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2079,7 +3246,7 @@
     },
     {
       "metricKey": "general-hospital-count-respiratory",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-respiratory",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2114,7 +3281,7 @@
     },
     {
       "metricKey": "general-hospital-count-respiratory-medicine",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-respiratory-medicine",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2149,7 +3316,7 @@
     },
     {
       "metricKey": "general-hospital-count-respiratory-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-respiratory-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2184,7 +3351,7 @@
     },
     {
       "metricKey": "general-hospital-count-rheumatology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-rheumatology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2219,7 +3386,7 @@
     },
     {
       "metricKey": "general-hospital-count-surgery",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-surgery",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2254,7 +3421,7 @@
     },
     {
       "metricKey": "general-hospital-count-urology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-urology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2289,7 +3456,7 @@
     },
     {
       "metricKey": "general-hospital-count-venereology",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-count-venereology",
       "title": "診療科目別一般病院数",
       "sources": [
         {
@@ -2324,7 +3491,7 @@
     },
     {
       "metricKey": "general-hospital-dentist-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-dentist-count-fulltime",
       "title": "一般病院歯科医師数",
       "sources": [
         {
@@ -2359,7 +3526,7 @@
     },
     {
       "metricKey": "general-hospital-full-time-doctors-per-100-beds",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-full-time-doctors-per-100-beds",
       "title": "一般病院常勤医師数",
       "sources": [
         {
@@ -2391,7 +3558,7 @@
     },
     {
       "metricKey": "general-hospital-inpatients-per-doctor-per-day",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-inpatients-per-doctor-per-day",
       "title": "一般病院在院患者数",
       "sources": [
         {
@@ -2423,7 +3590,7 @@
     },
     {
       "metricKey": "general-hospital-inpatients-per-nurse-per-day",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-inpatients-per-nurse-per-day",
       "title": "一般病院在院患者数",
       "sources": [
         {
@@ -2455,7 +3622,7 @@
     },
     {
       "metricKey": "general-hospital-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-nurse-count",
       "title": "一般病院看護師数",
       "sources": [
         {
@@ -2490,7 +3657,7 @@
     },
     {
       "metricKey": "general-hospital-nurses-per-100-beds",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-nurses-per-100-beds",
       "title": "一般病院看護師・准看護師数",
       "sources": [
         {
@@ -2522,7 +3689,7 @@
     },
     {
       "metricKey": "general-hospital-outpatients-per-doctor-per-day",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-outpatients-per-doctor-per-day",
       "title": "一般病院外来患者数",
       "sources": [
         {
@@ -2594,7 +3761,7 @@
     },
     {
       "metricKey": "general-hospital-pharmacist-count",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-pharmacist-count",
       "title": "一般病院薬剤師数",
       "sources": [
         {
@@ -2629,7 +3796,7 @@
     },
     {
       "metricKey": "general-hospital-physician-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-physician-count-fulltime",
       "title": "一般病院医師数",
       "sources": [
         {
@@ -3235,7 +4402,7 @@
     },
     {
       "metricKey": "general-merchandise-retail-floor-area",
-      "pageId": null,
+      "pageId": "ranking:general-merchandise-retail-floor-area",
       "title": "各種商品小売業売場面積",
       "sources": [
         {
@@ -3863,7 +5030,7 @@
     },
     {
       "metricKey": "general-revenue-municipal",
-      "pageId": null,
+      "pageId": "ranking:general-revenue-municipal",
       "title": "一般財源",
       "sources": [
         {
@@ -3942,7 +5109,7 @@
     },
     {
       "metricKey": "general-supermarkets",
-      "pageId": null,
+      "pageId": "ranking:general-supermarkets",
       "title": "総合スーパー数",
       "sources": [
         {
@@ -3977,7 +5144,7 @@
     },
     {
       "metricKey": "general-ward-bed-count",
-      "pageId": null,
+      "pageId": "ranking:general-ward-bed-count",
       "title": "一般病床数",
       "sources": [
         {
@@ -4012,7 +5179,7 @@
     },
     {
       "metricKey": "general-warehouse-annual-inbound",
-      "pageId": null,
+      "pageId": "ranking:general-warehouse-annual-inbound",
       "title": "普通営業倉庫年間入庫量",
       "sources": [
         {
@@ -4072,7 +5239,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-assistant-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-assistant-nurse-count",
       "title": "介護老人保健施設准看護師数",
       "sources": [
         {
@@ -4100,741 +5267,6 @@
       "consumers": [
         {
           "pageId": "ranking:geriatric-health-facility-assistant-nurse-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "geriatric-health-facility-capacity",
-      "pageId": null,
-      "title": "介護老人保健施設定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I5512"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020209",
-          "filters": {
-            "cdCat01": "I5512"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I5512"
-        },
-        "derived": false,
-        "configHash": "f4fe6b0a9f258661"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:geriatric-health-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:geriatric-health-facility-capacity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "geriatric-health-facility-count",
-      "pageId": null,
-      "title": "介護老人保健施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I5511"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020209",
-          "filters": {
-            "cdCat01": "I5511"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I5511"
-        },
-        "derived": false,
-        "configHash": "08b419f99050f6c2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:geriatric-health-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:geriatric-health-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "geriatric-health-facility-nurse-count",
-      "pageId": null,
-      "title": "介護老人保健施設看護師数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I6402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I6402"
-        },
-        "derived": false,
-        "configHash": "da7cb8fdbe9dadba"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:geriatric-health-facility-nurse-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "geriatric-health-facility-physician-count",
-      "pageId": null,
-      "title": "介護老人保健施設医師数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I6102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I6102"
-        },
-        "derived": false,
-        "configHash": "409bdc0840194ac3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:geriatric-health-facility-physician-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gift-money-group-consumption-expenditure",
-      "pageId": "ranking:gift-money-group-consumption-expenditure",
-      "title": "贈与金消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100360001",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100360001",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "4c2d158fd15d31c4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gift-money-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gini-coefficient-disposable-income",
-      "pageId": "ranking:gini-coefficient-disposable-income",
-      "title": "等価可処分所得ジニ係数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003440743",
-          "filters": {
-            "cdTab": "25-2019",
-            "cdCat01": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003440743",
-          "cdCat01": "1",
-          "cdTab": "25-2019"
-        },
-        "derived": false,
-        "configHash": "9463a83309069138"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:gini-coefficient-disposable-income-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:gini-coefficient-disposable-income",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:real-income",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "real-income"
-      ]
-    },
-    {
-      "metricKey": "gini-coefficient-financial-assets",
-      "pageId": "ranking:gini-coefficient-financial-assets",
-      "title": "等価金融資産残高ジニ係数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003440696",
-          "filters": {
-            "cdTab": "25-2019",
-            "cdCat01": "2"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003440696",
-          "cdCat01": "2",
-          "cdTab": "25-2019"
-        },
-        "derived": false,
-        "configHash": "053d6a3525eca232"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:gini-coefficient-financial-assets",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:real-income",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "real-income"
-      ]
-    },
-    {
-      "metricKey": "girls-school-uniform-consumption-expenditure",
-      "pageId": "ranking:girls-school-uniform-consumption-expenditure",
-      "title": "女子用学校制服消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050220060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050220060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9751f4b9873401d6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:girls-school-uniform-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "girls-school-uniform-consumption-quantity",
-      "pageId": "ranking:girls-school-uniform-consumption-quantity",
-      "title": "女子用学校制服購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050220060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050220060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a072b12808474af3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:girls-school-uniform-consumption-quantity",
           "kind": "ranking"
         }
       ],

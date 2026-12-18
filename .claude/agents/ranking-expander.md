@@ -28,7 +28,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 ## キュー状態
 - candidate/generated/published/measured の件数 + categoryTraffic 上位
 ## 次の一手
-- <≤3、計測に基づく (流入カテゴリ深掘り / ゼロ表示カテゴリ停止)。なければ「計測待ち」>
+- <≤3。次に出す候補の束、または計測に基づく追加投資の提案>
 ```
 
 ## BEHAVIOR CONTRACT (命令)
@@ -41,7 +41,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 
 1. **キュー最新化**: `node .claude/scripts/estat/build-expansion-queue.mjs`
    (候補プール `data/estat/ssds-candidates.json` × 既存 config を突合、需要スコア + 状態 upsert)
-2. **次バッチ選定**: 管理画面 `/data/expansion` で確認し、`--next N` で検査済みの候補を取る。最新の確定28日で県版の表示があるカテゴリに限る。0件のときは生成しない。検査前の `--preview N` は調査用。
+2. **次バッチ選定**: 管理画面 `/data/expansion` で確認し、`--next N` で検査済みの候補を取る。カテゴリの表示実績では絞らない (2026-12-18 に条件を外した)。検査前の `--preview N` は調査用。
    - `levelGap` は既存の市区町村指標への県版追加。`/expand-rankings` の手順で確認用の変更案を再出力し、年範囲・集計定義・既存の市区町村データを照合する。新規キーは作らない。
 3. **config 生成**: spec JSON を書き `node .claude/scripts/estat/gen-ssds-configs.mjs <spec.json>`
    → `build:registry` → `validate:config` / `validate:years`。生成器は subtitle 自動分離・dup/GONE/正規化重複を skip。
@@ -51,12 +51,12 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 5. **公開**: `ranking-publisher` に委譲 (generate-ranking-items → KNOWN/SITEMAP 再生成 → deploy → 本番 200 実測)。
    → `--mark-published <key>`。**デプロイは溜めて 1 回** (branch-workflow / no-deploy-per-iteration)。
 6. **計測**: 公開追跡開始日の翌日から 28 日分が確定後、保存済みの GSC を確認 → `node .claude/scripts/estat/measure-expansion-impact.mjs`
-   でキューに gsc 反映 → build 再実行で categoryTraffic 更新。**流入ゼロのカテゴリは pending を止める**。
+   でキューに gsc 反映 → build 再実行で categoryTraffic 更新。計測は追加投資の判断に使い、候補の生成は止めない。
 
 ## 禁止事項
 | NG | OK |
 |---|---|
-| 計測前に大量生成 (闇雲拡充) | まず公開・計測 → 流入カテゴリのみ深掘り |
+| 検査を通っていない候補の生成 | `--next` が返す検査済みの候補だけを生成する |
 | 認知度の高い既存指標の重複追加 | build-expansion-queue の dedup (exact/正規化) を信頼 |
 | subtitle 無しで変種を追加 (dup-title error) | gen-ssds-configs の subtitle 自動分離を使う |
 | 自分でデプロイ | ranking-publisher に委譲・確認の上まとめて 1 回 |

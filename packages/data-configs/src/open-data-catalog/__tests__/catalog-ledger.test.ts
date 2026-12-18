@@ -49,9 +49,9 @@ const DPF_DATASET_IDS = [
 ];
 
 describe("公開データの台帳 (open-data.sources / open-data.datasets) と読み込み口", () => {
-  it("提供元64件とデータセット144件を台帳の並びのまま出す", () => {
-    expect(OPEN_DATA_SOURCES).toHaveLength(64);
-    expect(OPEN_DATASETS).toHaveLength(144);
+  it("提供元65件とデータセット153件を台帳の並びのまま出す", () => {
+    expect(OPEN_DATA_SOURCES).toHaveLength(65);
+    expect(OPEN_DATASETS).toHaveLength(153);
     expect(OPEN_DATA_SOURCES.map((source) => source.id)).toEqual([
       'fdma-heatstroke',
       'mhlw-medical-info',
@@ -117,8 +117,9 @@ describe("公開データの台帳 (open-data.sources / open-data.datasets) と�
       'cao-gender-violence',
       'cfa-after-school-clubs',
       'maff-crop-statistics',
+      'soumu-local-finance',
     ]);
-    expect(new Set(OPEN_DATASETS.map((dataset) => dataset.id)).size).toBe(144);
+    expect(new Set(OPEN_DATASETS.map((dataset) => dataset.id)).size).toBe(153);
   });
 
   it("DPFの36件のIDを固定している", () => {
@@ -131,7 +132,7 @@ describe("公開データの台帳 (open-data.sources / open-data.datasets) と�
         OPEN_DATASETS.filter((dataset) => dataset.sourceId === source.id).map((dataset) => dataset.id),
       );
     }
-    expect(OPEN_DATA_SOURCES.reduce((sum, source) => sum + source.datasetIds.length, 0)).toBe(144);
+    expect(OPEN_DATA_SOURCES.reduce((sum, source) => sum + source.datasetIds.length, 0)).toBe(153);
   });
 
   it("IDで引け、無いIDは空で返す", () => {

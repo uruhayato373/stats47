@@ -7001,6 +7001,495 @@
         ],
         "notes": "2026-12-17 に全国 1 本・47 県 47 本の .xls を取得して開いた (SHA-256 は packages/ops/src/open-data/ingest-rice-crop.mjs の MANIFEST に固定。全国 400cec506493)。2019 年産の 3 項目 × 47 県は差し替え前の公開値 (e-Stat 0003418934) と全件一致。各年の 47 県の合計は全国の行と丸めの範囲で一致。表の注記は令和2年産からの変更を平年収量・作況指数・平均収量 (生産者が使用するふるい目幅ベース) に限って記し、作付面積 (子実用)・10a 当たり収量・収穫量 (子実用) の 1.70mm の列に変更の注記は無い。"
       }
+    },
+    {
+      "id": "soumu-settlement-card-municipal-fy2024",
+      "sourceId": "soumu-local-finance",
+      "name": "令和6年度市町村決算カード",
+      "description": "令和6年度 (2024年度) 決算の市町村決算カード。都道府県ごとの PDF と xlsx (北海道は 2 分冊)。xlsx は 1 団体 1 シートで、当年度と前年度の 2 列。財政力指数・経常収支比率・実質収支比率・健全化判断比率・歳入歳出・地方債現在高などが載る。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/card-25.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx",
+        "other"
+      ],
+      "geographicLevels": [
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2024年度 (前年度の列を含む)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和6年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "fiscal-strength-index",
+        "current-balance-ratio-city",
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-balance-ratio-city"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "市区町村の財政指標の 2023 年度以降 (公開中は 2022 年度まで)",
+        "東京都特別区の財政力指数・実質収支比率 (公開中は値が無い)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/card-25.html"
+        ],
+        "notes": "2026-12-18 に 96 ファイル (PDF 48・xlsx 48、198MB) を取得。xlsx の 1,741 団体すべてで見出しの番地が一致。実質公債費比率・将来負担比率・標準財政規模は同年度の健全化判断比率の基礎数値と 5,222/5,223 件一致 (残る 1 件は標準財政規模の端数の丸め)。抜き取り 20 団体は PDF の値とも一致。"
+      }
+    },
+    {
+      "id": "soumu-settlement-card-municipal-fy2023",
+      "sourceId": "soumu-local-finance",
+      "name": "令和5年度市町村決算カード",
+      "description": "令和5年度 (2023年度) 決算の市町村決算カード。都道府県ごとの PDF と xlsx (北海道は 2 分冊)。xlsx は 1 団体 1 シートで、当年度と前年度の 2 列。財政力指数・経常収支比率・実質収支比率・健全化判断比率・歳入歳出・地方債現在高などが載る。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/card-24.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx",
+        "other"
+      ],
+      "geographicLevels": [
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2023年度 (前年度の列を含む)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和5年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "fiscal-strength-index",
+        "current-balance-ratio-city",
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-balance-ratio-city"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "市区町村の財政指標の 2023 年度以降 (公開中は 2022 年度まで)",
+        "東京都特別区の財政力指数・実質収支比率 (公開中は値が無い)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/card-24.html"
+        ],
+        "notes": "2026-12-18 に 96 ファイル (185MB) を取得。1,741 団体。基礎数値・官報告示と違う 3 件 (鴨川市・水上村・座間味村の実質公債費比率) は翌年度のカードで訂正されている。"
+      }
+    },
+    {
+      "id": "soumu-settlement-card-municipal-fy2022",
+      "sourceId": "soumu-local-finance",
+      "name": "令和4年度市町村決算カード",
+      "description": "令和4年度 (2022年度) 決算の市町村決算カード。都道府県ごとの PDF と xlsx (北海道は 2 分冊)。xlsx は 1 団体 1 シートで、当年度と前年度の 2 列。財政力指数・経常収支比率・実質収支比率・健全化判断比率・歳入歳出・地方債現在高などが載る。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/card-23.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx",
+        "other"
+      ],
+      "geographicLevels": [
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2022年度 (前年度の列を含む)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和4年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "fiscal-strength-index",
+        "current-balance-ratio-city",
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-balance-ratio-city"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "市区町村の財政指標の 2023 年度以降 (公開中は 2022 年度まで)",
+        "東京都特別区の財政力指数・実質収支比率 (公開中は値が無い)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/card-23.html"
+        ],
+        "notes": "2026-12-18 に 96 ファイル (432MB) を取得。1,741 団体。財政力指数・経常収支比率・実質公債費比率・将来負担比率・実質収支比率は公開中の社会・人口統計体系の値と、値の有る団体ですべて一致 (特別区 23 区は公開側に財政力指数・実質収支比率が無い)。"
+      }
+    },
+    {
+      "id": "soumu-kenzenka-base-figures-fy2025",
+      "sourceId": "soumu-local-finance",
+      "name": "令和7年度健全化判断比率の基礎数値 (確報値)",
+      "description": "令和7年度 (2025年度) 決算に基づく健全化判断比率 (実質赤字比率・連結実質赤字比率・実質公債費比率・将来負担比率) と標準財政規模・会計別の実質収支の基礎数値。都道府県と市区町村の 2 本の xlsm。Sheet1 に団体コード (6 桁) 付きで 1 団体 1 行。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2025年度",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和7年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-public-debt-service-ratio",
+        "future-burden-ratio"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "健全化判断比率の最新年度 (決算カードより先に出る)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+          "https://www.soumu.go.jp/main_content/001106523.xlsm",
+          "https://www.soumu.go.jp/main_content/001106524.xlsm"
+        ],
+        "notes": "2026-12-18 に市区町村版を取得・開いた。1,741 団体。決算カードはまだ令和6年度までで、令和7年度の比率はこのファイルが最新。"
+      }
+    },
+    {
+      "id": "soumu-kenzenka-base-figures-fy2024",
+      "sourceId": "soumu-local-finance",
+      "name": "令和6年度健全化判断比率の基礎数値 (確報値)",
+      "description": "令和6年度 (2024年度) 決算に基づく健全化判断比率 (実質赤字比率・連結実質赤字比率・実質公債費比率・将来負担比率) と標準財政規模・会計別の実質収支の基礎数値。都道府県と市区町村の 2 本の xlsm。Sheet1 に団体コード (6 桁) 付きで 1 団体 1 行。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2024年度",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和6年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-public-debt-service-ratio",
+        "future-burden-ratio"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "健全化判断比率の最新年度 (決算カードより先に出る)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+          "https://www.soumu.go.jp/main_content/001056372.xlsm",
+          "https://www.soumu.go.jp/main_content/001047934.xlsm"
+        ],
+        "notes": "市区町村版は令和6年度決算カードと実質公債費比率・将来負担比率・標準財政規模が 5,222/5,223 件一致 (この対応で「令和6年度」が決算年度を指すと確かめた)。"
+      }
+    },
+    {
+      "id": "soumu-kenzenka-base-figures-fy2023",
+      "sourceId": "soumu-local-finance",
+      "name": "令和5年度健全化判断比率の基礎数値 (確報値)",
+      "description": "令和5年度 (2023年度) 決算に基づく健全化判断比率 (実質赤字比率・連結実質赤字比率・実質公債費比率・将来負担比率) と標準財政規模・会計別の実質収支の基礎数値。都道府県と市区町村の 2 本の xlsm。Sheet1 に団体コード (6 桁) 付きで 1 団体 1 行。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2023年度",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和5年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city",
+        "real-public-debt-service-ratio",
+        "future-burden-ratio"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "健全化判断比率の最新年度 (決算カードより先に出る)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/kenzenka/youshiki/index.html",
+          "https://www.soumu.go.jp/main_content/000984543.xlsm",
+          "https://www.soumu.go.jp/main_content/000984544.xlsm"
+        ],
+        "notes": "市区町村版は団体コードの一部が数値で入っていて先頭の 0 が落ちている (読むときに 6 桁へ戻す)。"
+      }
+    },
+    {
+      "id": "soumu-kenzenka-gazette-summary",
+      "sourceId": "soumu-local-finance",
+      "name": "決算に基づく健全化判断比率及び資金不足比率の概要 (官報告示)",
+      "description": "年度ごとの健全化判断比率と資金不足比率の団体別一覧 (官報告示の内容)。都道府県・市区町村・公営企業会計の資金不足の表。令和4〜6年度の 3 本。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/kenzenka/kenzen_shikin.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx",
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2022〜2024年度",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和8年3月27日官報告示 (令和6年度決算)",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [
+        "real-public-debt-service-ratio",
+        "future-burden-ratio",
+        "real-public-debt-service-ratio-city",
+        "future-burden-ratio-city"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "資金不足比率 (公営企業会計別)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/kenzenka/kenzen_shikin.html"
+        ],
+        "notes": "令和4年度分の都道府県の実質公債費比率・将来負担比率は公開中の値と 47/47 一致。市区町村は同じ年度の決算カードと令和4・6年度で 3,482/3,482 一致、令和5年度は 3 件違う (カードが後で訂正)。"
+      }
+    },
+    {
+      "id": "soumu-financial-status-materials-fy2024",
+      "sourceId": "soumu-local-finance",
+      "name": "令和6年度財政状況資料集",
+      "description": "都道府県ごと (と政令市ごと) の財政状況資料集 xlsx。決算カードとは別に、歳出の性質別・目的別の分析、類似団体との比較、公会計の指標などをまとめた分析表類 (決算カードの後継ではない)。",
+      "landingPageUrl": "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "municipality"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2024年度",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和6年度",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "類似団体内での順位",
+        "有形固定資産減価償却率"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html"
+        ],
+        "notes": "2026-12-18 に一覧ページで都道府県 47・政令市 20 の xlsx へのリンクを確かめた。中身の値は未照合。栃木・福井・広島の概要版は県のサイトへのリンク。"
+      }
+    },
+    {
+      "id": "soumu-local-finance-white-paper-2026",
+      "sourceId": "soumu-local-finance",
+      "name": "地方財政白書 令和8年版 (ビジュアル版)",
+      "description": "令和6年度決算の地方財政の全体像 (全国の純計)。本や記事で全国の基準値に使う。",
+      "landingPageUrl": "https://www.soumu.go.jp/menu_seisaku/hakusyo/index.html",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "national"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2024年度決算",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "令和8年版",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "area"
+      ],
+      "suggestedCategories": [
+        "administrativefinancial"
+      ],
+      "existingMetricKeys": [],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "全国の歳入歳出の構成 (基準値)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-18",
+        "verifiedFromUrls": [
+          "https://www.soumu.go.jp/menu_seisaku/hakusyo/index.html"
+        ],
+        "notes": "2026-12-18 に一覧ページでリンクを確かめた。中身の値は未照合。"
+      }
     }
   ]
 }

@@ -2,6 +2,106 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "cultivated-land-area-paddy",
+      "pageId": "ranking:cultivated-land-area-paddy",
+      "title": "耕地面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C310701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C310701"
+        },
+        "derived": false,
+        "configHash": "22054ddb57ce5980"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-area-paddy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cultivated-land-area-pasture",
+      "pageId": "ranking:cultivated-land-area-pasture",
+      "title": "耕地面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C310705"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C310705"
+        },
+        "derived": false,
+        "configHash": "00162a17d9f6651c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-area-pasture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cultivated-land-area-per-household",
+      "pageId": null,
+      "title": "耕地面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C0410701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C0410701"
+        },
+        "derived": false,
+        "configHash": "bf4ffec60685b3dd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:farmland-crisis-abandoned-land",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:cultivated-land-area-per-household",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cultivated-land-area-ratio",
       "pageId": "ranking:cultivated-land-area-ratio",
       "title": "耕地面積比率",
@@ -732,7 +832,7 @@
     },
     {
       "metricKey": "culture-recreation-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-expenditure-multi-person-households-kakei",
       "title": "教養娯楽費",
       "sources": [
         {
@@ -768,7 +868,7 @@
     },
     {
       "metricKey": "culture-recreation-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-expenditure-multi-person-households-national-survey",
       "title": "教養娯楽費",
       "sources": [
         {
@@ -1104,7 +1204,7 @@
     },
     {
       "metricKey": "culture-recreation-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-expenditure-worker-households-kakei",
       "title": "教養娯楽費",
       "sources": [
         {
@@ -1140,7 +1240,7 @@
     },
     {
       "metricKey": "culture-recreation-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-expenditure-worker-households-national-survey",
       "title": "教養娯楽費",
       "sources": [
         {
@@ -1176,7 +1276,7 @@
     },
     {
       "metricKey": "culture-recreation-related-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-related-expenditure-multi-person-households-national-survey",
       "title": "教養娯楽関係費",
       "sources": [
         {
@@ -1212,7 +1312,7 @@
     },
     {
       "metricKey": "culture-recreation-related-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-related-expenditure-worker-households-kakei",
       "title": "教養娯楽関係費",
       "sources": [
         {
@@ -1248,7 +1348,7 @@
     },
     {
       "metricKey": "culture-recreation-related-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-related-expenditure-worker-households-national-survey",
       "title": "教養娯楽関係費",
       "sources": [
         {
@@ -1284,7 +1384,7 @@
     },
     {
       "metricKey": "culture-recreation-worker-households",
-      "pageId": null,
+      "pageId": "ranking:culture-recreation-worker-households",
       "title": "教養娯楽",
       "sources": [
         {
@@ -1910,7 +2010,15 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fiscal-strength-vs-current-balance-municipal",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:local-finance-theme-overview",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:settlement-card-five-numbers-municipal",
           "kind": "blog"
         },
         {
@@ -5460,7 +5568,7 @@
     },
     {
       "metricKey": "dance-hall-count-private",
-      "pageId": null,
+      "pageId": "ranking:dance-hall-count-private",
       "title": "ダンス場数",
       "sources": [
         {
@@ -5495,7 +5603,7 @@
     },
     {
       "metricKey": "dance-hall-count-public",
-      "pageId": null,
+      "pageId": "ranking:dance-hall-count-public",
       "title": "ダンス場数",
       "sources": [
         {
@@ -5530,7 +5638,7 @@
     },
     {
       "metricKey": "day-rehabilitation-office-count-geriatric-health-facility",
-      "pageId": null,
+      "pageId": "ranking:day-rehabilitation-office-count-geriatric-health-facility",
       "title": "通所リハビリテーション事業所数",
       "sources": [
         {
@@ -5565,7 +5673,7 @@
     },
     {
       "metricKey": "day-rehabilitation-office-count-medical-facility",
-      "pageId": null,
+      "pageId": "ranking:day-rehabilitation-office-count-medical-facility",
       "title": "通所リハビリテーション事業所数",
       "sources": [
         {
@@ -5600,7 +5708,7 @@
     },
     {
       "metricKey": "day-rehabilitation-users-geriatric-health-facility",
-      "pageId": null,
+      "pageId": "ranking:day-rehabilitation-users-geriatric-health-facility",
       "title": "通所リハビリテーション利用者数",
       "sources": [
         {
@@ -5635,7 +5743,7 @@
     },
     {
       "metricKey": "day-rehabilitation-users-medical-facility",
-      "pageId": null,
+      "pageId": "ranking:day-rehabilitation-users-medical-facility",
       "title": "通所リハビリテーション利用者数",
       "sources": [
         {
@@ -5670,7 +5778,7 @@
     },
     {
       "metricKey": "day-service-capacity",
-      "pageId": null,
+      "pageId": "ranking:day-service-capacity",
       "title": "通所介護定員数",
       "sources": [
         {
@@ -5705,7 +5813,7 @@
     },
     {
       "metricKey": "day-service-office-count",
-      "pageId": null,
+      "pageId": "ranking:day-service-office-count",
       "title": "通所介護事業所数",
       "sources": [
         {
@@ -5740,7 +5848,7 @@
     },
     {
       "metricKey": "day-service-staff-count",
-      "pageId": null,
+      "pageId": "ranking:day-service-staff-count",
       "title": "通所介護従事者数",
       "sources": [
         {
@@ -5775,7 +5883,7 @@
     },
     {
       "metricKey": "day-service-users",
-      "pageId": null,
+      "pageId": "ranking:day-service-users",
       "title": "通所介護利用者数",
       "sources": [
         {
@@ -6532,7 +6640,7 @@
     },
     {
       "metricKey": "deaf-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:deaf-children-facility-count",
       "title": "ろうあ児施設数",
       "sources": [
         {
@@ -7792,7 +7900,7 @@
     },
     {
       "metricKey": "deaths-digestive-diseases",
-      "pageId": null,
+      "pageId": "ranking:deaths-digestive-diseases",
       "title": "消化器系の疾患による死亡者数",
       "sources": [
         {
@@ -7827,7 +7935,7 @@
     },
     {
       "metricKey": "deaths-heart-disease-excl-hypertensive",
-      "pageId": null,
+      "pageId": "ranking:deaths-heart-disease-excl-hypertensive",
       "title": "心疾患（高血圧性を除く）による死亡者数",
       "sources": [
         {
@@ -8353,7 +8461,7 @@
     },
     {
       "metricKey": "deaths-infectious-parasitic-diseases",
-      "pageId": null,
+      "pageId": "ranking:deaths-infectious-parasitic-diseases",
       "title": "感染症及び寄生虫症による死亡者数",
       "sources": [
         {
@@ -8653,7 +8761,7 @@
     },
     {
       "metricKey": "deaths-malignant-neoplasms",
-      "pageId": null,
+      "pageId": "ranking:deaths-malignant-neoplasms",
       "title": "悪性新生物（腫瘍）による死亡者数",
       "sources": [
         {
@@ -8914,7 +9022,7 @@
     },
     {
       "metricKey": "deaths-pregnancy-childbirth-puerperium",
-      "pageId": null,
+      "pageId": "ranking:deaths-pregnancy-childbirth-puerperium",
       "title": "妊娠、分娩及び産じょくによる死亡者数",
       "sources": [
         {
@@ -8949,7 +9057,7 @@
     },
     {
       "metricKey": "deaths-respiratory-diseases",
-      "pageId": null,
+      "pageId": "ranking:deaths-respiratory-diseases",
       "title": "呼吸器系の疾患による死亡者数",
       "sources": [
         {
@@ -8984,7 +9092,7 @@
     },
     {
       "metricKey": "deaths-tuberculosis",
-      "pageId": null,
+      "pageId": "ranking:deaths-tuberculosis",
       "title": "結核による死亡者数",
       "sources": [
         {
@@ -9455,7 +9563,7 @@
     },
     {
       "metricKey": "debt-service-by-nature-municipal",
-      "pageId": null,
+      "pageId": "ranking:debt-service-by-nature-municipal",
       "title": "公債費",
       "sources": [
         {
@@ -9506,7 +9614,7 @@
     },
     {
       "metricKey": "debt-service-by-purpose-municipal",
-      "pageId": null,
+      "pageId": "ranking:debt-service-by-purpose-municipal",
       "title": "公債費",
       "sources": [
         {
@@ -10555,7 +10663,7 @@
     },
     {
       "metricKey": "dental-checkup-guidance-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-guidance-person-days-infants",
       "title": "歯科健診・保健指導延人員",
       "sources": [
         {
@@ -10590,7 +10698,7 @@
     },
     {
       "metricKey": "dental-checkup-guidance-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-guidance-person-days-other",
       "title": "歯科健診・保健指導延人員",
       "sources": [
         {
@@ -10625,7 +10733,7 @@
     },
     {
       "metricKey": "dental-checkup-guidance-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-guidance-person-days-pregnant",
       "title": "歯科健診・保健指導延人員",
       "sources": [
         {
@@ -10727,7 +10835,7 @@
     },
     {
       "metricKey": "dental-checkup-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-person-days-infants",
       "title": "歯科健診受診延人員",
       "sources": [
         {
@@ -10762,7 +10870,7 @@
     },
     {
       "metricKey": "dental-checkup-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-person-days-other",
       "title": "歯科健診受診延人員",
       "sources": [
         {
@@ -10797,7 +10905,7 @@
     },
     {
       "metricKey": "dental-checkup-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-checkup-person-days-pregnant",
       "title": "歯科健診受診延人員",
       "sources": [
         {
@@ -10825,311 +10933,6 @@
       "consumers": [
         {
           "pageId": "ranking:dental-checkup-person-days-pregnant",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dental-checkup-persons",
-      "pageId": "ranking:dental-checkup-persons",
-      "title": "歯科健診受診延人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2303"
-        },
-        "derived": false,
-        "configHash": "b8ba49274af21e00"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dental-checkup-persons",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dental-checkup-persons-per-1000",
-      "pageId": null,
-      "title": "歯科健診受診延人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I13208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I13208"
-        },
-        "derived": false,
-        "configHash": "b7ec88cf1a97685c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:dental-checkup-persons-per-1000-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:dental-checkup-persons-per-1000",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:health-checkups",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "health-checkups"
-      ]
-    },
-    {
-      "metricKey": "dental-checkup-recipients",
-      "pageId": "ranking:dental-checkup-recipients",
-      "title": "歯科健診・保健指導受診延人員（都道府県別）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004027738",
-          "filters": {
-            "cdCat01": "100",
-            "cdCat02": "140",
-            "cdCat03": "100",
-            "cdCat04": "100",
-            "cdCat05": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004027738",
-          "cdCat01": "100",
-          "cdCat02": "140",
-          "cdCat03": "100",
-          "cdCat04": "100",
-          "cdCat05": "100"
-        },
-        "derived": false,
-        "configHash": "87229975edf15966"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dental-checkup-recipients",
           "kind": "ranking"
         }
       ],

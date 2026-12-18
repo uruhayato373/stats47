@@ -2,6 +2,176 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "double-glazed-dwellings",
+      "pageId": "ranking:double-glazed-dwellings",
+      "title": "二重サッシ・複層ガラスの窓のある住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2282"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2282"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2282"
+        },
+        "derived": false,
+        "configHash": "1ca537edf972a5a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:double-glazed-dwellings",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:double-glazed-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dress-shirt-consumption-expenditure",
+      "pageId": "ranking:dress-shirt-consumption-expenditure",
+      "title": "ワイシャツ消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "050310010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "050310010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "e8892b8214914749"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:dress-shirt-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:dress-shirt-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dress-shirt-consumption-quantity",
+      "pageId": "ranking:dress-shirt-consumption-quantity",
+      "title": "ワイシャツ購入数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "050310010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "050310010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "fb932ccf268b3d8c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dress-shirt-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dressing-consumption-expenditure",
+      "pageId": "ranking:dressing-consumption-expenditure",
+      "title": "ドレッシング消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010720090",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010720090",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "9030692b0e5ce028"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:gunma-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:dressing-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dressing-consumption-quantity",
       "pageId": "ranking:dressing-consumption-quantity",
       "title": "ドレッシング消費量",
@@ -1154,7 +1324,7 @@
     },
     {
       "metricKey": "drugstores",
-      "pageId": null,
+      "pageId": "ranking:drugstores",
       "title": "広義ドラッグストア数",
       "sources": [
         {
@@ -1459,7 +1629,7 @@
     },
     {
       "metricKey": "dual-income-households",
-      "pageId": null,
+      "pageId": "ranking:dual-income-households",
       "title": "共働き世帯数",
       "sources": [
         {
@@ -1494,7 +1664,7 @@
     },
     {
       "metricKey": "dual-income-households-without-children",
-      "pageId": null,
+      "pageId": "ranking:dual-income-households-without-children",
       "title": "共働き世帯数",
       "sources": [
         {
@@ -1565,7 +1735,7 @@
     },
     {
       "metricKey": "dwellings-built-1951-1960",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1951-1960",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1604,7 +1774,7 @@
     },
     {
       "metricKey": "dwellings-built-1960-or-earlier",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1960-or-earlier",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1643,7 +1813,7 @@
     },
     {
       "metricKey": "dwellings-built-1961-1970",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1961-1970",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1682,7 +1852,7 @@
     },
     {
       "metricKey": "dwellings-built-1970-or-earlier",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1970-or-earlier",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1729,7 +1899,7 @@
     },
     {
       "metricKey": "dwellings-built-1971-1980",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1971-1980",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1776,7 +1946,7 @@
     },
     {
       "metricKey": "dwellings-built-1981-1990",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1981-1990",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1823,7 +1993,7 @@
     },
     {
       "metricKey": "dwellings-built-1991-1995",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1991-1995",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1858,7 +2028,7 @@
     },
     {
       "metricKey": "dwellings-built-1991-2000",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1991-2000",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1905,7 +2075,7 @@
     },
     {
       "metricKey": "dwellings-built-1996-2000",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-1996-2000",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1940,7 +2110,7 @@
     },
     {
       "metricKey": "dwellings-built-2001-2005",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2001-2005",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -1987,7 +2157,7 @@
     },
     {
       "metricKey": "dwellings-built-2006-2008-sep",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2006-2008-sep",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2026,7 +2196,7 @@
     },
     {
       "metricKey": "dwellings-built-2006-2010",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2006-2010",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2073,7 +2243,7 @@
     },
     {
       "metricKey": "dwellings-built-2011-2013-sep",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2011-2013-sep",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2112,7 +2282,7 @@
     },
     {
       "metricKey": "dwellings-built-2011-2015",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2011-2015",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2159,7 +2329,7 @@
     },
     {
       "metricKey": "dwellings-built-2016-2018-sep",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2016-2018-sep",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2206,7 +2376,7 @@
     },
     {
       "metricKey": "dwellings-built-2016-2020",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2016-2020",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2253,7 +2423,7 @@
     },
     {
       "metricKey": "dwellings-built-2021-2023-sep",
-      "pageId": null,
+      "pageId": "ranking:dwellings-built-2021-2023-sep",
       "title": "建築時期別住宅数",
       "sources": [
         {
@@ -2300,7 +2470,7 @@
     },
     {
       "metricKey": "dwellings-by-repair-needed-ratio-ratio-10-20-under",
-      "pageId": null,
+      "pageId": "ranking:dwellings-by-repair-needed-ratio-ratio-10-20-under",
       "title": "要修理住宅割合別住宅数",
       "sources": [
         {
@@ -2332,7 +2502,7 @@
     },
     {
       "metricKey": "dwellings-facing-road-10m-plus",
-      "pageId": null,
+      "pageId": "ranking:dwellings-facing-road-10m-plus",
       "title": "敷地が幅員10ｍ以上の道路に接している住宅数",
       "sources": [
         {
@@ -2367,7 +2537,7 @@
     },
     {
       "metricKey": "dwellings-facing-road-2-4m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-facing-road-2-4m",
       "title": "敷地が幅員2～4ｍ未満の道路に接している住宅数",
       "sources": [
         {
@@ -2402,7 +2572,7 @@
     },
     {
       "metricKey": "dwellings-facing-road-4-6m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-facing-road-4-6m",
       "title": "敷地が幅員4～6ｍ未満の道路に接している住宅数",
       "sources": [
         {
@@ -2437,7 +2607,7 @@
     },
     {
       "metricKey": "dwellings-facing-road-6-10m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-facing-road-6-10m",
       "title": "敷地が幅員6～10ｍ未満の道路に接している住宅数",
       "sources": [
         {
@@ -2472,7 +2642,7 @@
     },
     {
       "metricKey": "dwellings-facing-road-under-2m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-facing-road-under-2m",
       "title": "敷地が幅員2ｍ未満の道路に接している住宅数",
       "sources": [
         {
@@ -2507,7 +2677,7 @@
     },
     {
       "metricKey": "dwellings-nearest-elderly-day-service-1000-2000m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-elderly-day-service-1000-2000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅数",
       "sources": [
         {
@@ -2546,7 +2716,7 @@
     },
     {
       "metricKey": "dwellings-nearest-elderly-day-service-2000m-plus",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-elderly-day-service-2000m-plus",
       "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅数",
       "sources": [
         {
@@ -2585,7 +2755,7 @@
     },
     {
       "metricKey": "dwellings-nearest-elderly-day-service-250-500m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-elderly-day-service-250-500m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250～500ｍ未満の住宅数",
       "sources": [
         {
@@ -2624,7 +2794,7 @@
     },
     {
       "metricKey": "dwellings-nearest-elderly-day-service-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-elderly-day-service-500-1000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が500～1000ｍ未満の住宅数",
       "sources": [
         {
@@ -2663,7 +2833,7 @@
     },
     {
       "metricKey": "dwellings-nearest-elderly-day-service-under-250m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-elderly-day-service-under-250m",
       "title": "最寄りの老人デイサービスセンターまでの距離が250ｍ未満の住宅数",
       "sources": [
         {
@@ -2702,7 +2872,7 @@
     },
     {
       "metricKey": "dwellings-nearest-nursery-100-200m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-nursery-100-200m",
       "title": "最寄りの保育所までの距離が100～200ｍ未満の住宅数",
       "sources": [
         {
@@ -2741,7 +2911,7 @@
     },
     {
       "metricKey": "dwellings-nearest-nursery-1000m-plus",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-nursery-1000m-plus",
       "title": "最寄りの保育所までの距離が1000ｍ以上の住宅数",
       "sources": [
         {
@@ -2780,7 +2950,7 @@
     },
     {
       "metricKey": "dwellings-nearest-nursery-200-500m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-nursery-200-500m",
       "title": "最寄りの保育所までの距離が200～500ｍ未満の住宅数",
       "sources": [
         {
@@ -2819,7 +2989,7 @@
     },
     {
       "metricKey": "dwellings-nearest-nursery-500-1000m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-nursery-500-1000m",
       "title": "最寄りの保育所までの距離が500～1000ｍ未満の住宅数",
       "sources": [
         {
@@ -2858,7 +3028,7 @@
     },
     {
       "metricKey": "dwellings-nearest-nursery-under-100m",
-      "pageId": null,
+      "pageId": "ranking:dwellings-nearest-nursery-under-100m",
       "title": "最寄りの保育所までの距離が100ｍ未満の住宅数",
       "sources": [
         {
@@ -2897,7 +3067,7 @@
     },
     {
       "metricKey": "dwellings-not-facing-road",
-      "pageId": null,
+      "pageId": "ranking:dwellings-not-facing-road",
       "title": "敷地が道路に接していない住宅数",
       "sources": [
         {
@@ -2932,7 +3102,7 @@
     },
     {
       "metricKey": "dwellings-repair-needed-ratio-0pct",
-      "pageId": null,
+      "pageId": "ranking:dwellings-repair-needed-ratio-0pct",
       "title": "要修理住宅割合別住宅数",
       "sources": [
         {
@@ -2964,7 +3134,7 @@
     },
     {
       "metricKey": "dwellings-repair-needed-ratio-20pct-plus",
-      "pageId": null,
+      "pageId": "ranking:dwellings-repair-needed-ratio-20pct-plus",
       "title": "要修理住宅割合別住宅数",
       "sources": [
         {
@@ -2996,7 +3166,7 @@
     },
     {
       "metricKey": "dwellings-repair-needed-ratio-under-10pct",
-      "pageId": null,
+      "pageId": "ranking:dwellings-repair-needed-ratio-under-10pct",
       "title": "要修理住宅割合別住宅数",
       "sources": [
         {
@@ -3028,7 +3198,7 @@
     },
     {
       "metricKey": "dwellings-tatami-12-18",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-12-18",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3075,7 +3245,7 @@
     },
     {
       "metricKey": "dwellings-tatami-18-24",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-18-24",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3122,7 +3292,7 @@
     },
     {
       "metricKey": "dwellings-tatami-24-30",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-24-30",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3169,7 +3339,7 @@
     },
     {
       "metricKey": "dwellings-tatami-30-36",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-30-36",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3216,7 +3386,7 @@
     },
     {
       "metricKey": "dwellings-tatami-36-48",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-36-48",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3263,7 +3433,7 @@
     },
     {
       "metricKey": "dwellings-tatami-48-plus",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-48-plus",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3310,7 +3480,7 @@
     },
     {
       "metricKey": "dwellings-tatami-6-12",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-6-12",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3357,7 +3527,7 @@
     },
     {
       "metricKey": "dwellings-tatami-under-6",
-      "pageId": null,
+      "pageId": "ranking:dwellings-tatami-under-6",
       "title": "居住室の畳数別住宅数",
       "sources": [
         {
@@ -3404,7 +3574,7 @@
     },
     {
       "metricKey": "dwellings-under-construction",
-      "pageId": null,
+      "pageId": "ranking:dwellings-under-construction",
       "title": "建築中住宅数",
       "sources": [
         {
@@ -3451,7 +3621,7 @@
     },
     {
       "metricKey": "dwellings-with-bathroom",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-bathroom",
       "title": "浴室のある住宅数",
       "sources": [
         {
@@ -3486,7 +3656,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-bathroom-heater-dryer",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-bathroom-heater-dryer",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3521,7 +3691,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-handrail",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-handrail",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3556,7 +3726,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-low-bathtub",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-low-bathtub",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3591,7 +3761,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-step-free-interior",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-step-free-interior",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3626,7 +3796,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3661,7 +3831,7 @@
     },
     {
       "metricKey": "dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -3696,7 +3866,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-detection",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-detection",
       "title": "自動火災感知設備あり住宅数",
       "sources": [
         {
@@ -3735,7 +3905,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-detection-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-detection-non-wooden",
       "title": "自動火災感知設備あり住宅数",
       "sources": [
         {
@@ -3770,7 +3940,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-detection-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-detection-owner-occupied",
       "title": "自動火災感知設備あり住宅数",
       "sources": [
         {
@@ -3805,7 +3975,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-detection-rented",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-detection-rented",
       "title": "自動火災感知設備あり住宅数",
       "sources": [
         {
@@ -3840,7 +4010,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-detection-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-detection-wooden",
       "title": "自動火災感知設備あり住宅数",
       "sources": [
         {
@@ -3875,7 +4045,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-suppression",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-suppression",
       "title": "自動消火設備あり住宅数",
       "sources": [
         {
@@ -3910,7 +4080,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-suppression-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-suppression-non-wooden",
       "title": "自動消火設備あり住宅数",
       "sources": [
         {
@@ -3945,7 +4115,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-suppression-owner-occupied",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-suppression-owner-occupied",
       "title": "自動消火設備あり住宅数",
       "sources": [
         {
@@ -3980,7 +4150,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-suppression-rented",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-suppression-rented",
       "title": "自動消火設備あり住宅数",
       "sources": [
         {
@@ -4015,7 +4185,7 @@
     },
     {
       "metricKey": "dwellings-with-fire-suppression-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-fire-suppression-wooden",
       "title": "自動消火設備あり住宅数",
       "sources": [
         {
@@ -4050,7 +4220,7 @@
     },
     {
       "metricKey": "dwellings-with-flush-toilet",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-flush-toilet",
       "title": "水洗トイレのある住宅数",
       "sources": [
         {
@@ -4089,7 +4259,7 @@
     },
     {
       "metricKey": "dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden",
       "title": "耐震工事をした住宅数",
       "sources": [
         {
@@ -4124,7 +4294,7 @@
     },
     {
       "metricKey": "dwellings-with-seismic-retrofit-owner-occupied-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-non-wooden",
       "title": "耐震工事をした住宅数",
       "sources": [
         {
@@ -4159,7 +4329,7 @@
     },
     {
       "metricKey": "dwellings-with-seismic-retrofit-owner-occupied-wooden",
-      "pageId": null,
+      "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-wooden",
       "title": "耐震工事をした住宅数",
       "sources": [
         {
@@ -4290,7 +4460,7 @@
     },
     {
       "metricKey": "earmarked-tax-municipal-tax",
-      "pageId": null,
+      "pageId": "ranking:earmarked-tax-municipal-tax",
       "title": "目的税",
       "sources": [
         {
@@ -4324,7 +4494,7 @@
     },
     {
       "metricKey": "earmarked-tax-prefectural-tax",
-      "pageId": null,
+      "pageId": "ranking:earmarked-tax-prefectural-tax",
       "title": "目的税",
       "sources": [
         {
@@ -5033,7 +5203,7 @@
     },
     {
       "metricKey": "education-aid-recipients-elementary-junior-high",
-      "pageId": null,
+      "pageId": "ranking:education-aid-recipients-elementary-junior-high",
       "title": "教育扶助受給人員、小－中学校",
       "sources": [
         {
@@ -5068,7 +5238,7 @@
     },
     {
       "metricKey": "education-attainment-elementary-junior-high",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-elementary-junior-high",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5115,7 +5285,7 @@
     },
     {
       "metricKey": "education-attainment-graduates-total",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-graduates-total",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5162,7 +5332,7 @@
     },
     {
       "metricKey": "education-attainment-high-school",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-high-school",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5206,568 +5376,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "education-attainment-junior-college",
-      "pageId": null,
-      "title": "最終学歴人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E9105"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020205",
-          "filters": {
-            "cdCat01": "E9105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E9105"
-        },
-        "derived": false,
-        "configHash": "3953a82e6e759ff1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-attainment-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:education-culture",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-attainment-junior-college",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-attainment-university",
-      "pageId": "ranking:education-attainment-university",
-      "title": "最終学歴人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E9106"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020205",
-          "filters": {
-            "cdCat01": "E9106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E9106"
-        },
-        "derived": false,
-        "configHash": "6facfff5e93f96ea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-attainment-university",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:education-culture",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-attainment-university",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-budget-share-kakei",
-      "pageId": "ranking:education-budget-share-kakei",
-      "title": "消費支出に占める教育の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0002070003",
-          "filters": {
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0002070003",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city",
-          "axisRatio": {
-            "axis": "cat01",
-            "numeratorCodes": [
-              "152"
-            ],
-            "denominatorCodes": [
-              "059"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "70d7c0891ead8264"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:education-budget-share-kakei",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "education-cost-all-households",
-      "pageId": "ranking:education-cost-all-households",
-      "title": "教育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L320108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L320108"
-        },
-        "derived": false,
-        "configHash": "beb389568cae6efd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "municipality-ranking:education-cost-all-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:education-cost-all-households",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:education-culture",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "education-culture"
-      ]
     }
   ]
 }

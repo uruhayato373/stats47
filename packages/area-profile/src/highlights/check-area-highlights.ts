@@ -6,7 +6,7 @@
  * 出力と databook の生値から独立に行う。違反があれば exporter は R2 へ書かない。
  *
  * 検査項目:
- *  - fill: 上位・下位それぞれ requiredPerGroup 件が埋まる
+ *  - fill: 上位・下位それぞれ requiredPerGroup 件が埋まる (記録だけ。R2 への反映は止めない)
  *  - old-year: 選ばれた値の年が MIN_HIGHLIGHT_YEAR より古い
  *  - duplicate-category: 上位・下位の片側リスト内で分野 (category) が重複する
  *  - duplicate-label: 1 カード内で表示ラベルが重複する
@@ -113,12 +113,25 @@ export function checkAreaHighlights(
   return { violations, filled };
 }
 
-/** exporter 用: 違反があれば例外にして R2 反映を止める。 */
+/**
+ * exporter 用: 選んだ中身の違反 (古い年・重複・未公開・順位の帯) があれば例外にして R2 反映を止める。
+ *
+ * 件数の不足 (fill) では止めない (2026-12-18 オーナー決定)。1 県の候補が 1 件足りないだけで 47 県ぶんの
+ * 更新が止まっていた (静岡県の下位が 3 件。単独世帯割合の年が進んで順位が帯から外れた)。Web の県カードは
+ * 埋まった件数だけを並べるので、足りない県はその件数で出し、不足は警告として残す。
+ */
 export function assertAreaHighlightsHealthy(
   snapshots: readonly AreaDatabookSnapshot[],
   options: AreaHighlightCheckOptions,
 ): void {
-  const { violations } = checkAreaHighlights(snapshots, options);
+  const all = checkAreaHighlights(snapshots, options).violations;
+  const short = all.filter((v) => v.kind === "fill");
+  if (short.length > 0) {
+    console.warn(
+      `県の「特徴」の件数が足りない県があります (R2 へは書きます): ${short.map((v) => `${v.areaCode} ${v.detail}`).join(" / ")}`,
+    );
+  }
+  const violations = all.filter((v) => v.kind !== "fill");
   if (violations.length === 0) return;
   const lines = violations.slice(0, 30).map((v) => `  - ${v.areaCode} [${v.kind}] ${v.detail}`);
   throw new Error(

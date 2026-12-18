@@ -2,6 +2,306 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "building-fire-burned-floor-area",
+      "pageId": "ranking:building-fire-burned-floor-area",
+      "title": "建物焼損床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K210311"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K210311"
+        },
+        "derived": false,
+        "configHash": "777a5a58cc3a44b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:building-fire-burned-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "building-fire-count",
+      "pageId": "ranking:building-fire-count",
+      "title": "建物火災出火件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K2102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K2102"
+        },
+        "derived": false,
+        "configHash": "71f6162bf07cca84"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:building-fire-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "building-fire-count-per-100-thousand-people",
+      "pageId": "ranking:building-fire-count-per-100-thousand-people",
+      "title": "火災出火件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010211",
+          "filters": {
+            "cdCat01": "#K02101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010211",
+          "cdCat01": "#K02101"
+        },
+        "derived": false,
+        "configHash": "629e4dc4be80a657"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:firefighting-capacity-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:building-fire-count-per-100-thousand-people",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:safety",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "safety"
+      ]
+    },
+    {
       "metricKey": "building-fire-count-per-100k",
       "pageId": null,
       "title": "建物火災出火件数",
@@ -35,7 +335,7 @@
     },
     {
       "metricKey": "building-fire-damage-amount",
-      "pageId": null,
+      "pageId": "ranking:building-fire-damage-amount",
       "title": "建物火災損害額",
       "sources": [
         {
@@ -135,7 +435,7 @@
     },
     {
       "metricKey": "bullying-recognized-cases",
-      "pageId": null,
+      "pageId": "ranking:bullying-recognized-cases",
       "title": "都道府県別いじめ認知件数等",
       "sources": [
         {
@@ -170,7 +470,7 @@
     },
     {
       "metricKey": "bullying-resolved-cases",
-      "pageId": null,
+      "pageId": "ranking:bullying-resolved-cases",
       "title": "都道府県別いじめの現在の状況",
       "sources": [
         {
@@ -2805,7 +3105,7 @@
     },
     {
       "metricKey": "business-sideline-income-annual-income",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-annual-income",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -2841,7 +3141,7 @@
     },
     {
       "metricKey": "business-sideline-income-excl-agri-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-excl-agri-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -2877,7 +3177,7 @@
     },
     {
       "metricKey": "business-sideline-income-incl-agri-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-incl-agri-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -2913,7 +3213,7 @@
     },
     {
       "metricKey": "business-sideline-income-worker-households",
-      "pageId": null,
+      "pageId": "ranking:business-sideline-income-worker-households",
       "title": "事業・内職収入",
       "sources": [
         {
@@ -4265,7 +4565,7 @@
     },
     {
       "metricKey": "campground-count-private",
-      "pageId": null,
+      "pageId": "ranking:campground-count-private",
       "title": "キャンプ場数",
       "sources": [
         {
@@ -4536,7 +4836,7 @@
     },
     {
       "metricKey": "car-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:car-ownership-multi-person-households",
       "title": "自動車所有数量",
       "sources": [
         {
@@ -5540,7 +5840,7 @@
     },
     {
       "metricKey": "care-home-yogo-capacity",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-capacity",
       "title": "養護老人ホーム定員数",
       "sources": [
         {
@@ -5587,7 +5887,7 @@
     },
     {
       "metricKey": "care-home-yogo-count",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-count",
       "title": "養護老人ホーム数",
       "sources": [
         {
@@ -5634,7 +5934,7 @@
     },
     {
       "metricKey": "care-home-yogo-residents",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-residents",
       "title": "養護老人ホーム在所者数",
       "sources": [
         {
@@ -7179,7 +7479,7 @@
     },
     {
       "metricKey": "carryover-municipal",
-      "pageId": null,
+      "pageId": "ranking:carryover-municipal",
       "title": "繰越金",
       "sources": [
         {
@@ -7275,7 +7575,7 @@
     },
     {
       "metricKey": "cemetery-park-count",
-      "pageId": null,
+      "pageId": "ranking:cemetery-park-count",
       "title": "墓園数",
       "sources": [
         {
@@ -8543,7 +8843,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-0-2",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-0-2",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8578,7 +8878,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-13-15",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-13-15",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8613,7 +8913,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-16-18",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-16-18",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8648,7 +8948,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-3-6",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-3-6",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8683,7 +8983,7 @@
     },
     {
       "metricKey": "child-abuse-consultation-cases-age-7-12",
-      "pageId": null,
+      "pageId": "ranking:child-abuse-consultation-cases-age-7-12",
       "title": "児童相談所における児童虐待相談の対応件数",
       "sources": [
         {
@@ -8718,7 +9018,7 @@
     },
     {
       "metricKey": "child-care-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-capacity",
       "title": "児童養護施設定員数",
       "sources": [
         {
@@ -8753,7 +9053,7 @@
     },
     {
       "metricKey": "child-care-home-count",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-count",
       "title": "児童養護施設数",
       "sources": [
         {
@@ -8788,7 +9088,7 @@
     },
     {
       "metricKey": "child-care-home-residents",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-residents",
       "title": "児童養護施設在所者数",
       "sources": [
         {
@@ -8823,7 +9123,7 @@
     },
     {
       "metricKey": "child-care-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:child-care-home-staff-count-fulltime",
       "title": "児童養護施設従事者数",
       "sources": [
         {
@@ -9576,7 +9876,7 @@
     },
     {
       "metricKey": "child-welfare-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-expense-municipal",
       "title": "児童福祉費",
       "sources": [
         {
@@ -9851,7 +10151,7 @@
     },
     {
       "metricKey": "child-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-count",
       "title": "児童福祉施設等数",
       "sources": [
         {
@@ -9898,7 +10198,7 @@
     },
     {
       "metricKey": "child-welfare-facility-count-basic-excl-nursery",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
       "title": "児童福祉施設等数（基本票）",
       "sources": [
         {
@@ -9965,7 +10265,7 @@
     },
     {
       "metricKey": "child-welfare-facility-staff-count-excl-nursery-dedicated",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
       "title": "児童福祉施設従事者数（保育所、児童館、児童遊園を除く）",
       "sources": [
         {
@@ -10536,7 +10836,7 @@
     },
     {
       "metricKey": "children-self-reliance-support-facility-count",
-      "pageId": null,
+      "pageId": "ranking:children-self-reliance-support-facility-count",
       "title": "児童自立支援施設数",
       "sources": [
         {
@@ -10571,7 +10871,7 @@
     },
     {
       "metricKey": "children-self-reliance-support-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:children-self-reliance-support-facility-residents",
       "title": "児童自立支援施設在所者数",
       "sources": [
         {
@@ -10599,119 +10899,6 @@
       "consumers": [
         {
           "pageId": "ranking:children-self-reliance-support-facility-residents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "children-self-reliance-support-facility-staff-count-fulltime",
-      "pageId": null,
-      "title": "児童自立支援施設従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2633"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2633"
-        },
-        "derived": false,
-        "configHash": "486f175a7e287cb1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:children-self-reliance-support-facility-staff-count-fulltime",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "childrens-clothes-consumption-expenditure",
-      "pageId": "ranking:childrens-clothes-consumption-expenditure",
-      "title": "子供服消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050230010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050230010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "77fb77cd28e6983e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:childrens-clothes-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:childrens-clothes-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "childrens-clothes-consumption-quantity",
-      "pageId": "ranking:childrens-clothes-consumption-quantity",
-      "title": "子供服購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050230010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050230010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "69a4d22c6721d907"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:childrens-clothes-consumption-quantity",
           "kind": "ranking"
         }
       ],

@@ -2,8 +2,313 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "dental-clinic-assistant-nurse-count",
+      "metricKey": "dental-checkup-persons",
+      "pageId": "ranking:dental-checkup-persons",
+      "title": "歯科健診受診延人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I2303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I2303"
+        },
+        "derived": false,
+        "configHash": "b8ba49274af21e00"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-checkup-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dental-checkup-persons-per-1000",
       "pageId": null,
+      "title": "歯科健診受診延人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I13208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I13208"
+        },
+        "derived": false,
+        "configHash": "b7ec88cf1a97685c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:health-checkups",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:dental-checkup-persons-per-1000-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:dental-checkup-persons-per-1000",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:health-checkups",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "health-checkups"
+      ]
+    },
+    {
+      "metricKey": "dental-checkup-recipients",
+      "pageId": "ranking:dental-checkup-recipients",
+      "title": "歯科健診・保健指導受診延人員（都道府県別）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004027738",
+          "filters": {
+            "cdCat01": "100",
+            "cdCat02": "140",
+            "cdCat03": "100",
+            "cdCat04": "100",
+            "cdCat05": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004027738",
+          "cdCat01": "100",
+          "cdCat02": "140",
+          "cdCat03": "100",
+          "cdCat04": "100",
+          "cdCat05": "100"
+        },
+        "derived": false,
+        "configHash": "87229975edf15966"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-checkup-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dental-clinic-assistant-nurse-count",
+      "pageId": "ranking:dental-clinic-assistant-nurse-count",
       "title": "歯科診療所准看護師数",
       "sources": [
         {
@@ -38,7 +343,7 @@
     },
     {
       "metricKey": "dental-clinic-bed-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-bed-count",
       "title": "歯科診療所病床数",
       "sources": [
         {
@@ -150,7 +455,7 @@
     },
     {
       "metricKey": "dental-clinic-count-dentistry",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-dentistry",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -185,7 +490,7 @@
     },
     {
       "metricKey": "dental-clinic-count-oral-surgery",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-oral-surgery",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -220,7 +525,7 @@
     },
     {
       "metricKey": "dental-clinic-count-orthodontics",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-orthodontics",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -255,7 +560,7 @@
     },
     {
       "metricKey": "dental-clinic-count-pediatric-dentistry",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-count-pediatric-dentistry",
       "title": "診療科目別歯科診療所数",
       "sources": [
         {
@@ -354,7 +659,7 @@
     },
     {
       "metricKey": "dental-clinic-dentist-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-dentist-count-fulltime",
       "title": "歯科診療所歯科医師数",
       "sources": [
         {
@@ -389,7 +694,7 @@
     },
     {
       "metricKey": "dental-clinic-nurse-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-nurse-count",
       "title": "歯科診療所看護師数",
       "sources": [
         {
@@ -655,7 +960,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-infants",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -690,7 +995,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-other",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -725,7 +1030,7 @@
     },
     {
       "metricKey": "dental-guidance-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-guidance-person-days-pregnant",
       "title": "歯科保健指導延人員",
       "sources": [
         {
@@ -1141,7 +1446,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1176,7 +1481,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-health-center",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-health-center",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1211,7 +1516,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-infants",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-infants",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1246,7 +1551,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-other",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-other",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1281,7 +1586,7 @@
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-pregnant",
-      "pageId": null,
+      "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
       "title": "歯科予防処置延人員",
       "sources": [
         {
@@ -1673,7 +1978,7 @@
     },
     {
       "metricKey": "dentists-medical-facilities",
-      "pageId": null,
+      "pageId": "ranking:dentists-medical-facilities",
       "title": "医療施設歯科医師数",
       "sources": [
         {
@@ -1720,7 +2025,7 @@
     },
     {
       "metricKey": "department-general-supermarkets-establishment-census",
-      "pageId": null,
+      "pageId": "ranking:department-general-supermarkets-establishment-census",
       "title": "百貨店、総合スーパー数",
       "sources": [
         {
@@ -2505,7 +2810,7 @@
     },
     {
       "metricKey": "deposit-withdrawals-worker-households",
-      "pageId": null,
+      "pageId": "ranking:deposit-withdrawals-worker-households",
       "title": "預貯金引出",
       "sources": [
         {
@@ -2541,7 +2846,7 @@
     },
     {
       "metricKey": "deposits-liquid-time-worker-households",
-      "pageId": null,
+      "pageId": "ranking:deposits-liquid-time-worker-households",
       "title": "預貯金",
       "sources": [
         {
@@ -2577,7 +2882,7 @@
     },
     {
       "metricKey": "deposits-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:deposits-multi-person-households",
       "title": "預貯金",
       "sources": [
         {
@@ -3103,7 +3408,7 @@
     },
     {
       "metricKey": "designated-emergency-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:designated-emergency-clinic-count",
       "title": "救急告示一般診療所数",
       "sources": [
         {
@@ -3138,7 +3443,7 @@
     },
     {
       "metricKey": "designated-emergency-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:designated-emergency-hospital-count",
       "title": "救急告示病院数",
       "sources": [
         {
@@ -3641,7 +3946,7 @@
     },
     {
       "metricKey": "desktop-pc-ownership-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:desktop-pc-ownership-multi-person-households",
       "title": "パソコン（デスクトップ型）所有数量",
       "sources": [
         {
@@ -3717,7 +4022,7 @@
     },
     {
       "metricKey": "detached-houses",
-      "pageId": null,
+      "pageId": "ranking:detached-houses",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -3764,7 +4069,7 @@
     },
     {
       "metricKey": "detached-houses-non-wooden",
-      "pageId": null,
+      "pageId": "ranking:detached-houses-non-wooden",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -3811,7 +4116,7 @@
     },
     {
       "metricKey": "detached-houses-wooden",
-      "pageId": null,
+      "pageId": "ranking:detached-houses-wooden",
       "title": "一戸建住宅数",
       "sources": [
         {
@@ -4435,7 +4740,7 @@
     },
     {
       "metricKey": "disabled-children-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-capacity",
       "title": "心身障害児施設定員数",
       "sources": [
         {
@@ -4470,7 +4775,7 @@
     },
     {
       "metricKey": "disabled-children-facility-count",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-count",
       "title": "心身障害児施設数",
       "sources": [
         {
@@ -4505,7 +4810,7 @@
     },
     {
       "metricKey": "disabled-children-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-residents",
       "title": "心身障害児施設在所者数",
       "sources": [
         {
@@ -4540,7 +4845,7 @@
     },
     {
       "metricKey": "disabled-children-facility-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:disabled-children-facility-staff-count-fulltime",
       "title": "心身障害児施設従事者数",
       "sources": [
         {
@@ -4805,7 +5110,7 @@
     },
     {
       "metricKey": "disabled-job-placement-count",
-      "pageId": null,
+      "pageId": "ranking:disabled-job-placement-count",
       "title": "障害者就職件数",
       "sources": [
         {
@@ -5368,7 +5673,7 @@
     },
     {
       "metricKey": "disaster-recovery-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-recovery-expense-municipal",
       "title": "災害復旧費",
       "sources": [
         {
@@ -5643,7 +5948,7 @@
     },
     {
       "metricKey": "disaster-recovery-project-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-recovery-project-expense-municipal",
       "title": "災害復旧事業費",
       "sources": [
         {
@@ -5725,7 +6030,7 @@
     },
     {
       "metricKey": "disaster-relief-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:disaster-relief-expense-municipal",
       "title": "災害救助費",
       "sources": [
         {
@@ -6040,7 +6345,7 @@
     },
     {
       "metricKey": "discharged-patients-general-hospital",
-      "pageId": null,
+      "pageId": "ranking:discharged-patients-general-hospital",
       "title": "退院患者数",
       "sources": [
         {
@@ -6075,7 +6380,7 @@
     },
     {
       "metricKey": "discharged-patients-psychiatric-hospital",
-      "pageId": null,
+      "pageId": "ranking:discharged-patients-psychiatric-hospital",
       "title": "退院患者数",
       "sources": [
         {
@@ -6110,7 +6415,7 @@
     },
     {
       "metricKey": "dispatched-workers",
-      "pageId": null,
+      "pageId": "ranking:dispatched-workers",
       "title": "雇用者数",
       "sources": [
         {
@@ -6622,7 +6927,7 @@
     },
     {
       "metricKey": "disposable-income-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:disposable-income-worker-households-national-survey",
       "title": "可処分所得",
       "sources": [
         {
@@ -6658,7 +6963,7 @@
     },
     {
       "metricKey": "district-park-count",
-      "pageId": null,
+      "pageId": "ranking:district-park-count",
       "title": "地区公園数",
       "sources": [
         {
@@ -6686,6 +6991,38 @@
       "consumers": [
         {
           "pageId": "ranking:district-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorce-rate-per-1000",
+      "pageId": null,
+      "title": "離婚率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A06604"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A06604"
+        },
+        "derived": false,
+        "configHash": "6aa230a1a1a8d482"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-rate-per-1000",
           "kind": "ranking"
         }
       ],
@@ -8380,7 +8717,7 @@
     },
     {
       "metricKey": "donations-received-municipal",
-      "pageId": null,
+      "pageId": "ranking:donations-received-municipal",
       "title": "寄附金",
       "sources": [
         {
@@ -8420,176 +8757,6 @@
         },
         {
           "pageId": "ranking:donations-received-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "double-glazed-dwellings",
-      "pageId": null,
-      "title": "二重サッシ・複層ガラスの窓のある住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2282"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2282"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2282"
-        },
-        "derived": false,
-        "configHash": "1ca537edf972a5a6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:double-glazed-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:double-glazed-dwellings",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dress-shirt-consumption-expenditure",
-      "pageId": "ranking:dress-shirt-consumption-expenditure",
-      "title": "ワイシャツ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050310010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050310010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e8892b8214914749"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:dress-shirt-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:dress-shirt-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dress-shirt-consumption-quantity",
-      "pageId": "ranking:dress-shirt-consumption-quantity",
-      "title": "ワイシャツ購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050310010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050310010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "fb932ccf268b3d8c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dress-shirt-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dressing-consumption-expenditure",
-      "pageId": "ranking:dressing-consumption-expenditure",
-      "title": "ドレッシング消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010720090",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010720090",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9030692b0e5ce028"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nagano-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:dressing-consumption-expenditure",
           "kind": "ranking"
         }
       ],

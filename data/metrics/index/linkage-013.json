@@ -2,8 +2,147 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "establishment-ratio-100-299-employees-private",
+      "pageId": "ranking:establishment-ratio-100-299-employees-private",
+      "title": "100〜299人の事業所割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C02209"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C02209"
+        },
+        "derived": false,
+        "configHash": "166348248a5933f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:establishment-ratio-100-299-employees-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "establishment-ratio-300plus-employees-private",
+      "pageId": "ranking:establishment-ratio-300plus-employees-private",
+      "title": "従業者300人以上の事業所割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C02210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C02210"
+        },
+        "derived": false,
+        "configHash": "38ecfa5ee5b4fa89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:establishment-ratio-300plus-employees-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "establishment-ratio-5-9-employees-private",
+      "pageId": "ranking:establishment-ratio-5-9-employees-private",
+      "title": "従業者5～9人の事業所割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C02207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C02207"
+        },
+        "derived": false,
+        "configHash": "1558fea6602ab775"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:establishment-ratio-5-9-employees-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "establishments-accommodation-food-services",
+      "pageId": "ranking:establishments-accommodation-food-services",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210719"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210719"
+        },
+        "derived": false,
+        "configHash": "ee7963bf1ecbfad4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:establishments-accommodation-food-services",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:establishments-accommodation-food-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "establishments-compound-services",
-      "pageId": null,
+      "pageId": "ranking:establishments-compound-services",
       "title": "事業所数",
       "sources": [
         {
@@ -42,7 +181,7 @@
     },
     {
       "metricKey": "establishments-electricity-gas-heat-water",
-      "pageId": null,
+      "pageId": "ranking:establishments-electricity-gas-heat-water",
       "title": "事業所数",
       "sources": [
         {
@@ -81,7 +220,7 @@
     },
     {
       "metricKey": "establishments-excl-public",
-      "pageId": null,
+      "pageId": "ranking:establishments-excl-public",
       "title": "事業所数",
       "sources": [
         {
@@ -120,7 +259,7 @@
     },
     {
       "metricKey": "establishments-local-government-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:establishments-local-government-economic-census-basic",
       "title": "事業所数",
       "sources": [
         {
@@ -159,7 +298,7 @@
     },
     {
       "metricKey": "establishments-municipal-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:establishments-municipal-economic-census-basic",
       "title": "事業所数",
       "sources": [
         {
@@ -198,7 +337,7 @@
     },
     {
       "metricKey": "establishments-municipal-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-municipal-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -233,7 +372,7 @@
     },
     {
       "metricKey": "establishments-national-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:establishments-national-economic-census-basic",
       "title": "事業所数",
       "sources": [
         {
@@ -272,7 +411,7 @@
     },
     {
       "metricKey": "establishments-national-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-national-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -307,7 +446,7 @@
     },
     {
       "metricKey": "establishments-national-local-government-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:establishments-national-local-government-economic-census-basic",
       "title": "事業所数",
       "sources": [
         {
@@ -346,7 +485,7 @@
     },
     {
       "metricKey": "establishments-national-local-government-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-national-local-government-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -381,7 +520,7 @@
     },
     {
       "metricKey": "establishments-non-agriculture",
-      "pageId": null,
+      "pageId": "ranking:establishments-non-agriculture",
       "title": "事業所数",
       "sources": [
         {
@@ -420,7 +559,7 @@
     },
     {
       "metricKey": "establishments-non-agriculture-excl-public",
-      "pageId": null,
+      "pageId": "ranking:establishments-non-agriculture-excl-public",
       "title": "事業所数",
       "sources": [
         {
@@ -459,7 +598,7 @@
     },
     {
       "metricKey": "establishments-other-services",
-      "pageId": null,
+      "pageId": "ranking:establishments-other-services",
       "title": "事業所数",
       "sources": [
         {
@@ -498,7 +637,7 @@
     },
     {
       "metricKey": "establishments-personal-services-entertainment",
-      "pageId": null,
+      "pageId": "ranking:establishments-personal-services-entertainment",
       "title": "事業所数",
       "sources": [
         {
@@ -537,7 +676,7 @@
     },
     {
       "metricKey": "establishments-prefecture-economic-census-basic",
-      "pageId": null,
+      "pageId": "ranking:establishments-prefecture-economic-census-basic",
       "title": "事業所数",
       "sources": [
         {
@@ -576,7 +715,7 @@
     },
     {
       "metricKey": "establishments-prefecture-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-prefecture-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -611,7 +750,7 @@
     },
     {
       "metricKey": "establishments-private-company-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-company-establishments-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -646,7 +785,7 @@
     },
     {
       "metricKey": "establishments-private-corporate-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-corporate-establishments-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -681,7 +820,7 @@
     },
     {
       "metricKey": "establishments-private-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -716,7 +855,7 @@
     },
     {
       "metricKey": "establishments-private-independent-agencies-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-independent-agencies-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -751,7 +890,7 @@
     },
     {
       "metricKey": "establishments-private-individual-establishments-establishment-enterprise-census",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-individual-establishments-establishment-enterprise-census",
       "title": "事業所数",
       "sources": [
         {
@@ -786,7 +925,7 @@
     },
     {
       "metricKey": "establishments-private-size-100-299",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-size-100-299",
       "title": "事業所数",
       "sources": [
         {
@@ -821,7 +960,7 @@
     },
     {
       "metricKey": "establishments-private-size-300plus",
-      "pageId": null,
+      "pageId": "ranking:establishments-private-size-300plus",
       "title": "事業所数",
       "sources": [
         {
@@ -856,7 +995,7 @@
     },
     {
       "metricKey": "establishments-professional-scientific-technical",
-      "pageId": null,
+      "pageId": "ranking:establishments-professional-scientific-technical",
       "title": "事業所数",
       "sources": [
         {
@@ -895,7 +1034,7 @@
     },
     {
       "metricKey": "establishments-public-administration-other",
-      "pageId": null,
+      "pageId": "ranking:establishments-public-administration-other",
       "title": "事業所数",
       "sources": [
         {
@@ -934,7 +1073,7 @@
     },
     {
       "metricKey": "establishments-retail",
-      "pageId": null,
+      "pageId": "ranking:establishments-retail",
       "title": "事業所数",
       "sources": [
         {
@@ -973,7 +1112,7 @@
     },
     {
       "metricKey": "establishments-wholesale",
-      "pageId": null,
+      "pageId": "ranking:establishments-wholesale",
       "title": "事業所数",
       "sources": [
         {
@@ -1074,7 +1213,7 @@
     },
     {
       "metricKey": "exclusive-industrial-district-area",
-      "pageId": null,
+      "pageId": "ranking:exclusive-industrial-district-area",
       "title": "工業専用地域面積",
       "sources": [
         {
@@ -1121,7 +1260,7 @@
     },
     {
       "metricKey": "exclusive-residential-district-area",
-      "pageId": null,
+      "pageId": "ranking:exclusive-residential-district-area",
       "title": "住居専用地域面積",
       "sources": [
         {
@@ -1168,7 +1307,7 @@
     },
     {
       "metricKey": "exclusive-residential-dwellings",
-      "pageId": null,
+      "pageId": "ranking:exclusive-residential-dwellings",
       "title": "専用住宅数",
       "sources": [
         {
@@ -1215,7 +1354,7 @@
     },
     {
       "metricKey": "expenditure-other-than-actual-worker-households",
-      "pageId": null,
+      "pageId": "ranking:expenditure-other-than-actual-worker-households",
       "title": "実支出以外の支出",
       "sources": [
         {
@@ -1679,7 +1818,7 @@
     },
     {
       "metricKey": "facility-care-service-benefit-cost",
-      "pageId": null,
+      "pageId": "ranking:facility-care-service-benefit-cost",
       "title": "施設介護サービス介護給付",
       "sources": [
         {
@@ -1713,7 +1852,7 @@
     },
     {
       "metricKey": "facility-care-service-benefit-count",
-      "pageId": null,
+      "pageId": "ranking:facility-care-service-benefit-count",
       "title": "施設介護サービス介護給付",
       "sources": [
         {
@@ -1748,7 +1887,7 @@
     },
     {
       "metricKey": "facility-care-service-benefit-payment",
-      "pageId": null,
+      "pageId": "ranking:facility-care-service-benefit-payment",
       "title": "施設介護サービス介護給付",
       "sources": [
         {
@@ -2139,7 +2278,7 @@
     },
     {
       "metricKey": "family-workers",
-      "pageId": null,
+      "pageId": "ranking:family-workers",
       "title": "家族従業者数",
       "sources": [
         {
@@ -2186,7 +2325,7 @@
     },
     {
       "metricKey": "farm-expenditure-avg-propensity-to-consume",
-      "pageId": null,
+      "pageId": "ranking:farm-expenditure-avg-propensity-to-consume",
       "title": "農家支出",
       "sources": [
         {
@@ -2222,7 +2361,7 @@
     },
     {
       "metricKey": "farm-expenditure-household-expenses",
-      "pageId": null,
+      "pageId": "ranking:farm-expenditure-household-expenses",
       "title": "農家支出",
       "sources": [
         {
@@ -2290,7 +2429,7 @@
     },
     {
       "metricKey": "farm-income-disposable-income",
-      "pageId": null,
+      "pageId": "ranking:farm-income-disposable-income",
       "title": "農家収入",
       "sources": [
         {
@@ -2326,7 +2465,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2361,7 +2500,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2396,7 +2535,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2431,7 +2570,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-1-5-to-2-0ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-1-5-to-2-0ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2466,7 +2605,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-2-0-to-3-0ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-2-0-to-3-0ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2501,7 +2640,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2536,7 +2675,7 @@
     },
     {
       "metricKey": "farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha",
-      "pageId": null,
+      "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha",
       "title": "経営耕地面積規模別農家数",
       "sources": [
         {
@@ -2571,7 +2710,7 @@
     },
     {
       "metricKey": "fax-ownership",
-      "pageId": null,
+      "pageId": "ranking:fax-ownership",
       "title": "ファクシミリ（コピー付を含む）所有数量",
       "sources": [
         {
@@ -2600,6 +2739,38 @@
         },
         {
           "pageId": "ranking:fax-ownership",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "feature-phone-ownership-two-or-more-person-households",
+      "pageId": null,
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5112"
+        },
+        "derived": false,
+        "configHash": "f1aaebcf83faed10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:feature-phone-ownership-two-or-more-person-households",
           "kind": "ranking"
         }
       ],
@@ -3094,7 +3265,7 @@
     },
     {
       "metricKey": "female-parttime-wage-upto2019",
-      "pageId": null,
+      "pageId": "ranking:female-parttime-wage-upto2019",
       "title": "女性パートタイムの給与",
       "sources": [
         {
@@ -3158,7 +3329,7 @@
     },
     {
       "metricKey": "female-parttime-workers-count-upto2019",
-      "pageId": null,
+      "pageId": "ranking:female-parttime-workers-count-upto2019",
       "title": "女性パートタイム労働者数",
       "sources": [
         {
@@ -4679,7 +4850,7 @@
     },
     {
       "metricKey": "finance-insurance-private-employees",
-      "pageId": null,
+      "pageId": "ranking:finance-insurance-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -4726,7 +4897,7 @@
     },
     {
       "metricKey": "finance-insurance-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:finance-insurance-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -4777,7 +4948,7 @@
     },
     {
       "metricKey": "finance-insurance-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:finance-insurance-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -5101,7 +5272,7 @@
     },
     {
       "metricKey": "financial-assets-balance-savings-balance-multi-person-households",
-      "pageId": null,
+      "pageId": "ranking:financial-assets-balance-savings-balance-multi-person-households",
       "title": "金融資産残高",
       "sources": [
         {
@@ -5137,7 +5308,7 @@
     },
     {
       "metricKey": "financial-assets-balance-savings-balance-worker-households",
-      "pageId": null,
+      "pageId": "ranking:financial-assets-balance-savings-balance-worker-households",
       "title": "金融資産残高",
       "sources": [
         {
@@ -5805,7 +5976,7 @@
     },
     {
       "metricKey": "fire-affected-households",
-      "pageId": null,
+      "pageId": "ranking:fire-affected-households",
       "title": "火災り災世帯数",
       "sources": [
         {
@@ -5875,7 +6046,7 @@
     },
     {
       "metricKey": "fire-casualties",
-      "pageId": null,
+      "pageId": "ranking:fire-casualties",
       "title": "火災死傷者数",
       "sources": [
         {
@@ -6796,759 +6967,6 @@
       "themes": [
         "safety"
       ]
-    },
-    {
-      "metricKey": "fire-department-employees",
-      "pageId": "ranking:fire-department-employees",
-      "title": "消防部門職員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D1203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D1203"
-        },
-        "derived": false,
-        "configHash": "6785fd0976c70f8a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-department-employees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-department-member-count-per-100-thousand-people",
-      "pageId": "ranking:fire-department-member-count-per-100-thousand-people",
-      "title": "消防吏員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K01302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K01302"
-        },
-        "derived": false,
-        "configHash": "795b78a4dd85824f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:firefighting-capacity-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:fire-department-member-count-per-100-thousand-people",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "fire-department-pump-car-count-per-100-thousand-people",
-      "pageId": "ranking:fire-department-pump-car-count-per-100-thousand-people",
-      "title": "消防ポンプ自動車等現有数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K01105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K01105"
-        },
-        "derived": false,
-        "configHash": "2bab9f992f4c134e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:fire-department-pump-car-count-per-100-thousand-people",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:fire-department-pump-car-count-per-100-thousand-people",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "fire-department-water-count-per-100-thousand-people",
-      "pageId": "ranking:fire-department-water-count-per-100-thousand-people",
-      "title": "消防水利数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K01107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K01107"
-        },
-        "derived": false,
-        "configHash": "e0197a2fe5d866ac"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:fire-department-water-count-per-100-thousand-people",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "fire-dispatch-for-building-fire-count-per-100k",
-      "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
-      "title": "火災のための消防機関出動回数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K01402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K01402"
-        },
-        "derived": false,
-        "configHash": "286cb11747e2ef84"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-dispatch-for-building-fire-count-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

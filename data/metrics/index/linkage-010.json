@@ -2,6 +2,568 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "education-attainment-junior-college",
+      "pageId": "ranking:education-attainment-junior-college",
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E9105"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020205",
+          "filters": {
+            "cdCat01": "E9105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E9105"
+        },
+        "derived": false,
+        "configHash": "3953a82e6e759ff1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:education-attainment-junior-college",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:education-culture",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:education-attainment-junior-college",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-attainment-university",
+      "pageId": "ranking:education-attainment-university",
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E9106"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020205",
+          "filters": {
+            "cdCat01": "E9106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E9106"
+        },
+        "derived": false,
+        "configHash": "6facfff5e93f96ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:education-attainment-university",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:education-culture",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:education-attainment-university",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-budget-share-kakei",
+      "pageId": "ranking:education-budget-share-kakei",
+      "title": "消費支出に占める教育の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002070003",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city",
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "152"
+            ],
+            "denominatorCodes": [
+              "059"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "70d7c0891ead8264"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:education-budget-share-kakei",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
+      "metricKey": "education-cost-all-households",
+      "pageId": "ranking:education-cost-all-households",
+      "title": "教育費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L320108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L320108"
+        },
+        "derived": false,
+        "configHash": "beb389568cae6efd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "municipality-ranking:education-cost-all-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:education-cost-all-households",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:education-culture",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "education-culture"
+      ]
+    },
+    {
       "metricKey": "education-department-staff",
       "pageId": "ranking:education-department-staff",
       "title": "教育部門職員数",
@@ -38,7 +600,7 @@
     },
     {
       "metricKey": "education-expenditure-multi-person-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-multi-person-households-kakei",
       "title": "教育費",
       "sources": [
         {
@@ -74,7 +636,7 @@
     },
     {
       "metricKey": "education-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-multi-person-households-national-survey",
       "title": "教育費",
       "sources": [
         {
@@ -605,7 +1167,7 @@
     },
     {
       "metricKey": "education-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-worker-households-kakei",
       "title": "教育費",
       "sources": [
         {
@@ -641,7 +1203,7 @@
     },
     {
       "metricKey": "education-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-worker-households-national-survey",
       "title": "教育費",
       "sources": [
         {
@@ -763,7 +1325,7 @@
     },
     {
       "metricKey": "education-learning-support-private-employees",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-employees",
       "title": "従業者数",
       "sources": [
         {
@@ -810,7 +1372,7 @@
     },
     {
       "metricKey": "education-learning-support-private-establishments",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-establishments",
       "title": "事業所数",
       "sources": [
         {
@@ -861,7 +1423,7 @@
     },
     {
       "metricKey": "education-learning-support-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -908,7 +1470,7 @@
     },
     {
       "metricKey": "education-learning-support-private-sales",
-      "pageId": null,
+      "pageId": "ranking:education-learning-support-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -955,7 +1517,7 @@
     },
     {
       "metricKey": "education-related-expenditure-multi-person-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-multi-person-households-national-survey",
       "title": "教育関係費",
       "sources": [
         {
@@ -991,7 +1553,7 @@
     },
     {
       "metricKey": "education-related-expenditure-worker-households-kakei",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-worker-households-kakei",
       "title": "教育関係費",
       "sources": [
         {
@@ -1027,7 +1589,7 @@
     },
     {
       "metricKey": "education-related-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:education-related-expenditure-worker-households-national-survey",
       "title": "教育関係費",
       "sources": [
         {
@@ -1063,7 +1625,7 @@
     },
     {
       "metricKey": "education-worker-households",
-      "pageId": null,
+      "pageId": "ranking:education-worker-households",
       "title": "教育",
       "sources": [
         {
@@ -1322,7 +1884,7 @@
     },
     {
       "metricKey": "elderly-care-support-center-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-care-support-center-count",
       "title": "老人介護支援センター数",
       "sources": [
         {
@@ -1361,7 +1923,7 @@
     },
     {
       "metricKey": "elderly-class-lecture-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-class-lecture-count",
       "title": "高齢者学級・講座数",
       "sources": [
         {
@@ -1428,7 +1990,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-agricultural-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1467,7 +2029,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1506,7 +2068,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-other-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1545,7 +2107,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1584,7 +2146,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-remittances",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-remittances",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1623,7 +2185,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-sideline-income",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-sideline-income",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -1662,7 +2224,7 @@
     },
     {
       "metricKey": "elderly-couple-both-65plus-households-mainly-wages",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-wages",
       "title": "いずれも65歳以上高齢夫婦世帯数",
       "sources": [
         {
@@ -2421,7 +2983,7 @@
     },
     {
       "metricKey": "elderly-couple-only-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-only-households-in-dwellings",
       "title": "住宅に住む高齢夫婦世帯数",
       "sources": [
         {
@@ -2456,7 +3018,7 @@
     },
     {
       "metricKey": "elderly-couple-with-unmarried-under18-households",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-with-unmarried-under18-households",
       "title": "高齢夫婦世帯数",
       "sources": [
         {
@@ -2557,7 +3119,7 @@
     },
     {
       "metricKey": "elderly-equipment-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-equipment-dwellings",
       "title": "高齢者等用設備住宅数",
       "sources": [
         {
@@ -2604,7 +3166,7 @@
     },
     {
       "metricKey": "elderly-friendly-apartment-dwellings",
-      "pageId": null,
+      "pageId": "ranking:elderly-friendly-apartment-dwellings",
       "title": "高齢者対応型共同住宅数",
       "sources": [
         {
@@ -2715,7 +3277,7 @@
     },
     {
       "metricKey": "elderly-home-capacity",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-capacity",
       "title": "老人ホーム定員数",
       "sources": [
         {
@@ -2750,7 +3312,7 @@
     },
     {
       "metricKey": "elderly-home-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-count",
       "title": "老人ホーム数",
       "sources": [
         {
@@ -2789,7 +3351,7 @@
     },
     {
       "metricKey": "elderly-home-residents",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-residents",
       "title": "老人ホーム在所者数",
       "sources": [
         {
@@ -2824,7 +3386,7 @@
     },
     {
       "metricKey": "elderly-home-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-staff-count-dedicated",
       "title": "老人ホーム従事者数",
       "sources": [
         {
@@ -2859,7 +3421,7 @@
     },
     {
       "metricKey": "elderly-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-home-staff-count-fulltime",
       "title": "老人ホーム従事者数",
       "sources": [
         {
@@ -3462,7 +4024,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-count",
       "title": "老人憩の家数",
       "sources": [
         {
@@ -3501,7 +4063,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
       "title": "老人憩の家従事者数",
       "sources": [
         {
@@ -3536,7 +4098,7 @@
     },
     {
       "metricKey": "elderly-recreation-home-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
       "title": "老人憩の家従事者数",
       "sources": [
         {
@@ -3815,7 +4377,7 @@
     },
     {
       "metricKey": "elderly-welfare-center-staff-count-dedicated",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
       "title": "老人福祉センター従事者数",
       "sources": [
         {
@@ -3850,7 +4412,7 @@
     },
     {
       "metricKey": "elderly-welfare-center-staff-count-fulltime",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
       "title": "老人福祉センター従事者数",
       "sources": [
         {
@@ -3921,7 +4483,7 @@
     },
     {
       "metricKey": "elderly-welfare-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-expense-municipal",
       "title": "老人福祉費",
       "sources": [
         {
@@ -4002,7 +4564,7 @@
     },
     {
       "metricKey": "elderly-welfare-facility-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-facility-count",
       "title": "老人福祉施設数",
       "sources": [
         {
@@ -4049,7 +4611,7 @@
     },
     {
       "metricKey": "elderly-welfare-related-facility-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-welfare-related-facility-count",
       "title": "老人福祉関係施設数",
       "sources": [
         {
@@ -5867,7 +6429,7 @@
     },
     {
       "metricKey": "elementary-school-classes-multi-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-multi-grade-public",
       "title": "小学校学級数（複式学級）",
       "sources": [
         {
@@ -5902,7 +6464,7 @@
     },
     {
       "metricKey": "elementary-school-classes-national",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-national",
       "title": "小学校学級数",
       "sources": [
         {
@@ -5937,7 +6499,7 @@
     },
     {
       "metricKey": "elementary-school-classes-private",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-private",
       "title": "小学校学級数",
       "sources": [
         {
@@ -5972,7 +6534,7 @@
     },
     {
       "metricKey": "elementary-school-classes-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-public",
       "title": "小学校学級数",
       "sources": [
         {
@@ -6007,7 +6569,7 @@
     },
     {
       "metricKey": "elementary-school-classes-single-grade-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-single-grade-public",
       "title": "小学校学級数（単式学級）",
       "sources": [
         {
@@ -6042,7 +6604,7 @@
     },
     {
       "metricKey": "elementary-school-classes-special-needs-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-classes-special-needs-public",
       "title": "小学校学級数（特別支援学級）",
       "sources": [
         {
@@ -6328,7 +6890,7 @@
     },
     {
       "metricKey": "elementary-school-count-national",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-national",
       "title": "小学校数",
       "sources": [
         {
@@ -6629,7 +7191,7 @@
     },
     {
       "metricKey": "elementary-school-count-private",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-private",
       "title": "小学校数",
       "sources": [
         {
@@ -6664,7 +7226,7 @@
     },
     {
       "metricKey": "elementary-school-count-public",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-count-public",
       "title": "小学校数",
       "sources": [
         {
@@ -6699,7 +7261,7 @@
     },
     {
       "metricKey": "elementary-school-deferred-schooling",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-deferred-schooling",
       "title": "小学校就学猶予者数",
       "sources": [
         {
@@ -6968,7 +7530,7 @@
     },
     {
       "metricKey": "elementary-school-exempted-from-schooling",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-exempted-from-schooling",
       "title": "小学校就学免除者数",
       "sources": [
         {
@@ -7003,7 +7565,7 @@
     },
     {
       "metricKey": "elementary-school-expense-municipal",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-expense-municipal",
       "title": "小学校費",
       "sources": [
         {
@@ -7085,7 +7647,7 @@
     },
     {
       "metricKey": "elementary-school-first-grade-pupils",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-first-grade-pupils",
       "title": "小学校児童数",
       "sources": [
         {
@@ -7597,146 +8159,6 @@
       "consumers": [
         {
           "pageId": "ranking:elementary-school-long-absence-ratio-over-30days-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-long-term-absent-pupils-illness-30-days-plus",
-      "pageId": null,
-      "title": "小学校長期欠席児童数（病気）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E250801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E250801"
-        },
-        "derived": false,
-        "configHash": "b063309bc06b3efc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-long-term-absent-pupils-illness-30-days-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-pupils-multi-grade-public",
-      "pageId": null,
-      "title": "小学校児童数（複式学級）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E2501022"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E2501022"
-        },
-        "derived": false,
-        "configHash": "cac8877130a48798"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-pupils-multi-grade-public",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-pupils-national",
-      "pageId": null,
-      "title": "小学校児童数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E250101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E250101"
-        },
-        "derived": false,
-        "configHash": "31203b42f5e97329"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-pupils-national",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-pupils-private",
-      "pageId": null,
-      "title": "小学校児童数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E250103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E250103"
-        },
-        "derived": false,
-        "configHash": "708a11e87aa98bf3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-pupils-private",
           "kind": "ranking"
         }
       ],

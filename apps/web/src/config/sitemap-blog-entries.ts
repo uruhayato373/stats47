@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-18
- * 件数: blog 979 / tag 74 / survey 153
+ * 件数: blog 981 / tag 74 / survey 154
  */
 
 export interface SitemapBlogEntry {
@@ -309,6 +309,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "firefighting-capacity-gap", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "fiscal-health-50years-trend", lastModified: "2026-10-07" },
   { slug: "fiscal-self-reliance-gap", lastModified: "2026-10-07" },
+  { slug: "fiscal-strength-vs-current-balance-municipal", lastModified: "2026-12-18" },
   { slug: "fish-canned-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "fish-catch-vs-consumption-prefecture", lastModified: "2026-10-08" },
   { slug: "fishery-catch-aquaculture-shift", lastModified: "2026-06-23" },
@@ -810,6 +811,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "self-financing-ratio-prefecture-gap", lastModified: "2026-06-23" },
   { slug: "semiconductor-electronics-regional-map", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "serious-crime-per-100k-prefecture-gap", lastModified: "2026-12-07" },
+  { slug: "settlement-card-five-numbers-municipal", lastModified: "2026-12-18" },
   { slug: "sewage-flush-toilet-population-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "sewage-treatment-coverage-rate-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "sewage-treatment-coverage-rate-vs-flush-toilet-population", lastModified: "2026-08-31" },
@@ -1029,7 +1031,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "地名", lastModified: "2026-07-17" },
   { tagKey: "地域差", lastModified: "2026-12-17" },
   { tagKey: "地域格差", lastModified: "2026-12-17" },
-  { tagKey: "地方財政", lastModified: "2026-08-28" },
+  { tagKey: "地方財政", lastModified: "2026-12-18" },
   { tagKey: "子育て", lastModified: "2026-11-23" },
   { tagKey: "家計", lastModified: "2026-11-09" },
   { tagKey: "家計調査", lastModified: "2026-12-17" },
@@ -1161,6 +1163,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "local-election-statistics",
   "local-finance",
   "local-gov-staffing-survey",
+  "local-government-code",
   "local-government-gender-equality-policy-status",
   "local-public-employee-salary",
   "local-public-enterprise-accounts-survey",

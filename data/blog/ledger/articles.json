@@ -4670,6 +4670,25 @@
       "r2Path": null
     },
     {
+      "slug": "fiscal-strength-vs-current-balance-municipal",
+      "title": "財政力指数が低いまちほど、経常収支比率が高いわけではない",
+      "status": "published",
+      "publishedAt": "2026-12-18",
+      "updatedAt": "2026-12-18",
+      "rankingKeys": [
+        "current-balance-ratio",
+        "fiscal-strength-index-prefecture",
+        "real-public-debt-service-ratio"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:t-2472b61a93a3",
+        "tag:fiscal-capacity-index",
+        "tag:current-account-ratio"
+      ],
+      "r2Path": "blog/fiscal-strength-vs-current-balance-municipal/article.md"
+    },
+    {
       "slug": "fish-canned-consumption-expenditure-prefecture-gap",
       "title": "魚介の缶詰、沖縄が1位なのはなぜ？",
       "status": "published",
@@ -13357,6 +13376,28 @@
       ],
       "tagIds": [],
       "r2Path": "blog/serious-crime-per-100k-prefecture-gap/article.md"
+    },
+    {
+      "slug": "settlement-card-five-numbers-municipal",
+      "title": "自分のまちの財政は、決算カードの5つの数字から読む",
+      "status": "published",
+      "publishedAt": "2026-12-18",
+      "updatedAt": "2026-12-18",
+      "rankingKeys": [
+        "current-balance-ratio",
+        "fiscal-strength-index-prefecture",
+        "future-burden-ratio",
+        "real-balance-ratio",
+        "real-public-debt-service-ratio"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:t-2472b61a93a3",
+        "tag:fiscal-capacity-index",
+        "tag:current-account-ratio",
+        "tag:future-burden-ratio"
+      ],
+      "r2Path": "blog/settlement-card-five-numbers-municipal/article.md"
     },
     {
       "slug": "sewage-flush-toilet-population-prefecture-gap",
