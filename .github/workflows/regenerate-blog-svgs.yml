@@ -324,6 +324,17 @@ jobs:
           SLUGS: ${{ steps.targets.outputs.list }}
         run: node .claude/scripts/blog/archive-blog-articles.mjs --slugs "${SLUGS// /,}"
 
+      - name: Purge only the repaired images from the CDN
+        if: ${{ github.event.inputs.dry_run == 'false' && github.event.inputs.mode == 'layout-repair' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID || secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          mapfile -t keys < .local/generated-blog-svg-keys.txt
+          if (( ${#keys[@]} )); then
+            npx tsx packages/r2-storage/src/scripts/purge-cache.ts --files "${keys[@]}"
+          fi
+
       - name: ✅ Verify published files on the public URL (本番時のみ)
         if: ${{ github.event.inputs.dry_run == 'false' }}
         run: node .claude/scripts/blog/verify-published-assets.mjs --keys-file .local/generated-blog-svg-keys.txt

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:53:53.763Z",
+  "generatedAt": "2026-12-18T22:46:01.612Z",
   "auditAt": "2026-12-12T08:14:54.844Z",
   "findings": [
     {
@@ -1693,14 +1693,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 6 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/academic-achievement-test-prefecture-ranking|blog_svg_text_issues",
@@ -1710,14 +1710,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/adult-sneakers-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -1812,14 +1812,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/alcohol-prefecture-map|broken_images",
@@ -2305,14 +2305,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/care-worker-income-prefecture-gap|broken_images",
@@ -2781,14 +2781,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/consumer-price-regional-gap|blog_svg_text_issues",
@@ -3036,14 +3036,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/densely-inhabited-district-population-density-prefecture-gap|blog_svg_text_issues",
@@ -3053,14 +3053,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/dental-hygienist-income-prefecture-gap|broken_images",
@@ -3138,14 +3138,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.217Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の図で既に解消。上書きせず通常URLとChromiumで確認。次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/development-history-place-name-map|broken_images",
@@ -3597,14 +3597,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 6 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/extreme-heat-days-prefecture|blog_svg_text_issues",
@@ -3954,14 +3954,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/food-manufacturing-establishments-vs-regional-transport-co2|blog_svg_text_issues",
@@ -3971,14 +3971,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/food-manufacturing-shipment-amount-prefecture-gap|blog_svg_text_issues",
@@ -3988,14 +3988,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/food-price-regional-2026|blog_svg_text_issues",
@@ -4022,14 +4022,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/food-self-sufficiency-rate-calorie-vs-passport-issuance|blog_svg_text_issues",
@@ -4124,14 +4124,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/fried-tofu-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -4294,14 +4294,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/general-perinatal-center-count-prefecture-gap|blog_svg_text_issues",
@@ -4379,14 +4379,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/half-population-elderly-municipalities|broken_images",
@@ -4481,14 +4481,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/high-school-advancement-rate|blog_svg_text_issues",
@@ -4566,14 +4566,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/hobby-participation-rate-instrument-prefecture-gap|blog_svg_text_issues",
@@ -4855,14 +4855,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/inbound-by-nationality-regional-preference|broken_images",
@@ -5195,14 +5195,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/industrial-water-manufacturing-nexus|broken_images",
@@ -5229,14 +5229,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/information-communication-coefficient-ranking|blog_svg_text_issues",
@@ -5246,14 +5246,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 6 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.217Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の図で既に解消。上書きせず通常URLとChromiumで確認。次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/insecticide-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -5739,14 +5739,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/livable-prefecture-composite-ranking|broken_images",
@@ -5960,14 +5960,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/manager-annual-income-prefecture-gap|blog_svg_text_issues",
@@ -6266,14 +6266,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/miscellaneous-school-students-prefecture-gap|blog_svg_text_issues",
@@ -6283,14 +6283,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/miyazaki-municipal-finance|blog_svg_text_issues",
@@ -6674,14 +6674,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/nurse-income-prefecture-gap|broken_images",
@@ -6946,14 +6946,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/overseas-travel-gap|blog_svg_text_issues",
@@ -7252,14 +7252,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/pots-kettles-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -7728,14 +7728,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.608Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の通常図から暗色版を復旧。375px・1280pxの明暗で記事内の画像を確認。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/retail-sales-amount-by-prefecture-prefecture-gap|blog_svg_text_issues",
@@ -7779,14 +7779,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/rice-spending-quantity-gap-2025|broken_images",
@@ -7813,14 +7813,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/roadside-station-prefecture-gap|blog_svg_text_issues",
@@ -7898,14 +7898,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.217Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の図で既に解消。上書きせず通常URLとChromiumで確認。次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/school-teacher-annual-income|blog_svg_text_issues",
@@ -7915,14 +7915,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/school-teacher-annual-income|broken_images",
@@ -8102,14 +8102,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/soba-udon-dining-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -8204,14 +8204,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/specific-health-checkup-participation-rate-vs-taxpayer|blog_svg_text_issues",
@@ -8221,14 +8221,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/sports-drink-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -8544,14 +8544,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/temperature-extremes-map|broken_images",
@@ -8561,14 +8561,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.608Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の通常図から暗色版を復旧。375px・1280pxの明暗で記事内の画像を確認。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/tennis-court-public-prefecture-gap|blog_svg_text_issues",
@@ -8782,14 +8782,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/treatment-rate-diabetes-outpatient-prefecture-gap|blog_svg_text_issues",
@@ -8799,14 +8799,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/treatment-rate-hypertension-outpatient-prefecture-gap|blog_svg_text_issues",
@@ -8816,14 +8816,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/treatment-rate-mental-disorder-inpatient-prefecture-gap|blog_svg_text_issues",
@@ -8833,14 +8833,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/treatment-rate-mood-disorder-outpatient-prefecture-gap|blog_svg_text_issues",
@@ -8850,14 +8850,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/treatment-rate-schizophrenia-inpatient-prefecture-gap|blog_svg_text_issues",
@@ -8867,14 +8867,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/truck-driver-2024-crisis|blog_svg_text_issues",
@@ -8884,14 +8884,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/tsunami-evacuation-tower-count-prefecture-gap|broken_images",
@@ -9020,14 +9020,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/unhealthy-period-gender-prefecture-gap|broken_images",
@@ -9122,14 +9122,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/vacant-house-crisis|broken_images",
@@ -9139,14 +9139,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.608Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の通常図から暗色版を復旧。375px・1280pxの明暗で記事内の画像を確認。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/vacant-housing-rate-vs-standard-price-change-rate-commercial|blog_svg_text_issues",
@@ -9207,14 +9207,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:01.217Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開中の図で既に解消。上書きせず通常URLとChromiumで確認。次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/vegetables-seaweed-group-consumption-expenditure-prefecture|blog_svg_text_issues",
@@ -9462,14 +9462,14 @@
       "metric_key": "blog_svg_text_issues",
       "severity": "warning",
       "detail": "blog_svg_text_issues = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T22:46:00.821Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "12/19 公開SVGの文字配置を修正。通常URLの内容一致とChromiumの描画検査済み。配信 run 50402616845、次回監査で再判定。"
     },
     {
       "key": "machine|https://stats47.jp/blog/yato-yatsu-place-name-boundary|broken_images",
