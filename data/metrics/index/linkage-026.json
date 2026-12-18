@@ -3352,7 +3352,7 @@
     },
     {
       "metricKey": "marriage-rate-per-1000",
-      "pageId": null,
+      "pageId": "ranking:marriage-rate-per-1000",
       "title": "婚姻率",
       "sources": [
         {
@@ -10998,7 +10998,7 @@
     },
     {
       "metricKey": "microwave-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:microwave-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {

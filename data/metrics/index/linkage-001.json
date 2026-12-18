@@ -458,7 +458,7 @@
     },
     {
       "metricKey": "annual-income-average-all-households",
-      "pageId": null,
+      "pageId": "ranking:annual-income-average-all-households",
       "title": "年間収入平均",
       "sources": [
         {
@@ -490,7 +490,7 @@
     },
     {
       "metricKey": "annual-income-average-worker-households",
-      "pageId": null,
+      "pageId": "ranking:annual-income-average-worker-households",
       "title": "年間収入平均",
       "sources": [
         {
@@ -5869,7 +5869,7 @@
     },
     {
       "metricKey": "assistant-nurse-count-medical-facilities",
-      "pageId": null,
+      "pageId": "ranking:assistant-nurse-count-medical-facilities",
       "title": "医療施設准看護師数",
       "sources": [
         {

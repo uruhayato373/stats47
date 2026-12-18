@@ -94,6 +94,28 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "after-school-club-status-report": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "after-school-club-registered-children",
+        "title": "放課後児童クラブの登録児童数",
+        "readerLabel": "放課後児童クラブの登録児童数"
+      },
+      {
+        "rankingKey": "after-school-club-waiting-children",
+        "title": "放課後児童クラブの待機児童数",
+        "readerLabel": "放課後児童クラブの待機児童数",
+        "subtitle": "総数"
+      },
+      {
+        "rankingKey": "after-school-club-waiting-children-per-100-registered",
+        "title": "放課後児童クラブの待機児童数",
+        "readerLabel": "放課後児童クラブの待機児童数",
+        "subtitle": "登録児童100人当たり"
+      }
+    ]
+  },
   "age-adjusted-mortality-statistics": {
     "categoryKey": "population",
     "representatives": [
@@ -496,6 +518,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "国宝の件数",
         "readerLabel": "国宝の件数",
         "subtitle": "美術工芸品と建造物"
+      }
+    ]
+  },
+  "dv-consultation-report": {
+    "categoryKey": "safetyenvironment",
+    "representatives": [
+      {
+        "rankingKey": "domestic-violence-consultations",
+        "title": "配偶者暴力相談支援センターの相談件数",
+        "readerLabel": "配偶者暴力相談支援センターの相談件数",
+        "subtitle": "年度間"
+      },
+      {
+        "rankingKey": "domestic-violence-consultations-per-100k",
+        "title": "配偶者暴力相談支援センターの相談件数",
+        "readerLabel": "配偶者暴力相談支援センターの相談件数",
+        "subtitle": "人口10万人当たり"
       }
     ]
   },

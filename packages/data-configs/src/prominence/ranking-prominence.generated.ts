@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 227,
+    "count": 231,
     "representatives": [
       {
         "rankingKey": "births",
@@ -317,7 +317,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1468,
+    "count": 1481,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -497,7 +497,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 549,
+    "count": 553,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -594,7 +594,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 211,
+    "count": 213,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -640,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 738,
+    "count": 745,
     "representatives": [
       {
         "rankingKey": "general-hospital-count",
@@ -701,7 +701,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 318,
+    "count": 325,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",

@@ -729,7 +729,7 @@
     },
     {
       "metricKey": "room-air-conditioner-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:room-air-conditioner-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {
@@ -1658,7 +1658,7 @@
     },
     {
       "metricKey": "rooms-per-owner-occupied-dwelling",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-owner-occupied-dwelling",
       "title": "1住宅当たり居住室数",
       "sources": [
         {
@@ -1694,7 +1694,7 @@
     },
     {
       "metricKey": "rooms-per-rented-dwelling",
-      "pageId": null,
+      "pageId": "ranking:rooms-per-rented-dwelling",
       "title": "1住宅当たり居住室数",
       "sources": [
         {
@@ -7791,7 +7791,7 @@
     },
     {
       "metricKey": "school-education-cost-per-pupil-elementary",
-      "pageId": null,
+      "pageId": "ranking:school-education-cost-per-pupil-elementary",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -7823,7 +7823,7 @@
     },
     {
       "metricKey": "school-education-cost-per-pupil-junior-high",
-      "pageId": null,
+      "pageId": "ranking:school-education-cost-per-pupil-junior-high",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -7855,7 +7855,7 @@
     },
     {
       "metricKey": "school-education-cost-per-pupil-kindergarten",
-      "pageId": null,
+      "pageId": "ranking:school-education-cost-per-pupil-kindergarten",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {

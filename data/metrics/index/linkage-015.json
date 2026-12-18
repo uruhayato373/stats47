@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "floor-area-per-rented-dwelling",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-rented-dwelling",
       "title": "借家の1住宅当たり延べ面積",
       "sources": [
         {
@@ -1503,7 +1503,7 @@
     },
     {
       "metricKey": "food-expenditure-two-or-more-person-households-kakei-survey",
-      "pageId": null,
+      "pageId": "ranking:food-expenditure-two-or-more-person-households-kakei-survey",
       "title": "食料費（二人以上の世帯）",
       "sources": [
         {
@@ -1571,7 +1571,7 @@
     },
     {
       "metricKey": "food-expenditure-worker-households-national-survey",
-      "pageId": null,
+      "pageId": "ranking:food-expenditure-worker-households-national-survey",
       "title": "食料費（二人以上の世帯のうち勤労者世帯）",
       "sources": [
         {

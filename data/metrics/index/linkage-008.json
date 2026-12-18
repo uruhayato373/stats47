@@ -6998,7 +6998,7 @@
     },
     {
       "metricKey": "divorce-rate-per-1000",
-      "pageId": null,
+      "pageId": "ranking:divorce-rate-per-1000",
       "title": "離婚率",
       "sources": [
         {
@@ -8588,7 +8588,7 @@
     },
     {
       "metricKey": "domestic-violence-consultations",
-      "pageId": null,
+      "pageId": "ranking:domestic-violence-consultations",
       "title": "配偶者暴力相談支援センターの相談件数",
       "sources": [],
       "recipe": {
@@ -8612,7 +8612,7 @@
     },
     {
       "metricKey": "domestic-violence-consultations-per-100k",
-      "pageId": null,
+      "pageId": "ranking:domestic-violence-consultations-per-100k",
       "title": "配偶者暴力相談支援センターの相談件数",
       "sources": [],
       "recipe": {
