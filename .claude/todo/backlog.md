@@ -103,6 +103,7 @@ updated: 2026-12-15
 ### [LOCAL-FINANCE-KDP-01] 議員向けの地方財政の本 (共通の基礎と県別版) と、サイトの入口を作って出す
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-18] [領域:商品] [待ち:承認] [待ち:判断]
 
+- **検査 2026-12-19** develop de79407d3 で `node .claude/scripts/lib/check-maintenance-debt.cjs --baseline` が `[SITE_IDENTITY_LITERAL] .claude/scripts/analysis/local-finance-book.ts:316` で失敗。生成処理側で固定URLを共通設定 SITE.origin に寄せ、リンク先が不変かつ同検査が通ることを確認する。
 - **担当工程** [M] `kindle-publisher` 共通の基礎 9 章のうち 1 章を書き下ろし、書き下ろし比率の検査に通す。
 
 - **起点**: issue [#1389](https://github.com/uruhayato373/stats47/issues/1389) と追記 (県別版・原典の保存・毎年の改訂)。
