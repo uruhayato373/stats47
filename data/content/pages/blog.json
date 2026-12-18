@@ -4570,6 +4570,25 @@
       ]
     },
     {
+      "id": "blog:fiscal-strength-vs-current-balance-municipal",
+      "kind": "blog",
+      "key": "fiscal-strength-vs-current-balance-municipal",
+      "title": "財政力指数が低いまちほど、経常収支比率が高いわけではない",
+      "href": "/blog/fiscal-strength-vs-current-balance-municipal",
+      "published": true,
+      "rankingKeys": [
+        "current-balance-ratio",
+        "fiscal-strength-index-prefecture",
+        "real-public-debt-service-ratio"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:t-2472b61a93a3",
+        "tag:fiscal-capacity-index",
+        "tag:current-account-ratio"
+      ]
+    },
+    {
       "id": "blog:fish-canned-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "fish-canned-consumption-expenditure-prefecture-gap",
@@ -13123,6 +13142,28 @@
         "serious-crime-per-100k"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:settlement-card-five-numbers-municipal",
+      "kind": "blog",
+      "key": "settlement-card-five-numbers-municipal",
+      "title": "自分のまちの財政は、決算カードの5つの数字から読む",
+      "href": "/blog/settlement-card-five-numbers-municipal",
+      "published": true,
+      "rankingKeys": [
+        "current-balance-ratio",
+        "fiscal-strength-index-prefecture",
+        "future-burden-ratio",
+        "real-balance-ratio",
+        "real-public-debt-service-ratio"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:t-2472b61a93a3",
+        "tag:fiscal-capacity-index",
+        "tag:current-account-ratio",
+        "tag:future-burden-ratio"
+      ]
     },
     {
       "id": "blog:sewage-flush-toilet-population-prefecture-gap",
