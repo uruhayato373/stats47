@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { R2_PUBLIC_ORIGIN } from '../../../r2-storage/mirror/r2-keys.mjs';
+import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../r2-storage/mirror/r2-keys.mjs';
 import { sha256, writeJson } from './lib/contracts.mjs';
 import { CARD_FIELDS, nameKey, parseCardWorkbook, parseKenzenkaBaseFigures } from './lib/parse-settlement-card.mjs';
 
@@ -162,7 +162,7 @@ export async function ingestSettlementCard({ srcDir, stageDir, publishedYear = '
   const published = {};
   if (cards.has(publishedYear)) {
     for (const [metricKey, field] of PUBLISHED_METRICS) {
-      const r = assertMatchesPublished(metricKey, field, cards.get(publishedYear), await readPublic(`app/stats/${metricKey}/cities.json`), publishedYear);
+      const r = assertMatchesPublished(metricKey, field, cards.get(publishedYear), await readPublic(statsR2Key(metricKey, 'city')), publishedYear);
       published[metricKey] = { equal: r.equal, onlyInCard: r.onlyCard.length, onlyInCardExamples: r.onlyCard.slice(0, 5) };
     }
   }
