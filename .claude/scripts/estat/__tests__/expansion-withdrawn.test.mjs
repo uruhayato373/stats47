@@ -5,9 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { addWithdrawn, nextBatch, withdrawnExclusion, withdrawnIds } from '../expansion-tracking.mjs';
+import { addWithdrawn, nextBatch, withdrawnExclusion, withdrawnIds } from '../../../../packages/ops/src/estat/expansion-tracking.mjs';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
 const CLI = path.join(ROOT, '.claude/scripts/estat/build-expansion-queue.mjs');
 const REAL_QUEUE = path.join(ROOT, 'data/estat/expansion-queue.json');
 
