@@ -151,6 +151,14 @@ function esc(s) {
 }
 
 function buildHtml(groups) {
+  // prefers-color-scheme 内蔵の図と、記事内に明暗別ファイルを持つ図の両方を扱う。
+  for (const { charts } of groups) {
+    const files = new Set(charts.map((c) => c.file));
+    for (const c of charts) {
+      c.hasTheme ||= /-dark\.svg$/i.test(c.file) ||
+        files.has(c.file.replace(/\.svg$/i, "-dark.svg"));
+    }
+  }
   const totalCharts = groups.reduce((n, g) => n + g.charts.length, 0);
   const warnCount = groups.reduce(
     (n, g) =>
@@ -174,7 +182,7 @@ function buildHtml(groups) {
             : [c.width, c.height].filter(Boolean).join(" × ") || "?";
           return `
         <figure class="card" data-file="${esc(c.file)}">
-          <div class="svgwrap">${c.svg}</div>
+          <div class="svgwrap"><img alt="${esc(c.file)}" src="data:image/svg+xml;base64,${Buffer.from(c.svg).toString("base64")}"></div>
           <figcaption>
             <code class="fname">${esc(c.file)}</code>
             <span class="meta">${esc(dim)}${c.generated ? " · " + esc(c.generated.slice(0, 10)) : ""}</span>
@@ -215,7 +223,7 @@ function buildHtml(groups) {
   .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:16px; margin-top:14px; }
   .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px; margin:0; }
   .svgwrap { background:var(--bg); border-radius:4px; overflow:hidden; }
-  .svgwrap svg { width:100%; height:auto; display:block; }
+  .svgwrap img { width:100%; height:auto; display:block; }
   figcaption { margin-top:8px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
   .fname { font-size:12px; word-break:break-all; }
   .meta { font-size:11px; color:var(--muted); }

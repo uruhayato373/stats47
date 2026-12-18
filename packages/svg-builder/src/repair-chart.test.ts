@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CHART_THEMES } from '@stats47/types';
-import { findChartTextIssues } from './lint/svg-lint.mjs';
+import { extractTextBoxes, findChartTextIssues } from './lint/svg-lint.mjs';
 import { repairChart, restoreDark, wrapChartCopy } from './repair-chart.mjs';
 
 const frame = (s: string) => '<svg viewBox="0 0 1080 1350">' + s + '</svg>';
@@ -15,7 +15,11 @@ describe('既存記事の図の修復', () => {
       );
       expect(findChartTextIssues(svg).overflows).not.toHaveLength(0);
       const wrapped = wrapChartCopy(svg);
-      expect(wrapped.replace(/<[^>]*>/g, '')).toBe(label);
+      expect(
+        extractTextBoxes(wrapped)
+          .boxes.map((box) => box.label)
+          .join('')
+      ).toBe(label);
       expect(wrapped.match(/font-size="30"/g)).toHaveLength(2);
       expect(findChartTextIssues(wrapped)).toEqual({
         overflows: [],

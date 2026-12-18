@@ -19,8 +19,9 @@ const value = (areaCode: string, areaName: string, v: number): StatsSchema => ({
   unit: '人',
 });
 
+const NATIONAL = value('00000', '全国', 300);
 const VALUES = [
-  value('00000', '全国', 300),
+  NATIONAL,
   value('13000', '東京都', 140),
   value('14000', '神奈川県', 92),
   value('27000', '大阪府', 88),
@@ -36,7 +37,7 @@ const ITEM = {
 describe('RankingAreaDetailSheet', () => {
   it('欠測や全国値を順位に含めず、0・負数・同順位は保つ', () => {
     const rows = buildRankingRows([
-      value('00000', '全国', 1), { ...value('01000', '北海道', 0), value: null },
+      NATIONAL, { ...value('01000', '北海道', 0), value: null },
       value('13000', '東京都', 0), value('14000', '神奈川県', -4), value('27000', '大阪府', 0),
     ]);
     expect(rows.map(({ areaName, rank }) => [areaName, rank])).toEqual([['東京都', 1], ['大阪府', 1], ['神奈川県', 3]]);
