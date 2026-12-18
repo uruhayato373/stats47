@@ -1167,6 +1167,7 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 2026-12-18: ② の復旧手順の写しは npm run auth:recover への参照に置き換えた。残りは ① もしも・afb のコードを消すかの判断と、③ 投稿スクリプト 4 本の固定パス
 - **観測 (2026-12-18)** 2026-12-18: PR #1384 の CodeQL が 3 件で落ちた (必須の検査ではない)。3 件とも main で開いたままの指摘 #104 (ingest-perinatal-heritage.mjs のタグ除去)・#80 (selection-backfill-core.mjs の script 終了タグの正規表現)・#77 (preview-theme-release.mjs の fetch) で、e70c06a20 がファイルを書き直して行がずれたので「変更された行の新しい指摘」に数えられた。再現: gh api repos/uruhayato373/stats47/check-runs/154769710763/annotations。#104 と #80 は正規表現の直しで消せる。#77 は 127.0.0.1 の確認用サーバーで接続先は固定だが、直すか却下するかはオーナーの判断
 - **観測 (2026-12-18)** 2026-12-18: CodeQL の #80 と #104 を直した (終了タグの空白と、入れ子のタグの取りこぼし。テスト 19 件通過)。指摘が閉じるのは main に入って解析が走った後。残りは #77 (preview-theme-release.mjs の fetch) の扱いだけ
+- **観測 (2026-12-18)** 2026-12-18: ③ の旧ユーザー名の固定パスは投稿スクリプト 4 本のほかに、A8 の提携確認 (scout-asp の a8-browser.ts・login.mjs、packages/ops/src/ads/lib/asp-browser-base.mjs) と note の公開の sh 5 本にもある (git grep -n minamidaisuke)。この Mac mini では /Users/minamidaisuke が /Users/mini への symlink なので今は動く。別の Mac や symlink を消したときに専用プロファイルを見失うので、投稿の再開か Mac の移行の前に、main checkout を git の共通ディレクトリから求める形へまとめて直す
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
