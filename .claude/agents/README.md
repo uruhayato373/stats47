@@ -44,7 +44,7 @@
 | `snapshot-exporter` 🆕 | data | git TS / R2 source → snapshot / Remotion 派生 JSON 生成 | db-manager 分割 |
 | `r2-publisher` 🆕 | data | R2 push / pull / du 専任 | db-manager 分割 |
 | `ranking-publisher` 🆕 | data | ranking 公開多段 (generate-ranking-items / KNOWN・SITEMAP・INDEXABLE 再生成 / deploy / purge / 本番実測) のオーケストレーション。観測値=data-ingester、push=r2-publisher、deploy=devops-runner に委譲 | 2026-06-21 新設 |
-| `ranking-expander` 🆕 | data | SSDS ランキング拡充ループ (計測ゲート付き需要ファースト): 候補キュレーション + config 生成 (gen-ssds-configs) + キュー状態管理 (build-expansion-queue)。投入=data-ingester、公開=ranking-publisher、計測=gsc-analyst に委譲。skill `/expand-rankings`。旧 expand-indicators 再構築 | 2026-07-12 新設 |
+| `ranking-expander` 🆕 | data | SSDS ランキング拡充ループ (検査を通った候補から拡充・計測は公開後の判断用): 候補キュレーション + config 生成 (gen-ssds-configs) + キュー状態管理 (build-expansion-queue)。投入=data-ingester、公開=ranking-publisher、計測=gsc-analyst に委譲。skill `/expand-rankings`。旧 expand-indicators 再構築 | 2026-07-12 新設 |
 | `gis-curator` 🆕 | data | KSJ GIS メタ SSOT (台帳 geo.ksj-datasets / registry.ts) 管理・dataset lifecycle・メタ整合。完全DBレス。pipeline は gis-pipeline-runner、push は r2-publisher に委譲 | 2026-06-21 新設 (GIS DBレス化) |
 | `gis-pipeline-runner` 🆕 | data | KSJ GIS取得 (download → TopoJSON+provenance → 実R2監査)。全県/全1次メッシュ対応。SSOT編集はgis-curator、pushはr2-publisherへ委譲 | 2026-06-21 新設 (GIS DBレス化) |
 | `geo-analysis-curator` 🆕 | data | Geo分析の入力/補助レイヤー境界、空間演算stage、lineage manifest、保存則、canonical着地を一元管理。skill `/build-geo-analysis`。原典メタ=gis-curator、取得=gis-pipeline-runner、push=r2-publisherへ委譲 | 2026-08-30 新設 |

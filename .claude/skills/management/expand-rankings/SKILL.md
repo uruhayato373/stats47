@@ -3,8 +3,8 @@ name: expand-rankings
 domain: data
 description: |
   SSDS 由来のランキングを検査を通った候補から継続拡充 (計測は公開後の追加投資の判断に使う。2026-12-18 に公開の関門を外した)するループ。
-  build-expansion-queue で候補をスコア → 次バッチ生成 (gen-ssds-configs) → 投入・公開を委譲 → GSC 計測 →
-  流入が付いたカテゴリの pending を優先、で回す。旧 expand-indicators (Phase 7 で deprecated) の再構築。
+  build-expansion-queue で候補をスコア → 次バッチ生成 (gen-ssds-configs) → 投入・公開を委譲、で回す。
+  GSC の計測は公開後の追加投資の判断に使う。旧 expand-indicators (Phase 7 で deprecated) の再構築。
   Use when user says "ランキング拡充", "指標追加", "/expand-rankings".
 argument-hint: "[--next <N>] [--measure] [--week YYYY-Www]  (無引数=キュー最新化+状態表示)"
 primary_agent: ranking-expander
@@ -12,14 +12,14 @@ primary_agent: ranking-expander
 
 # expand-rankings — ランキング拡充ループ
 
-継続的にランキングを増やし、**GSC 実測で「流入が付いた系統だけ」深掘り**してアクセスアップに繋げる 1 コマンド。
+検査 (値・年・単位・重複) を通った候補からランキングを継続的に増やす 1 コマンド。GSC の実測は、公開後にどの系統へ追加で投資するかの判断に使う。
 ブログ是正ループ (`/brushup-blog` + remediation-queue) と同型の「状態SSOT + スキル + エージェント + 週次計測」。
 
 ## 設計思想 (最重要)
 
 実測で判明: **e-Stat 全展開 = 17万 metric は不可能・大半が低需要** (既存 2,141 本の 41% がゼロ表示、
 クリックは上位 50 本に 49% 集中)。認知度の高い指標はほぼ既存済。だから **闇雲に増やさない**。
-**公開 → GSC 実測 → 流入が付いたカテゴリのみ次バッチで深掘り**、を強制する (thin-content-at-scale 回避)。
+薄いページの量産は、公開を計測待ちで止めることではなく、**検査を通った候補だけを出す**ことで避ける (2026-12-18 のオーナー決定で、公開を計測待ちで止める関門は外した)。
 
 ## 真実源
 
@@ -35,7 +35,7 @@ node .claude/scripts/estat/build-expansion-queue.mjs
 # 週次監査の再実行。県と市の表の写しを読み、検査記録と確認用の変更案を出す。定義は変更しない
 npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json
 
-# 次バッチの選定 (確定28日の県版の表示実績があり、検査を通った候補。検査前の一覧は --preview 30)
+# 次バッチの選定 (検査を通った候補。検査前の一覧は --preview 30)
 node .claude/scripts/estat/build-expansion-queue.mjs --next 30
 
 # 公開バッチの GSC 流入を計測しキューに反映 (公開 4 週後)
@@ -45,11 +45,10 @@ node .claude/scripts/estat/measure-expansion-impact.mjs [--week YYYY-Www]
 ## ループ手順 (ranking-expander エージェントが実行)
 
 1. **キュー最新化** — `build-expansion-queue.mjs`。題名の重複で外した候補は、キューの `excluded` に相手の指標と理由が残る。同名の相手が公式の「…当たり」の率だけなら、総数として残る (`subtitleHint: 総数`。判定は `packages/ops/src/estat/title-collision.mjs`)。
-2. **状態確認** — 未公開の generated があるなら **まず公開を優先** (下記 3-4)。
-   **公開・計測が済むまで新規生成しない** (初回は特に)。
+2. **状態確認** — 未公開の generated があるなら投入・公開 (下記 3-4) を並行で進める。計測を待って生成を止めない。
 3. **投入** — `data-ingester` に委譲 (page-data-batch → R2)。
 4. **公開** — `ranking-publisher` に委譲 (KNOWN/SITEMAP 再生成 → deploy → 本番 200 実測)。デプロイは溜めて 1 回。
-5. **計測** — 公開 4 週後、`gsc-analyst` → `measure-expansion-impact.mjs` → build 再実行。
+5. **計測 (公開後の追加投資の判断用。次の生成の条件ではない)** — 公開 4 週後、`gsc-analyst` → `measure-expansion-impact.mjs` → build 再実行。
 6. **次バッチ** — `--next N` で選定 → spec 作成 → `gen-ssds-configs.mjs` → validate → `--mark-generated`。
    管理画面の「データ → 指標の拡充候補」で市と県の実績、調査、掲載先、保留理由を確認する。`--next` は値・年・重複の検査を通った候補をすべて返す (県版の表示があるカテゴリに絞る条件は 2026-12-18 に外した)。確定 28 日の表示は公開後の追加投資の判断に使い、行なしは未観測として扱う。市の表示を県に合算しない。県版追加は既存キーを使い、確認用の変更案で出典と年範囲を照合する。
 
