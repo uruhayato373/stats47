@@ -1,4 +1,5 @@
 #!/usr/bin/env tsx
+import { wrapChartCopy } from '../../../packages/svg-builder/src/repair-chart.mjs';
 import { rankingR2Key, statsR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
 /**
  * generate-article-charts.ts
@@ -648,7 +649,7 @@ const TEMPLATE_KINDS = new Set(['bar', 'tile-grid', 'line', 'stacked-bar', 'rada
 function writeTypeChart(baseName: string, type: string, parsed: unknown, provenance: string): string {
   const render = typeRendererOf(baseName, type, parsed);
   if ('skip' in render) throw new Error(`型の画像にできない (${render.skip})`);
-  const light = render(CHART_THEMES.light), dark = render(CHART_THEMES.dark);
+  const light = wrapChartCopy(render(CHART_THEMES.light)), dark = wrapChartCopy(render(CHART_THEMES.dark));
   const write = (suffix: string, svg: string) => fs.writeFileSync(path.join(DATA_DIR, `${baseName}${suffix}.svg`), provenance + svg, 'utf8');
   write('-dark', dark);
   if (type === 'bar' || type === 'stacked-bar') write('-mobile', light);

@@ -44,12 +44,19 @@ export async function purgeWorkerCache(options: PurgeWorkerCacheOptions): Promis
     throw new Error("WORKER_CACHE_PURGE_SECRET must be set");
   }
 
-  const urls = [...(options.urls ?? [])];
+  const requested = options.urls ?? [];
   const operationCount = Number(options.purgeAll === true)
     + Number(options.purgeData === true)
-    + Number(urls.length > 0);
+    + Number(requested.length > 0);
   if (operationCount !== 1) {
     throw new Error("Specify exactly one of --all, --data, or --urls");
+  }
+
+  // purge-cdn.yml は同じ一覧を CDN と Worker に渡す。R2 の画像は CDN 側だけが保持する。
+  const urls = requested.filter((url) => !url.startsWith(`${SITE.r2PublicBaseUrl}/`));
+  if (requested.length && !urls.length) {
+    console.log("R2 assets only, no Workers Cache pages to purge");
+    return;
   }
 
   const fetcher = options.fetcher ?? fetch;

@@ -114,7 +114,7 @@ export default async function TagArticlesPage({ params }: PageProps) {
       />
 
       <PageHeader
-        title={tag}
+        title={`「${tag}」タグの記事一覧`}
       />
 
       <PanelGrid className="grid-cols-1 md:grid-cols-2 lg:grid-cols-3">

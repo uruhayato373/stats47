@@ -1,6 +1,7 @@
-import type { ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
 
 import { cn } from '@stats47/components';
+import { Check, LockKeyhole, Plus } from 'lucide-react';
 
 import { RankBadge, rankToneByPosition } from '@/components/atoms/RankBadge';
 import { SourcesSheet } from '@/components/charts/SourcesSheet';
@@ -25,9 +26,10 @@ import { formatMetricValue, metricDisplayUnit, type MetricKpi } from './metric-k
  */
 export interface MetricStatTileToggle {
   pressed: boolean;
+  chartId: string;
   /** グラフの系列の色 (名前の左の印) */
   color: string;
-  /** 押しても切り替わらない理由 (最後の 1 本・3 種類目の単位)。あれば aria-disabled と title で伝える */
+  /** 押しても切り替わらない理由 (最後の 1 本・3 種類目の単位)。タイルに表示し、読み上げにも使う */
   disabledReason?: string;
   onToggle: () => void;
 }
@@ -54,13 +56,16 @@ export function MetricStatTile({
   /** 読むときの注意 (同じ指標の章の図から引き継いだ注記)。出典の Sheet の先頭に出す */
   notes?: readonly string[];
 }) {
+  const reasonId = useId();
   const shown = metric.value;
+  const unit = metricDisplayUnit(metric);
+  const ToggleIcon = toggle?.pressed ? Check : toggle?.disabledReason ? LockKeyhole : Plus;
   const meta = [
     metric.yearName,
     !selectedPrefectureCode && shown === null ? '全国の値は未収録' : null,
     // 問いの型「全国平均との差」: 県の値の横に全国の値を置く (全国行が無い指標は出さない。2026-10-31)
     selectedPrefectureCode && metric.value !== null && metric.nationalValue !== undefined
-      ? `全国 ${formatMetricValue(metric.nationalValue, metric.precision, metric.displayScale)}`
+      ? `全国 ${formatMetricValue(metric.nationalValue, metric.precision, metric.displayScale)}${unit}`
       : null,
   ]
     .filter(Boolean)
@@ -84,7 +89,7 @@ export function MetricStatTile({
         )
       }
       value={shown !== null ? formatMetricValue(shown, metric.precision, metric.displayScale) : null}
-      unit={metricDisplayUnit(metric) || undefined}
+      unit={unit || undefined}
       badge={
         selectedPrefectureCode && metric.rank !== null ? (
           <span className="inline-flex items-center gap-1">
@@ -95,7 +100,7 @@ export function MetricStatTile({
       }
       meta={meta || undefined}
       action={
-        hideSources ? undefined : (
+        hideSources || toggle ? undefined : (
           <SourcesSheet
             groups={metricSourceGroups([metric], { [metric.metricKey]: sourcesLabel ?? metric.title }).map((group) => ({
               ...group,
@@ -105,6 +110,18 @@ export function MetricStatTile({
           />
         )
       }
+      footer={toggle && (
+        <span
+          id={toggle.disabledReason ? reasonId : undefined}
+          className={cn(
+            'flex items-center gap-1 text-xs font-medium',
+            toggle.disabledReason && !toggle.pressed ? 'text-muted-foreground' : 'text-primary'
+          )}
+        >
+          <ToggleIcon aria-hidden="true" className="size-3.5 shrink-0" />
+          {toggle.disabledReason ?? (toggle.pressed ? 'グラフから外す' : 'グラフに追加')}
+        </span>
+      )}
       chart={children}
     >
       {toggle && (
@@ -114,13 +131,15 @@ export function MetricStatTile({
         <button
           type="button"
           aria-pressed={toggle.pressed}
+          aria-controls={toggle.chartId}
+          aria-describedby={toggle.disabledReason ? reasonId : undefined}
           aria-disabled={toggle.disabledReason ? true : undefined}
           aria-label={`${typeof label === 'string' ? label : metric.title}をグラフに表示`}
           title={toggle.disabledReason}
-          onClick={toggle.onToggle}
+          onClick={toggle.disabledReason ? undefined : toggle.onToggle}
           className={cn(
             'absolute inset-0 cursor-pointer focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
-            !toggle.pressed && 'hover:bg-muted/30',
+            !toggle.disabledReason && 'hover:bg-muted/30',
             toggle.disabledReason && 'cursor-not-allowed'
           )}
         />

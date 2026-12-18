@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 import { Button } from "@stats47/components/atoms/ui/button";
 import { Input } from "@stats47/components/atoms/ui/input";
@@ -20,6 +20,7 @@ export function SearchInput({
     placeholder = "検索...",
     defaultValue = "",
 }: SearchInputProps) {
+    const input = useRef<HTMLInputElement>(null);
     const [value, setValue] = useState(defaultValue);
 
     const handleSubmit = useCallback(
@@ -33,33 +34,36 @@ export function SearchInput({
 
     const handleClear = useCallback(() => {
         setValue("");
+        input.current?.focus();
         onSearch("");
     }, [onSearch]);
 
     return (
         // action と name: 画面の起動前に送信しても、ブラウザの通常の送信で検索結果へ進む
         <form action="/search" method="get" onSubmit={handleSubmit} className="relative">
-            <div className="relative flex items-center">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+            <div className="relative flex min-w-0 items-center gap-1">
+                <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                 <Input
+                    ref={input}
+                    aria-label="検索語"
                     type="text"
                     name="q"
                     value={value}
                     onChange={(e) => setValue(e.target.value)}
                     placeholder={placeholder}
-                    className="h-12! pl-10! pr-24!"
+                    className="h-12! min-w-0 flex-1 pl-10! text-base!"
                 />
                 {value && (
                     <button
                         type="button"
                         aria-label="検索語を消す"
                         onClick={handleClear}
-                        className="absolute right-20 top-1/2 -translate-y-1/2 p-1 text-muted-foreground hover:text-foreground"
+                        className="inline-flex size-11 shrink-0 items-center justify-center text-muted-foreground hover:text-foreground"
                     >
                         <X className="h-4 w-4" aria-hidden="true" />
                     </button>
                 )}
-                <Button type="submit" className="absolute right-1 top-1 bottom-1">
+                <Button type="submit" size="lg">
                     検索
                 </Button>
             </div>

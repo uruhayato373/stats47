@@ -99,6 +99,13 @@ note家計の媒体展開は同じ投稿IDの`production.input`で固定数値�
   `SNS-POST-*` 等の個別カードを拒否し、システム課題・自動化・横断意思決定だけをbacklogに残す
 - CORS ヘッダなし (same-origin のみ)。エラー応答は `{error}` のみ (stack/credential を返さない)
 
+## UI の変更を検証する
+
+- 「サイト → ページ品質」(`/site/page-audit`) で、指摘の原因と状態を絞る。週次の非検出と修正後の確認は分ける。状態変更は `.claude/scripts/page-quality/ui-findings.ts` 経由で行う。
+- 変更前のローカル広告プレビューを起動し、ルートで `npm run layout:review -- --baseline --pages ranking,pref-theme --widths 390,768,1440`。変更後は同じ引数から `--baseline` を外す。別ポートは `--base-url http://127.0.0.1:3367`、別の作業ツリーで起動した版は `--revision <コミット>` を指定。途中失敗時は直前の索引を維持する。撮影はローカルのみ、保存期間は `config/local-resources.json` に従う。
+- 「レイアウト確認」(`/site/layout-review`) で同一 URL・同じ幅の画像と広告枠を確認する。赤は代替表示で、自動広告の配信状況や実際の視認率は計測できない。判断の根拠は「参考サイト」と既存の品質記録に残す。
+- 「公開前後の比較」(`/site/page-audit?tab=impact`) で公開日を指定。公開週を除き、直前4週と翌週から4週、または5〜8週目の4週を比較する。詳細表示や指標追加は同じ対象画面の国内1,000 PVあたりでも読む。広告は端末別のサイト全体、GA4 は国内全端末・画面種別で集計。地域選択は `detail_open/search`、地図や表とは分離。テーマ指標の追加は既存の `theme_kpi_switcher` の延べ回数。取得失敗や該当行なしは欠測。公開週・検索流入・広告配信条件の違いに注意し、採否は既存の改善原票で判断する。
+
 ## 検証
 
 ```bash

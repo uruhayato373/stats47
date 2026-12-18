@@ -22,11 +22,7 @@ export interface ThemePageData {
 }
 
 /**
- * 都道府県指標の全年 R2 values から「全国」トレンド (年次の県平均) を構築する。
- *
- * R2 ranking values (app/ranking/<key>/values.json) には全国行 (00000) が無いため、
- * 各年の都道府県平均を「全国」系列 (TrendChart 用) として用いる。
- * ThemeMetricsDashboard も都道府県未選択時は県平均を KPI 値に使うため整合する。
+ * 各年の都道府県平均。県系列を取得できないときの推移用で、公式の全国値とは区別する。
  */
 function buildNationalSeries(
   allYears: RankingValue[],
@@ -161,8 +157,7 @@ export async function loadThemeData(
     }
 
     // prefecture: R2 から全年度を 1 read (e-Stat ライブ取得しない。/ranking/* と同一 source)。
-    // current 年の values + 全国(県平均)トレンドを構築。全国行は無いため nationalValue は undefined
-    // (ThemeMetricsDashboard が未選択時に県平均へフォールバックする)。
+    // 最新年の値と都道府県平均の推移を構築。公式の全国値は別に取得する。
     return limit(() => readThemePrefectureValues(key))
       .then((result) => {
         const all = isOk(result) ? result.data : [];
@@ -206,6 +201,15 @@ export async function loadThemeData(
     });
     const values = (valResult?.values ?? []).map(normalizeYear);
     if (values.length > 0) {
+      // 全国の最新年と県の最新年は異なることがある。年の先頭4桁では月や年度を区別できないのでコード全体を使う。
+      const rows = (japanByKey.get(key)?.rows ?? [])
+        .filter((row) => Number.isFinite(row.value))
+        .sort((a, b) => a.yearCode.localeCompare(b.yearCode));
+      const latest = rows.at(-1);
+      const comparison = rows.find((row) => row.yearCode === values[0].yearCode);
+      const series = rows
+        .map((row) => ({ year: Number(row.yearCode.slice(0, 4)), value: row.value }))
+        .filter((point) => Number.isFinite(point.year));
       indicatorDataMap[key] = {
         rankingItem: {
           ...item,
@@ -214,9 +218,11 @@ export async function loadThemeData(
         },
         rankingValues: values,
         availableYears: (item.availableYears ?? []).map(normalizeYear),
-        nationalValue: officialNationalValue(japanByKey.get(key) ?? null) ?? valResult?.nationalValue,
+        nationalValue: latest?.value ?? valResult?.nationalValue,
+        nationalYearName: latest ? normalizeYear(latest).yearName : undefined,
+        nationalComparison: comparison ? { yearCode: comparison.yearCode, value: comparison.value } : undefined,
         nationalSeries: valResult?.nationalSeries,
-        officialNationalSeries: officialNationalSeries(japanByKey.get(key) ?? null),
+        officialNationalSeries: series.length ? series : undefined,
       };
     }
   }
@@ -224,23 +230,4 @@ export async function loadThemeData(
   if (Object.keys(indicatorDataMap).length === 0) return null;
 
   return { indicatorDataMap, ...(metricGroups ? { metricGroups } : {}) };
-}
-
-type JapanSeries = Awaited<ReturnType<typeof readJapanSeries>>;
-
-/** 公式の全国の系列の最新の値 (年の新しい行) */
-function officialNationalValue(artifact: JapanSeries): number | undefined {
-  const rows = artifact?.rows.filter((row) => Number.isFinite(row.value)) ?? [];
-  if (rows.length === 0) return undefined;
-  return [...rows].sort((a, b) => a.yearCode.localeCompare(b.yearCode)).at(-1)!.value;
-}
-
-/** 公式の全国の系列を年の順に (無ければ undefined) */
-function officialNationalSeries(artifact: JapanSeries): { year: number; value: number }[] | undefined {
-  const points = (artifact?.rows ?? [])
-    .filter((row) => Number.isFinite(row.value))
-    .map((row) => ({ year: Number(row.yearCode.slice(0, 4)), value: row.value }))
-    .filter((p) => Number.isFinite(p.year))
-    .sort((a, b) => a.year - b.year);
-  return points.length > 0 ? points : undefined;
 }

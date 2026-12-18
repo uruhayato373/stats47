@@ -83,6 +83,19 @@ describe('R2 の取得の同時数と取り直し', () => {
     expect(result?.indicatorDataMap['metric-30'].nationalValue).toBeUndefined();
   });
 
+  it('公式の全国の最新値・年と県の観測年に合わせた比較値を分ける', async () => {
+    readJapan.mockResolvedValue({ rows: [
+      { yearCode: '2025', yearName: '2025年10月1日', value: 6 },
+      { yearCode: '2024', yearName: '2024年', value: 7 },
+    ] });
+    const result = await loadThemeData({ ...many, rankingKeys: ['metric-0'] });
+    expect(result?.indicatorDataMap['metric-0']).toMatchObject({
+      nationalYearName: '2025年10月1日',
+      nationalValue: 6,
+      nationalComparison: { yearCode: '2024', value: 7 },
+    });
+  });
+
   it('定義の取得が 1 回落ちても取り直し、その指標を落とさない', async () => {
     readItem.mockImplementation(flaky('metric-7', 1, okItem, () => Promise.resolve(failed)));
     const result = await loadThemeData(many);

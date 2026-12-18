@@ -39,7 +39,8 @@ export function RailAdSlot({ slot, sticky = false }: RailAdSlotProps) {
     <AdCell
       label="広告"
       // 追従する枠はヘッダー (56px) の線の直下で止める (2026-11-25。それまでは 80px で、線から 24px 浮いていた)
-      className={`${RAIL_AD_CELL_CLASS}${sticky ? " sticky top-14" : ""}`}
+      // ヘッダー 56 + 広告 600 + 上下余白 16 が入らない低い窓では通常スクロールさせる。
+      className={`${RAIL_AD_CELL_CLASS}${sticky ? " sticky top-14 [@media(max-height:671px)]:static" : ""}`}
     >
       <AdSenseAd
         format={slot.format}
