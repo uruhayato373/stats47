@@ -107,7 +107,8 @@ test('ID/PW を送って入れなければ 1 回で止めて印を書き、次�
 
 test('入力欄が見つからず送れなかったら「ID/PW が違う」としない。2 回続いたら止める', () => withRoot(async (root) => {
   const first = await refresh('a8', a8Flow(root, { passwordVisible: false }).opts);
-  assert.deepEqual([first.status, first.cause, first.submitted], ['undetermined', 'ui_changed', false]);
+  // 1 回目は読み込み中だっただけかもしれないので、画面の変更 (本人の対応) とは記録しない
+  assert.deepEqual([first.status, first.cause, first.submitted], ['undetermined', 'undetermined', false]);
   assert.ok(!marked(root));
   await refresh('a8', a8Flow(root, { passwordVisible: false }).opts);
   assert.equal(readFailMark(root, 'a8').cause, 'ui_changed');
