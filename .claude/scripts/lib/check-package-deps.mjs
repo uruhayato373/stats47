@@ -18,7 +18,10 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("../../../", import.meta.url));
 const args = ["knip", "--include", "dependencies,unlisted", "--workspace", "@stats47/*", "--no-progress", "--no-config-hints"];
 const npx = process.platform === "win32" ? "npx.cmd" : "npx";
-const result = spawnSync(npx, args, { cwd: ROOT, stdio: "inherit", shell: process.platform === "win32" });
+// knip の構文解析 (oxc) は既定で 1 ファイルごとに大きな仮想メモリの領域を確保する (raw transfer)。指標の定義が約 5,000 ファイルに
+// なった 2026-12-18 に CI でも "out of memory" で落ちたので、knip が用意している切り替えで止める (結果は同じで、833MB・5 秒で終わる)。
+const env = { ...process.env, KNIP_DISABLE_RAW_TRANSFER: "1" };
+const result = spawnSync(npx, args, { cwd: ROOT, stdio: "inherit", env, shell: process.platform === "win32" });
 if (result.error) {
   console.error(`check-package-deps: knip を起動できない: ${result.error.message}`);
   process.exit(2);

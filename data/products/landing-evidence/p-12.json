@@ -91,57 +91,57 @@
       {
         "productId": "P-01",
         "version": "analysis-20261112",
-        "manifestSha256": "a6d159587e4ee7a150d51b8ec7fab9fda50667ee07f840d1404535f1d2d129fb"
+        "manifestSha256": "a17418c11dd95c54b6f68698fbbe411775016feb34a6ddf7966948e1b72ac6e7"
       },
       {
         "productId": "P-02",
         "version": "analysis-20261113",
-        "manifestSha256": "88fe7bc897899686fdd8b3f791aad1e342bb5eb7af6b883ce39a54b955311bde"
+        "manifestSha256": "c6b0831b7821822cedf65791a4116d001a2ae7934902b019d293798402b4824b"
       },
       {
         "productId": "P-03",
         "version": "analysis-20261113",
-        "manifestSha256": "14faf5a5c4a08f02c4e66656e436bd1ff1bde4660b63b30b4261247bcc6963fc"
+        "manifestSha256": "15e1d24cdb6f7fa195452f3b574b970d19ea70ede06525dee9401cbee654a72b"
       },
       {
         "productId": "P-04",
         "version": "analysis-20261112",
-        "manifestSha256": "6ff6777fe5d64613b68bd3d894279f6c0123f89afb7b16dc5d0adb8dd81f4590"
+        "manifestSha256": "c1a54797215158787fca9b1c4a61566845ae07117323cca21b93c298bdbe1056"
       },
       {
         "productId": "P-05",
         "version": "analysis-20261112",
-        "manifestSha256": "a5dcabcf34f593036568bfe15819aa9b360c1a513415bf5fef9b78e254f220bf"
+        "manifestSha256": "9a23fc3bf159142573ee51f8612415c103688570b350f88dc7e564e7b15af442"
       },
       {
         "productId": "P-06",
         "version": "analysis-20261112",
-        "manifestSha256": "a10d6c31f0fa7d4d1358479c8e4d31f5e0ad1fb0b4f09d1b324a9a5789d1b30f"
+        "manifestSha256": "fe58843ac00a1acfd56129e1d0feecc006f3b5efa53aed8a2fc3231d0cd00c71"
       },
       {
         "productId": "P-07",
         "version": "analysis-20261113",
-        "manifestSha256": "af51e25ac15a44e9e450793102982e57b79934adb8cbd2fdff29e569cb20f450"
+        "manifestSha256": "d5881da210a8bab512b1b8fe911d24488ea15ef55a8a1139125a0325486fcfb0"
       },
       {
         "productId": "P-08",
         "version": "analysis-20261112",
-        "manifestSha256": "3d861126b29a77f1865c9f1572b164114f91e6bdb6730452ac138609fe55761c"
+        "manifestSha256": "62a2eb86be208a63a2c7716c7d54ba224cdc16f1c3ffad5047433dc6c4716d3d"
       },
       {
         "productId": "P-09",
         "version": "analysis-20261113",
-        "manifestSha256": "cd4e3ba05029b5304406c8fb1910eb8307da611f25bc0e2fb0d4ef65b0e2d964"
+        "manifestSha256": "258ca28c3f1dfd1c14d6d20d6b3630c9eff754fa12f006c165185744b4a60a91"
       },
       {
         "productId": "P-10",
         "version": "analysis-20261113",
-        "manifestSha256": "af0eece8a6b3d3bb4d89c318351e4bfb31e80476f74a4ea545ba223506d8b5dd"
+        "manifestSha256": "4a41a4410000b7f815c85b03e0d8d291c887dcddf42e0a591863709ae5b17e77"
       },
       {
         "productId": "P-14",
         "version": "analysis-20261113",
-        "manifestSha256": "049ad5190a571fb770050b3df5e25a80cdf9e0cea930e2c20ee2bee48ba5b8c8"
+        "manifestSha256": "698e434aaa8e5d258a641ae0f4bfa136896476f00554694eb759845d6d675f8e"
       }
     ],
     "files": [
@@ -202,7 +202,7 @@
       },
       {
         "file": "packs/P-01.zip",
-        "sha256": "2fdfc7c14ceac16412ecd07064b51de821a7cdadf90e2b9d7ae981fa2a311378",
+        "sha256": "a70f0ba3fc7cabd16ef30139f916e0d20e89ddc39dea53e1f7daf6af491df96b",
         "bytes": 4944948
       },
       {
@@ -227,8 +227,8 @@
       },
       {
         "file": "packs/P-02.zip",
-        "sha256": "cb49451a1a64d4f9eea8968abafc17cfaf36bf9c3a7f0bbc89563955c24ab99d",
-        "bytes": 855173
+        "sha256": "4c6ed42dfb997b6a70da060077aeae9e1b15dee44913ce62b05e3382e18b4cd9",
+        "bytes": 855172
       },
       {
         "file": "sources/P-02/SOURCES.csv",
@@ -252,8 +252,8 @@
       },
       {
         "file": "packs/P-03.zip",
-        "sha256": "aed1323149ebab0af4b2f1cc3ddaedc9da7f56ddccd46656d6d19391b792850f",
-        "bytes": 328003
+        "sha256": "e82c29b2dca04c712ed8dfed45c21f2ef9c5cce41ad267816c894eb6c29ecc6f",
+        "bytes": 328001
       },
       {
         "file": "sources/P-03/SOURCES.csv",
@@ -277,8 +277,8 @@
       },
       {
         "file": "packs/P-04.zip",
-        "sha256": "a717119b3dc57e3f1d206cfa2ba825bab0b142cb095fe9da296e5628478e319a",
-        "bytes": 13325992
+        "sha256": "2ee8654286c3d972a82d1f3a056e3eb4e0051930ba0448afbd5c0721afefb44c",
+        "bytes": 13325991
       },
       {
         "file": "sources/P-04/SOURCES.csv",
@@ -302,8 +302,8 @@
       },
       {
         "file": "packs/P-05.zip",
-        "sha256": "78679607b70a99d9022f46768e01fefa20d1b2b0bf06efcbde3696a6ab6c53cb",
-        "bytes": 1925027
+        "sha256": "9cf3f7fe82b853bd37e1602141fe21a88f71f1bbd2f727f67d25f638b5b9b495",
+        "bytes": 1925029
       },
       {
         "file": "sources/P-05/SOURCES.csv",
@@ -327,13 +327,13 @@
       },
       {
         "file": "packs/P-06.zip",
-        "sha256": "bdfffc27b0e878c94a93161e57aaf0eba02c420c83f1a5ef50dbb12c5e1c4048",
-        "bytes": 2769026
+        "sha256": "9a30359f59dbc7e0cb63cab32aa6278b927161d89086d58d40b15d7c374a9b3f",
+        "bytes": 2769003
       },
       {
         "file": "sources/P-06/SOURCES.csv",
-        "sha256": "997aa5cea83f4079111bc1145d6d46f135a90be3da3151a6d5a59cd94b4601b6",
-        "bytes": 1920
+        "sha256": "26ea73e990c0c9ae19e7555ad3743e6d51fd7d6cfe8433224caa906c4a872657",
+        "bytes": 1908
       },
       {
         "file": "sources/P-06/LICENSE-ja.txt",
@@ -342,8 +342,8 @@
       },
       {
         "file": "sources/P-06/analysis-plan.json",
-        "sha256": "7ace2df650dc98a60e4f73872c6c38035ede941ec7484aed17f2c980b1454727",
-        "bytes": 9678
+        "sha256": "7766096d3bb30d29426303b4367fbb6765a664264b6859a4c2fa524eb4255ec1",
+        "bytes": 9666
       },
       {
         "file": "sources/P-06/README.md",
@@ -352,8 +352,8 @@
       },
       {
         "file": "packs/P-07.zip",
-        "sha256": "0b9260e185729eaf9cc16feb96ddfab0514398f5f856976007feaf339b292b7d",
-        "bytes": 849025
+        "sha256": "b043e109be30aef2f366d6edeccb9c1477ae02fded5705871d042cd28b560a87",
+        "bytes": 849029
       },
       {
         "file": "sources/P-07/SOURCES.csv",
@@ -377,7 +377,7 @@
       },
       {
         "file": "packs/P-08.zip",
-        "sha256": "60cb63d9c2f1cfd241863bc7f24e767eaddff005ddec7316e9848ea19f2c613a",
+        "sha256": "b44c82160b6ef8e95d051a41fbe146b450766a76f7b658546bdc70905ff76180",
         "bytes": 1285017
       },
       {
@@ -402,7 +402,7 @@
       },
       {
         "file": "packs/P-09.zip",
-        "sha256": "7634e9f3e9b404fe0407f839b2c4bbf66eff01013a7bd483583a5c0a5d6d4323",
+        "sha256": "2f80ae6cc223e16adb6362d0990ec4931ca8436cf067cfefd3a50fc91e8d552b",
         "bytes": 377895
       },
       {
@@ -427,8 +427,8 @@
       },
       {
         "file": "packs/P-10.zip",
-        "sha256": "bc43685d479d4603af4619a4c76e847ff007ec8154700798499f74c37f264498",
-        "bytes": 1106370
+        "sha256": "8195e3c1ecf62724dbd65036fefca51eb54cfdbc2f9cb089234bbe7f538c7547",
+        "bytes": 1106369
       },
       {
         "file": "sources/P-10/SOURCES.csv",
@@ -452,8 +452,8 @@
       },
       {
         "file": "packs/P-14.zip",
-        "sha256": "7291914861c6a826bfb095538e7ecabbd418f3a5cb1df884fb85946007ddc573",
-        "bytes": 314653
+        "sha256": "fbb6a50710ff82310183378baa21d41e6a42eda44e470cd986a8a5903b398a61",
+        "bytes": 314654
       },
       {
         "file": "sources/P-14/SOURCES.csv",
@@ -482,7 +482,7 @@
       },
       {
         "file": "dependencies.json",
-        "sha256": "a36af1e9d63a2db97070e07599e3385c705fe80353ac643856af3a6510a2548d",
+        "sha256": "896677b0bde02535a9c5fa906a04e07d58f219f36c0cee03709ec818cee00824",
         "bytes": 1752
       },
       {
@@ -497,8 +497,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "a0eeb7bc7f14d96e3c41fee88010110e1d2665e6e36b570cb84e3c69e38bccf6",
-        "bytes": 28246488
+        "sha256": "20691005b8146ca6a05088934e56fea1e97de2a07c889e2fe52caefd080ca5ac",
+        "bytes": 28246764
       },
       {
         "file": "preview-product.json",
