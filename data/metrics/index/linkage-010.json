@@ -3212,6 +3212,41 @@
       "themes": []
     },
     {
+      "metricKey": "elderly-friendly-apartment-dwellings-non-wooden",
+      "pageId": "ranking:elderly-friendly-apartment-dwellings-non-wooden",
+      "title": "高齢者対応型共同住宅の戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H140320"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H140320"
+        },
+        "derived": false,
+        "configHash": "44247d0912fee866"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-friendly-apartment-dwellings-non-wooden",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-general-worker-old-population-ratio",
       "pageId": "ranking:elderly-general-worker-old-population-ratio",
       "title": "高齢一般労働者割合",
@@ -8131,38 +8166,6 @@
       "themes": [
         "education-culture"
       ]
-    },
-    {
-      "metricKey": "elementary-school-long-absence-ratio-over-30days-per-1000",
-      "pageId": "ranking:elementary-school-long-absence-ratio-over-30days-per-1000",
-      "title": "小学校長期欠席児童比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E09211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E09211"
-        },
-        "derived": false,
-        "configHash": "b7d9291a62aaaaf1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-long-absence-ratio-over-30days-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

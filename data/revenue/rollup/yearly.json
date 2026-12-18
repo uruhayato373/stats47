@@ -23,25 +23,25 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 187,
+      "coveredDays": 194,
       "revenueYen": null,
       "orders": null,
       "provisional": true,
       "kinds": {
         "earnings": {
           "quantity": 0,
-          "amountYen": 6659
+          "amountYen": 7759
         },
         "impressions": {
-          "quantity": 183834,
+          "quantity": 206942,
           "amountYen": 0
         },
         "page-views": {
-          "quantity": 122447,
+          "quantity": 132578,
           "amountYen": 0
         },
         "clicks": {
-          "quantity": 1062,
+          "quantity": 1189,
           "amountYen": 0
         }
       },
@@ -54,7 +54,7 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 351,
+      "coveredDays": 352,
       "revenueYen": null,
       "orders": null,
       "provisional": false,
@@ -86,7 +86,7 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 100,
+      "coveredDays": 107,
       "revenueYen": null,
       "orders": null,
       "provisional": true,
@@ -118,7 +118,7 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 139,
+      "coveredDays": 140,
       "revenueYen": null,
       "orders": null,
       "provisional": false,
@@ -132,7 +132,7 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 345,
+      "coveredDays": 352,
       "revenueYen": null,
       "orders": null,
       "provisional": false,

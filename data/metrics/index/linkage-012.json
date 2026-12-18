@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employee-head-households-commute-90min-plus",
+      "pageId": "ranking:employee-head-households-commute-90min-plus",
+      "title": "家計を主に支える者が雇用者である世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H740104"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H740104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H740104"
+        },
+        "derived": false,
+        "configHash": "78e29443e8073b6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employee-head-households-commute-90min-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:regional-transport",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:employee-head-households-commute-90min-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employee-head-households-commute-under-30min",
       "pageId": "ranking:employee-head-households-commute-under-30min",
       "title": "家計を主に支える者が雇用者である世帯数",
@@ -6781,38 +6828,6 @@
       "themes": [
         "business-demography"
       ]
-    },
-    {
-      "metricKey": "establishment-ratio-10-29-employees-private",
-      "pageId": "ranking:establishment-ratio-10-29-employees-private",
-      "title": "従業者10～29人の事業所割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02208"
-        },
-        "derived": false,
-        "configHash": "2d7eccc92ba07742"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:establishment-ratio-10-29-employees-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

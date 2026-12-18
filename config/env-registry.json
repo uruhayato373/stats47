@@ -453,6 +453,13 @@
       ]
     },
     {
+      "name": "EXPANSION_QUEUE_FILE",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "EXPANSION_QUEUE_NOW",
       "visibility": "server",
       "contexts": [

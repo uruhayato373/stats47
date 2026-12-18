@@ -2,6 +2,74 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "stereo-cd-radio-cassette-ownership",
+      "pageId": "ranking:stereo-cd-radio-cassette-ownership",
+      "title": "耐久消費財所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5116"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5116"
+        },
+        "derived": false,
+        "configHash": "f61398c33a934134"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stereo-cd-radio-cassette-ownership",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stereo-ownership-all-households",
+      "pageId": "ranking:stereo-ownership-all-households",
+      "title": "ステレオ所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5105"
+        },
+        "derived": false,
+        "configHash": "a6aac8570b13fc70"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:stereo-ownership-all-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:stereo-ownership-all-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "stillbirth-rate",
       "pageId": "ranking:stillbirth-rate",
       "title": "死産率",
@@ -4707,7 +4775,7 @@
     },
     {
       "metricKey": "tablet-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:tablet-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {
@@ -5400,7 +5468,7 @@
     },
     {
       "metricKey": "tatami-per-owner-occupied-dwelling",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-owner-occupied-dwelling",
       "title": "持ち家の1住宅当たり居住室の畳数",
       "sources": [
         {
@@ -5596,7 +5664,7 @@
     },
     {
       "metricKey": "tatami-per-rented-dwelling",
-      "pageId": null,
+      "pageId": "ranking:tatami-per-rented-dwelling",
       "title": "借家の1住宅当たり居住室の畳数",
       "sources": [
         {
@@ -8260,77 +8328,6 @@
       "consumers": [
         {
           "pageId": "ranking:tertiary-industry-employees-per-establishment",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-industry-employees-per-establishment-census",
-      "pageId": "ranking:tertiary-industry-employees-per-establishment-census",
-      "title": "第3次産業従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C03304"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C03304"
-        },
-        "derived": false,
-        "configHash": "ebf4f35bd1bb9ca8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-industry-employees-per-establishment-census",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-industry-establishment-ratio",
-      "pageId": "ranking:tertiary-industry-establishment-ratio",
-      "title": "第3次産業事業所数構成比",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02105"
-        },
-        "derived": false,
-        "configHash": "a0e9f53309cb4b08"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:tertiary-industry-establishment-ratio",
           "kind": "ranking"
         }
       ],

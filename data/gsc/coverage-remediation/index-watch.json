@@ -955,11 +955,18 @@
         "gained": 27,
         "lost": 0
       }
+    },
+    {
+      "day": "2026-12-19",
+      "checked": 229,
+      "indexed": 3,
+      "fixedChecked": 50,
+      "fixedIndexed": 0
     }
   ],
   "live": {
-    "day": "2026-12-16",
-    "sitemapSize": 13831,
+    "day": "2026-12-19",
+    "sitemapSize": 39431,
     "queueDate": "2026-11-21",
     "checks": [
       {
@@ -2615,8 +2622,10 @@
       {
         "path": "/areas/20000/household-food-spending",
         "source": "server-error-5xx",
-        "status": 200,
-        "issues": []
+        "status": 0,
+        "issues": [
+          "取得不能"
+        ]
       },
       {
         "path": "/areas/44000/household-food-spending",
@@ -2641,63 +2650,123 @@
   "repairs": [
     {
       "path": "/areas/17000/safety",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T14:13:21Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/blog/apple-expenditure-ranking",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T05:33:13Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/24000/labor-mobility",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-17T04:53:55Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/33000/fishery-marine",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-13T02:55:23Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/39000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-15T07:00:28Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/47000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T23:10:35Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/38000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-12T11:43:39Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/40000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-12T00:51:12Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/19000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T14:29:43Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/41000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-18T14:17:11Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/18000/aging-society",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-11-17T11:03:24Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/09000/local-finance",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T14:28:38Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/22000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-12T17:22:28Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/08000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-16T01:56:27Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     },
     {
       "path": "/areas/18000/labor-wages",
-      "deployed": "2026-10-16T13:38:43Z"
+      "deployed": "2026-10-16T13:38:43Z",
+      "day": "2026-12-19",
+      "crawl": "2026-12-11T14:49:59Z",
+      "state": "送信して登録されました",
+      "confirmed": true
     }
   ]
 }

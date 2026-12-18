@@ -1,0 +1,55 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-17",
+  "totals": {
+    "noindex-excluded": 45702,
+    "not-found-404": 10278,
+    "redirect": 10038,
+    "alt-canonical": 4390,
+    "robots-blocked": 2697,
+    "soft-404": 86,
+    "server-error-5xx": 11,
+    "duplicate-no-user-canonical": 11,
+    "redirect-error": 3,
+    "crawled-not-indexed": 5040,
+    "duplicate-google-chose-other": 5,
+    "discovered-not-indexed": 432,
+    "robots-blocked-indexed": 69,
+    "indexed-submitted": 12294
+  },
+  "raw": {
+    "noindex タグによって除外されました": 45702,
+    "見つかりませんでした（404）": 10278,
+    "ページにリダイレクトがあります": 10038,
+    "代替ページ（適切な canonical タグあり）": 4390,
+    "robots.txt によりブロックされました": 2697,
+    "ソフト 404": 86,
+    "サーバーエラー（5xx）": 11,
+    "重複しています。ユーザーにより、正規ページとして選択されていません": 11,
+    "リダイレクト エラー": 3,
+    "クロール済み - インデックス未登録": 5040,
+    "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました": 5,
+    "検出 - インデックス未登録": 432,
+    "robots.txt によりブロックされましたが、インデックスに登録しました": 69
+  },
+  "index_status": {
+    "date": "2026-12-14",
+    "indexed": 12294,
+    "not_indexed": 78693
+  },
+  "validation": {
+    "noindex-excluded": "開始前",
+    "not-found-404": "開始前",
+    "redirect": "開始前",
+    "alt-canonical": "開始前",
+    "robots-blocked": "開始前",
+    "soft-404": "開始前",
+    "server-error-5xx": "開始前",
+    "duplicate-no-user-canonical": "開始前",
+    "redirect-error": "開始前",
+    "crawled-not-indexed": "開始前",
+    "duplicate-google-chose-other": "開始前",
+    "discovered-not-indexed": "合格",
+    "robots-blocked-indexed": "失敗しました"
+  }
+}

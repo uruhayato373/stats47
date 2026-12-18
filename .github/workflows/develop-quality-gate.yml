@@ -144,6 +144,10 @@ jobs:
   #   2026-11-11 の PR #1251 で、約 1 日前に develop へ入った台帳の整理が契約テスト (prune-state-snapshots) を壊していたのに、
   #   develop では誰も気づけなかった。段の一覧は pr-quality-check.yml の contract-tests job から読み (二重管理にしない)、
   #   `if:` の付いた段 (依存の入れ直し・差分連動) は外す。1 段が落ちても後ろを続け、落ちた段を全部出す。
+  #   2026-12-18 に static-gates の Ops Package Tests (packages/ops の 3 テスト)・Claude Scripts Lib Contracts (internal-link-geo) と、
+  #   test job の Critical Pure Module Coverage (recipe.ts の 100% 閾値) が、main への PR で初めて落ちた。この 3 段も名前で指定して
+  #   同じ仕組みで読む (`SOURCES`・packages/ops/src/ci/contract-steps.mjs)。PR 側で改名・削除されると develop のこの job が落ちる。
+  #   手元の実測: Ops Package Tests 約 41 秒 (+ blog:test 1 秒)・Lib Contracts 約 10 秒・Critical Coverage 約 7 秒。Build Check は足さない。
   #   所要の実測 (run 45281823389): 差分連動の段を除いて約 3 分。別 job なので壁時計は Unit Tests (packages) の約 5 分に収まる。
   contract-tests:
     name: Contract Tests (pr-quality-check と同じ段)

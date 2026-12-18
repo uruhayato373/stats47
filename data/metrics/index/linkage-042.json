@@ -2,6 +2,84 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "single-elderly-60plus-households-mainly-agricultural-income",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6302"
+        },
+        "derived": false,
+        "configHash": "d6749f676d61e934"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-agricultural-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-elderly-60plus-households-mainly-non-agricultural-business-income",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6303"
+        },
+        "derived": false,
+        "configHash": "64e6ebe6f215f671"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-elderly-60plus-households-mainly-other-income",
       "pageId": "ranking:single-elderly-60plus-households-mainly-other-income",
       "title": "60歳以上高齢単身世帯数",
@@ -6321,7 +6399,7 @@
     },
     {
       "metricKey": "smartphone-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:smartphone-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {
@@ -9466,77 +9544,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "special-income-worker-households",
-      "pageId": "ranking:special-income-worker-households",
-      "title": "特別収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3112"
-        },
-        "derived": false,
-        "configHash": "bd1eda09720fb5c6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:special-income-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:special-income-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "special-law-criminal-arrest-count",
-      "pageId": "ranking:special-law-criminal-arrest-count",
-      "title": "特別法犯検挙件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K4301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K4301"
-        },
-        "derived": false,
-        "configHash": "37b21a1cdba9958f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:special-law-criminal-arrest-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-18",
   "linkage": {
     "auditedAt": "2026-12-18",
-    "metrics": 4841,
-    "resolved": 4724,
+    "metrics": 4843,
+    "resolved": 4726,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -121,7 +121,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 4
+      "liveItemCount": 16
     },
     {
       "surveyId": "administrative-investment-report",
@@ -369,7 +369,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 29
     },
     {
       "surveyId": "agriculture-management-survey",
@@ -422,7 +422,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 10
     },
     {
       "surveyId": "air-pollution-control-law-status",
@@ -780,7 +780,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 42
     },
     {
       "surveyId": "census",
@@ -835,7 +835,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-08-09",
-      "liveItemCount": 114
+      "liveItemCount": 426
     },
     {
       "surveyId": "childcare-related-status-report",
@@ -945,7 +945,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 9
+      "liveItemCount": 20
     },
     {
       "surveyId": "closed-school-facility-survey",
@@ -1106,7 +1106,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 3
+      "liveItemCount": 8
     },
     {
       "surveyId": "comprehensive-living-conditions-survey",
@@ -1159,7 +1159,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 10
     },
     {
       "surveyId": "construction-orders-statistics",
@@ -1265,7 +1265,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 4
+      "liveItemCount": 17
     },
     {
       "surveyId": "cpi-annual",
@@ -1318,7 +1318,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 19
+      "liveItemCount": 38
     },
     {
       "surveyId": "crop-statistics",
@@ -1373,7 +1373,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 6
+      "liveItemCount": 11
     },
     {
       "surveyId": "cultural-property-designation-counts",
@@ -1496,7 +1496,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 63
+      "liveItemCount": 186
     },
     {
       "surveyId": "economic-census-basic",
@@ -1549,7 +1549,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 19
+      "liveItemCount": 72
     },
     {
       "surveyId": "economic-structure-survey",
@@ -1560,7 +1560,7 @@
       "editorialStatus": "implemented",
       "itemCount": 17,
       "activeItemCount": 17,
-      "liveItemCount": 11,
+      "liveItemCount": 13,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1668,7 +1668,7 @@
       "editorialStatus": "fallback",
       "itemCount": 3,
       "activeItemCount": 3,
-      "liveItemCount": 2,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1721,7 +1721,7 @@
       "editorialStatus": "fallback",
       "itemCount": 11,
       "activeItemCount": 11,
-      "liveItemCount": 9,
+      "liveItemCount": 11,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1755,7 +1755,7 @@
       "editorialStatus": "fallback",
       "itemCount": 14,
       "activeItemCount": 14,
-      "liveItemCount": 4,
+      "liveItemCount": 14,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1850,7 +1850,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 22
+      "liveItemCount": 45
     },
     {
       "surveyId": "employment-trends-survey",
@@ -1956,7 +1956,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 10
+      "liveItemCount": 41
     },
     {
       "surveyId": "factory-location-survey",
@@ -2168,7 +2168,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 17
     },
     {
       "surveyId": "fishery-aquaculture-production",
@@ -2287,7 +2287,7 @@
       "editorialStatus": "fallback",
       "itemCount": 12,
       "activeItemCount": 12,
-      "liveItemCount": 5,
+      "liveItemCount": 12,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2469,7 +2469,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 23
     },
     {
       "surveyId": "forestry-output-statistics",
@@ -2590,7 +2590,7 @@
       "editorialStatus": "implemented",
       "itemCount": 3,
       "activeItemCount": 3,
-      "liveItemCount": 2,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2643,7 +2643,7 @@
       "editorialStatus": "fallback",
       "itemCount": 5,
       "activeItemCount": 5,
-      "liveItemCount": 4,
+      "liveItemCount": 5,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2738,7 +2738,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 37
+      "liveItemCount": 50
     },
     {
       "surveyId": "health-insurance-annual-report",
@@ -2802,7 +2802,7 @@
       "editorialStatus": "implemented",
       "itemCount": 22,
       "activeItemCount": 22,
-      "liveItemCount": 4,
+      "liveItemCount": 22,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2899,7 +2899,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 3
+      "liveItemCount": 5
     },
     {
       "surveyId": "household-survey",
@@ -2954,7 +2954,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 25
+      "liveItemCount": 81
     },
     {
       "surveyId": "housing-finance-user-survey",
@@ -3016,8 +3016,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 276,
-      "activeItemCount": 276,
+      "itemCount": 277,
+      "activeItemCount": 277,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3060,7 +3060,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 40
+      "liveItemCount": 270
     },
     {
       "surveyId": "housing-starts-statistics",
@@ -3113,7 +3113,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 13
+      "liveItemCount": 23
     },
     {
       "surveyId": "inbound-consumption-survey",
@@ -3221,7 +3221,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 1
+      "liveItemCount": 3
     },
     {
       "surveyId": "insurance-rate-org-statistics",
@@ -3274,7 +3274,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 10
+      "liveItemCount": 33
     },
     {
       "surveyId": "japan-post-statistics",
@@ -3327,7 +3327,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 7
     },
     {
       "surveyId": "japanese-language-instruction-survey",
@@ -3435,7 +3435,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 9
+      "liveItemCount": 19
     },
     {
       "surveyId": "junior-high-athletics-membership-survey",
@@ -3603,7 +3603,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 9
+      "liveItemCount": 26
     },
     {
       "surveyId": "labor-union-basic-survey",
@@ -3648,7 +3648,7 @@
       "editorialStatus": "implemented",
       "itemCount": 4,
       "activeItemCount": 4,
-      "liveItemCount": 1,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3703,7 +3703,7 @@
       "editorialStatus": "fallback",
       "itemCount": 9,
       "activeItemCount": 9,
-      "liveItemCount": 2,
+      "liveItemCount": 7,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3756,7 +3756,7 @@
       "editorialStatus": "fallback",
       "itemCount": 8,
       "activeItemCount": 8,
-      "liveItemCount": 6,
+      "liveItemCount": 8,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4012,7 +4012,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 11
     },
     {
       "surveyId": "local-election-results",
@@ -4173,7 +4173,7 @@
       ],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 125
+      "liveItemCount": 191
     },
     {
       "surveyId": "local-gov-staffing-survey",
@@ -4478,7 +4478,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 16
     },
     {
       "surveyId": "long-term-care-insurance-annual-report",
@@ -4489,7 +4489,7 @@
       "editorialStatus": "fallback",
       "itemCount": 10,
       "activeItemCount": 10,
-      "liveItemCount": 2,
+      "liveItemCount": 10,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4586,7 +4586,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 35
+      "liveItemCount": 200
     },
     {
       "surveyId": "milk-dairy-statistics",
@@ -4758,7 +4758,7 @@
       "editorialStatus": "fallback",
       "itemCount": 4,
       "activeItemCount": 4,
-      "liveItemCount": 2,
+      "liveItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4855,7 +4855,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 23
+      "liveItemCount": 84
     },
     {
       "surveyId": "national-cancer-registry",
@@ -5025,9 +5025,9 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 10,
-      "activeItemCount": 10,
-      "liveItemCount": 4,
+      "itemCount": 11,
+      "activeItemCount": 11,
+      "liveItemCount": 9,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5177,7 +5177,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 34
+      "liveItemCount": 125
     },
     {
       "surveyId": "national-medical-expenditure",
@@ -5188,7 +5188,7 @@
       "editorialStatus": "implemented",
       "itemCount": 7,
       "activeItemCount": 7,
-      "liveItemCount": 2,
+      "liveItemCount": 6,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5487,7 +5487,7 @@
       "editorialStatus": "fallback",
       "itemCount": 10,
       "activeItemCount": 10,
-      "liveItemCount": 8,
+      "liveItemCount": 10,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5737,7 +5737,7 @@
       "editorialStatus": "implemented",
       "itemCount": 14,
       "activeItemCount": 14,
-      "liveItemCount": 6,
+      "liveItemCount": 14,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5889,7 +5889,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 9
+      "liveItemCount": 18
     },
     {
       "surveyId": "police-statistics",
@@ -5944,7 +5944,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 16
+      "liveItemCount": 44
     },
     {
       "surveyId": "population-estimates",
@@ -5999,7 +5999,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 21
+      "liveItemCount": 39
     },
     {
       "surveyId": "population-projection",
@@ -6270,7 +6270,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 17
+      "liveItemCount": 30
     },
     {
       "surveyId": "prefectural-energy-consumption-statistics",
@@ -6433,7 +6433,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 7
     },
     {
       "surveyId": "prefectural-settlement-survey",
@@ -6486,7 +6486,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 107
+      "liveItemCount": 112
     },
     {
       "surveyId": "public-assistance-survey",
@@ -6539,7 +6539,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 9
+      "liveItemCount": 38
     },
     {
       "surveyId": "public-facilities-status-survey",
@@ -6639,7 +6639,7 @@
       "editorialStatus": "implemented",
       "itemCount": 50,
       "activeItemCount": 49,
-      "liveItemCount": 10,
+      "liveItemCount": 46,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6783,7 +6783,7 @@
       "editorialStatus": "fallback",
       "itemCount": 6,
       "activeItemCount": 6,
-      "liveItemCount": 2,
+      "liveItemCount": 6,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6878,7 +6878,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 14
+      "liveItemCount": 16
     },
     {
       "surveyId": "road-statistics",
@@ -6931,7 +6931,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 21
+      "liveItemCount": 26
     },
     {
       "surveyId": "school-basic-survey",
@@ -6984,7 +6984,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 43
+      "liveItemCount": 211
     },
     {
       "surveyId": "school-health-survey",
@@ -7124,7 +7124,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 6
     },
     {
       "surveyId": "sixth-industry-survey",
@@ -7135,7 +7135,7 @@
       "editorialStatus": "fallback",
       "itemCount": 4,
       "activeItemCount": 4,
-      "liveItemCount": 2,
+      "liveItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7230,7 +7230,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 39
+      "liveItemCount": 104
     },
     {
       "surveyId": "social-life-basic-survey",
@@ -7338,7 +7338,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 31
+      "liveItemCount": 126
     },
     {
       "surveyId": "sole-proprietor-survey",
@@ -7510,7 +7510,7 @@
       "editorialStatus": "fallback",
       "itemCount": 12,
       "activeItemCount": 12,
-      "liveItemCount": 7,
+      "liveItemCount": 12,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7618,7 +7618,7 @@
       "editorialStatus": "implemented",
       "itemCount": 6,
       "activeItemCount": 6,
-      "liveItemCount": 3,
+      "liveItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7713,7 +7713,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 11
     },
     {
       "surveyId": "travel-tourism-consumption-survey",
@@ -7878,7 +7878,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 7
+      "liveItemCount": 23
     },
     {
       "surveyId": "vehicle-registration-statistics",
@@ -7986,7 +7986,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 52
+      "liveItemCount": 60
     },
     {
       "surveyId": "voter-registration-statistics",
@@ -8097,7 +8097,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 79
+      "liveItemCount": 86
     },
     {
       "surveyId": "waste-management-survey",
@@ -8150,7 +8150,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 20
     },
     {
       "surveyId": "wastewater-treatment-coverage-report",
@@ -8364,7 +8364,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 7
     },
     {
       "surveyId": "weather-statistics",
@@ -8417,7 +8417,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 15
     },
     {
       "surveyId": "welfare-admin-report",
@@ -8472,7 +8472,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 11
+      "liveItemCount": 30
     },
     {
       "surveyId": "wind-power-deployment-statistics",
@@ -8591,7 +8591,7 @@
       "editorialStatus": "fallback",
       "itemCount": 6,
       "activeItemCount": 6,
-      "liveItemCount": 2,
+      "liveItemCount": 6,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8686,7 +8686,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 3
+      "liveItemCount": 4
     }
   ]
 }

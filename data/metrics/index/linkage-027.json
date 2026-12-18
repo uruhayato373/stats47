@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "migrant-worker-ratio-sales-farm",
+      "pageId": "ranking:migrant-worker-ratio-sales-farm",
+      "title": "出稼者比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0260101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0260101"
+        },
+        "derived": false,
+        "configHash": "17237b39f236f4ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:migrant-worker-ratio-sales-farm",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "milk-consumption-quantity",
       "pageId": "ranking:milk-consumption-quantity",
       "title": "牛乳消費量",
@@ -9546,7 +9578,7 @@
     },
     {
       "metricKey": "national-health-insurance-consultation-rate",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-consultation-rate",
       "title": "国民健康保険被保険者受診率",
       "sources": [
         {
@@ -9575,38 +9607,6 @@
         },
         {
           "pageId": "ranking:national-health-insurance-consultation-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-health-insurance-enrollees-per-1000",
-      "pageId": "ranking:national-health-insurance-enrollees-per-1000",
-      "title": "国民健康保険被保険者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I15101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I15101"
-        },
-        "derived": false,
-        "configHash": "e2bf0707665073d8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-health-insurance-enrollees-per-1000",
           "kind": "ranking"
         }
       ],

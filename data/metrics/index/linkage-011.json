@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elementary-school-long-absence-ratio-over-30days-per-1000",
+      "pageId": "ranking:elementary-school-long-absence-ratio-over-30days-per-1000",
+      "title": "小学校長期欠席児童比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E09211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E09211"
+        },
+        "derived": false,
+        "configHash": "b7d9291a62aaaaf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-long-absence-ratio-over-30days-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary-school-long-term-absent-pupils-illness-30-days-plus",
       "pageId": "ranking:elementary-school-long-term-absent-pupils-illness-30-days-plus",
       "title": "小学校長期欠席児童数（病気）",
@@ -5582,53 +5614,6 @@
         },
         {
           "pageId": "ranking:employee-head-households-commute-60-90min",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employee-head-households-commute-90min-plus",
-      "pageId": "ranking:employee-head-households-commute-90min-plus",
-      "title": "家計を主に支える者が雇用者である世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H740104"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H740104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H740104"
-        },
-        "derived": false,
-        "configHash": "78e29443e8073b6c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employee-head-households-commute-90min-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employee-head-households-commute-90min-plus",
           "kind": "ranking"
         }
       ],

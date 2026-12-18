@@ -122,6 +122,13 @@
       "observedAt": "2026-12-11T22:36:44.580Z"
     },
     {
+      "channel": "kdp",
+      "date": "2026-12-18",
+      "royaltyYen": 0,
+      "paidOrders": 0,
+      "observedAt": "2026-12-18T22:37:18.461Z"
+    },
+    {
       "channel": "note",
       "date": "2026-12-18",
       "month": "2026-12",
@@ -132,6 +139,18 @@
         "2026-05": 300
       },
       "observedAt": "2026-12-17T22:21:26.094Z"
+    },
+    {
+      "channel": "note",
+      "date": "2026-12-19",
+      "month": "2026-12",
+      "monthToDateYen": 0,
+      "closedMonths": {
+        "2026-07": 300,
+        "2026-06": 300,
+        "2026-05": 300
+      },
+      "observedAt": "2026-12-18T22:35:29.919Z"
     }
   ]
 }

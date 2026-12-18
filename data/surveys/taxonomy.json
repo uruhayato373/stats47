@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-17T09:09:27.128Z",
   "masterSurveyCount": 166,
   "ranking": {
-    "metrics": 4841,
-    "activeMetrics": 4696,
-    "applicableMetrics": 4724,
-    "activeApplicableMetrics": 4581,
+    "metrics": 4843,
+    "activeMetrics": 4698,
+    "applicableMetrics": 4726,
+    "activeApplicableMetrics": 4583,
     "notApplicable": 117,
     "activeNotApplicable": 115,
-    "resolved": 4724,
+    "resolved": 4726,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4581,
+    "activeResolved": 4583,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -187,7 +187,7 @@
       "hospital-report": 5,
       "household-survey": 82,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 276,
+      "housing-land-survey": 277,
       "housing-starts-statistics": 24,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
@@ -222,7 +222,7 @@
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
-      "national-health-insurance-annual-report": 10,
+      "national-health-insurance-annual-report": 11,
       "national-health-nutrition-survey": 9,
       "national-household-survey": 137,
       "national-medical-expenditure": 7,
@@ -3201,7 +3201,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 276,
+      "rankingCount": 277,
       "themeKeys": [
         "earthquake-exposure",
         "living-housing",
@@ -4120,7 +4120,7 @@
     },
     {
       "surveyId": "national-health-insurance-annual-report",
-      "rankingCount": 10,
+      "rankingCount": 11,
       "themeKeys": [],
       "blogSlugs": [
         "tuna-consumption-medical-expense-correlation"

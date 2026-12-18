@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "information-communication-private-net-value-added",
+      "pageId": "ranking:information-communication-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C620109"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C620109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C620109"
+        },
+        "derived": false,
+        "configHash": "d6171b95bfcce5f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:information-communication-private-net-value-added",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:information-communication-private-net-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "information-communication-private-sales",
       "pageId": "ranking:information-communication-private-sales",
       "title": "売上金額",
@@ -8346,41 +8393,6 @@
       "consumers": [
         {
           "pageId": "ranking:junior-college-graduates-advancing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-graduates-employed",
-      "pageId": "ranking:junior-college-graduates-employed",
-      "title": "短期大学卒業者のうち就職者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E650120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E650120"
-        },
-        "derived": false,
-        "configHash": "7dbe1c1d39a8f69e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-graduates-employed",
           "kind": "ranking"
         }
       ],

@@ -4,7 +4,7 @@ import { test } from "node:test";
 
 import YAML from "yaml";
 
-import { SOURCE_WORKFLOW, runAllSteps, selectContractSteps, summarize } from "../contract-steps.mjs";
+import { SOURCES, SOURCE_WORKFLOW, runAllSteps, selectAllSteps, selectContractSteps, summarize } from "../contract-steps.mjs";
 
 /**
  * 守る意図 (CI-CONTRACT-TESTS-DEVELOP-GAP-01): main への PR でしか回らなかった契約テストを develop でも回す。
@@ -50,4 +50,19 @@ test("実際の PR の workflow から契約テストの段を 10 段以上読�
   const steps = selectContractSteps(workflow);
   assert.ok(steps.length >= 10, `段が ${steps.length} 件しかない`);
   assert.ok(steps.every((step) => !/^npm ci\b/.test(step.run.trim())), "依存の入れ直しの段が混ざっている");
+});
+
+test("名前で選んだ段は if: があっても取り、PR 側から消えたり改名されたら止まる (develop の段が PR と食い違わない)", () => {
+  const wf = { jobs: { t: { steps: [{ name: "gated", if: "matrix.x", run: "echo a" }, { name: "other", run: "echo b" }] } } };
+  assert.deepEqual(selectContractSteps(wf, "t", ["gated"]).map((step) => step.run), ["echo a"]);
+  assert.throws(() => selectContractSteps(wf, "t", ["gated renamed"]), /段が見つからない: gated renamed/);
+});
+
+test("実際の PR の workflow から Ops Package Tests と Critical Pure Module Coverage を読める (2026-12-18 に PR でだけ落ちた段)", () => {
+  const workflow = YAML.parse(readFileSync(new URL(`../../../../../${SOURCE_WORKFLOW}`, import.meta.url), "utf8"));
+  const steps = selectAllSteps(workflow, SOURCES);
+  const ops = steps.find((step) => step.name === "🧰 Ops Package Tests");
+  assert.ok(ops && ops.run.includes("npm run test --workspace=@stats47/ops"), "Ops Package Tests の段が無い");
+  assert.ok(steps.some((step) => step.name === "🎯 Critical Pure Module Coverage"));
+  assert.ok(steps.some((step) => step.name === "🧪 Claude Scripts Lib Contracts"));
 });

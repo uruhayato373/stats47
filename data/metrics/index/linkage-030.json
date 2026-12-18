@@ -2,6 +2,100 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "occupation-agriculture-forestry-fishery-workers",
+      "pageId": "ranking:occupation-agriculture-forestry-fishery-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1301"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1301"
+        },
+        "derived": false,
+        "configHash": "9c10892af4b909c9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-agriculture-forestry-fishery-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-agriculture-forestry-fishery-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-clerical-workers",
+      "pageId": "ranking:occupation-clerical-workers",
+      "title": "職業別就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1312"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1312"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1312"
+        },
+        "derived": false,
+        "configHash": "40214186099077e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:occupation-clerical-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:occupation-salary",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:occupation-clerical-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-company-executive-workers",
       "pageId": "ranking:occupation-company-executive-workers",
       "title": "職業別就業者数",
@@ -6083,78 +6177,6 @@
       "consumers": [
         {
           "pageId": "ranking:other-consumption-expenditure-ratio-multi-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-consumption-expenditure-worker-households",
-      "pageId": "ranking:other-consumption-expenditure-worker-households",
-      "title": "その他の消費支出",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L721110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L721110"
-        },
-        "derived": false,
-        "configHash": "322b8a4e093f096d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:other-consumption-expenditure-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:other-consumption-expenditure-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-consumption-expenditure-worker-households-kakei",
-      "pageId": "ranking:other-consumption-expenditure-worker-households-kakei",
-      "title": "その他の消費支出",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L321110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L321110"
-        },
-        "derived": false,
-        "configHash": "b88dd8d22e44c821"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:other-consumption-expenditure-worker-households-kakei",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:other-consumption-expenditure-worker-households-kakei",
           "kind": "ranking"
         }
       ],

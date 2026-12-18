@@ -44,7 +44,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 2. **次バッチ選定**: 管理画面 `/data/expansion` で確認し、`--next N` で検査済みの候補を取る。カテゴリの表示実績では絞らない (2026-12-18 に条件を外した)。検査前の `--preview N` は調査用。
    - `levelGap` は既存の市区町村指標への県版追加。`/expand-rankings` の手順で確認用の変更案を再出力し、年範囲・集計定義・既存の市区町村データを照合する。新規キーは作らない。
 3. **config 生成**: spec JSON を書き `node .claude/scripts/estat/gen-ssds-configs.mjs <spec.json>`
-   → `build:registry` → `validate:config` / `validate:years`。生成器は subtitle 自動分離・dup/GONE/正規化重複を skip。
+   → `npm run metrics:regen-derived` (build:registry から分析パックまでの派生物を 1 コマンドで作り直す) → `validate:config` / `validate:years`。生成器は subtitle 自動分離・dup/GONE/正規化重複を skip。
    - key は英語 kebab (SEO)。GONE 衝突・dup-title (lint は括弧内全除去で正規化・subtitle 無しのみ error) に注意。
    - `--mark-generated <statsDataId> <cdCat01> <key>` でキュー状態を更新。
 4. **投入**: `data-ingester` に委譲 (page-data-batch → R2 `app/stats/<key>/values.json`)。

@@ -2,6 +2,80 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "other-shellfish-consumption-expenditure",
+      "pageId": "ranking:other-shellfish-consumption-expenditure",
+      "title": "他の貝消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010212050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010212050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "9dbc58bda3ad7282"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-shellfish-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-shellfish-consumption-quantity",
+      "pageId": "ranking:other-shellfish-consumption-quantity",
+      "title": "他の貝消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "010212050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "010212050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "4b80795c8c1b5907"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-shellfish-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-social-expenses-group-consumption-expenditure",
       "pageId": "ranking:other-social-expenses-group-consumption-expenditure",
       "title": "他の交際費消費支出額",
@@ -6602,268 +6676,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "per-capita-firefighting-expenditure-tokyo-municipal",
-      "pageId": null,
-      "title": "消防費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D03313"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D03313"
-        },
-        "derived": false,
-        "configHash": "a1c7a553895ebea8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:per-capita-firefighting-expenditure-tokyo-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-fixed-asset-tax-pref-municipal",
-      "pageId": "ranking:per-capita-fixed-asset-tax-pref-municipal",
-      "title": "固定資産税",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D02202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D02202"
-        },
-        "derived": false,
-        "configHash": "5543f7abe94e71e0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:per-capita-fixed-asset-tax-pref-municipal",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:land-property-market",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "land-property-market"
-      ]
     }
   ]
 }

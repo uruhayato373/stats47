@@ -2,6 +2,268 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "per-capita-firefighting-expenditure-tokyo-municipal",
+      "pageId": null,
+      "title": "消防費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D03313"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D03313"
+        },
+        "derived": false,
+        "configHash": "a1c7a553895ebea8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:per-capita-firefighting-expenditure-tokyo-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "pageId": "ranking:per-capita-fixed-asset-tax-pref-municipal",
+      "title": "固定資産税",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D02202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D02202"
+        },
+        "derived": false,
+        "configHash": "5543f7abe94e71e0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:per-capita-fixed-asset-tax-pref-municipal",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
       "metricKey": "per-capita-inhabitant-tax-pref-municipal",
       "pageId": "ranking:per-capita-inhabitant-tax-pref-municipal",
       "title": "住民税",
@@ -2665,7 +2927,7 @@
     },
     {
       "metricKey": "personal-computer-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:personal-computer-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {
@@ -7017,7 +7279,7 @@
     },
     {
       "metricKey": "piano-ownership-two-or-more-person-households",
-      "pageId": null,
+      "pageId": "ranking:piano-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "sources": [
         {
@@ -7782,288 +8044,6 @@
       "themes": [
         "agriculture-production"
       ]
-    },
-    {
-      "metricKey": "pilot-annual-income",
-      "pageId": "ranking:pilot-annual-income",
-      "title": "航空機操縦士の平均年収",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003445758",
-          "filters": {
-            "cdCat01": "01",
-            "cdCat02": "1624"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003445758",
-          "cdCat01": "01",
-          "cdCat02": "1624"
-        },
-        "ops": {
-          "tabCombination": [
-            {
-              "cdTab": "08,40",
-              "factor": 12
-            },
-            {
-              "cdTab": "12,44",
-              "factor": 1
-            }
-          ],
-          "valueScale": 0.1,
-          "sampleCount": {
-            "cdTab": "13,45",
-            "factor": 10,
-            "minimum": 10
-          }
-        },
-        "derived": true,
-        "configHash": "56d7647f2824ef6e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:occupation-salary",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:occupation-income-gap-pilot-vs-careworker",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pilot-annual-income",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:occupation-salary",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "occupation-salary"
-      ]
-    },
-    {
-      "metricKey": "planned-construction-cost-per-m2",
-      "pageId": null,
-      "title": "着工居住用建築物工事費予定額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H04301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H04301"
-        },
-        "derived": false,
-        "configHash": "c508110f81177980"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:planned-construction-cost-per-m2",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

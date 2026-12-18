@@ -7,11 +7,11 @@ model: haiku
 
 # R2 Publisher Agent
 
-Cloudflare R2 ストレージへの push (upload) / pull (download) / du (容量計測) を専任する agent。 snapshot 生成 (git TS / R2 観測値 → R2 用 JSON) は snapshot-exporter が行い、本 agent は完成した snapshot を R2 にアップロードする。
+Cloudflare R2 ストレージへの push (upload) / pull (download) / du (容量計測) を専任する agent。 snapshot 生成 (git TS / R2 観測値 → R2 用 JSON) は snapshot-exporter が行い、本 agent は完成した snapshot の R2 反映を担う (CI の結果確認と、Mac で作る prefix のローカル push)。
 
 ## 担当範囲
 
-- R2 への snapshot 一括 push (`/push-r2`)
+- R2 への push (`/push-r2`)。R2 書き込みは sync-snapshots.yml など CI 専用で、ローカルから書けるのは Mac で実体を作る prefix だけ (`.claude/skills/db/push-r2/SKILL.md`)。snapshot 一括の反映は CI の結果確認が主
 - R2 からの snapshot pull (`/pull-r2`)
 - R2 容量計測 (`/r2-du`)
 - 大規模 push (~30K files) の進捗監視と SKIP_VALUES 判断

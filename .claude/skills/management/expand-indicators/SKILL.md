@@ -2,6 +2,7 @@
 name: expand-indicators
 domain: data
 description: |
+  [廃止予定: 新しい拡充は /expand-rankings を使う。削除条件: 人が検証した少数の追加の手順を expand-rankings に畳み終えたら削除]
   .claude/todo/backlog.md の検証済み候補を、git TS config → e-Stat → R2 の
   完全DBレス経路で少数ずつ追加する。Use when user says "指標追加", "indicator 拡充",
   "/expand-indicators".
@@ -10,6 +11,8 @@ primary_agent: data-ingester
 ---
 
 # expand-indicators — 検証済み指標の追加
+
+> **廃止予定。新しい拡充は `/expand-rankings` を使う。削除条件: 人が検証した少数の追加の手順を expand-rankings に畳み終えたら削除する。** 本文は畳み込みまでの参照用に残す。
 
 `.claude/todo/backlog.md` の表から候補を選び、一次統計を再確認してから
 `data/metrics/*.ts` に追加する。観測値の経路は

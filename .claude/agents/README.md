@@ -167,6 +167,7 @@
 | theme-ui-manager / ranking-ui-manager / site-ux-manager | 維持 | 担当ファイルで分ける (テーマページ / ランキングページ / サイト共通の枠) |
 | theme-researcher / theme-designer / theme-portfolio-manager | 維持 | 調査 → 設計 (ThemeCatalog) → 公開後の効果判定の段階 |
 | article-writer / blog-editor | 維持 | 文章を書くのは article-writer。公開と是正の段取りは blog-editor |
+| ranking-expander / estat-researcher / data-ingester | 維持 | 候補の発見は ranking-expander (社会・人口統計体系 SSDS) と estat-researcher (それ以外)。取り込み前の既存カタログとの重複確認は data-ingester |
 | データ領域に 22 体 | 維持 | 領域は domains.json の 8 つに固定し、分割しない |
 
 ## 移行ステータス
