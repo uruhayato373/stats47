@@ -10,6 +10,7 @@ import { addWithdrawn, nextBatch, withdrawnExclusion, withdrawnIds } from '../ex
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
 const CLI = path.join(ROOT, 'packages/ops/src/estat/build-expansion-queue.mjs');
 const REAL_QUEUE = path.join(ROOT, 'data/estat/expansion-queue.json');
+const REAL = JSON.parse(fs.readFileSync(REAL_QUEUE, 'utf8'));
 
 const run = (queueFile, ...args) => execFileSync('node', [CLI, ...args], {
   cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
@@ -101,6 +102,7 @@ test('--mark-generated の既存の動き (generated・key・gsc 初期化・tra
     assert.equal(e.key, 'new-key');
     assert.equal(e.gsc, null);
     assert.equal('trackedSince' in e, false);
-    assert.equal(t.read().withdrawn, undefined);
+    // 台帳に withdrawn の欄があるか (作り直すと空の配列で入る) には依らず、取り下げが増えないことだけを見る
+    assert.deepEqual(t.read().withdrawn ?? [], REAL.withdrawn ?? []);
   } finally { fs.rmSync(t.dir, { recursive: true, force: true }); }
 });
