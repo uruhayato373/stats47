@@ -117,6 +117,7 @@ describe("公開データの台帳 (open-data.sources / open-data.datasets) と�
       'cao-gender-violence',
       'cfa-after-school-clubs',
       'maff-crop-statistics',
+      'soumu-local-finance',
     ]);
     expect(new Set(OPEN_DATASETS.map((dataset) => dataset.id)).size).toBe(153);
   });
