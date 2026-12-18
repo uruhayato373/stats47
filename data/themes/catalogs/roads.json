@@ -257,6 +257,11 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "road-general-prefectural-length",
+      "shortLabel": "道路実延長（一般都道府県道）（一般都道府県道のみ）",
+      "role": "context"
     }
   ],
   "charts": [],
