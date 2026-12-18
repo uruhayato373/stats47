@@ -613,6 +613,42 @@
       ]
     },
     {
+      "metricKey": "accommodation-capacity-utilization-rate",
+      "pageId": null,
+      "title": "定員稼働率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G7104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G7104"
+        },
+        "derived": false,
+        "configHash": "cbaa002d4fa57ae2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:accommodation-capacity-utilization-rate",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:accommodation-capacity-utilization-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "accommodation-consumption-expenditure",
       "pageId": "ranking:accommodation-consumption-expenditure",
       "title": "宿泊料消費支出額",
@@ -854,6 +890,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220847"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C220847"
@@ -863,11 +906,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C220847"
         },
         "derived": false,
-        "configHash": "2643f45eab81ac7d"
+        "configHash": "7a23bab6e75f5175"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -894,6 +937,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210847"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C210847"
@@ -903,11 +953,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C210847"
         },
         "derived": false,
-        "configHash": "bf8188f95a51a8b2"
+        "configHash": "5cf583a10df7f2aa"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -938,6 +988,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C620117"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C620117"
@@ -947,11 +1004,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C620117"
         },
         "derived": false,
-        "configHash": "6c9be610998d9dbb"
+        "configHash": "131f2208ac557483"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -978,6 +1035,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C610117"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C610117"
@@ -987,11 +1051,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C610117"
         },
         "derived": false,
-        "configHash": "7d550d8f9394cb9c"
+        "configHash": "33c2b297bb035484"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2082,6 +2146,222 @@
       ]
     },
     {
+      "metricKey": "actual-expenditure-worker-households",
+      "pageId": null,
+      "title": "実支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L7210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L7210"
+        },
+        "derived": false,
+        "configHash": "d0b5f8f455a66cef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-expenditure-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-expenditure-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "actual-expenditure-worker-households-kakei",
+      "pageId": null,
+      "title": "実支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L3210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L3210"
+        },
+        "derived": false,
+        "configHash": "b49f3a88b1dcce4b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-expenditure-worker-households-kakei",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-expenditure-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "actual-expenditure-worker-households-national-survey",
+      "pageId": null,
+      "title": "実支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L4210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L4210"
+        },
+        "derived": false,
+        "configHash": "6030f59194be8036"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-expenditure-worker-households-national-survey",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-expenditure-worker-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "actual-income-worker-households",
+      "pageId": null,
+      "title": "実収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L7110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L7110"
+        },
+        "derived": false,
+        "configHash": "766ae133433d7108"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-income-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-income-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "actual-income-worker-households-national-survey",
+      "pageId": null,
+      "title": "実収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L4110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L4110"
+        },
+        "derived": false,
+        "configHash": "e799fcee0784050d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-income-worker-households-national-survey",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-income-worker-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "actual-income-worker-households-per-household-per-month",
+      "pageId": null,
+      "title": "実収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L01201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L01201"
+        },
+        "derived": false,
+        "configHash": "4592c1fe7b4b6461"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:actual-income-worker-households-per-household-per-month",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:actual-income-worker-households-per-household-per-month",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "actual-income-worker-households-per-month",
       "pageId": "ranking:actual-income-worker-households-per-month",
       "title": "実収入",
@@ -2611,6 +2891,123 @@
       "themes": []
     },
     {
+      "metricKey": "additional-work-seekers",
+      "pageId": null,
+      "title": "追加就業希望者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F4102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F4102"
+        },
+        "derived": false,
+        "configHash": "ea172104fe9fa86f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:additional-work-seekers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:additional-work-seekers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "additional-work-seekers-job-hunting",
+      "pageId": null,
+      "title": "追加就業希望者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F4103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F4103"
+        },
+        "derived": false,
+        "configHash": "714083bda85b0236"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:additional-work-seekers-job-hunting",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:additional-work-seekers-job-hunting",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "administrative-area-population",
+      "pageId": null,
+      "title": "行政区域内人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A2102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A2102"
+        },
+        "derived": false,
+        "configHash": "fedd8f340a071217"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:administrative-area-population",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:administrative-area-population",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "admission-game-fees-group-consumption-expenditure",
       "pageId": "ranking:admission-game-fees-group-consumption-expenditure",
       "title": "入場・観覧・ゲーム代消費支出額",
@@ -2674,6 +3071,45 @@
       "consumers": [
         {
           "pageId": "ranking:adult-class-lecture-count-per-million",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "adult-general-class-lecture-count",
+      "pageId": null,
+      "title": "成人一般学級・講座数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G2102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G2102"
+        },
+        "derived": false,
+        "configHash": "4edac73c8320faef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:adult-general-class-lecture-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:adult-general-class-lecture-count",
           "kind": "ranking"
         }
       ],
@@ -3335,6 +3771,240 @@
       ]
     },
     {
+      "metricKey": "agri-forestry-fishery-worker-households-agri-employee",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6102"
+        },
+        "derived": false,
+        "configHash": "de32816987abe82e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-agri-employee",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-agri-employee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agri-forestry-fishery-worker-households-agri-employee-mixed",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6104"
+        },
+        "derived": false,
+        "configHash": "7c2fab4b5bfed018"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-agri-employee-mixed",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-agri-employee-mixed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agri-forestry-fishery-worker-households-agri-owner",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6101"
+        },
+        "derived": false,
+        "configHash": "a4d34816057d3d21"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-agri-owner",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-agri-owner",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agri-forestry-fishery-worker-households-agri-owner-mixed",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6103"
+        },
+        "derived": false,
+        "configHash": "1115b890ac869abb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-agri-owner-mixed",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-agri-owner-mixed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agri-forestry-fishery-worker-households-nonagri-employee-mixed",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6106"
+        },
+        "derived": false,
+        "configHash": "4c5a58bd3f91de32"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-nonagri-employee-mixed",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-nonagri-employee-mixed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agri-forestry-fishery-worker-households-nonagri-owner-mixed",
+      "pageId": null,
+      "title": "農林漁業就業者世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6105"
+        },
+        "derived": false,
+        "configHash": "952108aaa3ce6075"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-forestry-fishery-worker-households-nonagri-owner-mixed",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-forestry-fishery-worker-households-nonagri-owner-mixed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-employment-population",
       "pageId": "ranking:agricultural-employment-population",
       "title": "農業就業人口",
@@ -3796,6 +4466,42 @@
       "themes": [
         "agriculture-production"
       ]
+    },
+    {
+      "metricKey": "agricultural-income",
+      "pageId": null,
+      "title": "農業所得",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L210101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L210101"
+        },
+        "derived": false,
+        "configHash": "b5040a4b4410c498"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agricultural-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agricultural-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "agricultural-income-ratio",
@@ -4811,6 +5517,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D320306"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020204",
           "filters": {
             "cdCat01": "D320306"
@@ -4820,11 +5533,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020204",
+          "statsDataId": "0000010104",
           "cdCat01": "D320306"
         },
         "derived": false,
-        "configHash": "4a2ba495ec060102"
+        "configHash": "936da30d605910ba"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4890,6 +5603,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220831"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C220831"
@@ -4899,11 +5619,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C220831"
         },
         "derived": false,
-        "configHash": "e29fb565243c5c7e"
+        "configHash": "976bf3adcede8f16"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4930,6 +5650,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210831"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C210831"
@@ -4939,11 +5666,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C210831"
         },
         "derived": false,
-        "configHash": "6d20e81e513e3fb9"
+        "configHash": "b5c1df76fd9c2ad1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4974,6 +5701,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C620101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C620101"
@@ -4983,11 +5717,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C620101"
         },
         "derived": false,
-        "configHash": "d7ca4cf58b71d3d6"
+        "configHash": "498b2c7dd933ac1e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5014,6 +5748,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C610101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C610101"
@@ -5023,11 +5764,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C610101"
         },
         "derived": false,
-        "configHash": "ec1c376a7a172591"
+        "configHash": "4af8b402bc783f59"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5048,12 +5789,97 @@
       "themes": []
     },
     {
+      "metricKey": "agriculture-forestry-fishery-workers-from2010",
+      "pageId": null,
+      "title": "農林漁業従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2619"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2619"
+        },
+        "derived": false,
+        "configHash": "e0745eb576bcd4ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agriculture-forestry-fishery-workers-from2010",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agriculture-forestry-fishery-workers-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agriculture-forestry-fishery-workers-upto2005",
+      "pageId": null,
+      "title": "農林漁業作業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2605"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2605"
+        },
+        "derived": false,
+        "configHash": "e08e6ab2e3faf23d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agriculture-forestry-fishery-workers-upto2005",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agriculture-forestry-fishery-workers-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-employees",
       "pageId": null,
       "title": "従業者数",
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220832"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C220832"
@@ -5063,11 +5889,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C220832"
         },
         "derived": false,
-        "configHash": "a9332e1a1161e1c5"
+        "configHash": "811dabf2391b637d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5094,6 +5920,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210832"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020203",
           "filters": {
             "cdCat01": "C210832"
@@ -5103,11 +5936,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020203",
+          "statsDataId": "0000010103",
           "cdCat01": "C210832"
         },
         "derived": false,
-        "configHash": "7a921bf91d5c107a"
+        "configHash": "180616a1e7eb5fb2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8119,6 +8952,45 @@
       "themes": []
     },
     {
+      "metricKey": "ambulance-dispatch-count",
+      "pageId": null,
+      "title": "救急出動件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K1210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K1210"
+        },
+        "derived": false,
+        "configHash": "966e139c224416cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ambulance-dispatch-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ambulance-dispatch-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ambulance-hospital-arrival-time",
       "pageId": "ranking:ambulance-hospital-arrival-time",
       "title": "救急搬送 病院収容所要時間",
@@ -8527,6 +9399,45 @@
       "themes": [
         "healthcare"
       ]
+    },
+    {
+      "metricKey": "ambulance-response-count-inter-hospital-transfer",
+      "pageId": null,
+      "title": "救急出場件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K1214"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K1214"
+        },
+        "derived": false,
+        "configHash": "04ba6ec0ff894fcb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ambulance-response-count-inter-hospital-transfer",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ambulance-response-count-inter-hospital-transfer",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "ambulance-transported-deaths",
@@ -11260,3421 +12171,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "annual-emergency-dispatches-per-1000",
-      "pageId": "ranking:annual-emergency-dispatches-per-1000",
-      "title": "年間救急出動件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I11201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I11201"
-        },
-        "derived": false,
-        "configHash": "65631d0c40520e37"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:annual-emergency-dispatches-per-1000",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare",
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "annual-income-per-household",
-      "pageId": "ranking:annual-income-per-household",
-      "title": "年間収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L07601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L07601"
-        },
-        "derived": false,
-        "configHash": "ff8edcc0fdcc03f3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:real-income",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:black-tea-income-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-income-per-household",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:real-income",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "real-income"
-      ]
-    },
-    {
-      "metricKey": "annual-minimum-relative-humidity",
-      "pageId": "ranking:annual-minimum-relative-humidity",
-      "title": "年間最小相対湿度",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4112"
-        },
-        "derived": false,
-        "configHash": "b970824b69de859c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:annual-minimum-relative-humidity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-minimum-relative-humidity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "annual-new-inpatients-general-hospital-per-100k",
-      "pageId": "ranking:annual-new-inpatients-general-hospital-per-100k",
-      "title": "一般病院年間新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I04102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I04102"
-        },
-        "derived": false,
-        "configHash": "d1b111aafa875131"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:tuna-consumption-quantity-vs-annual-new-inpatients-general",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-new-inpatients-general-hospital-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "annual-new-inpatients-psychiatric-hospital-per-100k",
-      "pageId": "ranking:annual-new-inpatients-psychiatric-hospital-per-100k",
-      "title": "精神科病院年間新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I04103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I04103"
-        },
-        "derived": false,
-        "configHash": "455d5943ed3d27f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:annual-new-inpatients-psychiatric-hospital-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "annual-paid-leave-11-days-or-more-ratio",
-      "pageId": "ranking:annual-paid-leave-11-days-or-more-ratio",
-      "title": "年次有給休暇を11日以上取得した雇用者の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003456356",
-          "filters": {
-            "cdTab": "202101A02",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003456356",
-          "cdCat01": "0",
-          "cdCat02": "0",
-          "cdCat03": "0",
-          "cdTab": "202101A02"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat04",
-            "numeratorCodes": [
-              "13",
-              "14"
-            ],
-            "denominatorCodes": [
-              "11",
-              "12",
-              "13",
-              "14"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "a545eda7c99582b0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:annual-paid-leave-11-days-or-more-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "annual-precipitation",
-      "pageId": "ranking:annual-precipitation",
-      "title": "年間降水量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4109"
-        },
-        "derived": false,
-        "configHash": "4561490343a361bc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:annual-precipitation-rainy-season-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:precipitation-snow-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:sunshine-pacific-vs-nihonkai",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-precipitation",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:climate",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "climate"
-      ]
-    },
-    {
-      "metricKey": "annual-precipitation-days",
-      "pageId": "ranking:annual-precipitation-days",
-      "title": "年間降水日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4106"
-        },
-        "derived": false,
-        "configHash": "baa28680ee139adb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:annual-precipitation-rainy-season-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:precipitation-snow-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:sunshine-pacific-vs-nihonkai",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-precipitation-days",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:climate",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "climate"
-      ]
-    },
-    {
-      "metricKey": "annual-sales-amount",
-      "pageId": "ranking:annual-sales-amount",
-      "title": "商業年間商品販売額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3501"
-        },
-        "derived": false,
-        "configHash": "b244f7848d6b749f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "annual-sales-amount-per-employee",
-        "annual-sales-amount-per-establishment",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:annual-sales-amount-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:cc-estat-16-commerce-bubble",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:annual-sales-amount",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-08",
-          "kind": "product"
-        },
-        {
-          "pageId": "ranking:annual-sales-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "annual-sales-amount-per-employee",
-      "pageId": null,
-      "title": "商業年間商品販売額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C04505"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C04505"
-        },
-        "derived": false,
-        "configHash": "30b168619017f056"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:commercial-sales-productivity-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:annual-sales-amount-per-employee",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:annual-sales-amount-per-employee",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:retail-commerce",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "retail-commerce"
-      ]
-    },
-    {
-      "metricKey": "annual-sales-amount-per-establishment",
-      "pageId": null,
-      "title": "商業年間商品販売額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C04507"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C04507"
-        },
-        "derived": false,
-        "configHash": "26df453fb8c43dd8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:commercial-sales-productivity-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:annual-sales-amount-per-establishment",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-08",
-          "kind": "product"
-        },
-        {
-          "pageId": "ranking:annual-sales-amount-per-establishment",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:retail-commerce",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "retail-commerce"
-      ]
-    },
-    {
-      "metricKey": "annual-snow-days",
-      "pageId": "ranking:annual-snow-days",
-      "title": "年間雪日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4107"
-        },
-        "derived": false,
-        "configHash": "5a3ef25169ca27a2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:sunshine-pacific-vs-nihonkai",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-snow-days",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:climate",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "climate"
-      ]
-    },
-    {
-      "metricKey": "annual-sunshine-duration",
-      "pageId": "ranking:annual-sunshine-duration",
-      "title": "年間日照時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4108"
-        },
-        "derived": false,
-        "configHash": "622d0ffae9f3766d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:climate",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:annual-sunshine-duration-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:solar-panel-housing-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:sunshine-pacific-vs-nihonkai",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:sunshine-solar-housing-correlation",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:annual-sunshine-duration",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:climate",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "climate"
-      ]
-    },
-    {
-      "metricKey": "apartment-dwellings",
-      "pageId": null,
-      "title": "共同住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H1403"
-        },
-        "derived": false,
-        "configHash": "67866e2b049503e8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:apartment-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:apartment-dwellings",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apartment-dwellings-non-wooden",
-      "pageId": null,
-      "title": "共同住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H140302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H140302"
-        },
-        "derived": false,
-        "configHash": "b191d8ed52246b06"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:apartment-dwellings-non-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:apartment-dwellings-non-wooden",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apartment-dwellings-wooden",
-      "pageId": null,
-      "title": "共同住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H140301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H140301"
-        },
-        "derived": false,
-        "configHash": "e15ec4b673936e6d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:apartment-dwellings-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:apartment-dwellings-wooden",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apartment-ratio",
-      "pageId": "ranking:apartment-ratio",
-      "title": "共同住宅比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H01403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H01403"
-        },
-        "derived": false,
-        "configHash": "834065d5924f3bae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:apartment-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apparel-retail-store-count-per-1000",
-      "pageId": "ranking:apparel-retail-store-count-per-1000",
-      "title": "織物・衣服・身の回り品小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06103"
-        },
-        "derived": false,
-        "configHash": "0e382aa54aec3f96"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:apparel-retail-store-count-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apparel-retail-store-count-per-1000-alt",
-      "pageId": null,
-      "title": "織物・衣服・身の回り品小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06128"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06128"
-        },
-        "derived": false,
-        "configHash": "9f71e24ce60b675f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:apparel-retail-store-count-per-1000-alt",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apparel-store-count",
-      "pageId": null,
-      "title": "織物・衣服・身の回り品小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H613002"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H613002"
-        },
-        "derived": false,
-        "configHash": "f73a8f5b055be1c8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:apparel-store-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:apparel-store-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apple-consumption-expenditure",
-      "pageId": "ranking:apple-consumption-expenditure",
-      "title": "りんご消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010610010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010610010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "8e37d56f8b1f8ca8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:aomori-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:apple-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kochi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyazaki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:apple-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "apple-consumption-quantity",
-      "pageId": "ranking:apple-consumption-quantity",
-      "title": "りんご消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010610010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010610010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e4c323a2e9ed181d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:banana-consumption-quantity",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:main-road-paving-rate-vs-apple-consumption-quantity",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyazaki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:apple-consumption-quantity",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
     }
   ]
 }

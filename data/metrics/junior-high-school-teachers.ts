@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const juniorHighSchoolTeachers: MetricConfig = {
   "key": "junior-high-school-teachers",
   "title": "中学校教員数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "educationsports",
   "source": {

@@ -8,13 +8,21 @@ export const wholesaleEmployees: MetricConfig = {
   "category": "commercial",
   "source": {
     "kind": "estat",
+    "statsDataId": "0000010103",
+    "cdCat01": "C350301",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
+    "kind": "estat",
     "statsDataId": "0000020203",
     "cdCat01": "C350301",
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
-    "city",
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2002,

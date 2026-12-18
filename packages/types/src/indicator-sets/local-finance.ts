@@ -214,6 +214,21 @@ export const LOCAL_FINANCE_SET: IndicatorSet = {
       "rankingKey": "furusato-tax-deduction-prefectural-prefecture",
       "shortLabel": "道府県民税控除額（県内課税分・推計値含む）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "local-bonds-prefecture",
+      "shortLabel": "地方債（都道府県財政）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "business-tax",
+      "shortLabel": "事業税",
+      "role": "context"
+    },
+    {
+      "rankingKey": "independent-revenue-prefecture",
+      "shortLabel": "自主財源額（都道府県財政）",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -21,9 +21,12 @@
 import {
   INLAND_PREFECTURE_CODES,
   fetchPrefectures,
+  isPrefectureAreaCode,
   prefectureNameOf,
   prefectureShortName,
+  to5DigitPrefCode,
 } from "@stats47/area";
+import type { CompoundNameField } from "./types";
 
 /**
  * 都道府県コード (5 桁) と正準名。`@stats47/area` の prefectures.json から導出する (独自の表を持たない)。
@@ -184,4 +187,134 @@ export function resolveAreaAxis(
   const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
 
   return { byCode, unresolved, missingPrefectures };
+}
+
+// ---------------------------------------------------------------------------
+// compound-name: 名称に「時間_年_地域コード_地域名_分類コード_分類名」を連結した分類軸
+// ---------------------------------------------------------------------------
+
+/** `CompoundNameAreaAxis` の写像に要る部分 (`types.ts` の宣言と同じ形)。 */
+export interface CompoundNameSpec {
+  separator: string;
+  fields: readonly CompoundNameField[];
+  classCode: string;
+}
+
+/** 名称を分解した結果。`areaCode` は名称のままの桁 (2 桁=全国・県 / 5 桁=市区町村) */
+export interface CompoundNameParts {
+  time: string;
+  areaCode: string;
+  areaName: string;
+  classCode: string;
+}
+
+const COMPOUND_REQUIRED_FIELDS: readonly CompoundNameField[] = ["time", "area", "class"];
+
+/** 宣言の形を確かめる。`time`・`area`・`class` が 1 つずつ無い宣言では何も解決できないので止める */
+function assertCompoundSpec(spec: CompoundNameSpec): void {
+  if (!spec.separator) throw new Error("compound-name: separator が空");
+  if (!spec.classCode) throw new Error("compound-name: classCode が空");
+  for (const field of new Set(spec.fields)) {
+    const count = spec.fields.filter((f) => f === field).length;
+    if (count !== 1) throw new Error(`compound-name: fields の ${field} が ${count} 回ある`);
+  }
+  for (const field of COMPOUND_REQUIRED_FIELDS) {
+    if (!spec.fields.includes(field)) throw new Error(`compound-name: fields に ${field} が無い`);
+  }
+}
+
+/**
+ * 連結された名称 1 件を分解する (純関数)。
+ *
+ * 区切りの数が `fields` と違う・時間が 10 桁でない・`year` が時間の先頭 4 桁と違う・地域コードが
+ * 2 桁でも 5 桁でもない名称は throw する。想定外の形を黙って捨てると、表の形が変わったときに
+ * 一部の地域だけ静かに欠ける (欠けた地域は「値が無い」と区別できない)。
+ */
+export function parseCompoundName(name: string, spec: CompoundNameSpec): CompoundNameParts {
+  assertCompoundSpec(spec);
+  const parts = name.split(spec.separator);
+  if (parts.length !== spec.fields.length) {
+    throw new Error(
+      `compound-name: 区切り "${spec.separator}" で ${parts.length} 部分 (想定 ${spec.fields.length}): ${name}`,
+    );
+  }
+  const at = (field: CompoundNameField): string | undefined => {
+    const i = spec.fields.indexOf(field);
+    return i < 0 ? undefined : parts[i].trim();
+  };
+  const time = at("time")!;
+  const areaCode = at("area")!;
+  const classCode = at("class")!;
+  if (!/^\d{10}$/.test(time)) throw new Error(`compound-name: 時間が 10 桁の数字でない (${time}): ${name}`);
+  const year = at("year");
+  if (year !== undefined && year !== time.slice(0, 4)) {
+    throw new Error(`compound-name: 年 ${year} が時間 ${time} と食い違う: ${name}`);
+  }
+  if (!/^\d+$/.test(areaCode) || (areaCode.length !== 2 && areaCode.length !== 5)) {
+    throw new Error(`compound-name: 地域コードが 2 桁でも 5 桁でもない (${areaCode}): ${name}`);
+  }
+  if (!classCode) throw new Error(`compound-name: 分類コードが空: ${name}`);
+  return { time, areaCode, areaName: at("areaName") ?? "", classCode };
+}
+
+export interface CompoundAreaMapping {
+  /** 分類軸コード → 取り込みの `@area` (県 NN000 / 市区町村 5 桁) と `@time`。classCode の行だけ */
+  byCode: Map<string, { area: string; time: string }>;
+  /** classCode の行に現れなかった都道府県 (完全名) */
+  missingPrefectures: string[];
+  /** classCode の行に現れた市区町村コードの数 (診断用) */
+  cityCount: number;
+}
+
+/**
+ * 連結名称の分類軸メンバー一覧 → 地域写像 (純関数)。
+ *
+ * - **全メンバー**を分解する (classCode 以外の行も)。1 件でも想定外の形なら throw
+ * - 地域コード 2 桁: `00` は全国として落とす。`01`〜`47` は `NN000` にし、名称が県名と一致しなければ throw
+ * - 地域コード 5 桁: 現行の市区町村マスタ (`currentCityCodes`) に無ければ throw。政令市と区、東京の特別区部と
+ *   23 区はどちらもマスタにあるので両方残す (`isIngestableCityCode` と同じ扱い。どちらを見せるかは表示側が決める)
+ * - 同じ (地域, 時間) に classCode の行が 2 つあれば throw (値が上書きされて片方が消えるため)
+ *
+ * 写像に無い地域 (表に行が無い市区町村) は値を作らない。0 にも欠測行にもしない。
+ */
+export function resolveCompoundAreaAxis(
+  members: readonly AreaAxisMember[],
+  spec: CompoundNameSpec,
+  currentCityCodes: ReadonlySet<string>,
+): CompoundAreaMapping {
+  const byCode = new Map<string, { area: string; time: string }>();
+  const seen = new Map<string, string>();
+  const prefNameByCode = new Map(PREFECTURES.map((p) => [p.code, p.name]));
+  let cityCount = 0;
+
+  for (const m of members) {
+    const parsed = parseCompoundName(m.name, spec);
+    let area: string;
+    if (parsed.areaCode.length === 2) {
+      if (parsed.areaCode === "00") continue; // 全国
+      area = to5DigitPrefCode(parsed.areaCode);
+      const prefName = prefNameByCode.get(area);
+      if (!prefName) throw new Error(`compound-name: 都道府県コード ${parsed.areaCode} が 01〜47 にない: ${m.name}`);
+      if (lookupPrefectureCode(normalizeAreaName(parsed.areaName)) !== area) {
+        throw new Error(`compound-name: 地域名 ${parsed.areaName} が県コード ${parsed.areaCode} (${prefName}) と一致しない: ${m.name}`);
+      }
+    } else {
+      if (!currentCityCodes.has(parsed.areaCode)) {
+        throw new Error(`compound-name: 市区町村コード ${parsed.areaCode} が現行の市区町村マスタに無い: ${m.name}`);
+      }
+      area = parsed.areaCode;
+    }
+    if (parsed.classCode !== spec.classCode) continue;
+
+    const key = `${area}|${parsed.time}`;
+    const previous = seen.get(key);
+    if (previous) throw new Error(`compound-name: ${key} に分類 ${spec.classCode} の行が 2 つある (${previous} / ${m.code})`);
+    seen.set(key, m.code);
+    byCode.set(m.code, { area, time: parsed.time });
+    if (area.length === 5 && !isPrefectureAreaCode(area)) cityCount++;
+  }
+
+  const mapped = new Set([...byCode.values()].map((v) => v.area));
+  const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
+  return { byCode, missingPrefectures, cityCount };
 }

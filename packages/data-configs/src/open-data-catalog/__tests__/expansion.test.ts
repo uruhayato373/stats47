@@ -100,7 +100,12 @@ describe("open-data expansion decisions", () => {
 
   it("keeps total hospitals distinct from general hospitals and subjects distinct from the four-subject average", () => {
     const hospital = expansion.candidates.find((c) => c.table === "hospital-count" && c.channel === "prefecture-ranking" && c.aggregation.type === "identity")!;
-    expect(findExpansionDuplicates(hospital, metrics)).toEqual([]);
+    // 2026-12-18 に社会・人口統計体系の病院数 (総数) の県版ができたので、病院総数の候補はその重複として台帳に記録する。
+    // 一般病院数 (general-hospital-count) は定義が違うので重複に入らない
+    const hospitalDuplicates = findExpansionDuplicates(hospital, metrics).map((m) => m.key);
+    expect(hospitalDuplicates).toContain("hospital-count-city");
+    expect(hospitalDuplicates.some((key) => key.startsWith("general-hospital-count"))).toBe(false);
+    expect(hospital.duplicateOf).toBe("hospital-count-city");
     expect(findExpansionDuplicates(planned, [METRICS_REGISTRY["academic-achievement-test-average-rate"]])).toEqual([]);
     const pharmacy = expansion.candidates.find((c) => c.duplicateOf === "pharmacy-count")!;
     expect(findExpansionDuplicates(pharmacy, metrics).map((m) => m.key)).toEqual(expect.arrayContaining(["pharmacy-count", "pharmacy-count-by-prefecture"]));

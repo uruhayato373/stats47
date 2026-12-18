@@ -680,16 +680,6 @@
         "readerQuestion": "自分の住む都道府県では消費生活相談の件数が増えているのか減っているのか。",
         "targetReaderOrDecision": "消費者行政担当者や住民が消費者被害の動向を把握する際の参考情報。"
       }
-    },
-    {
-      "rankingKey": "police-officer-count",
-      "shortLabel": "警察官数（総数）",
-      "role": "context"
-    },
-    {
-      "rankingKey": "snow-weather-traffic-accidents-per-100k",
-      "shortLabel": "降雪時（雪・みぞれ・ひょう）の交通事故発生件数（人口10万人当たり）",
-      "role": "context"
     }
   ],
   "charts": [],

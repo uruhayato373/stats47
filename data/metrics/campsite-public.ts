@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const campsitePublic: MetricConfig = {
   "key": "campsite-public",
-  "title": "キャンプ場数（公共）",
+  "title": "キャンプ場数",
+  "subtitle": "公共",
   "unit": "施設",
   "category": "educationsports",
   "source": {

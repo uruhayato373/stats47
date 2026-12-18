@@ -4,9 +4,18 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const elderlyEquipmentDwellings: MetricConfig = {
   "key": "elderly-equipment-dwellings",
   "title": "高齢者等用設備住宅数",
+  "subtitle": "総数",
   "unit": "戸",
   "category": "construction",
   "source": {
+    "kind": "estat",
+    "statsDataId": "0000010108",
+    "cdCat01": "H2230",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  // 市区町村の値は、都道府県版を足す前 (2026-12-18) と同じ表・項目から取る (取り込みの値を変えないため明示する)
+  "citySource": {
     "kind": "estat",
     "statsDataId": "0000020208",
     "cdCat01": "H2230",
@@ -14,6 +23,7 @@ export const elderlyEquipmentDwellings: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {

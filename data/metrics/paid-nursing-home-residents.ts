@@ -9,17 +9,25 @@ export const paidNursingHomeResidents: MetricConfig = {
   "category": "socialsecurity",
   "source": {
     "kind": "estat",
+    "statsDataId": "0000010110",
+    "cdCat01": "J230223",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
+    "kind": "estat",
     "statsDataId": "0000020210",
     "cdCat01": "J230223",
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {
     "from": 2000,
-    "to": 2017,
+    "to": 2023,
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const industrialLandPrice: MetricConfig = {
   "key": "industrial-land-price",
-  "title": "標準価格（工業地）",
+  "title": "標準価格",
+  "subtitle": "平均価格・工業地",
   "unit": "円/m2",
   "category": "miningindustry",
   "source": {

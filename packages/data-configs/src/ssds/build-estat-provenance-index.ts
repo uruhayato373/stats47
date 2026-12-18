@@ -21,6 +21,8 @@ export function buildEstatProvenance(): { index: EstatProvenanceIndex; conflicts
 
   const sources = Object.values(METRICS_REGISTRY).flatMap((metric) => [
     metric.source,
+    // 県版を足した指標は市区町村の表を citySource に持つ。ここを読まないと市区町村の表が SSDS の一覧から落ちる
+    ...(metric.citySource ? [metric.citySource] : []),
     ...(metric.supplementalSources ?? []).map(({ source }) => source),
   ]);
   for (const s of sources) {

@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const trainingGymPublic: MetricConfig = {
   "key": "training-gym-public",
-  "title": "トレーニング場数（公共）",
+  "title": "トレーニング場数",
+  "subtitle": "公共",
   "unit": "施設",
   "category": "educationsports",
   "source": {

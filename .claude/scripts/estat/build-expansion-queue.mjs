@@ -189,7 +189,7 @@ function buildQueue() {
   const byStatus = {}; for (const e of entries) byStatus[e.status] = (byStatus[e.status] || 0) + 1;
   const out = {
     generatedAt: now,
-    doctrine: "計測ゲート付き需要ファースト。公開→GSC実測→流入が付いたカテゴリのみ深掘り (thin-content回避)。",
+    doctrine: "検査 (値・年・単位・重複) を通った候補を出す。計測は公開後の追加投資の判断に使う (2026-12-18 に公開の関門を外した)。",
     summary: {
       totalCandidates: entries.length, byStatus,
       addablePending: entries.filter((e) => e.status === "candidate" && !e.fine).length,

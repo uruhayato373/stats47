@@ -9,7 +9,7 @@ import { hasError } from "@/lib/server/state-io";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "データ資産の全体像 — stats47 admin" };
 
-const SOURCE = "data/ の台帳 (指標・候補・調査・GIS・テーマ・分析記録) + ページ台帳 data/content/pages";
+const SOURCE = "指標・候補・調査・GIS・テーマ・分析記録の台帳 + ページ台帳";
 const LINK = "font-medium underline-offset-4 hover:underline";
 
 /** 持っている資産と、公開しているページを別々に数える (事業戦略 §4.10)。読めない台帳は 0 ではなく「未確認」と出す */

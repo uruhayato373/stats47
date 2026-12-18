@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const earthquakeRetrofitHousing: MetricConfig = {
   "key": "earthquake-retrofit-housing",
-  "title": "耐震工事をした住宅数（持ち家）",
+  "title": "耐震工事をした住宅数",
+  "subtitle": "持ち家",
   "unit": "住宅",
   "category": "construction",
   "source": {

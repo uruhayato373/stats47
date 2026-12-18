@@ -954,6 +954,56 @@ export const HOUSEHOLD_FOOD_SPENDING_SET: IndicatorSet = {
       "rankingKey": "wristwatch-consumption-expenditure",
       "shortLabel": "腕時計の支出額",
       "role": "context"
+    },
+    {
+      "rankingKey": "kerosene-consumption-quantity",
+      "shortLabel": "灯油消費量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "onigiri-consumption-expenditure",
+      "shortLabel": "おにぎり・その他消費支出額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "bread-group-consumption-quantity",
+      "shortLabel": "パン消費量（分類計の公表値）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cup-noodles-consumption-quantity",
+      "shortLabel": "カップ麺消費量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "noodles-group-consumption-quantity",
+      "shortLabel": "麺類消費量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "broccoli-consumption-quantity",
+      "shortLabel": "ブロッコリー消費量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "dairy-products-group-consumption-expenditure",
+      "shortLabel": "乳製品消費支出額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "other-vegetables-group-consumption-quantity",
+      "shortLabel": "他の野菜消費量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "milk-group-consumption-expenditure",
+      "shortLabel": "牛乳消費支出額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "heater-consumption-quantity",
+      "shortLabel": "ストーブ・温風ヒーター購入数量",
+      "role": "context"
     }
   ],
   "keywords": [

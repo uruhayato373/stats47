@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const industrialWaterUsage: MetricConfig = {
   "key": "industrial-water-usage",
   "title": "工業用水量",
+  "subtitle": "総数",
   "unit": "ｍ3／日",
   "category": "energy",
   "source": {

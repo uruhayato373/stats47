@@ -20,35 +20,37 @@ function row(label: string, source: string, href: string | undefined, read: () =
   }
 }
 
+/** 正本の欄に出す置き場。台帳の id から引く */
+const dirOf = (id: string) => `${datasetDir(id)}/`;
 const listDir = (id: string, pattern: RegExp) => fs.readdirSync(statePath(datasetDir(id))).filter((name) => pattern.test(name));
 
 function readAssets(): AssetRow[] {
   return [
-    row("指標の定義", "data/metrics/*.ts", undefined, () => ({
+    row("指標の定義", dirOf("metrics.definitions"), undefined, () => ({
       count: listDir("metrics.definitions", /\.ts$/).length,
       note: "有効・無効を含むファイル数。公開中の数は下のページの表で読む",
     })),
-    row("指標の候補 (社会・人口統計体系)", "data/estat/expansion-queue.json", "/data/expansion", () => {
+    row("指標の候補 (社会・人口統計体系)", datasetPath("estat.expansion-queue"), "/data/expansion", () => {
       const queue = readJson<{ summary: { totalCandidates: number; byStatus: Record<string, number> } }>(datasetPath("estat.expansion-queue"));
       const { candidate = 0, generated = 0, published = 0 } = queue.summary.byStatus;
       return { count: queue.summary.totalCandidates, note: `候補 ${candidate.toLocaleString()}・定義を生成済み ${generated.toLocaleString()}・公開済み ${published.toLocaleString()}` };
     }),
-    row("県内市区町村ランキングの対象指標", "data/municipalities/catalog/prefecture-ranking.json", undefined, () => {
+    row("県内市区町村ランキングの対象指標", datasetPath("municipalities.prefecture-ranking"), undefined, () => {
       const waves = summarizePrefectureRankingWaves(readJson(datasetPath("municipalities.prefecture-ranking")));
       return { count: waves.released, note: `出すと決めた指標 × 47 県 = ${waves.pages.toLocaleString()} ページ。予定 ${waves.planned}・順番待ち ${waves.queued}` };
     }),
-    row("統計調査", "data/surveys/master/surveys.json", undefined, () => {
+    row("統計調査", datasetPath("surveys.master"), undefined, () => {
       const surveys = readJson<Array<{ isActive?: boolean }>>(datasetPath("surveys.master"));
       return { count: surveys.length, note: `有効 ${surveys.filter((survey) => survey.isActive).length}。ページのある調査は下の表の「調査別ページ」` };
     }),
-    row("国土数値情報の GIS データ", "data/geo/ksj/datasets.json", "/data/gis", () => {
+    row("国土数値情報の GIS データ", datasetPath("geo.ksj-datasets"), "/data/gis", () => {
       const raw = readJson<Record<string, { isRankingTarget?: boolean }> | { datasets: Record<string, { isRankingTarget?: boolean }> }>(datasetPath("geo.ksj-datasets"));
       const datasets = Object.values("datasets" in raw && typeof raw.datasets === "object" ? (raw.datasets as Record<string, { isRankingTarget?: boolean }>) : (raw as Record<string, { isRankingTarget?: boolean }>));
       return { count: datasets.length, note: `ランキングの対象にしているもの ${datasets.filter((dataset) => dataset.isRankingTarget).length}` };
     }),
-    row("テーマの台帳", "data/themes/catalogs/*.json", "/site/themes", () => ({ count: listDir("themes.catalogs", /\.json$/).length, note: "テーマページの指標・図・章の定義" })),
-    row("分析記録", "data/reviews/analyses/*.md", "/plan/reviews/analyses", () => ({
-      count: fs.readdirSync(statePath("data/reviews/analyses")).filter((name) => name.endsWith(".md")).length,
+    row("テーマの台帳", dirOf("themes.catalogs"), "/site/themes", () => ({ count: listDir("themes.catalogs", /\.json$/).length, note: "テーマページの指標・図・章の定義" })),
+    row("分析記録", dirOf("business.analyses"), "/plan/reviews/analyses", () => ({
+      count: fs.readdirSync(statePath(datasetDir("business.analyses"))).filter((name) => name.endsWith(".md")).length,
       note: "判断の根拠として残した調査",
     })),
   ];

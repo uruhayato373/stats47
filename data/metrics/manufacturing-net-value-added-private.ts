@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const manufacturingNetValueAddedPrivate: MetricConfig = {
   "key": "manufacturing-net-value-added-private",
-  "title": "純付加価値額（製造業）",
+  "title": "純付加価値額",
+  "subtitle": "民営・製造業",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {

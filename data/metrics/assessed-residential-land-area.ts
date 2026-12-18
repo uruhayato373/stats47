@@ -9,13 +9,21 @@ export const assessedResidentialLandArea: MetricConfig = {
   "category": "landweather",
   "source": {
     "kind": "estat",
+    "statsDataId": "0000010102",
+    "cdCat01": "B120103",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
+    "kind": "estat",
     "statsDataId": "0000020202",
     "cdCat01": "B120103",
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
-    "city",
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2000,

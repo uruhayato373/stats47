@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const golfCoursePublic: MetricConfig = {
   "key": "golf-course-public",
-  "title": "ゴルフ場数（公共）",
+  "title": "ゴルフ場数",
+  "subtitle": "公共",
   "unit": "施設",
   "category": "educationsports",
   "source": {

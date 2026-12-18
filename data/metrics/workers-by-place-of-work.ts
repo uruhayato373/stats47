@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const workersByPlaceOfWork: MetricConfig = {
   "key": "workers-by-place-of-work",
   "title": "従業地による就業者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "laborwage",
   "source": {

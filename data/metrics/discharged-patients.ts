@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const dischargedPatients: MetricConfig = {
   "key": "discharged-patients",
   "title": "退院患者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "socialsecurity",
   "source": {

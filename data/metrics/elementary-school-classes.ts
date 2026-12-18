@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const elementarySchoolClasses: MetricConfig = {
   "key": "elementary-school-classes",
   "title": "小学校学級数",
+  "subtitle": "総数",
   "unit": "学級",
   "category": "educationsports",
   "source": {

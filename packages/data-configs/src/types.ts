@@ -129,16 +129,20 @@ export interface EstatSource {
    *   (写像の決定性だけに頼らず、実データで検証する)。
    * - `name`: CLASS 名を県名で解決する (任意コードの表用。例 農林業センサス系の
    *   `1002=全国農業地域_北海道`)。全国・地域ブロックは落とす。
+   * - `compound-name`: CLASS 名が年・地域・分類を区切り文字で連結した形の表用
+   *   (`CompoundNameAreaAxis`)。県と市区町村の両方を名前の地域コードで解決する。
    */
-  areaAxis?: {
-    axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
-    scheme: 'seq-pref' | 'name';
-    /**
-     * 表が対象とする県の範囲。`coastal` は海面漁業統計のように海のない 8 県の行を持たない表で、
-     * その 8 県ちょうどが欠けることを許す (それ以外の欠けは従来どおり fail)。未指定は 47 県。
-     */
-    coverage?: 'coastal';
-  };
+  areaAxis?:
+    | {
+        axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+        scheme: 'seq-pref' | 'name';
+        /**
+         * 表が対象とする県の範囲。`coastal` は海面漁業統計のように海のない 8 県の行を持たない表で、
+         * その 8 県ちょうどが欠けることを許す (それ以外の欠けは従来どおり fail)。未指定は 47 県。
+         */
+        coverage?: 'coastal';
+      }
+    | CompoundNameAreaAxis;
   /**
    * 時間軸の粒度を年計に限定する。
    * 月次・四半期を同じ表に持つ統計がある (例 商業動態統計は 1 年あたり 年計1 + 四半期4 + 月次12 = 17 行)。
@@ -169,6 +173,29 @@ export interface EstatSource {
   displayName?: string;
   /** 出典 URL (UI リンク) */
   url?: string;
+}
+
+/** `CompoundNameAreaAxis.fields` の 1 要素 (名称を区切った各部分の役割) */
+export type CompoundNameField = 'time' | 'year' | 'area' | 'areaName' | 'class' | 'className';
+
+/**
+ * 年・地域・分類が **1 つの分類軸の名称**に連結されている表の写像 (`areaAxis.scheme: 'compound-name'`)。
+ *
+ * 経済構造実態調査 (製造業事業所調査) の地域編 0004069480 は time・area 軸を持たず、cat02 の名称が
+ * `2023000000_2023_23211_豊田市_00_製造業計` (時間_年_地域コード_地域名_産業コード_産業名) の形で、
+ * コード自体は意味のない通し番号。名称を分解して地域コード (2 桁=県 / 5 桁=市区町村) と時間を取り出し、
+ * 分類コードが `classCode` の行だけを残す。区切りの数が `fields` と違う名称、マスタに無い地域コードは
+ * 黙って捨てずに取り込みを失敗させる (純関数は `area-axis.ts` の `parseCompoundName`)。
+ */
+export interface CompoundNameAreaAxis {
+  axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+  scheme: 'compound-name';
+  /** 名称の区切り文字 (例 `_`) */
+  separator: string;
+  /** 区切った各部分の役割を先頭から順に。`time`・`area`・`class` はちょうど 1 つずつ必須 */
+  fields: readonly CompoundNameField[];
+  /** 残す分類コード (例 産業 `00`=製造業計)。他の分類の行は落とす */
+  classCode: string;
 }
 
 /** 推計の人数の取り方と、順位から外す下限 (`EstatSource.sampleCount`) */

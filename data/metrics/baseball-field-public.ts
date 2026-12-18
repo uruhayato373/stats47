@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const baseballFieldPublic: MetricConfig = {
   "key": "baseball-field-public",
-  "title": "野球場・ソフトボール場数（公共）",
+  "title": "野球場・ソフトボール場数",
+  "subtitle": "公共",
   "unit": "施設",
   "category": "educationsports",
   "source": {

@@ -215,33 +215,82 @@
                     "additionalProperties": false
                   },
                   "areaAxis": {
-                    "type": "object",
-                    "properties": {
-                      "axis": {
-                        "enum": [
-                          "cat01",
-                          "cat02",
-                          "cat03",
-                          "cat04",
-                          "cat05"
-                        ]
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05"
+                            ]
+                          },
+                          "scheme": {
+                            "enum": [
+                              "seq-pref",
+                              "name"
+                            ]
+                          },
+                          "coverage": {
+                            "type": "string",
+                            "const": "coastal"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
                       },
-                      "scheme": {
-                        "enum": [
-                          "seq-pref",
-                          "name"
-                        ]
-                      },
-                      "coverage": {
-                        "type": "string",
-                        "const": "coastal"
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "compound-name"
+                          },
+                          "separator": {
+                            "type": "string"
+                          },
+                          "fields": {
+                            "type": "array",
+                            "items": {
+                              "enum": [
+                                "time",
+                                "year",
+                                "area",
+                                "areaName",
+                                "class",
+                                "className"
+                              ]
+                            }
+                          },
+                          "classCode": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme",
+                          "separator",
+                          "fields",
+                          "classCode"
+                        ],
+                        "additionalProperties": false
                       }
-                    },
-                    "required": [
-                      "axis",
-                      "scheme"
-                    ],
-                    "additionalProperties": false
+                    ]
                   },
                   "areaRemap": {
                     "type": "string",
@@ -289,33 +338,82 @@
                           "additionalProperties": false
                         },
                         "areaAxis": {
-                          "type": "object",
-                          "properties": {
-                            "axis": {
-                              "enum": [
-                                "cat01",
-                                "cat02",
-                                "cat03",
-                                "cat04",
-                                "cat05"
-                              ]
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "axis": {
+                                  "enum": [
+                                    "cat01",
+                                    "cat02",
+                                    "cat03",
+                                    "cat04",
+                                    "cat05"
+                                  ]
+                                },
+                                "scheme": {
+                                  "enum": [
+                                    "seq-pref",
+                                    "name"
+                                  ]
+                                },
+                                "coverage": {
+                                  "type": "string",
+                                  "const": "coastal"
+                                }
+                              },
+                              "required": [
+                                "axis",
+                                "scheme"
+                              ],
+                              "additionalProperties": false
                             },
-                            "scheme": {
-                              "enum": [
-                                "seq-pref",
-                                "name"
-                              ]
-                            },
-                            "coverage": {
-                              "type": "string",
-                              "const": "coastal"
+                            {
+                              "type": "object",
+                              "properties": {
+                                "axis": {
+                                  "enum": [
+                                    "cat01",
+                                    "cat02",
+                                    "cat03",
+                                    "cat04",
+                                    "cat05"
+                                  ]
+                                },
+                                "scheme": {
+                                  "type": "string",
+                                  "const": "compound-name"
+                                },
+                                "separator": {
+                                  "type": "string"
+                                },
+                                "fields": {
+                                  "type": "array",
+                                  "items": {
+                                    "enum": [
+                                      "time",
+                                      "year",
+                                      "area",
+                                      "areaName",
+                                      "class",
+                                      "className"
+                                    ]
+                                  }
+                                },
+                                "classCode": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "axis",
+                                "scheme",
+                                "separator",
+                                "fields",
+                                "classCode"
+                              ],
+                              "additionalProperties": false
                             }
-                          },
-                          "required": [
-                            "axis",
-                            "scheme"
-                          ],
-                          "additionalProperties": false
+                          ]
                         },
                         "axisSum": {
                           "type": "object",
