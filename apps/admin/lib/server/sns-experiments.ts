@@ -270,7 +270,7 @@ export function pilotPlan(
         : approvedDraft
           ? x
             ? '承認済み・未予約'
-            : '承認済み・未予約（再認証とプロフィールリンクの確認待ち）'
+            : '承認済み・未予約（予約の条件の確認待ち）'
           : variant.postIds.length
             ? '保留・公開記録や対象リンクを確認'
             : '未配信・予約なし',

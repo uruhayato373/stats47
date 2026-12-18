@@ -68,7 +68,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       </p>
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
-        Instagramの最終保存　{instagram?.date ?? '未確認'}　
+        Instagramの投稿別の最終保存　{instagram?.date ?? '未確認'}　
         <Link href="/channel#referrals" className="underline">
           計測状況を見る
         </Link>
