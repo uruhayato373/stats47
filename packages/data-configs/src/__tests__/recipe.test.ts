@@ -806,6 +806,17 @@ describe('parseRecipe — 壊れた ops を部分採用しない', () => {
     });
   });
 
+  it('areaAxis の compound-name は区切り・役割・分類コードが揃ったときだけ載せる', () => {
+    const ok = { axis: 'cat01', scheme: 'compound-name', separator: '_', fields: ['time', 'area', 'areaName', 'class'], classCode: 'E' };
+    expect(parseOpsOf({ areaAxis: ok })?.areaAxis).toEqual(ok);
+    // 欠けた写像で読むと全地域の値を取り違えるので、1 つでも欠けたら捨てる
+    expect(parseOpsOf({ areaAxis: { ...ok, separator: '' } })).toBeUndefined();
+    expect(parseOpsOf({ areaAxis: { ...ok, classCode: '' } })).toBeUndefined();
+    expect(parseOpsOf({ areaAxis: { ...ok, fields: [] } })).toBeUndefined();
+    expect(parseOpsOf({ areaAxis: { ...ok, fields: 'time' } })).toBeUndefined();
+    expect(parseOpsOf({ areaAxis: { ...ok, fields: ['time', 'unknown-field'] } })).toBeUndefined();
+  });
+
   it('areaAxis は未知の scheme を捨てる (地域軸の取り違えは全県の値がずれる)', () => {
     expect(
       parseOpsOf({ areaAxis: { axis: 'cat03', scheme: 'unknown-scheme' } })

@@ -1350,7 +1350,9 @@ jobs:
     needs: changes
     if: needs.changes.outputs.web == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # 2026-12-18: 指標の定義が 3,373 から 4,966 に増えて、ビルドが 4 分 17 秒から 9 分 46 秒、指標のメタデータの生成が
+    # 3 分から 4 分になり、成果物の共有の途中で 15 分に当たって止まった (run 50237243368)。ビルド自体は成功していた
+    timeout-minutes: 25
 
     steps:
       - name: 🧰 Checkout repository
