@@ -120,6 +120,7 @@
       "role": "つくる",
       "manages": "ランキング・テーマ・指標の台帳・GIS の取得状況・データ品質・出典・参考文献の展開",
       "nav": [
+        { "label": "データ資産の全体像", "href": "/data/assets", "kind": "inventory" },
         { "label": "月次データの台帳", "href": "/data/monthly", "kind": "inventory" },
         { "label": "指標の拡充候補", "href": "/data/expansion", "kind": "inventory" },
         { "label": "内訳の台帳", "href": "/data/compositions", "kind": "inventory" },
