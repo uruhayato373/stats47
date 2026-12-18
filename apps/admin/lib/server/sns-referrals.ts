@@ -127,12 +127,23 @@ function latestMeasurements() {
   return result;
 }
 
+// 投稿が 0 件の週でも残る、Instagram のアカウントの記録 (認証と権限の証拠)。無ければ null
+function latestInstagramAccount() {
+  const dir = datasetDir("sns.metric-snapshots");
+  if (!fs.existsSync(statePath(dir))) return null;
+  const date = fs.readdirSync(statePath(dir)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse()
+    .find((d) => fileExists(`${dir}/${d}/account.json`));
+  return date
+    ? readJson<{ fetched_at: string; followers_count: number | null; media_count: number | null; permissions: Record<string, string> }>(`${dir}/${date}/account.json`)
+    : null;
+}
+
 export function snsContext() {
   return wrap(() => cached("sns-context", TTL.daily, () => {
     const { lanes } = readJson<{ lanes: { domain: string; aim: string; gate: string; notes: string[] }[] }>(
       datasetPath("business.domain-stances"),
     );
     const lane = lanes.find((l) => l.domain === "channel");
-    return { lane, measurements: latestMeasurements() };
+    return { lane, measurements: latestMeasurements(), instagramAccount: latestInstagramAccount() };
   }));
 }

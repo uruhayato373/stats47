@@ -207,6 +207,11 @@
                     "profileLabel": {
                       "type": "string",
                       "minLength": 1
+                    },
+                    "profileCheckedAt": {
+                      "type": "string",
+                      "description": "オーナーがアプリの実機で、プロフィールのリンク名と URL が台帳どおりに開くことを確かめた日時。予約の条件",
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[+]09:00$"
                     }
                   }
                 }

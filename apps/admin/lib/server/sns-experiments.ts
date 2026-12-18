@@ -29,7 +29,7 @@ export type Trial = {
   note: string;
   guide?: string;
   variants: {
-    pilot?: { proposedAt: string; text: string; profileLabel?: string };
+    pilot?: { proposedAt: string; text: string; profileLabel?: string; profileCheckedAt?: string };
     headline?: string;
     revisionOf?: string;
     critique?: string;

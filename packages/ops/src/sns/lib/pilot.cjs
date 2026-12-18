@@ -23,7 +23,7 @@ function pilotSlots(trials, posts) {
     const [post] = matches;
     const ig = trial.channel === 'instagram';
     const key = trial.metricKeys[0];
-    const { proposedAt, profileLabel, text } = v.pilot;
+    const { proposedAt, profileLabel, text, profileCheckedAt = null } = v.pilot;
     const [asset] = post?.assets ?? [];
     const hash = trial.inputHash.slice(0, 12);
     if (
@@ -92,7 +92,7 @@ function pilotSlots(trials, posts) {
         }
       : null;
     const videoPath = ig ? `sns/ranking/${key}/instagram/pilot-${id}-${asset.sha256}.mp4` : null;
-    slots.push({ post, asset, url, proposedAt, profileLabel, entry, videoPath });
+    slots.push({ post, asset, url, proposedAt, profileLabel, profileCheckedAt, entry, videoPath });
     seen.add(id);
   }
   if (seen.size !== scope.size || new Set(slots.map((s) => s.url)).size !== scope.size)
@@ -127,6 +127,50 @@ function scheduledReel(slots, entry, now) {
   )
     throw Error('未予約・配信済み、または当日の配信時間外 #' + post.id);
   return slot;
+}
+
+const DAY = 86400000;
+/**
+ * 限定リールを予約してよいか。認証・投稿と計測の権限・国内 GA4 の集計・プロフィールのリンクの実機確認が
+ * すべて揃うまで ok にしない。account は計測が残すアカウントの記録 (account.json)、inboundEnd は
+ * 国内 GA4 のリンク別集計の末日。どちらも無ければ「未確認」で、古い記録は合格にしない。
+ */
+function reelGate({ slots, account, inboundEnd, now }) {
+  const age = account ? (now - Date.parse(account.fetched_at)) / DAY : NaN;
+  const fresh = age >= 0 && age <= 10;
+  const perm = (name) => (fresh ? account.permissions?.[name] === 'ok' : false);
+  const inboundAge = inboundEnd ? (now - Date.parse(inboundEnd + 'T00:00:00+09:00')) / DAY : NaN;
+  const items = [
+    { label: '認証 (@stats47jp で読めた記録)', ok: fresh, detail: account ? `${account.fetched_at.slice(0, 10)} の記録 (10 日以内が条件)` : '記録なし' },
+    { label: '投稿の権限', ok: perm('publish'), detail: account?.permissions?.publish ?? '未確認' },
+    { label: '計測の権限', ok: perm('insights'), detail: account?.permissions?.insights ?? '未確認' },
+    { label: '国内 GA4 のリンク別集計', ok: inboundAge >= 0 && inboundAge <= 14, detail: inboundEnd ? `${inboundEnd} まで保存 (14 日以内が条件)` : '未取得' },
+    ...slots.filter((s) => s.entry).map((s) => {
+      const at = Date.parse(s.profileCheckedAt);
+      return {
+        label: `プロフィールのリンク「${s.profileLabel}」の実機確認 #${s.post.id}`,
+        ok: Number.isFinite(at) && at <= now && at < Date.parse(s.proposedAt),
+        detail: s.profileCheckedAt ?? '未確認',
+      };
+    }),
+  ];
+  return { ok: items.every((i) => i.ok), items };
+}
+
+/**
+ * 予約表へ足す行を決める (書き込みは呼び出し側)。関門が閉じている・候補日時を過ぎた・既に予約表にある・
+ * 下書き以外、のどれかなら止める。過ぎた日時は自動で繰り越さない。
+ */
+function reelBookings({ slots, gate, existing, now }) {
+  if (!gate.ok) throw Error('予約の条件が揃っていません: ' + gate.items.filter((i) => !i.ok).map((i) => i.label).join(' / '));
+  const reels = slots.filter((s) => s.entry && s.post.status !== 'posted');
+  for (const { post, proposedAt, entry } of reels) {
+    if (post.status !== 'draft' || post.external_id || post.post_url || post.posted_at) throw Error('下書き以外は予約できません #' + post.id);
+    if (now >= Date.parse(proposedAt)) throw Error('予定時刻を過ぎています。自動繰り越し不可 #' + post.id);
+    if (existing.some((e) => e.post_id === post.id || (e.date === entry.date && e.content_key === entry.content_key)))
+      throw Error('既に予約表にあります #' + post.id);
+  }
+  return reels.map((s) => s.entry);
 }
 
 // 公開画面で確認した累積値だけを扱い、予約時刻や欠測から値を補わない。
@@ -164,4 +208,4 @@ function xDay7Metric(slots, { id, url, at, impressions, shares }, now) {
     shares: count(shares),
   };
 }
-module.exports = { pilotSlots, matchReel, scheduledReel, verifyBytes, xDay7Metric };
+module.exports = { pilotSlots, matchReel, scheduledReel, verifyBytes, xDay7Metric, reelGate, reelBookings };

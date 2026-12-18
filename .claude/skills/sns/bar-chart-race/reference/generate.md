@@ -11,7 +11,7 @@ R2 観測値から Bar Chart Race 用の全年度データを取得し、`.local
 ```
 .local/r2/sns/bar-chart-race/<rankingKey>/
   config.json  ← タイトル・hookText・eventLabels（編集可能）
-  data.json    ← frames データ（D1 から生成）
+  data.json    ← frames データ（R2 の観測値から生成）
 ```
 
 ## 引数
