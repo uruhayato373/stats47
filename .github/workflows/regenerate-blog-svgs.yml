@@ -40,13 +40,14 @@ on:
           - all
           - scatter-canonical
           - source-repair
+          - layout-repair
         default: 'all'
       slugs:
         description: 'all モードの対象 slug (スペース区切り)。空なら all.json の全 slug'
         required: false
         default: ''
       source_repair_payload:
-        description: 'base64 JSON: [{slug,base,manifest,expectedSourceSha256?,data?,expectedDataSha256?}]'
+        description: 'base64 JSON: source-repair の修復指示、または layout-repair の検証済み画像リスト'
         required: false
         default: ''
       dry_run:
@@ -76,10 +77,10 @@ jobs:
     # R2 からの取り込みに約 30 分、全 777 記事の描き直しに 30 分超かかる (2026-11-03 実測で 45 分に収まらなかった)
     timeout-minutes: 120
     steps:
-      - name: 🧰 Checkout develop
+      - name: 🧰 Checkout chart generator
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: develop
+          ref: ${{ inputs.mode == 'layout-repair' && github.sha || 'develop' }}
           fetch-depth: 1
 
       - name: 🟢 Setup Node.js
@@ -169,7 +170,7 @@ jobs:
           COUNT=$(wc -l < .local/generated-blog-svg-keys.txt)
           echo "exact publish候補: $COUNT"
           if [ "$COUNT" -eq 0 ]; then
-            echo "散布図はすでに正規化済みです（R2更新なし）"
+            echo "すべて反映済みです（R2更新なし）"
           fi
 
       - name: 🩹 Prepare source/data repairs with CAS
@@ -263,6 +264,12 @@ jobs:
           console.log(`source/data repair: keys=${uniqueKeys.length} actions=${JSON.stringify(actions)}`);
           NODE
 
+      - name: Check layout repair against published SVGs
+        if: ${{ github.event.inputs.mode == 'layout-repair' }}
+        env:
+          LAYOUT_PLAN: ${{ github.event.inputs.source_repair_payload }}
+        run: printf '%s' "$LAYOUT_PLAN" | npx tsx .claude/scripts/blog/repair-chart-layout.ts
+
       - name: 🖼️ Build review gallery (local)
         run: |
           node .claude/scripts/blog/build-svg-gallery.mjs --source local --no-outbox \
@@ -291,8 +298,8 @@ jobs:
         run: |
           KEY_FILE=".local/generated-blog-svg-keys.txt"
           if [ ! -s "$KEY_FILE" ]; then
-            if [ "$MODE_INPUT" = "scatter-canonical" ]; then
-              echo "散布図はすでに正規化済みです（R2更新なし）"
+            if [ "$MODE_INPUT" = "scatter-canonical" ] || [ "$MODE_INPUT" = "layout-repair" ]; then
+              echo "すべて反映済みです（R2更新なし）"
               exit 0
             fi
             echo "::error::R2 exact publish keyが0件です"
