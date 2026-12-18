@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { datasetPath } from '../../../config/datasets.mjs';
 import { leadChangeStats, leadChangeScore } from '../../../packages/ops/src/sns/lib/lead-changes.cjs';
 import store from '../../../packages/ops/src/sns/sns-posts-store.cjs';
-import site from '../../../packages/types/mirror/site-config.cjs';
+import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
 
 const arg = (name) => { const i = process.argv.indexOf(name); return i < 0 ? null : process.argv[i + 1]; };
 const top = Number(arg('--top') ?? 10);
@@ -22,7 +22,7 @@ const queue = [...keys];
 await Promise.all(Array.from({ length: 8 }, async () => {
   for (let key; (key = queue.shift()); ) {
     try {
-      const res = await fetch(`${site.R2_PUBLIC_BASE_URL}/app/stats/${key}/values.json`);
+      const res = await fetch(`${R2_PUBLIC_ORIGIN}/${statsR2Key(key, 'prefecture')}`);
       if (!res.ok) throw Error(String(res.status));
       const { rows } = await res.json();
       const stats = leadChangeStats(rows ?? []);

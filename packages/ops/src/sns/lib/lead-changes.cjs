@@ -5,7 +5,7 @@
  * 機械で分かるのはここまでで、意外性・説明のしやすさ・統計の定義の変更の有無は人が審査する
  * (docs/10_SNS戦略/01_SNSコンテンツ設計.md §3 の審査)。
  */
-const isPref = (code) => /^(0[1-9]|[1-3]\d|4[0-7])000$/.test(code);
+const { isPrefectureAreaCode: isPref, PREFECTURE_COUNT } = require('../../../../area/mirror/prefectures.cjs');
 
 /** @param {{areaCode:string, areaName:string, yearCode:string, value:number}[]} rows */
 function leadChangeStats(rows) {
@@ -17,7 +17,7 @@ function leadChangeStats(rows) {
     byYear.get(year).push(r);
   }
   // 47 都道府県が揃った年だけを使う (欠けた年の首位は比べられない)
-  const years = [...byYear].filter(([, v]) => v.length === 47).sort(([a], [b]) => a.localeCompare(b));
+  const years = [...byYear].filter(([, v]) => v.length === PREFECTURE_COUNT).sort(([a], [b]) => a.localeCompare(b));
   if (years.length < 5) return null;
   const ranked = years.map(([year, v]) => ({ year, top: [...v].sort((a, b) => b.value - a.value) }));
   let changes = 0;

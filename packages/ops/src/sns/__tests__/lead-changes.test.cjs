@@ -3,7 +3,8 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { leadChangeStats, leadChangeScore } = require('../lib/lead-changes.cjs');
 
-const codes = Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(2, '0') + '000');
+const { PREFECTURES, NATIONAL_AREA_CODE } = require('../../../../area/mirror/prefectures.cjs');
+const codes = PREFECTURES.map((p) => p.prefCode);
 /** 年ごとに、上位 3 県 (13 東京・27 大阪・01 北海道) の値を決め、残りは小さい値で埋める */
 const year = (y, tokyo, osaka, hokkaido) => codes.map((c, i) => ({
   areaCode: c, areaName: c, yearCode: y + '100000',
@@ -24,7 +25,7 @@ test('首位の交代・最も近づいた年・上位の県の順位の動き�
 test('5 年に満たない・都道府県が揃わない年は比べない。全国や市区町村の行は混ぜない', () => {
   const four = [...year('2015', 3, 2, 1), ...year('2016', 3, 2, 1), ...year('2017', 3, 2, 1), ...year('2018', 3, 2, 1)];
   assert.equal(leadChangeStats(four), null);
-  const partial = [...four, ...year('2019', 3, 2, 1), ...year('2021', 3, 2, 1).slice(0, 40), { areaCode: '00000', areaName: '全国', yearCode: '2019', value: 9e9 }, { areaCode: '13101', areaName: '千代田区', yearCode: '2019', value: 9e9 }];
+  const partial = [...four, ...year('2019', 3, 2, 1), ...year('2021', 3, 2, 1).slice(0, 40), { areaCode: NATIONAL_AREA_CODE, areaName: '全国', yearCode: '2019', value: 9e9 }, { areaCode: '13101', areaName: '千代田区', yearCode: '2019', value: 9e9 }];
   const s = leadChangeStats(partial);
   assert.deepEqual([s.years, s.changes], [5, 0]);
   assert.deepEqual(s.flags, ['年が飛んでいる', '47 都道府県が揃わない年がある']);

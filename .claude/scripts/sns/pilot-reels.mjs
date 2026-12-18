@@ -42,7 +42,7 @@ const slots = pilotSlots(ledger.trials, store.loadAll());
 const gate = reelGate({
   slots,
   account: latest(datasetDir('sns.metric-snapshots'), 'account.json'),
-  inboundEnd: latest('data/ga4/snapshots', 'sns-inbound.meta.json')?.periodEnd ?? null,
+  inboundEnd: latest(datasetDir('ga4.snapshots'), 'sns-inbound.meta.json')?.periodEnd ?? null,
   now,
 });
 for (const i of gate.items) console.log(`${i.ok ? '済' : '未'}  ${i.label}　${i.detail}`);
