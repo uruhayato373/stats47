@@ -152,7 +152,7 @@ function emit(s, title, subtitle, yearFormat) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
 
-function main() {
+export function main() {
 const BATCH = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 let written = 0, skipped = [];
 const undecided = [];
