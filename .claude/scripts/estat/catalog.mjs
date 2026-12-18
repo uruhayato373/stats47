@@ -147,7 +147,7 @@ async function cmdRun(args) {
   const plan = buildPlan({ existingTables, freshRows, manifest, metaScope, metaStatCodes, metaTableIds, maxMeta });
   console.log(
     `plan: new=${plan.newRows.length} updated=${plan.updatedRows.length} ` +
-      `retry=${plan.retryRows.length} removed=${plan.removedIds.length} toFetchMeta=${plan.toFetchMeta.length}`,
+      `retry=${plan.retryRows.length} rejudge=${plan.rejudgeRows.length} removed=${plan.removedIds.length} toFetchMeta=${plan.toFetchMeta.length}`,
   );
 
   // --- getMetaInfo を時間予算まで ---
@@ -235,6 +235,10 @@ async function cmdRun(args) {
   for (const id of plan.removedIds) {
     const existing = existingById.get(id);
     if (existing) changedShards.add(shardKeyOf(existing));
+  }
+  // 判定し直した表 (rejudge) は一覧の上では変わっていないので、meta を取れた分だけ shard を書き直す
+  for (const [id, result] of metaResults) {
+    if (result.ok && mergedById.has(id)) changedShards.add(shardKeyOf(mergedById.get(id)));
   }
   for (const shardKey of changedShards) {
     const rows = byShard.get(shardKey) ?? [];

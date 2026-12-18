@@ -1,14 +1,15 @@
 {
- "generatedAt": "2026-12-15T23:33:12.629Z",
+ "generatedAt": "2026-12-18T03:33:11.979Z",
  "doctrine": "計測ゲート付き需要ファースト。公開→GSC実測→流入が付いたカテゴリのみ深掘り (thin-content回避)。",
  "summary": {
   "totalCandidates": 4015,
   "byStatus": {
-   "candidate": 3985,
+   "candidate": 3984,
+   "generated": 1,
    "published": 30
   },
-  "addablePending": 2618,
-  "levelGapPending": 495,
+  "addablePending": 2617,
+  "levelGapPending": 494,
   "excludedByTitle": 51,
   "categoryTraffic": {}
  },
@@ -3189,23 +3190,6 @@
    "fine": false,
    "levelGap": true,
    "cityMetricKey": "seismic-retrofit-owner-houses-since-2014",
-   "gsc": null,
-   "priority": 104
-  },
-  {
-   "id": "0000010108|H227006",
-   "statsDataId": "0000010108",
-   "cdCat01": "H227006",
-   "title": "2019年以降における住宅の耐震改修工事をした持ち家総数",
-   "subtitleHint": null,
-   "category": "infrastructure",
-   "unit": "戸",
-   "key": null,
-   "status": "candidate",
-   "score": 4,
-   "fine": false,
-   "levelGap": true,
-   "cityMetricKey": "seismic-retrofit-owner-houses-since-2019",
    "gsc": null,
    "priority": 104
   },
@@ -67757,6 +67741,23 @@
    "cityMetricKey": null,
    "gsc": null,
    "priority": -3
+  },
+  {
+   "id": "0000010108|H227006",
+   "statsDataId": "0000010108",
+   "cdCat01": "H227006",
+   "title": "2019年以降における住宅の耐震改修工事をした持ち家総数",
+   "subtitleHint": null,
+   "category": "infrastructure",
+   "unit": "戸",
+   "key": "seismic-retrofit-owner-houses-since-2019",
+   "status": "generated",
+   "score": 4,
+   "fine": false,
+   "levelGap": false,
+   "cityMetricKey": null,
+   "gsc": null,
+   "priority": 4
   },
   {
    "id": "0000010103|C120110",

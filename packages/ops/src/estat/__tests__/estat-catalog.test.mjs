@@ -272,7 +272,7 @@ test("buildPlan: 新規表は toFetchMeta に入り、L1から消えた表は re
     ["B", row("B")],
   ]);
   const plan = buildPlan({
-    existingTables: [row("B", { meta: { sourceUpdatedDate: "2024-01-01" } }), row("C", { meta: { sourceUpdatedDate: "2024-01-01" } })],
+    existingTables: [row("B", { meta: { sourceUpdatedDate: "2024-01-01", regionStatus: "confirmed" } }), row("C", { meta: { sourceUpdatedDate: "2024-01-01" } })],
     freshRows: fresh,
     manifest: {},
     metaScope: [2, 3],
@@ -570,4 +570,24 @@ test("地域判定: 欠測県が数県ある県軸 (44 県) は従来どおり�
   assert.equal(part.has47Pref, false);
   assert.equal(part.regionStatus, "candidate");
   assert.ok(part.regionReasons.includes("area:candidate:partial-prefectures"));
+});
+
+test("buildPlan: 判定規則の変更前に保存した meta は、表が更新されていなくても取り直す (新規・更新の後ろ、47 県と数えていた表が先)", () => {
+  const row = (id, extra = {}) => ({ statsDataId: id, statCode: "S", updatedDate: "2026-01-01", collectArea: 2, collectAreas: [2], ...extra });
+  const meta = (extra) => ({ sourceUpdatedDate: "2026-01-01", ...extra });
+  const existing = [
+    { ...row("OLD-NATIONAL"), meta: meta({ has47Pref: false, areaKind: "national" }) },
+    { ...row("OLD-UNKNOWN"), meta: meta({ has47Pref: false, areaKind: "unknown" }) },
+    { ...row("OLD-PREF"), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("JUDGED"), meta: meta({ has47Pref: true, areaKind: "prefecture", regionStatus: "confirmed" }) },
+    { ...row("OUT-OF-SCOPE", { collectArea: 1, collectAreas: [1] }), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("QUARANTINED"), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("UPDATED"), meta: meta({ has47Pref: true, areaKind: "prefecture", sourceUpdatedDate: "2025-01-01" }) },
+  ];
+  const fresh = new Map([...existing.map((t) => [t.statsDataId, row(t.statsDataId, { collectArea: t.collectArea, collectAreas: t.collectAreas })]), ["NEW", row("NEW")]]);
+  const plan = buildPlan({ existingTables: existing, freshRows: fresh, manifest: { quarantined: [{ id: "QUARANTINED" }] }, metaScope: [2, 3] });
+  assert.deepEqual(plan.rejudgeRows.map((r) => r.statsDataId), ["OLD-PREF", "OLD-UNKNOWN", "OLD-NATIONAL"]);
+  assert.deepEqual(plan.toFetchMeta.map((r) => r.statsDataId), ["NEW", "UPDATED", "OLD-PREF", "OLD-UNKNOWN", "OLD-NATIONAL"]);
+  const capped = buildPlan({ existingTables: existing, freshRows: fresh, manifest: {}, metaScope: [2, 3], maxMeta: 3 });
+  assert.deepEqual(capped.toFetchMeta.map((r) => r.statsDataId), ["NEW", "UPDATED", "OLD-PREF"]);
 });

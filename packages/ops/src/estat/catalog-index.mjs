@@ -55,9 +55,22 @@ export function buildPlan({ existingTables, freshRows, manifest, metaScope, meta
     .map(([id]) => freshRows.get(id))
     .filter(Boolean);
 
-  const toFetchMeta = [...newRows, ...updatedRows, ...retryRows].filter(inScope).slice(0, maxMeta);
+  // 地域の軸の判定規則が変わる前に保存した meta (regionStatus を持たない) は、表が更新されなくても取り直して判定し直す。
+  // 新規・更新・再試行の後ろに並べるので、時間予算の余りで数回の run に分けて進む。順番は、誤って 47 県の表と
+  // 数えていた可能性のある表 (has47Pref) → 地域を読めなかった表 (複合軸に地域が入っている可能性) → 残り。
+  // 取得に失敗している表は再試行の枠 (回数の上限つき) だけで扱い、ここでは並べない。
+  const rejudgeOrder = (meta) => (meta.has47Pref ? 0 : meta.areaKind === "unknown" ? 1 : 2);
+  const rejudgeRows = [...freshRows.entries()]
+    .map(([id, row]) => ({ row, existing: existingById.get(id) }))
+    .filter(({ row, existing }) =>
+      existing?.meta && !existing.removedAt && existing.meta.regionStatus === undefined &&
+      !queuedIds.has(row.statsDataId) && !failedById.has(row.statsDataId) && !quarantined.has(row.statsDataId) && inScope(row))
+    .sort((a, b) => rejudgeOrder(a.existing.meta) - rejudgeOrder(b.existing.meta))
+    .map(({ row }) => row);
 
-  return { newRows, updatedRows, removedIds, retryRows, toFetchMeta };
+  const toFetchMeta = [...[...newRows, ...updatedRows, ...retryRows].filter(inScope), ...rejudgeRows].slice(0, maxMeta);
+
+  return { newRows, updatedRows, removedIds, retryRows, rejudgeRows, toFetchMeta };
 }
 
 /**
