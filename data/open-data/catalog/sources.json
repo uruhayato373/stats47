@@ -799,6 +799,19 @@
       "status": "verified",
       "lastVerifiedAt": "2026-12-17",
       "notes": "水稲・麦類・豆類等の作付面積・収量・収穫量を毎年公表。原表は e-Stat の「長期累年」にも .xls で置かれる。農水省サイトのコンテンツは公共データ利用規約 第1.0版 (PDL1.0) に準拠 (2026-12-17 確認)。e-Stat の利用ルールは政府標準利用規約 第2.0版準拠 (CC BY 互換)。"
+    },
+    {
+      "id": "soumu-local-finance",
+      "name": "地方財政状況調査関係資料 (決算カード・財政状況資料集・健全化判断比率)",
+      "publisher": "総務省",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.soumu.go.jp/iken/zaisei.html",
+      "catalogUrl": "https://www.soumu.go.jp/iken/zaisei/card.html",
+      "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-18",
+      "notes": "市町村決算カードは年度ごとのページ (card-25.html が令和6年度) に都道府県ごとの PDF と xlsx (1 団体 1 シート、団体コードは無い)。財政状況資料集は決算カードとは別の分析表類で、後継ではない。健全化判断比率の基礎数値 (xlsm、団体コード付き) は決算カードより先に新しい年度が出る (2026-12-18 時点で令和7年度確報)。"
     }
   ]
 }
