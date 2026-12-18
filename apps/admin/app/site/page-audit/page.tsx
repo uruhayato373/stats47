@@ -7,7 +7,10 @@ import { ErrorNote, Freshness, PageHeading } from "@/components/ops/primitives";
 import { buttonVariants } from "@stats47/components";
 import { pageQualitySummary, type MetricValue } from "@/lib/server/page-quality";
 
-import { datasetDir } from "../../../../../config/datasets.mjs";
+import { weeklyAudit } from "@/lib/server/page-audit";
+import { hasError } from "@/lib/server/state-io";
+import { Findings } from "./findings";
+import { Impact } from "./impact";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "ページ品質監査 — stats47 admin" };
@@ -59,17 +62,46 @@ export default async function PageQualityAuditPage({
   searchParams: Promise<Record<string, string | undefined>>;
 }) {
   const params = await searchParams;
+  const tab = params.tab ?? (params.template || params.showAll || params.severity ? "technical" : "findings");
+  return (
+    <>
+      <PageHeading title="ページ品質監査" source="週次UI監査・AdSense週次履歴・GA4国内28日集計">
+        <p className="text-sm text-muted-foreground">どの画面に問題が残り、改善の前後で読者の操作や広告収益はどう変わったか。</p>
+      </PageHeading>
+      <nav className="flex flex-wrap gap-2" aria-label="ページ品質監査">
+        {[["findings", "画面の指摘"], ["impact", "操作と収益の比較"], ["technical", "URL監査"]].map(([key, label]) => (
+          <Link key={key} href={`/site/page-audit?tab=${key}`} aria-current={tab === key ? "page" : undefined}
+            className={buttonVariants({ variant: tab === key ? "default" : "outline", size: "sm" })}>{label}</Link>
+        ))}
+      </nav>
+      {tab === "impact" ? <Impact release={params.release} platform={params.platform} group={params.group} /> :
+        tab === "technical" ? <Technical params={params} /> : <Findings status={params.status} reason={params.reason} />}
+      <div className="flex flex-wrap gap-4 text-sm underline underline-offset-4">
+        <Link href="/site/layout-review">レイアウト確認</Link>
+        <Link href="/site/design-references">デザイン見本</Link>
+        <Link href="/strategy/effects">改善施策と判定待ち</Link>
+        <Link href="/strategy/revenue">収益の内訳</Link>
+      </div>
+    </>
+  );
+}
+
+function Technical({ params }: { params: Record<string, string | undefined> }) {
   const summary = pageQualitySummary();
 
   if (!summary.ok) {
+    const weekly = weeklyAudit();
+    if (hasError(weekly) || !weekly.rows.length) return <ErrorNote error={summary.error ?? "集計がありません"} />;
     return (
-      <>
-        <PageHeading title="ページ品質監査" source={`${datasetDir("page-quality.metrics")}/latest.json`} />
-        <ErrorNote error={summary.error ?? "unknown error"} />
-        <p className="text-sm text-muted-foreground">
-          ローカルで <code className="rounded bg-muted px-1 font-mono text-xs">npm run page-quality:check --all</code> を実行すると生成されます。
-        </p>
-      </>
+      <Section title={`週次の全URL監査 · ${weekly.date}`} note="URLごとの詳細は npm run state:pull -- page-quality で週次監査を取得すると表示されます。">
+        <DataTable columns={["テンプレート", "URL数", "エラー件数", "警告件数"]}>
+          {weekly.rows.map((row) => (
+            <Row key={row.template}>
+              <Cell>{row.template}</Cell><Cell>{row.urls}</Cell><Cell>{row.errors}</Cell><Cell>{row.warnings}</Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </Section>
     );
   }
 
@@ -97,7 +129,7 @@ export default async function PageQualityAuditPage({
 
   return (
     <>
-      <PageHeading title="ページ品質監査" source={`${datasetDir("page-quality.metrics")}/latest.json`}>
+      <div>
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <StatusBadge tone="info">{summary.mode}</StatusBadge>
           {summary.commitSha ? <StatusBadge>{summary.commitSha.slice(0, 8)}</StatusBadge> : null}
@@ -112,7 +144,7 @@ export default async function PageQualityAuditPage({
           </Link>
           を参照)。
         </p>
-      </PageHeading>
+      </div>
 
       <Grid min="sm">
         <StatCard label="対象URL" icon={<GlobeIcon />} value={summary.totalUrls} />
@@ -164,7 +196,7 @@ export default async function PageQualityAuditPage({
 
       <Section title="問題が大きいページ (悪化ランキング)" count={filteredOffenders.length}>
         <div className="flex flex-wrap gap-2">
-          <Link href="/site/page-audit" className={buttonVariants({ variant: templateFilter ? "outline" : "default", size: "sm" })}>
+          <Link href="/site/page-audit?tab=technical" className={buttonVariants({ variant: templateFilter ? "outline" : "default", size: "sm" })}>
             絞り込み解除
           </Link>
           {templates.map((t) => (
