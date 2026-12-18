@@ -24,7 +24,8 @@ name: 🔄 Data Refresh (e-Stat → R2)
 # R2 書き込みはこの CI 専用 (_assert-ci-write は GITHUB_ACTIONS=true で通し、ローカルの app/stats への push は止める)。
 #
 # 動作確認: workflow_dispatch + dry_run=true で fetch のみ実行し、その後 dry_run=false で
-#   1 metric (例 metric=japanese-population) を実 push 確認してから schedule を信頼すること。
+#   1 metric (例 metric=japanese-population) を実 push 確認してから、依頼ファイルの push で本実行すること
+#   (schedule は停止中のため、定期実行には頼れない)。
 #
 # 発火経路は 3 つ:
 #   1. push (cloud 用・2026-07-30 追加): develop に data/data-refresh-requests.json を

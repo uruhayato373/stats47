@@ -15,7 +15,7 @@ model: sonnet
 > **役割分担（重複しない）**
 > - **ranking-publisher（本エージェント）**: 公開状態への到達を保証するオーケストレーション + 本番実測。
 > - `data-ingester`: metric config → e-Stat → R2 観測値投入（公開の前提データ）。
-> - `r2-publisher`: `.local/r2/` → 本番 R2 push 専任。
+> - `r2-publisher`: CI 外で書ける prefix の push と R2 の運用 (pull / du / GC) 専任。
 > - `devops-runner`: deploy / git / CDN 実行担当。
 > - `ranking-ui-manager`: ランキングページの UI 層（描画・SEO 構造化データ・コピー）。
 
@@ -43,29 +43,32 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
 
 ```
 0. 前提: 観測値が R2 にあるか        → data-ingester (/page-data-batch --metric <key>) に委譲・確認
-1. ranking item 再生成              → packages/ranking/src/scripts/generate-ranking-items.ts
-                                       (config + R2 app/stats → app/ranking/<key>/item.json + all.json)
-                                       CI: gh workflow run sync-snapshots.yml -f only=ranking-items
+1. 派生の作り直しを CI で確かめる    → 値の取り込み (data-refresh.yml) のあと、同じ workflow が
+                                       .claude/scripts/sync-snapshots/run.sh で派生 snapshot (ranking-items・
+                                       calculated-stats・ranking-values 等) を自動で作り直す。
+                                       sync-snapshots.yml の sync-ranking-keys job が公開の一覧
+                                       (KNOWN / SITEMAP / INDEXABLE) を作り直す。まず `gh run list` で結果を確かめる
                                        ※ R2 書き込みは CI / S3 creds 必須 (assertR2WriteAllowed)
-1.5 計算型 metric の正典生成         → packages/ranking/src/scripts/generate-calculated-stats.ts
-                                       (fetcherKey:"calculated" のみ。分子・分母 → app/stats/<key>/values.json)
-                                       CI: gh workflow run sync-snapshots.yml -f only=calculated-stats
-                                       ★Step 2 の前。ranking-values はこれを射影するだけなので、
-                                       逆順だと計算型が旧値のまま配信される
-2. ranking values 再生成            → packages/ranking/src/scripts/generate-ranking-values.ts
-                                       (正典 app/stats/<metric>/values.json → 配信用 app/ranking/<key>/values.json)
-                                       CI: gh workflow run sync-snapshots.yml -f only=ranking-values
-                                       ★必ず Step 1 (ranking-items) の後。実描画値・OGP・blog がこれを読む。
-                                       2026-07-27 に Phase 6 以降 2 ヶ月間 writer 不在化していた事故の恒久対策
+1.1 CI が落ちたときの手動の再実行     → 順序は固定 (逆順だと計算型が旧値のまま配信される):
+                                       generate-ranking-items.ts (config + R2 app/stats → app/ranking/<key>/item.json + all.json)
+                                       → generate-calculated-stats.ts (fetcherKey:"calculated" のみ → app/stats/<key>/values.json)
+                                       → generate-ranking-values.ts (正典 values.json → 配信用 app/ranking/<key>/values.json)
+                                       (いずれも packages/ranking/src/scripts/。CI 再実行は
+                                       `gh workflow run sync-snapshots.yml -f only=ranking-items|calculated-stats|ranking-values`)
+                                       2026-07-27 に ranking-values の writer が 2 ヶ月不在化した事故の恒久対策
                                        (.claude/rules/metric-config-standards.md)
-3. KNOWN_RANKING_KEYS 再生成        → apps/web/scripts/generate-known-ranking-keys.ts
-                                       (isActive + R2 item.json 200 を KNOWN に。要 R2_PUBLIC_FETCH_URL)
+                                       ★2026-12-18 の実例: 派生の作り直しが途中で落ちると sync-ranking-keys が走らず、
+                                       公開の一覧が古いまま残る。そのときは generate-known-ranking-keys.ts・
+                                       generate-ranking-prominence.ts・build-sitemap-ranking-keys.cjs (R2_PUBLIC_FETCH_URL を付ける)・
+                                       `npm run content:sync`・`npm run metrics:build-index` を手元で回して develop に入れる
+3. KNOWN_RANKING_KEYS 確認          → CI (sync-ranking-keys) が apps/web/scripts/generate-known-ranking-keys.ts を実行する
+                                       (isActive + R2 item.json 200 を KNOWN に。手動時は要 R2_PUBLIC_FETCH_URL)
                                        出力: packages/ranking/src/config/known-ranking-keys.ts → 要 git commit
 3.5 AI 解説を作る                    → bash .claude/scripts/ai-content/run-claude-batch.sh --keys <公開した key>
                                        (解説の無い key は missing で作り直し待ちになる。毎朝の自動生成は
                                        2026-12-07 に外したので、公開のときに作らないと解説の無いまま残る)
-4. SITEMAP / INDEXABLE 再生成       → apps/web/src/config/{sitemap,indexable}-ranking-keys.ts を整合
-                                       (※ sync-snapshots 未配線。手動 or スクリプト実行が要る場合あり)
+4. SITEMAP / INDEXABLE 確認          → apps/web/src/config/{sitemap,indexable}-ranking-keys.ts が CI の再生成で整合しているか確かめる
+                                       (落ちていれば上の手動手順)
 5. GONE から除外                    → data/site/url-history/gone-ranking-keys.json から該当キーを削除
                                        (復帰時。GONE に残ると 410 のまま)
 6. commit → deploy                  → オーナーの指示で devops-runner / /deploy に委譲 (develop→main PR→CI→Cloudflare)
