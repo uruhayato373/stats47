@@ -182,6 +182,8 @@ async function cmdRun(args) {
           timeKind: summary.timeKind,
           prefDim: summary.prefDim,
           has47Pref: summary.has47Pref,
+          regionStatus: summary.regionStatus,
+          regionReasons: summary.regionReasons,
           areaKind: summary.areaKind,
           areaCount: summary.areaCount,
         },

@@ -54,7 +54,7 @@ estat-catalog/
   index/tables/<statCode>.json     表行 (全collectArea混在): L1 {statsDataId,statCode,statName,title,govOrg,
                                     cycle,surveyDate,openDate,updatedDate,collectArea,collectAreas,mainCategory,subCategory}
                                     + meta要約 (取得済のみ) {sourceUpdatedDate,fetchedAt,dims,years,timeKind,
-                                    prefDim,has47Pref,areaKind,areaCount} + removedAt (L1から消えた表)
+                                    prefDim,has47Pref,regionStatus,regionReasons,areaKind,areaCount} + removedAt (L1から消えた表)
   index/classes/<statCode>.json    分類行 (meta取得済の表のみ): {statsDataId,dim,code,name,unit,level,parentCode}
                                     — tab/cat01..catNのみ (area/timeは表行に要約)
   meta/<statsDataId>.json          getMetaInfo生レスポンス。封筒{fetchedAt,params,apiVersion,response}。TTL無し
