@@ -131,14 +131,6 @@ export function RankingKeyPageClient({
         </>
     );
 
-    // 地図・表に関係する操作と地域単位のリンクを見出しのそばに置く。
-    const headerActions = (
-        <div className="flex flex-col items-end gap-1.5 @sm:flex-row @sm:items-center">
-            {metaControls}
-            {currentAreaType === "prefecture" && municipalityLink}
-        </div>
-    );
-
     const latestYearName =
         rankingItem.availableYears?.find((y) => y.yearCode === currentYear)?.yearName ??
         rankingItem.latestYear?.yearName ??
@@ -230,7 +222,8 @@ export function RankingKeyPageClient({
                         rankingValues={rankingValues}
                         areaType={currentAreaType}
                         areaScope={areaScope}
-                        headerActions={headerActions}
+                        headerActions={metaControls}
+                        scopeSwitch={currentAreaType === "prefecture" && municipalityLink}
                         cardFooter={sampleCountNote}
                         isPending={isPending}
                         valueDisplay={valueDisplay}

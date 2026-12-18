@@ -129,6 +129,7 @@ describe('SingleMetricCard — 推移の退避表記', () => {
       'data-series-name',
       '都道府県平均'
     );
+    expect(screen.getByText('都道府県平均の推移（2020〜2024年）')).toBeVisible();
   });
 
   it('単年しかない指標は推移も理由の案内も置かない (値の行に年を示す)', async () => {
@@ -148,17 +149,24 @@ describe('SingleMetricCard — 推移の退避表記', () => {
 });
 
 describe('SingleMetricCard — 数値タイル (部品の台帳 stat-tile)', () => {
-  it('StatTile で描き、県選択時は順位をバッジ、出典・ランキングのリンク行を下端に置く', () => {
+  it('県の順位と同じ年の全国値を同じ表示単位で示し、出典は右上のボタンから開く', () => {
     const { container } = renderCard({
-      metric: kpi('wage', { rank: 3 }),
+      metric: kpi('wage', {
+        rank: 3,
+        yearName: '2024年度',
+        value: 300000,
+        nationalValue: 350000,
+        displayScale: { unit: '万円', factor: 0.0001, decimals: 0 },
+      }),
       selectedPrefectureCode: '13000',
       areaName: '東京都',
     });
     const tile = container.querySelector('[data-slot-kind="stat-tile"]');
     expect(tile).not.toBeNull();
     expect(tile!.textContent).toContain('3位');
-    const footer = tile!.querySelector('[data-slot="stat-tile-footer"]');
-    expect(footer?.querySelector('a[href="/ranking/wage"]')).not.toBeNull();
+    expect(tile).toHaveTextContent('30万円');
+    expect(tile).toHaveTextContent('2024年度・全国 35万円');
+    expect(tile).toContainElement(screen.getByRole('button', { name: '出典・指標の定義' }));
   });
 
   it('全国のページは順位バッジも 1 位の県も出さない (全国の値だけ)', () => {

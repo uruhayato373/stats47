@@ -33,6 +33,8 @@ interface RankingAreaDetailSheetProps {
     areaScope?: RankingAreaScope;
     /** 開いている県 (null で閉じる) */
     areaCode: string | null;
+    /** 開いた選択肢は既に閉じているので、県を探すボタンへ戻す。 */
+    finalFocus?: () => HTMLElement | boolean | null;
     /** 前後送り・閉じる。via は計測用 (前後送りのときだけ "step") */
     onAreaChange: (areaCode: string | null, via?: "step") => void;
     /** ページが決めた表示単位 (表と同じ値)。渡すと値をこの単位・倍率・小数桁で書く */
@@ -44,7 +46,7 @@ interface RankingAreaDetailSheetProps {
  * 県の順位・値・偏差値と前後の県への送り、県のページと同じ分野のランキングへのリンクを出す。
  * 検索に拾われる導線 (県のページへのリンク) は表の県名にも残し、このパネルは補助にとどめる。
  */
-export function RankingAreaDetailSheet({ rankingItem, rows, areaScope = PREFECTURE_SCOPE, areaCode, onAreaChange, valueDisplay }: RankingAreaDetailSheetProps) {
+export function RankingAreaDetailSheet({ rankingItem, rows, areaScope = PREFECTURE_SCOPE, areaCode, onAreaChange, valueDisplay, finalFocus }: RankingAreaDetailSheetProps) {
     const byRank = useMemo(
         () => [...rows].sort((a, b) => (a.rank ?? Number.MAX_SAFE_INTEGER) - (b.rank ?? Number.MAX_SAFE_INTEGER)),
         [rows],
@@ -64,7 +66,7 @@ export function RankingAreaDetailSheet({ rankingItem, rows, areaScope = PREFECTU
     return (
         <Sheet open={row !== null} onOpenChange={(open) => { if (!open) onAreaChange(null); }}>
             {/* サイトの上端のヘッダー (sticky・z-200) と Cookie 同意 (z-[1100]) より前に出す。Sheet の既定は z-50 */}
-            <SheetContent side="right" className="z-[1200]! w-full! overflow-y-auto sm:max-w-md!">
+            <SheetContent finalFocus={finalFocus} side="right" className="z-[1200]! w-full! overflow-y-auto sm:max-w-md!">
                 {row && (
                     <>
                         <SheetHeader className="border-b pr-12!">

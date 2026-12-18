@@ -1,4 +1,5 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 /**
@@ -230,8 +231,29 @@ describe("MetricSwitcherPanel — 最後の 1 本は外せない", () => {
     await waitFor(() => expect(screen.getByTestId("line-chart")).toBeInTheDocument());
     expect(tile(/賃金/)).toHaveAttribute("aria-disabled", "true");
     expect(tile(/賃金/)).toHaveAttribute("title", expect.stringContaining("外せません"));
+    expect(valueTile("賃金")).toHaveTextContent("最後の1つは外せません");
+    expect(tile(/賃金/)).toHaveAccessibleDescription("最後の1つは外せません");
     // 未チェックのタイルはロックされない
     expect(tile(/失業率/)).not.toHaveAttribute("aria-disabled");
+  });
+
+  it("キーボードで系列を追加・解除でき、操作対象のグラフと状態が分かる", async () => {
+    const user = userEvent.setup();
+    renderPanel();
+    const graph = await screen.findByTestId("line-chart");
+    const button = tile(/失業率/);
+    expect(document.getElementById(button.getAttribute("aria-controls")!)).toContainElement(graph);
+    expect(valueTile("失業率")).toHaveTextContent("グラフに追加");
+    button.focus();
+    await user.keyboard("{Enter}");
+    await waitFor(() => expect(chartedKeys()).toEqual(["wage", "unemployment"]));
+    expect(button).toHaveFocus();
+    expect(button).toHaveAttribute("aria-pressed", "true");
+    expect(valueTile("失業率")).toHaveTextContent("グラフから外す");
+    await user.keyboard(" ");
+    expect(button).toHaveAttribute("aria-pressed", "false");
+    expect(chartedKeys()).toEqual(["wage"]);
+    expect(trackNavClickMock).toHaveBeenCalledTimes(1);
   });
 
   it("2 本あるときはどちらもロック表示にならない (ロックが効きすぎていない)", async () => {
@@ -467,6 +489,7 @@ describe("MetricSwitcherPanel — 平均を「都道府県平均」と称す (�
     renderPanel();
     await waitFor(() => expect(screen.getByTestId("line-chart")).toBeInTheDocument());
     expect(readChartData().lines[0].name).toBe("都道府県平均");
+    expect(screen.getByRole("status")).toHaveTextContent("賃金は都道府県平均の推移です。");
   });
 
   it("source=national なら凡例が「全国」", async () => {
@@ -573,6 +596,17 @@ describe("MetricSwitcherPanel — チャートが空になる指標への退避"
     const { lines } = readChartData();
     expect(lines).toHaveLength(1);
     expect(lines[0].name).toBe("全国");
+  });
+
+  it("複数選択した中で描けない指標の名前を明示する", async () => {
+    fetchMock.mockImplementation((key: string) =>
+      Promise.resolve(key === "wage"
+        ? { points: points([10, 11, 12]), source: "area" }
+        : { points: [], source: "none" }),
+    );
+    renderPanel({ defaultCheckedKeys: ["wage", "unemployment"] });
+    expect(await screen.findByRole("status")).toHaveTextContent("失業率の推移データはありません。");
+    await waitFor(() => expect(chartedKeys()).toEqual(["wage"]));
   });
 
   it("県系列も全国系列も空なら空状態を出す", async () => {
@@ -690,10 +724,13 @@ describe("MetricSwitcherPanel — カード見出しと回遊と計測", () => {
     for (const name of ["賃金", "失業率", "有効求人倍率"]) {
       expect(valueTile(name).querySelector('a[href^="/ranking/"]')).toBeNull();
     }
-    fireEvent.click(screen.getByRole("button", { name: "出典・指標の定義" }));
+    const sources = screen.getByRole("button", { name: "出典・指標の定義" });
+    expect(sources).toHaveTextContent("出典・指標の定義");
+    fireEvent.click(sources);
+    expect(trackNavClickMock).not.toHaveBeenCalled();
     const sheet = await screen.findByRole("dialog");
-    for (const key of ["wage", "unemployment", "job-ratio"]) {
-      expect(sheet.querySelector(`a[href="/ranking/${key}"]`)).not.toBeNull();
+    for (const [key, name] of Object.entries(LABELS)) {
+      expect(sheet.querySelector(`a[href="/ranking/${key}"]`)).toHaveAccessibleName(`${name}の定義・ランキングを見る`);
     }
   });
 
@@ -724,6 +761,9 @@ describe('監査後の表示契約', () => {
     await waitFor(() => expect(chartedKeys()).toEqual(['wage', 'unemployment']));
     toggleTile(/有効求人倍率/);
     expect(tile(/有効求人倍率/)).toHaveAttribute('aria-disabled', 'true');
+    expect(valueTile('有効求人倍率')).toHaveTextContent('単位は2種類まで');
+    expect(tile(/有効求人倍率/)).toHaveAccessibleDescription('単位は2種類まで');
+    expect(trackNavClickMock).not.toHaveBeenCalled();
     expect(chartedKeys()).toEqual(['wage', 'unemployment']);
   });
   it('章の詳細図が同じ系列を示す場合、タイルから二重fetchしない', async () => {

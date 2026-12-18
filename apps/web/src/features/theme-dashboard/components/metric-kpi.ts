@@ -64,7 +64,7 @@ export interface MetricKpi {
   officialNationalSeries?: { year: number; value: number }[];
   /** 選択中都道府県の値をまだ取得中 (都道府県選択時のみ意味を持つ) */
   isLoading: boolean;
-  /** 全国の値 (公式の全国の系列の最新の値)。無い指標は undefined (47 県の平均を代わりに作らない) */
+  /** 全国の値 (県と比べる場合は同じ観測時点、全国のページは最新)。無い場合は undefined */
   nationalValue?: number;
   /**
    * 桁の多い値を読める単位に寄せる倍率と単位 (「113,039,852千円」→「1,130億円」)。寄せない指標は undefined。

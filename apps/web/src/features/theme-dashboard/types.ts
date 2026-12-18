@@ -126,6 +126,10 @@ export interface ThemeIndicatorData {
    * 全国のページは値を出さない (47 県の平均で埋めない。2026-10-31)
    */
   nationalValue?: number;
+  /** 全国の最新値の観測時点。都道府県の最新年とは異なる場合がある。 */
+  nationalYearName?: string;
+  /** 県の最新観測と同じ時点の全国値。該当する行が無ければ比較しない。 */
+  nationalComparison?: { yearCode: string; value: number };
   /**
    * 各年の 47 都道府県の単純平均。全国の値ではない (表示するときは「都道府県平均」と呼ぶ)。
    * 県の系列が取れない指標の推移の代わりに使う。

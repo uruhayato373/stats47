@@ -92,11 +92,10 @@ for (const target of [
         await selected.click();
         await expect(selected).toHaveAttribute('aria-pressed', 'true');
         await expect(colorGroup.locator('button[aria-pressed="true"]')).toHaveCount(1);
-        const styles = await selected.evaluate(el => {
-          const style = getComputedStyle(el);
-          return { height: el.getBoundingClientRect().height, background: style.backgroundColor, color: style.color, font: style.fontSize };
-        });
-        if (width < 640) expect(styles.height).toBeGreaterThanOrEqual(44);
+        // 押下直後のアニメーションが終わってから実際のタップ領域を測る。
+        if (width < 640) {
+          await expect.poll(() => selected.evaluate(el => el.getBoundingClientRect().height)).toBeGreaterThanOrEqual(44);
+        }
         if (width >= 640 && target.calculation) {
           const calculation = page.locator('[aria-label="計算方法"] button[aria-pressed="true"]');
           const expectedStyle = await calculation.evaluate(el => {
@@ -135,3 +134,26 @@ for (const target of [
     }
   });
 }
+
+test('スマホの地域選択で全国順位を保ち、閉じると選択ボタンへ戻る', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/ranking/total-population');
+  const picker = page.getByRole('combobox', { name: '都道府県を選んで順位と値を見る' });
+  const table = page.getByRole('tab', { name: '表', exact: true });
+  await table.click();
+  expect((await table.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  await picker.click();
+  const option = page.getByRole('option', { name: /^東京都（[0-9]+位）$/ });
+  const rank = (await option.innerText()).match(/[0-9]+位/)![0];
+  await option.click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.getByRole('heading', { name: '東京都' })).toBeVisible();
+  await expect(dialog.getByText(rank, { exact: true })).toBeVisible();
+  await expect(page).toHaveURL(/pref=13/);
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(picker).toBeFocused();
+  await expect(table).toHaveAttribute('aria-selected', 'true');
+  await expect(page).not.toHaveURL(/pref=/);
+});

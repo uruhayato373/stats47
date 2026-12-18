@@ -17,15 +17,16 @@ export type RankingDataRow = RankingValue & {
  */
 export function buildRankingRows(rankingValues: (StatsSchema | RankingValue)[] | null | undefined): RankingDataRow[] {
   if (!rankingValues) return [];
-  const statistics = computeRankingStats(rankingValues);
 
   const validItems: StatsSchema[] = [];
   for (const item of rankingValues) {
-    if (!isNationalAreaCode(item.areaCode)) {
+    // 欠測をゼロとして順位付けすると、負の値より上位になり偏差値も付いてしまう。
+    if (!isNationalAreaCode(item.areaCode) && Number.isFinite(item.value)) {
       validItems.push(item);
     }
   }
 
+  const statistics = computeRankingStats(validItems);
   return rankByValue(validItems).map((item) => {
     let deviationValue: number | null = null;
     if (statistics && statistics.hasVariation) {

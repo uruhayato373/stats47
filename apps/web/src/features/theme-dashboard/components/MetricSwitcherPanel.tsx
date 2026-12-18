@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 
 import dynamic from 'next/dynamic';
 
@@ -86,7 +86,14 @@ const cacheKey = (metricKey: string, areaCode: string) =>
  * (GEO-SCOPE-SEPARATION-01 WP2)。
  */
 type ChartState =
-  | { kind: 'chart'; data: LineChartData; leftDomain?: [number,number]; rightDomain?: [number,number]; hasComparison: boolean }
+  | {
+      kind: 'chart';
+      data: LineChartData;
+      leftDomain?: [number, number];
+      rightDomain?: [number, number];
+      hasComparison: boolean;
+      notices: string[];
+    }
   | { kind: 'single-year'; yearName: string }
   | { kind: 'none' };
 
@@ -183,14 +190,12 @@ function emptyMessage(state: ChartState): string {
 }
 
 /**
- * 指標カード 1 枚 — 指標ごとの数値タイル (StatTile の格子) + 凡例で系列を選ぶ折れ線のパネル。
+ * 指標カード 1 枚 — 指標ごとの数値タイル (StatTile の格子) で系列を選ぶ折れ線のパネル。
  *
- * 2026-10-29 に、値を見せる役割と系列を選ぶ役割を分けた (旧: 値付きタイル自体がチェックボックス)。値は
- * テーマ全体で同じ数値タイル (MetricStatTile)、選択はチャートの凡例 (ChartLegend の切り替え) が持つ。
  * 1 グループ = 1 枚で、1 ページに複数枚が並ぶ (編成は ThemeCatalog.metricGroups が SSOT)。
  *
  * ★有効指標が 2 件以上のグループ専用 (2026-09-17)。1 件しか残らないグループは
- *   選択の凡例を持たない `SingleMetricCard` が描く。ここでは「最後の 1 本を外せない」
+ *   切り替え操作を持たない `SingleMetricCard` が描く。ここでは「最後の 1 本を外せない」
  *   ロックは残す (2 件以上から 1 本に絞った状態の話であり、1 件グループとは別)。
  *
  * 設計上の約束と理由:
@@ -214,6 +219,7 @@ export function MetricSwitcherPanel({
   defaultCheckedKeys,
   seriesColors,
 }: MetricSwitcherPanelProps) {
+  const chartId = useId();
   // 推移に出す地域はページの地域そのもの (県のページは県、全国のページは全国。2026-10-31 オーナー決定)
   const trendCode = selectedPrefectureCode;
   const trendAreaName = areaName;
@@ -363,6 +369,8 @@ export function MetricSwitcherPanel({
     };
 
     const lines: LineChartData['lines'] = [];
+    // 凡例を省いても、県の値の下に全国や平均の線を描く場合はその対象を明記する。
+    const notices: string[] = [];
     const single = checkedMetrics.length === 1 ? checkedMetrics[0] : null;
     let maxPoints = 0;
     const singleYears = new Set<string>();
@@ -398,6 +406,7 @@ export function MetricSwitcherPanel({
         const nationalPoints = nationalResult?.points ?? [];
         if (nationalPoints.length > 0) {
           points = nationalPoints;
+          notices.push(`${label}は${nationalSeriesName(nationalResult)}の推移です。`);
           name = single
             ? nationalSeriesName(nationalResult)
             : `${label}（${nationalSeriesName(nationalResult)}）`;
@@ -408,11 +417,15 @@ export function MetricSwitcherPanel({
             value: p.value,
           }));
           // 47 県平均を「全国」と称さない (実数系は全国値の 1/47 になる)
+          notices.push(`${label}は都道府県平均の推移です。`);
           name = single ? '都道府県平均' : `${label}（平均）`;
         }
       }
 
-      if (points.length === 0) continue;
+      if (points.length === 0) {
+        if (!trendCode || areaResult) notices.push(`${label}の推移データはありません。`);
+        continue;
+      }
       for (const p of points) put(p.year, p.yearName, key, p.value);
       if (points.length > maxPoints) maxPoints = points.length;
       if (points.length === 1) singleYears.add(points[0].yearName);
@@ -480,6 +493,7 @@ export function MetricSwitcherPanel({
       leftDomain: metricSeriesDomain(data, lines.filter(line=>line.yAxis !== 'right').map(line=>line.dataKey), selectMetricDomainPolicy(checkedMetrics.filter(metric=>axisOf.get(metric.metricKey)!=='right').map(metric=>metric.trendDomain))),
       rightDomain: metricSeriesDomain(data, lines.filter(line=>line.yAxis === 'right').map(line=>line.dataKey), selectMetricDomainPolicy(checkedMetrics.filter(metric=>axisOf.get(metric.metricKey)==='right').map(metric=>metric.trendDomain))),
       hasComparison,
+      notices,
       data: {
         xAxisKey: 'year',
         data,
@@ -555,15 +569,12 @@ export function MetricSwitcherPanel({
   for (const m of metrics) {
     const checked = checkedSet.has(m.metricKey);
     if (checked && isLastChecked) {
-      disabledReasons.set(m.metricKey, '最後の 1 指標は外せません（別の指標を選ぶと外せます）');
+      disabledReasons.set(m.metricKey, '最後の1つは外せません');
     } else if (
       !checked &&
       withinTwoAxes([...checkedMetrics, m]).length <= checkedMetrics.length
     ) {
-      disabledReasons.set(
-        m.metricKey,
-        '同時に表示できる単位は2種類までです。他の指標を外すと選択できます'
-      );
+      disabledReasons.set(m.metricKey, '単位は2種類まで');
     }
   }
 
@@ -599,6 +610,7 @@ export function MetricSwitcherPanel({
                   ? undefined
                   : {
                       pressed: checkedSet.has(m.metricKey),
+                      chartId,
                       color: colorOf.get(m.metricKey) ?? getChartColor(0),
                       disabledReason: disabledReasons.get(m.metricKey),
                       onToggle: () => toggle(m.metricKey, !checkedSet.has(m.metricKey)),
@@ -609,31 +621,36 @@ export function MetricSwitcherPanel({
         </StatTileGrid>
         {!summaryOnly && (
           <ChartPanel
+            id={chartId}
             footer={
-              <div className="flex flex-col gap-1">
-                {/* 注記は図の周りに文章で置かず、Sheet の先頭に入れる (見本のチャートのカード。2026-11-01) */}
-                <div className="flex justify-end">
-                  <SourcesSheet
-                    trigger="icon"
-                    groups={[
-                      ...(annotation ? [{ notes: [annotation], sources: [], rankings: [] }] : []),
-                      ...metricSourceGroups(metrics, tabLabels),
-                    ]}
-                  />
-                </div>
+              <div className="flex justify-end">
+                <SourcesSheet
+                  trigger="button"
+                  groups={[
+                    ...(annotation ? [{ notes: [annotation], sources: [], rankings: [] }] : []),
+                    ...metricSourceGroups(metrics, tabLabels),
+                  ]}
+                />
               </div>
             }
           >
             {isLoadingSeries ? (
               <ChartLoading height={CHART_HEIGHT} />
             ) : chartState.kind === 'chart' ? (
-              <LineChartClient
-                chartData={chartState.data}
-                yDomain={chartState.leftDomain}
-                rightYDomain={chartState.rightDomain}
-                // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
-                hideLegend={!chartState.hasComparison}
-              />
+              <>
+                {chartState.notices.length > 0 && (
+                  <p className="text-xs text-muted-foreground" role="status">
+                    {chartState.notices.join('')}
+                  </p>
+                )}
+                <LineChartClient
+                  chartData={chartState.data}
+                  yDomain={chartState.leftDomain}
+                  rightYDomain={chartState.rightDomain}
+                  // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
+                  hideLegend={!chartState.hasComparison}
+                />
+              </>
             ) : (
               <p className="text-xs text-muted-foreground">
                 {emptyMessage(chartState)}
