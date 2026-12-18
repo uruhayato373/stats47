@@ -236,8 +236,11 @@ export default function RevenuePage() {
               {d.pageSurfaces.weeks[0]}〜{d.pageSurfaces.weeks.at(-1)} の {d.pageSurfaces.weeks.length} 週・GA4 の AdSense
               連携・全世界。合計 ¥{d.pageSurfaces.total.revenue_yen.toLocaleString()} / {d.pageSurfaces.total.page_views.toLocaleString()} PV。
               収益の総額は上の AdSense の値を使い、この表は掲載面どうしの比較に使う。同じ数字は npm run adsense:surfaces で出る。
+              {d.pageSurfaces.search.missingWeeks.length === 0
+                ? ` 検索は GSC のページ別 (確定 7 日・同じ週) で、クリック ${Number(d.pageSurfaces.search.clicks).toLocaleString()} / 表示 ${Number(d.pageSurfaces.search.impressions).toLocaleString()}。収益とは母集団が違うので割らない。`
+                : ` 検索は ${d.pageSurfaces.search.missingWeeks.join("・")} のページ別の写しが無いので出していない (未取得)。`}
             </p>
-            <DataTable columns={["掲載面", "ページ種別", "PV", "広告の表示", "収益 (円)", "構成比 (%)", "1,000 PV あたり (円)"]}>
+            <DataTable columns={["掲載面", "ページ種別", "PV", "広告の表示", "収益 (円)", "構成比 (%)", "1,000 PV あたり (円)", "検索クリック", "検索の表示"]}>
               {d.pageSurfaces.rows.map((r) => (
                 <Row key={r.surface}>
                   <Cell nowrap>{r.label}</Cell>
@@ -247,6 +250,8 @@ export default function RevenuePage() {
                   <Cell nowrap>{r.revenue_yen.toLocaleString()}</Cell>
                   <Cell nowrap muted>{r.revenue_share === "" ? "—" : r.revenue_share}</Cell>
                   <Cell nowrap muted>{r.revenue_per_1000_pv === "" ? "— (PV なし)" : r.revenue_per_1000_pv}</Cell>
+                  <Cell nowrap muted>{r.search_clicks === undefined ? "未取得" : r.search_clicks.toLocaleString()}</Cell>
+                  <Cell nowrap muted>{r.search_impressions === undefined ? "未取得" : r.search_impressions.toLocaleString()}</Cell>
                 </Row>
               ))}
             </DataTable>

@@ -13,7 +13,7 @@ import {
   classifyPageSurface,
   classifyPageType,
 } from "../page-type.mjs";
-import { buildPageSurfaceRows, buildPageTypeRows, markdownPageSurfaceSection, summarizePageSurfaceWindow, upsertPageSurfaceHistory, PAGE_SURFACE_LABELS } from "../lib/adsense-page-types.mjs";
+import { attachSearchToPageSurfaces, buildPageSurfaceRows, buildPageTypeRows, markdownPageSurfaceSection, summarizePageSurfaceWindow, upsertPageSurfaceHistory, PAGE_SURFACE_LABELS } from "../lib/adsense-page-types.mjs";
 
 const slug = readdirSync(new URL("../../../../../data/themes/catalogs/", import.meta.url)).find((f) => f.endsWith(".json")).slice(0, -5);
 
@@ -111,4 +111,26 @@ test("直近 N 週の合算は、足りない週を 0 で埋めず、履歴が�
   assert.equal(sum.total.revenue_yen, 46);
   assert.equal(sum.rows.find((r) => r.surface === "geo-data").revenue_per_1000_pv, "");
   assert.deepEqual(summarizePageSurfaceWindow(history.filter((r) => r.week === "2026-W49"), 4).weeks, ["2026-W49"]);
+});
+
+test("検索実績は掲載面ごとに足し、写しの無い週があれば 0 にせず欠けた週を返す", () => {
+  const history = upsertPageSurfaceHistory(
+    upsertPageSurfaceHistory(null, "2026-W48", buildPageSurfaceRows([{ pagePath: "/ranking/a", screenPageViews: "10", totalAdRevenue: "1" }])),
+    "2026-W49", buildPageSurfaceRows([{ pagePath: "/ranking/a", screenPageViews: "10", totalAdRevenue: "1" }]));
+  const sum = summarizePageSurfaceWindow(history, 4);
+  const pages = (n) => [
+    { page: "https://stats47.jp/municipalities/ranking/x", clicks: String(n), impressions: "100" },
+    { page: "https://stats47.jp/municipalities/ranking/x/13", clicks: "1", impressions: "5" },
+    { page: "https://stats47.jp/ranking/a?norm=per-capita", clicks: "2", impressions: "9" },
+  ];
+  const partial = attachSearchToPageSurfaces(sum, { "2026-W49": pages(3) });
+  assert.deepEqual(partial.search, { missingWeeks: ["2026-W48"], clicks: "", impressions: "" });
+  assert.equal(partial.rows[0].search_clicks, undefined);
+  const full = attachSearchToPageSurfaces(sum, { "2026-W48": pages(3), "2026-W49": pages(4) });
+  const by = Object.fromEntries(full.rows.map((r) => [r.surface, [r.search_clicks, r.search_impressions]]));
+  assert.deepEqual(by["muni-ranking-national"], [7, 200]);
+  assert.deepEqual(by["muni-ranking-pref"], [2, 10]);
+  assert.deepEqual(by["pref-ranking"], [4, 18]);
+  assert.deepEqual(by.survey, [0, 0]);
+  assert.deepEqual([full.search.clicks, full.search.impressions], [13, 228]);
 });

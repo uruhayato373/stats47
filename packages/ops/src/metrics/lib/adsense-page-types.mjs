@@ -10,7 +10,7 @@
  * - 国で絞らない (AdSense の収益は全世界で、絞ると合計が AdSense の画面と合わなくなる)。PV も同じ条件の GA4 の値。
  * - クリックは週に数十回なので、ページ種別の判断には 1,000 PV あたりの収益を使う (クリック率は参考)。
  */
-import { aggregateByPageSurface, aggregateByPageType, PAGE_SURFACES, PAGE_SURFACE_VERSION, PAGE_TYPES } from "../page-type.mjs";
+import { aggregateByPageSurface, aggregateByPageType, classifyPageSurface, PAGE_SURFACES, PAGE_SURFACE_PARENT, PAGE_SURFACE_VERSION, PAGE_TYPES } from "../page-type.mjs";
 
 export const PAGE_TYPES_SNAPSHOT_FILE = "page-types.csv";
 export const PAGE_TYPES_HISTORY_FILE = "history-page-types.csv";
@@ -162,6 +162,47 @@ export function summarizePageSurfaceWindow(historyRows, weekCount = 4) {
     }))
     .sort((x, y) => y.revenue_yen - x.revenue_yen || (x.surface < y.surface ? -1 : 1));
   return { weeks, total: { page_views: total.page_views, revenue_yen: round(total.revenue_yen, 2) }, rows };
+}
+
+/**
+ * 掲載面の合算 (summarizePageSurfaceWindow の結果) に、同じ週の検索実績 (GSC のページ別・確定 7 日) を掲載面ごとに足す。
+ * pagesByWeek は { [week]: [{ page, clicks, impressions }] }。対象の週が 1 つでも欠けたら検索の列は埋めず、
+ * search.missingWeeks に欠けた週を返す (欠けた週を 0 として足さない)。
+ * 収益は GA4 (全世界)、検索は GSC のページ単位の集計で母集団が違うので、割り算の列は作らない。
+ */
+export function attachSearchToPageSurfaces(summary, pagesByWeek) {
+  if (!summary) return summary;
+  const missingWeeks = summary.weeks.filter((w) => !Array.isArray(pagesByWeek?.[w]));
+  if (missingWeeks.length > 0) return { ...summary, search: { missingWeeks, clicks: "", impressions: "" } };
+  const acc = new Map();
+  for (const w of summary.weeks) {
+    for (const r of pagesByWeek[w]) {
+      let path;
+      try {
+        path = new URL(r.page).pathname;
+      } catch {
+        path = String(r.page ?? "");
+      }
+      const key = classifyPageSurface(path);
+      const a = acc.get(key) ?? { clicks: 0, impressions: 0 };
+      a.clicks += Number(r.clicks) || 0;
+      a.impressions += Number(r.impressions) || 0;
+      acc.set(key, a);
+    }
+  }
+  const known = new Set(summary.rows.map((r) => r.surface));
+  const extra = [...acc.keys()].filter((k) => !known.has(k)).map((surface) => ({
+    surface, page_type: PAGE_SURFACE_PARENT[surface], label: PAGE_SURFACE_LABELS[surface] ?? surface,
+    page_type_label: PAGE_TYPE_LABELS[PAGE_SURFACE_PARENT[surface]] ?? "", page_views: 0, ad_impressions: 0, ad_clicks: 0,
+    revenue_yen: 0, revenue_share: "", revenue_per_1000_pv: "",
+  }));
+  const rows = [...summary.rows, ...extra].map((r) => ({
+    ...r,
+    search_clicks: acc.get(r.surface)?.clicks ?? 0,
+    search_impressions: acc.get(r.surface)?.impressions ?? 0,
+  }));
+  const total = [...acc.values()].reduce((t, a) => ({ clicks: t.clicks + a.clicks, impressions: t.impressions + a.impressions }), { clicks: 0, impressions: 0 });
+  return { ...summary, rows, search: { missingWeeks: [], ...total } };
 }
 
 /** その週の掲載面の表 (Markdown の行)。履歴に週が無ければ空配列 (未取得を 0 円の表にしない) */
