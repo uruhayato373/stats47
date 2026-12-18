@@ -159,7 +159,7 @@ test('予約の関門は、認証・権限・国内集計・リンクの実機�
     { account: { ...account, permissions: { publish: 'ok', insights: 'error' } } },
     { inboundEnd: null },
     { inboundEnd: '2026-12-05' },
-    { slots }, // 実機確認の記録が無い
+    { slots: slots.map((s) => ({ ...s, profileCheckedAt: null })) }, // 実機確認の記録が無い (実データには 2026-12-18 に記録が入ったので消して確かめる)
     { slots: checked.map((s) => (s.post.id === 1200 ? { ...s, profileCheckedAt: '2027-01-22T10:00:00+09:00' } : s)) }, // 配信より後の確認
   ];
   for (const over of closed) assert.equal(gate(over).ok, false, JSON.stringify(Object.keys(over)));

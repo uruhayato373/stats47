@@ -17,7 +17,8 @@ test("M01 で見落とした純付加価値額は「製造」と市区町村で�
   const metric = readMetric("manufacturing-net-value-added-private");
   const [hit] = selectMetrics([metric], { terms: ["製造"], level: "city" });
   assert.equal(hit?.key, "manufacturing-net-value-added-private");
-  assert.deepEqual(hit.matched, ["title"]);
+  // 2026-12-18: 題名の重複を解くため「民営・製造業」を内訳 (subtitle) に移したので、内訳で拾う
+  assert.deepEqual(hit.matched, ["subtitle"]);
   assert.deepEqual(hit.entities, ["city"]);
   assert.deepEqual({ first: hit.years.first, last: hit.years.last, count: hit.years.count }, { first: 2020, last: 2020, count: 1 });
   assert.equal(hit.isActive, true);
