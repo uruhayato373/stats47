@@ -65,6 +65,16 @@ describe('ResponsiveArticleImage', () => {
     expect(container.querySelector('picture')?.className).not.toContain('dark:hidden');
   });
 
+  it('旧記事で暗色版とスマホ版が両方欠けても、元の図と代替テキストを残す', () => {
+    const { container } = render(<ResponsiveArticleImage src="data/mosha-ranking.svg" alt="猛暑日の日数" />);
+    fireEvent.error(screen.getAllByAltText('猛暑日の日数')[1]);
+    expect(mobileSource(container)).not.toBeNull();
+    fireEvent.error(screen.getByAltText('猛暑日の日数'));
+    expect(mobileSource(container)).toBeNull();
+    expect(container.querySelector('picture')?.className).not.toContain('dark:hidden');
+    expect(screen.getByAltText('猛暑日の日数').getAttribute('src')).toContain('data/mosha-ranking.svg');
+  });
+
   it('対象外の図は切り替えない', () => {
     const { container } = render(<ResponsiveArticleImage src="data/golf-flow.svg" alt="流れ図" />);
 
