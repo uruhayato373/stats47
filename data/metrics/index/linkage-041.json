@@ -703,10 +703,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:security-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:security-workers-from2010",
           "kind": "ranking"
         }
@@ -741,10 +737,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:security-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:security-workers-upto2005",
           "kind": "ranking"
@@ -914,10 +906,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:self-employed-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:self-employed-count",
           "kind": "ranking"
@@ -1561,10 +1549,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:senior-club-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:senior-club-count",
           "kind": "ranking"
         }
@@ -1599,10 +1583,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:senior-club-members",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:senior-club-members",
           "kind": "ranking"
@@ -1861,10 +1841,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:serious-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:serious-crime-arrestees",
           "kind": "ranking"
         }
@@ -1899,10 +1875,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:serious-crime-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:serious-crime-clearance-count",
           "kind": "ranking"
@@ -2172,10 +2144,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:service-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:service-workers-from2010",
           "kind": "ranking"
         }
@@ -2210,10 +2178,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:service-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:service-workers-upto2005",
           "kind": "ranking"
@@ -2250,10 +2214,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:severely-disabled-children-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:severely-disabled-children-facility-capacity",
           "kind": "ranking"
         }
@@ -2288,10 +2248,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:severely-disabled-children-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:severely-disabled-children-facility-count",
           "kind": "ranking"
@@ -3529,10 +3485,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sewerage-treatment-area-population",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sewerage-treatment-area-population",
           "kind": "ranking"
         }
@@ -3568,10 +3520,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sex-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sex-crime-arrestees",
           "kind": "ranking"
         }
@@ -3606,10 +3554,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sex-crime-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sex-crime-clearance-count",
           "kind": "ranking"
@@ -4420,10 +4364,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:share-of-national-population",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:share-of-national-population",
           "kind": "ranking"
         }
@@ -4494,10 +4434,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sharing-household-members",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sharing-household-members",
           "kind": "ranking"
         }
@@ -4532,10 +4468,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sharing-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sharing-households",
           "kind": "ranking"
@@ -5751,10 +5683,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:short-stay-care-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:short-stay-care-capacity",
           "kind": "ranking"
         }
@@ -5789,10 +5717,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:short-stay-care-office-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:short-stay-care-office-count",
           "kind": "ranking"
@@ -5829,10 +5753,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:short-stay-care-staff-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:short-stay-care-staff-count",
           "kind": "ranking"
         }
@@ -5867,10 +5787,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:short-stay-care-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:short-stay-care-users",
           "kind": "ranking"
@@ -5907,10 +5823,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:short-stay-recuperation-office-count-geriatric-health-facility",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:short-stay-recuperation-office-count-geriatric-health-facility",
           "kind": "ranking"
         }
@@ -5945,10 +5857,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:short-stay-recuperation-office-count-medical-facility",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:short-stay-recuperation-office-count-medical-facility",
           "kind": "ranking"
@@ -5985,10 +5893,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:short-stay-recuperation-users-geriatric-health-facility",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:short-stay-recuperation-users-geriatric-health-facility",
           "kind": "ranking"
         }
@@ -6023,10 +5927,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:short-stay-recuperation-users-medical-facility",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:short-stay-recuperation-users-medical-facility",
           "kind": "ranking"
@@ -6863,10 +6763,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:side-job-workers-commercial-farms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:side-job-workers-commercial-farms",
           "kind": "ranking"
         }
@@ -6901,10 +6797,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:side-job-workers-mainly-regular-employment-commercial-farms",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:side-job-workers-mainly-regular-employment-commercial-farms",
           "kind": "ranking"
@@ -6941,10 +6833,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:side-job-workers-mainly-seasonal-work-commercial-farms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:side-job-workers-mainly-seasonal-work-commercial-farms",
           "kind": "ranking"
         }
@@ -6979,10 +6867,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:side-job-workers-mainly-self-employed-commercial-farms",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:side-job-workers-mainly-self-employed-commercial-farms",
           "kind": "ranking"

@@ -298,10 +298,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:violence-incidents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:violence-incidents",
           "kind": "ranking"
         }
@@ -337,10 +333,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:violent-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:violent-crime-arrestees",
           "kind": "ranking"
         }
@@ -375,10 +367,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:violent-crime-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:violent-crime-clearance-count",
           "kind": "ranking"
@@ -648,10 +636,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:visual-impairment-teachers-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:visual-impairment-teachers-public",
           "kind": "ranking"
         }
@@ -721,10 +705,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-education-cost-per-student",
           "kind": "ranking"
         }
@@ -759,10 +739,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-agriculture-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-agriculture-related",
           "kind": "ranking"
@@ -799,10 +775,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-students-business-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-students-business-related",
           "kind": "ranking"
         }
@@ -837,10 +809,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-clothing-home-economics-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-clothing-home-economics-related",
           "kind": "ranking"
@@ -877,10 +845,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-students-culture-liberal-arts-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-students-culture-liberal-arts-related",
           "kind": "ranking"
         }
@@ -915,10 +879,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-education-welfare-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-education-welfare-related",
           "kind": "ranking"
@@ -955,10 +915,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-students-general-course",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-students-general-course",
           "kind": "ranking"
         }
@@ -993,10 +949,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-hygiene-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-hygiene-related",
           "kind": "ranking"
@@ -1033,10 +985,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-students-industry-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-students-industry-related",
           "kind": "ranking"
         }
@@ -1071,10 +1019,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-medical-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-medical-related",
           "kind": "ranking"
@@ -1111,10 +1055,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:vocational-school-students-specialized-course",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:vocational-school-students-specialized-course",
           "kind": "ranking"
         }
@@ -1149,10 +1089,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:vocational-school-students-upper-secondary-course",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:vocational-school-students-upper-secondary-course",
           "kind": "ranking"
@@ -1223,10 +1159,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:voluntary-auto-insurance-claims-paid-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:voluntary-auto-insurance-claims-paid-amount",
           "kind": "ranking"
         }
@@ -1261,10 +1193,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:voluntary-auto-insurance-claims-paid-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:voluntary-auto-insurance-claims-paid-count",
           "kind": "ranking"
@@ -1301,10 +1229,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:voluntary-auto-insurance-contract-vehicles",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:voluntary-auto-insurance-contract-vehicles",
           "kind": "ranking"
         }
@@ -1336,10 +1260,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:voluntary-auto-insurance-penetration-passenger-injury",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:voluntary-auto-insurance-penetration-passenger-injury",
           "kind": "ranking"
@@ -1374,10 +1294,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:voluntary-auto-insurance-premiums",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:voluntary-auto-insurance-premiums",
           "kind": "ranking"
@@ -3780,10 +3696,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:water-quality-test-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:water-quality-test-count",
           "kind": "ranking"
         }
@@ -5212,10 +5124,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:welfare-commissioner-consultation-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:welfare-commissioner-consultation-count",
           "kind": "ranking"
         }
@@ -5282,10 +5190,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:welfare-commissioner-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:welfare-commissioner-count",
           "kind": "ranking"
@@ -5847,10 +5751,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:welfare-office-public-assistance-application-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:welfare-office-public-assistance-application-count",
           "kind": "ranking"
@@ -7431,10 +7331,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:wholesale-inventory-value",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:wholesale-inventory-value",
           "kind": "ranking"

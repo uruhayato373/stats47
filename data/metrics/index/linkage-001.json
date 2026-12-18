@@ -3094,10 +3094,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:apartment-with-elevator-non-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:apartment-with-elevator-non-wooden",
           "kind": "ranking"
         }
@@ -3132,10 +3128,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:apparel-retail-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:apparel-retail-floor-area",
           "kind": "ranking"
@@ -3235,10 +3227,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:apparel-retail-stores-establishment-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:apparel-retail-stores-establishment-census",
           "kind": "ranking"
@@ -5349,10 +5337,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:assessed-total-land-area-field",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:assessed-total-land-area-field",
           "kind": "ranking"
         }
@@ -5384,10 +5368,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:assessed-total-land-area-forest",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:assessed-total-land-area-forest",
           "kind": "ranking"
@@ -5421,10 +5401,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:assessed-total-land-area-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:assessed-total-land-area-other",
           "kind": "ranking"
         }
@@ -5456,10 +5432,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:assessed-total-land-area-paddy",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:assessed-total-land-area-paddy",
           "kind": "ranking"
@@ -5493,10 +5465,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:assessed-total-land-area-ranch",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:assessed-total-land-area-ranch",
           "kind": "ranking"
         }
@@ -5528,10 +5496,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:assessed-total-land-area-wasteland",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:assessed-total-land-area-wasteland",
           "kind": "ranking"
@@ -5833,10 +5797,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:assistant-nurse-count",
           "kind": "ranking"
         }
@@ -6122,10 +6082,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:athletics-stadium-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:athletics-stadium-count-private",
           "kind": "ranking"
         }
@@ -6382,10 +6338,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:autistic-children-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:autistic-children-facility-count",
           "kind": "ranking"
         }
@@ -6420,10 +6372,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:auto-bicycle-retail-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:auto-bicycle-retail-floor-area",
           "kind": "ranking"
@@ -10978,10 +10926,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:avg-general-household-size",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:avg-general-household-size",
           "kind": "ranking"

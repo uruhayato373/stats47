@@ -61,10 +61,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:building-fire-damage-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:building-fire-damage-amount",
           "kind": "ranking"
         }
@@ -166,10 +162,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:bullying-recognized-cases",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:bullying-recognized-cases",
           "kind": "ranking"
         }
@@ -204,10 +196,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:bullying-resolved-cases",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:bullying-resolved-cases",
           "kind": "ranking"
@@ -4304,10 +4292,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:campground-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:campground-count-private",
           "kind": "ranking"
         }
@@ -7318,10 +7302,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:cemetery-park-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:cemetery-park-count",
           "kind": "ranking"
         }
@@ -8590,10 +8570,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-abuse-consultation-cases-age-0-2",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-abuse-consultation-cases-age-0-2",
           "kind": "ranking"
         }
@@ -8628,10 +8604,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:child-abuse-consultation-cases-age-13-15",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:child-abuse-consultation-cases-age-13-15",
           "kind": "ranking"
@@ -8668,10 +8640,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-abuse-consultation-cases-age-16-18",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-abuse-consultation-cases-age-16-18",
           "kind": "ranking"
         }
@@ -8706,10 +8674,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:child-abuse-consultation-cases-age-3-6",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:child-abuse-consultation-cases-age-3-6",
           "kind": "ranking"
@@ -8746,10 +8710,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-abuse-consultation-cases-age-7-12",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-abuse-consultation-cases-age-7-12",
           "kind": "ranking"
         }
@@ -8784,10 +8744,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:child-care-home-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:child-care-home-capacity",
           "kind": "ranking"
@@ -8824,10 +8780,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-care-home-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-care-home-count",
           "kind": "ranking"
         }
@@ -8863,10 +8815,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-care-home-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-care-home-residents",
           "kind": "ranking"
         }
@@ -8901,10 +8849,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:child-care-home-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:child-care-home-staff-count-fulltime",
           "kind": "ranking"
@@ -9981,10 +9925,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:child-welfare-facility-count-basic-excl-nursery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
           "kind": "ranking"
         }
@@ -10051,10 +9991,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
           "kind": "ranking"
@@ -10627,10 +10563,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:children-self-reliance-support-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:children-self-reliance-support-facility-count",
           "kind": "ranking"
         }
@@ -10666,10 +10598,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:children-self-reliance-support-facility-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:children-self-reliance-support-facility-residents",
           "kind": "ranking"
         }
@@ -10704,10 +10632,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:children-self-reliance-support-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:children-self-reliance-support-facility-staff-count-fulltime",
           "kind": "ranking"

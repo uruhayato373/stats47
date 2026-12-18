@@ -358,10 +358,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:long-term-care-insurance-benefit-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:long-term-care-insurance-benefit-amount",
           "kind": "ranking"
         }
@@ -396,10 +392,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:long-term-care-insurance-benefit-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:long-term-care-insurance-benefit-count",
           "kind": "ranking"
@@ -436,10 +428,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:long-term-care-medical-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:long-term-care-medical-facility-capacity",
           "kind": "ranking"
         }
@@ -474,10 +462,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:long-term-care-medical-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:long-term-care-medical-facility-count",
           "kind": "ranking"
@@ -546,10 +530,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:long-term-care-medical-facility-inpatients",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:long-term-care-medical-facility-inpatients",
           "kind": "ranking"
         }
@@ -585,10 +565,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:long-term-care-medical-facility-staff-fulltime",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:long-term-care-medical-facility-staff-fulltime",
           "kind": "ranking"
         }
@@ -623,10 +599,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:long-term-ill-children-care-guidance-count-health-center",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:long-term-ill-children-care-guidance-count-health-center",
           "kind": "ranking"
@@ -1173,10 +1145,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:low-birth-weight-births-under-2500g",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:low-birth-weight-births-under-2500g",
           "kind": "ranking"
         }
@@ -1642,10 +1610,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:lung-cancer-screening-recipients-workplace",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:lung-cancer-screening-recipients-workplace",
           "kind": "ranking"
@@ -2369,10 +2333,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-meeting-guided-housing-standard",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-meeting-guided-housing-standard",
           "kind": "ranking"
         }
@@ -2407,10 +2367,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-meeting-guided-housing-standard-couple-only",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-meeting-guided-housing-standard-couple-only",
           "kind": "ranking"
@@ -2447,10 +2403,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-meeting-guided-housing-standard-couple-with-minor-and-elderly",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-meeting-guided-housing-standard-couple-with-minor-and-elderly",
           "kind": "ranking"
         }
@@ -2485,10 +2437,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-meeting-guided-housing-standard-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-meeting-guided-housing-standard-owner-occupied",
           "kind": "ranking"
@@ -2525,10 +2473,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-meeting-guided-housing-standard-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-meeting-guided-housing-standard-rented",
           "kind": "ranking"
         }
@@ -2563,10 +2507,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-meeting-minimum-housing-standard",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-meeting-minimum-housing-standard",
           "kind": "ranking"
@@ -2603,10 +2543,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-meeting-minimum-housing-standard-couple-only",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-meeting-minimum-housing-standard-couple-only",
           "kind": "ranking"
         }
@@ -2641,10 +2577,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-meeting-minimum-housing-standard-couple-with-minor-and-elderly",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-meeting-minimum-housing-standard-couple-with-minor-and-elderly",
           "kind": "ranking"
@@ -2681,10 +2613,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-meeting-minimum-housing-standard-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-meeting-minimum-housing-standard-owner-occupied",
           "kind": "ranking"
         }
@@ -2719,10 +2647,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-meeting-minimum-housing-standard-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-meeting-minimum-housing-standard-rented",
           "kind": "ranking"
@@ -3149,10 +3073,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-owning-current-site",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-owning-current-site",
           "kind": "ranking"
         }
@@ -3187,10 +3107,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-owning-other-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-owning-other-dwelling",
           "kind": "ranking"
@@ -3227,10 +3143,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-owning-other-residential-land",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-owning-other-residential-land",
           "kind": "ranking"
         }
@@ -3266,10 +3178,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:main-households-owning-other-residential-land-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:main-households-owning-other-residential-land-owner-occupied",
           "kind": "ranking"
         }
@@ -3304,10 +3212,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-households-owning-other-residential-land-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-households-owning-other-residential-land-rented",
           "kind": "ranking"
@@ -3585,10 +3489,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:main-road-length",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:main-road-length",
           "kind": "ranking"
@@ -3901,10 +3801,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:maintenance-operators",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:maintenance-operators",
           "kind": "ranking"
@@ -4519,10 +4415,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:male-parttime-wage-upto2019",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:male-parttime-wage-upto2019",
           "kind": "ranking"
         }
@@ -4592,10 +4484,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:male-parttime-workers-count-upto2019",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:male-parttime-workers-count-upto2019",
           "kind": "ranking"
@@ -5145,10 +5033,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:managerial-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:managerial-workers-from2010",
           "kind": "ranking"
         }
@@ -5183,10 +5067,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:managerial-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:managerial-workers-upto2005",
           "kind": "ranking"

@@ -362,10 +362,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:miscellaneous-school-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:miscellaneous-school-education-cost-per-student",
           "kind": "ranking"
         }
@@ -441,10 +437,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:miscellaneous-school-students-agriculture-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:miscellaneous-school-students-agriculture-related",
           "kind": "ranking"
         }
@@ -479,10 +471,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:miscellaneous-school-students-business-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:miscellaneous-school-students-business-related",
           "kind": "ranking"
@@ -519,10 +507,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:miscellaneous-school-students-culture-liberal-arts-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:miscellaneous-school-students-culture-liberal-arts-related",
           "kind": "ranking"
         }
@@ -557,10 +541,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:miscellaneous-school-students-education-welfare-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:miscellaneous-school-students-education-welfare-related",
           "kind": "ranking"
@@ -597,10 +577,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:miscellaneous-school-students-home-economics-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:miscellaneous-school-students-home-economics-related",
           "kind": "ranking"
         }
@@ -635,10 +611,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:miscellaneous-school-students-hygiene-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:miscellaneous-school-students-hygiene-related",
           "kind": "ranking"
@@ -675,10 +647,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:miscellaneous-school-students-industry-related",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:miscellaneous-school-students-industry-related",
           "kind": "ranking"
         }
@@ -713,10 +681,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:miscellaneous-school-students-medical-related",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:miscellaneous-school-students-medical-related",
           "kind": "ranking"
@@ -2172,10 +2136,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:monthly-active-job-openings-general-annual-total",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:monthly-active-job-openings-general-annual-total",
           "kind": "ranking"
         }
@@ -2210,10 +2170,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:monthly-active-job-seekers-general-annual-total",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:monthly-active-job-seekers-general-annual-total",
           "kind": "ranking"
@@ -3574,10 +3530,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:mother-child-households-in-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:mother-child-households-in-dwellings",
           "kind": "ranking"
         }
@@ -3612,10 +3564,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:mother-child-support-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:mother-child-support-facility-count",
           "kind": "ranking"
@@ -3652,10 +3600,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:mother-child-support-facility-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:mother-child-support-facility-residents",
           "kind": "ranking"
         }
@@ -3690,10 +3634,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:mother-child-support-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:mother-child-support-facility-staff-count-fulltime",
           "kind": "ranking"
@@ -5243,10 +5183,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:multipurpose-sports-ground-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:multipurpose-sports-ground-count-private",
           "kind": "ranking"
         }
@@ -5281,10 +5217,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:multipurpose-sports-ground-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:multipurpose-sports-ground-count-public",
           "kind": "ranking"
@@ -6532,10 +6464,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:museum-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:museum-facility-count",
           "kind": "ranking"
         }
@@ -6570,10 +6498,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:museum-like-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:museum-like-facility-count",
           "kind": "ranking"
@@ -6828,10 +6752,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:museum-staff",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:museum-staff",
           "kind": "ranking"
         }
@@ -6866,10 +6786,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:museum-staff-full-time",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:museum-staff-full-time",
           "kind": "ranking"

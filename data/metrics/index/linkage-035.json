@@ -4233,10 +4233,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:postal-life-insurance-in-force-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:postal-life-insurance-in-force-amount",
           "kind": "ranking"
         }
@@ -4271,10 +4267,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:postal-life-insurance-new-contract-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:postal-life-insurance-new-contract-count",
           "kind": "ranking"
@@ -5234,10 +5226,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:precipitation-annual",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:precipitation-annual",
           "kind": "ranking"
         }
@@ -5269,10 +5257,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:precipitation-days-annual",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:precipitation-days-annual",
           "kind": "ranking"
@@ -7895,10 +7879,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prefectural-inhabitant-tax",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prefectural-inhabitant-tax",
           "kind": "ranking"
         }
@@ -8657,10 +8637,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prefectural-tax-assessed-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prefectural-tax-assessed-amount",
           "kind": "ranking"
         }
@@ -8694,10 +8670,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prefectural-tax-collected-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prefectural-tax-collected-amount",
           "kind": "ranking"
@@ -8960,10 +8932,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:pregnancy-notification-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:pregnancy-notification-count",
           "kind": "ranking"
         }
@@ -8998,10 +8966,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prenatal-postnatal-health-guidance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prenatal-postnatal-health-guidance-count",
           "kind": "ranking"
@@ -9038,10 +9002,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prenatal-postnatal-health-guidance-count-municipality",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prenatal-postnatal-health-guidance-count-municipality",
           "kind": "ranking"
         }
@@ -9077,10 +9037,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prenatal-postnatal-home-visit-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prenatal-postnatal-home-visit-count",
           "kind": "ranking"
         }
@@ -9115,10 +9071,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prenatal-postnatal-home-visit-count-municipality",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prenatal-postnatal-home-visit-count-municipality",
           "kind": "ranking"
@@ -9336,10 +9288,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:primary-industry-employees-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -9413,10 +9361,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:primary-industry-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:primary-industry-establishments-establishment-enterprise-census",
           "kind": "ranking"

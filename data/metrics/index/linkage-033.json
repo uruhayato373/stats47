@@ -3568,10 +3568,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:persons-with-subjective-symptoms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:persons-with-subjective-symptoms",
           "kind": "ranking"
         }
@@ -3688,10 +3684,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:pharmaceutical-company-pharmacist-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:pharmaceutical-company-pharmacist-count",
           "kind": "ranking"
@@ -4505,10 +4497,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:pharmacy-free-municipality-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:pharmacy-free-municipality-count",
           "kind": "ranking"
         }
@@ -4543,10 +4531,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:pharmacy-pharmacist-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:pharmacy-pharmacist-count",
           "kind": "ranking"
@@ -4620,10 +4604,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physical-disability-certificates-hearing-balance",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physical-disability-certificates-hearing-balance",
           "kind": "ranking"
         }
@@ -4658,10 +4638,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physical-disability-certificates-internal",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physical-disability-certificates-internal",
           "kind": "ranking"
@@ -4963,10 +4939,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physical-disability-certificates-limb",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physical-disability-certificates-limb",
           "kind": "ranking"
         }
@@ -5002,10 +4974,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physical-disability-certificates-speech-mastication",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physical-disability-certificates-speech-mastication",
           "kind": "ranking"
         }
@@ -5040,10 +5008,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physical-disability-certificates-visual",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physical-disability-certificates-visual",
           "kind": "ranking"
@@ -5479,10 +5443,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physical-disability-teachers-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physical-disability-teachers-public",
           "kind": "ranking"
         }
@@ -5772,10 +5732,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physically-disabled-children-care-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physically-disabled-children-care-facility-count",
           "kind": "ranking"
         }
@@ -5810,10 +5766,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physically-disabled-children-care-facility-residents",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physically-disabled-children-care-facility-residents",
           "kind": "ranking"
@@ -5850,10 +5802,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physically-disabled-children-care-guidance-count-health-center",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physically-disabled-children-care-guidance-count-health-center",
           "kind": "ranking"
         }
@@ -5888,10 +5836,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physically-disabled-children-day-facility-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physically-disabled-children-day-facility-capacity",
           "kind": "ranking"
@@ -5928,10 +5872,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physically-disabled-children-day-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physically-disabled-children-day-facility-count",
           "kind": "ranking"
         }
@@ -5967,10 +5907,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physically-disabled-children-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physically-disabled-children-facility-count",
           "kind": "ranking"
         }
@@ -6005,10 +5941,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physically-disabled-job-placement-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physically-disabled-job-placement-count",
           "kind": "ranking"
@@ -6084,10 +6016,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -6122,10 +6050,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
           "kind": "ranking"

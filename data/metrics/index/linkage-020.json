@@ -4970,10 +4970,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-care-service-benefit-cost",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-care-service-benefit-cost",
           "kind": "ranking"
         }
@@ -5009,10 +5005,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-care-service-benefit-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-care-service-benefit-count",
           "kind": "ranking"
         }
@@ -5046,10 +5038,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-care-service-benefit-payment",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-care-service-benefit-payment",
           "kind": "ranking"
@@ -5086,10 +5074,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-care-support-office-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-care-support-office-count",
           "kind": "ranking"
         }
@@ -5124,10 +5108,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-care-support-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-care-support-users",
           "kind": "ranking"
@@ -5602,10 +5582,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-helper-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-helper-count",
           "kind": "ranking"
@@ -6381,10 +6357,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-visit-bathing-office-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-visit-bathing-office-count",
           "kind": "ranking"
         }
@@ -6419,10 +6391,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-visit-bathing-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-visit-bathing-users",
           "kind": "ranking"
@@ -6459,10 +6427,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-visit-care-office-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-visit-care-office-count",
           "kind": "ranking"
         }
@@ -6497,10 +6461,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-visit-care-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-visit-care-users",
           "kind": "ranking"
@@ -6537,10 +6497,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:home-visit-nursing-station-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:home-visit-nursing-station-count",
           "kind": "ranking"
         }
@@ -6575,10 +6531,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:home-visit-nursing-station-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:home-visit-nursing-station-users",
           "kind": "ranking"
@@ -7000,10 +6952,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -7125,10 +7073,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-bed-count-public-interest-medical-institutions",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-bed-count-public-interest-medical-institutions",
           "kind": "ranking"
         }
@@ -7163,10 +7107,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-bed-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-bed-count-public-medical-institutions",
           "kind": "ranking"
@@ -7203,10 +7143,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-count-100-199-beds",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-count-100-199-beds",
           "kind": "ranking"
         }
@@ -7241,10 +7177,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-count-20-49-beds",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-count-20-49-beds",
           "kind": "ranking"
@@ -7281,10 +7213,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-count-200-299-beds",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-count-200-299-beds",
           "kind": "ranking"
         }
@@ -7320,10 +7248,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-count-300plus-beds",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-count-300plus-beds",
           "kind": "ranking"
         }
@@ -7358,10 +7282,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-count-50-99-beds",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-count-50-99-beds",
           "kind": "ranking"
@@ -7445,10 +7365,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-count-public-interest-medical-institutions",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-count-public-interest-medical-institutions",
           "kind": "ranking"
         }
@@ -7483,10 +7399,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-count-public-medical-institutions",
           "kind": "ranking"
@@ -7523,10 +7435,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-dentist-count-fulltime",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-dentist-count-fulltime",
           "kind": "ranking"
         }
@@ -7561,10 +7469,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-nurse-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-nurse-count",
           "kind": "ranking"
@@ -7601,10 +7505,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hospital-pharmacist-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hospital-pharmacist-count",
           "kind": "ranking"
         }
@@ -7639,10 +7539,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hospital-physician-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hospital-physician-count-fulltime",
           "kind": "ranking"
@@ -8558,10 +8454,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:household-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:household-members-with-65plus",
           "kind": "ranking"

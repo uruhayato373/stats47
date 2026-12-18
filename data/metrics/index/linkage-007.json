@@ -5487,10 +5487,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dance-hall-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dance-hall-count-private",
           "kind": "ranking"
         }
@@ -5525,10 +5521,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dance-hall-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dance-hall-count-public",
           "kind": "ranking"
@@ -5565,10 +5557,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:day-rehabilitation-office-count-geriatric-health-facility",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:day-rehabilitation-office-count-geriatric-health-facility",
           "kind": "ranking"
         }
@@ -5603,10 +5591,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:day-rehabilitation-office-count-medical-facility",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:day-rehabilitation-office-count-medical-facility",
           "kind": "ranking"
@@ -5643,10 +5627,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:day-rehabilitation-users-geriatric-health-facility",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:day-rehabilitation-users-geriatric-health-facility",
           "kind": "ranking"
         }
@@ -5681,10 +5661,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:day-rehabilitation-users-medical-facility",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:day-rehabilitation-users-medical-facility",
           "kind": "ranking"
@@ -5721,10 +5697,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:day-service-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:day-service-capacity",
           "kind": "ranking"
         }
@@ -5759,10 +5731,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:day-service-office-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:day-service-office-count",
           "kind": "ranking"
@@ -5799,10 +5767,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:day-service-staff-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:day-service-staff-count",
           "kind": "ranking"
         }
@@ -5837,10 +5801,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:day-service-users",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:day-service-users",
           "kind": "ranking"
@@ -6598,10 +6558,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:deaf-children-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:deaf-children-facility-count",
           "kind": "ranking"
@@ -7863,10 +7819,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:deaths-digestive-diseases",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:deaths-digestive-diseases",
           "kind": "ranking"
         }
@@ -7901,10 +7853,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:deaths-heart-disease-excl-hypertensive",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:deaths-heart-disease-excl-hypertensive",
           "kind": "ranking"
@@ -8432,10 +8380,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:deaths-infectious-parasitic-diseases",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:deaths-infectious-parasitic-diseases",
           "kind": "ranking"
         }
@@ -8736,10 +8680,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:deaths-malignant-neoplasms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:deaths-malignant-neoplasms",
           "kind": "ranking"
         }
@@ -9001,10 +8941,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:deaths-pregnancy-childbirth-puerperium",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:deaths-pregnancy-childbirth-puerperium",
           "kind": "ranking"
         }
@@ -9040,10 +8976,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:deaths-respiratory-diseases",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:deaths-respiratory-diseases",
           "kind": "ranking"
         }
@@ -9078,10 +9010,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:deaths-tuberculosis",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:deaths-tuberculosis",
           "kind": "ranking"
@@ -10654,10 +10582,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-checkup-guidance-person-days-infants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-checkup-guidance-person-days-infants",
           "kind": "ranking"
         }
@@ -10693,10 +10617,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-checkup-guidance-person-days-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-checkup-guidance-person-days-other",
           "kind": "ranking"
         }
@@ -10731,10 +10651,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-checkup-guidance-person-days-pregnant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-checkup-guidance-person-days-pregnant",
           "kind": "ranking"
@@ -10838,10 +10754,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-checkup-person-days-infants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-checkup-person-days-infants",
           "kind": "ranking"
         }
@@ -10877,10 +10789,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-checkup-person-days-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-checkup-person-days-other",
           "kind": "ranking"
         }
@@ -10915,10 +10823,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-checkup-person-days-pregnant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-checkup-person-days-pregnant",
           "kind": "ranking"

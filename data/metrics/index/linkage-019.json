@@ -970,10 +970,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:health-checkup-recipients-health-center",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:health-checkup-recipients-health-center",
           "kind": "ranking"
         }
@@ -1008,10 +1004,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:health-checkup-recipients-lifestyle-diseases",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:health-checkup-recipients-lifestyle-diseases",
           "kind": "ranking"
@@ -1048,10 +1040,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:health-checkup-recipients-municipality",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:health-checkup-recipients-municipality",
           "kind": "ranking"
         }
@@ -1086,10 +1074,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:health-checkup-recipients-tuberculosis",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:health-checkup-recipients-tuberculosis",
           "kind": "ranking"
@@ -1234,10 +1218,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:health-impairment-teachers-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:health-impairment-teachers-public",
           "kind": "ranking"
@@ -2795,10 +2775,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:hearing-impaired-infant-day-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:hearing-impaired-infant-day-facility-count",
           "kind": "ranking"
         }
@@ -2833,10 +2809,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:hearing-impairment-teachers-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:hearing-impairment-teachers-public",
           "kind": "ranking"
@@ -4316,10 +4288,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-classes-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-classes-public",
           "kind": "ranking"
         }
@@ -4573,10 +4541,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-correspondence-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-correspondence-education-cost-per-student",
           "kind": "ranking"
@@ -4852,10 +4816,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-count-combined",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-count-combined",
           "kind": "ranking"
         }
@@ -4890,10 +4850,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-count-daytime-course",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-count-daytime-course",
           "kind": "ranking"
@@ -4930,10 +4886,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-count-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-count-national",
           "kind": "ranking"
         }
@@ -4968,10 +4920,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-count-part-time-course",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-count-part-time-course",
           "kind": "ranking"
@@ -5274,10 +5222,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-count-private",
           "kind": "ranking"
         }
@@ -5313,10 +5257,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-count-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-count-public",
           "kind": "ranking"
         }
@@ -5348,10 +5288,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-daytime-course-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-daytime-course-education-cost-per-student",
           "kind": "ranking"
@@ -5510,10 +5446,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-graduates",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-graduates",
           "kind": "ranking"
         }
@@ -5548,10 +5480,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-graduates-advancing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-graduates-advancing",
           "kind": "ranking"
@@ -5588,10 +5516,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-graduates-advancing-to-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-graduates-advancing-to-junior-college",
           "kind": "ranking"
         }
@@ -5626,10 +5550,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-graduates-advancing-to-university",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-graduates-advancing-to-university",
           "kind": "ranking"
@@ -5666,10 +5586,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-graduates-employed",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-graduates-employed",
           "kind": "ranking"
         }
@@ -5704,10 +5620,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-graduates-employed-in-prefecture",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-graduates-employed-in-prefecture",
           "kind": "ranking"
@@ -5744,10 +5656,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-graduates-entering-vocational-school",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-graduates-entering-vocational-school",
           "kind": "ranking"
         }
@@ -5782,10 +5690,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-graduates-homemaker-overseas-or-undecided",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-graduates-homemaker-overseas-or-undecided",
           "kind": "ranking"
@@ -6084,10 +5988,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-graduates-wishing-to-advance-new-graduates",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-graduates-wishing-to-advance-new-graduates",
           "kind": "ranking"
         }
@@ -6184,10 +6084,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-part-time-course-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-part-time-course-education-cost-per-student",
           "kind": "ranking"
         }
@@ -6270,10 +6166,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-students-correspondence",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-students-correspondence",
           "kind": "ranking"
         }
@@ -6308,10 +6200,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-students-daytime-course",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-students-daytime-course",
           "kind": "ranking"
@@ -6348,10 +6236,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-students-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-students-national",
           "kind": "ranking"
         }
@@ -6386,10 +6270,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-students-part-time-course",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-students-part-time-course",
           "kind": "ranking"
@@ -6458,10 +6338,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-students-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-students-private",
           "kind": "ranking"
         }
@@ -6496,10 +6372,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-students-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-students-public",
           "kind": "ranking"
@@ -6790,10 +6662,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-teachers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-teachers",
           "kind": "ranking"
         }
@@ -6829,10 +6697,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:high-school-teachers-school-nurse",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:high-school-teachers-school-nurse",
           "kind": "ranking"
         }
@@ -6867,10 +6731,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-tuition-aid-recipients",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:high-school-tuition-aid-recipients",
           "kind": "ranking"
@@ -7215,10 +7075,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:historical-park-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:historical-park-count",
           "kind": "ranking"

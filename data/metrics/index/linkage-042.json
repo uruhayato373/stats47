@@ -183,10 +183,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:single-household-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:single-household-members-with-65plus",
           "kind": "ranking"
         }
@@ -689,10 +685,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:single-households-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:single-households-with-65plus",
           "kind": "ranking"
@@ -2812,10 +2804,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:single-mother-households-not-in-labor-force",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:single-mother-households-not-in-labor-force",
           "kind": "ranking"
         }
@@ -2850,10 +2838,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:single-mother-households-unemployed",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:single-mother-households-unemployed",
           "kind": "ranking"
@@ -4322,10 +4306,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:site-area-per-dwelling-detached",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:site-area-per-dwelling-detached",
           "kind": "ranking"
         }
@@ -4357,10 +4337,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:site-area-per-dwelling-detached-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:site-area-per-dwelling-detached-owner-occupied",
           "kind": "ranking"
@@ -4394,10 +4370,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:site-area-per-dwelling-row-house",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:site-area-per-dwelling-row-house",
           "kind": "ranking"
         }
@@ -4429,10 +4401,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:site-area-per-dwelling-row-house-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:site-area-per-dwelling-row-house-owner-occupied",
           "kind": "ranking"
@@ -4538,10 +4506,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sixth-industry-entities-farm-direct-sales-outlets",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sixth-industry-entities-farm-direct-sales-outlets",
           "kind": "ranking"
         }
@@ -4575,10 +4539,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sixth-industry-sales-farm-direct-sales-outlets",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sixth-industry-sales-farm-direct-sales-outlets",
           "kind": "ranking"
@@ -5295,10 +5255,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:small-scale-nursery-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:small-scale-nursery-count",
           "kind": "ranking"
         }
@@ -5334,10 +5290,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:small-scale-nursery-enrolled-children",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:small-scale-nursery-enrolled-children",
           "kind": "ranking"
         }
@@ -5372,10 +5324,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:small-waterworks-served-population",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:small-waterworks-served-population",
           "kind": "ranking"
@@ -6263,10 +6211,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:social-education-staff",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:social-education-staff",
           "kind": "ranking"
         }
@@ -6301,10 +6245,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:social-education-staff-full-time",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:social-education-staff-full-time",
           "kind": "ranking"
@@ -6341,10 +6281,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:social-education-supervisors",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:social-education-supervisors",
           "kind": "ranking"
         }
@@ -6379,10 +6315,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:social-education-supervisors-full-time",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:social-education-supervisors-full-time",
           "kind": "ranking"
@@ -6994,10 +6926,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:social-sports-staff",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:social-sports-staff",
           "kind": "ranking"
         }
@@ -7032,10 +6960,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:social-sports-staff-full-time",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:social-sports-staff-full-time",
           "kind": "ranking"
@@ -7185,10 +7109,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:social-welfare-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:social-welfare-facility-count",
           "kind": "ranking"
         }
@@ -7223,10 +7143,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:social-welfare-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:social-welfare-facility-staff-count-fulltime",
           "kind": "ranking"
@@ -8699,10 +8615,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-law-offense-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-law-offense-arrestees",
           "kind": "ranking"
         }
@@ -8737,10 +8649,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-classes-elementary-division-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-classes-elementary-division-public",
           "kind": "ranking"
@@ -8777,10 +8685,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-classes-high-school-division-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-classes-high-school-division-public",
           "kind": "ranking"
         }
@@ -8815,10 +8719,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-classes-junior-high-division-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-classes-junior-high-division-public",
           "kind": "ranking"
@@ -8855,10 +8755,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-classes-kindergarten-division-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-classes-kindergarten-division-public",
           "kind": "ranking"
         }
@@ -8893,10 +8789,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-classes-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-classes-public",
           "kind": "ranking"
@@ -8933,10 +8825,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-count",
           "kind": "ranking"
         }
@@ -8972,10 +8860,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-count-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-count-public",
           "kind": "ranking"
         }
@@ -9007,10 +8891,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-education-cost-per-student",
           "kind": "ranking"
@@ -9085,10 +8965,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-high-school-division-graduates-advancing-to-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-junior-college",
           "kind": "ranking"
         }
@@ -9123,10 +8999,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-high-school-division-graduates-advancing-to-university",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-university",
           "kind": "ranking"
@@ -9163,10 +9035,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-students-elementary-division-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-students-elementary-division-public",
           "kind": "ranking"
         }
@@ -9201,10 +9069,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-students-high-school-division-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-students-high-school-division-public",
           "kind": "ranking"

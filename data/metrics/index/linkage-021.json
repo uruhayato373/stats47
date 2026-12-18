@@ -978,10 +978,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:households-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -1937,10 +1933,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:households-with-65plus-relatives-only",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:households-with-65plus-relatives-only",
           "kind": "ranking"
@@ -4640,10 +4632,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:immigration-control-act-referral-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:immigration-control-act-referral-count",
           "kind": "ranking"
         }
@@ -4678,10 +4666,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:immigration-control-act-referral-persons",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:immigration-control-act-referral-persons",
           "kind": "ranking"
@@ -5015,10 +4999,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:in-prefecture-graduates-entering-in-prefecture-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-junior-college",
           "kind": "ranking"
         }
@@ -5053,10 +5033,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:in-prefecture-graduates-entering-in-prefecture-university",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:in-prefecture-graduates-entering-in-prefecture-university",
           "kind": "ranking"
@@ -5093,10 +5069,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:in-prefecture-graduates-entering-other-prefecture-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-junior-college",
           "kind": "ranking"
         }
@@ -5131,10 +5103,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:in-prefecture-graduates-entering-other-prefecture-university",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:in-prefecture-graduates-entering-other-prefecture-university",
           "kind": "ranking"
@@ -5825,10 +5793,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:income-from-outside-prefecture-real",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:income-from-outside-prefecture-real",
           "kind": "ranking"
@@ -8032,10 +7996,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:industrial-water-volume-freshwater",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:industrial-water-volume-freshwater",
           "kind": "ranking"
         }
@@ -8067,10 +8027,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:industrial-water-volume-seawater",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:industrial-water-volume-seawater",
           "kind": "ranking"
@@ -8437,10 +8393,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:infant-health-guidance-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:infant-health-guidance-count",
           "kind": "ranking"
         }
@@ -8475,10 +8427,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:infant-health-guidance-count-health-center",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:infant-health-guidance-count-health-center",
           "kind": "ranking"
@@ -8515,10 +8463,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:infant-health-guidance-count-municipality",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:infant-health-guidance-count-municipality",
           "kind": "ranking"
         }
@@ -8553,10 +8497,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:infant-home-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:infant-home-capacity",
           "kind": "ranking"
@@ -8593,10 +8533,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:infant-home-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:infant-home-count",
           "kind": "ranking"
         }
@@ -8631,10 +8567,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:infant-home-residents",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:infant-home-residents",
           "kind": "ranking"
@@ -8671,10 +8603,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:infant-home-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:infant-home-staff-count-fulltime",
           "kind": "ranking"
         }
@@ -8710,10 +8638,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:infant-home-visit-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:infant-home-visit-count",
           "kind": "ranking"
         }
@@ -8748,10 +8672,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:infant-home-visit-count-municipality",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:infant-home-visit-count-municipality",
           "kind": "ranking"
@@ -9017,10 +8937,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:infectious-disease-bed-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:infectious-disease-bed-count",
           "kind": "ranking"
@@ -10550,10 +10466,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:inn-hotel-rooms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:inn-hotel-rooms",
           "kind": "ranking"
         }
@@ -10589,10 +10501,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:inns-hotels",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:inns-hotels",
           "kind": "ranking"
         }
@@ -10627,10 +10535,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:inpatient-days-general-hospital",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:inpatient-days-general-hospital",
           "kind": "ranking"

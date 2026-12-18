@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-pupils-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-pupils-public",
           "kind": "ranking"
         }
@@ -68,10 +64,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-pupils-single-grade-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-pupils-single-grade-public",
           "kind": "ranking"
@@ -108,10 +100,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-pupils-special-needs-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-pupils-special-needs-public",
           "kind": "ranking"
         }
@@ -146,10 +134,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-returnee-pupils",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-returnee-pupils",
           "kind": "ranking"
@@ -506,10 +490,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-teachers-school-nurse",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-teachers-school-nurse",
           "kind": "ranking"
@@ -1757,10 +1737,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:emergency-medical-system-hospital-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:emergency-medical-system-hospital-count",
           "kind": "ranking"
         }
@@ -1796,10 +1772,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:emigrants-japanese",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:emigrants-japanese",
           "kind": "ranking"
         }
@@ -1834,10 +1806,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:emotionally-disturbed-children-short-term-treatment-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:emotionally-disturbed-children-short-term-treatment-facility-count",
           "kind": "ranking"
@@ -2988,10 +2956,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-accommodation-food-services-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-accommodation-food-services-from2010",
           "kind": "ranking"
         }
@@ -3026,10 +2990,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-agriculture-forestry-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
           "kind": "ranking"
@@ -3066,10 +3026,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-agriculture-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-agriculture-upto2005",
           "kind": "ranking"
         }
@@ -3104,10 +3060,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-agriculture-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-agriculture-upto2005",
           "kind": "ranking"
@@ -3144,10 +3096,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-compound-services-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-compound-services-upto2005",
           "kind": "ranking"
         }
@@ -3182,10 +3130,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-construction-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-construction-upto2005",
           "kind": "ranking"
@@ -3222,10 +3166,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-eating-lodging-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-eating-lodging-upto2005",
           "kind": "ranking"
         }
@@ -3260,10 +3200,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-education-learning-support-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-education-learning-support-upto2005",
           "kind": "ranking"
@@ -3300,10 +3236,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-finance-insurance-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-finance-insurance-upto2005",
           "kind": "ranking"
         }
@@ -3338,10 +3270,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-fishery-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
           "kind": "ranking"
@@ -3378,10 +3306,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-forestry-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
           "kind": "ranking"
         }
@@ -3416,10 +3340,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-information-communication-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
           "kind": "ranking"
@@ -3456,10 +3376,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-manufacturing-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
           "kind": "ranking"
         }
@@ -3494,10 +3410,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-medical-welfare-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-medical-welfare-upto2005",
           "kind": "ranking"
@@ -3534,10 +3446,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-mining-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-mining-upto2005",
           "kind": "ranking"
         }
@@ -3572,10 +3480,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-public-administration-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-public-administration-upto2005",
           "kind": "ranking"
@@ -3612,10 +3516,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-real-estate-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-real-estate-upto2005",
           "kind": "ranking"
         }
@@ -3650,10 +3550,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-services-nec-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-services-nec-upto2005",
           "kind": "ranking"
@@ -3690,10 +3586,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-transport-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-transport-upto2005",
           "kind": "ranking"
         }
@@ -3728,10 +3620,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-unclassifiable-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-unclassifiable-upto2005",
           "kind": "ranking"
@@ -3768,10 +3656,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-utilities-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-by-workplace-utilities-upto2005",
           "kind": "ranking"
         }
@@ -3806,10 +3690,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-by-workplace-wholesale-retail-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-by-workplace-wholesale-retail-upto2005",
           "kind": "ranking"
@@ -3846,10 +3726,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-compound-services-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-compound-services-from2010",
           "kind": "ranking"
         }
@@ -3884,10 +3760,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-construction-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-construction-from2010",
           "kind": "ranking"
@@ -3924,10 +3796,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-construction-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-construction-upto2005",
           "kind": "ranking"
         }
@@ -3962,10 +3830,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-eating-lodging-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-eating-lodging-upto2005",
           "kind": "ranking"
@@ -4002,10 +3866,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-education-learning-support-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-education-learning-support-from2010",
           "kind": "ranking"
         }
@@ -4040,10 +3900,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-education-learning-support-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-education-learning-support-upto2005",
           "kind": "ranking"
@@ -4127,10 +3983,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-finance-insurance-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-finance-insurance-from2010",
           "kind": "ranking"
         }
@@ -4165,10 +4017,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-finance-insurance-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-finance-insurance-upto2005",
           "kind": "ranking"
@@ -4205,10 +4053,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-fishery-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-fishery-from2010",
           "kind": "ranking"
         }
@@ -4243,10 +4087,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-fishery-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-fishery-upto2005",
           "kind": "ranking"
@@ -4283,10 +4123,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-forestry-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-forestry-upto2005",
           "kind": "ranking"
         }
@@ -4321,10 +4157,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-information-communication-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-information-communication-from2010",
           "kind": "ranking"
@@ -4361,10 +4193,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-information-communication-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-information-communication-upto2005",
           "kind": "ranking"
         }
@@ -4399,10 +4227,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-living-related-entertainment-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-living-related-entertainment-from2010",
           "kind": "ranking"
@@ -4533,10 +4357,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-manufacturing-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-manufacturing-from2010",
           "kind": "ranking"
         }
@@ -4571,10 +4391,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-manufacturing-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-manufacturing-upto2005",
           "kind": "ranking"
@@ -4611,10 +4427,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-medical-welfare-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-medical-welfare-from2010",
           "kind": "ranking"
         }
@@ -4649,10 +4461,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-medical-welfare-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-medical-welfare-upto2005",
           "kind": "ranking"
@@ -4689,10 +4497,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-mining-quarrying-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-mining-quarrying-from2010",
           "kind": "ranking"
         }
@@ -4727,10 +4531,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-mining-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-mining-upto2005",
           "kind": "ranking"
@@ -4814,10 +4614,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-public-administration-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-public-administration-from2010",
           "kind": "ranking"
         }
@@ -4852,10 +4648,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-public-administration-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-public-administration-upto2005",
           "kind": "ranking"
@@ -4892,10 +4684,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-real-estate-leasing-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-real-estate-leasing-from2010",
           "kind": "ranking"
         }
@@ -4930,10 +4718,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-real-estate-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-real-estate-upto2005",
           "kind": "ranking"
@@ -4970,10 +4754,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-scientific-research-professional-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-scientific-research-professional-from2010",
           "kind": "ranking"
         }
@@ -5008,10 +4788,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-services-nec-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-services-nec-from2010",
           "kind": "ranking"
@@ -5048,10 +4824,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-services-nec-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-services-nec-upto2005",
           "kind": "ranking"
         }
@@ -5086,10 +4858,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-services-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-services-upto2005",
           "kind": "ranking"
@@ -5126,10 +4894,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-transport-postal-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-transport-postal-from2010",
           "kind": "ranking"
         }
@@ -5164,10 +4928,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-transport-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-transport-upto2005",
           "kind": "ranking"
@@ -5204,10 +4964,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-unclassifiable-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-unclassifiable-from2010",
           "kind": "ranking"
         }
@@ -5242,10 +4998,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-unclassifiable-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-unclassifiable-upto2005",
           "kind": "ranking"
@@ -5282,10 +5034,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-utilities-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-utilities-from2010",
           "kind": "ranking"
         }
@@ -5320,10 +5068,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-utilities-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-utilities-upto2005",
           "kind": "ranking"
@@ -5407,10 +5151,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employed-persons-wholesale-retail-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employed-persons-wholesale-retail-from2010",
           "kind": "ranking"
         }
@@ -5445,10 +5185,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-wholesale-retail-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
           "kind": "ranking"
@@ -5531,10 +5267,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-within-prefecture",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employed-persons-within-prefecture",
           "kind": "ranking"

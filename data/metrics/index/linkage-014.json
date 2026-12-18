@@ -297,10 +297,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-incident-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-incident-count",
           "kind": "ranking"
         }
@@ -399,10 +395,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-insurance-claims-paid-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-insurance-claims-paid-amount",
           "kind": "ranking"
         }
@@ -437,10 +429,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-insurance-claims-paid-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-insurance-claims-paid-count",
           "kind": "ranking"
@@ -540,10 +528,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-insurance-housing-general-claims-paid-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount",
           "kind": "ranking"
         }
@@ -578,10 +562,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-insurance-housing-general-claims-paid-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-insurance-housing-general-claims-paid-count",
           "kind": "ranking"
@@ -618,10 +598,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-insurance-housing-general-new-contract-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-insurance-housing-general-new-contract-count",
           "kind": "ranking"
         }
@@ -657,10 +633,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-insurance-housing-general-new-contract-count-1-year",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-insurance-housing-general-new-contract-count-1-year",
           "kind": "ranking"
         }
@@ -694,10 +666,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-insurance-housing-general-new-contract-insured-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-insurance-housing-general-new-contract-insured-amount",
           "kind": "ranking"
@@ -734,10 +702,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-insurance-new-contract-count-1-year",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-insurance-new-contract-count-1-year",
           "kind": "ranking"
         }
@@ -771,10 +735,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-insurance-new-contract-insured-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-insurance-new-contract-insured-amount",
           "kind": "ranking"
@@ -810,10 +770,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-insurance-new-contracts",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-insurance-new-contracts",
           "kind": "ranking"
@@ -7929,10 +7885,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fixed-asset-tax-prefectural-tax",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fixed-asset-tax-prefectural-tax",
           "kind": "ranking"
         }
@@ -9780,10 +9732,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-household-company-housing",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-household-company-housing",
           "kind": "ranking"
         }
@@ -9815,10 +9763,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-household-corporation-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-household-corporation-rented",
           "kind": "ranking"
@@ -9852,10 +9796,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-household-general-households-in-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-household-general-households-in-dwellings",
           "kind": "ranking"
         }
@@ -9887,10 +9827,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-household-main-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-household-main-households",
           "kind": "ranking"
@@ -9924,10 +9860,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-household-mother-child-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-household-mother-child-households",
           "kind": "ranking"
         }
@@ -9959,10 +9891,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-household-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-household-owner-occupied",
           "kind": "ranking"
@@ -9996,10 +9924,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-household-private-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-household-private-rented",
           "kind": "ranking"
         }
@@ -10031,10 +9955,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-household-public-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-household-public-rented",
           "kind": "ranking"
@@ -10068,10 +9988,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-person-company-housing",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-person-company-housing",
           "kind": "ranking"
         }
@@ -10103,10 +10019,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-person-corporation-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-person-corporation-rented",
           "kind": "ranking"
@@ -10140,10 +10052,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-person-elderly-couple-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-person-elderly-couple-households",
           "kind": "ranking"
         }
@@ -10175,10 +10083,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-person-elderly-single-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-person-elderly-single-households",
           "kind": "ranking"
@@ -10212,10 +10116,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-person-general-households-in-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-person-general-households-in-dwellings",
           "kind": "ranking"
         }
@@ -10247,10 +10147,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-person-main-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-person-main-households",
           "kind": "ranking"
@@ -10284,10 +10180,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-person-mother-child-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-person-mother-child-households",
           "kind": "ranking"
         }
@@ -10319,10 +10211,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-person-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-person-owner-occupied",
           "kind": "ranking"
@@ -10356,10 +10244,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:floor-area-per-person-private-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:floor-area-per-person-private-rented",
           "kind": "ranking"
         }
@@ -10391,10 +10275,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-area-per-person-public-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:floor-area-per-person-public-rented",
           "kind": "ranking"

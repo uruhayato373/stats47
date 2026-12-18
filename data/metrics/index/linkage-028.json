@@ -306,10 +306,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:national-medical-expenses-general-inpatient",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:national-medical-expenses-general-inpatient",
           "kind": "ranking"
         }
@@ -344,10 +340,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:national-medical-expenses-general-outpatient",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:national-medical-expenses-general-outpatient",
           "kind": "ranking"
         }
@@ -381,10 +373,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:national-medical-expenses-medical-outpatient",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:national-medical-expenses-medical-outpatient",
           "kind": "ranking"
@@ -464,10 +452,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:national-pension-beneficiary-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:national-pension-beneficiary-count",
           "kind": "ranking"
         }
@@ -501,10 +485,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:national-pension-benefit-total-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:national-pension-benefit-total-amount",
           "kind": "ranking"
@@ -541,10 +521,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:national-pension-category1-insured-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:national-pension-category1-insured-count",
           "kind": "ranking"
         }
@@ -579,10 +555,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:national-pension-category3-insured-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:national-pension-category3-insured-count",
           "kind": "ranking"
@@ -718,10 +690,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:national-pension-insured-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:national-pension-insured-count",
           "kind": "ranking"
@@ -1042,10 +1010,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:national-tax-assessed-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:national-tax-assessed-amount",
           "kind": "ranking"
@@ -4375,10 +4339,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:neighborhood-park-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:neighborhood-park-area",
           "kind": "ranking"
         }
@@ -4620,10 +4580,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:net-value-added-private-non-agriculture-excl-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:net-value-added-private-non-agriculture-excl-public",
           "kind": "ranking"
         }
@@ -4658,10 +4614,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:net-value-added-private-retail",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:net-value-added-private-retail",
           "kind": "ranking"
         }
@@ -4695,10 +4647,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:net-value-added-private-wholesale",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:net-value-added-private-wholesale",
           "kind": "ranking"
@@ -6225,10 +6173,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:new-inpatients-general-hospital",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:new-inpatients-general-hospital",
           "kind": "ranking"
         }
@@ -6264,10 +6208,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:new-inpatients-psychiatric-hospital",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:new-inpatients-psychiatric-hospital",
           "kind": "ranking"
         }
@@ -6302,10 +6242,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:new-job-applications-general",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:new-job-applications-general",
           "kind": "ranking"
@@ -6619,10 +6555,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:new-rental-housing-starts-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:new-rental-housing-starts-public",
           "kind": "ranking"
         }
@@ -6657,10 +6589,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:new-rental-housing-starts-urban-renaissance-agency",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:new-rental-housing-starts-urban-renaissance-agency",
           "kind": "ranking"
@@ -6969,10 +6897,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:new-workers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:new-workers",
           "kind": "ranking"

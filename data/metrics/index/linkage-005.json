@@ -2374,10 +2374,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-bicycle",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bicycle",
           "kind": "ranking"
         }
@@ -2412,10 +2408,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-bus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bus",
           "kind": "ranking"
@@ -2452,10 +2444,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-company-school-bus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-company-school-bus",
           "kind": "ranking"
         }
@@ -2490,10 +2478,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-motorcycle",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-motorcycle",
           "kind": "ranking"
@@ -2530,10 +2514,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-on-foot-only",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-on-foot-only",
           "kind": "ranking"
         }
@@ -2568,10 +2548,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-other",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-other",
           "kind": "ranking"
@@ -2608,10 +2584,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-private-car",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-private-car",
           "kind": "ranking"
         }
@@ -2646,10 +2618,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-taxi",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-taxi",
           "kind": "ranking"
@@ -2686,10 +2654,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-three-plus-modes",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-three-plus-modes",
           "kind": "ranking"
         }
@@ -2725,10 +2689,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-train",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-train",
           "kind": "ranking"
         }
@@ -2763,10 +2723,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture-two-modes",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-two-modes",
           "kind": "ranking"
@@ -2850,10 +2806,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-bicycle",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-prefecture-bicycle",
           "kind": "ranking"
         }
@@ -2888,10 +2840,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-bus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-prefecture-bus",
           "kind": "ranking"
@@ -2928,10 +2876,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-company-school-bus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-prefecture-company-school-bus",
           "kind": "ranking"
         }
@@ -2966,10 +2910,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-motorcycle",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-prefecture-motorcycle",
           "kind": "ranking"
@@ -3006,10 +2946,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-prefecture-other",
           "kind": "ranking"
         }
@@ -3044,10 +2980,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-taxi",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-prefecture-taxi",
           "kind": "ranking"
@@ -3084,10 +3016,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-three-plus-modes",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-prefecture-three-plus-modes",
           "kind": "ranking"
         }
@@ -3123,10 +3051,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-train",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-to-other-prefecture-train",
           "kind": "ranking"
         }
@@ -3161,10 +3085,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-prefecture-two-modes",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-to-other-prefecture-two-modes",
           "kind": "ranking"
@@ -3583,10 +3503,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-bicycle",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-within-own-municipality-bicycle",
           "kind": "ranking"
         }
@@ -3621,10 +3537,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-motorcycle",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-within-own-municipality-motorcycle",
           "kind": "ranking"
@@ -3661,10 +3573,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-within-own-municipality-other",
           "kind": "ranking"
         }
@@ -3699,10 +3607,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-taxi",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-within-own-municipality-taxi",
           "kind": "ranking"
@@ -3739,10 +3643,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-three-plus-modes",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:commuters-within-own-municipality-three-plus-modes",
           "kind": "ranking"
         }
@@ -3777,10 +3677,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-within-own-municipality-two-modes",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:commuters-within-own-municipality-two-modes",
           "kind": "ranking"
@@ -4204,10 +4100,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:comprehensive-park-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:comprehensive-park-area",
           "kind": "ranking"
         }
@@ -4277,10 +4169,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-claims-paid-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-auto-insurance-claims-paid-amount",
           "kind": "ranking"
         }
@@ -4316,10 +4204,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-claims-paid-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-auto-insurance-claims-paid-count",
           "kind": "ranking"
         }
@@ -4353,10 +4237,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-new-contract-premiums",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-auto-insurance-new-contract-premiums",
           "kind": "ranking"
@@ -4393,10 +4273,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-new-contract-vehicles",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-auto-insurance-new-contract-vehicles",
           "kind": "ranking"
         }
@@ -4430,10 +4306,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
           "kind": "ranking"
@@ -4470,10 +4342,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-private-car-claims-paid-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-count",
           "kind": "ranking"
         }
@@ -4507,10 +4375,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
           "kind": "ranking"
@@ -4546,10 +4410,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:compulsory-auto-insurance-private-car-new-contract-vehicles",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-vehicles",
           "kind": "ranking"
@@ -6821,10 +6681,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:construction-mining-workers-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:construction-mining-workers-from2010",
           "kind": "ranking"

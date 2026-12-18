@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-clinic-assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-clinic-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -68,10 +64,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-clinic-bed-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-clinic-bed-count",
           "kind": "ranking"
@@ -185,10 +177,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-clinic-count-dentistry",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-clinic-count-dentistry",
           "kind": "ranking"
         }
@@ -223,10 +211,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-clinic-count-oral-surgery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-clinic-count-oral-surgery",
           "kind": "ranking"
@@ -263,10 +247,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-clinic-count-orthodontics",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-clinic-count-orthodontics",
           "kind": "ranking"
         }
@@ -301,10 +281,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-clinic-count-pediatric-dentistry",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-clinic-count-pediatric-dentistry",
           "kind": "ranking"
@@ -405,10 +381,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-clinic-dentist-count-fulltime",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-clinic-dentist-count-fulltime",
           "kind": "ranking"
         }
@@ -443,10 +415,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-clinic-nurse-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-clinic-nurse-count",
           "kind": "ranking"
@@ -714,10 +682,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-guidance-person-days-infants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-guidance-person-days-infants",
           "kind": "ranking"
         }
@@ -753,10 +717,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-guidance-person-days-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-guidance-person-days-other",
           "kind": "ranking"
         }
@@ -791,10 +751,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-guidance-person-days-pregnant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-guidance-person-days-pregnant",
           "kind": "ranking"
@@ -1212,10 +1168,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-preventive-treatment-person-days",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-preventive-treatment-person-days",
           "kind": "ranking"
         }
@@ -1250,10 +1202,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-preventive-treatment-person-days-health-center",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-preventive-treatment-person-days-health-center",
           "kind": "ranking"
@@ -1290,10 +1238,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-preventive-treatment-person-days-infants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-preventive-treatment-person-days-infants",
           "kind": "ranking"
         }
@@ -1329,10 +1273,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dental-preventive-treatment-person-days-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dental-preventive-treatment-person-days-other",
           "kind": "ranking"
         }
@@ -1367,10 +1307,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dental-preventive-treatment-person-days-pregnant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
           "kind": "ranking"
@@ -3194,10 +3130,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:designated-emergency-clinic-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:designated-emergency-clinic-count",
           "kind": "ranking"
         }
@@ -3232,10 +3164,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:designated-emergency-hospital-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:designated-emergency-hospital-count",
           "kind": "ranking"
@@ -4534,10 +4462,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:disabled-children-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:disabled-children-facility-capacity",
           "kind": "ranking"
         }
@@ -4572,10 +4496,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:disabled-children-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:disabled-children-facility-count",
           "kind": "ranking"
@@ -4612,10 +4532,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:disabled-children-facility-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:disabled-children-facility-residents",
           "kind": "ranking"
         }
@@ -4650,10 +4566,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:disabled-children-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:disabled-children-facility-staff-count-fulltime",
           "kind": "ranking"
@@ -4919,10 +4831,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:disabled-job-placement-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:disabled-job-placement-count",
           "kind": "ranking"
@@ -6159,10 +6067,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:discharged-patients-general-hospital",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:discharged-patients-general-hospital",
           "kind": "ranking"
         }
@@ -6197,10 +6101,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:discharged-patients-psychiatric-hospital",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:discharged-patients-psychiatric-hospital",
           "kind": "ranking"
@@ -6784,10 +6684,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:district-park-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:district-park-count",
           "kind": "ranking"

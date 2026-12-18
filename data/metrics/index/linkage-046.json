@@ -798,10 +798,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:traffic-accident-deaths",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:traffic-accident-deaths",
           "kind": "ranking"
         }
@@ -2031,10 +2027,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:training-gym-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:training-gym-count-private",
           "kind": "ranking"
         }
@@ -2151,10 +2143,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:transport-cleaning-packing-workers-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:transport-cleaning-packing-workers-from2010",
           "kind": "ranking"
@@ -2957,10 +2945,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:transport-communication-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:transport-communication-workers-upto2005",
           "kind": "ranking"
         }
@@ -2995,10 +2979,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:transport-machine-operation-workers-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:transport-machine-operation-workers-from2010",
           "kind": "ranking"
@@ -9171,10 +9151,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:unclassifiable-occupation-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:unclassifiable-occupation-workers-from2010",
           "kind": "ranking"
         }
@@ -9209,10 +9185,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:unclassifiable-occupation-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:unclassifiable-occupation-workers-upto2005",
           "kind": "ranking"
@@ -10465,10 +10437,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-association-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-association-count",
           "kind": "ranking"
         }
@@ -10502,10 +10470,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-amount",
           "kind": "ranking"

@@ -4121,10 +4121,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gateball-croquet-court-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gateball-croquet-court-count-private",
           "kind": "ranking"
         }
@@ -4159,10 +4155,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gateball-croquet-court-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gateball-croquet-court-count-public",
           "kind": "ranking"
@@ -4813,10 +4805,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -4852,10 +4840,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-bed-count-public-interest-medical-institutions",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
           "kind": "ranking"
         }
@@ -4890,10 +4874,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-bed-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
           "kind": "ranking"
@@ -5007,10 +4987,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-allergy",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-allergy",
           "kind": "ranking"
         }
@@ -5045,10 +5021,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-anal-surgery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-anal-surgery",
           "kind": "ranking"
@@ -5085,10 +5057,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-anesthesiology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-anesthesiology",
           "kind": "ranking"
         }
@@ -5123,10 +5091,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-breast-surgery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-breast-surgery",
           "kind": "ranking"
@@ -5163,10 +5127,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-bronchoesophageal-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-bronchoesophageal-surgery",
           "kind": "ranking"
         }
@@ -5201,10 +5161,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-bronchoesophagology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-bronchoesophagology",
           "kind": "ranking"
@@ -5241,10 +5197,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-cardiology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-cardiology",
           "kind": "ranking"
         }
@@ -5279,10 +5231,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-cardiovascular-medicine",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-cardiovascular-medicine",
           "kind": "ranking"
@@ -5319,10 +5267,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-cardiovascular-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
           "kind": "ranking"
         }
@@ -5357,10 +5301,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-clinical-laboratory",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-clinical-laboratory",
           "kind": "ranking"
@@ -5397,10 +5337,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-cosmetic-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-cosmetic-surgery",
           "kind": "ranking"
         }
@@ -5435,10 +5371,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-dermatology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-dermatology",
           "kind": "ranking"
@@ -5475,10 +5407,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-diabetes-metabolic-medicine",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-diabetes-metabolic-medicine",
           "kind": "ranking"
         }
@@ -5513,10 +5441,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-emergency-medicine",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-emergency-medicine",
           "kind": "ranking"
@@ -5553,10 +5477,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-gastroenterological-medicine",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-gastroenterological-medicine",
           "kind": "ranking"
         }
@@ -5591,10 +5511,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-gastroenterological-surgery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-gastroenterological-surgery",
           "kind": "ranking"
@@ -5631,10 +5547,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-gastroenterology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-gastroenterology",
           "kind": "ranking"
         }
@@ -5669,10 +5581,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-gynecology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-gynecology",
           "kind": "ranking"
@@ -5709,10 +5617,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-hematology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-hematology",
           "kind": "ranking"
         }
@@ -5747,10 +5651,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-infectious-disease-medicine",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-infectious-disease-medicine",
           "kind": "ranking"
@@ -5787,10 +5687,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-internal-medicine",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-internal-medicine",
           "kind": "ranking"
         }
@@ -5825,10 +5721,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-nephrology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-nephrology",
           "kind": "ranking"
@@ -5865,10 +5757,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-neurological-medicine",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-neurological-medicine",
           "kind": "ranking"
         }
@@ -5903,10 +5791,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-neurology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-neurology",
           "kind": "ranking"
@@ -5943,10 +5827,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-neurosurgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-neurosurgery",
           "kind": "ranking"
         }
@@ -5981,10 +5861,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-obstetrics",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-obstetrics",
           "kind": "ranking"
@@ -6021,10 +5897,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-obstetrics-gynecology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-obstetrics-gynecology",
           "kind": "ranking"
         }
@@ -6059,10 +5931,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-ophthalmology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-ophthalmology",
           "kind": "ranking"
@@ -6099,10 +5967,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-orthopedics",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-orthopedics",
           "kind": "ranking"
         }
@@ -6137,10 +6001,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-otolaryngology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-otolaryngology",
           "kind": "ranking"
@@ -6177,10 +6037,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-pathology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-pathology",
           "kind": "ranking"
         }
@@ -6216,10 +6072,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-pediatric-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-pediatric-surgery",
           "kind": "ranking"
         }
@@ -6254,10 +6106,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-pediatrics",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-pediatrics",
           "kind": "ranking"
@@ -6562,10 +6410,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-plastic-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-plastic-surgery",
           "kind": "ranking"
         }
@@ -6600,10 +6444,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-proctology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-proctology",
           "kind": "ranking"
@@ -6640,10 +6480,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-psychiatry",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-psychiatry",
           "kind": "ranking"
         }
@@ -6678,10 +6514,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-psychosomatic-medicine",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-psychosomatic-medicine",
           "kind": "ranking"
@@ -6718,10 +6550,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-radiology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-radiology",
           "kind": "ranking"
         }
@@ -6756,10 +6584,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-rehabilitation",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-rehabilitation",
           "kind": "ranking"
@@ -6796,10 +6620,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-respiratory",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-respiratory",
           "kind": "ranking"
         }
@@ -6834,10 +6654,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-respiratory-medicine",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-respiratory-medicine",
           "kind": "ranking"
@@ -6874,10 +6690,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-respiratory-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-respiratory-surgery",
           "kind": "ranking"
         }
@@ -6912,10 +6724,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-rheumatology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-rheumatology",
           "kind": "ranking"
@@ -6952,10 +6760,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-surgery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-surgery",
           "kind": "ranking"
         }
@@ -6990,10 +6794,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-count-urology",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-count-urology",
           "kind": "ranking"
@@ -7030,10 +6830,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-count-venereology",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-count-venereology",
           "kind": "ranking"
         }
@@ -7069,10 +6865,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-clinic-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-clinic-nurse-count",
           "kind": "ranking"
         }
@@ -7107,10 +6899,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-clinic-physician-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-clinic-physician-count-fulltime",
           "kind": "ranking"
@@ -7294,10 +7082,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-hospital-assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-hospital-assistant-nurse-count",
           "kind": "ranking"
@@ -8050,10 +7834,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:general-hospital-bed-count-public-interest-medical-institutions",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:general-hospital-bed-count-public-interest-medical-institutions",
           "kind": "ranking"
         }
@@ -8088,10 +7868,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:general-hospital-bed-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:general-hospital-bed-count-public-medical-institutions",
           "kind": "ranking"

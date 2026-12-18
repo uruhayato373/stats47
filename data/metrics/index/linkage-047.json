@@ -29,10 +29,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount-dependents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-amount-dependents",
           "kind": "ranking"
         }
@@ -66,10 +62,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount-insured",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-amount-insured",
           "kind": "ranking"
@@ -105,10 +97,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount-treatment",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-amount-treatment",
           "kind": "ranking"
         }
@@ -143,10 +131,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount-treatment-dependents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-amount-treatment-dependents",
           "kind": "ranking"
         }
@@ -180,10 +164,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-amount-treatment-insured",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-amount-treatment-insured",
           "kind": "ranking"
@@ -220,10 +200,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-case-count",
           "kind": "ranking"
         }
@@ -258,10 +234,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count-dependents",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-case-count-dependents",
           "kind": "ranking"
@@ -298,10 +270,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count-insured",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-case-count-insured",
           "kind": "ranking"
         }
@@ -336,10 +304,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count-treatment",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-case-count-treatment",
           "kind": "ranking"
@@ -376,10 +340,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count-treatment-dependents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-benefit-case-count-treatment-dependents",
           "kind": "ranking"
         }
@@ -414,10 +374,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-benefit-case-count-treatment-insured",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-benefit-case-count-treatment-insured",
           "kind": "ranking"
@@ -454,10 +410,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-dependents-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-dependents-count",
           "kind": "ranking"
         }
@@ -493,10 +445,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-insured-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-insured-count",
           "kind": "ranking"
         }
@@ -528,10 +476,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-visit-amount-per-insured",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-visit-amount-per-insured",
           "kind": "ranking"
@@ -565,10 +509,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:union-health-insurance-visit-rate-dependents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:union-health-insurance-visit-rate-dependents",
           "kind": "ranking"
         }
@@ -600,10 +540,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:union-health-insurance-visit-rate-insured",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:union-health-insurance-visit-rate-insured",
           "kind": "ranking"
@@ -905,10 +841,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-count-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-count-national",
           "kind": "ranking"
         }
@@ -1170,10 +1102,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-count-private",
           "kind": "ranking"
         }
@@ -1208,10 +1136,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-count-public",
           "kind": "ranking"
@@ -1248,10 +1172,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-entrants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-entrants",
           "kind": "ranking"
         }
@@ -1286,10 +1206,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-entrants-from-in-prefecture-high-school",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-entrants-from-in-prefecture-high-school",
           "kind": "ranking"
@@ -1326,10 +1242,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-graduate-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-graduate-count",
           "kind": "ranking"
         }
@@ -1364,10 +1276,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-graduates-advancing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-graduates-advancing",
           "kind": "ranking"
@@ -1404,10 +1312,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-graduates-employed",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-graduates-employed",
           "kind": "ranking"
         }
@@ -1442,10 +1346,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-graduates-homemaker-or-undecided",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-graduates-homemaker-or-undecided",
           "kind": "ranking"
@@ -1549,10 +1449,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-pharmacist-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-pharmacist-count",
           "kind": "ranking"
@@ -1843,10 +1739,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-students",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-students",
           "kind": "ranking"
         }
@@ -1881,10 +1773,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-students-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-students-national",
           "kind": "ranking"
@@ -1921,10 +1809,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-students-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-students-private",
           "kind": "ranking"
         }
@@ -1959,10 +1843,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-students-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-students-public",
           "kind": "ranking"
@@ -1999,10 +1879,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-teachers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-teachers",
           "kind": "ranking"
         }
@@ -2037,10 +1913,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-teachers-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-teachers-national",
           "kind": "ranking"
@@ -2077,10 +1949,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:university-teachers-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:university-teachers-private",
           "kind": "ranking"
         }
@@ -2115,10 +1983,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:university-teachers-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:university-teachers-public",
           "kind": "ranking"
@@ -2577,10 +2441,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:urban-green-space-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:urban-green-space-area",
           "kind": "ranking"
@@ -3877,10 +3737,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:usual-workers-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:usual-workers-count",
           "kind": "ranking"
         }
@@ -3916,10 +3772,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:usual-workers-mainly-working",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:usual-workers-mainly-working",
           "kind": "ranking"
         }
@@ -3954,10 +3806,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:usual-workers-secondary-work",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:usual-workers-secondary-work",
           "kind": "ranking"

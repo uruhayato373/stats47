@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:inpatient-days-psychiatric-hospital",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:inpatient-days-psychiatric-hospital",
           "kind": "ranking"
         }
@@ -955,10 +951,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:integrated-childcare-center-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:integrated-childcare-center-education-cost-per-student",
           "kind": "ranking"
         }
@@ -1316,10 +1308,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectual-disability-certificates-issued",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectual-disability-certificates-issued",
           "kind": "ranking"
@@ -2219,10 +2207,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:intellectual-disability-teachers-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:intellectual-disability-teachers-public",
           "kind": "ranking"
         }
@@ -2257,10 +2241,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectually-disabled-children-day-facility-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectually-disabled-children-day-facility-capacity",
           "kind": "ranking"
@@ -2297,10 +2277,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:intellectually-disabled-children-day-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:intellectually-disabled-children-day-facility-count",
           "kind": "ranking"
         }
@@ -2335,10 +2311,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectually-disabled-children-facility-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectually-disabled-children-facility-capacity",
           "kind": "ranking"
@@ -2375,10 +2347,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:intellectually-disabled-children-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:intellectually-disabled-children-facility-count",
           "kind": "ranking"
         }
@@ -2413,10 +2381,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectually-disabled-children-facility-residents",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectually-disabled-children-facility-residents",
           "kind": "ranking"
@@ -2453,10 +2417,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:intellectually-disabled-etc-job-placement-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:intellectually-disabled-etc-job-placement-count",
           "kind": "ranking"
         }
@@ -2491,10 +2451,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectually-disabled-job-placement-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectually-disabled-job-placement-count",
           "kind": "ranking"
@@ -2570,10 +2526,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:intellectually-disabled-support-facility-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:intellectually-disabled-support-facility-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -2608,10 +2560,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectually-disabled-support-facility-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:intellectually-disabled-support-facility-staff-count-fulltime",
           "kind": "ranking"
@@ -4142,10 +4090,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:inventory-increase-nominal",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:inventory-increase-nominal",
           "kind": "ranking"
         }
@@ -4179,10 +4123,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:inventory-increase-real",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:inventory-increase-real",
           "kind": "ranking"
@@ -5966,10 +5906,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:job-change-seekers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:job-change-seekers",
           "kind": "ranking"
         }
@@ -6004,10 +5940,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:job-change-seekers-job-hunting",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:job-change-seekers-job-hunting",
           "kind": "ranking"
@@ -6044,10 +5976,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:job-changers-employment-structure-survey",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:job-changers-employment-structure-survey",
           "kind": "ranking"
         }
@@ -6082,10 +6010,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:job-leavers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:job-leavers",
           "kind": "ranking"
@@ -6122,10 +6046,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:job-placement-fulfilled-count-general",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:job-placement-fulfilled-count-general",
           "kind": "ranking"
         }
@@ -6160,10 +6080,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:job-placements-general-annual-total",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:job-placements-general-annual-total",
           "kind": "ranking"
@@ -6430,10 +6346,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:jr-freight-shipped-excl-container",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:jr-freight-shipped-excl-container",
           "kind": "ranking"
@@ -6708,10 +6620,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:judo-kendo-hall-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:judo-kendo-hall-count-private",
           "kind": "ranking"
         }
@@ -6746,10 +6654,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:judo-kendo-hall-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:judo-kendo-hall-count-public",
           "kind": "ranking"
@@ -6851,10 +6755,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-and-university-entrants",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-and-university-entrants",
           "kind": "ranking"
@@ -7152,10 +7052,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-count-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-count-national",
           "kind": "ranking"
         }
@@ -7223,10 +7119,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-count-private",
           "kind": "ranking"
         }
@@ -7261,10 +7153,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-count-public",
           "kind": "ranking"
@@ -7301,10 +7189,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-entrants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-entrants",
           "kind": "ranking"
         }
@@ -7339,10 +7223,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-entrants-from-in-prefecture-high-school",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-entrants-from-in-prefecture-high-school",
           "kind": "ranking"
@@ -7379,10 +7259,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-graduates",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-graduates",
           "kind": "ranking"
         }
@@ -7417,10 +7293,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-graduates-advancing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-graduates-advancing",
           "kind": "ranking"
@@ -7457,10 +7329,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-graduates-employed",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-graduates-employed",
           "kind": "ranking"
         }
@@ -7495,10 +7363,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-graduates-homemaker-or-undecided",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-graduates-homemaker-or-undecided",
           "kind": "ranking"
@@ -7567,10 +7431,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-students",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-students",
           "kind": "ranking"
         }
@@ -7605,10 +7465,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-students-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-students-national",
           "kind": "ranking"
@@ -7645,10 +7501,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-students-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-students-private",
           "kind": "ranking"
         }
@@ -7684,10 +7536,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-students-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-students-public",
           "kind": "ranking"
         }
@@ -7722,10 +7570,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-teachers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-teachers",
           "kind": "ranking"

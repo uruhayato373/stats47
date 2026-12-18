@@ -740,10 +740,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:labor-accident-severity-rate",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:labor-accident-severity-rate",
           "kind": "ranking"
         }
@@ -1894,10 +1890,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:landfill-disposal-site-capacity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:landfill-disposal-site-capacity",
           "kind": "ranking"
@@ -3478,10 +3470,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:large-scale-park-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:large-scale-park-area",
           "kind": "ranking"
         }
@@ -4041,10 +4029,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:late-stage-elderly-insured-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:late-stage-elderly-insured-count",
           "kind": "ranking"
         }
@@ -4078,10 +4062,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:late-stage-elderly-medical-expenses",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:late-stage-elderly-medical-expenses",
           "kind": "ranking"
@@ -5014,10 +4994,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:laundry-business-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:laundry-business-count",
           "kind": "ranking"
         }
@@ -5713,10 +5689,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:leisure-pool-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:leisure-pool-count-private",
           "kind": "ranking"
         }
@@ -5751,10 +5723,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:leisure-pool-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:leisure-pool-count-public",
           "kind": "ranking"
@@ -6850,10 +6818,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:library-borrowers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:library-borrowers",
           "kind": "ranking"
@@ -8674,10 +8638,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:library-staff-full-time",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:library-staff-full-time",
           "kind": "ranking"
         }
@@ -9683,10 +9643,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:lifelong-learning-corporation-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:lifelong-learning-corporation-count",
           "kind": "ranking"
         }
@@ -9880,10 +9836,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:lighting-electricity-consumption",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:lighting-electricity-consumption",
           "kind": "ranking"

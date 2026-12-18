@@ -264,10 +264,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-municipal-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-municipal-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -342,10 +338,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-national-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-national-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -419,10 +411,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-national-local-government-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:establishments-national-local-government-establishment-enterprise-census",
           "kind": "ranking"
@@ -654,10 +642,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-prefecture-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-prefecture-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -692,10 +676,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-private-company-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:establishments-private-company-establishments-establishment-enterprise-census",
           "kind": "ranking"
@@ -732,10 +712,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-private-corporate-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-private-corporate-establishments-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -770,10 +746,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-private-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:establishments-private-establishment-enterprise-census",
           "kind": "ranking"
@@ -810,10 +782,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-private-independent-agencies-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-private-independent-agencies-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -848,10 +816,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-private-individual-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:establishments-private-individual-establishments-establishment-enterprise-census",
           "kind": "ranking"
@@ -888,10 +852,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:establishments-private-size-100-299",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:establishments-private-size-100-299",
           "kind": "ranking"
         }
@@ -926,10 +886,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-private-size-300plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:establishments-private-size-300plus",
           "kind": "ranking"
@@ -1788,10 +1744,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:facility-care-service-benefit-cost",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:facility-care-service-benefit-cost",
           "kind": "ranking"
         }
@@ -1827,10 +1779,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:facility-care-service-benefit-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:facility-care-service-benefit-count",
           "kind": "ranking"
         }
@@ -1864,10 +1812,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:facility-care-service-benefit-payment",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:facility-care-service-benefit-payment",
           "kind": "ranking"
@@ -2448,10 +2392,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
           "kind": "ranking"
         }
@@ -2486,10 +2426,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
           "kind": "ranking"
@@ -2526,10 +2462,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha",
           "kind": "ranking"
         }
@@ -2564,10 +2496,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-1-5-to-2-0ha",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-1-5-to-2-0ha",
           "kind": "ranking"
@@ -2604,10 +2532,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-2-0-to-3-0ha",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-2-0-to-3-0ha",
           "kind": "ranking"
         }
@@ -2643,10 +2567,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha",
           "kind": "ranking"
         }
@@ -2681,10 +2601,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha",
           "kind": "ranking"
@@ -3241,10 +3157,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:female-parttime-wage-upto2019",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:female-parttime-wage-upto2019",
           "kind": "ranking"
         }
@@ -3311,10 +3223,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:female-parttime-workers-count-upto2019",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:female-parttime-workers-count-upto2019",
           "kind": "ranking"
@@ -5963,10 +5871,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fire-affected-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fire-affected-households",
           "kind": "ranking"
         }
@@ -6036,10 +5940,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fire-casualties",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fire-casualties",
           "kind": "ranking"

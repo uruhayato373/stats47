@@ -261,10 +261,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:childrens-hall-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:childrens-hall-count",
           "kind": "ranking"
         }
@@ -299,10 +295,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:childrens-playground-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:childrens-playground-count",
           "kind": "ranking"
@@ -2055,10 +2047,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:city-gas-meters",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:city-gas-meters",
           "kind": "ranking"
         }
@@ -3447,10 +3435,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:clerical-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:clerical-workers-from2010",
           "kind": "ranking"
         }
@@ -3485,10 +3469,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:clerical-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:clerical-workers-upto2005",
           "kind": "ranking"
@@ -5733,10 +5713,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:collected-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:collected-amount",
           "kind": "ranking"
         }
@@ -5771,10 +5747,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:colorectal-cancer-screening-recipients-workplace",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:colorectal-cancer-screening-recipients-workplace",
           "kind": "ranking"
@@ -6463,10 +6435,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-cultural-event-participants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-cultural-event-participants",
           "kind": "ranking"
         }
@@ -6501,10 +6469,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-cultural-events-held",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-cultural-events-held",
           "kind": "ranking"
@@ -6541,10 +6505,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-lecture-participants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-lecture-participants",
           "kind": "ranking"
         }
@@ -6579,10 +6539,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-lectures-held",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-lectures-held",
           "kind": "ranking"
@@ -6619,10 +6575,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-count",
           "kind": "ranking"
         }
@@ -6657,10 +6609,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-like-facility-cultural-event-participants",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-like-facility-cultural-event-participants",
           "kind": "ranking"
@@ -6697,10 +6645,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-cultural-events-held",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-cultural-events-held",
           "kind": "ranking"
         }
@@ -6735,10 +6679,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-like-facility-facilities-holding-meetings",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-like-facility-facilities-holding-meetings",
           "kind": "ranking"
@@ -6775,10 +6715,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-lecture-participants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-lecture-participants",
           "kind": "ranking"
         }
@@ -6813,10 +6749,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-like-facility-lectures-held",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-like-facility-lectures-held",
           "kind": "ranking"
@@ -6853,10 +6785,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-meeting-participants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-meeting-participants",
           "kind": "ranking"
         }
@@ -6891,10 +6819,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-like-facility-meetings-held",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-like-facility-meetings-held",
           "kind": "ranking"
@@ -6931,10 +6855,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-sports-event-participants",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-sports-event-participants",
           "kind": "ranking"
         }
@@ -6969,10 +6889,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-like-facility-sports-events-held",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-like-facility-sports-events-held",
           "kind": "ranking"
@@ -7009,10 +6925,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-like-facility-staff-full-time",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-like-facility-staff-full-time",
           "kind": "ranking"
         }
@@ -7047,10 +6959,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-meeting-participants",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-meeting-participants",
           "kind": "ranking"
@@ -7087,10 +6995,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-meetings-held",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-meetings-held",
           "kind": "ranking"
         }
@@ -7125,10 +7029,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-sports-event-participants",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-sports-event-participants",
           "kind": "ranking"
@@ -7165,10 +7065,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-sports-events-held",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-sports-events-held",
           "kind": "ranking"
         }
@@ -7203,10 +7099,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-staff",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-staff",
           "kind": "ranking"
@@ -7243,10 +7135,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:community-center-staff-full-time",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:community-center-staff-full-time",
           "kind": "ranking"
         }
@@ -7281,10 +7169,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:community-center-venues-holding-meetings",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:community-center-venues-holding-meetings",
           "kind": "ranking"

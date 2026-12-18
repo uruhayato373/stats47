@@ -668,10 +668,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:subcontractor-completed-work-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:subcontractor-completed-work-building",
           "kind": "ranking"
         }
@@ -706,10 +702,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:subcontractor-completed-work-civil-engineering",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:subcontractor-completed-work-civil-engineering",
           "kind": "ranking"
         }
@@ -743,10 +735,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:subcontractor-completed-work-machinery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:subcontractor-completed-work-machinery",
           "kind": "ranking"
@@ -2117,10 +2105,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sunshine-hours-annual",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sunshine-hours-annual",
           "kind": "ranking"
         }
@@ -2853,10 +2837,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:swimming-pool-count-private",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:swimming-pool-count-private",
           "kind": "ranking"
@@ -4143,10 +4123,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:tatami-per-household-member-households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:tatami-per-household-member-households-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -4178,10 +4154,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:tatami-per-household-ordinary-households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:tatami-per-household-ordinary-households-in-non-dwelling-building",
           "kind": "ranking"
@@ -4215,10 +4187,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:tatami-per-household-ordinary-households-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:tatami-per-household-ordinary-households-sharing-dwelling",
           "kind": "ranking"
         }
@@ -4250,10 +4218,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:tatami-per-household-sharing-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:tatami-per-household-sharing-households",
           "kind": "ranking"
@@ -4475,10 +4439,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:tatami-per-person-main-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:tatami-per-person-main-households",
           "kind": "ranking"
         }
@@ -4543,10 +4503,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:tatami-per-person-owner-occupied-main-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:tatami-per-person-owner-occupied-main-households",
           "kind": "ranking"
         }
@@ -4610,10 +4566,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:tatami-per-person-rented-main-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:tatami-per-person-rented-main-households",
           "kind": "ranking"
@@ -5862,10 +5814,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:technical-college-education-cost-per-student",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:technical-college-education-cost-per-student",
           "kind": "ranking"
         }
@@ -7009,10 +6957,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:tennis-court-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:tennis-court-count-private",
           "kind": "ranking"
         }
@@ -7557,10 +7501,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:testing-and-inspection-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:testing-and-inspection-count",
           "kind": "ranking"
         }
@@ -7713,10 +7653,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:theft-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:theft-arrestees",
           "kind": "ranking"
         }
@@ -7751,10 +7687,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:theft-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:theft-clearance-count",
           "kind": "ranking"

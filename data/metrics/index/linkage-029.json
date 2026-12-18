@@ -66,10 +66,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-enrolled-children-kindergarten",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-enrolled-children-kindergarten",
           "kind": "ranking"
         }
@@ -105,10 +101,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-enrolled-children-nursery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-enrolled-children-nursery",
           "kind": "ranking"
         }
@@ -143,10 +135,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:non-enrolled-children-other",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:non-enrolled-children-other",
           "kind": "ranking"
@@ -825,10 +813,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-relative-household-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-relative-household-members-with-65plus",
           "kind": "ranking"
         }
@@ -863,10 +847,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:non-relative-households-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:non-relative-households-with-65plus",
           "kind": "ranking"
@@ -997,10 +977,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-workers-attending-school",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-workers-attending-school",
           "kind": "ranking"
         }
@@ -1035,10 +1011,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:non-workers-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:non-workers-count",
           "kind": "ranking"
@@ -1075,10 +1047,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-workers-housework",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-workers-housework",
           "kind": "ranking"
         }
@@ -1114,10 +1082,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:non-workers-other-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:non-workers-other-count",
           "kind": "ranking"
         }
@@ -1152,10 +1116,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:non-workers-seeking-work",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:non-workers-seeking-work",
           "kind": "ranking"
@@ -3610,10 +3570,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:nuclear-family-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:nuclear-family-members-with-65plus",
           "kind": "ranking"
@@ -6259,10 +6215,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:nurse-count-medical-facilities",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:nurse-count-medical-facilities",
           "kind": "ranking"
         }
@@ -7117,10 +7069,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:nursery-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:nursery-staff-count-fulltime",
           "kind": "ranking"
         }
@@ -7598,10 +7546,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:nursery-teacher-count-dedicated",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:nursery-teacher-count-dedicated",
           "kind": "ranking"
@@ -10106,10 +10050,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:obstetrician-count-medical-facilities",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:obstetrician-count-medical-facilities",
           "kind": "ranking"
         }
@@ -10144,10 +10084,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:obstetrician-gynecologist-count-medical-facilities",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:obstetrician-gynecologist-count-medical-facilities",
           "kind": "ranking"

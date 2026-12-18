@@ -192,10 +192,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-supermarkets",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-supermarkets",
           "kind": "ranking"
         }
@@ -1498,10 +1494,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:outpatient-patient-days-general-hospital",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:outpatient-patient-days-general-hospital",
           "kind": "ranking"
         }
@@ -1536,10 +1528,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:outpatient-patient-days-psychiatric-hospital",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:outpatient-patient-days-psychiatric-hospital",
           "kind": "ranking"
@@ -1855,10 +1843,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:outpatient-visitors",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:outpatient-visitors",
           "kind": "ranking"
@@ -3823,10 +3807,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:parttime-job-placements-regular",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:parttime-job-placements-regular",
           "kind": "ranking"
         }
@@ -3861,10 +3841,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:parttime-job-placements-temporary",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:parttime-job-placements-temporary",
           "kind": "ranking"
@@ -3901,10 +3877,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:parttime-monthly-active-job-seekers-regular-annual-total",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
           "kind": "ranking"
         }
@@ -3939,10 +3911,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
           "kind": "ranking"
@@ -3979,10 +3947,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:parttime-new-job-applications-regular",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:parttime-new-job-applications-regular",
           "kind": "ranking"
         }
@@ -4017,10 +3981,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:parttime-new-job-applications-temporary",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:parttime-new-job-applications-temporary",
           "kind": "ranking"
@@ -5010,10 +4970,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:paved-road-length-general-prefectural-road",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:paved-road-length-general-prefectural-road",
           "kind": "ranking"
         }
@@ -5049,10 +5005,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:paved-road-length-main-prefectural-road",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:paved-road-length-main-prefectural-road",
           "kind": "ranking"
         }
@@ -5087,10 +5039,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:paved-road-length-national-highway",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:paved-road-length-national-highway",
           "kind": "ranking"
@@ -5806,10 +5754,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:penal-code-offense-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:penal-code-offense-arrestees",
           "kind": "ranking"
         }
@@ -5844,10 +5788,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:penal-code-offense-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:penal-code-offense-clearance-count",
           "kind": "ranking"

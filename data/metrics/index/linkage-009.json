@@ -1181,10 +1181,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:drugstores",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:drugstores",
           "kind": "ranking"
         }
@@ -1490,10 +1486,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dual-income-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dual-income-households",
           "kind": "ranking"
         }
@@ -1528,10 +1520,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dual-income-households-without-children",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dual-income-households-without-children",
           "kind": "ranking"
@@ -1862,10 +1850,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-built-1991-1995",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-built-1991-1995",
           "kind": "ranking"
         }
@@ -1947,10 +1931,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-built-1996-2000",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-built-1996-2000",
           "kind": "ranking"
@@ -2344,10 +2324,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-by-repair-needed-ratio-ratio-10-20-under",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-by-repair-needed-ratio-ratio-10-20-under",
           "kind": "ranking"
         }
@@ -2382,10 +2358,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-facing-road-10m-plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-facing-road-10m-plus",
           "kind": "ranking"
@@ -2422,10 +2394,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-facing-road-2-4m",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-facing-road-2-4m",
           "kind": "ranking"
         }
@@ -2460,10 +2428,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-facing-road-4-6m",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-facing-road-4-6m",
           "kind": "ranking"
@@ -2500,10 +2464,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-facing-road-6-10m",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-facing-road-6-10m",
           "kind": "ranking"
         }
@@ -2538,10 +2498,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-facing-road-under-2m",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-facing-road-under-2m",
           "kind": "ranking"
@@ -2968,10 +2924,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-not-facing-road",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-not-facing-road",
           "kind": "ranking"
         }
@@ -3003,10 +2955,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-repair-needed-ratio-0pct",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-repair-needed-ratio-0pct",
           "kind": "ranking"
@@ -3040,10 +2988,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-repair-needed-ratio-20pct-plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-repair-needed-ratio-20pct-plus",
           "kind": "ranking"
         }
@@ -3075,10 +3019,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-repair-needed-ratio-under-10pct",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-repair-needed-ratio-under-10pct",
           "kind": "ranking"
@@ -3538,10 +3478,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-bathroom",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-bathroom",
           "kind": "ranking"
         }
@@ -3576,10 +3512,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-bathroom-heater-dryer",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-elderly-equipment-bathroom-heater-dryer",
           "kind": "ranking"
@@ -3616,10 +3548,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-handrail",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-elderly-equipment-handrail",
           "kind": "ranking"
         }
@@ -3654,10 +3582,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-low-bathtub",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-elderly-equipment-low-bathtub",
           "kind": "ranking"
@@ -3694,10 +3618,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-step-free-interior",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-elderly-equipment-step-free-interior",
           "kind": "ranking"
         }
@@ -3733,10 +3653,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
           "kind": "ranking"
         }
@@ -3771,10 +3687,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
           "kind": "ranking"
@@ -3850,10 +3762,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-fire-detection-non-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-fire-detection-non-wooden",
           "kind": "ranking"
         }
@@ -3888,10 +3796,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-fire-detection-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-fire-detection-owner-occupied",
           "kind": "ranking"
@@ -3928,10 +3832,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-fire-detection-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-fire-detection-rented",
           "kind": "ranking"
         }
@@ -3966,10 +3866,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-fire-detection-wooden",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-fire-detection-wooden",
           "kind": "ranking"
@@ -4006,10 +3902,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-fire-suppression",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-fire-suppression",
           "kind": "ranking"
         }
@@ -4044,10 +3936,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-fire-suppression-non-wooden",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-fire-suppression-non-wooden",
           "kind": "ranking"
@@ -4084,10 +3972,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-fire-suppression-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-fire-suppression-owner-occupied",
           "kind": "ranking"
         }
@@ -4123,10 +4007,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-fire-suppression-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-fire-suppression-rented",
           "kind": "ranking"
         }
@@ -4161,10 +4041,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-fire-suppression-wooden",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-fire-suppression-wooden",
           "kind": "ranking"
@@ -4240,10 +4116,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden",
           "kind": "ranking"
         }
@@ -4279,10 +4151,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:dwellings-with-seismic-retrofit-owner-occupied-non-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-non-wooden",
           "kind": "ranking"
         }
@@ -4317,10 +4185,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-with-seismic-retrofit-owner-occupied-wooden",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:dwellings-with-seismic-retrofit-owner-occupied-wooden",
           "kind": "ranking"
@@ -4452,10 +4316,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:earmarked-tax-municipal-tax",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:earmarked-tax-municipal-tax",
           "kind": "ranking"
         }
@@ -4489,10 +4349,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:earmarked-tax-prefectural-tax",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:earmarked-tax-prefectural-tax",
           "kind": "ranking"
@@ -5203,10 +5059,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:education-aid-recipients-elementary-junior-high",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:education-aid-recipients-elementary-junior-high",
           "kind": "ranking"

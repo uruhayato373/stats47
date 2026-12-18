@@ -2734,10 +2734,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:maternity-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:maternity-facility-count",
           "kind": "ranking"
         }
@@ -4962,10 +4958,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:medical-device-seller-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:medical-device-seller-count",
           "kind": "ranking"
         }
@@ -4997,10 +4989,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:medical-expenses-per-capita",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:medical-expenses-per-capita",
           "kind": "ranking"
@@ -5036,10 +5024,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:medical-facility-pharmacist-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:medical-facility-pharmacist-count",
           "kind": "ranking"
@@ -8693,10 +8677,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:mental-disability-certificates-issued",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:mental-disability-certificates-issued",
           "kind": "ranking"
         }
@@ -8731,10 +8711,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:mental-disability-certificates-issued-grade1",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:mental-disability-certificates-issued-grade1",
           "kind": "ranking"
@@ -8771,10 +8747,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:mental-disability-certificates-issued-grade2",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:mental-disability-certificates-issued-grade2",
           "kind": "ranking"
         }
@@ -8809,10 +8781,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:mental-disability-certificates-issued-grade3",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:mental-disability-certificates-issued-grade3",
           "kind": "ranking"

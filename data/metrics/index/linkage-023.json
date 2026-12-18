@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-teachers-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-teachers-national",
           "kind": "ranking"
         }
@@ -69,10 +65,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-college-teachers-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-college-teachers-private",
           "kind": "ranking"
         }
@@ -107,10 +99,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-college-teachers-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-college-teachers-public",
           "kind": "ranking"
@@ -2406,10 +2394,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-classes-multi-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-classes-multi-grade-public",
           "kind": "ranking"
         }
@@ -2444,10 +2428,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-classes-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-classes-national",
           "kind": "ranking"
@@ -2484,10 +2464,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-classes-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-classes-private",
           "kind": "ranking"
         }
@@ -2522,10 +2498,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-classes-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-classes-public",
           "kind": "ranking"
@@ -2562,10 +2534,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-classes-single-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-classes-single-grade-public",
           "kind": "ranking"
         }
@@ -2600,10 +2568,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-classes-special-needs-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-classes-special-needs-public",
           "kind": "ranking"
@@ -2878,10 +2842,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-count-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-count-national",
           "kind": "ranking"
@@ -3184,10 +3144,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-count-private",
           "kind": "ranking"
         }
@@ -3223,10 +3179,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-count-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-count-public",
           "kind": "ranking"
         }
@@ -3261,10 +3213,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-deferred-schooling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-deferred-schooling",
           "kind": "ranking"
@@ -3340,10 +3288,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-exempted-from-schooling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-exempted-from-schooling",
           "kind": "ranking"
@@ -3462,10 +3406,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-graduate-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-graduate-count",
           "kind": "ranking"
         }
@@ -3500,10 +3440,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-graduates-advancing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-graduates-advancing",
           "kind": "ranking"
@@ -3540,10 +3476,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-graduates-employed",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-graduates-employed",
           "kind": "ranking"
         }
@@ -3579,10 +3511,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-graduates-entering-vocational-school",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-graduates-entering-vocational-school",
           "kind": "ranking"
         }
@@ -3617,10 +3545,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-graduates-wishing-to-advance",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-graduates-wishing-to-advance",
           "kind": "ranking"
@@ -4137,10 +4061,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-long-term-absent-students-illness-30-days-plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-long-term-absent-students-illness-30-days-plus",
           "kind": "ranking"
         }
@@ -4175,10 +4095,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-returnee-students",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-returnee-students",
           "kind": "ranking"
@@ -4264,10 +4180,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-students-multi-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-students-multi-grade-public",
           "kind": "ranking"
         }
@@ -4339,10 +4251,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-students-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-students-public",
           "kind": "ranking"
         }
@@ -4378,10 +4286,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:junior-high-school-students-single-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:junior-high-school-students-single-grade-public",
           "kind": "ranking"
         }
@@ -4416,10 +4320,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-students-special-needs-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-students-special-needs-public",
           "kind": "ranking"
@@ -4502,10 +4402,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:junior-high-school-teachers-school-nurse",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:junior-high-school-teachers-school-nurse",
           "kind": "ranking"
@@ -4909,10 +4805,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:juvenile-fraud-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:juvenile-fraud-crime-arrestees",
           "kind": "ranking"
         }
@@ -4947,10 +4839,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:juvenile-law-violators-guided",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:juvenile-law-violators-guided",
           "kind": "ranking"
@@ -4987,10 +4875,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:juvenile-serious-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:juvenile-serious-crime-arrestees",
           "kind": "ranking"
         }
@@ -5026,10 +4910,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:juvenile-sex-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:juvenile-sex-crime-arrestees",
           "kind": "ranking"
         }
@@ -5064,10 +4944,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:juvenile-theft-arrestees",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:juvenile-theft-arrestees",
           "kind": "ranking"
@@ -5135,10 +5011,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:juvenile-violent-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:juvenile-violent-crime-arrestees",
           "kind": "ranking"
@@ -7065,10 +6937,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-capacity",
           "kind": "ranking"
         }
@@ -7103,10 +6971,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-capacity-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-capacity-national",
           "kind": "ranking"
@@ -7143,10 +7007,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-capacity-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-capacity-private",
           "kind": "ranking"
         }
@@ -7181,10 +7041,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-capacity-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-capacity-public",
           "kind": "ranking"
@@ -7221,10 +7077,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-classes",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-classes",
           "kind": "ranking"
         }
@@ -7259,10 +7111,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-classes-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-classes-national",
           "kind": "ranking"
@@ -7299,10 +7147,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-classes-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-classes-private",
           "kind": "ranking"
         }
@@ -7338,10 +7182,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-classes-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-classes-public",
           "kind": "ranking"
         }
@@ -7376,10 +7216,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-completers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-completers",
           "kind": "ranking"
@@ -7683,10 +7519,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-count-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-count-public",
           "kind": "ranking"
         }
@@ -7785,10 +7617,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-enrolled-children-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-enrolled-children-public",
           "kind": "ranking"
@@ -8267,10 +8095,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:kindergarten-teachers-school-nurse",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:kindergarten-teachers-school-nurse",
           "kind": "ranking"
         }
@@ -8305,10 +8129,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-teachers-teaching-assistant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:kindergarten-teachers-teaching-assistant",
           "kind": "ranking"

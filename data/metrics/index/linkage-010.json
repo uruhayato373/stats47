@@ -1388,10 +1388,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-class-lecture-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-class-lecture-count",
           "kind": "ranking"
         }
@@ -2452,10 +2448,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-couple-only-households-in-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-couple-only-households-in-dwellings",
           "kind": "ranking"
         }
@@ -2490,10 +2482,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-with-unmarried-under18-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elderly-couple-with-unmarried-under18-households",
           "kind": "ranking"
@@ -2754,10 +2742,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-home-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-home-capacity",
           "kind": "ranking"
         }
@@ -2832,10 +2816,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-home-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-home-residents",
           "kind": "ranking"
         }
@@ -2871,10 +2851,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-home-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-home-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -2909,10 +2885,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-home-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elderly-home-staff-count-fulltime",
           "kind": "ranking"
@@ -3556,10 +3528,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-recreation-home-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -3594,10 +3562,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-recreation-home-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
           "kind": "ranking"
@@ -3878,10 +3842,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elderly-welfare-center-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -3916,10 +3876,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-welfare-center-staff-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
           "kind": "ranking"
@@ -4119,10 +4075,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-welfare-related-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elderly-welfare-related-facility-count",
           "kind": "ranking"
@@ -5942,10 +5894,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-classes-multi-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-classes-multi-grade-public",
           "kind": "ranking"
         }
@@ -5980,10 +5928,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-classes-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-classes-national",
           "kind": "ranking"
@@ -6020,10 +5964,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-classes-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-classes-private",
           "kind": "ranking"
         }
@@ -6058,10 +5998,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-classes-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-classes-public",
           "kind": "ranking"
@@ -6098,10 +6034,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-classes-single-grade-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-classes-single-grade-public",
           "kind": "ranking"
         }
@@ -6136,10 +6068,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-classes-special-needs-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-classes-special-needs-public",
           "kind": "ranking"
@@ -6426,10 +6354,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-count-national",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-count-national",
           "kind": "ranking"
@@ -6732,10 +6656,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-count-private",
           "kind": "ranking"
         }
@@ -6771,10 +6691,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-count-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-count-public",
           "kind": "ranking"
         }
@@ -6809,10 +6725,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-deferred-schooling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-deferred-schooling",
           "kind": "ranking"
@@ -7083,10 +6995,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-exempted-from-schooling",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-exempted-from-schooling",
           "kind": "ranking"
         }
@@ -7203,10 +7111,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-first-grade-pupils",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-first-grade-pupils",
           "kind": "ranking"
@@ -7727,10 +7631,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-long-term-absent-pupils-illness-30-days-plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-long-term-absent-pupils-illness-30-days-plus",
           "kind": "ranking"
         }
@@ -7765,10 +7665,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-pupils-multi-grade-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-pupils-multi-grade-public",
           "kind": "ranking"
@@ -7805,10 +7701,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:elementary-school-pupils-national",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:elementary-school-pupils-national",
           "kind": "ranking"
         }
@@ -7843,10 +7735,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-pupils-private",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:elementary-school-pupils-private",
           "kind": "ranking"

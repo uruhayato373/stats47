@@ -2521,10 +2521,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -2950,10 +2946,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-owning-current-site",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-owning-current-site",
           "kind": "ranking"
         }
@@ -2988,10 +2980,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-owning-other-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-owning-other-dwelling",
           "kind": "ranking"
@@ -3028,10 +3016,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-owning-other-residential-land",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-owning-other-residential-land",
           "kind": "ranking"
         }
@@ -3066,10 +3050,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
           "kind": "ranking"
@@ -3106,10 +3086,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-owning-other-residential-land-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-owning-other-residential-land-owner-occupied",
           "kind": "ranking"
         }
@@ -3144,10 +3120,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-sharing-dwelling",
           "kind": "ranking"
@@ -3184,10 +3156,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-non-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied",
           "kind": "ranking"
         }
@@ -3222,10 +3190,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
           "kind": "ranking"
@@ -3262,10 +3226,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
           "kind": "ranking"
         }
@@ -3300,10 +3260,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
           "kind": "ranking"
@@ -3340,10 +3296,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",
           "kind": "ranking"
         }
@@ -3378,10 +3330,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied",
           "kind": "ranking"
@@ -3418,10 +3366,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
           "kind": "ranking"
         }
@@ -3456,10 +3400,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
           "kind": "ranking"
@@ -3496,10 +3436,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
           "kind": "ranking"
         }
@@ -3534,10 +3470,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
           "kind": "ranking"
@@ -3607,10 +3539,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ordinary-tax-municipal-tax",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ordinary-tax-municipal-tax",
           "kind": "ranking"
         }
@@ -3644,10 +3572,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-tax-prefectural-tax",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ordinary-tax-prefectural-tax",
           "kind": "ranking"

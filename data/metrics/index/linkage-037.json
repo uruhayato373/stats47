@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:protection-facility-staff-count-dedicated",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:protection-facility-staff-count-dedicated",
           "kind": "ranking"
         }
@@ -224,10 +220,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:psychiatric-hospital-assistant-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:psychiatric-hospital-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -299,10 +291,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:psychiatric-hospital-bed-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:psychiatric-hospital-bed-count",
           "kind": "ranking"
         }
@@ -337,10 +325,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-bed-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
           "kind": "ranking"
@@ -720,10 +704,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:psychiatric-hospital-count-public-medical-institutions",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:psychiatric-hospital-count-public-medical-institutions",
           "kind": "ranking"
         }
@@ -756,10 +736,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:psychiatric-hospital-inpatients-per-doctor-per-day",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:psychiatric-hospital-inpatients-per-doctor-per-day",
           "kind": "ranking"
         }
@@ -791,10 +767,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
           "kind": "ranking"
@@ -831,10 +803,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:psychiatric-hospital-nurse-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:psychiatric-hospital-nurse-count",
           "kind": "ranking"
         }
@@ -866,10 +834,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-outpatients-per-doctor-per-day",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:psychiatric-hospital-outpatients-per-doctor-per-day",
           "kind": "ranking"
@@ -905,10 +869,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-physician-count-fulltime",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:psychiatric-hospital-physician-count-fulltime",
           "kind": "ranking"
@@ -1041,10 +1001,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-actual-households-elderly",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-actual-households-elderly",
           "kind": "ranking"
         }
@@ -1079,10 +1035,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-actual-households-receiving",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-actual-households-receiving",
           "kind": "ranking"
@@ -1119,10 +1071,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-actual-households-sick-disabled",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-actual-households-sick-disabled",
           "kind": "ranking"
         }
@@ -1157,10 +1105,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-households",
           "kind": "ranking"
@@ -1197,10 +1141,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-households-education",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-households-education",
           "kind": "ranking"
         }
@@ -1235,10 +1175,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-households-funeral",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-households-funeral",
           "kind": "ranking"
@@ -1275,10 +1211,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-households-housing",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-households-housing",
           "kind": "ranking"
         }
@@ -1313,10 +1245,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-households-livelihood-support",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-households-livelihood-support",
           "kind": "ranking"
@@ -1353,10 +1281,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-households-living",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-households-living",
           "kind": "ranking"
         }
@@ -1391,10 +1315,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-households-maternity",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-households-maternity",
           "kind": "ranking"
@@ -1431,10 +1351,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-households-medical",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-households-medical",
           "kind": "ranking"
         }
@@ -1469,10 +1385,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-households-nursing-care",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-households-nursing-care",
           "kind": "ranking"
@@ -1509,10 +1421,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-persons",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-persons",
           "kind": "ranking"
         }
@@ -1547,10 +1455,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-education",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-persons-education",
           "kind": "ranking"
@@ -1587,10 +1491,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-funeral",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-persons-funeral",
           "kind": "ranking"
         }
@@ -1625,10 +1525,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-housing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-persons-housing",
           "kind": "ranking"
@@ -1665,10 +1561,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-livelihood-support",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-persons-livelihood-support",
           "kind": "ranking"
         }
@@ -1703,10 +1595,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-living",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-persons-living",
           "kind": "ranking"
@@ -1743,10 +1631,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-maternity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-persons-maternity",
           "kind": "ranking"
         }
@@ -1782,10 +1666,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-medical",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-aided-persons-medical",
           "kind": "ranking"
         }
@@ -1820,10 +1700,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-aided-persons-nursing-care",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-aided-persons-nursing-care",
           "kind": "ranking"
@@ -2496,10 +2372,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-medical-aid-only-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-medical-aid-only-households",
           "kind": "ranking"
         }
@@ -2650,10 +2522,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-started-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-started-households",
           "kind": "ranking"
         }
@@ -2688,10 +2556,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-started-households-elderly",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-started-households-elderly",
           "kind": "ranking"
@@ -2728,10 +2592,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:public-assistance-started-households-other",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:public-assistance-started-households-other",
           "kind": "ranking"
         }
@@ -2766,10 +2626,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-assistance-started-households-single-mother",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-assistance-started-households-single-mother",
           "kind": "ranking"
@@ -5164,10 +5020,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:public-museum-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:public-museum-count",
           "kind": "ranking"

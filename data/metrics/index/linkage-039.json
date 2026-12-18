@@ -1329,10 +1329,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rent-and-fees-per-tatami",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rent-and-fees-per-tatami",
           "kind": "ranking"
         }
@@ -1364,10 +1360,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:rent-and-fees-per-tatami-private-rented-non-wooden",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:rent-and-fees-per-tatami-private-rented-non-wooden",
           "kind": "ranking"
@@ -1401,10 +1393,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rent-and-fees-per-tatami-private-rented-wooden",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rent-and-fees-per-tatami-private-rented-wooden",
           "kind": "ranking"
         }
@@ -1436,10 +1424,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:rent-and-fees-per-tatami-public-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:rent-and-fees-per-tatami-public-rented",
           "kind": "ranking"
@@ -1514,10 +1498,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rent-per-3-3m2-private-rental",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rent-per-3-3m2-private-rental",
           "kind": "ranking"
         }
@@ -1550,10 +1530,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rent-per-3-3m2-public-rental",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rent-per-3-3m2-public-rental",
           "kind": "ranking"
         }
@@ -1585,10 +1561,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:rent-per-tatami-company-housing",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:rent-per-tatami-company-housing",
           "kind": "ranking"
@@ -1669,10 +1641,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rent-per-tatami-private-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rent-per-tatami-private-rented",
           "kind": "ranking"
         }
@@ -1704,10 +1672,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:rent-per-tatami-public-rented",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:rent-per-tatami-public-rented",
           "kind": "ranking"
@@ -2913,10 +2877,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:resident-foreigners-korea",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:resident-foreigners-korea",
           "kind": "ranking"
         }
@@ -2951,10 +2911,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:resident-foreigners-north-korea",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:resident-foreigners-north-korea",
           "kind": "ranking"
@@ -4772,10 +4728,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:residential-telephone-subscriptions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:residential-telephone-subscriptions",
           "kind": "ranking"
@@ -8107,10 +8059,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:road-traffic-act-violation-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:road-traffic-act-violation-clearance-count",
           "kind": "ranking"

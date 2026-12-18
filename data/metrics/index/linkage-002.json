@@ -108,10 +108,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:bacteriological-test-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:bacteriological-test-count",
           "kind": "ranking"
         }
@@ -2046,10 +2042,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:baseball-softball-field-count-private",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:baseball-softball-field-count-private",
           "kind": "ranking"
@@ -7883,10 +7875,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:blind-children-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:blind-children-facility-count",
           "kind": "ranking"
         }
@@ -7922,10 +7910,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:blind-children-facility-residents",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:blind-children-facility-residents",
           "kind": "ranking"
         }
@@ -7960,10 +7944,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:block-park-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:block-park-area",
           "kind": "ranking"
@@ -9434,10 +9414,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:bookstore-stationery-retail-annual-sales",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:bookstore-stationery-retail-annual-sales",
           "kind": "ranking"
         }
@@ -9509,10 +9485,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:bowling-alley-count-private",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:bowling-alley-count-private",
           "kind": "ranking"
@@ -11459,10 +11431,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:buffer-green-space-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:buffer-green-space-area",
           "kind": "ranking"
         }
@@ -11497,10 +11465,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:building-fire-burned-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:building-fire-burned-floor-area",
           "kind": "ranking"

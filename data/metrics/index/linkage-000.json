@@ -638,10 +638,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:accommodation-capacity-utilization-rate",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:accommodation-capacity-utilization-rate",
           "kind": "ranking"
         }
@@ -2919,10 +2915,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:additional-work-seekers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:additional-work-seekers",
           "kind": "ranking"
         }
@@ -2958,10 +2950,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:additional-work-seekers-job-hunting",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:additional-work-seekers-job-hunting",
           "kind": "ranking"
         }
@@ -2996,10 +2984,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:administrative-area-population",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:administrative-area-population",
           "kind": "ranking"
@@ -3104,10 +3088,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:adult-general-class-lecture-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:adult-general-class-lecture-count",
           "kind": "ranking"
@@ -5817,10 +5797,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:agriculture-forestry-fishery-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:agriculture-forestry-fishery-workers-from2010",
           "kind": "ranking"
         }
@@ -5855,10 +5831,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:agriculture-forestry-fishery-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:agriculture-forestry-fishery-workers-upto2005",
           "kind": "ranking"
@@ -8980,10 +8952,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:ambulance-dispatch-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:ambulance-dispatch-count",
           "kind": "ranking"
         }
@@ -9428,10 +9396,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:ambulance-response-count-inter-hospital-transfer",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:ambulance-response-count-inter-hospital-transfer",
           "kind": "ranking"

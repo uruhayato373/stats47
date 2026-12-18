@@ -2402,10 +2402,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:quasi-household-members-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:quasi-household-members-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -2440,10 +2436,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:quasi-household-members-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:quasi-household-members-sharing-dwelling",
           "kind": "ranking"
@@ -2527,10 +2519,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:quasi-households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:quasi-households-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -2565,10 +2553,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:quasi-households-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:quasi-households-sharing-dwelling",
           "kind": "ranking"
@@ -8574,10 +8558,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:regional-park-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:regional-park-area",
           "kind": "ranking"
         }
@@ -8612,10 +8592,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:regional-park-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:regional-park-count",
           "kind": "ranking"
@@ -9310,10 +9286,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-asia",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-asia",
           "kind": "ranking"
         }
@@ -9348,10 +9320,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-brazil",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-brazil",
           "kind": "ranking"
@@ -9388,10 +9356,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-china",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-china",
           "kind": "ranking"
         }
@@ -9426,10 +9390,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-europe",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-europe",
           "kind": "ranking"
@@ -9466,10 +9426,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-korea",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-korea",
           "kind": "ranking"
         }
@@ -9504,10 +9460,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-north-america",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-north-america",
           "kind": "ranking"
@@ -9544,10 +9496,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-peru",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-peru",
           "kind": "ranking"
         }
@@ -9582,10 +9530,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-philippines",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-philippines",
           "kind": "ranking"
@@ -9622,10 +9566,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-south-america",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-south-america",
           "kind": "ranking"
         }
@@ -9660,10 +9600,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-thailand",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-thailand",
           "kind": "ranking"
@@ -9700,10 +9636,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:registered-foreign-population-uk",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:registered-foreign-population-uk",
           "kind": "ranking"
         }
@@ -9738,10 +9670,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:registered-foreign-population-usa",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:registered-foreign-population-usa",
           "kind": "ranking"
@@ -10980,10 +10908,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:relatives-only-household-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:relatives-only-household-members-with-65plus",
           "kind": "ranking"

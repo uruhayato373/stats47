@@ -972,10 +972,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rooms-per-household-ordinary-households-in-non-dwelling-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rooms-per-household-ordinary-households-in-non-dwelling-building",
           "kind": "ranking"
         }
@@ -1008,10 +1004,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:rooms-per-household-ordinary-households-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:rooms-per-household-ordinary-households-sharing-dwelling",
           "kind": "ranking"
         }
@@ -1043,10 +1035,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:rooms-per-household-sharing-households",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:rooms-per-household-sharing-households",
           "kind": "ranking"
@@ -3083,10 +3071,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sales-private-retail",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sales-private-retail",
           "kind": "ranking"
         }
@@ -3120,10 +3104,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sales-private-wholesale",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sales-private-wholesale",
           "kind": "ranking"
@@ -3160,10 +3140,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:sales-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:sales-workers-from2010",
           "kind": "ranking"
         }
@@ -3198,10 +3174,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sales-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sales-workers-upto2005",
           "kind": "ranking"
@@ -7001,10 +6973,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:scenic-park-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:scenic-park-count",
           "kind": "ranking"
         }
@@ -8670,10 +8638,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:secondary-education-school-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:secondary-education-school-count",
           "kind": "ranking"
         }
@@ -8741,10 +8705,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:secondary-education-school-lower-classes-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:secondary-education-school-lower-classes-public",
           "kind": "ranking"
         }
@@ -8779,10 +8739,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:secondary-education-school-lower-students",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:secondary-education-school-lower-students",
           "kind": "ranking"
@@ -8819,10 +8775,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:secondary-education-school-teachers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:secondary-education-school-teachers",
           "kind": "ranking"
         }
@@ -8857,10 +8809,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:secondary-education-school-upper-classes-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:secondary-education-school-upper-classes-public",
           "kind": "ranking"
@@ -8897,10 +8845,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:secondary-education-school-upper-graduates-advancing-to-junior-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-junior-college",
           "kind": "ranking"
         }
@@ -8936,10 +8880,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:secondary-education-school-upper-graduates-advancing-to-university",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-university",
           "kind": "ranking"
         }
@@ -8974,10 +8914,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:secondary-education-school-upper-students",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:secondary-education-school-upper-students",
           "kind": "ranking"

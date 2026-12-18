@@ -104,10 +104,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-elderly-welfare-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-elderly-welfare-facility-count",
           "kind": "ranking"
         }
@@ -2283,10 +2279,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-owned-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-owned-dwellings",
           "kind": "ranking"
         }
@@ -2321,10 +2313,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-owned-dwellings-for-relatives",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-owned-dwellings-for-relatives",
           "kind": "ranking"
@@ -2361,10 +2349,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-owned-dwellings-main-households-for-relatives",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-owned-dwellings-main-households-for-relatives",
           "kind": "ranking"
         }
@@ -2399,10 +2383,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-owned-dwellings-main-households-for-rent",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-owned-dwellings-main-households-for-rent",
           "kind": "ranking"
@@ -2439,10 +2419,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
           "kind": "ranking"
         }
@@ -2477,10 +2453,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-owned-dwellings-second-home-villa-vacant",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
           "kind": "ranking"
@@ -2627,10 +2599,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-prefecture-job-placements-general",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-prefecture-job-placements-general",
           "kind": "ranking"
@@ -3116,10 +3084,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-relative-household-members-with-65plus",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-relative-household-members-with-65plus",
           "kind": "ranking"
         }
@@ -3154,10 +3118,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-relative-households-with-65plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-relative-households-with-65plus",
           "kind": "ranking"
@@ -3268,10 +3228,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-residential-land-holdings-main-households",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-residential-land-holdings-main-households",
           "kind": "ranking"
         }
@@ -3306,10 +3262,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-residential-land-holdings-main-households-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-residential-land-holdings-main-households-owner-occupied",
           "kind": "ranking"
@@ -3346,10 +3298,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-residential-land-holdings-main-households-rented",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-residential-land-holdings-main-households-rented",
           "kind": "ranking"
         }
@@ -3384,10 +3332,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-residential-land-holdings-non-owner-occupied",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-residential-land-holdings-non-owner-occupied",
           "kind": "ranking"
@@ -3424,10 +3368,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:other-residential-land-holdings-owner-occupied",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:other-residential-land-holdings-owner-occupied",
           "kind": "ranking"
         }
@@ -3462,10 +3402,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:other-retail-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:other-retail-floor-area",
           "kind": "ranking"

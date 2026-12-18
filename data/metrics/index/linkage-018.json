@@ -182,10 +182,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:golf-course-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:golf-course-count-private",
           "kind": "ranking"
         }
@@ -505,10 +501,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:golf-driving-range-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:golf-driving-range-count-private",
           "kind": "ranking"
         }
@@ -543,10 +535,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:golf-driving-range-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:golf-driving-range-count-public",
           "kind": "ranking"
@@ -1422,10 +1410,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:grade-separated-crossing-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:grade-separated-crossing-count",
           "kind": "ranking"
@@ -3017,10 +3001,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:greenway-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:greenway-area",
           "kind": "ranking"
         }
@@ -3738,10 +3718,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gross-prefectural-product-electricity-gas-water",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gross-prefectural-product-electricity-gas-water",
           "kind": "ranking"
         }
@@ -3936,10 +3912,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gross-prefectural-product-government-service-producers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gross-prefectural-product-government-service-producers",
           "kind": "ranking"
         }
@@ -3973,10 +3945,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gross-prefectural-product-government-service-producers-electricity-gas-water",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gross-prefectural-product-government-service-producers-electricity-gas-water",
           "kind": "ranking"
@@ -4012,10 +3980,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gross-prefectural-product-government-service-producers-public-administration",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
           "kind": "ranking"
         }
@@ -4049,10 +4013,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gross-prefectural-product-government-service-producers-services",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gross-prefectural-product-government-service-producers-services",
           "kind": "ranking"
@@ -4119,10 +4079,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gross-prefectural-product-industry",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gross-prefectural-product-industry",
           "kind": "ranking"
@@ -4484,10 +4440,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gross-prefectural-product-private-nonprofit-service-producers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gross-prefectural-product-private-nonprofit-service-producers",
           "kind": "ranking"
         }
@@ -4521,10 +4473,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gross-prefectural-product-professional-scientific-support",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gross-prefectural-product-professional-scientific-support",
           "kind": "ranking"
@@ -4688,10 +4636,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gross-prefectural-product-services",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gross-prefectural-product-services",
           "kind": "ranking"
         }
@@ -4757,10 +4701,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gross-prefectural-product-transport",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gross-prefectural-product-transport",
           "kind": "ranking"
@@ -4983,10 +4923,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:gymnasium-count-private",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:gymnasium-count-private",
           "kind": "ranking"
         }
@@ -5021,10 +4957,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:gymnasium-count-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:gymnasium-count-public",
           "kind": "ranking"
@@ -7612,10 +7544,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:health-center-environmental-inspection-guidance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:health-center-environmental-inspection-guidance-count",
           "kind": "ranking"

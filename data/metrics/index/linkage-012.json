@@ -337,10 +337,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-continuous-employment",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-continuous-employment",
           "kind": "ranking"
         }
@@ -492,10 +488,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-employment-structure-survey",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-employment-structure-survey",
           "kind": "ranking"
@@ -922,10 +914,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-municipal-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-municipal-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -1000,10 +988,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-national-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-national-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -1077,10 +1061,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-national-local-government-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
           "kind": "ranking"
@@ -1234,10 +1214,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-pension-beneficiary-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-pension-beneficiary-count",
           "kind": "ranking"
         }
@@ -1273,10 +1249,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-pension-covered-establishment-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-pension-covered-establishment-count",
           "kind": "ranking"
         }
@@ -1311,10 +1283,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-pension-insured-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-pension-insured-count",
           "kind": "ranking"
@@ -1429,10 +1397,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-prefecture-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-prefecture-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -1467,10 +1431,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-private-company-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-private-company-establishments-establishment-enterprise-census",
           "kind": "ranking"
@@ -1507,10 +1467,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-private-corporate-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-private-corporate-establishments-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -1545,10 +1501,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-private-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-private-establishment-enterprise-census",
           "kind": "ranking"
@@ -1585,10 +1537,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-private-independent-agencies-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-private-independent-agencies-establishment-enterprise-census",
           "kind": "ranking"
         }
@@ -1623,10 +1571,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-private-individual-establishments-establishment-enterprise-census",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-private-individual-establishments-establishment-enterprise-census",
           "kind": "ranking"
@@ -1663,10 +1607,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employees-private-size-100-299",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employees-private-size-100-299",
           "kind": "ranking"
         }
@@ -1701,10 +1641,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-private-size-300plus",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-private-size-300plus",
           "kind": "ranking"
@@ -1896,10 +1832,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-temporary-employment",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employees-temporary-employment",
           "kind": "ranking"
@@ -3084,10 +3016,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employment-insurance-basic-allowance-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employment-insurance-basic-allowance-amount",
           "kind": "ranking"
         }
@@ -3122,10 +3050,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-insurance-basic-allowance-eligibility-decisions",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employment-insurance-basic-allowance-eligibility-decisions",
           "kind": "ranking"
@@ -3162,10 +3086,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employment-insurance-basic-allowance-first-time-recipients",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employment-insurance-basic-allowance-first-time-recipients",
           "kind": "ranking"
         }
@@ -3200,10 +3120,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-insurance-basic-allowance-recipients",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employment-insurance-basic-allowance-recipients",
           "kind": "ranking"
@@ -3271,10 +3187,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-insurance-covered-establishment-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employment-insurance-covered-establishment-count",
           "kind": "ranking"
@@ -3374,10 +3286,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employment-insurance-daily-worker-benefit-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employment-insurance-daily-worker-benefit-amount",
           "kind": "ranking"
         }
@@ -3412,10 +3320,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-insurance-daily-worker-insured-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employment-insurance-daily-worker-insured-count",
           "kind": "ranking"
@@ -3452,10 +3356,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employment-insurance-daily-worker-recipients",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employment-insurance-daily-worker-recipients",
           "kind": "ranking"
         }
@@ -3491,10 +3391,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:employment-insurance-insured-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:employment-insurance-insured-count",
           "kind": "ranking"
         }
@@ -3528,10 +3424,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-insurance-job-seeker-benefit-amount",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
           "kind": "ranking"
@@ -5621,10 +5513,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:enrolled-students-elementary-school-junior-high-school",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:enrolled-students-elementary-school-junior-high-school",
           "kind": "ranking"
         }
@@ -5659,10 +5547,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:enrolled-students-high-school",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:enrolled-students-high-school",
           "kind": "ranking"
@@ -5699,10 +5583,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:enrolled-students-junior-college-technical-college",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:enrolled-students-junior-college-technical-college",
           "kind": "ranking"
         }
@@ -5737,10 +5617,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:enrolled-students-university-graduate-school",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:enrolled-students-university-graduate-school",
           "kind": "ranking"
@@ -6105,10 +5981,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:environment-pollution-test-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:environment-pollution-test-count",
           "kind": "ranking"

@@ -130,10 +130,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:food-business-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:food-business-facility-count",
           "kind": "ranking"
         }
@@ -1525,10 +1521,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:food-retail-floor-area",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:food-retail-floor-area",
           "kind": "ranking"
         }
@@ -1632,10 +1624,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:food-retail-stores-establishment-census",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:food-retail-stores-establishment-census",
           "kind": "ranking"
         }
@@ -1702,10 +1690,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:food-sanitation-inspection-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:food-sanitation-inspection-count",
           "kind": "ranking"
@@ -2133,10 +2117,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:foreign-actual-overnight-guests",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:foreign-actual-overnight-guests",
           "kind": "ranking"
         }
@@ -2394,10 +2374,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:foreign-guest-nights-china",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:foreign-guest-nights-china",
           "kind": "ranking"
         }
@@ -2432,10 +2408,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:foreign-guest-nights-south-korea",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:foreign-guest-nights-south-korea",
           "kind": "ranking"
@@ -2472,10 +2444,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:foreign-guest-nights-taiwan",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:foreign-guest-nights-taiwan",
           "kind": "ranking"
         }
@@ -2511,10 +2479,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:foreign-guest-nights-usa",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:foreign-guest-nights-usa",
           "kind": "ranking"
         }
@@ -2549,10 +2513,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:foreign-population-brazil",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:foreign-population-brazil",
           "kind": "ranking"
@@ -2632,10 +2592,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:foreign-population-philippines",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:foreign-population-philippines",
           "kind": "ranking"
@@ -7252,10 +7208,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:fraud-crime-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:fraud-crime-arrestees",
           "kind": "ranking"
         }
@@ -7290,10 +7242,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:fraud-crime-clearance-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:fraud-crime-clearance-count",
           "kind": "ranking"
@@ -10731,10 +10679,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:furniture-household-retail-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:furniture-household-retail-floor-area",
           "kind": "ranking"

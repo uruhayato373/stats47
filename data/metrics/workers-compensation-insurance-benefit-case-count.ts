@@ -15,8 +15,7 @@ export const workersCompensationInsuranceBenefitCaseCount: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture",
-    "city"
+    "prefecture"
   ],
   "years": "all",
   "yearFormat": "fiscal",

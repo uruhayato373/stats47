@@ -30,10 +30,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-students-junior-high-division-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-students-junior-high-division-public",
           "kind": "ranking"
         }
@@ -68,10 +64,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-students-kindergarten-division-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-students-kindergarten-division-public",
           "kind": "ranking"
@@ -108,10 +100,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:special-needs-school-students-public",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:special-needs-school-students-public",
           "kind": "ranking"
         }
@@ -146,10 +134,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-needs-school-teachers-public",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-needs-school-teachers-public",
           "kind": "ranking"
@@ -279,10 +263,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:special-park-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:special-park-count",
           "kind": "ranking"
@@ -494,10 +474,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:specialty-supermarkets",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:specialty-supermarkets",
           "kind": "ranking"
@@ -985,10 +961,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:specified-dust-emission-facility-count",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:specified-dust-emission-facility-count",
           "kind": "ranking"
@@ -2182,10 +2154,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:sports-park-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:sports-park-area",
           "kind": "ranking"
@@ -5917,10 +5885,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:started-building-construction-cost",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:started-building-construction-cost",
           "kind": "ranking"
         }
@@ -5952,10 +5916,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:started-building-floor-area",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:started-building-floor-area",
           "kind": "ranking"
@@ -7272,10 +7232,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:stimulant-control-arrestees",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:stimulant-control-arrestees",
           "kind": "ranking"
         }
@@ -7310,10 +7266,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:stomach-cancer-screening-recipients-workplace",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:stomach-cancer-screening-recipients-workplace",
           "kind": "ranking"

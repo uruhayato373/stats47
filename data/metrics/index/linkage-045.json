@@ -3955,10 +3955,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:total-guest-nights-business-hotel",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:total-guest-nights-business-hotel",
           "kind": "ranking"
         }
@@ -3993,10 +3989,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:total-guest-nights-city-hotel",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:total-guest-nights-city-hotel",
           "kind": "ranking"
@@ -4033,10 +4025,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:total-guest-nights-in-prefecture",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:total-guest-nights-in-prefecture",
           "kind": "ranking"
         }
@@ -4071,10 +4059,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:total-guest-nights-out-of-prefecture",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:total-guest-nights-out-of-prefecture",
           "kind": "ranking"
@@ -4111,10 +4095,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:total-guest-nights-resort-hotel",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:total-guest-nights-resort-hotel",
           "kind": "ranking"
         }
@@ -4149,10 +4129,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:total-guest-nights-ryokan",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:total-guest-nights-ryokan",
           "kind": "ranking"
@@ -7992,10 +7968,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:traffic-accident-case-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:traffic-accident-case-count",
           "kind": "ranking"
         }
@@ -8031,10 +8003,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:traffic-accident-case-count-juvenile",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:traffic-accident-case-count-juvenile",
           "kind": "ranking"
         }
@@ -8069,10 +8037,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:traffic-accident-case-persons",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:traffic-accident-case-persons",
           "kind": "ranking"
@@ -8338,10 +8302,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:traffic-accident-casualties-elementary-pupils-7-12",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:traffic-accident-casualties-elementary-pupils-7-12",
           "kind": "ranking"
         }
@@ -8376,10 +8336,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:traffic-accident-casualties-infants-0-6",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:traffic-accident-casualties-infants-0-6",
           "kind": "ranking"

@@ -529,10 +529,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prime-contractor-completed-work-building",
           "kind": "ranking"
         }
@@ -566,10 +562,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-civil-engineering",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prime-contractor-completed-work-civil-engineering",
           "kind": "ranking"
@@ -605,10 +597,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-machinery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prime-contractor-completed-work-machinery",
           "kind": "ranking"
         }
@@ -642,10 +630,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-private-sector",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prime-contractor-completed-work-private-sector",
           "kind": "ranking"
@@ -681,10 +665,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-private-sector-building",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prime-contractor-completed-work-private-sector-building",
           "kind": "ranking"
         }
@@ -718,10 +698,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-private-sector-civil-engineering",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prime-contractor-completed-work-private-sector-civil-engineering",
           "kind": "ranking"
@@ -757,10 +733,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-private-sector-machinery",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prime-contractor-completed-work-private-sector-machinery",
           "kind": "ranking"
         }
@@ -794,10 +766,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-public-sector-building",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prime-contractor-completed-work-public-sector-building",
           "kind": "ranking"
@@ -833,10 +801,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-public-sector-civil-engineering",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prime-contractor-completed-work-public-sector-civil-engineering",
           "kind": "ranking"
         }
@@ -870,10 +834,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prime-contractor-completed-work-public-sector-machinery",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prime-contractor-completed-work-public-sector-machinery",
           "kind": "ranking"
@@ -2523,10 +2483,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:private-life-insurance-in-force-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:private-life-insurance-in-force-amount",
           "kind": "ranking"
         }
@@ -2560,10 +2516,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:private-life-insurance-in-force-amount-individual",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:private-life-insurance-in-force-amount-individual",
           "kind": "ranking"
@@ -2600,10 +2552,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:private-life-insurance-in-force-count-individual",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:private-life-insurance-in-force-count-individual",
           "kind": "ranking"
         }
@@ -2637,10 +2585,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:private-life-insurance-new-contract-amount-individual",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:private-life-insurance-new-contract-amount-individual",
           "kind": "ranking"
@@ -2676,10 +2620,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:private-life-insurance-new-contract-count-individual",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:private-life-insurance-new-contract-count-individual",
           "kind": "ranking"
@@ -4228,10 +4168,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:private-waterworks-served-population",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:private-waterworks-served-population",
           "kind": "ranking"
         }
@@ -4451,10 +4387,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:production-process-laborers-upto2005",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:production-process-laborers-upto2005",
           "kind": "ranking"
         }
@@ -4489,10 +4421,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:production-process-workers-from2010",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:production-process-workers-from2010",
           "kind": "ranking"
@@ -4721,10 +4649,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:professional-technical-workers-from2010",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:professional-technical-workers-from2010",
           "kind": "ranking"
         }
@@ -4759,10 +4683,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:professional-technical-workers-upto2005",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:professional-technical-workers-upto2005",
           "kind": "ranking"
@@ -5518,10 +5438,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prosthesis-issuance-decision-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prosthesis-issuance-decision-count",
           "kind": "ranking"
         }
@@ -5556,10 +5472,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prosthesis-repair-burden-amount",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prosthesis-repair-burden-amount",
           "kind": "ranking"
         }
@@ -5593,10 +5505,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prosthesis-repair-burden-amount-public-funded",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prosthesis-repair-burden-amount-public-funded",
           "kind": "ranking"
@@ -5633,10 +5541,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prosthesis-repair-decision-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prosthesis-repair-decision-count",
           "kind": "ranking"
         }
@@ -5671,10 +5575,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:prostitution-offense-arrestees",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:prostitution-offense-arrestees",
           "kind": "ranking"
@@ -5711,10 +5611,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:prostitution-offense-clearance-count",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:prostitution-offense-clearance-count",
           "kind": "ranking"
         }
@@ -5750,10 +5646,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:protection-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:protection-facility-capacity",
           "kind": "ranking"
         }
@@ -5788,10 +5680,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:protection-facility-residents",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:protection-facility-residents",
           "kind": "ranking"

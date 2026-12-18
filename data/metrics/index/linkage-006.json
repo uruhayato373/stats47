@@ -3054,10 +3054,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-clothing-footwear",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-clothing-footwear",
           "kind": "ranking"
         }
@@ -3089,10 +3085,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-culture-recreation",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-culture-recreation",
           "kind": "ranking"
@@ -3126,10 +3118,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-education",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-education",
           "kind": "ranking"
         }
@@ -3161,10 +3149,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-food",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-food",
           "kind": "ranking"
@@ -3198,10 +3182,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-furniture-household",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-furniture-household",
           "kind": "ranking"
         }
@@ -3233,10 +3213,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-healthcare",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-healthcare",
           "kind": "ranking"
@@ -3270,10 +3246,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-housing-incl-owner-rent",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-housing-incl-owner-rent",
           "kind": "ranking"
         }
@@ -3305,10 +3277,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-miscellaneous",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-miscellaneous",
           "kind": "ranking"
@@ -3342,10 +3310,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-total-excl-fresh-food-incl-owner-rent",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-total-excl-fresh-food-incl-owner-rent",
           "kind": "ranking"
         }
@@ -3377,10 +3341,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-total-excl-owner-rent",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-total-excl-owner-rent",
           "kind": "ranking"
@@ -3414,10 +3374,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-total-incl-owner-rent",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-total-incl-owner-rent",
           "kind": "ranking"
         }
@@ -3449,10 +3405,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-index-transport-communication",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-index-transport-communication",
           "kind": "ranking"
@@ -3486,10 +3438,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-index-utilities",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-index-utilities",
           "kind": "ranking"
         }
@@ -3521,10 +3469,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-regional-difference-index-food-51-cities-avg-100",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-regional-difference-index-food-51-cities-avg-100",
           "kind": "ranking"
@@ -3558,10 +3502,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-regional-difference-index-total-51-cities-avg-100",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-regional-difference-index-total-51-cities-avg-100",
           "kind": "ranking"
         }
@@ -3594,10 +3534,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:consumer-price-regional-difference-index-total-excl-rent",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:consumer-price-regional-difference-index-total-excl-rent",
           "kind": "ranking"
         }
@@ -3629,10 +3565,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:consumer-price-regional-difference-index-total-excl-rent-51-cities-avg-100",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:consumer-price-regional-difference-index-total-excl-rent-51-cities-avg-100",
           "kind": "ranking"
@@ -4826,10 +4758,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:continuing-non-workers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:continuing-non-workers",
           "kind": "ranking"
         }
@@ -4865,10 +4793,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:continuing-work-seekers",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:continuing-work-seekers",
           "kind": "ranking"
         }
@@ -4903,10 +4827,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:continuing-workers",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:continuing-workers",
           "kind": "ranking"
@@ -6477,10 +6397,6 @@
       ],
       "consumers": [
         {
-          "pageId": "municipality-ranking:core-agricultural-workers-individual-farms",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:core-agricultural-workers-individual-farms",
           "kind": "ranking"
         }
@@ -7039,10 +6955,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:cpi-change-rate-housing-incl-owner-rent",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:cpi-change-rate-housing-incl-owner-rent",
           "kind": "ranking"
         }
@@ -7367,10 +7279,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:cpi-change-rate-total-incl-owner-rent",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:cpi-change-rate-total-incl-owner-rent",
           "kind": "ranking"
@@ -10951,10 +10859,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:cultivated-land-area-field",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:cultivated-land-area-field",
           "kind": "ranking"
         }
@@ -10986,10 +10890,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:cultivated-land-area-orchard",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:cultivated-land-area-orchard",
           "kind": "ranking"
@@ -11023,10 +10923,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:cultivated-land-area-ordinary-field",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:cultivated-land-area-ordinary-field",
           "kind": "ranking"
         }
@@ -11059,10 +10955,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "municipality-ranking:cultivated-land-area-paddy",
-          "kind": "municipality-ranking"
-        },
-        {
           "pageId": "ranking:cultivated-land-area-paddy",
           "kind": "ranking"
         }
@@ -11094,10 +10986,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:cultivated-land-area-pasture",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:cultivated-land-area-pasture",
           "kind": "ranking"
