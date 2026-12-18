@@ -204,11 +204,15 @@ export function ThemeMetricsDashboard({
       const target = selectedPrefectureCode
         ? d.rankingValues.find((v) => v.areaCode === selectedPrefectureCode)
         : undefined;
-      const nationalValue = d.nationalValue;
-
-      // 県のページはその県の値と順位、全国のページは全国の値 (2026-10-31 オーナー決定。旧: 47 都道府県の表示で 1 位の県の値)
-      // 単位と年は観測の行から取る (全国のページは同じ年のどの県の行でもよい)
+      // 全国は公式系列の最新値。県の値と並べる場合は、その県の観測時点に一致した全国値だけを使う。
+      const comparison = d.nationalComparison;
+      const nationalValue = selectedPrefectureCode
+        ? (comparison && comparison.yearCode === target?.yearCode ? comparison.value : undefined)
+        : d.nationalValue;
       const observed = target ?? d.rankingValues[0];
+      const yearName = selectedPrefectureCode
+        ? observed?.yearName ?? d.rankingItem.latestYear?.yearName
+        : d.nationalYearName;
       const unit = observed?.unit || d.rankingItem.unit || '';
       const prefectureValues = d.rankingValues.flatMap((v) => (typeof v.value === 'number' ? [v.value] : []));
       // 桁の多い値は読める単位に寄せる (ランキングと同じ入口。値は元の単位のまま持ち、表示のときだけ寄せる)。
@@ -224,7 +228,7 @@ export function ThemeMetricsDashboard({
         title: metricDisplayName(d.rankingItem),
         unit,
         displayScale,
-        yearName: observed?.yearName ?? d.rankingItem.latestYear?.yearName,
+        yearName,
         value: selectedPrefectureCode
           ? typeof target?.value === 'number' ? target.value : null
           : nationalValue ?? null,

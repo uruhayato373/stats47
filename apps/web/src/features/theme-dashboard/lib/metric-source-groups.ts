@@ -21,7 +21,10 @@ export function metricSourceGroups(
         ? [{ label: metric.sourceName, url: metric.sourceLink }]
         : [],
     rankings: [
-      { label: '指標の定義・ランキングを見る', url: hrefFor('ranking', { rankingKey: metric.metricKey }) },
+      {
+        label: `${labels[metric.metricKey] ?? metric.title}の定義・ランキングを見る`,
+        url: hrefFor('ranking', { rankingKey: metric.metricKey }),
+      },
     ],
   }));
 }

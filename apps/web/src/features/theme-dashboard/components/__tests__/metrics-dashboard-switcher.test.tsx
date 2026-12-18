@@ -40,12 +40,14 @@ vi.mock('../SingleMetricCard', () => ({
     metric,
     title,
   }: {
-    metric: { metricKey: string; title: string };
+    metric: { metricKey: string; title: string; yearName?: string; nationalValue?: number };
     title?: string;
   }) => (
     <div
       data-testid="single-card"
       data-keys={metric.metricKey}
+      data-year={metric.yearName}
+      data-national={metric.nationalValue}
       data-metric-titles={metric.title}
       data-title={title ?? ''}
     />
@@ -150,6 +152,26 @@ describe('ThemeMetricsDashboard — KPI の描画', () => {
       expect(screen.queryByTestId('switcher-panel')).toBeNull();
     }
   );
+
+  it('全国では全国の最新年を示し、県の比較には同じ時点の全国値だけを渡す', () => {
+    const data = indicatorData('賃金', '円');
+    data.rankingValues[0].yearCode = '2024';
+    data.rankingValues[0].yearName = '2024年';
+    data.nationalYearName = '2025年';
+    data.nationalComparison = { yearCode: '2024', value: 42 };
+    const props = { indicatorDataMap: { wage: data } };
+    renderDashboard('labor-wages', props);
+    expect(screen.getByTestId('single-card')).toHaveAttribute('data-year', '2025年');
+    expect(screen.getByTestId('single-card')).toHaveAttribute('data-national', '50');
+    cleanup();
+    renderDashboard('labor-wages', { ...props, selectedPrefectureCode: '00001' });
+    expect(screen.getByTestId('single-card')).toHaveAttribute('data-year', '2024年');
+    expect(screen.getByTestId('single-card')).toHaveAttribute('data-national', '42');
+    cleanup();
+    data.nationalComparison = undefined;
+    renderDashboard('labor-wages', { ...props, selectedPrefectureCode: '00001' });
+    expect(screen.getByTestId('single-card')).not.toHaveAttribute('data-national');
+  });
 
   it('旧 ChartCard グリッドの導線を描かない (二重表示の復活防止)', () => {
     renderDashboard('population-dynamics');
