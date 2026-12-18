@@ -3,12 +3,14 @@
  * 内閣府男女共同参画局「配偶者暴力相談支援センターにおける相談件数等」(令和 4〜6 年度の PDF) から
  * domestic-violence-consultations の観測値 (values.json) を作る。
  * --write-local で置き場 (--out-dir。既定 .local/r2) へ書く。R2 への反映は別工程。
- *   node packages/ops/src/open-data/ingest-dv-consultations.mjs --pdf-dir <dir> [--write-local] [--out-dir <dir>]
- * <dir> には 2022soudan.pdf / 2023soudan.pdf / 2024soudan.pdf を置く (SOURCES の SHA-256 と照合する)。
+ *   node packages/ops/src/open-data/ingest-dv-consultations.mjs [--pdf-dir <dir>] [--write-local] [--out-dir <dir>] [--out <report.json>]
+ * <dir> に 2022soudan.pdf / 2023soudan.pdf / 2024soudan.pdf があればそれを使い、無ければ原典から取る (どちらも SOURCES の SHA-256 と照合する)。
+ * --out は external-metric-ingest.yml が読む報告 (上げるキーと中身の SHA-256)。
  */
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -48,11 +50,24 @@ export function buildRows(parsedByYear) {
 }
 
 async function main() {
-  const { values: o } = parseArgs({ options: { 'pdf-dir': { type: 'string' }, 'write-local': { type: 'boolean', default: false }, 'out-dir': { type: 'string', default: path.join(ROOT, '.local/r2') } } });
-  assert.ok(o['pdf-dir'], '--pdf-dir が必要');
+  const { values: o } = parseArgs({ options: { 'pdf-dir': { type: 'string' }, 'write-local': { type: 'boolean', default: false }, 'out-dir': { type: 'string', default: path.join(ROOT, '.local/r2') }, out: { type: 'string' } } });
+  const scratch = o['pdf-dir'] ? null : fs.mkdtempSync(path.join(os.tmpdir(), 'dv-consultations-'));
+  try {
+    await run(o, o['pdf-dir'] ?? scratch);
+  } finally {
+    if (scratch) fs.rmSync(scratch, { recursive: true, force: true });
+  }
+}
+
+async function run(o, pdfDir) {
   const parsed = [];
   for (const [year, spec] of Object.entries(SOURCES)) {
-    const file = path.join(o['pdf-dir'], spec.filename);
+    const file = path.join(pdfDir, spec.filename);
+    if (!fs.existsSync(file)) {
+      const res = await fetch(URL_BASE + spec.filename);
+      assert.ok(res.ok, `${spec.filename}: HTTP ${res.status}`);
+      fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+    }
     const sha = createHash('sha256').update(fs.readFileSync(file)).digest('hex');
     assert.equal(sha, spec.sha256, `${spec.filename}: SHA-256 が違う (${URL_BASE}${spec.filename} が更新されたか)`);
     parsed.push({ year: Number(year), result: parseDvConsultations(pdfToText(file), { fiscalYear: Number(year) }) });
@@ -66,11 +81,18 @@ async function main() {
   const payload = parseStatsValuesPayload({ metricKey: METRIC_KEY, entityKind: 'prefecture', rows, meta: { generatedAt: new Date().toISOString(), rowCount: rows.length, areaCount: 47, yearRange: ['2022', '2024'], recipe: buildRecipe(config) } });
   const key = statsR2Key(METRIC_KEY, 'prefecture');
   console.log(JSON.stringify({ key, rows: rows.length, years: [2022, 2023, 2024], nationalChecked: true }));
+  const content = JSON.stringify(payload);
   if (o['write-local']) {
     const dest = path.join(o['out-dir'], key);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
-    fs.writeFileSync(dest, JSON.stringify(payload));
+    fs.writeFileSync(dest, content);
     console.log(`staged: ${dest}`);
+  }
+  if (o.out) {
+    const report = { status: 'PASS', generatedAt: new Date().toISOString(), localStaged: o['write-local'], metrics: 1, files: [{ key, sha256: createHash('sha256').update(content).digest('hex') }] };
+    const dest = path.resolve(ROOT, o.out);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.writeFileSync(dest, JSON.stringify(report, null, 2));
   }
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
