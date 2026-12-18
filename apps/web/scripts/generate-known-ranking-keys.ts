@@ -114,7 +114,7 @@ async function run() {
  *    （公開URL環境では R2 を list できないため、本リストから item.json を列挙）
  *
  * 真実源: data-configs isActive=true・prefecture 対応かつ
- * R2 \`app/ranking/<key>/item.json\` と値の索引 \`app/stats/<key>/values.json\` が存在するキー。
+ * R2 \`app/ranking/<key>/item.json\` と、同じキーの値の索引 (values.json) が存在するキー。
  * 更新方法: \`cd apps/web && R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \\
  *            NODE_OPTIONS='--conditions react-server' npx tsx scripts/generate-known-ranking-keys.ts\`
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。

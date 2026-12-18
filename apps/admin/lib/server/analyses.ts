@@ -33,7 +33,7 @@ export function taskPlaceSource(): PlaceSource {
   }
   const imp = b.layers.find((l) => l.id === "improvements");
   for (const r of b.improvements) {
-    places.push({ id: r.id, place: { layer: "improvements", layerLabel: imp?.label ?? "improvements", path: imp?.rel ?? ".claude/todo/improvements.md", line: r.line } });
+    places.push({ id: r.id, place: { layer: "improvements", layerLabel: imp?.label ?? "improvements", path: imp?.rel ?? "", line: r.line } });
   }
   return { places };
 }

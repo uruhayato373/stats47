@@ -138,7 +138,7 @@ export const PAGE_SURFACE_PARENT = Object.freeze({
 
 export const PAGE_SURFACES = Object.freeze(Object.keys(PAGE_SURFACE_PARENT));
 
-/** テーマのルートの形 → 掲載面。台帳に無い形 (転送前の旧 URL) は theme-legacy */
+/** テーマのルートの形 → 掲載面。台帳に無い形 (転送前の旧 URL) は、旧 URL 用の掲載面に入れる */
 const THEME_ROUTE_SURFACE = Object.freeze({
   "/themes/[themeSlug]": "theme-national",
   "/areas/[areaCode]/[themeSlug]": "theme-pref",

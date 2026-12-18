@@ -32,6 +32,9 @@ test('metric linkage reads every shard and rejects missing or duplicate metric I
   assert.throws(() => loadMetricLinkage(directory), /重複または不正/);
 });
 import { PREFECTURES } from "../../../../area/mirror/prefectures.cjs";
+
+/** 全国の行 (地域の軸の fixture で使い回す) */
+const NATIONAL_ROW = { "@code": "00000", "@name": "全国" };
 import {
   classifyTimeKind,
   classRows,
@@ -170,7 +173,7 @@ test("summarizeMeta: time 軸から year を4桁化し timeKind を多数決で�
     classObjs: [
       classObj("tab", "観測値", [{ "@code": "00001", "@name": "観測値" }]),
       classObj("area", "地域", [
-        { "@code": "00000", "@name": "全国" },
+        NATIONAL_ROW,
         ...prefClassItems,
       ]),
       classObj("time", "時間軸", [
@@ -189,7 +192,7 @@ test("summarizeMeta: time 軸から year を4桁化し timeKind を多数決で�
 test("summarizeMeta: area 軸が47都道府県ならprefecture、areaCountも47件で記録する", () => {
   const response = metaResponse({
     classObjs: [
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }, ...prefClassItems]),
+      classObj("area", "地域", [NATIONAL_ROW, ...prefClassItems]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -216,7 +219,7 @@ test("summarizeMeta: 都道府県が area でなく catNN に入っていても�
 test("summarizeMeta: 都道府県が全く無い area (全国のみ) は national と判定する", () => {
   const response = metaResponse({
     classObjs: [
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]),
+      classObj("area", "地域", [NATIONAL_ROW]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -247,7 +250,7 @@ test("classRows: tab/catNN のみ抽出し area/time を除外する", () => {
       classObj("cat01", "項目", [
         { "@code": "A1101", "@name": "総人口", "@level": "1" },
       ]),
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]),
+      classObj("area", "地域", [NATIONAL_ROW]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -487,7 +490,7 @@ function summarize(...axes) {
 
 test("地域判定: 通常の県表は従来どおり確認済みで、理由が残る", () => {
   const summary = summarize(
-    classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }, ...prefClassItems]),
+    classObj("area", "地域", [NATIONAL_ROW, ...prefClassItems]),
   );
   assert.equal(summary.has47Pref, true);
   assert.equal(summary.hasRegionCandidate, true);
@@ -501,7 +504,7 @@ test("地域判定: 産業分類のコードが県コードと一致しても県
   // 01000 は「全産業」。コードだけが 47 個一致し、名称は産業名・軸名も地域ではない
   const industry = PREFECTURES.map((p, i) => ({ "@code": p.prefCode, "@name": i === 0 ? "全産業" : `産業分類${i}` }));
   const summary = summarize(
-    classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]),
+    classObj("area", "地域", [NATIONAL_ROW]),
     classObj("cat03", "産業分類", industry),
   );
   assert.equal(summary.has47Pref, false);
@@ -544,7 +547,7 @@ test("地域判定: 地域軸が 2 つ (移動前・移動後, 住民基本台�
 });
 
 test("地域判定: 県が分類名・コードの一部に入る複合軸 (経済構造実態調査 0004069480 型) は一致 0 でも候補に残す", () => {
-  const composite = PREFECTURES.map((p, i) => ({ "@code": `E${String(i).padStart(2, "0")}_${p.prefCode}`, "@name": `${p.prefName}　製造業` }));
+  const composite = PREFECTURES.map((p, i) => ({ "@code": `E${i}_${p.prefCode}`, "@name": `${p.prefName}　製造業` }));
   const summary = summarize(classObj("cat02", "地域・産業", composite));
   assert.equal(summary.regionAxes[0].codeMatch, 0);
   assert.equal(summary.has47Pref, false);
@@ -554,7 +557,7 @@ test("地域判定: 県が分類名・コードの一部に入る複合軸 (経�
 });
 
 test("地域判定: 県軸でない表 (全国のみ・市区町村) は none で、理由を空にしない", () => {
-  const national = summarize(classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]));
+  const national = summarize(classObj("area", "地域", [NATIONAL_ROW]));
   assert.equal(national.regionStatus, "none");
   assert.deepEqual(national.regionReasons, ["none:no-region-axis"]);
   assert.equal(national.hasRegionCandidate, false);

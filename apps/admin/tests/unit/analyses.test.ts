@@ -24,7 +24,7 @@ tasks: [AAA-01, BBB-CC-02]
 地図で比較する。[前回](2026-12-16-x.md) [外](https://example.com) [秘密](../../../etc/passwd)
 `;
 
-const place = (layer: string, line: number) => ({ layer, layerLabel: layer, path: `.claude/todo/${layer}.md`, line });
+const place = (layer: string, line: number) => ({ layer, layerLabel: layer, path: `todo/${layer}.md`, line });
 
 describe("parseAnalysis", () => {
   it("正しい frontmatter から題名・領域・原票 ID と本文を取り出す", () => {
