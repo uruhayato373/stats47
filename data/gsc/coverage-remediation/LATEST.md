@@ -1,4 +1,4 @@
-# GSC カバレッジ是正 — 2026-W47 (2026-12-16)
+# GSC カバレッジ是正 — 2026-W47 (2026-12-19)
 
 > SSOT: `data/gsc/coverage-remediation/coverage-remediation-queue.json` / 正典: `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md`
 > 元の集計は更新待ちです。URL検査との同期日を集計の取得日として使わないでください。
@@ -25,16 +25,16 @@
 
 ## 是正キュー (本番 HTTP 実測ベース)
 
-- 追跡 URL: **2914** / 要対応 pending: **616**
-- URL Inspection で登録を確認して done にした URL: **66** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
+- 追跡 URL: **2914** / 要対応 pending: **610**
+- URL Inspection で登録を確認して done にした URL: **72** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
 
 | action | 分類総数 | pending | 意味 |
 |---|---:|---:|---|
-| observe-after-fix | 682 | 616 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
+| observe-after-fix | 682 | 610 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
 | sitemap-gap | 927 | 0 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
 | none | 1305 | 0 | 意図的/解消済=放置 |
 
-- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**616 URL**) → 修正後に url-inspection-daily.cjs で観測
+- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**610 URL**) → 修正後に url-inspection-daily.cjs で観測
 
 ## 次サイクル
 
