@@ -20,17 +20,40 @@ export const SOURCE_WORKFLOW = ".github/workflows/pr-quality-check.yml";
 export const SOURCE_JOB = "contract-tests";
 
 /**
- * 条件の無い run 段だけを、書かれた順に返す
+ * develop で回す PR の段の出どころ。`names` を持つ job は、その名前の段だけを (`if:` の有無に関係なく) 取る。
+ * 名前の段が PR 側から消えたり改名されたら selectContractSteps が止まる (食い違ったら落ちる)。
+ * - static-gates の 2 段: 2026-12-18 に main への PR で初めて落ちた (packages/ops の 3 テスト・internal-link-geo)。
+ *   static-gates の他の段は develop-quality-gate.yml が直に持つか preflight:pr が覆うので、名前で 2 段だけ選ぶ。
+ * - test job の Critical Pure Module Coverage: recipe.ts の 100% 閾値が PR でだけ落ちた。`if:` は matrix / 差分連動なので外して取る。
+ */
+export const SOURCES = [
+  { job: SOURCE_JOB },
+  { job: "static-gates", names: ["🧰 Ops Package Tests", "🧪 Claude Scripts Lib Contracts"] },
+  { job: "test", names: ["🎯 Critical Pure Module Coverage"] },
+];
+
+/**
+ * 条件の無い run 段だけを、書かれた順に返す。`names` を渡すと、その名前の段だけを返す (`if:` は見ない)。
  * @param {any} workflow YAML を読んだ workflow
  * @param {string} [jobId]
+ * @param {string[]} [names]
  * @returns {{ name: string, run: string, env: Record<string, string> }[]}
  */
-export function selectContractSteps(workflow, jobId = SOURCE_JOB) {
+export function selectContractSteps(workflow, jobId = SOURCE_JOB, names = undefined) {
   const job = workflow?.jobs?.[jobId];
   if (!job || !Array.isArray(job.steps)) throw new Error(`${jobId} job が見つからない`);
+  if (names) {
+    const missing = names.filter((name) => !job.steps.some((step) => step.name === name && typeof step.run === "string"));
+    if (missing.length > 0) throw new Error(`${jobId} job に段が見つからない: ${missing.join(" / ")}`);
+  }
   return job.steps
-    .filter((step) => typeof step.run === "string" && step.if === undefined)
+    .filter((step) => typeof step.run === "string" && (names ? names.includes(step.name) : step.if === undefined))
     .map((step) => ({ name: String(step.name ?? step.run.split("\n")[0]), run: step.run, env: { ...(step.env ?? {}) } }));
+}
+
+/** SOURCES の全 job から段を集める */
+export function selectAllSteps(workflow, sources = SOURCES) {
+  return sources.flatMap((source) => selectContractSteps(workflow, source.job, source.names));
 }
 
 /**
@@ -74,7 +97,7 @@ function bashExecute(step) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const workflow = YAML.parse(readFileSync(SOURCE_WORKFLOW, "utf8"));
-  const steps = selectContractSteps(workflow);
+  const steps = selectAllSteps(workflow);
   if (process.argv.includes("--list")) {
     for (const step of steps) console.log(step.name);
     process.exit(0);
