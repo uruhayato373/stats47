@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:21:58.263Z",
-  "runId": "1797546070793",
+  "generatedAt": "2026-12-18T22:24:28.876Z",
+  "runId": "1797632627442",
   "sources": [
     {
       "source": "a8",
@@ -28,27 +28,27 @@
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-17T22:21:26.094Z",
+      "observedAt": "2026-12-18T22:23:54.260Z",
       "activated": true,
-      "status": "failed",
-      "code": "report_incomplete",
-      "runId": "1797546070793",
+      "status": "pass",
+      "code": null,
+      "runId": "1797632627442",
       "runAttempt": 1,
-      "metricsAvailable": false,
-      "inventoryAvailable": false,
+      "metricsAvailable": true,
+      "inventoryAvailable": true,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "3d54866fe696529f1bca0a8fa9ff3e343984463f9fdc70f0f357425e7120d096",
-        "bytes": 1414581
+        "sha256": "5492b5777aba7e4cbd4ac9d9436c66c6d78b9949b1f6aa6ec69ac3c5d4854bfb",
+        "bytes": 2166195
       },
       "quality": {
-        "expectedRows": null,
-        "observedRows": null,
-        "missingRows": null,
-        "totalsMatched": false,
-        "paginationComplete": false,
+        "expectedRows": 360,
+        "observedRows": 357,
+        "missingRows": 3,
+        "totalsMatched": true,
+        "paginationComplete": true,
         "revenue": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "month": "2026-12",
           "monthToDateYen": 0,
           "closedMonths": {
@@ -61,7 +61,11 @@
         "revenueEvidenceAvailable": true,
         "dailyRows": 0
       },
-      "knownIncomplete": null,
+      "knownIncomplete": {
+        "code": "note_dashboard_row_hidden",
+        "missingRows": 3,
+        "acceptedBy": "owner-2026-12-18"
+      },
       "remaining": null
     },
     {
@@ -177,19 +181,12 @@
   },
   "revenueDaily": [
     {
-      "channel": "a8",
-      "status": "pass",
-      "start": "2026-12-01",
-      "end": "2026-12-17",
-      "rows": 0
-    },
-    {
       "channel": "note",
       "status": "pass",
       "start": "2026-11-01",
-      "end": "2026-12-17",
+      "end": "2026-12-18",
       "rows": 0
     }
   ],
-  "status": "action_required"
+  "status": "pass"
 }
