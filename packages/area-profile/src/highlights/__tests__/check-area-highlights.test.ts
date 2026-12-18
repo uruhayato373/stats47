@@ -6,7 +6,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { AreaDatabookSnapshot, DatabookMetricValue } from "../../types/databook-snapshot";
-import { checkAreaHighlights } from "../check-area-highlights";
+import { assertAreaHighlightsHealthy, checkAreaHighlights } from "../check-area-highlights";
 import { selectAreaHighlights, type AreaHighlight } from "../select-area-highlights";
 
 function metric(rank: number, category: string, year = "2023年"): DatabookMetricValue {
@@ -95,8 +95,20 @@ describe("checkAreaHighlights", () => {
     expect(violations.map((v) => v.kind)).toContain("unpublished");
   });
 
-  it("件数が足りないと fill で落ちる", () => {
+  it("件数が足りないと fill として記録する", () => {
     const { violations } = checkAreaHighlights(snapshots, { publishedKeys, requiredPerGroup: 5 });
     expect(violations.filter((v) => v.kind === "fill")).toHaveLength(4);
+  });
+
+  // 1 県の候補が 1 件足りないだけで 47 県ぶんの R2 反映が止まっていた (2026-12-18)。
+  // 件数の不足は警告にとどめ、選んだ中身の違反だけが反映を止める。
+  it("件数の不足だけでは R2 への反映を止めない", () => {
+    expect(() => assertAreaHighlightsHealthy(snapshots, { publishedKeys, requiredPerGroup: 5 })).not.toThrow();
+  });
+
+  it("選んだ中身の違反は、件数の不足と同時でも反映を止める", () => {
+    expect(() =>
+      assertAreaHighlightsHealthy(snapshots, { publishedKeys, requiredPerGroup: 5, select: injecting("unlisted") }),
+    ).toThrow(/unpublished/);
   });
 });
