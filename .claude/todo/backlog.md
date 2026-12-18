@@ -67,6 +67,31 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [LOCAL-FINANCE-METRICS-01] 市区町村の財政 5 指標を、決算カードと健全化判断比率から最新年度まで延ばす
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/open-data/__tests__/settlement-card.test.mjs] [起票:2026-12-18] [領域:データ] [待ち:判断]
+
+- **担当工程** [S] `open-data-curator` リリース後に `open-data-source-archive.yml` を `soumu-local-finance` で起動し、`data/open-data/snapshots/` に 9 データセットの sha256 が書かれたことを確かめる。
+
+- **起点**: #1389 の照合 (`data/reviews/analyses/2026-12-18-local-finance-verification.md`)。サイトの市区町村の財政 5 指標は e-Stat の社会・人口統計体系が出どころで 2022年度まで、特別区 23 区は財政力指数と実質収支比率が無い。決算カードは令和6年度、健全化判断比率は令和7年度まで公表済みで、2022年度の値は全件一致した。
+- **判断**: ① 2023年度以降を決算カード (と基礎数値) から足して、出どころの違う年を 1 つの指標に混ぜるか、別の指標にするか ② 特別区を足すか。
+- **次**: 原典を private R2 に保存 (上の担当工程。workflow は main から動くのでリリース待ち) → 判断に沿って `ingest-settlement-card.mjs` の stage から R2 `app/stats/<metric>/cities.json` へ書く経路を作る (書き込みは R2 の正本の上書きなので承認が要る) → 毎年の公表を検知する仕組みを、既存の公表暦か source-watch に 1 行足す。
+- **禁止**: 照合 (基礎数値・前年度カード) を通らない値を書かない。既知の誤り 3 件以外の食い違いで止まる取り込みの判定を緩めない。
+- **完了条件**: 市区町村の財政 5 指標の最新年度が原典の公表と同じ年度になり、取り込みの照合が PASS の記録を残している。
+- **起票元** #1389
+
+### [LOCAL-FINANCE-KDP-01] 議員向けの地方財政の本 (共通の基礎と県別版) と、サイトの入口を作って出す
+タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-18] [領域:商品] [待ち:承認] [待ち:判断]
+
+- **担当工程** [M] `kindle-publisher` 共通の基礎 9 章のうち 1 章を書き下ろし、書き下ろし比率の検査に通す。
+
+- **起点**: issue [#1389](https://github.com/uruhayato373/stats47/issues/1389) と追記 (県別版・原典の保存・毎年の改訂)。
+- **済み**: 原典の台帳と照合つきの取り込み (commit 864fd7ba9)、照合の記録 `data/reviews/analyses/2026-12-18-local-finance-verification.md`、本と入口の設計 `data/reviews/analyses/2026-12-18-local-finance-kdp-plan.md`、入口の下書き 2 本 (`contents/blog/settlement-card-five-numbers-municipal`・`fiscal-strength-vs-current-balance-municipal`、published: false、quality-gate の止める指摘 0)。
+- **オーナーの判断**: ① シリーズの ID と価格 ② 試作の 3 県 (北海道・長野・埼玉、差し替え候補は福岡) ③ 副業の許可の範囲 (本人の手続き) ④ 入口の記事の公開と比較ページの実装の可否。
+- **次**: 判断が出たら、共通の基礎の章を `packages/product-factory/src/channels/kindle/manuscripts/<id>/` に書き下ろし、試作の 3 県の章を設計案のひな形で書く。記事は図の 3 点セットと critic の PASS を付けてから公開に回す。
+- **禁止**: 書籍の文章・図を写さない。特定の自治体・政策を評価しない。兵庫県版は出さないか最後。KDP への出版・記事の公開・X と note への投稿はオーナーの承認まで行わない。
+- **完了条件**: 共通の基礎と試作 1 県の原稿が書き下ろし比率の検査を通り、EPUB が生成でき、オーナーが出版の可否を判断できる状態になる。
+- **起票元** #1389
+
 ### [REGIONAL-AD-YIELD-01] 市区町村ランキング・地図・調査ページの広告収益を分け、公開時期別に集客を比較する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-18] [領域:サイト]
 
