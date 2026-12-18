@@ -2,6 +2,109 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "road-length-per-km2",
+      "pageId": "ranking:road-length-per-km2",
+      "title": "道路実延長",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H06401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H06401"
+        },
+        "derived": false,
+        "configHash": "0d748666545898a5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:habitable-area-land-use",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-length-per-km2-vs-average-road-traffic-volume",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-length-per-km2-vs-local-special-grant-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:safe-driving-5-features",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:traffic-accident-deaths-regional-risk",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:road-length-per-km2",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:roads",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "roads"
+      ]
+    },
+    {
+      "metricKey": "road-municipal-length",
+      "pageId": "ranking:road-municipal-length",
+      "title": "道路実延長（市町村道）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H7112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H7112"
+        },
+        "derived": false,
+        "configHash": "4eb347b6572b6ea1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:road-municipal-length",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:roads",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "roads"
+      ]
+    },
+    {
       "metricKey": "road-national-route-length",
       "pageId": "ranking:road-national-route-length",
       "title": "道路実延長（一般国道）",
@@ -9095,73 +9198,6 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-activity-avg-time-unemployed-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "secondary-education-school-count",
-      "pageId": "ranking:secondary-education-school-count",
-      "title": "中等教育学校数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E4801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E4801"
-        },
-        "derived": false,
-        "configHash": "c08fc9908368a93b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:secondary-education-school-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "secondary-education-school-count-per-100k-12-17",
-      "pageId": "ranking:secondary-education-school-count-per-100k-12-17",
-      "title": "中等教育学校数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0110108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0110108"
-        },
-        "derived": false,
-        "configHash": "8c21e4b694b23fb9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:secondary-education-school-count-per-100k-12-17",
           "kind": "ranking"
         }
       ],

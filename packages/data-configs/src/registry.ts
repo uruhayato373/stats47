@@ -1048,6 +1048,7 @@ import { elderlyCoupleOnlyHouseholdsInDwellings } from "../../../data/metrics/el
 import { elderlyCoupleWithUnmarriedUnder18Households } from "../../../data/metrics/elderly-couple-with-unmarried-under18-households";
 import { elderlyDayServiceWithin500mHouseholdRatio } from "../../../data/metrics/elderly-day-service-within-500m-household-ratio";
 import { elderlyEquipmentDwellings } from "../../../data/metrics/elderly-equipment-dwellings";
+import { elderlyFriendlyApartmentDwellingsNonWooden } from "../../../data/metrics/elderly-friendly-apartment-dwellings-non-wooden";
 import { elderlyFriendlyApartmentDwellings } from "../../../data/metrics/elderly-friendly-apartment-dwellings";
 import { elderlyGeneralWorkerOldPopulationRatioPre2019 } from "../../../data/metrics/elderly-general-worker-old-population-ratio-pre2019";
 import { elderlyGeneralWorkerOldPopulationRatio } from "../../../data/metrics/elderly-general-worker-old-population-ratio";
@@ -2808,6 +2809,7 @@ import { nationalHealthInsuranceEnrolleesPer1000 } from "../../../data/metrics/n
 import { nationalHealthInsuranceMedicalCostCountTreatment } from "../../../data/metrics/national-health-insurance-medical-cost-count-treatment";
 import { nationalHealthInsuranceMedicalCostTreatment } from "../../../data/metrics/national-health-insurance-medical-cost-treatment";
 import { nationalHealthInsuranceMedicalExpensePerPerson } from "../../../data/metrics/national-health-insurance-medical-expense-per-person";
+import { nationalHealthInsuranceMedicalTreatmentCostBenefits } from "../../../data/metrics/national-health-insurance-medical-treatment-cost-benefits";
 import { nationalHealthInsuranceTreatmentCostPerInsured } from "../../../data/metrics/national-health-insurance-treatment-cost-per-insured";
 import { nationalHealthInsuranceVisitRatePer1000 } from "../../../data/metrics/national-health-insurance-visit-rate-per-1000";
 import { nationalMedicalExpenseInpatient } from "../../../data/metrics/national-medical-expense-inpatient";
@@ -6048,6 +6050,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "elderly-couple-with-unmarried-under18-households": elderlyCoupleWithUnmarriedUnder18Households,
   "elderly-day-service-within-500m-household-ratio": elderlyDayServiceWithin500mHouseholdRatio,
   "elderly-equipment-dwellings": elderlyEquipmentDwellings,
+  "elderly-friendly-apartment-dwellings-non-wooden": elderlyFriendlyApartmentDwellingsNonWooden,
   "elderly-friendly-apartment-dwellings": elderlyFriendlyApartmentDwellings,
   "elderly-general-worker-old-population-ratio-pre2019": elderlyGeneralWorkerOldPopulationRatioPre2019,
   "elderly-general-worker-old-population-ratio": elderlyGeneralWorkerOldPopulationRatio,
@@ -7808,6 +7811,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "national-health-insurance-medical-cost-count-treatment": nationalHealthInsuranceMedicalCostCountTreatment,
   "national-health-insurance-medical-cost-treatment": nationalHealthInsuranceMedicalCostTreatment,
   "national-health-insurance-medical-expense-per-person": nationalHealthInsuranceMedicalExpensePerPerson,
+  "national-health-insurance-medical-treatment-cost-benefits": nationalHealthInsuranceMedicalTreatmentCostBenefits,
   "national-health-insurance-treatment-cost-per-insured": nationalHealthInsuranceTreatmentCostPerInsured,
   "national-health-insurance-visit-rate-per-1000": nationalHealthInsuranceVisitRatePer1000,
   "national-medical-expense-inpatient": nationalMedicalExpenseInpatient,

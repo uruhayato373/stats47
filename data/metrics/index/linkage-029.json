@@ -2,6 +2,104 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "non-agriculture-excl-public-private-establishments",
+      "pageId": "ranking:non-agriculture-excl-public-private-establishments",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210834"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C210834"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210834"
+        },
+        "derived": false,
+        "configHash": "5399277f40e38890"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:non-agriculture-excl-public-private-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:business-demography",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:non-agriculture-excl-public-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "non-agriculture-excl-public-private-sales",
+      "pageId": "ranking:non-agriculture-excl-public-private-sales",
+      "title": "売上金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C610104"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C610104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C610104"
+        },
+        "derived": false,
+        "configHash": "6eff4633992af7c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:non-agriculture-excl-public-private-sales",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:non-agriculture-excl-public-private-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "non-car-vehicle-insurance-consumption-expenditure",
       "pageId": "ranking:non-car-vehicle-insurance-consumption-expenditure",
       "title": "自動車保険料以外の輸送機器保険料消費支出額",
@@ -10316,100 +10414,6 @@
         },
         {
           "pageId": "ranking:occupation-agriculture-forestry-fishery-employee-workers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "occupation-agriculture-forestry-fishery-workers",
-      "pageId": "ranking:occupation-agriculture-forestry-fishery-workers",
-      "title": "職業別就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F1301"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F1301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F1301"
-        },
-        "derived": false,
-        "configHash": "9c10892af4b909c9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:occupation-agriculture-forestry-fishery-workers",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:occupation-salary",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:occupation-agriculture-forestry-fishery-workers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "occupation-clerical-workers",
-      "pageId": "ranking:occupation-clerical-workers",
-      "title": "職業別就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F1312"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F1312"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F1312"
-        },
-        "derived": false,
-        "configHash": "40214186099077e1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:occupation-clerical-workers",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:occupation-salary",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:occupation-clerical-workers",
           "kind": "ranking"
         }
       ],

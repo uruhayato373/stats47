@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "junior-college-graduates-employed",
+      "pageId": "ranking:junior-college-graduates-employed",
+      "title": "短期大学卒業者のうち就職者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E650120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E650120"
+        },
+        "derived": false,
+        "configHash": "7dbe1c1d39a8f69e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-graduates-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-college-graduates-homemaker-or-undecided",
       "pageId": "ranking:junior-college-graduates-homemaker-or-undecided",
       "title": "短期大学卒業者のうち家事手伝い・進路未定者数",
@@ -8202,41 +8237,6 @@
       "themes": [
         "occupation-salary"
       ]
-    },
-    {
-      "metricKey": "kindergarten-teachers",
-      "pageId": "ranking:kindergarten-teachers",
-      "title": "幼稚園教員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E1301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E1301"
-        },
-        "derived": false,
-        "configHash": "c44dd1b80e3b6773"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-teachers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

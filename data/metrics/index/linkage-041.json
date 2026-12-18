@@ -2,6 +2,73 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "secondary-education-school-count",
+      "pageId": "ranking:secondary-education-school-count",
+      "title": "中等教育学校数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E4801"
+        },
+        "derived": false,
+        "configHash": "c08fc9908368a93b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-education-school-count-per-100k-12-17",
+      "pageId": "ranking:secondary-education-school-count-per-100k-12-17",
+      "title": "中等教育学校数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E0110108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E0110108"
+        },
+        "derived": false,
+        "configHash": "8c21e4b694b23fb9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-count-per-100k-12-17",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "secondary-education-school-lower-classes-public",
       "pageId": "ranking:secondary-education-school-lower-classes-public",
       "title": "中等教育学校前期課程学級数",
@@ -7470,84 +7537,6 @@
       "consumers": [
         {
           "pageId": "ranking:simple-life-insurance-contract-count-per-population",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-agricultural-income",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6302"
-        },
-        "derived": false,
-        "configHash": "d6749f676d61e934"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-agricultural-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-non-agricultural-business-income",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6303"
-        },
-        "derived": false,
-        "configHash": "64e6ebe6f215f671"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-non-agricultural-business-income",
           "kind": "ranking"
         }
       ],

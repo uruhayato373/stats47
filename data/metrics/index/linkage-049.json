@@ -2,6 +2,73 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "welfare-office-public-assistance-application-count",
+      "pageId": "ranking:welfare-office-public-assistance-application-count",
+      "title": "福祉事務所生活保護申請件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J3202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J3202"
+        },
+        "derived": false,
+        "configHash": "807777c17fa4742e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:welfare-office-public-assistance-application-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "welfare-office-public-assistance-applications-per-1000-households",
+      "pageId": "ranking:welfare-office-public-assistance-applications-per-1000-households",
+      "title": "福祉事務所生活保護申請件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J05202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J05202"
+        },
+        "derived": false,
+        "configHash": "44d515fdde7249ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:welfare-office-public-assistance-applications-per-1000-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "western-clothing-group-consumption-expenditure",
       "pageId": "ranking:western-clothing-group-consumption-expenditure",
       "title": "洋服消費支出額",

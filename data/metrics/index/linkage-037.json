@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "property-income-prefecture",
+      "pageId": "ranking:property-income-prefecture",
+      "title": "財産収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D310110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D310110"
+        },
+        "derived": false,
+        "configHash": "341e4ba55dda99ce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:property-income-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prosthesis-issuance-decision-count",
+      "pageId": "ranking:prosthesis-issuance-decision-count",
+      "title": "身体障害者補装具交付決定件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J1210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J1210"
+        },
+        "derived": false,
+        "configHash": "12f6ea5a37e371d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prosthesis-issuance-decision-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prosthesis-repair-burden-amount",
       "pageId": "ranking:prosthesis-repair-burden-amount",
       "title": "身体障害者補装具修理負担額",
@@ -5296,100 +5366,6 @@
       "consumers": [
         {
           "pageId": "ranking:public-museum-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-enrolled-children",
-      "pageId": "ranking:public-nursery-enrolled-children",
-      "title": "公営保育所等在所児数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J250604"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J250604"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J250604"
-        },
-        "derived": false,
-        "configHash": "22a5b62db1d0aa06"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:public-nursery-enrolled-children",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:public-nursery-enrolled-children",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-facility-count",
-      "pageId": "ranking:public-nursery-facility-count",
-      "title": "公営保育所等数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J250303"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J250303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J250303"
-        },
-        "derived": false,
-        "configHash": "e5d07a430af37274"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:public-nursery-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:public-nursery-facility-count",
           "kind": "ranking"
         }
       ],

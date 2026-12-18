@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "local-government-final-consumption-expenditure-real-h27",
+      "pageId": null,
+      "title": "地方政府等最終消費支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C1422"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C1422"
+        },
+        "derived": false,
+        "configHash": "5376ec4ee932c109"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-government-final-consumption-expenditure-real-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "local-special-grant-municipal",
       "pageId": "ranking:local-special-grant-municipal",
       "title": "地方特例交付金",
@@ -7548,44 +7580,6 @@
         },
         {
           "pageId": "ranking:manufacturing-sales-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "manufacturing-shipment",
-      "pageId": null,
-      "title": "製造品出荷額等",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C3401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020203",
-          "cdCat01": "C3401"
-        },
-        "derived": false,
-        "configHash": "4f1cd9a904af3dd6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:manufacturing-shipment",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:manufacturing-shipment",
           "kind": "ranking"
         }
       ],

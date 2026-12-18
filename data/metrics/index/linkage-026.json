@@ -2,6 +2,44 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "manufacturing-shipment",
+      "pageId": null,
+      "title": "製造品出荷額等",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C3401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020203",
+          "cdCat01": "C3401"
+        },
+        "derived": false,
+        "configHash": "4f1cd9a904af3dd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-shipment",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:manufacturing-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "manufacturing-shipment-amount",
       "pageId": "ranking:manufacturing-shipment-amount",
       "title": "製造品出荷額等",
@@ -11432,38 +11470,6 @@
       "consumers": [
         {
           "pageId": "ranking:midwife-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "migrant-worker-ratio-sales-farm",
-      "pageId": "ranking:migrant-worker-ratio-sales-farm",
-      "title": "出稼者比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F0260101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0260101"
-        },
-        "derived": false,
-        "configHash": "17237b39f236f4ba"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:migrant-worker-ratio-sales-farm",
           "kind": "ranking"
         }
       ],

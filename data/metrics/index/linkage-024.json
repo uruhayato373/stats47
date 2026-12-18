@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "kindergarten-teachers",
+      "pageId": "ranking:kindergarten-teachers",
+      "title": "幼稚園教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E1301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E1301"
+        },
+        "derived": false,
+        "configHash": "c44dd1b80e3b6773"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:kindergarten-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kindergarten-teachers-school-nurse",
       "pageId": "ranking:kindergarten-teachers-school-nurse",
       "title": "幼稚園教員数",
@@ -11038,38 +11073,6 @@
       "consumers": [
         {
           "pageId": "ranking:local-government-final-consumption-expenditure-nominal-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "local-government-final-consumption-expenditure-real-h27",
-      "pageId": null,
-      "title": "地方政府等最終消費支出",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C1422"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C1422"
-        },
-        "derived": false,
-        "configHash": "5376ec4ee932c109"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:local-government-final-consumption-expenditure-real-h27",
           "kind": "ranking"
         }
       ],

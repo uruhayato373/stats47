@@ -2,6 +2,77 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "special-income-worker-households",
+      "pageId": "ranking:special-income-worker-households",
+      "title": "特別収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L3112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L3112"
+        },
+        "derived": false,
+        "configHash": "bd1eda09720fb5c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:special-income-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:special-income-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "special-law-criminal-arrest-count",
+      "pageId": "ranking:special-law-criminal-arrest-count",
+      "title": "特別法犯検挙件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K4301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K4301"
+        },
+        "derived": false,
+        "configHash": "37b21a1cdba9958f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:special-law-criminal-arrest-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "special-law-criminal-arrest-count-per-population",
       "pageId": null,
       "title": "特別法犯検挙件数",
@@ -7543,74 +7614,6 @@
       "consumers": [
         {
           "pageId": "ranking:stereo-cd-md-radio-ownership-multi-person-households-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "stereo-cd-radio-cassette-ownership",
-      "pageId": null,
-      "title": "耐久消費財所有数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L5116"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L5116"
-        },
-        "derived": false,
-        "configHash": "f61398c33a934134"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:stereo-cd-radio-cassette-ownership",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "stereo-ownership-all-households",
-      "pageId": "ranking:stereo-ownership-all-households",
-      "title": "ステレオ所有数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L5105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L5105"
-        },
-        "derived": false,
-        "configHash": "a6aac8570b13fc70"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:stereo-ownership-all-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:stereo-ownership-all-households",
           "kind": "ranking"
         }
       ],
