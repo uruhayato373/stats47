@@ -37,7 +37,8 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       github.event_name == 'schedule' ||
-      github.event.workflow_run.conclusion == 'success'
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     # 実測 (2026-07-29 run 30417240556): checkout〜Playwright 完了で 3分20秒、
     # warm-cache が 29 URL × 約5.1秒 (DELAY=2 + リクエスト) = 約2分30秒 → 合計 約5分50秒。
     # 旧 5 分では恒常的に約 1 分超過し、**テストは全て通っているのに job が
@@ -49,6 +50,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        # 連続公開では main に次の版が入る。実際に配信した版のテストを使う。
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
