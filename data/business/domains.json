@@ -29,6 +29,7 @@
         { "label": "週次レビュー記録", "href": "/plan/reviews/weekly", "kind": "results" },
         { "label": "今月の計画", "href": "/plan/month", "kind": "actions" },
         { "label": "月次レビュー記録", "href": "/plan/reviews/monthly", "kind": "results" },
+        { "label": "分析記録", "href": "/plan/reviews/analyses", "kind": "results" },
         { "label": "年間計画", "href": "/plan/year", "kind": "actions" },
         { "label": "やること（未着手）", "href": "/plan/backlog", "kind": "actions" }
       ]
@@ -119,6 +120,7 @@
       "role": "つくる",
       "manages": "ランキング・テーマ・指標の台帳・GIS の取得状況・データ品質・出典・参考文献の展開",
       "nav": [
+        { "label": "データ資産の全体像", "href": "/data/assets", "kind": "inventory" },
         { "label": "月次データの台帳", "href": "/data/monthly", "kind": "inventory" },
         { "label": "指標の拡充候補", "href": "/data/expansion", "kind": "inventory" },
         { "label": "内訳の台帳", "href": "/data/compositions", "kind": "inventory" },

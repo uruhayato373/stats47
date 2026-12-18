@@ -24,7 +24,8 @@
       },
       "reason": "病院総数は精神科を含み一般病院数とは定義が異なる。件数だけは規模比較になるため採らない。",
       "decidedAt": "2026-11-15",
-      "decidedBy": "codex / local normalized-table and metric-registry audit"
+      "decidedBy": "codex / local normalized-table and metric-registry audit",
+      "duplicateOf": "hospital-count-city"
     },
     {
       "datasetId": "mhlw-medical-hospitals",

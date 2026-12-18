@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const libraryStaff: MetricConfig = {
   "key": "library-staff",
   "title": "図書館職員数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "educationsports",
   "source": {

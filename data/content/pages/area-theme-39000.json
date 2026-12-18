@@ -342,7 +342,10 @@
         "national-assessment-elementary-study-1h-plus-rate",
         "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
         "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
-        "education-cost-all-households"
+        "education-cost-all-households",
+        "library-staff",
+        "aquarium-count",
+        "zoo-count"
       ]
     },
     {
@@ -821,7 +824,17 @@
         "handbag-consumption-quantity",
         "umbrella-consumption-expenditure",
         "umbrella-consumption-quantity",
-        "wristwatch-consumption-expenditure"
+        "wristwatch-consumption-expenditure",
+        "kerosene-consumption-quantity",
+        "onigiri-consumption-expenditure",
+        "bread-group-consumption-quantity",
+        "cup-noodles-consumption-quantity",
+        "noodles-group-consumption-quantity",
+        "broccoli-consumption-quantity",
+        "dairy-products-group-consumption-expenditure",
+        "other-vegetables-group-consumption-quantity",
+        "milk-group-consumption-expenditure",
+        "heater-consumption-quantity"
       ]
     },
     {
@@ -1077,7 +1090,10 @@
         "furusato-return-gift-procurement-cost-prefecture",
         "furusato-return-gift-shipping-cost-prefecture",
         "furusato-tax-deduction-municipal-prefecture",
-        "furusato-tax-deduction-prefectural-prefecture"
+        "furusato-tax-deduction-prefectural-prefecture",
+        "local-bonds-prefecture",
+        "business-tax",
+        "independent-revenue-prefecture"
       ]
     },
     {

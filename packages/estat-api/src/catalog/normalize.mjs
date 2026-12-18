@@ -1,7 +1,7 @@
 // e-Stat カタログの純粋関数群 (getStatsList / getMetaInfo 生レスポンス → 索引行)。
 // ネットワーク・fs に触れない。テスト: packages/ops/src/estat/__tests__/estat-catalog.test.mjs
 import { extractYearCode } from "../stats-data/utils/extract-year-code.ts";
-import { PREF_AREA_CODES } from "../../../area/mirror/prefectures.cjs";
+import { NATIONAL_AREA_CODE, PREFECTURES, PREF_AREA_CODES } from "../../../area/mirror/prefectures.cjs";
 
 /** 都道府県 5 桁コード (01000〜47000)。estat-api.md の地域コード規約に準拠 */
 export const PREFECTURE_CODES = [...PREF_AREA_CODES];
@@ -9,6 +9,14 @@ const PREFECTURE_CODE_SET = new Set(PREFECTURE_CODES);
 
 /** 都道府県一致とみなす下限 (欠測県が数県あっても都道府県軸と判定する) */
 const PREF_MATCH_THRESHOLD = 40;
+/** 候補とみなす証拠の下限 (県コードか県名が数県でも見える軸は「確認済み」ではなく候補に留める) */
+const REGION_EVIDENCE_MIN = 10;
+
+const PREF_NAME_BY_CODE = new Map(PREFECTURES.map((p) => [p.prefCode, p.prefName]));
+const PREF_NAME_LIST = PREFECTURES.map((p) => p.prefName);
+
+/** 地域を表す軸名 (地域・都道府県・市区町村・居住地・移動前後など)。産業・品目などは含まない */
+const REGION_AXIS_NAME = /地域|都道府県|県|市区町村|市町村|地方|居住|常住|現住|住所|所在|従業|通学|勤務|移動前|移動後|area/i;
 
 export function pickString(node) {
   if (typeof node === "string") return node;
@@ -100,12 +108,119 @@ function classObjs(metaInfoResponse) {
   return asArray(metadataInf?.CLASS_INF?.CLASS_OBJ);
 }
 
+function normalizePrefName(name) {
+  if (name == null) return "";
+  return String(name).normalize("NFKC").replace(/\s+/g, "").replace(/^\d+[_\-:：.]*/, "");
+}
+
+/** 1 軸の地域らしさを、コード・名称・コードと名称の組・重複・複合の疑いで測る */
+function measureAxis(co) {
+  const values = asArray(co.CLASS);
+  const matchedCodes = new Set();
+  const pairedCodes = new Set();
+  const embeddedCodes = new Set();
+  const embeddedNames = new Set();
+  const seen = new Set();
+  const duplicated = new Set();
+  let hasNational = false;
+  for (const v of values) {
+    const code = v["@code"] != null ? String(v["@code"]) : null;
+    const name = normalizePrefName(v["@name"]);
+    if (code === NATIONAL_AREA_CODE) hasNational = true;
+    if (code && PREFECTURE_CODE_SET.has(code)) {
+      matchedCodes.add(code);
+      if (seen.has(code)) duplicated.add(code);
+      seen.add(code);
+      if (PREF_NAME_BY_CODE.get(code) === name) pairedCodes.add(code);
+    } else {
+      // 複合軸 (県コード・県名が分類のコードや名称の一部に入る) の疑い。完全一致の行は数えない
+      if (code) for (const pc of PREF_AREA_CODES) if (code.includes(pc)) embeddedCodes.add(pc);
+      if (name) for (const pn of PREF_NAME_LIST) if (name.includes(pn)) embeddedNames.add(pn);
+    }
+  }
+  const id = co["@id"];
+  const axisName = co["@name"] ?? null;
+  return {
+    id,
+    name: axisName,
+    count: values.length,
+    regionLikeName: id === "area" || REGION_AXIS_NAME.test(String(axisName ?? "")),
+    codeMatch: matchedCodes.size,
+    pairMatch: pairedCodes.size,
+    duplicateCodes: duplicated.size,
+    embeddedMatch: Math.max(embeddedCodes.size, embeddedNames.size),
+    hasNational,
+  };
+}
+
+/**
+ * 軸ごとの判定。status は confirmed (47 県の比較軸と確かめた) / candidate (地域軸の可能性。要確認) / none。
+ * 確認済みの条件: 県コード 40 以上かつ「コード→正式な県名」の組も 40 以上一致・県コードの重複なし・地域を表す軸名。
+ */
+function judgeAxis(m) {
+  const reasons = [];
+  const codeStrong = m.codeMatch >= PREF_MATCH_THRESHOLD;
+  const pairStrong = m.pairMatch >= PREF_MATCH_THRESHOLD;
+  const composite = !codeStrong && !pairStrong && m.embeddedMatch >= REGION_EVIDENCE_MIN;
+  const evidence = m.codeMatch >= REGION_EVIDENCE_MIN || m.pairMatch >= REGION_EVIDENCE_MIN || composite;
+  if (!evidence) return { status: "none", reasons };
+  // 地域を表さない軸名で、県名の組がほぼ無い = 産業・品目コード等との偶然の一致 (例: 01000 は全産業)
+  if (!m.regionLikeName && m.pairMatch < REGION_EVIDENCE_MIN && !composite) {
+    return { status: "none", reasons: codeStrong ? ["rejected:code-collision-non-region-axis"] : [] };
+  }
+  if (codeStrong && pairStrong && m.regionLikeName && m.duplicateCodes === 0) {
+    return { status: "confirmed", reasons: ["confirmed:code-name-pairs"] };
+  }
+  if (codeStrong && !pairStrong) reasons.push("candidate:name-mismatch");
+  if (!codeStrong && pairStrong) reasons.push("candidate:code-mismatch");
+  if (m.duplicateCodes > 0) reasons.push("candidate:duplicate-codes");
+  if (!m.regionLikeName) reasons.push("candidate:axis-name-not-region");
+  if (composite) reasons.push("candidate:composite-axis-suspect");
+  if (reasons.length === 0) reasons.push("candidate:partial-prefectures");
+  return { status: "candidate", reasons };
+}
+
+function judgeRegionAxes(objs) {
+  const axes = [];
+  for (const co of objs) {
+    if (co["@id"] === "tab" || co["@id"] === "time") continue;
+    const m = measureAxis(co);
+    const verdict = judgeAxis(m);
+    if (verdict.status === "none" && verdict.reasons.length === 0) continue;
+    axes.push({
+      id: m.id,
+      name: m.name,
+      status: verdict.status,
+      reasons: verdict.reasons,
+      codeMatch: m.codeMatch,
+      pairMatch: m.pairMatch,
+      duplicateCodes: m.duplicateCodes,
+      embeddedMatch: m.embeddedMatch,
+      hasNational: m.hasNational,
+      count: m.count,
+    });
+  }
+  const live = axes.filter((a) => a.status !== "none");
+  const best = [...live].sort((a, b) => b.pairMatch - a.pairMatch || b.codeMatch - a.codeMatch)[0] ?? null;
+  const reasons = axes.flatMap((a) => a.reasons.map((r) => `${a.id}:${r}`));
+  if (live.length === 0) return { status: "none", reasons: reasons.length ? reasons : ["none:no-region-axis"], axes, axisId: null, axisCount: 0 };
+  // 軸が 1 つだけで確認済みのときだけ確認済み。地域軸が複数ある表 (移動前・移動後など) は軸の意味を人が確かめるまで候補
+  if (live.length === 1 && live[0].status === "confirmed") {
+    return { status: "confirmed", reasons, axes, axisId: live[0].id, axisCount: live[0].count };
+  }
+  if (live.length > 1) reasons.push("candidate:multiple-region-axes");
+  return { status: "candidate", reasons, axes, axisId: best.id, axisCount: best.count };
+}
+
 /**
  * 1 テーブルの次元構造を要約する。
  * - dims: 全軸の {id,name,count,unit}
  * - years/timeKind: time 軸 (無ければ最有力候補) から抽出
  * - prefDim/has47Pref/areaKind/areaCount: 全軸を走査し都道府県軸を特定
  *   (area 以外の catNN に都道府県が入る表があるため、id="area" 固定にしない)
+ *   has47Pref は「47 都道府県の比較軸と確かめた」ときだけ真 (県コード 40 以上 + コードと正式な県名の組 40 以上 +
+ *   県コードの重複なし + 地域を表す軸名 + 地域軸が 1 つだけ)。地域軸の可能性だけなら hasRegionCandidate が真で
+ *   has47Pref は偽。regionStatus (confirmed/candidate/none)・regionReasons・regionAxes に判定の理由を残す。
  */
 export function summarizeMeta(metaInfoResponse) {
   const metadataInf = metaInfoResponse?.GET_META_INFO?.METADATA_INF ?? metaInfoResponse;
@@ -135,42 +250,37 @@ export function summarizeMeta(metaInfoResponse) {
     timeKind = Object.entries(kindCounts).sort((a, b) => b[1] - a[1])[0]?.[0] ?? "other";
   }
 
-  // 都道府県軸の特定 (area 軸に限らず全軸を走査)
-  let prefDim = null;
-  let bestMatch = 0;
+  // 地域軸の判定 (area 軸に限らず全軸を走査。コードの一致だけでは確認済みにしない)
+  const region = judgeRegionAxes(objs);
+  const has47Pref = region.status === "confirmed";
+  let prefDim = region.axisId;
   let areaKind = "unknown";
-  let areaCount = 0;
-  for (const co of objs) {
-    const values = asArray(co.CLASS);
-    const codes = values.map((v) => (v["@code"] != null ? String(v["@code"]) : null));
-    const match = codes.filter((c) => c && PREFECTURE_CODE_SET.has(c)).length;
-    if (match > bestMatch) {
-      bestMatch = match;
-      prefDim = co["@id"];
-      areaCount = values.length;
-    }
-  }
-  const has47Pref = bestMatch >= PREF_MATCH_THRESHOLD;
+  let areaCount = region.axisCount;
   if (has47Pref) {
     areaKind = "prefecture";
   } else {
+    // 市区町村の表の区分は従来どおり area 軸のコードで決める。県の候補 (複合軸・一部の県・複数の地域軸) が
+    // 見つかっても、市区町村の表を県の候補に書き換えない (市区町村の表の品目名や地域名に県名が入るだけで
+    // 候補になるため。実物のメタ 222 表で確認 2026-12-18)。
     const areaObj = objs.find((co) => co["@id"] === "area");
-    if (areaObj) {
-      const values = asArray(areaObj.CLASS);
-      const codes = values.map((v) => (v["@code"] != null ? String(v["@code"]) : null)).filter(Boolean);
-      const municipalityLike = codes.filter(
-        (c) => /^\d{5}$/.test(c) && c !== "00000" && !PREFECTURE_CODE_SET.has(c),
-      );
-      if (municipalityLike.length > 0) {
-        areaKind = "municipality";
-        areaCount = values.length;
-      } else if (codes.length > 0) {
-        areaKind = "national";
-        areaCount = values.length;
-      }
-      prefDim = prefDim ?? (areaObj["@id"] ?? null);
+    const values = areaObj ? asArray(areaObj.CLASS) : [];
+    const codes = values.map((v) => (v["@code"] != null ? String(v["@code"]) : null)).filter(Boolean);
+    const municipalityLike = codes.some((c) => /^\d{5}$/.test(c) && c !== NATIONAL_AREA_CODE && !PREFECTURE_CODE_SET.has(c));
+    // 県の軸が単独では確認できているのに、地域軸が複数あるために確認済みにしなかった表 (移動前と移動後など) は、
+    // 市区町村の表に数えず県の候補に残す
+    const pairConfirmed = region.axes.some((axis) => axis.status === "confirmed");
+    if (municipalityLike && !pairConfirmed) {
+      areaKind = "municipality";
+      areaCount = values.length;
+      prefDim = areaObj["@id"] ?? null;
+    } else if (region.status === "candidate") {
+      areaKind = "prefecture-candidate";
+    } else if (codes.length > 0) {
+      areaKind = "national";
+      areaCount = values.length;
+      prefDim = areaObj["@id"] ?? null;
     } else {
-      prefDim = null;
+      prefDim = areaObj ? (areaObj["@id"] ?? null) : null;
       areaCount = 0;
     }
   }
@@ -183,6 +293,10 @@ export function summarizeMeta(metaInfoResponse) {
     timeKind,
     prefDim,
     has47Pref,
+    hasRegionCandidate: region.status !== "none",
+    regionStatus: region.status,
+    regionReasons: region.reasons,
+    regionAxes: region.axes,
     areaKind,
     areaCount,
   };

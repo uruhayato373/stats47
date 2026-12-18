@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const childAbuseConsultationCases: MetricConfig = {
   "key": "child-abuse-consultation-cases",
   "title": "児童相談所における児童虐待相談の対応件数",
+  "subtitle": "総数",
   "unit": "件",
   "category": "socialsecurity",
   "source": {

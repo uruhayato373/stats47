@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { classifyLoginOutcome, LOGIN, passTotpIfOffered, refresh } from '../refresh-session.mjs';
-import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parseKeychainAccount, totpCode } from '../credential-store.mjs';
@@ -227,6 +227,32 @@ test('note: 最初の画面が通っていても、売上の再確認が要る�
   // まだ切れていなければ、本人の復旧でも聞かない (約 30 分の間に何度も求めない)
   const within = noteFlow(root, { signals: [CONFIRMED] });
   assert.equal((await refresh('note', { ...within.opts, waitHuman: true })).loggedInBy, 'session');
+}));
+
+// 意図: 2026-12-18 の金曜の確認で、再確認の画面を開き直した直後 (読み込み中) に欄を探して送らず、「画面の仕様が変わった」と
+// 記録して管理画面が本人の対応と出した。欄の描画を待ってから送り、1 回目の「欄が無い」は判定できないとして記録する。
+test('note: 開き直した画面はパスワード欄の描画を待って送り、1 回目に欄が出なくても画面の変更とは記録しない', () => inRoot(async (root) => {
+  const late = (rendersField) => {
+    const flow = noteFlow(root, { signals: [CONFIRMED] });
+    let drawn = false;
+    flow.page.waitForSelector = async (sel) => { if (sel === LOGIN.note.password && rendersField) drawn = true; };
+    flow.page.goto = async () => { drawn = false; };
+    flow.page.locator = (sel) => ({ first: () => ({ isVisible: async () => sel === LOGIN.note.password && drawn, check: async () => {} }) });
+    const evaluate = flow.page.evaluate;
+    flow.page.evaluate = async (fn) => (String(fn).includes('stats/sales')
+      ? (flow.page.calls.some(([k]) => k === 'click') ? SALES_OK : NEEDS_REAUTH) : evaluate(fn));
+    return flow;
+  };
+  const drawn = late(true);
+  assert.deepEqual([(await refresh('note', drawn.opts)).status, drawn.page.calls.filter(([k]) => k === 'click').length], ['ok', 1]);
+  const never = late(false);
+  const result = await refresh('note', never.opts);
+  assert.deepEqual([result.status, result.cause, result.submitted, noteMarked(root)], ['undetermined', 'undetermined', false, false]);
+  const events = readFileSync(join(root, '.local/session-preflight/events.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+  assert.equal(events.at(-1).outcome, 'undetermined', '本人の対応を求める ui_changed を 1 回目では記録しない');
+  // 2 回続けば印を書き、そのときは画面の変更として止める
+  const again = await refresh('note', late(false).opts);
+  assert.deepEqual([again.cause, noteMarked(root)], ['ui_changed', true]);
 }));
 
 test('note: 通信の失敗・429・5xx・形の違う応答を成功にしない。送らず、印も書かない', () => inRoot(async (root) => {

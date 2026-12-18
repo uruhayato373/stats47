@@ -31,6 +31,10 @@ test('metric linkage reads every shard and rejects missing or duplicate metric I
   shard('linkage-001.json', 'alpha');
   assert.throws(() => loadMetricLinkage(directory), /重複または不正/);
 });
+import { PREFECTURES } from "../../../../area/mirror/prefectures.cjs";
+
+/** 全国の行 (地域の軸の fixture で使い回す) */
+const NATIONAL_ROW = { "@code": "00000", "@name": "全国" };
 import {
   classifyTimeKind,
   classRows,
@@ -77,9 +81,10 @@ function metaResponse({ classObjs, tableOverrides = {} } = {}) {
   };
 }
 
-const prefClassItems = PREFECTURE_CODES.map((code, i) => ({
-  "@code": code,
-  "@name": `pref-${i}`,
+// 県の名前は台帳の正式名 (地域判定はコードと正式な県名の組を見る)
+const prefClassItems = PREFECTURES.map((p) => ({
+  "@code": p.prefCode,
+  "@name": p.prefName,
 }));
 
 test("normalizeTableRow: getStatsList/getMetaInfo 共通の TABLE_INF を正規化する", () => {
@@ -168,7 +173,7 @@ test("summarizeMeta: time 軸から year を4桁化し timeKind を多数決で�
     classObjs: [
       classObj("tab", "観測値", [{ "@code": "00001", "@name": "観測値" }]),
       classObj("area", "地域", [
-        { "@code": "00000", "@name": "全国" },
+        NATIONAL_ROW,
         ...prefClassItems,
       ]),
       classObj("time", "時間軸", [
@@ -187,7 +192,7 @@ test("summarizeMeta: time 軸から year を4桁化し timeKind を多数決で�
 test("summarizeMeta: area 軸が47都道府県ならprefecture、areaCountも47件で記録する", () => {
   const response = metaResponse({
     classObjs: [
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }, ...prefClassItems]),
+      classObj("area", "地域", [NATIONAL_ROW, ...prefClassItems]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -214,7 +219,7 @@ test("summarizeMeta: 都道府県が area でなく catNN に入っていても�
 test("summarizeMeta: 都道府県が全く無い area (全国のみ) は national と判定する", () => {
   const response = metaResponse({
     classObjs: [
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]),
+      classObj("area", "地域", [NATIONAL_ROW]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -245,7 +250,7 @@ test("classRows: tab/catNN のみ抽出し area/time を除外する", () => {
       classObj("cat01", "項目", [
         { "@code": "A1101", "@name": "総人口", "@level": "1" },
       ]),
-      classObj("area", "地域", [{ "@code": "00000", "@name": "全国" }]),
+      classObj("area", "地域", [NATIONAL_ROW]),
       classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]),
     ],
   });
@@ -270,7 +275,7 @@ test("buildPlan: 新規表は toFetchMeta に入り、L1から消えた表は re
     ["B", row("B")],
   ]);
   const plan = buildPlan({
-    existingTables: [row("B", { meta: { sourceUpdatedDate: "2024-01-01" } }), row("C", { meta: { sourceUpdatedDate: "2024-01-01" } })],
+    existingTables: [row("B", { meta: { sourceUpdatedDate: "2024-01-01", regionStatus: "confirmed" } }), row("C", { meta: { sourceUpdatedDate: "2024-01-01" } })],
     freshRows: fresh,
     manifest: {},
     metaScope: [2, 3],
@@ -471,4 +476,121 @@ test("loadPulled は surveys の statCode 順に tables を連結し、索引が
 test("loadPulled は manifest が無ければ pull を促して throw する", () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "estat-catalog-empty-"));
   assert.throws(() => loadPulled(dir), /catalog\.mjs pull/);
+});
+
+// ---- 地域軸の判定 (ESTAT-REGION-META-01) ----
+// fixture は軸の定義だけを模した合成データ。科学技術研究調査 0004065579/0004065580・経済構造実態調査
+// 0004069480/0004069458・住民基本台帳人口移動 0004044331 の実メタは公開カタログ (2026-12-03 版) に無く、
+// 実物の写しではない。構造 (調査票の軸の並び) は data/reviews/analyses/2026-12-18-regional-coverage.md に従う。
+const timeAxis = classObj("time", "時間軸", [{ "@code": "2023000000", "@name": "2023年" }]);
+
+function summarize(...axes) {
+  return summarizeMeta(metaResponse({ classObjs: [...axes, timeAxis] }));
+}
+
+test("地域判定: 通常の県表は従来どおり確認済みで、理由が残る", () => {
+  const summary = summarize(
+    classObj("area", "地域", [NATIONAL_ROW, ...prefClassItems]),
+  );
+  assert.equal(summary.has47Pref, true);
+  assert.equal(summary.hasRegionCandidate, true);
+  assert.equal(summary.regionStatus, "confirmed");
+  assert.deepEqual(summary.regionReasons, ["area:confirmed:code-name-pairs"]);
+  assert.equal(summary.regionAxes[0].pairMatch, 47);
+  assert.equal(summary.regionAxes[0].hasNational, true);
+});
+
+test("地域判定: 産業分類のコードが県コードと一致しても県軸にしない (科学技術研究調査 0004065579 型の偽陽性)", () => {
+  // 01000 は「全産業」。コードだけが 47 個一致し、名称は産業名・軸名も地域ではない
+  const industry = PREFECTURES.map((p, i) => ({ "@code": p.prefCode, "@name": i === 0 ? "全産業" : `産業分類${i}` }));
+  const summary = summarize(
+    classObj("area", "地域", [NATIONAL_ROW]),
+    classObj("cat03", "産業分類", industry),
+  );
+  assert.equal(summary.has47Pref, false);
+  assert.equal(summary.hasRegionCandidate, false);
+  assert.equal(summary.regionStatus, "none");
+  assert.ok(summary.regionReasons.includes("cat03:rejected:code-collision-non-region-axis"));
+  assert.notEqual(summary.prefDim, "cat03");
+  assert.equal(summary.areaKind, "national");
+});
+
+test("地域判定: 軸名が地域でもコードと県名の組が合わなければ候補に留める", () => {
+  const shifted = PREFECTURES.map((p, i) => ({ "@code": p.prefCode, "@name": PREFECTURES[(i + 1) % 47].prefName }));
+  const summary = summarize(classObj("area", "地域", shifted));
+  assert.equal(summary.has47Pref, false);
+  assert.equal(summary.hasRegionCandidate, true);
+  assert.equal(summary.regionStatus, "candidate");
+  assert.ok(summary.regionReasons.includes("area:candidate:name-mismatch"));
+  assert.equal(summary.areaKind, "prefecture-candidate");
+  assert.equal(summary.prefDim, "area");
+});
+
+test("地域判定: 県コードの重複がある軸は確認済みにしない", () => {
+  const dup = [...prefClassItems, { "@code": "13000", "@name": "東京都" }];
+  const summary = summarize(classObj("area", "地域", dup));
+  assert.equal(summary.has47Pref, false);
+  assert.equal(summary.regionStatus, "candidate");
+  assert.ok(summary.regionReasons.includes("area:candidate:duplicate-codes"));
+});
+
+test("地域判定: 地域軸が 2 つ (移動前・移動後, 住民基本台帳人口移動 0004044331 型) は確認済みにせず両方を残す", () => {
+  const summary = summarize(
+    classObj("cat01", "移動前の住所地", prefClassItems),
+    classObj("area", "移動後の住所地", prefClassItems),
+  );
+  assert.equal(summary.has47Pref, false);
+  assert.equal(summary.hasRegionCandidate, true);
+  assert.equal(summary.regionStatus, "candidate");
+  assert.ok(summary.regionReasons.includes("candidate:multiple-region-axes"));
+  assert.deepEqual(summary.regionAxes.map((a) => [a.id, a.status]), [["cat01", "confirmed"], ["area", "confirmed"]]);
+});
+
+test("地域判定: 県が分類名・コードの一部に入る複合軸 (経済構造実態調査 0004069480 型) は一致 0 でも候補に残す", () => {
+  const composite = PREFECTURES.map((p, i) => ({ "@code": `E${i}_${p.prefCode}`, "@name": `${p.prefName}　製造業` }));
+  const summary = summarize(classObj("cat02", "地域・産業", composite));
+  assert.equal(summary.regionAxes[0].codeMatch, 0);
+  assert.equal(summary.has47Pref, false);
+  assert.equal(summary.hasRegionCandidate, true);
+  assert.equal(summary.regionStatus, "candidate");
+  assert.ok(summary.regionReasons.includes("cat02:candidate:composite-axis-suspect"));
+});
+
+test("地域判定: 県軸でない表 (全国のみ・市区町村) は none で、理由を空にしない", () => {
+  const national = summarize(classObj("area", "地域", [NATIONAL_ROW]));
+  assert.equal(national.regionStatus, "none");
+  assert.deepEqual(national.regionReasons, ["none:no-region-axis"]);
+  assert.equal(national.hasRegionCandidate, false);
+});
+
+test("地域判定: 欠測県が数県ある県軸 (44 県) は従来どおり確認済み、9 県以下の部分表は候補にもしない", () => {
+  const some = summarize(classObj("area", "地域", prefClassItems.slice(0, 44)));
+  assert.equal(some.has47Pref, true);
+  const few = summarize(classObj("area", "地域", prefClassItems.slice(0, 5)));
+  assert.equal(few.has47Pref, false);
+  assert.equal(few.hasRegionCandidate, false);
+  const part = summarize(classObj("area", "地域", prefClassItems.slice(0, 20)));
+  assert.equal(part.has47Pref, false);
+  assert.equal(part.regionStatus, "candidate");
+  assert.ok(part.regionReasons.includes("area:candidate:partial-prefectures"));
+});
+
+test("buildPlan: 判定規則の変更前に保存した meta は、表が更新されていなくても取り直す (新規・更新の後ろ、47 県と数えていた表が先)", () => {
+  const row = (id, extra = {}) => ({ statsDataId: id, statCode: "S", updatedDate: "2026-01-01", collectArea: 2, collectAreas: [2], ...extra });
+  const meta = (extra) => ({ sourceUpdatedDate: "2026-01-01", ...extra });
+  const existing = [
+    { ...row("OLD-NATIONAL"), meta: meta({ has47Pref: false, areaKind: "national" }) },
+    { ...row("OLD-UNKNOWN"), meta: meta({ has47Pref: false, areaKind: "unknown" }) },
+    { ...row("OLD-PREF"), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("JUDGED"), meta: meta({ has47Pref: true, areaKind: "prefecture", regionStatus: "confirmed" }) },
+    { ...row("OUT-OF-SCOPE", { collectArea: 1, collectAreas: [1] }), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("QUARANTINED"), meta: meta({ has47Pref: true, areaKind: "prefecture" }) },
+    { ...row("UPDATED"), meta: meta({ has47Pref: true, areaKind: "prefecture", sourceUpdatedDate: "2025-01-01" }) },
+  ];
+  const fresh = new Map([...existing.map((t) => [t.statsDataId, row(t.statsDataId, { collectArea: t.collectArea, collectAreas: t.collectAreas })]), ["NEW", row("NEW")]]);
+  const plan = buildPlan({ existingTables: existing, freshRows: fresh, manifest: { quarantined: [{ id: "QUARANTINED" }] }, metaScope: [2, 3] });
+  assert.deepEqual(plan.rejudgeRows.map((r) => r.statsDataId), ["OLD-PREF", "OLD-UNKNOWN", "OLD-NATIONAL"]);
+  assert.deepEqual(plan.toFetchMeta.map((r) => r.statsDataId), ["NEW", "UPDATED", "OLD-PREF", "OLD-UNKNOWN", "OLD-NATIONAL"]);
+  const capped = buildPlan({ existingTables: existing, freshRows: fresh, manifest: {}, metaScope: [2, 3], maxMeta: 3 });
+  assert.deepEqual(capped.toFetchMeta.map((r) => r.statsDataId), ["NEW", "UPDATED", "OLD-PREF"]);
 });

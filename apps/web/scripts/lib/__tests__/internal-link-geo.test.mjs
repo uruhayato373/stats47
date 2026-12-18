@@ -41,8 +41,9 @@ test('市区町村ランキング: 存在しない key・県別対象外の key�
   for (const path of [
     '/municipalities/ranking/no-such-municipality-metric',
     '/municipalities/ranking/no-such-municipality-metric/13000',
-    // 県内ページは段階 (waves) で出した指標だけ。順番待ちの指標は県別対象外 (MUNI-PREF-RANKING-WAVES-01)
-    '/municipalities/ranking/self-employed-and-family-workers/13000',
+    // 県内ページは段階 (waves) で出した指標だけ。段階に入っていない指標は県別対象外 (MUNI-PREF-RANKING-WAVES-01)。
+    // 2026-12-18 に第 2 波で 561 指標まで広げたので、例は段階に入っていない指標にする
+    '/municipalities/ranking/agricultural-output/13000',
     '/municipalities/ranking/fiscal-strength-index/48000',
     '/municipalities/ranking/fiscal-strength-index/13',
     '/municipalities/ranking/fiscal-strength-index/13000/extra',

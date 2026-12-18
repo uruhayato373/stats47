@@ -2,7 +2,9 @@
  * known-ranking-keys.ts の生成スクリプト (2026-06-06 公開URL版)
  *
  * 真実源: `@stats47/data-configs` の isActive=true かつ prefecture 対応 metric
- * + R2 公開 URL での item.json 存在確認。
+ * + R2 公開 URL での item.json と値の索引 (values.json) の存在確認。
+ * item だけあって値が無いキーは入れない (値の無いランキングを公開しない。2026-12-18 に定義だけ先に入った
+ * 学童・DV の 5 キーで発覚。当時の KNOWN 2,549 件は全件が値の索引を持つことを実測して条件を足した)。
  * build-ranking-item-from-metric.ts で areaType は常に "prefecture" のため、
  * isActive・entities に prefecture を含む・R2 item.json が 200 を返すキーを
  * KNOWN として登録する。
@@ -21,7 +23,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { listAllMetrics } from "@stats47/data-configs";
-import { rankingR2Key } from '@stats47/r2-storage/keys';
+import { rankingR2Key, statsR2Key } from '@stats47/r2-storage/keys';
 import { SITE } from "@stats47/types";
 import { REDIRECTED_RANKING_KEYS } from "@stats47/ranking/config";
 
@@ -51,15 +53,22 @@ const HEAD_ATTEMPTS = 3;
  * (「判定できなかった」を「無い」に倒さない。ここが KNOWN / SITEMAP の真実源なので、
  * キーが落ちると middleware が 404 を返し sitemap からも消える = 生きているページの削除)。
  */
-async function checkExists(key: string): Promise<Presence> {
-  return checkPresence(`${R2_PUBLIC}/${rankingR2Key(key, 'item')}`, {
+async function checkExists(key: string): Promise<Presence | "no-values"> {
+  const item = await checkPresence(`${R2_PUBLIC}/${rankingR2Key(key, 'item')}`, {
     attempts: HEAD_ATTEMPTS,
   });
+  if (item !== "present") return item;
+  const values = await checkPresence(`${R2_PUBLIC}/${statsR2Key(key, 'prefecture')}`, {
+    attempts: HEAD_ATTEMPTS,
+  });
+  if (values === "absent") return "no-values";
+  return values;
 }
 
 async function run() {
   const keys: string[] = [];
   const undetermined: string[] = [];
+  const noValues: string[] = [];
   for (let i = 0; i < activeMetrics.length; i += CONCURRENCY) {
     const batch = activeMetrics.slice(i, i + CONCURRENCY);
     const results = await Promise.all(
@@ -68,6 +77,7 @@ async function run() {
     for (const { k, presence } of results) {
       if (presence === "present") keys.push(k);
       else if (presence === "undetermined") undetermined.push(k);
+      else if (presence === "no-values") noValues.push(k);
     }
     process.stdout.write(`\r  ${Math.min(i + CONCURRENCY, activeMetrics.length)}/${activeMetrics.length}`);
   }
@@ -86,6 +96,11 @@ async function run() {
   }
 
   keys.sort();
+  if (noValues.length > 0) {
+    console.log(
+      `[generate-known-ranking-keys] 値の索引が R2 に無いので入れなかった ${noValues.length} 件 (値を投入してから再生成する): ${noValues.sort().join(", ")}`,
+    );
+  }
 
   const today = new Date().toISOString().slice(0, 10);
   const header = `/**
@@ -99,7 +114,7 @@ async function run() {
  *    （公開URL環境では R2 を list できないため、本リストから item.json を列挙）
  *
  * 真実源: data-configs isActive=true・prefecture 対応かつ
- * R2 \`app/ranking/<key>/item.json\` が存在するキー。
+ * R2 \`app/ranking/<key>/item.json\` と、同じキーの値の索引 (values.json) が存在するキー。
  * 更新方法: \`cd apps/web && R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \\
  *            NODE_OPTIONS='--conditions react-server' npx tsx scripts/generate-known-ranking-keys.ts\`
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。

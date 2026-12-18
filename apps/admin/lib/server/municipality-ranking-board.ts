@@ -24,7 +24,7 @@ export function municipalityRankingBoard(): Wrapped<MunicipalityBoard> {
     cached("municipality-ranking-board", TTL.daily, () => {
       const pagesDir = datasetDir("content.pages");
       const pages = readJson<PagesFile>(`${pagesDir}/municipality-ranking.json`).pages;
-      const prefecturePublished = new Set(readJson<PagesFile>(`${pagesDir}/ranking.json`).pages.filter((p) => p.published).map((p) => p.key));
+      const prefecturePublished = new Set(readdirSync(join(projectRoot(), pagesDir)).filter((name) => /^ranking-[a-z]\.json$/.test(name)).flatMap((name) => readJson<PagesFile>(`${pagesDir}/${name}`).pages).filter((p) => p.published).map((p) => p.key));
       const redirected = new Set(readJson<{ redirects: Array<{ from: string }> }>(datasetPath("site.municipality-ranking-redirects")).redirects.map((r) => r.from));
       const aiContentKeys = new Set(
         readdirSync(join(projectRoot(), datasetDir("municipalities.ai-content")))

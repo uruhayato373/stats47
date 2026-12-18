@@ -152,6 +152,10 @@
                   "field": {
                     "type": "string"
                   },
+                  "file": {
+                    "type": "string",
+                    "description": "dir の最新の日付のフォルダの中で読むファイル。あるときは permissions[field] が denied かで判定する"
+                  },
                   "label": {
                     "type": "string"
                   },

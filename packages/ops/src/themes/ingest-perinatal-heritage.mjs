@@ -186,11 +186,13 @@ export function extractCenters(text){
  assert.ok(compact(text).includes('総合113箇所合計地域298箇所'));assert.equal(facilities.length,411);
  return{rows,national,facilities,checks:{prefectures:47,facilityRows:411,addressPrefectureMatches:facilities.filter(f=>f.addressPrefectureExplicit).length,addressPrefectureOmitted:facilities.filter(f=>!f.addressPrefectureExplicit).length,sourceNationalMatches:2}};
 }
+/** タグを消す。消した跡にタグの形が残らなくなるまで繰り返す (「<scr<b>ipt>」のような入れ子) */
+function stripTags(text){let out=text,prev;do{prev=out;out=out.replace(/<[^>]*>/g,'');}while(out!==prev);return out;}
 export function extractDesignations(html,trend){
  assert.ok(compact(html).includes('令和7年5月1日'));assert.ok(compact(html).includes('都道府県別指定等文化財件数'));
  const table=html.match(/<table\b[^>]*>[\s\S]*?<\/table>/i)?.[0];assert.ok(table);
  // Official HTML omits the opening <tr> of Hokkaido. Parse cells through the closing row tag, retaining all 47 records.
- const groups=table.split(/<\/tr>/i).map(part=>[...part.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(x=>compact(x[1].replace(/<[^>]*>/g,'').replaceAll('&nbsp;',' '))));
+ const groups=table.split(/<\/tr>/i).map(part=>[...part.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(x=>compact(stripTags(x[1]).replaceAll('&nbsp;',' '))));
  const m=new Map();let national;
  for(const cells of groups){
   if(cells[0]==='合計'){national=num(cells.at(-1));continue;}

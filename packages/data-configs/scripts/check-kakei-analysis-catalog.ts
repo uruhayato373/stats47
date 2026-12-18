@@ -16,8 +16,11 @@ const root = path.resolve(
 );
 const pages = new Map<string, { published: boolean }>();
 // 日本全体のテーマ (japan-theme) は 2026-11-12 に全国のテーマへまとめた。分析の置き場は theme:<テーマ> を指す
-for (const kind of ['ranking', 'theme', 'survey']) {
-  const file = path.join(root, datasetDir('content.pages'), `${kind}.json`);
+// 県ランキングの索引は key の頭文字で分かれている (ranking-a.json など) ので、種別名で始まるファイルを全部読む
+const pagesDir = path.join(root, datasetDir('content.pages'));
+const pageFiles = fs.readdirSync(pagesDir).filter((name) => /^(ranking-[a-z]|theme|survey)\.json$/.test(name));
+for (const name of pageFiles) {
+  const file = path.join(pagesDir, name);
   const data = JSON.parse(fs.readFileSync(file, 'utf8')) as {
     pages: { id: string; published: boolean }[];
   };

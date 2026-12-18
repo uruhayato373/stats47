@@ -204,6 +204,21 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
       "rankingKey": "education-cost-all-households",
       "shortLabel": "教育費（全世帯・月平均）",
       "role": "context"
+    },
+    {
+      "rankingKey": "library-staff",
+      "shortLabel": "図書館職員数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "aquarium-count",
+      "shortLabel": "登録・相当水族館数（登録博物館と博物館相当施設の合計（博物館類似施設を除く））",
+      "role": "context"
+    },
+    {
+      "rankingKey": "zoo-count",
+      "shortLabel": "登録・相当動物園数（登録博物館と博物館相当施設の合計（博物館類似施設を除く））",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -142,3 +142,36 @@ test('Xは実URL・実測時刻を検証し、未取得と明示の0を区別す
     assert.throws(() => read(patch));
   assert.throws(() => xDay7Metric([{ post }], input, Date.parse(post.posted_at)));
 });
+
+// 意図: 認証・権限・計測・リンクの実機確認が 1 つでも欠けたら予約できず、古い記録や過ぎた日時を合格にしない。
+const { reelGate, reelBookings } = require('../lib/pilot.cjs');
+test('予約の関門は、認証・権限・国内集計・リンクの実機確認がすべて揃ったときだけ開く', () => {
+  const now = Date.parse('2027-01-10T00:00:00Z');
+  const account = { fetched_at: '2027-01-08T20:30:00.000Z', permissions: { publish: 'ok', insights: 'ok' } };
+  const checked = slots.map((s) => ({ ...s, profileCheckedAt: s.entry ? '2027-01-09T10:00:00+09:00' : null }));
+  const gate = (over = {}) => reelGate({ slots: checked, account, inboundEnd: '2027-01-02', now, ...over });
+  assert.equal(gate().ok, true);
+  assert.equal(gate().items.length, 6, '認証・権限 2 つ・国内集計・リンク 2 本');
+  const closed = [
+    { account: null },
+    { account: { ...account, fetched_at: '2026-12-29T00:00:00Z' } }, // 11 日より前の記録は認証の証拠にしない
+    { account: { ...account, permissions: { publish: 'denied', insights: 'ok' } } },
+    { account: { ...account, permissions: { publish: 'ok', insights: 'error' } } },
+    { inboundEnd: null },
+    { inboundEnd: '2026-12-05' },
+    { slots: slots.map((s) => ({ ...s, profileCheckedAt: null })) }, // 実機確認の記録が無い (実データには 2026-12-18 に記録が入ったので消して確かめる)
+    { slots: checked.map((s) => (s.post.id === 1200 ? { ...s, profileCheckedAt: '2027-01-22T10:00:00+09:00' } : s)) }, // 配信より後の確認
+  ];
+  for (const over of closed) assert.equal(gate(over).ok, false, JSON.stringify(Object.keys(over)));
+  // 権限は古い記録からは読まない
+  assert.deepEqual(gate(closed[1]).items.slice(0, 3).map((i) => i.ok), [false, false, false]);
+
+  const draft = checked.map((s) => ({ ...s, post: { ...s.post, status: 'draft', posted_at: null, post_url: null, external_id: null } }));
+  const book = (over = {}) => reelBookings({ slots: draft, gate: gate(), existing: [], now, ...over });
+  assert.deepEqual(book().map((e) => e.post_id), [1198, 1200]);
+  assert.throws(() => book({ gate: gate({ account: null }) }), /条件が揃っていません: 認証/);
+  assert.throws(() => book({ now: Date.parse('2027-01-14T10:03:00Z') }), /自動繰り越し不可 #1198/);
+  assert.throws(() => book({ existing: [{ post_id: 1198 }] }), /既に予約表にあります #1198/);
+  assert.throws(() => book({ existing: [{ date: '2027-01-21', content_key: 'number-of-simple-lodging-facilities' }] }), /既に予約表にあります #1200/);
+  assert.throws(() => book({ slots: draft.map((s) => (s.post.id === 1198 ? { ...s, post: { ...s.post, status: 'scheduled' } } : s)) }), /下書き以外/);
+});

@@ -56,6 +56,8 @@ for (const [name, media, insights, reason] of [
       const data = [${JSON.stringify(media)}, ${JSON.stringify(insights)}];
       global.fetch = async url => ({json:async()=>{
         if (url.includes('fields=username')) return {username:'stats47jp'};
+        // 権限の読み取り (投稿の上限・アカウントの指標) は通す。投稿数は返さないので、一覧が空なら失敗のまま
+        if (url.includes('/content_publishing_limit') || url.includes('/test/insights')) return {data:[]};
         const value = data.shift();
         return value ? {data:value} : {error:{code:190,message:'sensitive'}};
       }});

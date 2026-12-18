@@ -58,7 +58,7 @@ export function raceCaption(data: StoryData, t: number) {
     if (!current) return data.headline;
     if (data.countRace === 'number-of-simple-lodging-facilities') {
       if (current === 2) return '沖縄・京都に続き長野３位';
-      if (current === 3) return '長野が１年で首位に復帰';
+      if (current === 3) return '長野が３位から首位に復帰';
     }
     if (current === history.length - 1)
       return history[current].year + '年度の首位は' + name;

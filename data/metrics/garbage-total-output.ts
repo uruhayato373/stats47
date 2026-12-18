@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const garbageTotalOutput: MetricConfig = {
   "key": "garbage-total-output",
   "title": "ごみ総排出量",
+  "subtitle": "総数",
   "unit": "t",
   "category": "safetyenvironment",
   "source": {

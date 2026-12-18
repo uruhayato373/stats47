@@ -15,7 +15,7 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
  * オフラインで判定する型と根拠:
  *   /ranking/<key> … GONE_RANKING_KEYS にあれば 410 / KNOWN_RANKING_KEYS にも metric config にも
  *                    無ければ soft 404 (38 件の live 実測に対し 38/38 一致・誤検知 0)。
- *                    定義はあるが非公開 (生成索引 data/content/pages/ranking.json の published:false) で、
+ *                    定義はあるが非公開 (生成索引 data/content/pages/ranking-*.json の published:false) で、
  *                    転送の台帳にも無ければ 410
  *   /blog/<slug>   … GONE_BLOG_SLUGS にあれば 410
  *   /category/<key>… カテゴリマスタ (17 軸) 外なら 404
@@ -70,7 +70,8 @@ const SOURCES = {
   geoAnalyses: datasetPath("geo.analyses"),
   // KNOWN_MUNICIPALITY_RANKING_KEYS は TS で計算される集合なので、sync-content-catalog.ts が
   // それを published に焼き込んだ生成索引を読む (鮮度は npm run content:check が検査する)
-  rankingPages: path.join(datasetDir("content.pages"), "ranking.json"),
+  // 県ランキングの索引は key の頭文字で分かれている (ranking-a.json など)。置き場ごと渡して全部読む
+  rankingPagesDir: datasetDir("content.pages"),
   rankingRedirects: datasetPath("site.ranking-redirects"),
   municipalityRankingPages: path.join(datasetDir("content.pages"), "municipality-ranking.json"),
   municipalityPrefectureRankingKeys: datasetPath("municipalities.prefecture-ranking"),
@@ -154,7 +155,9 @@ function loadKeySets() {
   if (!municipalityRanking.size) throw new Error("internal-link-lint: 市区町村ランキング集合が空です");
   // 定義 (data/metrics) があっても非公開なら 410。転送のある旧 key は現行ページへ着地するので除く
   const rankingRedirected = readLedgerSet(SOURCES.rankingRedirects, "redirects", "from");
-  const rankingPages = JSON.parse(readRequired(SOURCES.rankingPages)).pages;
+  const rankingPages = fs.readdirSync(path.join(ROOT, SOURCES.rankingPagesDir))
+    .filter((name) => /^ranking-[a-z]\.json$/.test(name)).sort()
+    .flatMap((name) => JSON.parse(readRequired(path.join(SOURCES.rankingPagesDir, name))).pages);
   if (!rankingPages.some((page) => page.published === true)) {
     throw new Error("internal-link-lint: 公開中のランキング集合が空です");
   }

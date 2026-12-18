@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const bowlingAlleyPublic: MetricConfig = {
   "key": "bowling-alley-public",
-  "title": "ボウリング場数（公共）",
+  "title": "ボウリング場数",
+  "subtitle": "公共",
   "unit": "施設",
   "category": "educationsports",
   "source": {

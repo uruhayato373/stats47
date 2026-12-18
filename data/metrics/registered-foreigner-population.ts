@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const registeredForeignerPopulation: MetricConfig = {
   "key": "registered-foreigner-population",
   "title": "外国人登録人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {

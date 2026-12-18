@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const earmarkedTaxLocal: MetricConfig = {
   "key": "earmarked-tax-local",
-  "title": "目的税（地方税）",
+  "title": "目的税",
+  "subtitle": "地方税",
   "unit": "千円",
   "category": "administrativefinancial",
   "source": {

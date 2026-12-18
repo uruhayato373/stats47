@@ -28,7 +28,7 @@
  * カバレッジは `meta.yearRange` と shape-gate が別に見ている。
  */
 
-import type { MetricConfig, SourceConfig } from "./types";
+import type { CompoundNameField, EstatSource, MetricConfig, SourceConfig } from "./types";
 
 /** e-Stat API へそのまま渡せる flat なクエリ部 (spread しても安全) */
 export interface EstatQueryParams {
@@ -87,7 +87,9 @@ export interface RecipeOps {
    */
   sampleCount?: { cdTab: string; factor: number; minimum: number };
   /** 地域が area 軸ではなく cat 軸に入っている表の写像 */
-  areaAxis?: { axis: EstatAxis; scheme: "seq-pref" | "name"; coverage?: "coastal" };
+  areaAxis?:
+    | { axis: EstatAxis; scheme: "seq-pref" | "name"; coverage?: "coastal" }
+    | { axis: EstatAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string };
   /** 家計調査の県庁所在市 → 都道府県 写像 */
   areaRemap?: "kakei-capital-city";
   /**
@@ -240,20 +242,46 @@ type AreaAxisOp = NonNullable<RecipeOps["areaAxis"]>;
  * coverage は宣言したときだけ載せる。未宣言の既存 metric の configHash を動かさないため
  * (`valueScale: 1` をレシピに載せないのと同じ理由)。
  */
-function buildAreaAxisOp(areaAxis: {
-  axis: EstatAxis;
-  scheme: "seq-pref" | "name";
-  coverage?: "coastal";
-}): AreaAxisOp {
+function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAxisOp {
+  if (areaAxis.scheme === "compound-name") {
+    // 区切りと各部分の役割の順序は写像そのものなので、並べ替えずにそのまま載せる
+    return {
+      axis: areaAxis.axis,
+      scheme: areaAxis.scheme,
+      separator: areaAxis.separator,
+      fields: [...areaAxis.fields],
+      classCode: areaAxis.classCode,
+    };
+  }
   return areaAxis.coverage
     ? { axis: areaAxis.axis, scheme: areaAxis.scheme, coverage: areaAxis.coverage }
     : { axis: areaAxis.axis, scheme: areaAxis.scheme };
 }
 
+const COMPOUND_FIELDS: ReadonlySet<string> = new Set<CompoundNameField>(["time", "year", "area", "areaName", "class", "className"]);
+
 function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined {
   const axis = parseAxis(value.axis);
   const scheme = value.scheme;
-  if (!axis || (scheme !== "seq-pref" && scheme !== "name")) return undefined;
+  if (!axis) return undefined;
+  if (scheme === "compound-name") {
+    const fields = Array.isArray(value.fields) ? value.fields : [];
+    if (
+      typeof value.separator !== "string" || !value.separator ||
+      typeof value.classCode !== "string" || !value.classCode ||
+      fields.length === 0 || !fields.every((f) => typeof f === "string" && COMPOUND_FIELDS.has(f))
+    ) {
+      return undefined;
+    }
+    return buildAreaAxisOp({
+      axis,
+      scheme,
+      separator: value.separator,
+      fields: fields as CompoundNameField[],
+      classCode: value.classCode,
+    });
+  }
+  if (scheme !== "seq-pref" && scheme !== "name") return undefined;
   return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined });
 }
 

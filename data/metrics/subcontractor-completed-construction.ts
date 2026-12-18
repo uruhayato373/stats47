@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const subcontractorCompletedConstruction: MetricConfig = {
   "key": "subcontractor-completed-construction",
   "title": "下請完成工事高",
+  "subtitle": "総数",
   "unit": "百万円",
   "category": "construction",
   "source": {

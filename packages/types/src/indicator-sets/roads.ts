@@ -104,6 +104,11 @@ export const ROADS_SET: IndicatorSet = {
       "rankingKey": "traffic-accident-count-per-1000-km",
       "shortLabel": "交通事故発生件数（道路1000km当たり）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "road-general-prefectural-length",
+      "shortLabel": "道路実延長（一般都道府県道）（一般都道府県道のみ）",
+      "role": "context"
     }
   ],
   "keywords": [

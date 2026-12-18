@@ -451,6 +451,9 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
       loggedInBy = 'credential-store';
       const reached = await openPage(page, conf.loginUrl);
       if (reached !== 'ok') return { source, status: reached, reason: 'ログイン画面を開けなかった。ID/PW は送っていない' };
+      // 描画の遅い画面は、欄が出るまで待ってから探す。開き直した直後の読み込み中の画面で「欄が無い」と決め、
+      // 送らないまま「画面の仕様が変わった」と記録した (2026-12-18 金曜の確認の note)
+      if (conf.waitReady) await page.waitForSelector(conf.password, { state: 'visible', timeout: READY_POLLS * 1000 }).catch(() => {});
       const submitted = await submitCredential(page, conf, cred);
       await passTotpIfOffered(page, conf, cred);
       // 送信直後の画面と、画面に出たエラー文を控える。checkUrl を開き直したあとの画面ではログイン画面へ戻されて
@@ -480,7 +483,9 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
         if (afterSubmit.shot) writeFileSync(shot, afterSubmit.shot);
         if (count < UNDETERMINED_LIMIT) {
           writeFileSync(undeterminedCount, String(count), { mode: 0o600 });
-          return { source, status, cause: notSubmitted || connectionLost || OUTAGES.has(beyond) ? unclear : 'undetermined', submitted, url: page.url().split('?')[0], screenshot: shot,
+          // 1 回目に欄が見つからなかっただけでは画面の変更と決めない (印を書く 2 回目に ui_changed とする)。
+          // 原因に ui_changed を入れると、試し直す前から管理画面が「本人の対応」と出す
+          return { source, status, cause: connectionLost || OUTAGES.has(beyond) ? unclear : 'undetermined', submitted, url: page.url().split('?')[0], screenshot: shot,
             reason: `${notSubmitted ? 'ID/PW の入力欄が見つからず、送っていない' : '送信後の画面を判定できなかった'} (${count} 回目)。印は書かず、次の実行で試し直す` };
         }
         rmSync(undeterminedCount, { force: true });

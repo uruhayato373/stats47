@@ -86,7 +86,7 @@
     "productId": "P-06",
     "version": "analysis-20261112",
     "planSha256": "c01a49be523863f4d796f42b767e6527e4b3156780d050090c78c49052a18881",
-    "resolvedPlanSha256": "eeb693c171a584a7aa2b47e936a6c8fe7ff360f4e6b0f02a3059519c1efe02af",
+    "resolvedPlanSha256": "128acb21b16d66ce7482e5f8f940c9d51d83166b2be14492c54d124e91e0f5a9",
     "sources": [
       {
         "id": "municipal-schools",
@@ -132,7 +132,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "f827d0bc22e4ac58dd5106fa6785b681fa4579323a7ea5990c09bca5f24cccbc"
+        "inputSha256": "143a360e821a0f0f86d6c3d69ca4c5dd8e3fc8c8769aa04fa2bad6accab16ba1"
       }
     ],
     "results": 1799,
@@ -149,13 +149,13 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "6a292b24b04f71025b7540042d8dbc1d6d5dc2d06e0db893c908d53a63a1fcc6",
+        "sha256": "d9df54c46cd081d2377dfcf3beb597d19cc33be507dd8d371ab940f0d40ae7b8",
         "bytes": 264159
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "997aa5cea83f4079111bc1145d6d46f135a90be3da3151a6d5a59cd94b4601b6",
-        "bytes": 1920
+        "sha256": "26ea73e990c0c9ae19e7555ad3743e6d51fd7d6cfe8433224caa906c4a872657",
+        "bytes": 1908
       },
       {
         "file": "LICENSE-ja.txt",
@@ -164,8 +164,8 @@
       },
       {
         "file": "analysis-plan.json",
-        "sha256": "7ace2df650dc98a60e4f73872c6c38035ede941ec7484aed17f2c980b1454727",
-        "bytes": 9678
+        "sha256": "7766096d3bb30d29426303b4367fbb6765a664264b6859a4c2fa524eb4255ec1",
+        "bytes": 9666
       },
       {
         "file": "figure-specs.json",
@@ -209,8 +209,8 @@
       },
       {
         "file": "inputs/municipal-schools.json",
-        "sha256": "f827d0bc22e4ac58dd5106fa6785b681fa4579323a7ea5990c09bca5f24cccbc",
-        "bytes": 74038873
+        "sha256": "143a360e821a0f0f86d6c3d69ca4c5dd8e3fc8c8769aa04fa2bad6accab16ba1",
+        "bytes": 74038861
       },
       {
         "file": "preview-product.json",
@@ -219,8 +219,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "bdfffc27b0e878c94a93161e57aaf0eba02c420c83f1a5ef50dbb12c5e1c4048",
-        "bytes": 2769026
+        "sha256": "3387f2cba083a5c32cf8727dce4280af94f8331aa9dc8eabcd70727e821e12f5",
+        "bytes": 2769004
       }
     ]
   },

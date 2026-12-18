@@ -4,9 +4,17 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const clinicBedCount: MetricConfig = {
   "key": "clinic-bed-count",
   "title": "一般診療所病床数",
+  "subtitle": "総数",
   "unit": "床",
   "category": "socialsecurity",
   "source": {
+    "kind": "estat",
+    "statsDataId": "0000010109",
+    "cdCat01": "I5212",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
     "kind": "estat",
     "statsDataId": "0000020209",
     "cdCat01": "I5212",
@@ -14,6 +22,7 @@ export const clinicBedCount: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {

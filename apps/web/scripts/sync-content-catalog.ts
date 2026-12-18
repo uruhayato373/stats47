@@ -46,6 +46,7 @@ import { BLOG_SLUG_REDIRECTS } from '../src/config/blog-redirects';
 import { GONE_BLOG_SLUGS, GONE_BLOG_TITLES } from '../src/config/gone-blog-slugs';
 import { KNOWN_TAG_KEYS } from '../src/config/known-tag-keys';
 import { KNOWN_THEME_SLUGS } from '../src/config/known-theme-slugs';
+import { SITEMAP_SURVEY_IDS } from '../src/config/sitemap-blog-entries';
 import { UNPUBLISHED_BLOG_SLUGS } from '../src/config/unpublished-blog-slugs';
 import { GEO_CROSS_ANALYSIS_SLUGS } from '../src/features/geo-analysis/lib/geo-cross-analysis';
 import { STOREFRONT_PRODUCTS } from '../src/features/products/storefront.generated';
@@ -59,6 +60,9 @@ import {
   type BlogArticleLedger,
   type BlogSnapshotArticle,
 } from './lib/blog-article-ledger';
+
+/** 本番で配信している調査 (generate-sitemap-blog-entries.ts が R2 の調査一覧から作る) */
+const DELIVERED_SURVEY_IDS: ReadonlySet<string> = new Set(SITEMAP_SURVEY_IDS);
 
 async function run() {
   const root = path.resolve(
@@ -234,7 +238,10 @@ async function run() {
       key: survey.id,
       title: survey.name,
       href: `/survey/${survey.id}`,
-      published: survey.isActive,
+      // マスタで有効でも、結び付く公開中の県ランキングが無い調査はページが作られず 404 になる。配信中の調査の一覧
+      // (サイトマップと同じ生成済みの定数) にあるものだけを公開扱いにする (SURVEY-PAGES-01)。別の調査のページへ 301 で
+      // 転送される調査 (household-survey → kakei-chousa) は届くので公開扱いのまま (分析の展開の台帳がこの調査を指す)。
+      published: survey.isActive && DELIVERED_SURVEY_IDS.has(survey.id),
     });
   for (const tag of CONTENT_TAGS)
     add({
@@ -341,7 +348,10 @@ async function run() {
     const key =
       page.kind === 'area-theme'
         ? `area-theme-${page.key.split(':')[0]}`
-        : page.kind;
+        : page.kind === 'ranking'
+          ? // 県ランキングは 1 ファイルの上限 (1 MiB) を超えるので、key の頭文字で 3 つに分ける。読む側は ranking-*.json を全部読む
+            `ranking-${page.key[0]! < 'f' ? 'a' : page.key[0]! < 'o' ? 'f' : 'o'}`
+          : page.kind;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key)!.push(page);
   }

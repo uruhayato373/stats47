@@ -4,6 +4,7 @@ import fs from "node:fs";
 
 import { KDP_LISTINGS } from "../../../../config/paths.mjs";
 import { isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
+import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE, summarizePageSurfaceWindow } from "@stats47/ops/metrics/lib/adsense-page-types.mjs";
 
 import {
   cached,
@@ -24,6 +25,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
  */
 
 const ADSENSE = datasetDir("adsense.reports");
+const GSC_SNAPSHOTS = datasetDir("gsc.snapshots");
 
 export interface RevenueChannel {
   channel: string;
@@ -81,8 +83,30 @@ export interface BreakdownTable {
   rows: Array<Record<string, string | number>>;
 }
 
+export interface PageSurfaceRow {
+  surface: string;
+  label: string;
+  page_type_label: string;
+  page_views: number;
+  ad_impressions: number;
+  ad_clicks: number;
+  revenue_yen: number;
+  revenue_share: number | "";
+  revenue_per_1000_pv: number | "";
+  search_clicks?: number;
+  search_impressions?: number;
+}
+
+export interface PageSurfaceSummary {
+  weeks: string[];
+  total: { page_views: number; revenue_yen: number };
+  rows: PageSurfaceRow[];
+  search: { missingWeeks: string[]; clicks: number | ""; impressions: number | "" };
+}
+
 export interface RevenueSummary {
   adsense: Wrapped<{ columns: string[]; weeks: AdsenseWeek[] }>;
+  pageSurfaces: Wrapped<PageSurfaceSummary | null>;
   breakdowns: Wrapped<BreakdownTable[]>;
   latestMd: Wrapped<string>;
   impactMd: Wrapped<string>;
@@ -132,6 +156,22 @@ function readBreakdowns(): RevenueSummary["breakdowns"] {
       });
     }
     return out;
+  });
+}
+
+/** 掲載面別 (直近 4 週の合算)。集計は CLI (npm run adsense:surfaces) と同じ関数。履歴が無ければ null (未取得) */
+function readPageSurfaces(): RevenueSummary["pageSurfaces"] {
+  return wrap(() => {
+    const rel = `${ADSENSE}/${PAGE_SURFACES_HISTORY_FILE}`;
+    if (!fileExists(rel)) return null;
+    const base = summarizePageSurfaceWindow(readCsv(rel), 4);
+    if (!base) return null;
+    const pagesByWeek: Record<string, unknown[]> = {};
+    for (const w of base.weeks as string[]) {
+      const p = `${GSC_SNAPSHOTS}/${w}/pages-finalized7d.csv`;
+      if (fileExists(p)) pagesByWeek[w] = readCsv(p);
+    }
+    return attachSearchToPageSurfaces(base, pagesByWeek) as PageSurfaceSummary;
   });
 }
 
@@ -277,6 +317,7 @@ export function revenueSummary(): RevenueSummary {
     const adsense = readAdsense();
     return {
       adsense,
+      pageSurfaces: readPageSurfaces(),
       breakdowns: readBreakdowns(),
       latestMd: readMd(`${ADSENSE}/LATEST.md`),
       impactMd: readMd(`${ADSENSE}/impact-LATEST.md`),

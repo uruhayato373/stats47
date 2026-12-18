@@ -105,6 +105,88 @@ export function classifyPageType(pagePath) {
   return "other";
 }
 
+/**
+ * 掲載面 (ページ種別を事業判断できる単位まで細かくした分類。2026-12-18 REGIONAL-AD-YIELD-01)。
+ *
+ * ページ種別 (PAGE_TYPES) は週次の履歴・収益の重み・是正の候補が読むので変えない。掲載面は必ず 1 つのページ種別に
+ * 属し (PAGE_SURFACE_PARENT)、掲載面の合計を親で足すとページ種別の値に戻る。分類を変えたら版を上げる
+ * (履歴の行に版を残し、版をまたぐ比較を区別できるようにする)。
+ */
+export const PAGE_SURFACE_VERSION = 1;
+
+export const PAGE_SURFACE_PARENT = Object.freeze({
+  "pref-ranking": "ranking-detail",
+  blog: "blog-detail",
+  "theme-national": "theme-detail",
+  "theme-pref": "theme-detail",
+  "theme-muni": "theme-detail",
+  "theme-city": "theme-detail",
+  "theme-legacy": "theme-detail",
+  "area-pref": "area-detail",
+  "area-city": "area-detail",
+  "area-other": "area-detail",
+  "muni-ranking-national": "other",
+  "muni-ranking-pref": "other",
+  survey: "other",
+  "geo-data": "other",
+  "geo-analysis": "other",
+  category: "category",
+  search: "search",
+  home: "home",
+  "other-rest": "other",
+});
+
+export const PAGE_SURFACES = Object.freeze(Object.keys(PAGE_SURFACE_PARENT));
+
+/** テーマのルートの形 → 掲載面。台帳に無い形 (転送前の旧 URL) は、旧 URL 用の掲載面に入れる */
+const THEME_ROUTE_SURFACE = Object.freeze({
+  "/themes/[themeSlug]": "theme-national",
+  "/areas/[areaCode]/[themeSlug]": "theme-pref",
+  "/areas/[areaCode]/[themeSlug]/cities": "theme-pref",
+  "/municipalities/themes/[themeSlug]": "theme-muni",
+  "/areas/[areaCode]/cities/[cityCode]/[themeSlug]": "theme-city",
+});
+
+/** 地図のうち、元データの配布・一覧のページ (分析の読み物ではない) */
+const GEO_DATA_PATH = /^\/geo\/(?:datasets|data|data-catalog|layers|map)(?:\/|$)/;
+
+/** pagePath → 掲載面。決定的・網羅・排他。親のページ種別は必ず classifyPageType と一致する (テストで固定)。 */
+export function classifyPageSurface(pagePath) {
+  if (typeof pagePath !== "string") return "other-rest";
+  const type = classifyPageType(pagePath);
+  if (type === "ranking-detail") return "pref-ranking";
+  if (type === "blog-detail") return "blog";
+  if (type === "category" || type === "search" || type === "home") return type;
+  const path = pagePath.split("?")[0].split("#")[0].replace(/\/$/, "");
+  if (type === "theme-detail") return THEME_ROUTE_SURFACE[themeOfPath(path)?.route] ?? "theme-legacy";
+  if (type === "area-detail") {
+    if (/^\/areas\/[^/]+$/.test(path)) return "area-pref";
+    if (/^\/areas\/[^/]+\/cities\/[^/]+$/.test(path)) return "area-city";
+    return "area-other";
+  }
+  if (/^\/municipalities\/ranking\/[^/]+$/.test(path)) return "muni-ranking-national";
+  if (/^\/municipalities\/ranking\/[^/]+\/[^/]+$/.test(path)) return "muni-ranking-pref";
+  if (/^\/survey\/[^/]+$/.test(path)) return "survey";
+  if (GEO_DATA_PATH.test(path)) return "geo-data";
+  if (/^\/geo\/[^/]+/.test(path)) return "geo-analysis";
+  return "other-rest";
+}
+
+/** GA4 pages.csv 行群を掲載面別に集計する (aggregateByPageType と同じ形。全掲載面を必ず出す)。 */
+export function aggregateByPageSurface(rows, { pathKey = "pagePath", metricKeys = [] } = {}) {
+  const out = {};
+  for (const s of PAGE_SURFACES) out[s] = { surface: s, pageType: PAGE_SURFACE_PARENT[s], pages: 0, ...Object.fromEntries(metricKeys.map((k) => [k, 0])) };
+  for (const r of rows ?? []) {
+    const s = classifyPageSurface(r[pathKey]);
+    out[s].pages += 1;
+    for (const k of metricKeys) {
+      const n = Number(r[k]);
+      if (Number.isFinite(n)) out[s][k] += n;
+    }
+  }
+  return out;
+}
+
 /** GA4 pages.csv 行群を page type 別に集計する (metricKeys は数値合算)。 */
 export function aggregateByPageType(rows, { pathKey = "pagePath", metricKeys = [] } = {}) {
   const out = {};

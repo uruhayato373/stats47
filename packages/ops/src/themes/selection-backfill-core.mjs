@@ -306,9 +306,9 @@ export function normalizeForQuote(text) {
 /** HTML → 本文テキスト (script/style 除去・タグ除去・実体参照の最低限)。 */
 export function htmlToText(html) {
   return String(html ?? "")
-    .replace(/<script[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<script[\s\S]*?<\/script\b[^>]*>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style\b[^>]*>/gi, " ")
+    .replace(/<!--[\s\S]*?--!?>/g, " ")
     .replace(/<br\s*\/?>/gi, "\n")
     .replace(/<\/(p|div|li|tr|h[1-6]|td|th|section|article)>/gi, "\n")
     .replace(/<[^>]+>/g, " ")

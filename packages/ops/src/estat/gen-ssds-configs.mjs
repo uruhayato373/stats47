@@ -107,6 +107,8 @@ function emit(s, title, subtitle, yearFormat) {
 const BATCH = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 let written = 0, skipped = [];
 const undecided = [];
+// 同じ束の中で題名と区別子が同じ spec は、既存の定義との照合では見つからないのでここで止める
+const seenInBatch = new Set();
 for (const s of BATCH) {
   // spec に subtitle 明示があれば優先、無ければ title の末尾括弧から自動分離
   const sp = s.subtitle ? { title: s.title, subtitle: s.subtitle } : splitTitle(s.title);
@@ -119,6 +121,9 @@ for (const s of BATCH) {
   if ("against" in verdict) {
     if (!sp.subtitle || sameTotal) { skipped.push(`${s.key}(dup-title: ${verdict.against.join("/")})`); continue; }
   } else sp.subtitle ??= verdict.subtitle;
+  const label = `${sp.title}|${sp.subtitle ?? ""}`;
+  if (seenInBatch.has(label)) { skipped.push(`${s.key}(dup-title: 同じ束の中に同名)`); continue; }
+  seenInBatch.add(label);
   const decision = decideYearFormat({ statsDataId: s.statsDataId, cdCat01: s.cdCat01 }, definitionIndex, yearFormatRules);
   if (!decision.yearFormat) { undecided.push(`${s.key} (${s.cdCat01}): ${decision.reason}`); continue; }
   emit(s, sp.title, sp.subtitle, decision.yearFormat); written++;

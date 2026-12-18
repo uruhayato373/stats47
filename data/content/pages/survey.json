@@ -31,7 +31,7 @@
       "key": "after-school-club-status-report",
       "title": "放課後児童健全育成事業（放課後児童クラブ）の実施状況",
       "href": "/survey/after-school-club-status-report",
-      "published": true
+      "published": false
     },
     {
       "id": "survey:age-adjusted-mortality-statistics",
@@ -95,7 +95,15 @@
       "key": "broadcast-reception-contract-statistics",
       "title": "放送受信契約数統計要覧",
       "href": "/survey/broadcast-reception-contract-statistics",
-      "published": true
+      "published": false
+    },
+    {
+      "id": "survey:building-demolition-statistics",
+      "kind": "survey",
+      "key": "building-demolition-statistics",
+      "title": "建築物滅失統計調査",
+      "href": "/survey/building-demolition-statistics",
+      "published": false
     },
     {
       "id": "survey:buried-cultural-property-statistics",
@@ -215,7 +223,7 @@
       "key": "dv-consultation-report",
       "title": "配偶者暴力相談支援センターにおける相談件数等",
       "href": "/survey/dv-consultation-report",
-      "published": true
+      "published": false
     },
     {
       "id": "survey:economic-census-activity",
@@ -247,7 +255,7 @@
       "key": "electric-power-survey-statistics",
       "title": "電力調査統計",
       "href": "/survey/electric-power-survey-statistics",
-      "published": true
+      "published": false
     },
     {
       "id": "survey:electricity-business-statistics",
@@ -360,6 +368,14 @@
       "title": "水害統計調査",
       "href": "/survey/flood-statistics",
       "published": true
+    },
+    {
+      "id": "survey:food-poisoning-statistics",
+      "kind": "survey",
+      "key": "food-poisoning-statistics",
+      "title": "食中毒統計調査",
+      "href": "/survey/food-poisoning-statistics",
+      "published": false
     },
     {
       "id": "survey:foreign-residents-statistics",
@@ -503,7 +519,7 @@
       "key": "japanese-language-instruction-survey",
       "title": "日本語指導が必要な児童生徒の受入状況等に関する調査",
       "href": "/survey/japanese-language-instruction-survey",
-      "published": true
+      "published": false
     },
     {
       "id": "survey:job-placement-statistics",
@@ -536,6 +552,14 @@
       "title": "労働市場年報",
       "href": "/survey/labor-market-annual",
       "published": true
+    },
+    {
+      "id": "survey:labor-union-basic-survey",
+      "kind": "survey",
+      "key": "labor-union-basic-survey",
+      "title": "労働組合基礎調査",
+      "href": "/survey/labor-union-basic-survey",
+      "published": false
     },
     {
       "id": "survey:late-elderly-medical-annual-report",
@@ -624,6 +648,14 @@
       "title": "地方公共団体定員管理調査",
       "href": "/survey/local-gov-staffing-survey",
       "published": true
+    },
+    {
+      "id": "survey:local-government-code",
+      "kind": "survey",
+      "key": "local-government-code",
+      "title": "全国地方公共団体コード",
+      "href": "/survey/local-government-code",
+      "published": false
     },
     {
       "id": "survey:local-government-gender-equality-policy-status",
@@ -770,6 +802,14 @@
       "published": true
     },
     {
+      "id": "survey:national-price-statistics-survey",
+      "kind": "survey",
+      "key": "national-price-statistics-survey",
+      "title": "全国物価統計調査",
+      "href": "/survey/national-price-statistics-survey",
+      "published": false
+    },
+    {
       "id": "survey:natural-conservation-area-data",
       "kind": "survey",
       "key": "natural-conservation-area-data",
@@ -799,7 +839,7 @@
       "key": "noise-control-law-status-survey",
       "title": "騒音規制法施行状況調査",
       "href": "/survey/noise-control-law-status-survey",
-      "published": true
+      "published": false
     },
     {
       "id": "survey:nta-annual-statistics",
@@ -970,6 +1010,14 @@
       "published": true
     },
     {
+      "id": "survey:regional-child-welfare-business-survey",
+      "kind": "survey",
+      "key": "regional-child-welfare-business-survey",
+      "title": "地域児童福祉事業等調査",
+      "href": "/survey/regional-child-welfare-business-survey",
+      "published": false
+    },
+    {
       "id": "survey:regional-health-promotion-report",
       "kind": "survey",
       "key": "regional-health-promotion-report",
@@ -1032,6 +1080,14 @@
       "title": "学校保健統計調査報告書",
       "href": "/survey/school-health-survey",
       "published": true
+    },
+    {
+      "id": "survey:school-ict-environment-survey",
+      "kind": "survey",
+      "key": "school-ict-environment-survey",
+      "title": "学校における教育の情報化の実態等に関する調査",
+      "href": "/survey/school-ict-environment-survey",
+      "published": false
     },
     {
       "id": "survey:sewerage-statistics",

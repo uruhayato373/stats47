@@ -83,7 +83,7 @@ async function main() {
 
   console.log("🔄 Instagram long-lived token を refresh");
   console.log(`  token type: ${isEAA ? "EAA (fb_exchange_token)" : "IGAA (ig_refresh_token)"}`);
-  console.log(`  current (先頭10): ${current.slice(0, 10)}...`);
+  console.log(`  current: (len ${current.length})`);
   if (DRY_RUN) {
     console.log("  🧪 DRY RUN: API 呼び出しスキップ");
     return;
@@ -103,7 +103,7 @@ async function main() {
   const newToken = data.access_token;
   const expiresInSec = Number(data.expires_in ?? 0);
   const expiresAt = new Date(Date.now() + expiresInSec * 1000).toISOString();
-  console.log(`  new (先頭10): ${newToken.slice(0, 10)}...`);
+  console.log(`  new: (len ${newToken.length})`);
   console.log(`  expires_in:  ${expiresInSec} sec (${(expiresInSec / 86400).toFixed(1)} 日)`);
   console.log(`  expires_at:  ${expiresAt}`);
 
@@ -122,8 +122,6 @@ async function main() {
     refreshed_at: new Date().toISOString(),
     expires_at: expiresAt,
     expires_in_sec: expiresInSec,
-    token_prefix: newToken.slice(0, 10),
-    token_suffix: newToken.slice(-6),
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
   console.log(`  📝 state: ${STATE_FILE}`);

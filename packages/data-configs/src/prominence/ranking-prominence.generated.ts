@@ -158,6 +158,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "workers-by-place-of-work",
         "title": "従業地による就業者数",
         "readerLabel": "従業地による就業者数",
+        "subtitle": "総数",
         "hook": "従業地による就業者数が最も多い県は？"
       },
       {
@@ -384,6 +385,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "new-rental-starts",
         "title": "着工新設貸家数",
         "readerLabel": "着工新設貸家数",
+        "subtitle": "総数",
         "hook": "着工新設貸家数が最も多い県は？"
       },
       {
@@ -479,12 +481,14 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "jr-freight-shipment",
         "title": "ＪＲ貨物発送量",
         "readerLabel": "ＪＲ貨物発送量",
+        "subtitle": "総数",
         "hook": "ＪＲ貨物発送量が最も多い県は？"
       },
       {
         "rankingKey": "total-overnight-guests",
         "title": "延べ宿泊者数",
         "readerLabel": "延べ宿泊者数",
+        "subtitle": "総数",
         "hook": "延べ宿泊者数が最も多い県は？"
       }
     ]
@@ -595,6 +599,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "garbage-total-output",
         "title": "ごみ総排出量",
         "readerLabel": "ごみ総排出量",
+        "subtitle": "総数",
         "hook": "ごみ総排出量が最も多い県は？"
       },
       {
@@ -825,6 +830,7 @@ export const HOME_FEATURED_PROMINENCE: ReadonlyArray<HomeFeaturedProminence> =
     "rankingKey": "garbage-total-output",
     "title": "ごみ総排出量",
     "readerLabel": "ごみ総排出量",
+    "subtitle": "総数",
     "hook": "ごみ総排出量が最も多い県は？",
     "categoryKey": "safetyenvironment",
     "order": 5

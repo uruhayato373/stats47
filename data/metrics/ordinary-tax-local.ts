@@ -3,7 +3,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const ordinaryTaxLocal: MetricConfig = {
   "key": "ordinary-tax-local",
-  "title": "普通税（地方税）",
+  "title": "普通税",
+  "subtitle": "地方税",
   "unit": "千円",
   "category": "administrativefinancial",
   "source": {

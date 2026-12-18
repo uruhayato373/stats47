@@ -41,6 +41,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { METRICS_REGISTRY } from "@stats47/data-configs";
+import { KNOWN_RANKING_KEYS } from "../../../packages/ranking/src/config/known-ranking-keys";
 import { surveyHubSourceIds } from "@stats47/data-configs/content/href";
 
 import {
@@ -120,6 +121,9 @@ function activeRankingKeysBySurvey(): Map<string, Set<string>> {
     // 調査ページ (/survey/<key>) は都道府県のランキングだけを並べ、readerQuestions もその中から表示する。
     // 市区町村専用の指標を在庫に数えると、表示できない問いを要求してしまう。
     if (!metric.entities.includes("prefecture")) continue;
+    // 問いのリンク先は公開中のランキングに限られる (hardcoded-ranking-keys.test.ts)。定義を足しただけで値の投入と公開が
+    // まだの指標を在庫に数えると、リンクできない問いを要求して 2 つの検査が両立しなくなる。
+    if (!KNOWN_RANKING_KEYS.has(metric.key)) continue;
     const resolution = resolveSurveyTaxonomy({ metricKeys: [metric.key] }, METRICS_REGISTRY);
     for (const survey of resolution.surveys) {
       const keys = result.get(survey.id) ?? new Set<string>();

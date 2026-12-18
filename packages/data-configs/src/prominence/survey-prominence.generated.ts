@@ -56,12 +56,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "total-overnight-guests",
         "title": "延べ宿泊者数",
-        "readerLabel": "延べ宿泊者数"
+        "readerLabel": "延べ宿泊者数",
+        "subtitle": "総数"
       },
       {
         "rankingKey": "total-overnight-guests-foreign",
         "title": "外国人延べ宿泊者数",
-        "readerLabel": "外国人延べ宿泊者数"
+        "readerLabel": "外国人延べ宿泊者数",
+        "subtitle": "総数"
       },
       {
         "rankingKey": "room-utilization-rate",
@@ -244,8 +246,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       },
       {
         "rankingKey": "nursing-home-capacity-per-1000-65plus",
-        "title": "老人ホーム定員数（65歳以上人口千人当たり）",
-        "readerLabel": "老人ホーム定員数（65歳以上人口千人当たり）"
+        "title": "老人ホーム定員数",
+        "readerLabel": "老人ホーム定員数",
+        "subtitle": "65歳以上人口千人当たり"
       },
       {
         "rankingKey": "nursing-home-staff-per-100k-65plus",
@@ -889,7 +892,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "jr-freight-shipment",
         "title": "ＪＲ貨物発送量",
-        "readerLabel": "ＪＲ貨物発送量"
+        "readerLabel": "ＪＲ貨物発送量",
+        "subtitle": "総数"
       },
       {
         "rankingKey": "air-cargo-transport",
@@ -1051,7 +1055,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "new-rental-starts",
         "title": "着工新設貸家数",
-        "readerLabel": "着工新設貸家数"
+        "readerLabel": "着工新設貸家数",
+        "subtitle": "総数"
       }
     ]
   },
@@ -1084,7 +1089,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "industrial-water-usage",
         "title": "工業用水量",
-        "readerLabel": "工業用水量"
+        "readerLabel": "工業用水量",
+        "subtitle": "総数"
       }
     ]
   },
@@ -1411,6 +1417,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "education-department-staff",
         "title": "教育部門職員数",
         "readerLabel": "教育部門職員数"
+      }
+    ]
+  },
+  "local-government-code": {
+    "categoryKey": "administrativefinancial",
+    "representatives": [
+      {
+        "rankingKey": "municipality-count",
+        "title": "市町村数",
+        "readerLabel": "市町村数"
       }
     ]
   },
@@ -2471,8 +2487,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       },
       {
         "rankingKey": "nursing-home-capacity-per-1000-65plus",
-        "title": "老人ホーム定員数（65歳以上人口千人当たり）",
-        "readerLabel": "老人ホーム定員数（65歳以上人口千人当たり）"
+        "title": "老人ホーム定員数",
+        "readerLabel": "老人ホーム定員数",
+        "subtitle": "65歳以上人口千人当たり"
       }
     ]
   },
@@ -2734,7 +2751,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "garbage-total-output",
         "title": "ごみ総排出量",
-        "readerLabel": "ごみ総排出量"
+        "readerLabel": "ごみ総排出量",
+        "subtitle": "総数"
       },
       {
         "rankingKey": "waste-recycling-rate",

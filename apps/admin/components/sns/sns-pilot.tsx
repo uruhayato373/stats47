@@ -6,6 +6,7 @@ import {
 import Link from 'next/link';
 import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
+import { reelGate } from '@stats47/ops/sns/lib/pilot.cjs';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
 import type { snsExperiments } from '@/lib/server/sns-experiments';
@@ -38,6 +39,23 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     ? null
     : context.measurements.find((row) => row.name === 'Instagram');
   const link = plans[0].t.links[0];
+  // 予約の条件は予約の命令 (npm run sns:pilot:reels) と同じ判定で出す。画面からは何も変えない
+  const now = Date.now();
+  const gate = reelGate({
+    slots: plans
+      .filter(({ t }) => t.channel !== 'x')
+      .map(({ plan: p }) => ({
+        entry: true,
+        post: { id: p.postId },
+        profileLabel: p.profileLabel,
+        profileCheckedAt: p.profileCheckedAt ?? null,
+        proposedAt: p.proposedAt,
+      })),
+    account: hasError(context) ? null : context.instagramAccount,
+    inboundEnd: /^\d{4}-\d\d-\d\d/.exec(link.reportStatus)?.[0] ?? null,
+    now,
+  });
+  const account = hasError(context) ? null : context.instagramAccount;
   return (
     <section
       id="pilot"
@@ -50,11 +68,31 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       </p>
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
-        Instagramの最終保存　{instagram?.date ?? '未確認'}　
+        Instagramの投稿別の最終保存　{instagram?.date ?? '未確認'}　
         <Link href="/channel#referrals" className="underline">
           計測状況を見る
         </Link>
       </p>
+      <div className="mb-3 rounded-lg border p-3 text-sm leading-relaxed">
+        <p className="font-medium">
+          Instagramの予約の条件　
+          {gate.ok ? '揃っています' : '揃っていません（予約と投稿はできません）'}
+        </p>
+        <ul>
+          {gate.items.map((i) => (
+            <li key={i.label}>
+              {i.ok ? '済' : '未'}　{i.label}　{i.detail}
+            </li>
+          ))}
+        </ul>
+        <p>
+          フォロワー {account?.followers_count ?? '—'}　公開中の投稿{' '}
+          {account?.media_count ?? '—'}　
+          <Link href="/ops/auth" className="underline">
+            認証の状態を見る
+          </Link>
+        </p>
+      </div>
       <div className="grid min-w-0 grid-cols-1 gap-3 md:grid-cols-2">
         {plans.map(({ t, v, plan: p }) => {
           const x = t.channel === 'x';
