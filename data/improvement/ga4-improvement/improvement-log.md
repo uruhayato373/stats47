@@ -142,3 +142,11 @@ hit していれば `effect/pending` に留まり、確定ラベルは付かな�
 - **再現コマンド**: `node -e "const j=require('./data/themes/experiments.json');const a=j.experiments||Object.values(j);let n=0,pv=0,imp=0;for(const y of a){const rc=y.result?.rechecks?.d28||[];const l=rc[rc.length-1];if(!l||l.observedAt.slice(0,10)!='2026-10-19')continue;n++;pv+=l.values['ga4.pageViews']?.value||0;imp+=l.values['gsc.impressions']?.value||0}console.log(n,pv,imp)"`
 - **次**: d56 基本観測 2026-11-06 (週次 snapshot で公開後 56 日の窓が揃う日) に `evaluate-theme-experiments` で記録する。標本が不足のままなら count のみ記録して効果を主張しない。カード `THEME-EXPANSION-D56-01` で追う。
 - **処置**: improvements.md から行を削除し、backlog へ起票。
+
+### [REGIONAL-AD-YIELD-01] 地域を選ぶ操作とテーマ指標追加の公開前後比較
+
+- **デプロイ日**　2026-12-19（日本時間）。[PR #1396](https://github.com/uruhayato373/stats47/pull/1396)。
+- **想定効果**　都道府県ランキングの詳細表示とテーマの指標追加が、いずれも国内1,000 PVあたりで公開前を上回ること。地域選択・地図・表の合計でみる。改善幅の予測には根拠が足りない。
+- **検証コマンド**　`npm run admin` で `/site/page-audit?tab=impact&release=2026-12-19` を開き、2回目は `&period=second` を追加する。公開週を除き、2026-11-15〜12-12を基準に、12-20〜2027-01-16と01-17〜02-13を比べる。
+- **実測**　12-19の[公開検査](../../reviews/analyses/2026-12-18-ui-ux.md)に広告の配信状況とCLSを記録。GA4の効果は週次データ待ち。
+- **判定**　effect/pending。初週は経路別の計測行を確認し、各4週分が揃ってから回遊と端末別ページRPMを併読する。欠測・流入構成・広告設定変更がある期間は結論を保留する。
