@@ -114,7 +114,7 @@ export function RankingDataTable({
             return (
               <button
                 type="button"
-                className="w-full text-center font-medium underline decoration-dotted underline-offset-4 hover:text-primary"
+                className="min-h-9 w-full text-center font-medium underline decoration-dotted underline-offset-4 hover:text-primary"
                 aria-label={`${areaName}の詳細を開く`}
                 onClick={(event) => {
                   event.stopPropagation();
@@ -201,7 +201,7 @@ export function RankingDataTable({
         showPagination={false}
         enableSorting={true}
         showRowCount={false}
-        className="h-full flex flex-col [&_[data-slot=table-container]]:max-h-[430px] [&_[data-slot=table-container]]:overflow-y-auto"
+        className="h-full flex flex-col max-[360px]:[&_td]:px-1 max-[360px]:[&_th]:px-1 max-[360px]:[&_th_button]:gap-0! max-[360px]:[&_th_button_svg]:ml-1! [&_[data-slot=table-container]]:max-h-[430px] [&_[data-slot=table-container]]:overflow-y-auto"
         getRowId={(row) => row.areaCode}
         onRowClick={
           onSelectArea

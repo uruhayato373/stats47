@@ -53,12 +53,12 @@ export function MapTableSplit({ map, table, defaultTab = "map", onTabChange, ove
           onTabChange?.(next);
         }}
       >
-        <TabsList className="grid w-full grid-cols-2">
-          <TabsTrigger value="map" className="flex items-center gap-1.5">
+        <TabsList aria-label="地図と表の切り替え" className="grid min-h-[52px] w-full grid-cols-2">
+          <TabsTrigger value="map" className="flex min-h-11 items-center gap-1.5">
             <MapIcon className="size-4" aria-hidden="true" />
             地図
           </TabsTrigger>
-          <TabsTrigger value="table" className="flex items-center gap-1.5">
+          <TabsTrigger value="table" className="flex min-h-11 items-center gap-1.5">
             <TableIcon className="size-4" aria-hidden="true" />
             表
           </TabsTrigger>

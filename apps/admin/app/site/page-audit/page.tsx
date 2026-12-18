@@ -74,7 +74,7 @@ export default async function PageQualityAuditPage({
             className={buttonVariants({ variant: tab === key ? "default" : "outline", size: "sm" })}>{label}</Link>
         ))}
       </nav>
-      {tab === "impact" ? <Impact release={params.release} platform={params.platform} group={params.group} /> :
+      {tab === "impact" ? <Impact release={params.release} platform={params.platform} group={params.group} followUp={params.period === "second"} /> :
         tab === "technical" ? <Technical params={params} /> : <Findings status={params.status} reason={params.reason} />}
       <div className="flex flex-wrap gap-4 text-sm underline underline-offset-4">
         <Link href="/site/layout-review">レイアウト確認</Link>

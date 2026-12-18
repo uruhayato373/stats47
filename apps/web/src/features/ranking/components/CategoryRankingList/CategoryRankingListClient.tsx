@@ -50,7 +50,7 @@ function columnsForSurface(
         </Link>
       ),
       meta: {
-        minWidth: "200px",
+        minWidth: "90px",
         // 題名は長いものがあるので折り返す (1 行のままだと隣の 1 位の列に重なる。2026-11-03)
         wrap: true,
         filterable: true,
@@ -64,7 +64,7 @@ function columnsForSurface(
       cell: ({ getValue }) => getValue<string | null>() ?? "—",
       // 1 位のセルは「北海道 226.9万ha」と単位まで持つので、単位だけの列は置かない。
       // 県名と値の間で折り返せるようにして、375px でも分類の列まで画面に収める (UI-FIX-CATEGORY-LANDWEATHER-20261206)
-      meta: { width: "100px", wrap: true },
+      meta: { width: "var(--first-width, 100px)", wrap: true },
     },
     {
       accessorKey: "latestYear",
@@ -101,7 +101,7 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
           header: "分類",
           cell: ({ getValue }) => getValue<string>() || "その他",
           meta: {
-            width: "84px",
+            width: "var(--topic-width, 84px)",
             wrap: true,
             filterable: true,
             filterType: "select",
@@ -112,6 +112,7 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
     : columns;
   return (
     <DataTable
+      className="max-[368px]:[--topic-width:60px] max-[368px]:[--first-width:80px] max-[368px]:[&_td]:px-1 max-[368px]:[&_th]:px-1 [&_td]:wrap-anywhere [&_th_button]:gap-0! [&_th_button_svg]:ml-1!"
       columns={tableColumns}
       data={items}
       emptyMessage="該当するランキングがありません"

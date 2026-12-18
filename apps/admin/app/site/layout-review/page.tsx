@@ -4,7 +4,7 @@ import Link from "next/link";
 import { PanelCard, StatusBadge } from "@/components/admin-ui";
 import { Stack } from "@/components/layout-primitives";
 import { PageHeading } from "@/components/ops/primitives";
-import { type LayoutScenario, layoutReviewManifest, LAYOUT_REVIEW_ROOT } from "@/lib/server/layout-review";
+import { baselineFor, type LayoutScenario, layoutReviewManifest, LAYOUT_REVIEW_ROOT } from "@/lib/server/layout-review";
 import { buttonVariants } from "@stats47/components";
 
 export const metadata: Metadata = {
@@ -15,14 +15,15 @@ export const dynamic = "force-dynamic";
 
 const DEFAULT_WIDTH = 768;
 
-const SCENARIO_LABEL: Record<LayoutScenario, string> = {
-  now: "今のまま",
+const SCENARIO_LABEL: Record<LayoutScenario | "before", string> = {
+  before: "変更前",
+  now: "現在",
   hide: "案 1: 積まれた右レールの広告を出さない",
   row: "案 2: 本文のセルと同じ全幅の行にする",
 };
 
 function shotUrl(file: string) {
-  return `/api/layout-review/${encodeURIComponent(file)}`;
+  return `/api/layout-review/${file.split("/").map(encodeURIComponent).join("/")}`;
 }
 
 function filterHref(width: number, page?: string) {
@@ -36,6 +37,7 @@ function filterHref(width: number, page?: string) {
 export default async function LayoutReviewPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const params = await searchParams;
   const manifest = layoutReviewManifest();
+  const baseline = layoutReviewManifest(true);
   if (!manifest) {
     return (
       <>
@@ -58,8 +60,14 @@ export default async function LayoutReviewPage({ searchParams }: { searchParams:
       <PageHeading title="レイアウト確認" source={LAYOUT_REVIEW_ROOT} />
       <Stack>
         <p className="m-0 text-sm text-muted-foreground">
-          {new Date(manifest.generatedAt).toLocaleString("ja-JP")} に {manifest.baseUrl} から撮影。赤い枠は AdSense の代わりの表示、橙の枠は PR のバナー。
-          右レールが本文の下に積まれる幅だけ、案 1・案 2 を撮っています。
+          現在 {manifest.version ?? "版不明"} · {new Date(manifest.generatedAt).toLocaleString("ja-JP")} に {manifest.baseUrl} から撮影。赤い枠は AdSense の代わりの表示、橙の枠は PR のバナー。
+          同じURLと幅だけを比較します。高さは最大16,000pxです。
+        </p>
+        <p className="m-0 text-sm">
+          {baseline
+            ? `変更前 ${baseline.version ?? "版不明"} · ${new Date(baseline.generatedAt).toLocaleString("ja-JP")} 撮影。`
+            : "変更前は npm run layout:review -- --baseline で保存できます。"}
+          <Link className="underline" href="/site/page-audit?tab=impact">公開前後の操作と広告収益を比較</Link>
         </p>
         <div className="flex flex-wrap gap-2">
           {manifest.widths.map((w) => (
@@ -80,7 +88,9 @@ export default async function LayoutReviewPage({ searchParams }: { searchParams:
         </div>
         {pages.map((p) => {
           const measure = manifest.measures.find((m) => m.page === p.id && m.width === width);
-          const shots = manifest.shots.filter((s) => s.page === p.id && s.width === width);
+          const previous = baselineFor(baseline, p, width);
+          const current = manifest.shots.filter((s) => s.page === p.id && s.width === width);
+          const shots = previous ? [previous, ...current] : current;
           return (
             <PanelCard
               key={p.id}
@@ -88,7 +98,7 @@ export default async function LayoutReviewPage({ searchParams }: { searchParams:
               title={`${p.label} (${width}px)`}
               description={
                 measure
-                  ? `${p.path} · 本文の幅 ${measure.shellWidth ?? "—"}px · 本文の広告 ${measure.bodyAds} · 右レールの広告 ${measure.railAds}`
+                  ? `${p.path} · ページ枠 ${measure.shellWidth ?? "—"}px · 本文の広告 ${measure.bodyAds} · 右レールの広告 ${measure.railAds}`
                   : p.path
               }
               action={
@@ -97,13 +107,25 @@ export default async function LayoutReviewPage({ searchParams }: { searchParams:
                 ) : null
               }
             >
-              <div className="grid gap-3 lg:grid-cols-3">
+              {measure && measure.overflow !== undefined && (
+                <p className="mb-2 text-sm">
+                  横にはみ出す幅 {measure.overflow}px · 見出しの上端 {measure.firstHeading == null ? "未検出" : `${measure.firstHeading}px`}
+                  {" · "}最初の広告枠 {measure.firstAd == null ? "未検出" : `${measure.firstAd}px`}
+                  {baseline && !previous && " · 同条件の変更前画像なし"}
+                </p>
+              )}
+              <div className={shots.length > 1 ? "grid gap-3 lg:grid-cols-2" : "grid max-w-3xl gap-3"}>
                 {shots.map((shot) => (
                   <div key={shot.file} className="flex min-w-0 flex-col gap-1">
                     <a href={shotUrl(shot.file)} target="_blank" rel="noreferrer" className="text-xs text-muted-foreground underline underline-offset-4">
-                      {SCENARIO_LABEL[shot.scenario]}
+                      {SCENARIO_LABEL[shot.scenario]} · {shot.height}px{shot.height === 16000 ? "（撮影上限）" : ""}
                     </a>
-                    <div className="max-h-[80vh] overflow-y-auto border">
+                    <div
+                      role="region"
+                      aria-label={`${p.label} ${SCENARIO_LABEL[shot.scenario]}のスクロール`}
+                      tabIndex={0}
+                      className="max-h-[80vh] overflow-y-auto border focus-visible:ring-2 focus-visible:ring-ring"
+                    >
                       {/* eslint-disable-next-line @next/next/no-img-element -- ローカルの撮影画像をそのまま見せる */}
                       <img src={shotUrl(shot.file)} alt={`${p.label} ${width}px ${SCENARIO_LABEL[shot.scenario]}`} loading="lazy" className="block w-full" />
                     </div>

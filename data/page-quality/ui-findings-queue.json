@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:14:02.194Z",
+  "generatedAt": "2026-12-18T10:53:53.763Z",
   "auditAt": "2026-12-12T08:14:54.844Z",
   "findings": [
     {
@@ -214,14 +214,14 @@
       "metric_key": null,
       "severity": "low",
       "detail": "[mobile-390/low] スマホ 1 枚目、ページ見出し「人口」: 見出しが「人口」だけで、これが記事のタグ一覧だと分からない（パンくずが「…」に省略されているため、スマホではなおさら）。 → 「「人口」タグの記事」のように見出しに種類を入れる。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-24",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T10:47:41.795Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "再発 (2026-12-12 の週次で再検出)"
+      "note": "タグ名だけの見出しを「タグの記事一覧」と明記。パンくずが省略されるスマホを想定し、見出しの契約テストを追加。"
     },
     {
       "key": "agent|other--japan",
@@ -10618,14 +10618,14 @@
       "metric_key": "overlapping_tap_targets",
       "severity": "warning",
       "detail": "overlapping_tap_targets = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T10:53:53.759Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "入力と消去・送信を別領域に配置。320〜1920pxの8幅で非重複、消去・再入力・送信をPlaywrightで確認。本番は週次再検出で判断。"
     },
     {
       "key": "machine|https://stats47.jp/search?q=%E4%BA%BA%E5%8F%A3|responsive_layout_issues",
@@ -10635,14 +10635,14 @@
       "metric_key": "responsive_layout_issues",
       "severity": "warning",
       "detail": "responsive_layout_issues = 12 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-18T10:53:53.759Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "入力と消去・送信を別領域に配置。320〜1920pxの8幅で非重複、消去・再入力・送信をPlaywrightで確認。本番は週次再検出で判断。"
     },
     {
       "key": "machine|https://stats47.jp/survey/census|a11y_violations",

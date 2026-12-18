@@ -248,7 +248,9 @@ describe('広告の枠の台帳 (data/affiliate/ledger/placements.json)', () => 
   });
 
   it('追従する右レールの枠の位置は台帳の文章と RailAdSlot の top-14 (56px) で同じ', () => {
-    expect(read('apps/web/src/features/ads/components/slots/RailAdSlot.tsx')).toContain('sticky top-14');
+    const rail = read('apps/web/src/features/ads/components/slots/RailAdSlot.tsx');
+    expect(rail).toContain('sticky top-14');
+    expect(rail).toContain('[@media(max-height:671px)]:static');
     expect(JSON.stringify(placements)).not.toContain('(80px)');
   });
 

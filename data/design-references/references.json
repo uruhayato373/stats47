@@ -93,6 +93,84 @@
           "reflectedIn": "apps/web/src/features/ranking/components/RankingKeyPage/RankingAreaDetailSheet.tsx・RankingVisualizationSection.tsx、計測は ui_interaction (detail_open / region_select) と nav_surface=ranking_detail_sheet (.claude/rules/analytics-event-standards.md)。公開から 4 週で判定"
         }
       ]
+    },
+    {
+      "id": "todo-ran-population",
+      "name": "とどラン・都道府県別人口",
+      "url": "https://todo-ran.com/t/kiji/13392",
+      "status": "trial",
+      "decidedAt": "2026-12-18",
+      "decision": "表示順の切替や表のそばのCSV・JSON出力を確認。過去の人口表なので現行値の比較には使わない。",
+      "scope": "データの再利用",
+      "conditions": [
+        "公開ページの内容または公式操作説明を確認。実機での所要時間・広告収益は未測定。"
+      ],
+      "adoptions": [
+        {
+          "part": "データの再利用",
+          "what": "表の近くで保存範囲と形式を示す。すでにある出力機能への導線の利用状況を先に確認する。",
+          "state": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "gtc-japan",
+      "name": "グラフで見る日本・日本人人口",
+      "url": "https://graphtochart.com/japan/world-japanese-population-both-sexes2.php",
+      "status": "trial",
+      "decidedAt": "2026-12-18",
+      "decision": "都道府県をチェックして推移比較へ進める。日本人人口と総人口の違いに注意。選択を維持した複数地域比較は利用状況を見て検討する。",
+      "scope": "地域比較",
+      "conditions": [
+        "公開ページの内容または公式操作説明を確認。実機での所要時間・広告収益は未測定。"
+      ],
+      "adoptions": [
+        {
+          "part": "地域比較",
+          "what": "地域を選んだ位置からすぐに比較に進む。長い表の末尾までスクロールさせない。",
+          "state": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "estat-radar",
+      "name": "統計ダッシュボード・レーダーチャートの使い方",
+      "url": "https://dashboard.e-stat.go.jp/static/radarHelp",
+      "status": "adopted",
+      "decidedAt": "2026-12-18",
+      "decision": "公式の操作説明で地域選択と比較対象範囲の区別を確認。都道府県を探しても全国順位や表の母数を変えず、元の表示に戻れるようにした。",
+      "scope": "地域選択と順位",
+      "conditions": [
+        "公開ページの内容または公式操作説明を確認。実機での所要時間・広告収益は未測定。"
+      ],
+      "adoptions": [
+        {
+          "part": "地域選択と順位",
+          "what": "年の選択の隣に地名順で順位を探す入口を追加。地図・表と同じ詳細を開く。",
+          "state": "done",
+          "reflectedIn": "apps/web/src/features/ranking/components/RankingKeyPage/RankingVisualizationSection.tsx"
+        }
+      ]
+    },
+    {
+      "id": "owid-population",
+      "name": "Our World in Data ・ Population",
+      "url": "https://ourworldindata.org/grapher/population",
+      "status": "adopted",
+      "decidedAt": "2026-12-18",
+      "decision": "人口系列の出典、最終更新、加工方法を近い場所で確認できる。テーマの指標ごとに出典と観測年が分かるようにした。",
+      "scope": "統計の読み方",
+      "conditions": [
+        "公開ページの内容または公式操作説明を確認。実機での所要時間・広告収益は未測定。"
+      ],
+      "adoptions": [
+        {
+          "part": "統計の読み方",
+          "what": "テーマのグラフ下に出典への導線を示す。全国と県の観測時点のずれを比較に混ぜない。",
+          "state": "done",
+          "reflectedIn": "apps/web/src/features/theme-dashboard/components/MetricSwitcherPanel.tsx"
+        }
+      ]
     }
   ]
 }

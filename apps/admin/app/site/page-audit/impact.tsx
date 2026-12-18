@@ -59,8 +59,8 @@ function Compare({ label, a, b }: { label: string; a: Metric; b: Metric }) {
   );
 }
 
-export function Impact({ release = "", platform = "", group = "" }: { release?: string; platform?: string; group?: string }) {
-  const data = auditImpact(release, platform, group);
+export function Impact({ release = "", platform = "", group = "", followUp = false }: { release?: string; platform?: string; group?: string; followUp?: boolean }) {
+  const data = auditImpact(release, platform, group, followUp);
   const reset = (
     <Link href="/site/page-audit?tab=impact" className={buttonVariants({ variant: "outline", size: "sm" })}>
       直近の比較に戻す
@@ -74,14 +74,15 @@ export function Impact({ release = "", platform = "", group = "" }: { release?: 
       </>
     );
   const { before, after } = data;
-  const title = release ? "公開前後の28日間" : "直近28日間とその前の28日間";
+  const title = release ? (followUp ? "公開前4週間と公開後5〜8週目" : "公開前後の28日間") : "直近28日間とその前の28日間";
   const first = release ? "公開前" : "前期";
-  const second = release ? "公開後" : "直近";
+  const second = release ? (followUp ? "公開後5〜8週" : "公開後1〜4週") : "直近";
   const columns = ["指標", first, second, "差"];
   const actions = new Map<string, number[]>();
   [before, after].forEach((period, index) => {
     for (const row of period.actionRows) {
-      const action = String(row.ui_action);
+      const action = row.ui_action === "detail_open" && row.ui_target
+        ? `detail_open_${row.ui_target}` : String(row.ui_action);
       const pair = actions.get(action) ?? [];
       pair[index] = (pair[index] ?? 0) + Number(row.eventCount);
       actions.set(action, pair);
@@ -92,6 +93,9 @@ export function Impact({ release = "", platform = "", group = "" }: { release?: 
     color_view_change: "地図の色分けを変更",
     tab_switch: "タブを切り替え",
     detail_open: "詳細を開く",
+    detail_open_search: "地域選択から詳細を開く",
+    detail_open_map: "地図から詳細を開く",
+    detail_open_table: "表から詳細を開く",
     region_select: "地域を選択",
     basis_change: "比較基準を変更",
   };
@@ -107,6 +111,13 @@ export function Impact({ release = "", platform = "", group = "" }: { release?: 
             本番公開日（任意）
             <Input name="release" type="date" defaultValue={release} />
           </label>
+          <div className="text-sm">
+            <label htmlFor="post-period">公開日指定時の比較先</label>
+            <NativeSelect id="post-period" name="period" defaultValue={followUp ? "second" : "first"}>
+              <option value="first">翌週から4週間</option>
+              <option value="second">5〜8週目の4週間</option>
+            </NativeSelect>
+          </div>
           <div className="text-sm">
             <label htmlFor="ad-platform">広告の端末</label>
             <NativeSelect id="ad-platform" name="platform" defaultValue={platform}>
@@ -136,6 +147,8 @@ export function Impact({ release = "", platform = "", group = "" }: { release?: 
           <Link className="text-sm underline" href="/strategy/effects">
             施策の記録を確認
           </Link>
+          <Link className="text-sm underline" href="/strategy/revenue">掲載面別の収益</Link>
+          <Link className="text-sm underline" href="/plan/reviews/analyses?domain=site">サイトの分析記録</Link>
         </form>
         <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
           <span>
@@ -170,6 +183,15 @@ export function Impact({ release = "", platform = "", group = "" }: { release?: 
           {!group && <Compare label="内部遷移（PV）" a={before.transitions} b={after.transitions} />}
           <Compare label="操作回数" a={before.actions} b={after.actions} />
           <Compare label="1,000 PVあたりの操作回数" a={before.actionsPer1000} b={after.actionsPer1000} />
+          {(!group || group === "ranking" || before.opensPer1000 != null || after.opensPer1000 != null) && (
+            <Compare label="1,000 PVあたりの詳細表示（全経路）" a={before.opensPer1000} b={after.opensPer1000} />
+          )}
+          {(!group || group.includes("theme")) && (
+            <>
+              <Compare label="テーマのグラフに指標を追加（別集計）" a={before.metricSwitches} b={after.metricSwitches} />
+              <Compare label="1,000 PVあたりの指標追加" a={before.switchesPer1000} b={after.switchesPer1000} />
+            </>
+          )}
           {[...actions].map(([key, pair]) => (
             <Compare key={key} label={labels[key] ?? key} a={pair[0]} b={pair[1]} />
           ))}

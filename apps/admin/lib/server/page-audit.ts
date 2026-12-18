@@ -3,7 +3,7 @@ import "server-only";
 import { readdirSync } from "node:fs";
 import { addDays, isoWeekOf, isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
 import type { UiFinding } from "@stats47/ops/page-quality/lib/ui-findings.ts";
-import { CONTENT_GROUPS } from "../../../web/src/lib/analytics/page-context";
+import { CONTENT_GROUPS, resolvePageContext } from "../../../web/src/lib/analytics/page-context";
 import { datasetDir } from "../../../../config/datasets.mjs";
 import { fileExists, hasError, readCsv, readJson, statePath, wrap } from "./state-io";
 
@@ -84,7 +84,7 @@ function adMetrics(rows: CsvRow[]) {
 }
 
 function interactionReport(
-  name: "interactions" | "internal-transitions" | "content-group",
+  name: "theme-navigation" | "interactions" | "internal-transitions" | "content-group",
   start: string,
   end: string,
   group = ""
@@ -102,8 +102,13 @@ function interactionReport(
     )
       return null;
     const rows = readCsv(`${base}.csv`);
-    const key = name === "interactions" ? "eventCount" : name === "internal-transitions" ? "pageViews" : "screenPageViews";
+    const key = name === "interactions" || name === "theme-navigation" ? "eventCount" : name === "internal-transitions" ? "pageViews" : "screenPageViews";
     if (!rows.length || rows.length !== meta.rowCount || !rows.every((r) => validCount(r[key]))) return null;
+    if (name === "theme-navigation") {
+      const switches = rows.filter((row) => row.nav_surface === "theme_kpi_switcher" && typeof row.pagePath === "string"
+        && (!group || resolvePageContext(row.pagePath).content_group === group));
+      return switches.length ? { rows: switches, count: switches.reduce((sum, row) => sum + Number(row.eventCount), 0) } : null;
+    }
     const matched = group ? rows.filter((r) => r.contentGroup === group) : rows;
     if (!matched.length) return null;
     return { rows: matched, count: matched.reduce((sum, row) => sum + Number(row[key]), 0) };
@@ -111,14 +116,14 @@ function interactionReport(
 }
 
 // 公開週は新旧が混じるため除外。計測は日〜土で、保存キーは翌日の属する ISO 週。
-export function comparisonEnds(release: string, latest: string) {
+export function comparisonEnds(release: string, latest: string, followUp = false) {
   if (!release) return { before: addDays(latest, -28), after: latest };
   if (!/^20\d\d-\d\d-\d\d$/.test(release) || addDays(release, 0) !== release) throw new Error("公開日を確認してください。");
   const sunday = addDays(release, -new Date(release).getUTCDay());
-  return { before: addDays(sunday, -1), after: addDays(sunday, 34) };
+  return { before: addDays(sunday, -1), after: addDays(sunday, followUp ? 62 : 34) };
 }
 
-export function auditImpact(release: string, platform: string, group = "") {
+export function auditImpact(release: string, platform: string, group = "", followUp = false) {
   return wrap(() => {
     if (group && !CONTENT_GROUPS.some((key) => key === group)) throw new Error("画面の種類を確認してください。");
     const history = optional(() => readCsv(`${ads}/history.csv`)) ?? [];
@@ -131,7 +136,7 @@ export function auditImpact(release: string, platform: string, group = "") {
       .sort()
       .at(-1);
     if (!latest) throw new Error("週次計測の記録がありません。");
-    const ends = comparisonEnds(release, addDays(isoWeekRange(latest).sunday, -1));
+    const ends = comparisonEnds(release, addDays(isoWeekRange(latest).sunday, -1), followUp);
 
     function period(end: string) {
       const start = addDays(end, -27);
@@ -162,6 +167,9 @@ export function auditImpact(release: string, platform: string, group = "") {
       const totals = measured.length === 4 ? measured.reduce((s, m) => ({ pv: s.pv + m.pv, yen: s.yen + m.yen })) : null;
       const interactions = interactionReport("interactions", start, end, group);
       const navigation = group ? null : interactionReport("internal-transitions", start, end);
+      const detailRows = interactions?.rows.filter((row) => row.ui_action === "detail_open");
+      const opens = detailRows?.length ? detailRows.reduce((sum, row) => sum + Number(row.eventCount), 0) : null;
+      const metricSwitches = interactionReport("theme-navigation", start, end, group)?.count;
       const pv = interactionReport("content-group", start, end, group)?.count;
       return {
         start,
@@ -173,6 +181,9 @@ export function auditImpact(release: string, platform: string, group = "") {
         transitions: navigation?.count,
         actionsPer1000: pv && interactions ? (1000 * interactions.count) / pv : null,
         actionRows: interactions?.rows ?? [],
+        metricSwitches,
+        switchesPer1000: pv && metricSwitches != null ? (1000 * metricSwitches) / pv : null,
+        opensPer1000: pv && opens != null ? (1000 * opens) / pv : null,
       };
     }
 

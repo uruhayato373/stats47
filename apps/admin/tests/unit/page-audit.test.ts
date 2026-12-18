@@ -39,6 +39,7 @@ it("公開を含む日〜土を丸ごと除外し、翌年にまたがる期間�
   for (const release of ["2026-12-27", "2027-01-02"]) {
     expect(comparisonEnds(release, "2027-02-20")).toEqual({ before: "2026-12-26", after: "2027-01-30" });
   }
+  expect(comparisonEnds("2027-01-02", "", true)).toEqual({ before: "2026-12-26", after: "2027-02-27" });
   expect(() => comparisonEnds("2026-02-30", "")).toThrow();
 });
 
@@ -122,4 +123,38 @@ it("詳細監査ファイルがなくても比較画面は端末と対象を分�
   expect(html).toContain("14.8");
   expect(html).toContain("年を変更");
   expect(html).toContain("/strategy/effects");
+});
+
+it("テーマでグラフに加えた指標は記事リンクと区別し、画面別に数える", async () => {
+  const files = measurements();
+  const base = "data/ga4/snapshots/2026-W49/";
+  files[base + "theme-navigation.meta.json"] = JSON.stringify({
+    ...JSON.parse(files[base + "interactions.meta.json"]), rowCount: 3,
+  });
+  files[base + "theme-navigation.csv"] = [
+    "pagePath,nav_surface,eventCount",
+    "/themes/population-dynamics,theme_kpi_switcher,8",
+    "/areas/13000/population-dynamics,theme_kpi_switcher,3",
+    "/themes/population-dynamics,theme_blog,5",
+  ].join("\n");
+  const { auditImpact } = await setup(files);
+  expect(auditImpact("", "", "theme")).toMatchObject({ after: { metricSwitches: 8 } });
+  expect(auditImpact("", "", "area_theme")).toMatchObject({ after: { metricSwitches: 3 } });
+  expect(auditImpact("", "", "ranking")).toMatchObject({ after: { metricSwitches: undefined } });
+});
+
+it("地域選択と地図の詳細表示を合計し、同じ対象の国内PVで割る", async () => {
+  const files = measurements();
+  const base = "data/ga4/snapshots/2026-W49/interactions";
+  files[base + ".meta.json"] = JSON.stringify({ ...JSON.parse(files[base + ".meta.json"]), rowCount: 3 });
+  files[base + ".csv"] = [
+    "ui_action,ui_target,contentGroup,eventCount",
+    "detail_open,search,ranking,3",
+    "detail_open,map,ranking,5",
+    "year_change,chart,ranking,2",
+  ].join("\n");
+  const { auditImpact } = await setup(files);
+  expect(auditImpact("", "Desktop", "ranking")).toMatchObject({
+    before: { opensPer1000: null }, after: { opensPer1000: 40, actionsPer1000: 50 },
+  });
 });

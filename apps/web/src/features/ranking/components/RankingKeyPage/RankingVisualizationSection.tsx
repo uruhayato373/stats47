@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
-import { PREFECTURE_CODE_2DIGIT_RE, to5DigitPrefCode, to2DigitPrefCode } from "@stats47/area/area-code";
+import { isPrefectureAreaCode, PREFECTURE_CODE_2DIGIT_RE, to5DigitPrefCode, to2DigitPrefCode } from "@stats47/area/area-code";
 import { ChartPanel } from "@stats47/components";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@stats47/components/atoms/ui/select";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 import { Map as MapIcon } from "lucide-react";
 
@@ -47,6 +48,7 @@ interface RankingVisualizationSectionProps {
     /** 47 行が県の値か県庁所在市の値か。省略時は都道府県 */
     areaScope?: RankingAreaScope;
     headerActions?: ReactNode;
+    scopeSwitch?: ReactNode;
     cardFooter?: ReactNode;
     isPending?: boolean;
     /** パネルの題名。既定は地域種別に応じた「都道府県別ランキング」等 (テーマの分布の節は指標名を入れる) */
@@ -78,6 +80,7 @@ export function RankingVisualizationSection({
     areaType,
     areaScope,
     headerActions,
+    scopeSwitch,
     cardFooter,
     isPending = false,
     title,
@@ -92,6 +95,11 @@ export function RankingVisualizationSection({
         () => (areaType === "prefecture" ? buildRankingRows(rankingValues) : []),
         [areaType, rankingValues],
     );
+    // 表の並び・順位は変えず、地域コード順の一覧から同じ詳細を開く。
+    const choices = useMemo(() => detailRows.filter((row) => isPrefectureAreaCode(row.areaCode))
+        .sort((a, b) => a.areaCode.localeCompare(b.areaCode)), [detailRows]);
+    const picker = useRef<HTMLButtonElement>(null);
+    const fromPicker = useRef(false);
     const [detailAreaCode, setDetailAreaCode] = useState<string | null>(null);
 
     // URL の ?pref=NN から開く (共有されたリンク・再読み込み)。SSR の HTML は常に同じにするため、読むのは描画の後
@@ -103,11 +111,12 @@ export function RankingVisualizationSection({
         if (fromUrl) setDetailAreaCode(fromUrl);
     }, [areaType, onSelectArea]);
 
-    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet") => {
+    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search") => {
         if (onSelectArea) {
             onSelectArea(areaCode);
             return;
         }
+        if (areaCode && source !== "detail_sheet") fromPicker.current = source === "search";
         setDetailAreaCode(areaCode);
         writePrefParam(areaCode);
         if (areaCode) {
@@ -124,7 +133,32 @@ export function RankingVisualizationSection({
             title={title ?? `${unitLabel}別ランキング`}
             headingLevel={2}
             icon={<MapIcon />}
-            action={headerActions}
+            action={
+                <div className="flex flex-col items-end gap-1.5 @sm:flex-row @sm:items-center">
+                  <div className="flex flex-wrap items-center justify-end gap-2">
+                    {choices.length > 0 && !onSelectArea && (
+                        <Select
+                            value={null}
+                            disabled={isPending}
+                            onValueChange={(code: string | null) => { if (code) openDetail(code, "search"); }}
+                        >
+                            <SelectTrigger ref={picker} aria-label={`${unitLabel}を選んで順位と値を見る`} className="min-h-10">
+                                <SelectValue placeholder={`${unitLabel}を探す`} />
+                            </SelectTrigger>
+                            <SelectContent>
+                                {choices.map((row) => (
+                                    <SelectItem key={row.areaCode} value={row.areaCode}>
+                                        {row.areaName}（{row.rank}位）
+                                    </SelectItem>
+                                ))}
+                            </SelectContent>
+                        </Select>
+                    )}
+                    {headerActions}
+                  </div>
+                  {scopeSwitch}
+                </div>
+            }
             // 集計条件があるときだけ補足を置き、空の線と余白を作らない。
             footer={cardFooter && <div className="-mx-4 space-y-1.5 border-t px-4 pt-3">{cardFooter}</div>}
             // 地図を枠の端まで描く: 横は px-0!、上は Card の gap-4 を外して見出しの下線に接する
@@ -170,6 +204,7 @@ export function RankingVisualizationSection({
                 <RankingAreaDetailSheet
                     rankingItem={activeRankingItem}
                     rows={detailRows}
+                    finalFocus={() => fromPicker.current ? picker.current : true}
                     areaScope={areaScope}
                     areaCode={detailAreaCode}
                     onAreaChange={(code, via) => openDetail(code, via === "step" ? "detail_sheet" : "table")}
