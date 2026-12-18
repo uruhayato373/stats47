@@ -41,7 +41,7 @@ test('公開確認日より後の確定28日だけを採用し、欠測や該当
   assert.equal(entry.gsc, null);
 });
 
-test('最新週の県の表示実績・両方の表の版・年延長での市の行の維持を次バッチに要求する', () => {
+test('次バッチは両方の表の版・年延長での市の行の維持を要求し、県の表示実績は要求しない (計測の関門は 2026-12-18 に外した)', () => {
   const pilot = { category: 'health', status: 'measured', trackedSince: '2026-12-15',
     gsc: { periodStart: '2026-12-16', week: '2027-W02', impressions: 1 } };
   const gap = { category: 'health', status: 'candidate', id: 'p|A', statsDataId: 'p', levelGap: true, cityMetricKey: 'x' };
@@ -51,7 +51,8 @@ test('最新週の県の表示実績・両方の表の版・年延長での市�
   const hashes = new Map(Object.entries(audit.manifests));
   const next = () => nextBatch([pilot, gap], audit, hashes, '2027-W02');
   assert.deepEqual(next(), [gap]);
-  assert.deepEqual(nextBatch([pilot, gap], audit, hashes, '2027-W03'), []);
+  assert.deepEqual(nextBatch([pilot, gap], audit, hashes, '2027-W03'), [gap]);
+  assert.deepEqual(nextBatch([gap], audit, hashes, '2027-W02'), [gap]);
   c.extension.added = 1;
   assert.deepEqual(next(), []);
   c.extension.added = 0;
@@ -59,5 +60,5 @@ test('最新週の県の表示実績・両方の表の版・年延長での市�
   assert.deepEqual(next(), []);
   hashes.set('m', '2');
   pilot.gsc.impressions = 0;
-  assert.deepEqual(next(), []);
+  assert.deepEqual(next(), [gap]);
 });

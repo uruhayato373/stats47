@@ -2,7 +2,7 @@
 name: expand-rankings
 domain: data
 description: |
-  SSDS 由来のランキングを「計測ゲート付き需要ファースト」で継続拡充するループ。
+  SSDS 由来のランキングを検査を通った候補から継続拡充 (計測は公開後の追加投資の判断に使う。2026-12-18 に公開の関門を外した)するループ。
   build-expansion-queue で候補をスコア → 次バッチ生成 (gen-ssds-configs) → 投入・公開を委譲 → GSC 計測 →
   流入が付いたカテゴリの pending を優先、で回す。旧 expand-indicators (Phase 7 で deprecated) の再構築。
   Use when user says "ランキング拡充", "指標追加", "/expand-rankings".
@@ -10,7 +10,7 @@ argument-hint: "[--next <N>] [--measure] [--week YYYY-Www]  (無引数=キュー
 primary_agent: ranking-expander
 ---
 
-# expand-rankings — ランキング拡充ループ (計測ゲート付き)
+# expand-rankings — ランキング拡充ループ
 
 継続的にランキングを増やし、**GSC 実測で「流入が付いた系統だけ」深掘り**してアクセスアップに繋げる 1 コマンド。
 ブログ是正ループ (`/brushup-blog` + remediation-queue) と同型の「状態SSOT + スキル + エージェント + 週次計測」。
@@ -51,7 +51,7 @@ node .claude/scripts/estat/measure-expansion-impact.mjs [--week YYYY-Www]
 4. **公開** — `ranking-publisher` に委譲 (KNOWN/SITEMAP 再生成 → deploy → 本番 200 実測)。デプロイは溜めて 1 回。
 5. **計測** — 公開 4 週後、`gsc-analyst` → `measure-expansion-impact.mjs` → build 再実行。
 6. **次バッチ** — `--next N` で選定 → spec 作成 → `gen-ssds-configs.mjs` → validate → `--mark-generated`。
-   管理画面の「データ → 指標の拡充候補」で市と県の実績、調査、掲載先、保留理由を確認する。公開追跡開始日の翌日以降を対象にした最新の確定28日で県版の表示があるカテゴリだけを選ぶ。行なしは未観測。市の表示を県に合算しない。県版追加は既存キーを使い、確認用の変更案で出典と年範囲を照合する。
+   管理画面の「データ → 指標の拡充候補」で市と県の実績、調査、掲載先、保留理由を確認する。`--next` は値・年・重複の検査を通った候補をすべて返す (県版の表示があるカテゴリに絞る条件は 2026-12-18 に外した)。確定 28 日の表示は公開後の追加投資の判断に使い、行なしは未観測として扱う。市の表示を県に合算しない。県版追加は既存キーを使い、確認用の変更案で出典と年範囲を照合する。
 
 ## 段階的検証
 

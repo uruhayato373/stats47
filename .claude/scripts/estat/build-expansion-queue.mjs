@@ -230,7 +230,7 @@ if (args[0] === "--mark-generated") {
       new Map(read("estat.table-snapshots").tables.map(t => [t.statsDataId, t.manifestSha256])), week,
       excludedIds(read("estat.ssds-level-exceptions")))).slice(0, n);
   for (const e of next) console.log(JSON.stringify(e));
-  console.error(`\n${preview ? "検査前の候補" : "確定28日で表示のあるカテゴリの検査済み候補"}: ${next.length} 件`);
+  console.error(`\n${preview ? "検査前の候補" : "検査済みの候補"}: ${next.length} 件`);
 } else if (args[0] === "--summary") {
   const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
   console.log(JSON.stringify(q.summary, null, 2));
