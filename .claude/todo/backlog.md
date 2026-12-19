@@ -321,6 +321,7 @@ updated: 2026-12-15
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 - **観測 (2026-12-18)** 2026-12-18: 定例は launchd ではなく Claude のスケジュール済みタスク (stats47-daily・stats47-weekly-review-2) に移ったので、launchd の登録はもう要らない。キーチェーンの stats47-measurement-gsc の ID 違いは、GSC が自動ログインをしないので管理画面では要対応に出さない。使わないなら消してよい
 - **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が専用 clone /Users/mini/stats47-measurement に .env.local が無く 'R2 authentication unavailable' で落ちた。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
+- **観測 (2026-12-19)** 2026-12-19 訂正: 同日の estat-ssds の失敗は移行が原因ではない。12-17 に足した非公開 R2 を読む段が初回から認証を持たなかったため。原因と対策は ESTAT-TABLE-SNAPSHOTS-01 に記録した
 
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト] [待ち:承認]
@@ -1784,6 +1785,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 本文の表の数が古い。12-17 の照合では 166 表が確認済みだった
 - **観測 (2026-12-17)** 正規の関数 (collectReferences) で数えると、使っている表は 216、写しの無い表は 51。内訳: いま取り込める主な出典の表 18 (港湾 4・意匠と特許 3・人口移動 2・給与と勤続 2・ジニ係数 2・負債・公民館・中絶・乳牛・フェリー)、前の年を継ぎ足す表 22 (2025 年国勢調査など。公開中の値が次のリリースと data-refresh の後に変わるので、照合はその後)、調査の固有の取得を通る表と目録の無い表 11。写しの書き込み先 estat-tables/ は正本の区分 (authoritative) の非公開 R2
 - **変更 (2026-12-17)** 残る 51 表の写しは、非公開 R2 の正本 (estat-tables/) への書き込みが要る。22 表は次のリリースと指標の取り直しの後でないと照合できない
+- **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が ❌。a6032246e (#1382・12-17) で監査に足した audit-ssds-observations.mjs が非公開 R2 の表の写しを読むが、Mac の週次監査の専用 clone (/Users/mini/stats47-measurement) には wrangler のログイン (~/.wrangler・~/Library/Preferences/.wrangler とも無し) も S3 の鍵の環境変数も無く 'R2 authentication unavailable' で落ちた。12-12 は段が無かったので通っていた。直すには clone に R2 の読み取り権限を渡す (オーナーの作業) か、この段を R2 secrets のある CI に移す。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト] [待ち:承認]
