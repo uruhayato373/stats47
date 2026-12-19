@@ -3,7 +3,7 @@ title: 国内PCのランキング本文広告はどこで見えるか、海外PC
 date: 2026-12-19
 domain: ads
 author: Codex
-tasks: [ADSENSE-DESKTOP-AUTOADS-01, ADSENSE-OVERLAY-AB-01, GSC-USER-ACTIONS-01, CF-CPU-FOLLOWUP-01]
+tasks: [ADSENSE-DESKTOP-AUTOADS-01, ADSENSE-OVERLAY-AB-01, GSC-USER-ACTIONS-01, CF-CPU-FOLLOWUP-01, BING-WEBMASTER-READ-01]
 ---
 
 # ランキングの読みやすさを保ちながら本文枠を検証する
@@ -229,3 +229,25 @@ GA4で市区町村配下の中国1,025 PV中1,023がPC、英国260 PV中252が�
 
 - 国内は `--japan`、`deviceCategory==desktop`、`landingPage^=/ranking/`、`sessionSourceMedium=in:bing / organic|google / organic`。date,sessionSourceMedium で10月17日〜12月17日の sessions、date,landingPage,sessionSourceMedium で個別の入口を確認。
 - 海外は `countryId=in:CN|GB|SG|US|HK`。date,countryId,deviceCategory に sessionSourceMedium または pagePath を加えて上記4指標を集計。地図は国を限定せず `pagePath==/geo/map` で11月19日〜12月18日、比較用に `pagePath^=/geo/` で12月5〜17日に date,pagePath で集計。
+
+## Workerで確認した地図の負荷（2026年12月19日午後）
+
+[Workers Observability](https://dash.cloudflare.com/) で stats47 の本番を選び、直近24時間の `sum($workers.cpuTimeMs)`、count とリクエストURLのユニーク数を表示。全体と `$metadata.trigger` が `GET /geo/map` の集計を比較した。移動窓のため照会時刻には数秒の差がある。7日間はデータ量の警告が出たため採用しなかった。request.path の集計で0件でも trigger の行には値がある。観測イベントは請求件数や前節の HTML GET と一致しない。
+
+|対象|観測数|ユニークURL推計|CPU合計 ms|
+|---|---:|---:|---:|
+|Worker全体|272,101|138,728|214,962,218|
+|GET /geo/map|107,578|86,082|68,417,800|
+|うち最多CPUの同一UA（Mac版Chrome 142を名乗る）|99,938|84,333|63,890,440|
+|GET /search|1,053|未集計|819,055|
+
+- 地図が総CPUの31.8%を使い、地図CPUの93.4%は同一のUA。地図の上位10 URLすべてに base、subjects、scope があり、重ねる主題は3〜6件。直近1時間は地図740,536 ms / 全体14,459,091 ms（5.1%）まで変動。自動的に組み合わせを辿る挙動と整合するが、クライアントの正体、意図、節約額は決められない。
+- [地図の範囲・背景・主題](../../../apps/web/src/features/geo-map/components/GeoMapPage.tsx) を [GETフォーム](../../../apps/web/src/features/geo-map/components/GeoMapForm.tsx) に変更。変更先をリンクとして列挙せず、先読みを止める。既存の共有URLは引き続き読み、空の主題も保持。操作後のURLを共有できる。操作をリンクとして右クリックする機能はなくなる。すでに発見されたURLの再訪とフォームを送信する巡回は残りうる。国・UAの制限、robots、広告、インデックス方針は変更しない。
+- 反映前後で日次のCPU総量、地図CPUと割合、観測件数・URL数、最多UAのCPU割合、HTML GET、GA4の地図閲覧を同曜日で照合。初回は反映後の完了日、判断は14日以上を観測してから。欠測や日ごとの逆転、負荷が別経路へ移った場合は結論を保留。地図操作や共有URLが壊れればフォーム変更を戻す。広告試験の判定から独立させる。
+
+### 定期観測と再集計
+
+- [Cloudflare日次](../../../.claude/scripts/cloudflare/fetch-usage.mjs) はUTC前日の地図CPUを `routeCpu.map`、[国・端末別のHTML GET](../../../packages/ops/src/cloudflare/html-traffic.mjs) を `html` に記録。リクエスト元を eyeball に絞る。検索クローラーも含みうる。保存先は R2 の `state/cloudflare/snapshots/`。日次実行の概要と週次の [LATEST](../../cloudflare/LATEST.md) で確認。週次では7日前の同日ファイルを比較し、近い日で穴埋めしない。
+- [週次収集](../../../.claude/scripts/metrics/fetch-ga4-snapshot.mjs) は [既存の期間定義](../../../packages/ops/src/metrics/periods.mjs) の確定7日と前7日を使う。[W50の再集計](../../ga4/snapshots/2026-W50/traffic-watch.json) で国内PCのBing自然検索からランキングに入った日別・入口別セッションの合計は673→566。中国PCの市区町村配下は55→578 PV、英国モバイルは0→66 PV。海外は米中英・シンガポール・香港の5地域を監視。公開ページの計測タグは追加しない。
+- [Bing全検索面の日別実績](https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.getrankandtrafficstats?view=bing-webmaster-dotnet) は両週に7日ずつ揃う場合に比較。[ページ別](https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.getpagestats?view=bing-webmaster-dotnet) は監視6ページの報告日の値をそのまま保持。未取得の語別CTR・端末別順位は必要時に手動照合。GA4とBingの差を同一定義の増減とは扱わない。
+- CI の読取権限と手動ログインは別。未設定・欠測は週次要約に表示し、実際の API 連携は初回成功時に権限・対象サイト・期間を検収する。
