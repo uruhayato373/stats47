@@ -68,6 +68,16 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [LOCAL-FINANCE-CITY-TREND-01] 市区町村の財政のページに、照合済みの値から推移の図を出す
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-19] [領域:データ]
+
+- **担当工程** [M] `snapshot-exporter` 照合済みの市区町村の財政 5 指標 (R2 `app/stats/<key>/cities.json`) から、県ごとの市区町村の推移の小さな派生ファイルを作る生成スクリプトを書き、手元で 1 県分を作る。
+- **起点**: #1389。県の財政のページ (`/areas/<県>/local-finance`) の 4 比率には 2020〜2024 年度の推移と 47 都道府県の中央値の破線を入れた。市区町村のページ (`/areas/<県>/cities/<市区町村>/local-finance`) には推移の図が無い。
+- **入れない理由 (2026-12-19 実測)**: ① サイトが持つ市区町村の決算カードの写し `apps/web/public/finance-cards/cities/*.json` は将来負担比率の「―」を 0 で持つ (2024 年度 946 団体)。照合済みの値と比べると、泊村の 2020 年度の経常収支比率 (0 と 39.4)、鴨川市・水上村・座間味村の 2023 年度の実質公債費比率が食い違う。この写しで図を描かない。② 照合済みの R2 の cities.json は 1 指標 4〜14 MB で、市区町村のページごとに読むとサーバーの CPU が重い。
+- **次**: `LOCAL-FINANCE-METRICS-01` の取り込みが本番に入ったあと、県ごとの推移の派生ファイル (R2 の regenerable) を作り、市区町村のページにその町・同じ類型の中央値・全国の中央値の線を出す。`public/finance-cards/cities` の写しは、使う所が無ければ消すか、照合済みの値から作り直す。
+- **禁止**: 照合していない写し (`public/finance-cards/cities`・`similar-averages.json`) の値を画面に出さない。
+- **完了条件**: 市区町村の財政のページに、照合済みの値からの推移の図が出て、localhost で 1 団体の値を原典と照らした記録がある。
+
 ### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261219.txt] [起票:2026-12-19] [領域:サイト]
