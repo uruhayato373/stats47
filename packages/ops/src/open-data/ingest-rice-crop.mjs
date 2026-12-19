@@ -221,7 +221,7 @@ export async function ingestRiceCrop({ configs, srcDir, root = ROOT, writeLocal 
     parseStatsValuesPayload(JSON.parse(String(content)));
     files.push({ key: statsR2Key(m.key, 'prefecture'), sha256: sha256(content), path: outPath });
   }
-  const report = { status: 'PASS', generatedAt: now(), metrics: METRICS.length, rows: METRICS.length * PREFECTURES.length * (to - from + 1),
+  const report = { status: 'PASS', generatedAt: now(), localStaged: Boolean(writeLocal), metrics: METRICS.length, rows: METRICS.length * PREFECTURES.length * (to - from + 1),
     years: [String(from), String(to)], publishedComparedRows: compared, consistency, files };
   if (out) writeJson(path.resolve(root, out), report);
   return report;
