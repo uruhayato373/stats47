@@ -318,6 +318,7 @@ updated: 2026-12-15
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 - **観測 (2026-12-18)** 2026-12-18: 定例は launchd ではなく Claude のスケジュール済みタスク (stats47-daily・stats47-weekly-review-2) に移ったので、launchd の登録はもう要らない。キーチェーンの stats47-measurement-gsc の ID 違いは、GSC が自動ログインをしないので管理画面では要対応に出さない。使わないなら消してよい
+- **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が専用 clone /Users/mini/stats47-measurement に .env.local が無く 'R2 authentication unavailable' で落ちた。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
 
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト] [待ち:承認]
@@ -474,6 +475,7 @@ updated: 2026-12-15
 - **停止条件**: パスワード・2 段階認証・CAPTCHA を自動で通さない。欠測を 0 円で埋めない。main へのマージと本番デプロイをタスクから行わない。
 - **完了条件**: 管理画面のホームで週次収益と有料購入が金額と件数で出る週があり、土曜のタスクがレビューと計画の保存まで 1 回通った。
 - **変更 (2026-12-17)** AdSense の明細は 11-28 まで (12-05 取得)。W50 の取得分がまだ明細に入っていない。12-19 の土曜のタスクの後に、11-30 までの延びと、レビュー・計画の保存まで通ったかを確かめる
+- **観測 (2026-12-19)** 2026-12-19 W50: KPI ツリーは NSM を 1101・ok と出し、週次メトリクス要約は楽天の週の記録が 12-02 から更新されず (17 日・上限 10 日) 判定不能。楽天の認証付き取得は pass・rows=9 なのに週の収益に入らない
 
 ### [OPENDATA-ARCHIVE-01] e-Stat 外の原本を非公開 R2 に一度だけ固定し、共通スキーマ経由で展開する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:データ] [待ち:判断]
@@ -951,6 +953,7 @@ updated: 2026-12-15
 - **道具の癖**: `update-published-navigation.mjs` は途中で止まると下書きが残り、次の実行が止まる。文言の置き換えは dry-run の `wouldRewriteDatasetWording` で見る。
 - **完了条件**: 採点が週次で更新され、59 点以下の記事が 0 本になり、「元データ」カードの扱いが決まって台帳で確かめられる。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開。理由: 台帳の再検証と dry-run の差分確認つき
+- **観測 (2026-12-19)** 2026-12-19 週次監査 note-published が 360 本中 231 本を取得できず台帳を更新しなかった (取得の故障)。ログ .local/weekly-audits/2026-12-19/note-published.log
 
 ### [PPTX-RANK-ORDER-01] 商品パックの PowerPoint で「上位 10」の棒グラフの 1 位が一番下に並ぶ
 タグ: [収益化] [種類:不具合] [実行:対話] [検証:npm run test:run --workspace=@stats47/product-factory] [起票:2026-10-28] [領域:商品] [待ち:ログイン]

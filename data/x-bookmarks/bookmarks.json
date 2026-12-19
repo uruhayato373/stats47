@@ -2,6 +2,16 @@
   "_doc": "X (stats47jp373) でブックマークした投稿を、stats47 に取り入れる材料として 1 件ずつ記録する台帳。リポジトリは公開なので、他人の本文・画像・リンク先の記事はここに書かず、原本は private の Google Drive (stats47/ からの相対パスが driveFolder) に置く。summary は自分の言葉で書く。収集は .claude/scripts/sns/collect-x-bookmarks.mjs (毎週土曜)、判定と展開は .claude/skills/sns/x-bookmarks/SKILL.md。規約は .claude/rules/reference-source-standards.md「X ブックマーク」。",
   "bookmarks": [
     {
+      "id": "2132407794905063716",
+      "url": "https://x.com/ESRIJapan/status/2132407794905063716",
+      "author": "ESRIJapan",
+      "postedAt": "2026-12-14T09:30:11.000Z",
+      "bookmarkedWeek": "2026-W51",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-19/2132407794905063716",
+      "verdict": "untriaged"
+    },
+    {
       "id": "2127357070139871626",
       "url": "https://x.com/ShinagawaJP/status/2127357070139871626",
       "author": "ShinagawaJP",
