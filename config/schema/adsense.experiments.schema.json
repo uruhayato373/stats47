@@ -1,0 +1,446 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "site": {
+            "const": "stats47.jp"
+          },
+          "autoAds": {
+            "type": "boolean"
+          },
+          "autoOptimize": {
+            "type": "boolean"
+          },
+          "autoApply": {
+            "type": "boolean"
+          },
+          "autoTrafficPct": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "blockedTests": {
+            "type": "number"
+          },
+          "formats": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "アンカー": {
+                "type": "string",
+                "minLength": 1
+              },
+              "全画面": {
+                "type": "string",
+                "minLength": 1
+              },
+              "サイドレール": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ページ内": {
+                "type": "string",
+                "minLength": 1
+              },
+              "広告インテント": {
+                "type": "string",
+                "minLength": 1
+              },
+              "除外": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "アンカー",
+              "全画面",
+              "サイドレール",
+              "ページ内",
+              "広告インテント",
+              "除外"
+            ]
+          },
+          "blocking": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "一般カテゴリ": {
+                "type": "string",
+                "minLength": 1
+              },
+              "広告主URL": {
+                "type": "string",
+                "minLength": 1
+              },
+              "デリケートなカテゴリ": {
+                "type": "string",
+                "minLength": 1
+              },
+              "認定バイヤー": {
+                "type": "string",
+                "minLength": 1
+              },
+              "広告配信": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "一般カテゴリ",
+              "広告主URL",
+              "デリケートなカテゴリ",
+              "認定バイヤー",
+              "広告配信"
+            ]
+          },
+          "recommendations": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "date",
+          "site",
+          "autoAds",
+          "autoOptimize",
+          "autoApply",
+          "autoTrafficPct",
+          "blockedTests",
+          "formats",
+          "blocking",
+          "recommendations"
+        ]
+      },
+      "minItems": 1
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9]{8,24}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "status": {
+            "enum": [
+              "original",
+              "variant",
+              "inconclusive"
+            ]
+          },
+          "originalYen": {
+            "type": "number"
+          },
+          "variantYen": {
+            "type": "number"
+          },
+          "probabilityPct": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "monthlyDeltaYen": {
+            "type": "number"
+          },
+          "trafficPct": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "autoApply": {
+            "type": "boolean"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "start",
+          "end",
+          "status",
+          "trafficPct",
+          "autoApply"
+        ],
+        "if": {
+          "properties": {
+            "status": {
+              "const": "inconclusive"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "note"
+          ]
+        },
+        "else": {
+          "required": [
+            "originalYen",
+            "variantYen",
+            "probabilityPct",
+            "monthlyDeltaYen"
+          ]
+        }
+      },
+      "minItems": 1
+    },
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "running",
+            "blocked",
+            "ended"
+          ]
+        },
+        "control": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variant": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hypothesis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baselineWeek": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-W[0-9]{2}$"
+        },
+        "review": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "decision": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "rules": {
+          "type": "string",
+          "minLength": 1
+        },
+        "autoApply": {
+          "const": false
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]{8,24}$"
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "trafficPct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "plannedStart": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "baselineStart": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "baselineEnd": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "extensionDecision": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+        },
+        "lossLimitPct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[0-9]{8,24}$"
+            },
+            "start": {
+              "type": "string",
+              "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+            },
+            "through": {
+              "type": "string",
+              "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+            },
+            "sufficient": {
+              "type": "boolean"
+            },
+            "otherChanges": {
+              "type": "boolean"
+            },
+            "safety": {
+              "enum": [
+                "unknown",
+                "clear",
+                "incident"
+              ]
+            },
+            "originalYen": {
+              "type": "number",
+              "minimum": 0
+            },
+            "variantYen": {
+              "type": "number",
+              "minimum": 0
+            },
+            "originalRpm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "variantRpm": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "id",
+            "start",
+            "through",
+            "sufficient",
+            "safety"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "status",
+        "control",
+        "variant",
+        "hypothesis",
+        "baselineWeek",
+        "review",
+        "decision",
+        "rules",
+        "autoApply",
+        "plannedStart",
+        "trafficPct",
+        "baselineStart",
+        "baselineEnd",
+        "extensionDecision",
+        "lossLimitPct"
+      ],
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "running",
+              "ended"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "id",
+          "start"
+        ]
+      }
+    },
+    "desktopJapan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "week": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-W[0-9]{2}$"
+          },
+          "start": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "observed": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$"
+          },
+          "source": {
+            "const": "AdSense Platforms / 国: 日本 / デスクトップ"
+          },
+          "pv": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "imp": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "yen": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rpm": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "week",
+          "start",
+          "end",
+          "observed",
+          "source",
+          "pv",
+          "imp",
+          "yen",
+          "rpm"
+        ]
+      }
+    }
+  },
+  "required": [
+    "observations",
+    "tests",
+    "trial"
+  ]
+}

@@ -50,10 +50,13 @@ export const REPORT_JOBS = Object.freeze([
   { name: "units", file: "units.csv", dimensions: ["AD_UNIT_ID", "AD_UNIT_NAME"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   // 枠 × 端末 (2026-12-01 ADSENSE-DESKTOP-YIELD-01): units は端末の内訳を持たないので別 job で取る
   { name: "units-platforms", file: "units-platforms.csv", dimensions: ["AD_UNIT_ID", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
+  { name: "units-platforms-jp", file: "units-platforms-jp.csv", dimensions: ["AD_UNIT_ID", "PLATFORM_TYPE_CODE"], filters: ["COUNTRY_CODE==JP"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "formats-platforms", file: "formats-platforms.csv", dimensions: ["AD_FORMAT_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "placements-platforms", file: "placements-platforms.csv", dimensions: ["AD_PLACEMENT_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "bid-types-platforms", file: "bid-types-platforms.csv", dimensions: ["BID_TYPE_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "traffic-sources", file: "traffic-sources.csv", dimensions: ["TRAFFIC_SOURCE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
+  // 全地域での端末構成の変化と国内の変化を混ぜない。国内に絞った同一指標の別表。
+  { name: "devices-jp", file: "devices-jp.csv", dimensions: ["PLATFORM_TYPE_CODE", "PLATFORM_TYPE_NAME"], filters: ["COUNTRY_CODE==JP"], metrics: METRICS_FULL, periodKind: "finalized7d" },
   { name: "countries", file: "countries.csv", dimensions: ["COUNTRY_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   // PAGE_URL はプライバシー閾値で 7 日窓は常に 0 行のため 30 日窓 (ADSENSE-PAGES-DATA-01 継承)。
   { name: "pages", file: "pages.csv", dimensions: ["PAGE_URL"], metrics: METRICS_FULL, periodKind: "rolling30d", windowDays: 30 },
@@ -119,6 +122,7 @@ export function buildJobManifest({
     generatedAt,
     currencyCode: currencyCode ?? "unknown",
     timeZone: timeZone ?? "unknown",
+    ...(job.filters ? { filters: [...job.filters] } : {}),
     dimensions: [...job.dimensions],
     metrics: [...job.metrics],
     rowCount,

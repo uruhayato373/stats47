@@ -50,6 +50,21 @@ test("job 契約: unit/format/placement/bid-type/traffic/country は PAGE_VIEWS 
   }
 });
 
+test("国内端末だけに国フィルタを付け、計測条件を manifest にも残す", async () => {
+  const { fetchReport } = await import("../fetch-adsense-snapshot.mjs");
+  const requests = [];
+  const api = { accounts: { reports: { generate: async (q) => { requests.push(q); return { data: {} }; } } } };
+  for (const name of ["devices", "devices-jp", "units-platforms", "units-platforms-jp"]) {
+    const job = jobByName(name);
+    await fetchReport(api, "test", job, "2026-12-06", "2026-12-12");
+    const info = buildJobManifest({ job, period: { periodStart: "2026-12-06", periodEnd: "2026-12-12", windowDays: 7 }, rowCount: 2, status: "complete" });
+    assert.deepEqual(info.filters, requests.at(-1).filters);
+  }
+  assert.equal(requests[0].filters, undefined);
+  assert.deepEqual(requests[3], { ...requests[2], filters: ["COUNTRY_CODE==JP"] });
+  assert.deepEqual(requests[1], { ...requests[0], filters: ["COUNTRY_CODE==JP"] });
+});
+
 test("未知 job は throw (契約外の組合せを黙って投げない)", () => {
   assert.throws(() => jobByName("nonexistent"), /unknown adsense report job/);
 });
