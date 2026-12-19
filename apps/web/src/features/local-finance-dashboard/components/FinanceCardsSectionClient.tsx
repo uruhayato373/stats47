@@ -69,7 +69,7 @@ interface RatioMeta {
 }
 /** 推移のツールチップに出す系列の名前 (選んでいる県) */
 const FINANCE_SERIES_LABEL = '当該団体';
-const PREFECTURE_MEDIAN_LABEL = '47都道府県の中央値';
+const PREFECTURE_MEDIAN_LABEL = '都道府県の中央値';
 
 function median(values: number[]): number | undefined {
   if (values.length === 0) return undefined;
