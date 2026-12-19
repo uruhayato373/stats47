@@ -53,7 +53,7 @@ export function metricSourceReferences(
   if (params) add(params, 'primary');
   if (metric.citySource) add(metric.citySource, 'city');
   for (const supplemental of metric.supplementalSources ?? [])
-    add(supplemental.source, 'supplemental', supplemental.years);
+    if (supplemental.source.kind === 'estat') add(supplemental.source, 'supplemental', supplemental.years);
   if (metric.source.kind === 'external') {
     const config = metric.source.config;
     const estat = config.estat;

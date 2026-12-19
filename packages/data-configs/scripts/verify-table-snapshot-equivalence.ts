@@ -57,7 +57,7 @@ export function selectTableSnapshotTargets(table: string, entries: readonly Pick
     const primary = config.source.kind === "estat" ? config.source
       : config.source.kind === "kakei-chousa" ? kakeiEstatSource(config.source) : null;
     const city = primary ? cityEstatSource(config, primary) : config.citySource;
-    const supplemental = config.supplementalSources?.some((item) => item.source.statsDataId === table) ?? false;
+    const supplemental = config.supplementalSources?.some((item) => item.source.kind === "estat" && item.source.statsDataId === table) ?? false;
     for (const entity of ["prefecture", "city"] as const) {
       const source = entity === "prefecture" ? primary : city;
       if (config.entities.includes(entity) && source && (source.statsDataId === table || supplemental)) targets.push({ config, entity });

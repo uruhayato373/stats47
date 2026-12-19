@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { verifyIngestReport } from '../verify-external-ingest.mjs';
+import { to2DigitPrefCode } from '../../../../area/mirror/prefectures.cjs';
+import { statsR2Key } from '../../../../r2-storage/mirror/r2-keys.mjs';
 
 /**
  * R2 へ上げる直前の検査が、壊れた値・報告と違うファイル・想定外の場所を通さないことを守る。
@@ -55,15 +57,15 @@ test('報告のハッシュと手元のファイルの中身が違えば通さ�
   assert.throws(() => verifyIngestReport(report, () => tampered), /differs from the ingest report/);
 });
 
-test('観測値の都道府県の値以外の場所は上げない', () => {
+test('観測値の置き場 (都道府県の values.json・市区町村の cities.json) 以外は上げない', () => {
   for (const key of [
     'app/ranking/health-checkup-smoking-rate/values.json',
-    'app/stats/health-checkup-smoking-rate/cities.json',
+    'app/stats/health-checkup-smoking-rate/municipalities.json',
     'app/stats/../home/featured.json',
     'gis/mlit-ksj/N03/values.json',
   ]) {
     const { report, read } = staged(payload(), {}, key);
-    assert.throws(() => verifyIngestReport(report, read), /outside prefecture observation storage/, key);
+    assert.throws(() => verifyIngestReport(report, read), /outside observation storage/, key);
   }
 });
 
@@ -79,7 +81,7 @@ test('47 県そろわない・同じ県が 2 行ある値は通さない', () =>
   const duplicated = staged({ ...full, rows: [...full.rows.slice(0, 46), full.rows[0]] });
 
   assert.throws(() => verifyIngestReport(missing.report, missing.read), /47 prefectures required/);
-  assert.throws(() => verifyIngestReport(duplicated.report, duplicated.read), /duplicate prefecture/);
+  assert.throws(() => verifyIngestReport(duplicated.report, duplicated.read), /duplicate area in a year/);
 });
 
 test('数値でない値・県でない地域コード・4 桁でない年は通さない', () => {
@@ -117,4 +119,43 @@ test('値の無い県 (null) は、報告が件数を宣言した公開中の行
   const ranked = [{ ...full.rows[0], value: null, rank: 3 }, ...full.rows.slice(1)];
   const rankedStaged = staged({ ...full, rows: ranked }, { files: [{ key: KEY, sha256: sha(JSON.stringify({ ...full, rows: ranked })), preservedNullRows: 1 }] });
   assert.throws(() => verifyIngestReport(rankedStaged.report, rankedStaged.read), /null value must have null rank/);
+});
+
+/** 市区町村の値 (cities.json)。2 年ぶん・団体コード 5 桁・都道府県コード付き */
+function cityPayload(overrides = {}) {
+  const rows = ['2023', '2024'].flatMap((yearCode) => ['01100', '01202', '13101'].map((areaCode, i) => ({
+    areaCode, areaName: `市${i}`, yearCode, yearName: `${yearCode}年度`, value: i === 2 ? null : 10 + i, unit: '％',
+    rank: i === 2 ? null : i + 1, prefectureCode: to2DigitPrefCode(areaCode),
+  })));
+  return {
+    metricKey: 'health-checkup-smoking-rate', entityKind: 'city', rows,
+    meta: { rowCount: rows.length, recipe: { configHash: 'abc' } },
+    ...overrides,
+  };
+}
+const CITY_KEY = statsR2Key('health-checkup-smoking-rate', 'city');
+
+test('市区町村の値は、報告が年ごとの団体の数と null の行の数を宣言したときだけ通す', () => {
+  const declared = { preservedNullRows: 2, cityCountsByYear: { 2023: 3, 2024: 3 } };
+  const ok = staged(cityPayload(), {}, CITY_KEY);
+  ok.report.files[0] = { ...ok.report.files[0], ...declared };
+  assert.deepEqual(verifyIngestReport(ok.report, ok.read), [CITY_KEY]);
+
+  // 団体の数の宣言が無い・食い違う
+  const noCounts = staged(cityPayload(), {}, CITY_KEY);
+  noCounts.report.files[0].preservedNullRows = 2;
+  assert.throws(() => verifyIngestReport(noCounts.report, noCounts.read), /cityCountsByYear is required/);
+  const wrong = staged(cityPayload(), {}, CITY_KEY);
+  wrong.report.files[0] = { ...wrong.report.files[0], ...declared, cityCountsByYear: { 2023: 3, 2024: 4 } };
+  assert.throws(() => verifyIngestReport(wrong.report, wrong.read), /4 areas declared, 3 staged/);
+
+  // 都道府県の値を cities.json に置いた・都道府県コードが団体コードと合わない
+  const prefInCity = staged(payload(), {}, CITY_KEY);
+  prefInCity.report.files[0] = { ...prefInCity.report.files[0], ...declared };
+  assert.throws(() => verifyIngestReport(prefInCity.report, prefInCity.read), /entityKind must be city/);
+  const badPref = cityPayload();
+  badPref.rows[0].prefectureCode = '02';
+  const mismatched = staged(badPref, {}, CITY_KEY);
+  mismatched.report.files[0] = { ...mismatched.report.files[0], ...declared };
+  assert.throws(() => verifyIngestReport(mismatched.report, mismatched.read), /prefectureCode mismatch/);
 });

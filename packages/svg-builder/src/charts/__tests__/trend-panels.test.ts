@@ -1,3 +1,4 @@
+import { PREFECTURE_COUNT, to5DigitPrefCode } from "@stats47/area";
 import { describe, expect, it } from "vitest";
 
 import {
@@ -12,9 +13,9 @@ const mk = (role: TrendSeries["role"], label: string, f: (y: number) => number |
   role,
   points: years.map((year) => ({ year, value: f(year) })),
 });
-const code = (i: number) => String(i + 1).padStart(2, "0") + "000";
+const code = (i: number) => to5DigitPrefCode(i + 1);
 const panels47 = (nullAt?: number) =>
-  Array.from({ length: 47 }, (_, i) => ({
+  Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({
     areaCode: code(i),
     series: [
       mk("reference", "全国中央値", () => 0.5),

@@ -759,65 +759,114 @@
             }
           },
           "source": {
-            "type": "object",
-            "properties": {
-              "kind": {
-                "type": "string",
-                "const": "estat"
-              },
-              "statsDataId": {
-                "type": "string"
-              },
-              "cdCat01": {
-                "type": "string"
-              },
-              "cdCat02": {
-                "type": "string"
-              },
-              "cdCat03": {
-                "type": "string"
-              },
-              "cdCat04": {
-                "type": "string"
-              },
-              "cdCat05": {
-                "type": "string"
-              },
-              "cdTab": {
-                "type": "string"
-              },
-              "areaAxis": {
-                "anyOf": [
-                  {
-                    "type": "object",
-                    "properties": {
-                      "axis": {
-                        "enum": [
-                          "cat01",
-                          "cat02",
-                          "cat03",
-                          "cat04",
-                          "cat05"
-                        ]
-                      },
-                      "scheme": {
-                        "enum": [
-                          "seq-pref",
-                          "name"
-                        ]
-                      },
-                      "coverage": {
-                        "type": "string",
-                        "const": "coastal"
-                      }
-                    },
-                    "required": [
-                      "axis",
-                      "scheme"
-                    ],
-                    "additionalProperties": false
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "const": "estat"
                   },
-                  {
+                  "statsDataId": {
+                    "type": "string"
+                  },
+                  "cdCat01": {
+                    "type": "string"
+                  },
+                  "cdCat02": {
+                    "type": "string"
+                  },
+                  "cdCat03": {
+                    "type": "string"
+                  },
+                  "cdCat04": {
+                    "type": "string"
+                  },
+                  "cdCat05": {
+                    "type": "string"
+                  },
+                  "cdTab": {
+                    "type": "string"
+                  },
+                  "areaAxis": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05"
+                            ]
+                          },
+                          "scheme": {
+                            "enum": [
+                              "seq-pref",
+                              "name"
+                            ]
+                          },
+                          "coverage": {
+                            "type": "string",
+                            "const": "coastal"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "compound-name"
+                          },
+                          "separator": {
+                            "type": "string"
+                          },
+                          "fields": {
+                            "type": "array",
+                            "items": {
+                              "enum": [
+                                "area",
+                                "time",
+                                "year",
+                                "areaName",
+                                "class",
+                                "className"
+                              ]
+                            }
+                          },
+                          "classCode": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme",
+                          "separator",
+                          "fields",
+                          "classCode"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "axisSum": {
                     "type": "object",
                     "properties": {
                       "axis": {
@@ -829,114 +878,94 @@
                           "cat05"
                         ]
                       },
-                      "scheme": {
-                        "type": "string",
-                        "const": "compound-name"
-                      },
-                      "separator": {
-                        "type": "string"
-                      },
-                      "fields": {
+                      "codes": {
                         "type": "array",
                         "items": {
-                          "enum": [
-                            "area",
-                            "time",
-                            "year",
-                            "areaName",
-                            "class",
-                            "className"
-                          ]
+                          "type": "string"
                         }
-                      },
-                      "classCode": {
-                        "type": "string"
                       }
                     },
                     "required": [
                       "axis",
-                      "scheme",
-                      "separator",
-                      "fields",
-                      "classCode"
+                      "codes"
                     ],
                     "additionalProperties": false
-                  }
-                ]
-              },
-              "axisSum": {
-                "type": "object",
-                "properties": {
-                  "axis": {
-                    "enum": [
-                      "cat01",
-                      "cat02",
-                      "cat03",
-                      "cat04",
-                      "cat05"
-                    ]
                   },
-                  "codes": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "required": [
-                  "axis",
-                  "codes"
-                ],
-                "additionalProperties": false
-              },
-              "axisRatio": {
-                "type": "object",
-                "properties": {
-                  "axis": {
-                    "enum": [
-                      "cat01",
-                      "cat02",
-                      "cat03",
-                      "cat04",
-                      "cat05"
-                    ]
+                  "axisRatio": {
+                    "type": "object",
+                    "properties": {
+                      "axis": {
+                        "enum": [
+                          "cat01",
+                          "cat02",
+                          "cat03",
+                          "cat04",
+                          "cat05"
+                        ]
+                      },
+                      "numeratorCodes": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "denominatorCodes": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "required": [
+                      "axis",
+                      "numeratorCodes",
+                      "denominatorCodes"
+                    ],
+                    "additionalProperties": false
                   },
-                  "numeratorCodes": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
+                  "timeScope": {
+                    "type": "string",
+                    "const": "annual"
                   },
-                  "denominatorCodes": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
+                  "displayName": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
                   }
                 },
                 "required": [
-                  "axis",
-                  "numeratorCodes",
-                  "denominatorCodes"
+                  "kind",
+                  "statsDataId"
                 ],
                 "additionalProperties": false
               },
-              "timeScope": {
-                "type": "string",
-                "const": "annual"
-              },
-              "displayName": {
-                "type": "string"
-              },
-              "url": {
-                "type": "string"
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "const": "retained-published"
+                  },
+                  "ingest": {
+                    "type": "string"
+                  },
+                  "displayName": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "ingest",
+                  "displayName",
+                  "url"
+                ],
+                "additionalProperties": false
               }
-            },
-            "required": [
-              "kind",
-              "statsDataId"
-            ],
-            "additionalProperties": false
+            ]
           },
           "reason": {
             "type": "string"
