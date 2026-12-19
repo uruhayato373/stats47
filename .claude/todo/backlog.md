@@ -64,6 +64,7 @@ updated: 2026-12-15
 - **統合対象** MUNI-KOSODATE-RANKING-01
 - **観測 (2026-12-18)** npm run muni:pref-waves (GSC 2026-W49) の現状: pilot 10 指標 470 ページは表示 35,203 (1 ページあたり 74.9。全国版は 55.2) だが、台帳 data/municipalities/catalog/prefecture-ranking.json に本番へ出た日 (releasedAt) が無く、4 週の判定に入れない (state: released-no-date)。wave-1 の 90 指標 4,230 ページは表示 0 で、2027-01-04 以降の週の写しで判定。順番待ち 461 指標。pilot の公開日をデプロイの履歴から確かめて台帳に入れれば判定できる
 - **観測 (2026-12-18)** 2026-12-18 オーナー決定で 4 週ごとの段階をやめ、順番待ちの 461 指標を wave-2 として全部出す設定にした (台帳の status を released。21,667 ページ。本番に出るのは次のリリース)。先行 10 指標の公開日を台帳に入れた: 2026-10-28 (リリース PR 1193 のマージ日。GSC の W44 の写しに県内ページ 190 行が出ていることと合う)。これで pilot の判定は expand (1 ページあたり表示 74.9、全国版 55.2)。リリース後に wave-2 の releasedAt を入れる
+- **観測 (2026-12-19)** 2026-12-19 オーナー決定: wave-2 (461 指標・21,667 ページ) を次の本番リリースに含める。解説 JSON は 460/461 指標にあり、無いのは movers-in だけ。本番に出た日に台帳 data/municipalities/catalog/prefecture-ranking.json の wave-2 に releasedAt を入れ、npm run muni:pref-waves で 4 週の判定が始まることを確かめる
 
 ## 🟡 中 — 2〜3ヶ月以内
 
