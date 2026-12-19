@@ -1,0 +1,794 @@
+{
+  "datasetId": "soumu-settlement-card-municipal-fy2022",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "soumu-settlement-card-municipal-fy2022",
+      "version": "fy2022",
+      "sha256": "8ae9b16575faea86a04d9b098dac8cab514e92dce3726da8ae063a5984a8e14b",
+      "recipeSha256": "9d22caea476d7045b491b53010b4a608498d0a82b8dda536daae4aff98e1b00c",
+      "retrievedAt": "2026-12-19T05:22:49.026Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0001.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936874.pdf",
+          "sha256": "a4a5f88496011f6928a4f1cde90fe274ce73d47256d64fff2cad9138da30c49f",
+          "bytes": 1400999,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:14.846Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0002.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936875.pdf",
+          "sha256": "7dc2104d034552d5e75be04fa1c4b5d5186c1da3037b562064d67ae153d2300b",
+          "bytes": 1127978,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:15.059Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0003.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936876.xlsx",
+          "sha256": "25faf7864a5571713ceb7746a94e663ed56cda9e4557af2f8022a912af9a0328",
+          "bytes": 4134567,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:16.269Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0004.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936877.xlsx",
+          "sha256": "4c177b9382d6dbaeb3996360c708fcfbdb535e7e9c71f7fe545f77adc4f72432",
+          "bytes": 3274198,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:17.083Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0005.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936878.pdf",
+          "sha256": "b61765522a7ed81917073e5c8c8f52b9784a3964f7b13c19cabae9bd7936dafb",
+          "bytes": 630597,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:17.998Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0006.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936879.xlsx",
+          "sha256": "2319201de9f9f362e9ef498658d19e5aaff8c92a3b3e3dfb0fe8be5ea4939182",
+          "bytes": 1692845,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:19.023Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0007.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936905.pdf",
+          "sha256": "228373cd7c30cc2730a36330af9d90df931f24b2d30e6117ef820404e018d5e7",
+          "bytes": 542247,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:19.996Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0008.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936907.xlsx",
+          "sha256": "a9f025e280c73824f20dab5881dfb43d4ef7ec133dc107aa0221efc840d35e32",
+          "bytes": 1384347,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:21.063Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0009.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936908.pdf",
+          "sha256": "39549e7e9d5038d25b05e44d9803c7793c8be4043a8aa276b6e8643f3f6a10b0",
+          "bytes": 568399,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:21.999Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0010.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936909.xlsx",
+          "sha256": "a2d3d07150b0a368b49077e9de899cd8644a870d9d24ae887f16943c0698f76a",
+          "bytes": 1466472,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:23.043Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0011.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000936911.pdf",
+          "sha256": "8d03a6ca17c04f05fd2dc7be5294b42caabad07b9be2c6f61c0732a529161e04",
+          "bytes": 438013,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:23.996Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0012.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000936913.xlsx",
+          "sha256": "06003d212e219f753e17e5241c5c44c9d02753d8f2df4c16d6d8159c4e9c46e2",
+          "bytes": 1054432,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:25.035Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0013.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937043.pdf",
+          "sha256": "ff7cf77297334cedf7b6d4767b3c1faf1d7f5d4883cdfaa6b09e143f1f266993",
+          "bytes": 567178,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:26.028Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0014.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937044.xlsx",
+          "sha256": "087d598360c2d165a3d4ab1b5ca719704780bcf499a92c950aa4968713e486c8",
+          "bytes": 1465283,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:27.045Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0015.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937045.pdf",
+          "sha256": "6955c681e8baa69606e06ec3ee9cf6e943a7ac6028e9ae1dd24f2b9eda95139e",
+          "bytes": 875008,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:28.009Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0016.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937046.xlsx",
+          "sha256": "43a6ac71e4b27e91311da8ac115ae43d5ddff83cc27fdb3a7be712bf5bf93910",
+          "bytes": 2450365,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:29.041Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0017.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937047.pdf",
+          "sha256": "79c5ee25d6a83ee11c492893a7bab75cb9e4b771199400ac499c60e306b7722c",
+          "bytes": 685546,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:30.003Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0018.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937048.xlsx",
+          "sha256": "00b22cba8a42ec9b362820b459648210d8027242138f4774eae53acc51014437",
+          "bytes": 1837879,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:31.028Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0019.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937049.pdf",
+          "sha256": "3c5b7d24c5577195136cbd44d0597f59ef9f394f8487c15fa113b75c42642d35",
+          "bytes": 438567,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:31.997Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0020.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937050.xlsx",
+          "sha256": "88fc87893e6db314bf2400bcb8096dd62cc1335a2c721ade4637b661c14f26b7",
+          "bytes": 1056927,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:33.031Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0021.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937051.pdf",
+          "sha256": "b8a48909e4b32204b64ad33ebe85a2e8054bac7901ba10d98dc34ee704ab6894",
+          "bytes": 567909,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:33.999Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0022.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937052.xlsx",
+          "sha256": "410b2843c2b7edae069f713795eb25eca1012e474fdf6519cb13f8d47cc55be8",
+          "bytes": 1465176,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:35.041Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0023.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937053.pdf",
+          "sha256": "483f3f9089fa939b2d4081be44fd5f4b727b3962ecb07f0937a6ad741f4a954c",
+          "bytes": 931236,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:36.007Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0024.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937054.xlsx",
+          "sha256": "f07ce708b220c64779f9e66f9c31f904bfe02e9d672d010378ab66a65490184f",
+          "bytes": 2620021,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:37.068Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0025.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937055.pdf",
+          "sha256": "f2bf16cf3d9056bf5b541dc3404664bdaaf849a13ceb66ac76861f80b097154b",
+          "bytes": 817512,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:38.004Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0026.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937056.xlsx",
+          "sha256": "20fbdd8b6daef77aa07a87c8f9605ee93f974c55c8e22584bf2660b1bcb46a85",
+          "bytes": 2249274,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:39.036Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0027.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937057.pdf",
+          "sha256": "e537ab4d04be5f320e03bc3d3f90e7334022743ee5e0cfac4a1a1ed605d92125",
+          "bytes": 915795,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:40.007Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0028.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937058.xlsx",
+          "sha256": "0fd5cdae766ebcfaf19d1f294bb6a3356a81e7fcd54b7c8950eab43f4a9583b4",
+          "bytes": 2578480,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:41.042Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0029.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937059.pdf",
+          "sha256": "834ebf833d9e173516c5c8f06cf051a2a50c8e1cc77d41f2e539027d70fedb42",
+          "bytes": 547777,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:41.998Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0030.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937060.xlsx",
+          "sha256": "8fd865a9d844b0ae54276c04a506fc4399b9027f41642ad8f0ebaabd9d96d62e",
+          "bytes": 1386129,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:43.016Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0031.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937061.pdf",
+          "sha256": "a361a2a8468489993230e663c11e5ba6a076fd786422620ab35dc53b2df19322",
+          "bytes": 505026,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:43.997Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0032.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937062.xlsx",
+          "sha256": "98b43ac93daf21d6289f23f30d192e9cbd4e5a3a4958968c7a14497a697c837e",
+          "bytes": 1261510,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:45.014Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0033.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937063.pdf",
+          "sha256": "a1bff66debab17ca8cb8b9238e525c13376a408775f5c61ec8d4e69d0e7695b8",
+          "bytes": 309700,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:45.993Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0034.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937064.xlsx",
+          "sha256": "af19ef6d43f3a35c440b40f2353d8b296872065649b4f681eb40137019a6e084",
+          "bytes": 644185,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:47.000Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0035.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937065.pdf",
+          "sha256": "5bbb3964ca5bbdacdcf0fb88bfa6d5d66004292f9055b601d73d9c7281f565bc",
+          "bytes": 6851968,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:48.135Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0036.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937067.xlsx",
+          "sha256": "457c29ec01d3f2cb76d4c1a0490ea397ceb862426df0ee882d306ed5b3d53e1b",
+          "bytes": 808520,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:48.998Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0037.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937068.pdf",
+          "sha256": "6b4140b496aee246ed59d454d9e6eb58855ee77818d3bb47717d529980c8c5bb",
+          "bytes": 6148705,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:50.035Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0038.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937069.xlsx",
+          "sha256": "3485f4192c4c7054f189bbb9f81948ccdbe6799147b5c7be99f4eb72af1a67fc",
+          "bytes": 726032,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:50.992Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0039.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937071.pdf",
+          "sha256": "55c1f1d7f938fec985a8011b3bdcd1c0e7af61986fc88532ba48d0573c9ab2fd",
+          "bytes": 9657799,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:52.063Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0040.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937074.xlsx",
+          "sha256": "0a93fc29856dd4ef93e326ae794dde6dfac8757906823dfd2ff924fef3364d48",
+          "bytes": 1135654,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:53.019Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0041.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937076.pdf",
+          "sha256": "703eaaff49e395460724b639cc38fcef96e2f11e8ff3d7f4c6ccf801c95c7573",
+          "bytes": 27337807,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:54.337Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0042.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937077.xlsx",
+          "sha256": "e87822237cc2d955412126c9a8dc9158e15c3fb1db0be1906293f4fdb9a3deb3",
+          "bytes": 3186463,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:55.001Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0043.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937089.pdf",
+          "sha256": "0bbd43e5a167ce13b7be81f882396cf993073c475f402c525969992d6e89fdf8",
+          "bytes": 14940864,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:56.145Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0044.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937090.xlsx",
+          "sha256": "ea46df38f0745c8f47d8cc351ae271d4a7c5372fd601ccca34133b47f257c533",
+          "bytes": 1753502,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:57.023Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0045.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937092.pdf",
+          "sha256": "c8f17b4df10ec514bf5518c76f31b4030fadb4908488adf501ac7fd8aca4e286",
+          "bytes": 12474384,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:21:58.134Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0046.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937093.xlsx",
+          "sha256": "cf80eb81012dc1dc08c383126e9756a213eb0b8bba71c2537ad36fb4d0ce72bb",
+          "bytes": 1468576,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:21:59.017Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0047.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937094.pdf",
+          "sha256": "58d08a04ee6e07d5bdc39aedd699b46b7bfaca57fefe630c19fbf978302e31c6",
+          "bytes": 19197669,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:00.173Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0048.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937095.xlsx",
+          "sha256": "840b5018b299a5614a6f26b047b1b0dc109eed99857ad97705635d12de47f1cb",
+          "bytes": 2251952,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:01.067Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0049.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937097.pdf",
+          "sha256": "430dc8e3267300987cddda062fbe6c0cf1dbd9120ce6adffc5baa4bcda16310d",
+          "bytes": 10364227,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:02.037Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0050.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937098.xlsx",
+          "sha256": "20615d4b936e8112fcc1b49bd146122b1f51a02d3084c4bb7309fbde7d2da792",
+          "bytes": 1220405,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:02.993Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0051.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937100.pdf",
+          "sha256": "cedb1945944b96fc0117f6699fb4f90d477103b6f972b7a9808704a881e65088",
+          "bytes": 6851533,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:04.029Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0052.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937101.xlsx",
+          "sha256": "447f374aaba57528ecab0d2e14403b0d9ac2759d1e97a83ab8dd875519c78505",
+          "bytes": 808629,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:04.993Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0053.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937102.pdf",
+          "sha256": "77b2e366f4afe7717de4071854c213b3fa7641a16b241771b359e4886a1c8fcc",
+          "bytes": 9313039,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:06.058Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0054.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937103.xlsx",
+          "sha256": "c1636d7f80634e7d2e2407d296390ea4009f3d8d500237553dc2714d2d08d829",
+          "bytes": 1096834,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:06.995Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0055.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937106.pdf",
+          "sha256": "6711f23e20157992a6c8fffcf3eebd4ee202f4828fe13932285b3af45cdb7ad5",
+          "bytes": 15298004,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:08.305Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0056.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937107.xlsx",
+          "sha256": "45053f41c87715747ffa9188b12eb23a18dbac4a81b6d32d082a8c6f17e9b138",
+          "bytes": 1799159,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:09.004Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0057.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937109.pdf",
+          "sha256": "25ac296022e10ed187f8f159a32d48f3548f9f1cf2a7b1d4c3abdf4deb167346",
+          "bytes": 14590391,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:10.148Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0058.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937111.xlsx",
+          "sha256": "12c369452f7875e109c0b54e1e98465f9fec2be2ef2d9976f23c1aee5e82d682",
+          "bytes": 1717890,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:11.003Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0059.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937112.pdf",
+          "sha256": "5a3be931ca4b44447ea0380aa694201106405f01f4d0bd575308cc99289ac56f",
+          "bytes": 13875394,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:12.203Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0060.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937113.xlsx",
+          "sha256": "ddbff5df3bad3b2c52badaeb1a57c08a55d9e7ea8ca2352a5d7c983bd60543c7",
+          "bytes": 1627968,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:13.018Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0061.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937114.pdf",
+          "sha256": "f4fcb89e2714f9575af01ccb8408cdabdd412b583a0153485e91428328c11186",
+          "bytes": 10709564,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:14.047Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0062.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937115.xlsx",
+          "sha256": "211ae4b6e9690f875c8eaf356f5b330039b5ad9ee699956ecbaf5f10820b4359",
+          "bytes": 1259091,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:14.998Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0063.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937118.pdf",
+          "sha256": "3ed462514751fa1ce7e56ae3f5c843da94eabf9283373c062a9a0b76e4fcc529",
+          "bytes": 6849920,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:16.030Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0064.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937119.xlsx",
+          "sha256": "fd1cf4561cd680ee655fda42b4736d6b34fba6abc40edf45c7cd1991563c8a04",
+          "bytes": 807064,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:16.995Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0065.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937120.pdf",
+          "sha256": "7ffd6278336427f2e354f73cc805e0b59276ab00d8bce24615b2ae2e35ca2783",
+          "bytes": 6850238,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:18.029Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0066.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937121.xlsx",
+          "sha256": "590f27afe1919a3c512c149ee52756b7bf0384362941bd3914ab8f14d8eb76d7",
+          "bytes": 807829,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:19.018Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0067.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937123.pdf",
+          "sha256": "b5e91b450da8da2a67bc6588e540c2845edc62d9a812d7c2f72938d337f86a4d",
+          "bytes": 9662937,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:20.038Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0068.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937125.xlsx",
+          "sha256": "17d34ce068642aef02cf8f6173bedd2b2270f908f396d24987a857cd501a7c5b",
+          "bytes": 1137864,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:21.060Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0069.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937126.pdf",
+          "sha256": "7c7976f65b1f0cd2542fbbb8167a0c9331ba08555b9b179396d4ccac19512f34",
+          "bytes": 8254092,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:22.034Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0070.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937127.xlsx",
+          "sha256": "a1eceff4d455033b662e663443c55f2c23d4232d1d6341ca9a59e06abc93dd0a",
+          "bytes": 974324,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:23.028Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0071.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937130.pdf",
+          "sha256": "b78f7a5f17302f2ee92008fba9dbfb4f649cfcfd482c4007523163d16fef168a",
+          "bytes": 6850056,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:24.050Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0072.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937134.xlsx",
+          "sha256": "01e8e803ab41f8e1cddcdd67f5a393ee5d3b04c1a803023e104b11f5403606c6",
+          "bytes": 809297,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:24.997Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0073.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937135.pdf",
+          "sha256": "665bf1681577dae63ad5c477044c7de1b26f83f7ab4f9714135b7987241cc95a",
+          "bytes": 8606704,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:26.037Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0074.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937139.xlsx",
+          "sha256": "bf583cbdaa4fccfdaa025734c282e3fa200df5949e24eb249f0ef60b5c61d627",
+          "bytes": 1011872,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:27.020Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0075.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937140.pdf",
+          "sha256": "a3cce8837df9b23d259dd1306120d224e1534333f1c2e61ae79fbf1da20986ba",
+          "bytes": 6149702,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:28.027Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0076.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937141.xlsx",
+          "sha256": "3e8d98a34c5343623ec283203975c57a906c1561947dc5ad843741fa30e32af8",
+          "bytes": 726536,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:29.019Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0077.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937142.pdf",
+          "sha256": "2301a76e068a09e0780c4302a8ccfdd58d40719964d58257fce17bc11653c608",
+          "bytes": 7201743,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:30.031Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0078.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937143.xlsx",
+          "sha256": "f9a98ba2523cef7a726034e6932c9a0a22ee47d3e4d4e4ebf52256a82884e111",
+          "bytes": 848973,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:30.995Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0079.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937144.pdf",
+          "sha256": "55d330390951cacd98e5dc6c5e1b60890e24cbe678bfe7842ca2be9aa5dd5007",
+          "bytes": 12115781,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:32.137Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0080.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937145.xlsx",
+          "sha256": "a9a610ca442e80c9181abcaf711d684035bcef509ae61ff74226b6900d35297a",
+          "bytes": 1421884,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:33.002Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0081.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937146.pdf",
+          "sha256": "dac9a50d4860d47b976687a05f22ab42ec268f7705a9f0ff6a3f2479871a1ce0",
+          "bytes": 21320714,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:34.596Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0082.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937147.xlsx",
+          "sha256": "c486ab388e9324a6274673cd81c3c1bce3ff221ad0eae8226e683d836c506f32",
+          "bytes": 2495487,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:35.025Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0083.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937148.pdf",
+          "sha256": "1531b2daed605d29c8c72e6898863f2f66a23d768311424709adeda61ea61e24",
+          "bytes": 7202536,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:36.025Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0084.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937149.xlsx",
+          "sha256": "0118ba1ace6356863e74d576348b7ebc2f5ab4e86e202e564fb7038693d4f578",
+          "bytes": 850047,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:36.995Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0085.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937150.pdf",
+          "sha256": "3606464cc6bb379963fd641a1c1cc3092d9338e8d656e3a9de87051c6c552db6",
+          "bytes": 7554295,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:38.052Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0086.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937151.xlsx",
+          "sha256": "e3711acbe933ae2b57fe46c2265b0f5a2b6547c9e2123a6f8c18db8a47afc2e8",
+          "bytes": 891377,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:39.051Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0087.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937153.pdf",
+          "sha256": "e00d08f9fb85d6a05f53c88e5ecb149879456fc0e15b0353aff33fb15f62baa2",
+          "bytes": 16002003,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:40.159Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0088.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937154.xlsx",
+          "sha256": "348c4da3a766590f56ccdaea9fea5f399decf9826e3f0951a6c638f9988bb2ff",
+          "bytes": 1876002,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:41.001Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0089.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937156.pdf",
+          "sha256": "ba59ba4ea04dbb3a2e58493f50b03f51e8c2419e2fe15dae7f0a5bc0fcc5102f",
+          "bytes": 6498875,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:42.074Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0090.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937157.xlsx",
+          "sha256": "6274e0f3d4ffc299370be157be7e907de1110f0939ab458c8524e88bbdaef3de",
+          "bytes": 767146,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:43.019Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0091.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937158.pdf",
+          "sha256": "9150f5bafbacfa3f434659bf6117240f92fcc0823ee5cbec2f4060ef1fc1daea",
+          "bytes": 9308538,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:44.034Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0092.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937159.xlsx",
+          "sha256": "48478deb3b9e3851f4290b6a848e6fedc48eacba03e7ed672a0b3291470552b1",
+          "bytes": 1094351,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:45.018Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0093.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937160.pdf",
+          "sha256": "e99495ab45e093bfcaa06ef5e50c8004c40e49a5adc8fdcaf1ba994ad28b8f98",
+          "bytes": 15295555,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:46.174Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0094.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937162.xlsx",
+          "sha256": "c14b4a5d0bbfbcc79389627fc0ebcff35ccad627d7c35db173c51ae85d9ea27a",
+          "bytes": 1793033,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:46.998Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0095.pdf",
+          "url": "https://www.soumu.go.jp/main_content/000937163.pdf",
+          "sha256": "322b04fc21d0252cbf2ec5cfed7efbdadca43ee5fc0c093679db026639327131",
+          "bytes": 14584573,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:22:48.172Z"
+        },
+        {
+          "key": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/0096.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/000937164.xlsx",
+          "sha256": "e36d98c3a88bd12dc5dcf0566c4f12e8fe8385b98f63d9139ee1af0364a48b70",
+          "bytes": 1710686,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:22:49.026Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/soumu-settlement-card-municipal-fy2022/fy2022/manifest.json",
+      "manifestSha256": "4f68c35f87ef3e5ac8b1a2820c3a1bc40d75fe73e209ce8ecafabff2afada1ab",
+      "bytes": 432695634,
+      "status": "archived"
+    }
+  ]
+}

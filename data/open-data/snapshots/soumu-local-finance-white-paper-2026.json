@@ -1,0 +1,34 @@
+{
+  "datasetId": "soumu-local-finance-white-paper-2026",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "soumu-local-finance-white-paper-2026",
+      "version": "r08",
+      "sha256": "8758bdb5191fd04aecd534829177ef387359272bf4a770a2d57297404d8c4fd2",
+      "recipeSha256": "1407b0437e85ce44b200ee5aec5f7a52482ae2c50bec50dd1124db00deb92df5",
+      "retrievedAt": "2026-12-19T05:25:25.779Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/soumu-local-finance-white-paper-2026/r08/0001.pdf",
+          "url": "https://www.soumu.go.jp/iken/zaisei/r08data/chihouzaisei_2026_jp.pdf",
+          "sha256": "43c04bd37df4f770a8d2587c9a84ed8bc69d0699b48a272185d848c77c10b7a5",
+          "bytes": 4450458,
+          "contentType": "application/pdf",
+          "retrievedAt": "2026-12-19T05:25:25.779Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/soumu-local-finance-white-paper-2026/r08/manifest.json",
+      "manifestSha256": "649791b551e9fc1753715ebd86795eddb19e2e6c51a67d3ecbc4563a1d1d247a",
+      "bytes": 4450458,
+      "status": "archived"
+    }
+  ]
+}
