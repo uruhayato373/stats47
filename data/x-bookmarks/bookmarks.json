@@ -9,7 +9,15 @@
       "bookmarkedWeek": "2026-W51",
       "linkedUrls": [],
       "driveFolder": "Xブックマーク/2026-12-19/2132407794905063716",
-      "verdict": "untriaged"
+      "verdict": "adopt",
+      "summary": "市町村全体では過疎地域の指定外でも、合併前の旧市町村の単位で見ると人口が減っている地域の分布を地図にした受賞作の告知。",
+      "kind": "analysis-angle",
+      "reason": "国土数値情報の過疎地域 (A17) は旧市町村名と指定区分を持つので、旧市町村単位の一部過疎の分布という Geo 分析の切り口に使える。",
+      "triagedAt": "2026-12-19",
+      "destination": {
+        "ledger": "geo.ksj-datasets",
+        "id": "A17"
+      }
     },
     {
       "id": "2127357070139871626",
