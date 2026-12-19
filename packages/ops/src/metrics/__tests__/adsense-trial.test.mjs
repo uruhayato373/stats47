@@ -139,23 +139,23 @@ test('国内PCの3要因の和は収益差に一致する。ゼロ除算はし�
   assert.ok(Math.abs(parts.reduce((x, y) => x + y, 0) + 95) < 1e-9);
   assert.equal(desktopBreakdown(a, { ...b, imp: 0 }), null);
 });
-test('国内PCの同一枠だけを比較し、国指定欠落・他端末・欠測を弾く', () => {
-  const meta = (p, filters) => ({
-    jobs: {
-      'units-platforms-jp': {
-        status: 'complete',
-        periodKind: 'finalized7d',
-        source: 'adsense-management-api-v2',
-        currencyCode: 'JPY',
-        periodStart: addDays(end(p), -6),
-        periodEnd: end(p),
-        isFinalized: true,
-        windowDays: 7,
-        rowCount: 2,
-        filters,
-      },
+const unitMeta = (p, filters) => ({
+  jobs: {
+    'units-platforms-jp': {
+      status: 'complete',
+      periodKind: 'finalized7d',
+      source: 'adsense-management-api-v2',
+      currencyCode: 'JPY',
+      periodStart: addDays(end(p), -6),
+      periodEnd: end(p),
+      isFinalized: true,
+      windowDays: 7,
+      rowCount: 2,
+      filters,
     },
-  });
+  },
+});
+test('国内PCの同一枠だけを比較し、国指定欠落・他端末・欠測を弾く', () => {
   const rows = (p) =>
     p.endsWith('ad-units.csv')
       ? [{ unit_id: '1', display_name: '枠A' }]
@@ -166,7 +166,51 @@ test('国内PCの同一枠だけを比較し、国指定欠落・他端末・欠
           IMPRESSIONS: 1000,
         }));
   const result = (f) =>
-    desktopReport({}, '2026-W50', rows, (p) => meta(p, f)).join('');
-  assert.match(result(['COUNTRY_CODE==JP']), /枠A は -20.0円/);
+    desktopReport({}, '2026-W50', rows, (p) => unitMeta(p, f)).join('');
+  assert.match(
+    result(['COUNTRY_CODE==JP']),
+    /枠Aの収益は 50 → 30円（前週差 -20.0円/
+  );
   assert.doesNotMatch(result([]), /枠A/);
+});
+
+test('国内PCのランキング2枠は増収でも追い、視認率の欠測と0%を区別する', () => {
+  const names = [
+    'stats47-ranking-incontent-mobile',
+    'stats47-ranking-rail-top',
+  ];
+  const report = (value, changed = false) =>
+    desktopReport(
+      {},
+      '2026-W50',
+      (p) => {
+        if (p.endsWith('ad-units.csv'))
+          return names.map((display_name, i) => ({
+            unit_id: String(i),
+            display_name,
+          }));
+        const now = p.includes('W50');
+        return names.map((_, i) => ({
+          PLATFORM_TYPE_CODE: 'Desktop',
+          AD_UNIT_ID: changed && !now && i === 0 ? 'old' : String(i),
+          IMPRESSIONS: 100,
+          ESTIMATED_EARNINGS: i ? (now ? 4 : 6) : now ? 8 : 5,
+          ACTIVE_VIEW_VIEWABILITY: i ? '0.9' : now ? value : '0.4307',
+        }));
+      },
+      (p) => unitMeta(p, ['COUNTRY_CODE==JP'])
+    ).join('\n');
+  // 増収でも追跡する。減収上位の右上は二重表示しない。
+  assert.match(
+    report('0.3873'),
+    /ランキング本文の収益は 5 → 8円（前週差 3.0円.*視認率 43.07% → 38.73%/
+  );
+  assert.equal(report('0').match(/ランキング右上/g)?.length, 1);
+  assert.match(report('0'), /43.07% → 0.00%/);
+  for (const invalid of [undefined, '', '1.1', '-0.1', 'NaN'])
+    assert.match(report(invalid), /ランキング本文.*視認率は比較できません/);
+  assert.match(
+    report('0.38', true),
+    /ランキング本文は同一枠の国内PCデータ2週分を確認できません/
+  );
 });
