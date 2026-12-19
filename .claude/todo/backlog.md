@@ -479,6 +479,7 @@ updated: 2026-12-15
 - **完了条件**: 管理画面のホームで週次収益と有料購入が金額と件数で出る週があり、土曜のタスクがレビューと計画の保存まで 1 回通った。
 - **変更 (2026-12-17)** AdSense の明細は 11-28 まで (12-05 取得)。W50 の取得分がまだ明細に入っていない。12-19 の土曜のタスクの後に、11-30 までの延びと、レビュー・計画の保存まで通ったかを確かめる
 - **観測 (2026-12-19)** 2026-12-19 W50: KPI ツリーは NSM を 1101・ok と出し、週次メトリクス要約は楽天の週の記録が 12-02 から更新されず (17 日・上限 10 日) 判定不能。楽天の認証付き取得は pass・rows=9 なのに週の収益に入らない
+- **観測 (2026-12-19)** 2026-12-19 原因の切り分け: (1) 楽天の月次台帳 data/affiliate/rakuten-results.json は 12-02 観測のまま (日別明細 data/revenue/daily/rakuten-2026-12.json は 12-18 まで取れている)。collect.mjs は台帳を capture で保管庫へ送るだけで、git へ戻す restore.mjs は CI の fetch-metrics-weekly.yml が gsc にしか呼ばず、Mac の measurement-collect-local.sh の commit_records も data/affiliate を git add しない。A8 の a8-results.json も 11-29 から同じ形。直し方は fetch-metrics-weekly に rakuten・a8 の restore を足すか、commit_records に 2 台帳を足すかの判断が要る。(2) W50 の週次収益の総額を判定不能にしたのは楽天ではなく、GA4 アフィリエイトの取得 (affiliate-ga4-weekly.yml) が 12-03 に廃止されて最終観測 11-28 のまま上限 10 日を超えたため。廃止した取得元を総額の条件から外すかは収益の契約の判断
 
 ### [OPENDATA-ARCHIVE-01] e-Stat 外の原本を非公開 R2 に一度だけ固定し、共通スキーマ経由で展開する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:データ] [待ち:判断]
