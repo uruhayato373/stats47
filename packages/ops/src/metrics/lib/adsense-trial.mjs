@@ -356,23 +356,47 @@ export function desktopReport(ledger, week, csv, json) {
   if (!compare.length)
     return [
       ...lines,
-      '国内PCの広告枠別比較は同じ枠の2週分がそろうまで保留です。',
+      '国内PCの広告枠別比較は同じ枠の2週分がそろうまで保留です。ランキング本文・右上の視認率も同じ期間で確認します。',
     ];
   const units = csv(
     datasetDir('adsense.snapshots') + '/' + week + '/ad-units.csv'
   );
-  for (const { id, diff, pair } of compare
+  // 減収上位に入らない週も本文と右上を追う。名称は枠の選定だけに使い、比較は同一ID。
+  const focus = new Map([
+    ['stats47-ranking-incontent-mobile', 'ランキング本文'],
+    ['stats47-ranking-rail-top', 'ランキング右上'],
+  ]);
+  const drops = compare
     .filter((r) => r.diff < 0)
     .sort((a, b) => a.diff - b.diff)
-    .slice(0, 3)) {
+    .slice(0, 3);
+  const tracked = new Map();
+  for (const [name, label] of focus) {
+    const matches = units.filter((u) => u.display_name === name);
+    const item =
+      matches.length === 1 && compare.find((r) => r.id === matches[0].unit_id);
+    if (item) tracked.set(item, label);
+    else lines.push(label + 'は同一枠の国内PCデータ2週分を確認できません。');
+  }
+  for (const item of new Set([...tracked.keys(), ...drops])) {
+    const { id, diff, pair } = item;
     const name =
+      tracked.get(item) ??
       units.find((r) => r.unit_id === id)?.display_name ??
       String(id).split(':').at(-1);
+    const view = pair.map((r) => number(r.ACTIVE_VIEW_VIEWABILITY));
+    const visibility = view.every((v) => v !== null && v <= 1)
+      ? '視認率 ' +
+        view.map((v) => (v * 100).toFixed(2) + '%').join(' → ') +
+        '。'
+      : '視認率は比較できません。';
     lines.push(
       name +
-        ' は ' +
+        'の収益は ' +
+        pair.map((r) => r.ESTIMATED_EARNINGS).join(' → ') +
+        '円（前週差 ' +
         diff.toFixed(1) +
-        '円。表示 ' +
+        '円）。表示 ' +
         pair.map((r) => r.IMPRESSIONS).join(' → ') +
         '回、千表示単価 ' +
         pair
@@ -380,7 +404,8 @@ export function desktopReport(ledger, week, csv, json) {
             ((r.ESTIMATED_EARNINGS * 1000) / r.IMPRESSIONS).toFixed(1)
           )
           .join(' → ') +
-        '円。'
+        '円。' +
+        visibility
     );
   }
   return lines;

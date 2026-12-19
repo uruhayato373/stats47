@@ -53,6 +53,10 @@ async function setup(filters?: string[], count = 1, trial = {}) {
       },
     ],
   };
+  const previous = base.replace('W50', 'W49');
+  const unitJob = { ...job, filters, rowCount: 2 };
+  const unitHeader =
+    'AD_UNIT_ID,PLATFORM_TYPE_CODE,ESTIMATED_EARNINGS,IMPRESSIONS,ACTIVE_VIEW_VIEWABILITY';
   root = makeFixtureRoot({
     stateFiles: {
       [base + 'manifest.json']: JSON.stringify({
@@ -61,8 +65,24 @@ async function setup(filters?: string[], count = 1, trial = {}) {
           'placements-platforms': job,
           'formats-platforms': job,
           'devices-jp': { ...job, filters },
+          'units-platforms-jp': unitJob,
         },
       }),
+      [previous + 'manifest.json']: JSON.stringify({
+        jobs: {
+          'units-platforms-jp': {
+            ...unitJob,
+            periodStart: '2026-11-29',
+            periodEnd: '2026-12-05',
+          },
+        },
+      }),
+      [base + 'ad-units.csv']:
+        'unit_id,display_name\n1,stats47-ranking-incontent-mobile\n2,stats47-ranking-rail-top',
+      [previous + 'units-platforms-jp.csv']:
+        unitHeader + '\n1,Desktop,20,700,0.45\n2,Desktop,30,800,0.91',
+      [base + 'units-platforms-jp.csv']:
+        unitHeader + '\n1,Desktop,22,680,0.5\n2,Desktop,30,780,0.90',
       [base + 'devices.csv']: csv,
       [base + 'placements-platforms.csv']:
         'PLATFORM_TYPE_CODE,AD_PLACEMENT_CODE,IMPRESSIONS,AD_REQUESTS_COVERAGE,ESTIMATED_EARNINGS\nDesktop,AUTO_ADS,105,0.44,22',
@@ -102,7 +122,8 @@ it('全地域の記録を国内の数値に流用せず、欠測をゼロにし�
       'Desktop'
     )
   ).toMatchObject({ rpm: 0, impRpm: null });
-  expect(readAdWeek('2026-W49')).toBeNull();
+  expect(readAdWeek('2026-W49')?.jp).toBeNull();
+  expect(readAdWeek('2026-W48')).toBeNull();
 });
 it('国指定と期間を満たす記録だけを国内PCに表示する', async () => {
   const { readAdWeek } = await setup(['COUNTRY_CODE==JP']);
@@ -111,6 +132,9 @@ it('国指定と期間を満たす記録だけを国内PCに表示する', async
   const html = renderToStaticMarkup(AdReview({ latest: '2026-W50' }));
   expect(html).toContain('新しい広告のテスト');
   expect(html).toContain('60%');
+  expect(html).toContain('ランキング本文の収益は 20 → 22円');
+  expect(html).toContain('視認率 45.00% → 50.00%');
+  expect(html).toContain('ランキング右上の収益は 30 → 30円');
   expect(html).toContain('勝敗なし');
   expect(html).not.toContain('96※');
   expect(html).not.toContain('undefined');
