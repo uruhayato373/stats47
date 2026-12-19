@@ -115,7 +115,10 @@ jobs:
         run: node --import tsx packages/ops/src/open-data/ingest-rice-crop.mjs --download .local/rice-crop-src
 
       - name: 📥 原典を取得して値を作る (形が違えば何も書かない)
-        run: node --import tsx "$INGEST_SCRIPT" $INGEST_ARGS --write-local --out "$INGEST_REPORT"
+        run: |
+          # INGEST_ARGS は空か "--src-dir <dir>" の形で、語に分けて渡すために引用しない
+          # shellcheck disable=SC2086
+          node --import tsx "$INGEST_SCRIPT" $INGEST_ARGS --write-local --out "$INGEST_REPORT"
 
       - name: ✅ 上げるファイルを読み直して検査する
         run: node .claude/scripts/themes/verify-external-ingest.mjs --report "$INGEST_REPORT" --keys-out "$KEYS_FILE"
