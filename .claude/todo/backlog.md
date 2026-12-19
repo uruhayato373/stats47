@@ -915,6 +915,7 @@ updated: 2026-12-15
 - **別のカードで決めるもの**: 同じ記事が別 URL に複数回公開されている 8 組は `NOTE-PUBLISHED-DUPLICATES-DECISION-01`。
 - **完了条件**: 1〜3 の操作が済み、`npm run weekly:audits -- --only note-circulation` で `missing_magazine_membership` が 0 件、ハッシュタグの `--audit-only` で `draft_blocked` が 0 件。4 は決めた内容を、足すなら指標のカードに、足さないならこの行の削除で記録する。
 - **4. 指標を足すか決める (2026-11-24・旧 REFERENCE-EXPANSION-NOTE-01 の ③)**: `b-ref-dev-a05`・`a09`・`a15`・`a40` は問いが求める指標 (子育て世帯の貧困率・通学時間と進学率・最新年の貯蓄・自家用車で通う人の割合) が無く、答えの一部を「このデータでは判断できない」としたまま公開した。
+- **観測 (2026-12-19)** 2026-12-19 週次監査: note-product-cards が FAIL 31 件 (有料noteカードの更新が未適用 21・家計調査の有料記事 n554a047cf5be を指すカードが無い 10。12-12 も 31 件で同じ)。note-circulation は errors 0 / warnings 127 で gate が落ちる (サイトへのリンク 343/360・関連 note 322/360・マガジン 207/360、12-12 も 127)。どちらも公開中の note 記事の編集が要るので承認と note の画面の操作待ち。ログ .local/weekly-audits/2026-12-19/note-{product-cards,circulation}.log
 
 ### [NOTE-FIGURE-ROLLOUT-01] 公開中の note 記事の図を共通の型へ差し替える
 タグ: [コンテンツ品質] [種類:改善] [実行:別環境] [起票:2026-11-05] [領域:チャネル] [待ち:ログイン] [待ち:判断]
@@ -1220,6 +1221,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 公開中の鶏肉の記事の「7,300g以上」は 7,299.6g の丸めで正しくは以上でない。食の 3 品の記事の「西日本の県は熊本だけ」も要確認。どちらも差し替えのときに直す
 - **観測 (2026-12-17)** #1355 の原因を全記事の図 979 件で探し、同じ食い違いがもう 1 件あった: 公開中の prefectural-debt-future-burden の図 data/burden-score-top-bottom は、見出しが「将来負担スコア 上位10・下位10」なのに、絵と source.json は地方債現在高の割合 (local-debt-current-ratio、2026-06-23 生成)。次: 本文の将来負担スコアの定義から図を作り直し、審査の後に公開の承認を取る。完了条件: 図・データ・source.json・本文の上位が一致する
 - **観測 (2026-12-17)** 市区町村ランキング manufacturing-shipment-amount の解説と FAQ (R2 の ai-content.json) が、対象を「従業者4人以上の事業所」と書いている。2021 年以降の値は全事業所が対象。次: 解説と FAQ の該当の文だけを直し、R2 の上書きの承認を取る
+- **観測 (2026-12-19)** 2026-12-19 週次監査 blog-remediation の chart-axes が 0 → 4。公開中の散布図 4 枚に source.json の axes が無い (fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter・manufacturing-strength-factory-size/workforce-productivity-scatter・vacant-houses-population-decline の population-vs-abandoned-vacancy-scatter と population-vs-rental-vacancy-scatter)。ほかに low-birthweight-rate-prefecture-gap の時系列の図 1 枚が指標の今の値と違う。直すには generate-article-charts で作り直して R2 の記事データを上書きする (承認が要る)。再現: npx tsx .claude/scripts/blog/audit-chart-axes.ts
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1805,6 +1807,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 公開待ち 14 本の品質ゲートと審査記録を照合した。14 本とも blocker 0・PASS。審査記録の SHA-256 と今の本文が違うのは automotive-industry-transformation-map・livable-prefecture-composite-ranking・chicken-consumption-quantity・food-trio-prefecture-map の 4 本で、公開の前に差分の再審査をする (published を true に戻した値が記録と一致する本は再審査不要)。per-capita-income-gap は検索語の重なりの確認が先
 - **観測 (2026-12-17)** 審査記録と本文が違っていた 4 本 (automotive・livable-prefecture・chicken・food-trio) を公開 R2 の値から再計算して審査し直し、4 本とも PASS (BLOCK・MAJOR 0)。公開の前に直せる MINOR: chicken の「牛肉も年7,300g以上」は大分が 7,299.6g、food-trio の「西日本の県は熊本だけ」は九州・中国・近畿に限る。per-capita-income-gap は GSC 12-13 週に検索語の重なりを確かめてから出す。年の古い記事の残りは是正キュー (data-refresh の段) が週次で扱う
 - **変更 (2026-12-17)** 差し替え稿 14 本はすべて審査 PASS・検査 0 件で、残りは公開 (R2 の記事の上書き) の承認
+- **観測 (2026-12-19)** 2026-12-19 note の公開記事の採点 (node .claude/scripts/note/audit-note-published.mjs --check) で stale_year が 6 本になり、上限 3 本を超えた。台帳 data/note/published-audit-latest.json (ef20cbc86)
 
 ### [CI-SKIPCI-HEAD-BLOCKS-PR-01] 自動コミットが develop の先頭に積まれるたびに develop→main の PR の必須検査が外れる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-09] [領域:管理] [待ち:承認]
