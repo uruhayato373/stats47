@@ -947,6 +947,7 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): キュー LATEST.md は 2026-12-11 生成 (active 3,198 指標): 誤り 0・更新 1,012・調査終了候補 137・noindex 候補 106。integrity-audit.json は 721,795 バイト (1 MiB 未満) で 12-12 の記録に残る。normalized.stale は 0 件、recipe.unbaked 0、stats.ok true。audit 全体の ok は false (countChecks.categoryMissing 30 件が原因と見えるが未精査)。4 週の『新規検出 ≤ 処置件数』の推移表は見当たらない。 / 残り: 週ごとの新規検出と処置件数の 4 週推移の記録、countChecks.categoryMissing 30 件の扱い、週 5 指標の処置の実績 / 次に見る日: 2026-12-19 (次の土曜の週次監査でキューを再生成。W50 の Should 3 で推移を並べる)
 - **観測 (2026-12-15)** 2026-12-15: 百貨店・スーパー販売額 (department-supermarket-sales) は、配信中の values.json の 2025 年が 20 都道府県分しか無く、表示単位の台帳では値なし (no-values) になっている。ページは 200 で 1 位東京都 1,371 億円と出る。コンビニと同じ月間値の混同かは未確認。年計の表と値の範囲を e-Stat で照合する
 - **観測 (2026-12-19)** 2026-12-19 週次監査 ranking-integrity が ❌: 件数 (home/survey/category) の下限・レシピ (k)・値の検証 (l) が落ちた。ログ .local/weekly-audits/2026-12-19/ranking-integrity.log。再現: npm run weekly:audits (ranking-integrity)
+- **観測 (2026-12-19)** 2026-12-19 ranking-integrity の内訳: (e) 公開中なのにカテゴリの items.json に無い指標 37 件 (c2c575e92 で公開の一覧に足した後、master の snapshot が作り直されていない) → sync-snapshots.yml only=master を起動 (run 50429743688)。完了後に監査の (e) が 0 件になることを確かめる。(k) rice-cultivated-area・rice-harvest-volume ほか 3 件は定義が estat → external に変わったのに R2 の値が古い取得元のまま (取り直しは R2 の観測値の上書きで承認が要る)。(l) 検証が済んでいない指標が 25 → 97 件
 
 ## 2027-01
 

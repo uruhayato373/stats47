@@ -46,6 +46,8 @@ import {
   extractTarget,
   formatVerdictSection,
 } from "../effect-verdict/engine.mjs";
+import { trialReport, desktopReport } from "./lib/adsense-trial.mjs";
+import { jstDateOf } from "./periods.mjs";
 import { DEFAULT_THRESHOLDS } from "../effect-verdict/thresholds.mjs";
 import { isoWeekOf, isoWeekEnd, weekIndex, weekDiff } from "../effect-verdict/iso-week.mjs";
 import { upsertSection } from "../effect-verdict/section-upsert.mjs";
@@ -85,6 +87,7 @@ function readCsv(path) {
   const header = lines[0].split(",");
   const rows = lines.slice(1).map((l) => {
     const cells = l.split(",");
+    /** @type {Record<string,string>} */
     const o = {};
     header.forEach((h, i) => (o[h] = cells[i]));
     return o;
@@ -318,6 +321,18 @@ export function main() {
   p(`# 最新スナップショット週: ${acctWeeks[acctWeeks.length - 1] ?? "(なし)"} / min-weeks=${minWeeks}`);
   p("");
 
+  if (!manualDeployed) {
+    const csv = (path) => readCsv(join(PROJECT_ROOT, path))?.rows ?? [];
+    const json = (path) => existsSync(join(PROJECT_ROOT, path)) ? JSON.parse(readFileSync(join(PROJECT_ROOT, path), "utf8")) : null;
+    const ledger = json(datasetPath("adsense.experiments"));
+    if (!ledger) throw new Error("AdSenseの実験台帳がありません");
+    p("## " + ledger.trial.name);
+    for (const line of trialReport(ledger, jstDateOf(), csv, json)) p("- " + line);
+    p("");
+    p("## 国内PCの収益変化（前週比・因果の推定はしない）");
+    for (const line of desktopReport(ledger, acctWeeks.at(-1), csv, json)) p("- " + line);
+    p("");
+  }
   if (items.length === 0) {
     p("計測対象の deploy 済み adsense 施策なし。");
   }

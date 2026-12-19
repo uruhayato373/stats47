@@ -77,6 +77,12 @@ weekly_audits() (
     npm ci --no-audit --no-fund --loglevel=error || return 1
     mkdir -p .local && echo "$lock_hash" > .local/measurement-lock-hash
   fi
+  # 非公開 R2 を読む監査 (estat-ssds の表の写しなど) の鍵。clone に .env.local を置かない決まりなので、
+  # 計測の入口 (collect-local.mjs) と同じく作業フォルダの .env.local から R2 の 3 つだけを、この段の中にだけ渡す。
+  # 値は表示しない。無ければ何も足さず、監査側が「R2 authentication unavailable」で止まる (2026-12-19)
+  local r2_env
+  r2_env=$(node -e 'const p=require("path").join(process.argv[1],".env.local");if(!require("fs").existsSync(p))process.exit(0);const e=require("dotenv").parse(require("fs").readFileSync(p));for(const k of ["R2_S3_ENDPOINT","R2_ACCESS_KEY_ID","R2_SECRET_ACCESS_KEY"])if(e[k])console.log(`export ${k}=\x27${e[k].split("\x27").join("\x27\\\x27\x27")}\x27`)' "$PROJECT_DIR") || return 1
+  eval "$r2_env"
   local rc=0
   npm run --silent weekly:audits || rc=$?
   # 要約とログを作業フォルダへ写す (失敗した回も写す。レビューが原因を読む)

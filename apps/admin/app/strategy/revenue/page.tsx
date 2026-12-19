@@ -1,3 +1,4 @@
+import { AdReview } from "./ad-review";
 import { ChartColumnIcon, EyeIcon, GaugeIcon, MousePointerClickIcon, ScaleIcon, TrendingUpIcon, WalletIcon } from "lucide-react";
 
 import { Cell, DataGrid, DataTable, PanelCard, Row, StatCard, StatusBadge, TrendChart, type StatTrend } from "@/components/admin-ui";
@@ -102,6 +103,8 @@ export default function RevenuePage() {
           </Grid>
         </>
       )}
+
+      <AdReview latest={latest?.week} />
 
       {/* ★計測範囲。0 と「未計測」を混同させないために必ず出す */}
       <PanelCard
