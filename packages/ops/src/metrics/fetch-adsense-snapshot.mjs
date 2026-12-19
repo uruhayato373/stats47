@@ -71,6 +71,7 @@ export async function fetchReport(adsense, account, job, periodStart, periodEnd)
     "endDate.year": e.year,
     "endDate.month": e.month,
     "endDate.day": e.day,
+    ...(job.filters ? { filters: [...job.filters] } : {}),
     dimensions: [...job.dimensions],
     metrics: [...job.metrics],
     limit: 1000,

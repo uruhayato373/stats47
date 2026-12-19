@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-18
- * 件数: blog 981 / tag 74 / survey 154
+ * 件数: blog 981 / tag 74 / survey 156
  */
 
 export interface SitemapBlogEntry {
@@ -1093,6 +1093,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "academic-achievement-survey",
   "accommodation-survey",
   "administrative-investment-report",
+  "after-school-club-status-report",
   "age-adjusted-mortality-statistics",
   "agricultural-income-statistics",
   "agriculture-forestry-census",
@@ -1114,6 +1115,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "cpi-annual",
   "crop-statistics",
   "cultural-property-designation-counts",
+  "dv-consultation-report",
   "economic-census-activity",
   "economic-census-basic",
   "economic-structure-survey",
