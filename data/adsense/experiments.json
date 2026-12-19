@@ -1,0 +1,109 @@
+{
+  "observations": [
+    {
+      "date": "2026-12-19",
+      "site": "stats47.jp",
+      "autoAds": true,
+      "autoOptimize": true,
+      "autoApply": true,
+      "autoTrafficPct": 50,
+      "blockedTests": 0,
+      "formats": {
+        "アンカー": "上部または下部、動的表示とPCを許可",
+        "全画面": "10分間隔、PCを許可、追加トリガーなし",
+        "サイドレール": "オフ",
+        "ページ内": "バナー・Multiplexともオン、最大8、間隔480px。記事の追加位置探索・既存枠の最適化あり",
+        "広告インテント": "管理画面はオン。サイトの本文は書き換えを拒否",
+        "除外": "エリア・ページとも登録なし"
+      },
+      "blocking": {
+        "一般カテゴリ": "0件",
+        "広告主URL": "結果なし",
+        "デリケートなカテゴリ": "性に関する内容・アルコール・ギャンブルをブロック",
+        "認定バイヤー": "全228件。ブロックのみの表示で該当行なし",
+        "広告配信": "完全なIPアドレス共有をブロック。類似サイズと空枠の補完は許可"
+      },
+      "recommendations": 0
+    }
+  ],
+  "tests": [
+    {
+      "id": "3381686130188482",
+      "name": "Ad intents",
+      "start": "2026-10-13",
+      "end": "2026-10-27",
+      "status": "original",
+      "originalYen": 184,
+      "variantYen": 171,
+      "probabilityPct": 96,
+      "monthlyDeltaYen": -51,
+      "trafficPct": 50,
+      "autoApply": true
+    },
+    {
+      "id": "7866855473613169",
+      "name": "ADSENSE-OVERLAY-AB-01 アンカーのみ",
+      "start": "2026-10-28",
+      "end": "2026-11-04",
+      "status": "variant",
+      "originalYen": 65,
+      "variantYen": 237,
+      "probabilityPct": 99.5,
+      "monthlyDeltaYen": 1454,
+      "trafficPct": 50,
+      "autoApply": true
+    },
+    {
+      "id": "4953912918712355",
+      "name": "ADSENSE-OVERLAY-AB-01 PC左サイドレール 20261219",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "status": "inconclusive",
+      "trafficPct": 50,
+      "autoApply": false,
+      "note": "単独テストの順序を守るため同日中止。オリジナルを選択済み。データ不足のため勝敗なし。実際の露出は未確認。"
+    }
+  ],
+  "trial": {
+    "name": "ADSENSE-OVERLAY-AB-01 全画面広告のみオフ 20261221",
+    "status": "planned",
+    "control": "全画面広告オン（10分間隔）。12月19日の観測設定を開始直前に再確認。",
+    "variant": "全画面広告だけオフ。アンカー・ページ内広告・インテント・サイドレールなどは固定。",
+    "hypothesis": "全画面広告を外してページ間の移動を妨げずに、収益の減少を5%以内に抑えられるか。",
+    "baselineWeek": "2026-W50",
+    "plannedStart": "2026-12-21",
+    "review": "2026-12-28",
+    "decision": "2027-01-04",
+    "trafficPct": 50,
+    "autoApply": false,
+    "rules": "1月3日までの14日間を比較。AdSenseの両群の収益とページRPMを確認し、減収5%以内かつ国内PV/セッションとエンゲージメント率の相対低下が各5%以内なら撤去を検討。GA4の基準は2026-W46〜49。CLS・LCP悪化時は採用せず、出典の書き換えは即中止。不足なら1月11日まで延長し、未確定なら元設定を維持。自動採用なし。",
+    "baselineStart": "2026-11-08",
+    "baselineEnd": "2026-12-05",
+    "lossLimitPct": 5,
+    "extensionDecision": "2027-01-11"
+  },
+  "desktopJapan": [
+    {
+      "week": "2026-W49",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "pv": 3348,
+      "imp": 12715,
+      "yen": 407,
+      "rpm": 121,
+      "observed": "2026-12-19",
+      "source": "AdSense Platforms / 国: 日本 / デスクトップ"
+    },
+    {
+      "week": "2026-W50",
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "pv": 3273,
+      "imp": 11298,
+      "yen": 312,
+      "rpm": 95,
+      "observed": "2026-12-19",
+      "source": "AdSense Platforms / 国: 日本 / デスクトップ"
+    }
+  ]
+}

@@ -546,6 +546,7 @@ export const DATASETS = [
   d("adsense.history", "data/adsense/history{name}", "series", "ads", "data", "AdSense の週次履歴 (2026-08-29〜10-10 は配信停止、2026-10-11 に手動枠で再開)"),
   d("adsense.reports", "data/adsense/{name}.md", "report", "ads", "data", "AdSense の要約・施策 before/after"),
   d("adsense.candidates", "data/adsense/candidates-latest.json", "state", "ads", "data", "AdSense の改善候補 (adsense-diagnostics・最大 3 件)"),
+  d("adsense.experiments", "data/adsense/experiments.json", "ledger", "ads", "data", "AdSense 管理画面の設定観測とテスト結果", { schema: "config/schema/adsense.experiments.schema.json" }),
   d("adsense.past-effects", "data/adsense/past-effects.json", "ledger", "ads", "data", "AdSense 施策の効果判定", { schema: "config/schema/adsense.past-effects.schema.json" }),
   d("a8.report-log", "data/affiliate/a8-report-log.json", "ledger", "ads", "data", "A8 の月次レポート (成果・報酬)", { schema: "config/schema/a8.report-log.schema.json" }),
   d("a8.results", "data/affiliate/a8-results.json", "state", "ads", "data", "A8 の確定成果", { schema: "config/schema/a8.results.schema.json" }),
