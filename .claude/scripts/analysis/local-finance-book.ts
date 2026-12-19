@@ -29,6 +29,7 @@ import { renderGroupBoxplotChart, type GroupBoxplotChart } from "../../../apps/a
 import { renderRelationshipScatterChart, type ScatterChart } from "../../../apps/admin/lib/template-relationship-scatter";
 import { CHART_THEMES } from "../../../apps/remotion/src/features/data-cards/chart-theme";
 import { generateChoroplethSvg } from "../../../packages/svg-builder/src/charts/choropleth";
+import { generateTrendPanelSvg, generateTrendSmallMultiplesSvg } from "../../../packages/svg-builder/src/charts/trend-panels";
 import { parseKenzenkaBaseFigures } from "../../../packages/ops/src/open-data/lib/parse-settlement-card.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -267,10 +268,167 @@ tile("m4-pref-fbr-map", "地図4 都道府県そのものの将来負担比率�
 mkdirSync(join(OUT, "figures"), { recursive: true });
 for (const f of figures) writeFileSync(join(OUT, "figures", `${f.name}.svg`), f.svg);
 
+// ── 推移 (2011〜2024年度) ──
+// 2022年度までは社会・人口統計体系 (サイトの観測値 R2 app/stats)、2023・2024年度は決算カード。
+// 2022年度で両者が全団体一致することを取り込みの検査が確かめている (verification.publishedCompared)。ここでも数え直す。
+// 県そのものは 2019年度まで社会・人口統計体系、2020〜2024年度は総務省の都道府県決算カード (サイトの finance-cards.json)。
+// 2023・2024年度の県の2比率は健全化判断比率の基礎数値と照らし、1県でも違えば止まる。
+const T_FROM = 2011, T_TO = 2024, T_YEARS = Array.from({ length: T_TO - T_FROM + 1 }, (_, i) => T_FROM + i);
+const SPECIAL_WARD = (c: string) => c >= "13101" && c <= "13123";
+const cardCodes = new Set(latest.map((r) => r.areaCode));
+type StatRow = { areaCode: string; yearCode: string; value: number | null };
+const r2 = async (key: string, kind: "values" | "cities") => {
+  const res = await fetch(`https://storage.stats47.jp/app/stats/${key}/${kind}.json`);
+  if (!res.ok) throw Error(`${key}/${kind}: HTTP ${res.status}`);
+  const j = await res.json() as StatRow[] | { rows: StatRow[] };
+  return Array.isArray(j) ? j : j.rows;
+};
+const T_METRICS = [
+  { field: "fiscalStrengthIndex", cityKey: "fiscal-strength-index", prefKey: "fiscal-strength-index-prefecture", prefField: "fiscalIndex", title: "財政力指数", unit: "指数", d: 2, excludeWards: true },
+  { field: "currentBalanceRatio", cityKey: "current-balance-ratio-city", prefKey: "current-balance-ratio", prefField: "currentBalanceRatio", title: "経常収支比率", unit: "％", d: 1, excludeWards: false },
+  { field: "realDebtServiceRatio", cityKey: "real-public-debt-service-ratio-city", prefKey: "real-public-debt-service-ratio", prefField: "debtServiceRatio", title: "実質公債費比率", unit: "％", d: 1, excludeWards: false },
+  { field: "futureBurdenRatio", cityKey: "future-burden-ratio-city", prefKey: "future-burden-ratio", prefField: "futureBurdenRatio", title: "将来負担比率", unit: "％", d: 1, excludeWards: false },
+] as const;
+// 市町村の値: metric → 年 → 団体コード → 値 (null は「―」)
+const cityVals: Record<string, Map<number, Map<string, number | null>>> = {};
+const cityCount: Record<string, Record<number, number>> = {};
+for (const m of T_METRICS) {
+  const rows = await r2(m.cityKey, "cities");
+  const by = new Map<number, Map<string, number | null>>();
+  for (const r of rows) {
+    const y = Number(r.yearCode);
+    if (y < T_FROM || y > 2022 || !cardCodes.has(r.areaCode) || (m.excludeWards && SPECIAL_WARD(r.areaCode))) continue;
+    if (!by.has(y)) by.set(y, new Map());
+    by.get(y)!.set(r.areaCode, r.value);
+  }
+  let mismatch = 0;
+  for (const c of byYear["2022"]) {
+    if (!by.get(2022)!.has(c.areaCode)) continue;
+    const a = by.get(2022)!.get(c.areaCode) ?? null, b = (c as Record<string, unknown>)[m.field] as number | null;
+    if (!(a === b || (a !== null && b !== null && Math.abs(a - b) < 1e-9))) mismatch++;
+  }
+  if (mismatch) throw Error(`${m.cityKey}: 2022年度で社会・人口統計体系と決算カードが ${mismatch} 団体違う`);
+  for (const fy of ["2023", "2024"]) {
+    const mm = new Map<string, number | null>();
+    for (const c of byYear[fy]) if (!(m.excludeWards && SPECIAL_WARD(c.areaCode))) mm.set(c.areaCode, (c as Record<string, unknown>)[m.field] as number | null);
+    by.set(Number(fy), mm);
+  }
+  cityVals[m.field] = by;
+  cityCount[m.field] = Object.fromEntries(T_YEARS.map((y) => [y, by.get(y)?.size ?? 0]));
+}
+const med = (vs: number[]) => (vs.length ? quantile([...vs].sort((a, b) => a - b), 0.5) : null);
+const cityMedian = (field: string, y: number, pref?: string) => {
+  const vs: number[] = [];
+  for (const [code, v] of cityVals[field].get(y) ?? []) if ((!pref || code.startsWith(pref)) && v !== null) vs.push(v);
+  return med(vs);
+};
+const dashShare = (y: number, pref?: string) => {
+  let n = 0, dash = 0;
+  for (const [code, v] of cityVals.futureBurdenRatio.get(y) ?? []) if (!pref || code.startsWith(pref)) { n++; if (v === null) dash++; }
+  return n ? (dash / n) * 100 : null;
+};
+// 県そのもの
+const fc = JSON.parse(readFileSync(join(ROOT, "apps/web/src/features/local-finance-dashboard/data/finance-cards.json"), "utf8")) as Record<string, { name: string; years: Record<string, Record<string, number | null>> }>;
+const pref2023File = manifest.files.find((f) => f.kind === "kenzenka-pref" && f.fiscalYear === "2023");
+if (!pref2023File) throw Error("manifest に 2023 の kenzenka-pref が要る");
+const pref2023 = await parseKenzenkaBaseFigures(readFileSync(join(srcDir, pref2023File.file)));
+for (const [fy, base] of [["2023", pref2023], ["2024", prefBase]] as const) for (const p of base) {
+  const c = fc[p.areaCode.slice(0, 2)]?.years?.[fy];
+  if (!c || c.debtServiceRatio !== p.realDebtServiceRatio || c.futureBurdenRatio !== p.futureBurdenRatio) throw Error(`${p.prefName} ${fy}: 県の決算カード (${c?.debtServiceRatio}/${c?.futureBurdenRatio}) と基礎数値 (${p.realDebtServiceRatio}/${p.futureBurdenRatio}) が違う`);
+}
+const prefSeries: Record<string, Map<string, Map<number, number | null>>> = {};
+for (const m of T_METRICS) {
+  const rows = await r2(m.prefKey, "values");
+  const by = new Map<string, Map<number, number | null>>();
+  for (const r of rows) {
+    const y = Number(r.yearCode), pc = r.areaCode.slice(0, 2);
+    if (r.areaCode === "00000" || y < T_FROM || y > 2019) continue;
+    if (!by.has(pc)) by.set(pc, new Map());
+    by.get(pc)!.set(y, r.value);
+  }
+  for (const [pc, doc] of Object.entries(fc)) for (let y = 2020; y <= T_TO; y++) {
+    if (!by.has(pc)) by.set(pc, new Map());
+    by.get(pc)!.set(y, doc.years[String(y)]?.[m.prefField] ?? null);
+  }
+  if (by.size !== 47) throw Error(`${m.prefKey}: 県の数が ${by.size}`);
+  prefSeries[m.field] = by;
+}
+const rd = (v: number | null, d: number) => (v === null ? null : round(v, d));
+const pts = (f: (y: number) => number | null, d: number) => T_YEARS.map((year) => ({ year, value: rd(f(year), d) }));
+const T_SRC_CITY = "出典：2011〜2022年度は総務省統計局「社会・人口統計体系」、2023・2024年度は総務省「市町村決算カード」から作成";
+const T_SRC_PREF = "出典：2011〜2019年度は総務省統計局「社会・人口統計体系」、2020〜2024年度は総務省「都道府県決算カード」から作成";
+const trendFigs: { name: string; caption: string; svg: string; src?: string }[] = [];
+const natMed = Object.fromEntries(T_METRICS.map((m) => [m.field, pts((y) => cityMedian(m.field, y), m.d)]));
+const natDash = pts((y) => dashShare(y), 1);
+const small = (name: string, caption: string, title: string, unit: string, d: number, primaryLabel: string, refLabel: string, prim: (pc: string) => { year: number; value: number | null }[], ref: { year: number; value: number | null }[], src: string, note?: string) =>
+  trendFigs.push({ name, caption, src, svg: generateTrendSmallMultiplesSvg(prefectures.map((p) => ({ areaCode: `${p.prefCode}000`, series: [
+    { label: refLabel, role: "reference" as const, points: ref }, { label: primaryLabel, role: "primary" as const, points: prim(p.prefCode) }] })),
+  { title, subtitle: `${T_FROM}〜${T_TO}年度・${unit === "指数" ? "指数" : `単位：${unit}`}`, unit, decimals: d, note, yearSuffix: "年度" }) });
+for (const m of T_METRICS.filter((x) => x.field !== "futureBurdenRatio")) {
+  small(`s-${m.cityKey}`, `図 県内の市町村の${m.title}の中央値の推移（${T_FROM}〜${T_TO}年度）`, `県内の市町村の${m.title}（中央値）`, m.unit, m.d, "県内の市町村の中央値", "全国の市町村の中央値",
+    (pc) => pts((y) => cityMedian(m.field, y, pc), m.d), natMed[m.field], T_SRC_CITY, m.excludeWards ? "東京都の特別区は財政力指数の対象に入れていない" : undefined);
+}
+small("s-future-burden-dash", `図 将来負担比率が「―」の市町村の割合の推移（${T_FROM}〜${T_TO}年度）`, "将来負担比率が「―」の市町村の割合", "％", 0, "県内の割合", "全国の割合",
+  (pc) => pts((y) => dashShare(y, pc), 1), natDash, T_SRC_CITY, "「―」は、将来負担額より充当できる財源等が多く、比率が計算されない団体");
+const prefMedian = (field: string) => pts((y) => med(finite([...prefSeries[field].values()].map((s) => s.get(y) ?? null))), 1);
+for (const m of T_METRICS.filter((x) => x.field === "realDebtServiceRatio" || x.field === "futureBurdenRatio")) {
+  small(`s-pref-${m.prefKey}`, `図 都道府県そのものの${m.title}の推移（${T_FROM}〜${T_TO}年度）`, `都道府県そのものの${m.title}`, m.unit, m.d, "県そのもの", "47都道府県の中央値",
+    (pc) => pts((y) => prefSeries[m.field].get(pc)?.get(y) ?? null, m.d), prefMedian(m.field), T_SRC_PREF);
+}
+for (const p of prefectures) {
+  const pc = p.prefCode;
+  const panel = (m: (typeof T_METRICS)[number]) => ({ title: m.title, unit: m.unit, decimals: m.d,
+    thresholdLines: m.field === "realDebtServiceRatio" ? [{ value: 25, label: "早期健全化基準 25%" }] : undefined,
+    series: [
+      { label: "全国の市町村の中央値", role: "reference" as const, points: natMed[m.field] },
+      { label: "県そのもの（県の会計）", role: "secondary" as const, points: pts((y) => prefSeries[m.field].get(pc)?.get(y) ?? null, m.d) },
+      { label: "県内の市町村の中央値", role: "primary" as const, points: pts((y) => cityMedian(m.field, y, pc), m.d) }] });
+  const dash = { title: "将来負担比率が「―」の市町村の割合", unit: "％", decimals: 0, series: [
+    { label: "全国の市町村の中央値", role: "reference" as const, points: natDash },
+    { label: "県内の市町村の中央値", role: "primary" as const, points: pts((y) => dashShare(y, pc), 1) }] };
+  trendFigs.push({ name: `t${pc}`, caption: `${p.prefName}の4つの値の推移（${T_FROM}〜${T_TO}年度）`, svg: generateTrendPanelSvg(
+    { areaCode: `${pc}000`, panels: [panel(T_METRICS[0]), panel(T_METRICS[1]), panel(T_METRICS[2]), dash] },
+    { title: `${p.prefName}の4つの値の推移`, subtitle: `${T_FROM}〜${T_TO}年度・「―」の割合の灰色の線は全国の割合` }) });
+}
+for (const f of trendFigs) writeFileSync(join(OUT, "figures", `${f.name}.svg`), f.svg);
+const vals = (s: { value: number | null }[]) => s.map((x) => x.value);
+const trendFacts = {
+  years: T_YEARS,
+  note: "各系列は years と同じ順の値。null は値なし (将来負担比率の「―」の割合を除き、その年度に値のある団体が無い)",
+  cityCount,
+  national: { ...Object.fromEntries(T_METRICS.filter((m) => m.field !== "futureBurdenRatio").map((m) => [m.field, vals(natMed[m.field])])), futureBurdenDashShare: vals(natDash) },
+  prefectureOwnMedian: { realDebtServiceRatio: vals(prefMedian("realDebtServiceRatio")), futureBurdenRatio: vals(prefMedian("futureBurdenRatio")) },
+  prefectures: Object.fromEntries(prefectures.map((p) => [p.prefCode, {
+    ...Object.fromEntries(T_METRICS.filter((m) => m.field !== "futureBurdenRatio").map((m) => [m.field, vals(pts((y) => cityMedian(m.field, y, p.prefCode), m.d))])),
+    futureBurdenDashShare: vals(pts((y) => dashShare(y, p.prefCode), 1)),
+    own: Object.fromEntries(T_METRICS.map((m) => [m.field, vals(pts((y) => prefSeries[m.field].get(p.prefCode)?.get(y) ?? null, m.d))])),
+  }])),
+  sources: { city: T_SRC_CITY, prefecture: T_SRC_PREF, r2Read: "https://storage.stats47.jp/app/stats/<key>/{cities,values}.json", checks: "2022年度の市町村は社会・人口統計体系と決算カードが全団体一致。2023・2024年度の県の2比率は県の決算カードと健全化判断比率の基礎数値が47県とも一致" },
+};
+const trendTxt = (s: { year: number; value: number | null }[], d: number, u = "") => `${s[0].year}年度の${s[0].value?.toFixed(d) ?? "―"}${u}から${s.at(-1)!.year}年度の${s.at(-1)!.value?.toFixed(d) ?? "―"}${u}へ`;
+const trendLines = [
+  "# 第10章 2011年度からの推移",
+  "",
+  `第9章では令和4年度から令和6年度までの3年分を見ました。この章では、${T_FROM}年度から${T_TO}年度までの${T_YEARS.length}年分を並べます。${T_FROM}年度は、将来負担比率を含む4つの値がそろう最初の年度です。`,
+  "",
+  "2022年度までは総務省統計局「社会・人口統計体系」、2023年度と2024年度は総務省「市町村決算カード」の値です。2つの出典の値は、2022年度で全国の団体とも一致することを確かめてからつなぎました。各年度の中央値は、その年度に値のある団体から求めています。東京都の特別区は財政力指数の対象に入れていません。",
+  "",
+  "この章も、動きを数字で記録するだけで、動きの理由は扱いません。線の上がり下がりは、それだけで良い・悪いを示すものではありません。",
+  "",
+  "## 全国の市町村の中央値",
+  "",
+  `全国の市町村の中央値は、財政力指数が${trendTxt(natMed.fiscalStrengthIndex, 2)}、経常収支比率が${trendTxt(natMed.currentBalanceRatio, 1, "％")}、実質公債費比率が${trendTxt(natMed.realDebtServiceRatio, 1, "％")}と動きました。将来負担比率が「―」の団体の割合は、${trendTxt(natDash, 1, "％")}と動きました。`,
+  "",
+  ...trendFigs.filter((f) => f.name.startsWith("s-")).flatMap((f) => [`![${f.caption}](figures/${f.name}.svg)`, "", `<book-note>${f.src}</book-note>`, ""]),
+  "県ごとの4つの値の推移は、第12章の各県の表のすぐ後に図で載せています。",
+  "",
+];
+writeFileSync(join(OUT, "09b-trends.md"), trendLines.join("\n"));
+
 // ── 都道府県の要約 (データの部分は機械が作る。解説欄は人が書く) ──
 const nat = national["2024"];
 const lines: string[] = [
-  "# 第11章 都道府県ごとの要約（47都道府県）",
+  "# 第12章 都道府県ごとの要約（47都道府県）",
   "",
   `この章は、47都道府県のそれぞれについて、県内の市町村の5つの比率と、県そのものの2つの比率を1つの表にまとめたものです。表の数字はすべて総務省「令和6年度市町村決算カード」と「令和6年度 健全化判断比率の基礎数値」から作りました。全国の中央値は、財政力指数${nat.fiscalStrengthIndex.median}、経常収支比率${nat.currentBalanceRatio.median}％、実質公債費比率${nat.realDebtServiceRatio.median}％、将来負担比率（値のある団体）${nat.futureBurdenRatio.median}％、実質収支比率${nat.realBalanceRatio.median}％です。都道府県そのものの中央値は、実質公債費比率${prefOwnStats.realDebtServiceRatio.median}％、将来負担比率${prefOwnStats.futureBurdenRatio.median}％です。`,
   "",
@@ -304,6 +462,10 @@ for (const p of prefectures) {
     "",
     `<book-note>出典：総務省「令和4・6年度市町村決算カード」「令和6年度 健全化判断比率の基礎数値」から作成</book-note>`,
     "",
+    `![${p.prefName}の4つの値の推移（${T_FROM}〜${T_TO}年度）](figures/t${p.prefCode}.svg)`,
+    "",
+    `<book-note>図の出典：2011〜2022年度は総務省統計局「社会・人口統計体系」、2023・2024年度は総務省「市町村決算カード」。県そのものの値は2020年度から総務省「都道府県決算カード」</book-note>`,
+    "",
     `自分の町の数字を見る：stats47.jp/book/zaisei/p${p.prefCode}`,
     "",
     `解説欄（人が書く）：${p.needsOwnerReview ? "書き手の勤め先の県のため、数字の位置を示すまでにし、解説は書かない。" : "未記入"}`,
@@ -324,10 +486,11 @@ const chapterLinks = [
   { path: "7", chapter: "第7章 同じ型のまちと比べる", to: [{ label: "自分の町の財政のページ", url: `${SITE}/areas/<県コード>000/cities/<市区町村コード>/local-finance` }] },
   { path: "8", chapter: "第8章 2つの比率は別物", to: [{ label: "財政力指数と経常収支比率（記事）", url: `${SITE}/blog/fiscal-strength-vs-current-balance-municipal` }] },
   { path: "9", chapter: "第9章 全国の3年間の動き", to: [{ label: "経常収支比率（市区町村）", url: `${SITE}/municipalities/ranking/current-balance-ratio-city` }] },
-  { path: "10", chapter: "第10章 県そのものの財政", to: [{ label: "都道府県の実質公債費比率", url: `${SITE}/ranking/real-public-debt-service-ratio` }, { label: "都道府県の将来負担比率", url: `${SITE}/ranking/future-burden-ratio` }] },
-  { path: "11", chapter: "第11章 都道府県ごとの要約", to: [{ label: "県のページ（県内の市町村の財政）", url: `${SITE}/areas/<県コード>000/local-finance` }] },
-  { path: "12", chapter: "第12章 県の読み方の例", to: [{ label: "県のページ（県内の市町村の財政）", url: `${SITE}/areas/<県コード>000/local-finance` }] },
-  { path: "13", chapter: "第13章 自分のまちのカードを読む手順", to: [{ label: "自分の町の財政のページ", url: `${SITE}/areas/<県コード>000/cities/<市区町村コード>/local-finance` }, { label: "総務省 市町村決算カード（原本）", url: CARD_PAGES["2024"] }] },
+  { path: "10", chapter: "第10章 2011年度からの推移", to: [{ label: "財政力指数（市区町村）", url: `${SITE}/municipalities/ranking/fiscal-strength-index` }, { label: "経常収支比率（市区町村）", url: `${SITE}/municipalities/ranking/current-balance-ratio-city` }] },
+  { path: "11", chapter: "第11章 県そのものの財政", to: [{ label: "都道府県の実質公債費比率", url: `${SITE}/ranking/real-public-debt-service-ratio` }, { label: "都道府県の将来負担比率", url: `${SITE}/ranking/future-burden-ratio` }] },
+  { path: "12", chapter: "第12章 都道府県ごとの要約", to: [{ label: "県のページ（県内の市町村の財政）", url: `${SITE}/areas/<県コード>000/local-finance` }] },
+  { path: "13", chapter: "第13章 県の読み方の例", to: [{ label: "県のページ（県内の市町村の財政）", url: `${SITE}/areas/<県コード>000/local-finance` }] },
+  { path: "14", chapter: "第14章 自分のまちのカードを読む手順", to: [{ label: "自分の町の財政のページ", url: `${SITE}/areas/<県コード>000/cities/<市区町村コード>/local-finance` }, { label: "総務省 市町村決算カード（原本）", url: CARD_PAGES["2024"] }] },
 ];
 const prefLinks = prefectures.map((p) => ({ path: `p${p.prefCode}`, prefName: p.prefName, to: [{ label: `${p.prefName}の市町村の財政`, url: `${SITE}/areas/${p.prefCode}000/local-finance` }] }));
 writeFileSync(join(OUT, "links.json"), `${JSON.stringify({
@@ -369,9 +532,10 @@ writeFileSync(join(OUT, "data", "facts.json"), `${JSON.stringify({
   national: nationalFacts,
   prefectureOwn: { stats: prefOwnStats, values: prefOwn },
   prefectures,
-  figures: figures.map((f) => ({ file: `figures/${f.name}.svg`, caption: f.caption })),
+  trends: trendFacts,
+  figures: [...figures, ...trendFigs].map((f) => ({ file: `figures/${f.name}.svg`, caption: f.caption })),
 }, null, 2)}\n`);
-console.log(`facts・図${figures.length}枚・47県の要約・導線を ${OUT} に書いた`);
+console.log(`facts・図${figures.length + trendFigs.length}枚・47県の要約・導線を ${OUT} に書いた`);
 }
 
 main().catch((e) => { console.error(e instanceof Error ? e.message : e); process.exitCode = 1; });

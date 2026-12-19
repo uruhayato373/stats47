@@ -109,7 +109,21 @@
     },
     {
       "path": "10",
-      "chapter": "第10章 県そのものの財政",
+      "chapter": "第10章 2011年度からの推移",
+      "to": [
+        {
+          "label": "財政力指数（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/fiscal-strength-index"
+        },
+        {
+          "label": "経常収支比率（市区町村）",
+          "url": "https://stats47.jp/municipalities/ranking/current-balance-ratio-city"
+        }
+      ]
+    },
+    {
+      "path": "11",
+      "chapter": "第11章 県そのものの財政",
       "to": [
         {
           "label": "都道府県の実質公債費比率",
@@ -122,18 +136,8 @@
       ]
     },
     {
-      "path": "11",
-      "chapter": "第11章 都道府県ごとの要約",
-      "to": [
-        {
-          "label": "県のページ（県内の市町村の財政）",
-          "url": "https://stats47.jp/areas/<県コード>000/local-finance"
-        }
-      ]
-    },
-    {
       "path": "12",
-      "chapter": "第12章 県の読み方の例",
+      "chapter": "第12章 都道府県ごとの要約",
       "to": [
         {
           "label": "県のページ（県内の市町村の財政）",
@@ -143,7 +147,17 @@
     },
     {
       "path": "13",
-      "chapter": "第13章 自分のまちのカードを読む手順",
+      "chapter": "第13章 県の読み方の例",
+      "to": [
+        {
+          "label": "県のページ（県内の市町村の財政）",
+          "url": "https://stats47.jp/areas/<県コード>000/local-finance"
+        }
+      ]
+    },
+    {
+      "path": "14",
+      "chapter": "第14章 自分のまちのカードを読む手順",
       "to": [
         {
           "label": "自分の町の財政のページ",
