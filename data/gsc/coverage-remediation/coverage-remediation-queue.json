@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "week": "2026-W51",
   "source_observed_at": "2026-12-17",
   "source_age_weeks": 0,
@@ -22,7 +22,7 @@
   },
   "summary": {
     "tracked_urls": 2529,
-    "pending_actionable": 534,
+    "pending_actionable": 524,
     "by_action": {
       "observe-after-fix": 504,
       "none": 1995,
@@ -30,13 +30,14 @@
       "recheck": 1
     },
     "by_status": {
-      "pending": 534,
-      "resolved-by-design": 1995
+      "pending": 524,
+      "resolved-by-design": 1995,
+      "in-progress": 10
     },
     "indexed_by_inspection": 0,
     "pending_by_action": {
       "observe-after-fix": 504,
-      "sitemap-gap": 29,
+      "sitemap-gap": 19,
       "recheck": 1
     },
     "by_verdict": {
@@ -534,7 +535,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -543,7 +544,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/single-mother-employment-rate/download?format=kml&basis=original",
@@ -629,7 +630,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -638,7 +639,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/mf-topo/26",
@@ -819,7 +820,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -828,7 +829,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/municipal-intellectual-disability-consultations-per-100k/download?format=json",
@@ -1028,7 +1029,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -1037,7 +1038,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://storage.stats47.jp/app/municipalities/ranking/current-balance-ratio-city/values.json",
@@ -2209,7 +2210,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -2218,7 +2219,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/unemployment-measures-expenses-prefecture/download?format=geojson&basis=original",
@@ -5594,7 +5595,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -5603,7 +5604,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/cpi-change-rate-total/download?format=kml&basis=original",
@@ -7760,7 +7761,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -7769,7 +7770,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/sports-participation-rate-judo/download?format=json",
@@ -8235,7 +8236,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -8244,7 +8245,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/retail-goods-inventory-amount/download?format=json",
@@ -11598,7 +11599,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -11607,7 +11608,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/geo/history/airport/region/kinki.topojson",
@@ -11617,7 +11618,7 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "in-progress",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-19",
       "resolved_at": null,
@@ -11626,7 +11627,7 @@
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "地図の描画データ (TopoJSON) で sitemap 対象外。api/geo/history route が 200 に X-Robots-Tag: noindex を付けるよう修正 (robots.txt は描画のため取得許可のまま)。本番反映後に URL Inspection で確認"
     },
     {
       "url": "https://stats47.jp/api/ranking/production-age-population-ratio/download?format=geojson&basis=original",
