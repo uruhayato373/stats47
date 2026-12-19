@@ -5311,8 +5311,24 @@
           "statsDataId": "0000020204",
           "cdCat01": "D2202"
         },
-        "derived": false,
-        "configHash": "4b96d1e5bd3679d6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「市町村決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d0e3eefec82e05b9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5830,8 +5846,24 @@
           "statsDataId": "0000010104",
           "cdCat01": "D2111"
         },
-        "derived": false,
-        "configHash": "7c823776a326f6a5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「都道府県決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7801dd11cf718f8e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6076,8 +6108,24 @@
           "statsDataId": "0000020204",
           "cdCat01": "D2211"
         },
-        "derived": false,
-        "configHash": "e7ac7a550643b9f2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「市町村決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1931bbaef2d6491d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

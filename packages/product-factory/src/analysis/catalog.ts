@@ -74,8 +74,9 @@ export function resolveAnalysisInput(input: AnalysisInput, scope: SourcePlan['gr
   const recipe = buildRecipe({ ...metric, source });
   const params = recipe.estatParams;
   const capital = scope === 'capital-city' && source.kind === 'kakei-chousa';
-  if (!params?.cdCat01 || Object.keys(recipe.ops ?? {}).some(key => key !== 'supplements' && !(capital && key === 'areaRemap')) ||
-      recipe.ops?.supplements?.some(item => item.years.some(year => years.includes(year))) ||
+  // 補完の年 (別表の supplements・e-Stat の外の取り込みが入れた retained) は e-Stat の原典に無いので、分析の年に含めない
+  if (!params?.cdCat01 || Object.keys(recipe.ops ?? {}).some(key => key !== 'supplements' && key !== 'retained' && !(capital && key === 'areaRemap')) ||
+      [...(recipe.ops?.supplements ?? []), ...(recipe.ops?.retained ?? [])].some(item => item.years.some(year => years.includes(year))) ||
       Object.keys(params).some(key => !['statsDataId', 'cdCat01', ...(capital ? ['cdCat02', 'cdCat03', 'cdCat04', 'cdCat05', 'cdTab'] : [])].includes(key)))
     throw Error(`分析用の原典取得に未対応の分類・加工があります: ${input.metricKey}`);
   const statsDataId = scope === 'municipality' && !metric.citySource ? prefToCityStatsDataId(params.statsDataId) : params.statsDataId;

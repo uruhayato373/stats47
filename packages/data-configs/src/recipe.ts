@@ -41,6 +41,19 @@ export interface EstatQueryParams {
   cdTab?: string;
 }
 
+/**
+ * `RecipeOps.retained` の 1 件。e-Stat の外の取り込みが公開中の値に入れた年を、e-Stat の取り込みが残す
+ * (`SupplementalSource.source.kind: "retained-published"`)。値はその年の出典で表示する。
+ */
+export interface RetainedOp {
+  years: number[];
+  /** 値を作る取り込み (external-metric-ingest.yml の選択肢) */
+  ingest: string;
+  source: { name: string; url: string };
+  /** 出典の行で年に付ける語 (指標の yearFormat。fiscal は「年度」) */
+  yearSuffix: "年" | "年度";
+}
+
 /** `RecipeOps.supplements` の 1 件 */
 export interface SupplementOp {
   years: number[];
@@ -97,6 +110,8 @@ export interface RecipeOps {
    * 主出典の単発クエリではその年が取れないので、あれば derived になる。
    */
   supplements?: ReadonlyArray<SupplementOp>;
+  /** e-Stat の外の取り込みが入れた年を残す (`supplementalSources` の retained-published) */
+  retained?: ReadonlyArray<RetainedOp>;
   /**
    * 他 metric から計算して作る値 (`fetcherKey:"calculated"`)。
    *
@@ -382,15 +397,18 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
 
   const supplements = (config.supplementalSources ?? [])
     .map((sup) => {
-      const estatParams = buildEstatParams(sup.source as unknown as Record<string, unknown>);
+      // 公開中の年を引き継ぐ補完 (retained-published) は e-Stat への問い合わせも変換も持たないので指紋に入れない
+      if (sup.source.kind !== "estat") return undefined;
+      const src = sup.source;
+      const estatParams = buildEstatParams(src as unknown as Record<string, unknown>);
       if (!estatParams) return undefined;
       const years = [...sup.years].sort((a, b) => a - b);
       const op: SupplementOp = { years, estatParams };
-      if (sup.source.areaAxis) op.areaAxis = buildAreaAxisOp(sup.source.areaAxis);
-      if (sup.source.axisSum) op.axisSum = { axis: sup.source.axisSum.axis, codes: [...sup.source.axisSum.codes].sort() };
-      const ratio = sup.source.axisRatio;
+      if (src.areaAxis) op.areaAxis = buildAreaAxisOp(src.areaAxis);
+      if (src.axisSum) op.axisSum = { axis: src.axisSum.axis, codes: [...src.axisSum.codes].sort() };
+      const ratio = src.axisRatio;
       if (ratio) op.axisRatio = { axis: ratio.axis, numeratorCodes: [...ratio.numeratorCodes].sort(), denominatorCodes: [...ratio.denominatorCodes].sort() };
-      if (sup.source.timeScope === "annual") op.timeScope = "annual";
+      if (src.timeScope === "annual") op.timeScope = "annual";
       if (sup.areaRemap) op.areaRemap = sup.areaRemap;
       if (typeof sup.valueScale === "number" && Number.isFinite(sup.valueScale) && sup.valueScale !== 1) op.valueScale = sup.valueScale;
       if (sup.entities && sup.entities.length > 0) op.entities = [...sup.entities].sort();
@@ -398,6 +416,11 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
     })
     .filter((sup) => sup !== undefined) as SupplementOp[];
   if (supplements.length > 0) ops.supplements = supplements;
+  const retained = (config.supplementalSources ?? []).flatMap((sup): RetainedOp[] =>
+    sup.source.kind === "retained-published"
+      ? [{ years: [...sup.years].sort((a, b) => a - b), ingest: sup.source.ingest, source: { name: sup.source.displayName, url: sup.source.url }, yearSuffix: config.yearFormat === "fiscal" ? "年度" : "年" }]
+      : []);
+  if (retained.length > 0) ops.retained = retained;
 
   // 計算型 (fetcherKey:"calculated") — 分子・分母から作る値。
   // ★対象を calculated fetcher に絞るのは、estat metric の `calculation` が
@@ -585,6 +608,19 @@ function parseOps(value: unknown): RecipeOps | undefined {
       supplements.push(op);
     }
     if (supplements.length > 0) ops.supplements = supplements;
+  }
+
+  if (Array.isArray(value.retained)) {
+    const retained: RetainedOp[] = [];
+    for (const r of value.retained.filter(isRecord)) {
+      const years = Array.isArray(r.years) ? r.years.filter((y): y is number => typeof y === "number") : [];
+      const ingest = optString(r.ingest);
+      const name = isRecord(r.source) ? optString(r.source.name) : undefined;
+      const url = isRecord(r.source) ? optString(r.source.url) : undefined;
+      const yearSuffix = r.yearSuffix === "年度" ? "年度" : "年";
+      if (years.length > 0 && ingest && name && url) retained.push({ years, ingest, source: { name, url }, yearSuffix });
+    }
+    if (retained.length > 0) ops.retained = retained;
   }
 
   if (isRecord(value.calc)) {

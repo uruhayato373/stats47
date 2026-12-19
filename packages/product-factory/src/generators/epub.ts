@@ -85,7 +85,7 @@ tr{page-break-inside:avoid;break-inside:avoid;}
 /* 1 ページに収まる表 (全県表は 12 行ずつ) は途中で分けない。見出しの直後で改ページしない指定と合わせて、見出しと 1 行だけがページ末に残らない */
 table{page-break-inside:avoid;break-inside:avoid;}
 /* 小さな注記 (出典の行など)。両端揃えにすると長い URL の前で字間が空くので左揃え */
-p.note{font-size:0.78em;line-height:1.5;text-align:left;margin:0.3em 0 0.8em;color:#555;}
+p.note{font-size:0.78em;line-height:1.5;text-align:left;margin:0.3em 0 0.8em;}
 .sources h2{font-size:1.1em;}
 .sources p{font-size:0.85em;margin:0.4em 0;}`;
 
