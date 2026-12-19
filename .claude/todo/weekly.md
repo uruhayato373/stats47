@@ -46,11 +46,11 @@ W50 のレビューの「来週への申し送り」を照合した。
 | search-growth の ctr-opportunity | `BLOG-CTR-TITLE-BATCH-04` | オーナー作業 (採否) |
 | ci-health の data-refresh の取り消し | `SIMPLIFY-FAILING-AUTOMATION-01` | Could 1 |
 | estat-ssds の測定用 clone の `.env.local` | `MAC-MINI-MIGRATION-01` | オーナー作業 (秘密の配置) |
-| backlog-board・handoff が止まる | `REGIONAL-AD-YIELD-01` | **Should 5** (書式を直す。週次計画の入力が欠けるため) |
+| backlog-board・handoff が止まる | `REGIONAL-AD-YIELD-01` | 12-19 に完了 (b43469cce。`ESTAT-REGION-META-01` も同じ書式で止まっていた) |
 | note-published・note-circulation・note-product-cards | `NOTE-PUBLISHED-AUDIT-01` / `NOTE-LEDGER-FOLLOWUP-01` / `KAKEI-PRODUCTION-REMAINS-01` | 見送り (チャネル領域で重点外) |
 | blog-remediation の chart-axes | `CHART-TYPE-ROLLOUT-01` | 見送り (承認待ち・全型一律の是正は今週しない) |
 | consistency の docs-governance | `DOCS-GOVERNANCE-GAPS-01` | 見送り (重点外) |
-| ranking-integrity・internal-links・PSI・UI 検査の残 44 件 | 見送り | 受け皿のカードが無い (起票候補として呼び元へ返した)。起票されたら Should 候補 |
+| ranking-integrity・internal-links・PSI・UI 検査の残 44 件 | 12-19 にカードへ記録 | ranking-integrity は `DATA-QUALITY-LOOP-01` (カテゴリの一覧の再生成を 12-19 に起動。sync-snapshots run 50429743688)、internal-links・PSI は `UI-FOLLOWUP-02` (記事 1 本の R2 上書きは承認待ち)、UI 検査は `PAGE-UI-REVIEW-COVERAGE-01` |
 | #1345・#1346 の自動アラート | #1345 / #1346 | 定常 (次の週次レビューでコメントに振り分けを付ける) |
 | 承認待ち 46 枚・KDP の公開 | `LOCAL-FINANCE-KDP-01` ほか | オーナー作業 |
 | キットの Windows での確認 | `KNOWHOW-PRODUCT-PILOT-01` | オーナー作業 |
@@ -157,7 +157,7 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
 - [ ] **期日 12-15〜12-20 の効果観測 4 件の判定の材料を improvement-triage に渡す** [S] — `KAKEI-REFLECT-EFFECT-01` / `OPENDATA-RANKING-EFFECT-01` / `OPENDATA-NDB-EFFECT-01` / `MUNI-PRODUCT-CARD-EFFECT-01`（重点1・2、KPI `search-clicks`・`paid-purchases`）。各施策の窓の値を `gsc-query.mjs` / `ga4-query.mjs` で取り、判定か pending の理由 (ガードの名前と次の期日) を記録してもらう。完了条件は 4 行とも期日が 12-21 以降か、判定が記録されていること。
 - [ ] **期日 12-19 の 3 施策の期日の引き直しと、文化ランキングの目印を improvement-triage に渡す** [S] — `ADSENSE-PLACEMENT-01` / `ADSENSE-DESKTOP-AUTOADS-01` / `CF-CPU-URL-01` / `CULTURE-RANKINGS-EFFECT-01`。閾値エンジンは W50 も effect/pending。期日を過ぎたまま残さず、pending の理由と次の期日を書く。`CULTURE-RANKINGS-EFFECT-01` は `[gsc-page:]` を付け、`[target:]` は根拠 (過去の公開の実測) があるときだけ付ける。枠を外す案と CF の本番反映はオーナーの承認で、この項目に入れない。
 - [ ] **楽天の取得の明細が週の収益に入る経路を確かめる** [S] — `NSM-REVENUE-INPUTS-01`（進行中・期日 12-19 超過・`[領域:管理]`）。12-19 の取得は pass (revenueDaily 行 9) なのに、週次メトリクス要約の楽天は 12-02 の記録のままで、週次収益が判定不能になった。どの段で明細が週の値に組まれていないかをカードに書き、直せるなら直す。期日を過ぎているので、直せなければ次の期日を引き直す。
-- [ ] **`REGIONAL-AD-YIELD-01` の書式を直し、`backlog:waits -- board --weekly` と `handoff` が表を出す状態に戻す** [S] — `REGIONAL-AD-YIELD-01`（`[領域:サイト]`）。12-19 に「引継ぎの書式・担当を確認: backlog.md L118」で止まり、週次計画の入力と consistency の監査 (backlog-board・backlog-checks) が落ちた。担当工程の行を todo-standards の書式に合わせ、2 つのコマンドが表を出すことを確かめる。
+- [x] **`REGIONAL-AD-YIELD-01` の書式を直し、`backlog:waits -- board --weekly` と `handoff` が表を出す状態に戻す** [S] — `REGIONAL-AD-YIELD-01`（`[領域:サイト]`）。12-19 に「引継ぎの書式・担当を確認: backlog.md L118」で止まり、週次計画の入力と consistency の監査 (backlog-board・backlog-checks) が落ちた。担当工程の行を todo-standards の書式に合わせ、2 つのコマンドが表を出すことを確かめる。
 
 ### Could（余力があれば、3件）
 
