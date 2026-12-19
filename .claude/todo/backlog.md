@@ -114,6 +114,7 @@ updated: 2026-12-15
 - **起票元** #1389
 - **観測 (2026-12-19)** 2026-12-19 オーナー「推奨案で全部進めて」: 取り込み (#1400) と県の推移の図 (#1402) は develop に入った。本番は翌日 (2026-12-20) 以降のまとめたリリースで出す。特別区の財政力指数・実質収支比率は null のまま、2025 年度の健全化判断比率は今は足さない。main に出たら保全 → dry run → 承認 → 本実行の順。
 - **観測 (2026-12-19)** 2026-12-19 オーナー「進めてデプロイまでやって」: ① open-data-source-archive.yml (source:soumu-local-finance) を試行 (run 50446656950・9 データセットとも原典に届く) のあと本実行 (run 50447444599)。9 データセットの sha256 を data/open-data/snapshots/ に記録した (4380e3c04)。② external-metric-ingest の local-finance-years の試行 (run 50450155482) は「原本が保全されていない」で止まった。取り込みは main を checkout して snapshots を読むため、保全の記録を main に出してから試行し直す
+- **観測 (2026-12-19)** 2026-12-19 本番反映: 保全の記録を main に出し (PR #1436)、取り込みを試行 (run 50454017855・照合 PASS・既知の食い違い 2 件を保持) のあと本実行 (run 50455090681・9 ファイル uploaded)。派生データを作り直し (data-refresh run 50456166575・ok=4 fail=0・Workers Cache の消去も成功)。公開 R2 の観測値・ランキング・項目データは 9 指標とも最新 2024 年度。本番のページは市区町村 3 件と県の current-balance-ratio・future-burden-ratio が 2024 年度。県の fiscal-strength-index-prefecture・real-public-debt-service-ratio の 2 ページは、作り直しの前に描画した ISR のエントリ (x-nextjs-cache: HIT・revalidate 86400) が残り「最新 2022年度」のまま。data-refresh は Workers Cache だけを消し ISR のエントリを消さない (purge-isr-routes.ts はブログの workflow にしかつながっていない)。2026-12-20 16:00 JST 以降に 2 ページを取り直し、2024 年度に変わらなければ data-refresh に対象ページの ISR の消去を足す。残り: ④ 毎年の公表の検知を公表暦か source-watch に 1 行足す
 
 ### [LOCAL-FINANCE-KDP-01] 議員向けの地方財政の本 (共通の基礎と県別版) と、サイトの入口を作って出す
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-18] [領域:商品] [待ち:承認] [待ち:判断]
