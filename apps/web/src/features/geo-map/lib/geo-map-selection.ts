@@ -86,12 +86,13 @@ export function resolveGeoMapSelection(params: {
   };
 }
 
-/** 背景・重ねるもの・範囲から URL を作る (背景なしは base=none) */
+/** GET フォームと共有 URL で同じ値を使う。空の subjects も既定値に戻さず送る。 */
+export function geoMapFields(baseId: string | null, overlayIds: readonly string[], scope: string) {
+  return { base: baseId ?? NO_BASE, subjects: overlayIds.join(','), scope };
+}
+
 export function geoMapHref(baseId: string | null, overlayIds: readonly string[], scopeSlug: string): string {
-  const query = new URLSearchParams();
-  query.set('base', baseId ?? NO_BASE);
-  query.set('subjects', overlayIds.join(','));
-  query.set('scope', scopeSlug);
+  const query = new URLSearchParams(geoMapFields(baseId, overlayIds, scopeSlug));
   return `${GEO_MAP_PATH}?${query.toString().replace(/%2C/g, ',')}`;
 }
 
