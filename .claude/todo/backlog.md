@@ -95,8 +95,9 @@ updated: 2026-12-15
 - **担当工程** [S] `open-data-curator` リリース後に `open-data-source-archive.yml` を `soumu-local-finance` で起動し、`data/open-data/snapshots/` に 9 データセットの sha256 が書かれたことを確かめる。
 
 - **起点**: #1389 の照合 (`data/reviews/analyses/2026-12-18-local-finance-verification.md`)。サイトの市区町村の財政 5 指標は e-Stat の社会・人口統計体系が出どころで 2022年度まで、特別区 23 区は財政力指数と実質収支比率が無い。決算カードは令和6年度、健全化判断比率は令和7年度まで公表済みで、2022年度の値は全件一致した。
-- **判断**: ① 2023年度以降を決算カード (と基礎数値) から足して、出どころの違う年を 1 つの指標に混ぜるか、別の指標にするか ② 特別区を足すか。
-- **次**: 原典を private R2 に保存 (上の担当工程。workflow は main から動くのでリリース待ち) → 判断に沿って `ingest-settlement-card.mjs` の stage から R2 `app/stats/<metric>/cities.json` へ書く経路を作る (書き込みは R2 の正本の上書きなので承認が要る) → 毎年の公表を検知する仕組みを、既存の公表暦か source-watch に 1 行足す。
+- **判断 (2026-12-19 オーナー)**: ① 同じ指標に 2023・2024 年度を足す (都道府県の財政 4 指標も同時に)。出典は年を添えて表示する。② 特別区は未決。取り込みは 2022 年度までの公開値の扱いに合わせ、財政力指数・実質収支比率を null のままにしている (足すならオーナー判断)。
+- **済**: 取り込みの経路 (`packages/ops/src/open-data/ingest-local-finance-years.mjs`・`external-metric-ingest.yml` の `local-finance-years`) と、e-Stat の再取り込みが足した年を消さない補完 (`supplementalSources` の `retained-published`)。9 指標の定義は 2024 年度まで。手元の原本で 9 ファイルを作り、事前の差分と全行一致・上げる前の検査 PASS。
+- **次**: main へ出たあと ① `open-data-source-archive.yml` で決算カード 3 年度・基礎数値 2 年度を保全 (snapshots に sha256) ② `external-metric-ingest.yml` を `local-finance-years`・dry run で起動して差分を確認 ③ オーナー承認後に dry_run=false (R2 の正本の上書き) ④ 毎年の公表の検知を公表暦か source-watch に 1 行足す。2025 年度の健全化判断比率 (公表済み) を足すかは別判断。
 - **禁止**: 照合 (基礎数値・前年度カード) を通らない値を書かない。既知の誤り 3 件以外の食い違いで止まる取り込みの判定を緩めない。
 - **完了条件**: 市区町村の財政 5 指標の最新年度が原典の公表と同じ年度になり、取り込みの照合が PASS の記録を残している。
 - **起票元** #1389

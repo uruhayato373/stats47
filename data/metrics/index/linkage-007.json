@@ -1807,8 +1807,24 @@
           "statsDataId": "0000010104",
           "cdCat01": "D2103"
         },
-        "derived": false,
-        "configHash": "e35d1cc3e74b691c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「都道府県決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "047d6f12fb22deed"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2053,8 +2069,24 @@
           "statsDataId": "0000020204",
           "cdCat01": "D2203"
         },
-        "derived": false,
-        "configHash": "d7f86810e142c7db"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「市町村決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d64f32f30fd63b32"
       },
       "dependencies": [],
       "normalizationDependencies": [],

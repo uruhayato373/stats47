@@ -19,9 +19,21 @@ export const currentBalanceRatio: MetricConfig = {
   "entities": [
     "prefecture",
   ],
+  "supplementalSources": [
+    {
+      "years": [2023, 2024],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "local-finance-years",
+        "displayName": "総務省「都道府県決算カード」",
+        "url": "https://www.soumu.go.jp/iken/zaisei/card.html",
+      },
+      "reason": "社会・人口統計体系の都道府県の財政指標は2022年度まで。2023・2024年度は総務省の都道府県決算カードから local-finance-years の取り込みが作り、2020〜2022年度の公開中の値と、2023・2024年度の健全化判断比率の基礎数値との一致を確かめる",
+    },
+  ],
   "years": {
     "from": 1975,
-    "to": 2022,
+    "to": 2024,
   },
   "yearFormat": "fiscal",
   "visualization": {

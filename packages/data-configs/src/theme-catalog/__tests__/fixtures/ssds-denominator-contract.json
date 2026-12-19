@@ -850,7 +850,7 @@
       "definition": "都道府県の基準財政収入額を基準財政需要額で割った値について、過去3年間を平均した指数。",
       "evidenceKind": "official-definition",
       "normalizationOptionsRemoved": 2,
-      "recipeHash": "be531e55822d12c6",
+      "recipeHash": "020ca698afea71db",
       "sourceRow": "D2101 D2201 財政力指数（都道府県財政） 財政力指数（市町村財政） ― 年度間",
       "sourcePageSha256": "9b47acc410faceb0dcc39f6bd79cfc29113d92806d4dc123a700127e063dfbd0"
     },
@@ -866,7 +866,7 @@
       "definition": "一般会計等が負担する元利償還金と、公営企業債の償還金への繰出金など準元利償還金を含む実質的な公債費相当額が、標準財政規模を基本とした額に占める割合の過去3年間平均。",
       "evidenceKind": "official-definition",
       "normalizationOptionsRemoved": 2,
-      "recipeHash": "7c823776a326f6a5",
+      "recipeHash": "7801dd11cf718f8e",
       "sourceRow": "D2111 D2211 実質公債費比率（都道府県財政） 実質公債費比率（市町村財政） ％ 年度間",
       "sourcePageSha256": "9b47acc410faceb0dcc39f6bd79cfc29113d92806d4dc123a700127e063dfbd0"
     },
@@ -882,7 +882,7 @@
       "definition": "公営企業、地方公社、損失補償を行う出資法人等を含め、一般会計等が将来負担すべき実質的な負債が、標準財政規模を基本とした額に占める割合。",
       "evidenceKind": "official-definition",
       "normalizationOptionsRemoved": 2,
-      "recipeHash": "b59c94e524cd52ba",
+      "recipeHash": "e9942d88f539c873",
       "sourceRow": "D2112 D2212 将来負担比率（都道府県財政） 将来負担比率（市町村財政） ％ 年度間",
       "sourcePageSha256": "9b47acc410faceb0dcc39f6bd79cfc29113d92806d4dc123a700127e063dfbd0"
     },

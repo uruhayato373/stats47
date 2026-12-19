@@ -307,13 +307,29 @@ export type CalculationFormula =
  * 実数だけを載せる表から率を作るときは `axisRatio` (同じ軸の分子と分母の比。小数 1 桁に丸める)。
  * 年齢階級・各歳のように総数コードが無い区分の合計は `axisSum` (同じ軸のコードを足す。全コード欠測の地域は欠測のまま)。
  */
+export type EstatSupplementSource = Pick<
+  EstatSource,
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+>;
+
+/**
+ * e-Stat の外の原典から別の取り込みが作り、公開中の観測値 (`statsR2Key` の県・市区町村のファイル) に入れた年を、
+ * e-Stat の取り込みが作り直すときに残す補完。e-Stat の取り込みは原典を読まず、公開中の値をそのまま引き継ぐ。
+ * 値を作るのは `ingest` の取り込み (external-metric-ingest.yml の選択肢) で、原典との照合もそこで行う。
+ * 公開中にその年が無ければ何も足さない (取り込みが先に走っていない状態)。
+ */
+export interface RetainedPublishedSupplementSource {
+  kind: 'retained-published';
+  /** 値を作る取り込み (external-metric-ingest.yml の選択肢の名前) */
+  ingest: string;
+  displayName: string;
+  url: string;
+}
+
 export interface SupplementalSource {
   /** 補完側の値を採る年 (4 桁) */
   years: readonly number[];
-  source: Pick<
-    EstatSource,
-    'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
-  >;
+  source: EstatSupplementSource | RetainedPublishedSupplementSource;
   /** 主出典で足りない理由 (監査で読む説明) */
   reason: string;
   /**

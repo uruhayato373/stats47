@@ -30,6 +30,7 @@ on:
           - flood-zone-population
           - after-school-clubs
           - dv-consultations
+          - local-finance-years
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -82,6 +83,7 @@ jobs:
             culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
             after-school-clubs) script=packages/ops/src/open-data/ingest-after-school-clubs.mjs; report=.local/verification/themes/after-school-clubs-source.json ;;
             dv-consultations) script=packages/ops/src/open-data/ingest-dv-consultations.mjs; report=.local/verification/themes/dv-consultations-source.json ;;
+            local-finance-years) script=packages/ops/src/open-data/ingest-local-finance-years.mjs; report=.local/verification/themes/local-finance-years-source.json ;;
             flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs

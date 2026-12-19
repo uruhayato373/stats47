@@ -946,9 +946,7 @@ describe('buildRecipe / parseRecipe — supplementalSources (年の補完)', () 
 
     const withoutCoverage = structuredClone(coastal);
     delete (
-      withoutCoverage.supplementalSources![0].source.areaAxis as {
-        coverage?: string;
-      }
+      (withoutCoverage.supplementalSources![0].source as { areaAxis: { coverage?: string } }).areaAxis
     ).coverage;
     expect(buildRecipe(withoutCoverage).configHash).not.toBe(recipe.configHash);
   });
