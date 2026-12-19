@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "week": "2026-W50",
   "asOf": "2026-12-13",
-  "generatedAt": "2026-12-18T21:28:10.071Z",
+  "generatedAt": "2026-12-18T23:55:41.569Z",
   "sources": {
     "ga4": {
       "status": "ok",
@@ -43,7 +43,7 @@
         "status": "ok",
         "value": "1101",
         "previous": null,
-        "note": "Kindle 判定不能 (日別の観測 1/7 日) / 楽天 判定不能 (最終記録 2026-12-02 が 11 日前 (上限 10 日)。週次レビューで記録する)",
+        "note": "AdSense・note・A8・楽天 の週の合計。Kindle は合計に入れず別に並べる",
         "compareWeek": "2026-W46",
         "improvements": []
       },
@@ -56,10 +56,10 @@
         "unit": "件/累計",
         "source": "note / product ledger",
         "focus": true,
-        "status": "unmeasurable",
-        "value": null,
+        "status": "ok",
+        "value": "0 件・¥0",
         "previous": null,
-        "note": "KDP 判定不能（日別の観測 1/7 日） / note ¥0・0 件（日別の明細 7 日分）",
+        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）",
         "compareWeek": "2026-W46",
         "improvements": [
           "MUNI-PRODUCT-CARD-EFFECT-01",
@@ -242,9 +242,9 @@
         "source": "data/measurement-cycle/latest.json",
         "focus": false,
         "status": "degraded",
-        "value": "8/11",
+        "value": "9/11",
         "previous": null,
-        "note": "欠測・古い・認証切れ: affiliate, sns, note(report_incomplete)",
+        "note": "欠測・古い・認証切れ: affiliate, sns",
         "compareWeek": "2026-W46",
         "improvements": []
       }

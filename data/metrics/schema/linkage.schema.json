@@ -502,6 +502,52 @@
                       "additionalProperties": false
                     }
                   },
+                  "retained": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "years": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "ingest": {
+                          "type": "string"
+                        },
+                        "source": {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "name",
+                            "url"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "yearSuffix": {
+                          "enum": [
+                            "年",
+                            "年度"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "years",
+                        "ingest",
+                        "source",
+                        "yearSuffix"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
                   "calc": {
                     "type": "object",
                     "properties": {

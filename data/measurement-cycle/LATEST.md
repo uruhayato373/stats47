@@ -14,8 +14,8 @@
 
 | 階層 | KPI | 今週 | 比較 | 目標 | 状態 | 施策 |
 |---|---|---|---|---|---|---|
-| NSM | 週次収益 | 1101 | — | — | ok（Kindle 判定不能 (日別の観測 1/7 日) / 楽天 判定不能 (最終記録 2026-12-02 が 11 日前 (上限 10 日)。週次レビューで記録する)） | — |
-| 駆動 | ★ 有料購入 | — | — | — | unmeasurable（KDP 判定不能（日別の観測 1/7 日） / note ¥0・0 件（日別の明細 7 日分）） | `MUNI-PRODUCT-CARD-EFFECT-01`, `PRODUCT-REFERRAL-OBS-01` |
+| NSM | 週次収益 | 1101 | — | — | ok（AdSense・note・A8・楽天 の週の合計。Kindle は合計に入れず別に並べる） | — |
+| 駆動 | ★ 有料購入 | 0 件・¥0 | — | — | ok（KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）） | `MUNI-PRODUCT-CARD-EFFECT-01`, `PRODUCT-REFERRAL-OBS-01` |
 | 駆動 | ★ 検索クリック | 13228 | 19931 | 20,000（2026-W52） | ok | `OPENDATA-RANKING-EFFECT-01`, `OPENDATA-NDB-EFFECT-01`, `KAKEI-REFLECT-EFFECT-01`, `MUNI-AI-CONTENT-OBS-01`, `MUNI-AI-CONTENT-OBS-02`, `MUNI-AI-CONTENT-OBS-03`, `AREA-THEME-COMMENTARY-OBS-01`, `AREA-THEME-COMMENTARY-OBS-02`, `MUNI-CITY-PAGE-SNIPPET-OBS-01`, `CULTURE-RANKINGS-EFFECT-01` |
 | 駆動 | ★ ページビュー | 46155 | 60944 | 79,000（2026-W52） | ok | — |
 | 駆動 | 広告収益効率 | 89.1 | 30.2 | — | ok（28 日の AdSense 収益 ¥4,114） | `ADSENSE-PLACEMENT-01`, `ADSENSE-DESKTOP-AUTOADS-01` |
@@ -25,7 +25,7 @@
 | 守り | サイト健全性 | PSI モバイル中央値 66.5・Workers error 0.0% | — | — | ok | — |
 | 守り | 運用コスト | 閾値違反 0 件・R2 保存 66.57 GB | — | — | ok | `CF-CPU-URL-01` |
 | 守り | インデックス登録率 | 86.8% | 84.6% | — | stale（2026-W49・登録済み 8,189・未登録 1,249・最終取得 2026-12-02） | — |
-| 守り | 計測の鮮度 | 8/11 | — | — | degraded（欠測・古い・認証切れ: affiliate, sns, note(report_incomplete)） | — |
+| 守り | 計測の鮮度 | 9/11 | — | — | degraded（欠測・古い・認証切れ: affiliate, sns） | — |
 
 **施策の配線**: active 4 件（上限 5 件）・KPI 未接続 0 件・`[target:]` なし 15 件
 

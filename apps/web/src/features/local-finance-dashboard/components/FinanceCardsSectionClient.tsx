@@ -69,6 +69,14 @@ interface RatioMeta {
 }
 /** 推移のツールチップに出す系列の名前 (選んでいる県) */
 const FINANCE_SERIES_LABEL = '当該団体';
+const PREFECTURE_MEDIAN_LABEL = '都道府県の中央値';
+
+function median(values: number[]): number | undefined {
+  if (values.length === 0) return undefined;
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+}
 const RATIO_METRICS = LOCAL_FINANCE_RATIO_METRICS satisfies readonly RatioMeta[];
 
 /**
@@ -93,6 +101,12 @@ export function FinanceCardsSectionClient({ cards, part }: Props) {
     years.flatMap((y) => {
       const r = recordFor(y);
       return r ? [{ year: y, value: r[key] * scale }] : [];
+    });
+  // 比べる基準: その年に値のある都道府県の中央値 (平均は東京などの端の値に引かれるので使わない)
+  const medianSeries = (key: keyof YearRecord): ChartPoint[] =>
+    years.flatMap((y) => {
+      const value = median(Object.values(cards.cards).flatMap((card) => card.years[String(y)]?.[key] ?? []));
+      return value === undefined ? [] : [{ year: y, value }];
     });
   const fundStacks: StackPoint[] = years.flatMap((y) => {
     const r = recordFor(y);
@@ -179,7 +193,7 @@ export function FinanceCardsSectionClient({ cards, part }: Props) {
                       rankingLabel={`${meta.label}の定義・ランキング`}
                     />
                   }
-                  chart={<TrendChart axis="none" points={points} label={FINANCE_SERIES_LABEL} unit={meta.unit} formatYear={String} />}
+                  chart={<TrendChart axis="years" points={points} referenceSeries={{ label: PREFECTURE_MEDIAN_LABEL, points: medianSeries(meta.key) }} label={prefName} unit={meta.unit} formatYear={(y) => `${y}年度`} />}
                 />
               </div>
             );
@@ -192,6 +206,15 @@ export function FinanceCardsSectionClient({ cards, part }: Props) {
   return (
     <div className="space-y-3">
       {embedded[part]}
+      {part === 'finance-sustainability' && (
+        <ChartLegend
+          items={[
+            { label: prefName, color: 'hsl(var(--chart-1))', marker: 'line' },
+            { label: PREFECTURE_MEDIAN_LABEL, color: 'hsl(var(--muted-foreground))', marker: 'dashed-line' },
+          ]}
+          className="px-4"
+        />
+      )}
       {part === 'finance-overview' && (
         <ChartFooter
           source="地方財政状況調査（決算カード）"

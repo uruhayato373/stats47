@@ -20,14 +20,15 @@ export const LEVERS = [
     label: "ランキングの追加",
     pageTypes: ["ranking-detail"],
     agent: "ranking-expander",
-    cards: ["AI-CONTENT-PREF-VALUE-SCALE-01"],
+    cards: ["RANKING-PREF-LEVEL-GAP-01"],
   },
   {
     id: "blog",
     label: "ブログ記事",
     pageTypes: ["blog-detail"],
     agent: "article-writer",
-    cards: ["BLOG-MUNI-SERIES-01"],
+    // 新規記事の本数は週次計画 (.claude/todo/weekly.md) の Must が持ち、結ぶカードは無い (BLOG-MUNI-SERIES-01 は 2026-12 に完了)
+    cards: [],
   },
   {
     id: "municipality",
@@ -35,7 +36,7 @@ export const LEVERS = [
     // 市区町村のランキング (/municipalities/ranking) はページ種別の分類で「その他」に入る (page-type.mjs)
     pageTypes: ["other"],
     agent: "ranking-content-author",
-    cards: ["MUNI-AI-CONTENT-EXPAND-01"],
+    cards: ["MUNI-PREF-RANKING-WAVES-01"],
   },
   {
     id: "theme",

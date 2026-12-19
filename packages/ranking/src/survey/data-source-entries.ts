@@ -182,9 +182,16 @@ export function resolveRankingItemDataSources(input: {
       const years = supplement.years.map((year) => `${year}年`).join('・');
       return estatEntries(supplementId, nonEmpty(supplement.estatParams?.cdCat01), `統計表（${years}の値）`);
     });
+    // e-Stat の外の取り込みが入れた年 (retained-published) は、その年の出典を年を添えて並べる
+    const retained = (config?.recipe.ops?.retained ?? []).map((r): DataSourceEntry => ({
+      label: `${r.source.name}（${r.years.join('・')}${r.yearSuffix}の値）`,
+      url: r.source.url,
+      tables: [],
+    }));
     return mergeDataSourceEntries([
       ...estatEntries(statsDataId, cdCat01, config?.source?.name),
       ...supplements,
+      ...retained,
     ]);
   }
   const source = isRecord(config?.source)

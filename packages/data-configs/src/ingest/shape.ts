@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { extractYearCode } from "@stats47/estat-api/api";
+import { statsR2Key } from "@stats47/r2-storage/keys";
 // Compatibility: malformed time prefixes retain the previous slice result.
 import { isPrefectureAreaCode, to2DigitPrefCode } from "@stats47/area";
 import { datasetPath } from "../../../../config/datasets.mjs";
@@ -265,6 +266,30 @@ export function rescaleSupplementValues(
 }
 
 /**
+ * 公開中の観測値から、`retained-published` の補完の年の行を e-Stat の値の形で読む。
+ * 読めないまま進むとその年を消して上げることになるので、URL の未設定・404 以外の失敗は止める。
+ * 404 (まだ公開していない指標) とその年の行が無いときは空を返す (取り込みが先に走っていない状態)。
+ */
+export async function readRetainedPublishedValues(
+  key: string,
+  entity: "prefecture" | "city",
+  years: readonly number[],
+  fetchImpl: typeof fetch = fetch,
+): Promise<EstatValue[]> {
+  const base = process.env.R2_PUBLIC_FETCH_URL;
+  if (!base) throw new Error(`${key}: retained-published の補完には R2_PUBLIC_FETCH_URL が要る`);
+  const res = await fetchImpl(`${base}/${statsR2Key(key, entity)}`);
+  if (res.status === 404) return [];
+  if (!res.ok) throw new Error(`${key} ${entity}: 公開中の値を読めない (HTTP ${res.status})`);
+  const payload = (await res.json()) as { rows?: Array<{ areaCode: string; yearCode: string; value: number | null }> };
+  if (!Array.isArray(payload.rows)) throw new Error(`${key} ${entity}: 公開中の値に rows が無い`);
+  const wanted = new Set(years.map(String));
+  return payload.rows
+    .filter((r) => wanted.has(r.yearCode))
+    .map((r) => ({ "@area": r.areaCode, "@time": `${r.yearCode}100000`, $: r.value === null ? "-" : String(r.value) }));
+}
+
+/**
  * `supplementalSources` の年を別表から取り、主出典の取得結果へ合流させる。
  * 県と市で同じ補完表を使うので、1 回の processOne の中では取得を共有する。
  */
@@ -290,8 +315,16 @@ export async function applySupplements(
           `${config.key}: supplementalSources の年 ${outOfRange.join(",")} が years に含まれていない`,
         );
       }
-      const cacheKey = JSON.stringify(s.source);
-      if (!cache.has(cacheKey)) cache.set(cacheKey, fetchEstatData(appId, { ...s.source }));
+      if (s.source.kind === "retained-published") {
+        if (primaryScale !== undefined && primaryScale !== 1) {
+          throw new Error(`${config.key}: retained-published は valueScale を持つ指標に使えない (公開中の値は換算済み)`);
+        }
+        const values = await readRetainedPublishedValues(config.key, entity, s.years);
+        return { years: s.years, values, raw: { totalNumber: values.length, toNumber: values.length }, sources: [] };
+      }
+      const estatSource = s.source;
+      const cacheKey = JSON.stringify(estatSource);
+      if (!cache.has(cacheKey)) cache.set(cacheKey, fetchEstatData(appId, { ...estatSource }));
       const result = await cache.get(cacheKey)!;
       return {
         years: s.years,

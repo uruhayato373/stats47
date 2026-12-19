@@ -58,7 +58,10 @@ const regional = tables.filter(t => ["2", "3"].includes(t.collectArea)).map(t =>
 const master = data("surveys.master");
 const names = new Map(master.map(s => [s.id, s.name]));
 const taxonomy = new Map(data("surveys.taxonomy").surveys.map(s => [s.surveyId, s]));
-const published = kind => new Set(read(path.join(datasetDir("content.pages"), kind + ".json")).pages.filter(x => x.published).map(x => x.key));
+// ページの索引は種別ごとに分割される (ranking は 2026-12-18 から ranking-a/f/o)。分割の一覧は content.entities の shards が正本
+const shardsOf = kind => data("content.entities").shards.filter(s => s.kind === kind).map(s => s.key);
+const published = kind => new Set(shardsOf(kind).flatMap(key => read(path.join(datasetDir("content.pages"), key + ".json")).pages)
+  .filter(x => x.published).map(x => x.key));
 const pref = published("ranking"), city = published("municipality-ranking"), blogs = published("blog");
 const usage = new Map();
 const coverage = metrics.map(m => {

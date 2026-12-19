@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { resolve, join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { KindleBook, BookChapter } from "./types";
-import { fetchBlogArticle, fetchBlogSourcesBySlug, fetchPublishedSlugSet, type FetchedImage } from "./fetch-content";
+import { fetchBlogArticle, fetchBlogSourcesBySlug, fetchPublishedSlugSet, svgToPng, type FetchedImage } from "./fetch-content";
 import { mdToXhtml } from "./md-to-xhtml";
 import { buildCoverPng } from "./cover";
 import { loadCoverBackground } from "./cover-background";
@@ -51,6 +51,29 @@ function resolveFreshText(ch: BookChapter): string {
     }
   }
   return ch.freshText ?? "";
+}
+
+/**
+ * 書き下ろし章の図 `![alt](figures/x.svg)` を PNG にして EPUB に入れる (原稿のフォルダからの相対パス)。
+ * ブログ章と同じ変換 (svgToPng) を使い、参照を `images/<書籍ID>__x.png` に書き換える。
+ * ファイルが無い図は missing に返し、参照はそのまま残す (黙って消さない)。
+ */
+async function embedFreshFigures(md: string, ch: BookChapter, bookId: string) {
+  const images: EpubImage[] = [];
+  const missing: string[] = [];
+  if (!ch.freshFile) return { md, images, missing };
+  const base = dirname(resolve(PF_ROOT, ch.freshFile));
+  let out = md;
+  for (const m of md.matchAll(/!\[[^\]]*\]\(([^)\s]+\.svg)\)/g)) {
+    const rel = m[1];
+    if (/^[a-z]+:/i.test(rel)) continue;
+    const file = resolve(base, rel);
+    if (!existsSync(file)) { missing.push(rel); continue; }
+    const fileName = `${bookId}__${rel.replace(/^.*\//, "").replace(/\.svg$/, "")}.png`;
+    images.push({ fileName, png: await svgToPng(readFileSync(file)) });
+    out = out.split(`](${rel})`).join(`](images/${fileName})`);
+  }
+  return { md: out, images, missing };
 }
 
 function countChars(md: string): number {
@@ -284,7 +307,18 @@ export async function buildBook(book: KindleBook, opts: BuildBookOptions = {}): 
         missingSlugs.push(ch.freshFile ?? ch.title);
       }
       freshChars += countChars(raw);
-      const md = stripLeadingHeading(raw);
+      const fig = await embedFreshFigures(stripLeadingHeading(raw), ch, book.id);
+      for (const rel of fig.missing) {
+        missingInputs.push({ key: `${ch.freshFile}:${rel}`, reason: "missing-fresh-figure" });
+        missingSlugs.push(`${ch.freshFile}:${rel}`);
+      }
+      for (const img of fig.images) {
+        if (!imageSeen.has(img.fileName)) {
+          imageSeen.add(img.fileName);
+          images.push(img);
+        }
+      }
+      const md = fig.md;
       chapters.push({
         id,
         fileName,

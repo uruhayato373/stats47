@@ -115,3 +115,20 @@ test('取得済みの原本 (東京) を解析すると 2019 年産の値が取�
   const parsed = parseRiceWorkbook(fs.readFileSync(`${process.env.RICE_CROP_SRC_DIR}/東京.xls`), '東京');
   assert.deepEqual(parsed.years.get('2019'), { area: 129, yieldPer10a: 402, harvest: 519 });
 });
+
+// 値を R2 に上げる経路は external-metric-ingest.yml だけ。選択肢に無いと、2020 年産以降の値が入らない (2026-12-19)
+test('external-metric-ingest.yml がこの取り込みを、原典を落としてから起動できる', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const { fileURLToPath } = await import('node:url');
+  const YAML = (await import('yaml')).default;
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
+  const workflow = YAML.parse(fs.readFileSync(path.join(root, '.github/workflows/external-metric-ingest.yml'), 'utf8'));
+  assert.ok(workflow.on.workflow_dispatch.inputs.ingest.options.includes('rice-crop'));
+  const steps = workflow.jobs.ingest.steps;
+  const run = steps.find((s) => s.run?.includes('case "$INGEST"')).run;
+  assert.match(run, /rice-crop\) script=packages\/ops\/src\/open-data\/ingest-rice-crop\.mjs;.*--src-dir \.local\/rice-crop-src/);
+  const download = steps.find((s) => s.if === "inputs.ingest == 'rice-crop'");
+  assert.match(download.run, /ingest-rice-crop\.mjs --download \.local\/rice-crop-src/);
+  assert.ok(steps.indexOf(download) < steps.findIndex((s) => s.run?.includes('$INGEST_ARGS --write-local')));
+});

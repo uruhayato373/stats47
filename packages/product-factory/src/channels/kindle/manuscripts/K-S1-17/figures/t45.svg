@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000" role="img" aria-label="宮崎県の4つの値の推移 2011〜2024年度・「―」の割合の灰色の線は全国の割合">
+<title>宮崎県の4つの値の推移 2011〜2024年度・「―」の割合の灰色の線は全国の割合</title>
+<rect width="1200" height="1000" fill="#ffffff"/>
+<text x="30" y="46" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#1f2937">宮崎県の4つの値の推移</text><text x="30" y="80" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" fill="#4b5563">2011〜2024年度・「―」の割合の灰色の線は全国の割合</text>
+<text x="1170" y="46" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#1f2937">宮崎県</text>
+<line x1="30" y1="104.3" x2="66" y2="104.3" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/><text x="74" y="112" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" fill="#1f2937">県内の市町村の中央値</text><line x1="333" y1="104.3" x2="369" y2="104.3" stroke="#d55e00" stroke-width="3.5" stroke-linecap="round"/><text x="377" y="112" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" fill="#1f2937">県そのもの（県の会計）</text><line x1="659.1" y1="104.3" x2="695.1" y2="104.3" stroke="#9ca3af" stroke-width="2.5" stroke-linecap="round"/><text x="703.1" y="112" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" fill="#1f2937">全国の市町村の中央値</text>
+<g class="trend-panel">
+<text x="30" y="158" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#1f2937">財政力指数</text>
+<text x="585" y="158" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">指数</text>
+<line class="trend-grid" x1="104" y1="464.4" x2="561" y2="464.4" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="471.4" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">0.3</text>
+<line class="trend-grid" x1="104" y1="383.8" x2="561" y2="383.8" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="390.8" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">0.35</text>
+<line class="trend-grid" x1="104" y1="303.3" x2="561" y2="303.3" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="310.3" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">0.4</text>
+<line class="trend-grid" x1="104" y1="222.7" x2="561" y2="222.7" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="229.7" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">0.45</text>
+<text x="104.0" y="515" text-anchor="start" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2011</text>
+<text x="350.1" y="515" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2018</text>
+<text x="561.0" y="515" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2024</text>
+<line x1="104" y1="485" x2="561" y2="485" stroke="#4b5563" stroke-width="1.5"/>
+<path class="trend-line" d="M104.0 222.7 L139.2 238.8 L174.3 238.8 L209.5 238.8 L244.6 238.8 L279.8 222.7 L314.9 222.7 L350.1 222.7 L385.2 222.7 L420.4 206.6 L455.5 222.7 L490.7 238.8 L525.8 255.0 L561.0 238.8" fill="none" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M104.0 464.4 L139.2 464.4 L174.3 464.4 L209.5 464.4 L244.6 432.2 L279.8 416.0 L314.9 399.9 L350.1 383.8 L385.2 383.8 L420.4 367.7 L455.5 399.9 L490.7 399.9 L525.8 399.9 L561.0 367.7" fill="none" stroke="#d55e00" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M104.0 399.9 L139.2 399.9 L174.3 399.9 L209.5 383.8 L244.6 367.7 L279.8 351.6 L314.9 335.5 L350.1 319.4 L385.2 319.4 L420.4 303.3 L455.5 319.4 L490.7 319.4 L525.8 335.5 L561.0 319.4" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="561.0" cy="319.4" r="5.5" fill="#1f2937"/>
+<text x="553.0" y="307.4" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" font-weight="bold" fill="#1f2937">0.39</text>
+</g>
+<g class="trend-panel">
+<text x="615" y="158" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#1f2937">経常収支比率</text>
+<text x="1170" y="158" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">％</text>
+<line class="trend-grid" x1="689" y1="431.2" x2="1146" y2="431.2" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="438.2" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">85</text>
+<line class="trend-grid" x1="689" y1="367.4" x2="1146" y2="367.4" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="374.4" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">87.5</text>
+<line class="trend-grid" x1="689" y1="303.6" x2="1146" y2="303.6" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="310.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">90</text>
+<line class="trend-grid" x1="689" y1="239.8" x2="1146" y2="239.8" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="246.8" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">92.5</text>
+<text x="689.0" y="515" text-anchor="start" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2011</text>
+<text x="935.1" y="515" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2018</text>
+<text x="1146.0" y="515" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2024</text>
+<line x1="689" y1="485" x2="1146" y2="485" stroke="#4b5563" stroke-width="1.5"/>
+<path class="trend-line" d="M689.0 370.0 L724.2 362.3 L759.3 372.5 L794.5 339.3 L829.6 377.6 L864.8 316.4 L899.9 295.9 L935.1 273.0 L970.2 260.2 L1005.4 293.4 L1040.5 413.3 L1075.7 316.4 L1110.8 285.7 L1146.0 265.3" fill="none" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M689.0 219.4 L724.2 229.6 L759.3 290.8 L794.5 278.1 L829.6 270.4 L864.8 247.5 L899.9 234.7 L935.1 262.8 L970.2 232.1 L1005.4 239.8 L1040.5 464.4 L1075.7 278.1 L1110.8 313.8 L1146.0 265.3" fill="none" stroke="#d55e00" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M689.0 405.7 L724.2 405.7 L759.3 413.3 L794.5 341.9 L829.6 377.6 L864.8 298.5 L899.9 290.8 L935.1 219.4 L970.2 206.6 L1005.4 260.2 L1040.5 418.4 L1075.7 311.3 L1110.8 273.0 L1146.0 247.5" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1146.0" cy="247.5" r="5.5" fill="#1f2937"/>
+<text x="1138.0" y="235.5" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" font-weight="bold" fill="#1f2937">92.2</text>
+</g>
+<g class="trend-panel">
+<text x="30" y="593" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#1f2937">実質公債費比率</text>
+<text x="585" y="593" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">％</text>
+<line class="trend-grid" x1="104" y1="857.6" x2="561" y2="857.6" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="864.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">10</text>
+<line class="trend-grid" x1="104" y1="785.6" x2="561" y2="785.6" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="792.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">15</text>
+<line class="trend-grid" x1="104" y1="713.6" x2="561" y2="713.6" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="720.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">20</text>
+<line class="trend-grid" x1="104" y1="641.6" x2="561" y2="641.6" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="96" y="648.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">25</text>
+<text x="104.0" y="950" text-anchor="start" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2011</text>
+<text x="350.1" y="950" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2018</text>
+<text x="561.0" y="950" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2024</text>
+<line x1="104" y1="920" x2="561" y2="920" stroke="#4b5563" stroke-width="1.5"/>
+<line class="trend-threshold" x1="104" y1="641.6" x2="561" y2="641.6" stroke="#c62828" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="561" y="633.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#c62828">早期健全化基準 25%</text>
+<path class="trend-line" d="M104.0 836.0 L139.2 847.5 L174.3 860.5 L209.5 873.5 L244.6 883.5 L279.8 892.2 L314.9 893.6 L350.1 893.6 L385.2 895.1 L420.4 896.5 L455.5 897.9 L490.7 896.5 L525.8 893.6 L561.0 892.2" fill="none" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M104.0 755.4 L139.2 755.4 L174.3 755.4 L209.5 761.1 L244.6 778.4 L279.8 797.1 L314.9 815.9 L350.1 830.3 L385.2 843.2 L420.4 849.0 L455.5 849.0 L490.7 837.5 L525.8 836.0 L561.0 834.6" fill="none" stroke="#d55e00" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M104.0 833.1 L139.2 847.5 L174.3 857.6 L209.5 870.6 L244.6 885.0 L279.8 893.6 L314.9 897.9 L350.1 896.5 L385.2 899.4 L420.4 896.5 L455.5 897.9 L490.7 896.5 L525.8 893.6 L561.0 890.7" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="561.0" cy="890.7" r="5.5" fill="#1f2937"/>
+<text x="553.0" y="878.7" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" font-weight="bold" fill="#1f2937">7.7</text>
+</g>
+<g class="trend-panel">
+<text x="615" y="593" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#1f2937">将来負担比率が「―」の市町村の割合</text>
+<text x="1170" y="593" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">％</text>
+<line class="trend-grid" x1="689" y1="918.5" x2="1146" y2="918.5" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="925.5" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">20</text>
+<line class="trend-grid" x1="689" y1="806.0" x2="1146" y2="806.0" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="813.0" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">40</text>
+<line class="trend-grid" x1="689" y1="693.4" x2="1146" y2="693.4" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="681" y="700.4" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">60</text>
+<text x="689.0" y="950" text-anchor="start" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2011</text>
+<text x="935.1" y="950" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2018</text>
+<text x="1146.0" y="950" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="20" fill="#4b5563">2024</text>
+<line x1="689" y1="920" x2="1146" y2="920" stroke="#4b5563" stroke-width="1.5"/>
+<path class="trend-line" d="M689.0 899.4 L724.2 872.9 L759.3 852.1 L794.5 838.0 L829.6 824.0 L864.8 813.8 L899.9 813.3 L935.1 802.0 L970.2 801.5 L1005.4 794.1 L1040.5 767.1 L1075.7 740.7 L1110.8 722.7 L1146.0 726.6" fill="none" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trend-line" d="M689.0 836.3 L724.2 836.3 L759.3 771.1 L794.5 771.1 L829.6 749.7 L864.8 706.3 L899.9 685.0 L935.1 706.3 L970.2 663.0 L1005.4 685.0 L1040.5 641.6 L1075.7 641.6 L1110.8 641.6 L1146.0 641.6" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1146.0" cy="641.6" r="5.5" fill="#1f2937"/>
+<text x="1138.0" y="629.6" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="22" font-weight="bold" fill="#1f2937">69</text>
+</g>
+</svg>

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "period": {
-    "periodStart": "2026-12-09",
-    "periodEnd": "2026-12-15",
+    "periodStart": "2026-12-10",
+    "periodEnd": "2026-12-16",
     "windowDays": 7
   },
-  "inputHash": "d8fa4b2ffaee9c5323628b7dff2c17aa7a2c077632723fa9c67f71bd895ca83c",
+  "inputHash": "816b021eaebfd2157c42f341a6b7dc20e5aec4f56a3e4611f1a5533a08a5c637",
   "movements": [
     {
       "keyword": "千葉県市町村人口",
@@ -16,6 +16,15 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -91
+    },
+    {
+      "keyword": "警察 人数",
+      "targetPath": "/ranking/police-officer-count",
+      "before": 94,
+      "after": 7.75,
+      "beforeImpressions": 1,
+      "impressions": 8,
+      "change": 86.25
     },
     {
       "keyword": "看護師 給料ランキング 都道府県",
@@ -45,22 +54,13 @@
       "change": 67
     },
     {
-      "keyword": "餃子 消費量",
-      "targetPath": "/ranking/gyoza-frozen-consumption-expenditure",
+      "keyword": "京都 人口",
+      "targetPath": "/areas/26000/cities/26100",
       "before": 77,
       "after": 10,
       "beforeImpressions": 1,
       "impressions": 1,
       "change": 67
-    },
-    {
-      "keyword": "空き家が多い県",
-      "targetPath": "/municipalities/ranking/vacant-housing-rate-excluding-rental-sale-secondary",
-      "before": 71,
-      "after": 5,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 66
     },
     {
       "keyword": "空き家率都道府県",
@@ -81,22 +81,22 @@
       "change": -65
     },
     {
-      "keyword": "岐阜県 最低賃金",
-      "targetPath": "/areas/21000/labor-wages",
-      "before": 5.5,
-      "after": 69,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": -63.5
+      "keyword": "奈良県最低賃金",
+      "targetPath": "/areas/29000/labor-wages",
+      "before": 71,
+      "after": 10,
+      "beforeImpressions": 1,
+      "impressions": 2,
+      "change": 61
     },
     {
-      "keyword": "日本のコンビニの店舗数",
-      "targetPath": "/ranking/convenience-store-count-commercial",
-      "before": 70,
-      "after": 11,
+      "keyword": "漁獲量 ランキング",
+      "targetPath": "/ranking/marine-fishery-catch",
+      "before": 61,
+      "after": 1,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 59
+      "change": 60
     }
   ],
   "verdicts": [],

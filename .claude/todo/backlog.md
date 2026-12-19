@@ -64,8 +64,20 @@ updated: 2026-12-15
 - **統合対象** MUNI-KOSODATE-RANKING-01
 - **観測 (2026-12-18)** npm run muni:pref-waves (GSC 2026-W49) の現状: pilot 10 指標 470 ページは表示 35,203 (1 ページあたり 74.9。全国版は 55.2) だが、台帳 data/municipalities/catalog/prefecture-ranking.json に本番へ出た日 (releasedAt) が無く、4 週の判定に入れない (state: released-no-date)。wave-1 の 90 指標 4,230 ページは表示 0 で、2027-01-04 以降の週の写しで判定。順番待ち 461 指標。pilot の公開日をデプロイの履歴から確かめて台帳に入れれば判定できる
 - **観測 (2026-12-18)** 2026-12-18 オーナー決定で 4 週ごとの段階をやめ、順番待ちの 461 指標を wave-2 として全部出す設定にした (台帳の status を released。21,667 ページ。本番に出るのは次のリリース)。先行 10 指標の公開日を台帳に入れた: 2026-10-28 (リリース PR 1193 のマージ日。GSC の W44 の写しに県内ページ 190 行が出ていることと合う)。これで pilot の判定は expand (1 ページあたり表示 74.9、全国版 55.2)。リリース後に wave-2 の releasedAt を入れる
+- **観測 (2026-12-19)** 2026-12-19 オーナー決定: wave-2 (461 指標・21,667 ページ) を次の本番リリースに含める。解説 JSON は 460/461 指標にあり、無いのは movers-in だけ。本番に出た日に台帳 data/municipalities/catalog/prefecture-ranking.json の wave-2 に releasedAt を入れ、npm run muni:pref-waves で 4 週の判定が始まることを確かめる
 
 ## 🟡 中 — 2〜3ヶ月以内
+
+### [LOCAL-FINANCE-CITY-TREND-01] 市区町村の財政のページに、照合済みの値から推移の図を出す
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-19] [領域:データ]
+
+- **担当工程** [M] `snapshot-exporter` 照合済みの市区町村の財政 5 指標 (R2 `app/stats/<key>/cities.json`) から、県ごとの市区町村の推移の小さな派生ファイルを作る生成スクリプトを書き、手元で 1 県分を作る。
+- **起点**: #1389。県の財政のページ (`/areas/<県>/local-finance`) の 4 比率には 2020〜2024 年度の推移と 47 都道府県の中央値の破線を入れた。市区町村のページ (`/areas/<県>/cities/<市区町村>/local-finance`) には推移の図が無い。
+- **入れない理由 (2026-12-19 実測)**: ① サイトが持つ市区町村の決算カードの写し `apps/web/public/finance-cards/cities/*.json` は将来負担比率の「―」を 0 で持つ (2024 年度 946 団体)。照合済みの値と比べると、泊村の 2020 年度の経常収支比率 (0 と 39.4)、鴨川市・水上村・座間味村の 2023 年度の実質公債費比率が食い違う。この写しで図を描かない。② 照合済みの R2 の cities.json は 1 指標 4〜14 MB で、市区町村のページごとに読むとサーバーの CPU が重い。
+- **次**: `LOCAL-FINANCE-METRICS-01` の取り込みが本番に入ったあと、県ごとの推移の派生ファイル (R2 の regenerable) を作り、市区町村のページにその町・同じ類型の中央値・全国の中央値の線を出す。`public/finance-cards/cities` の写しは、使う所が無ければ消すか、照合済みの値から作り直す。
+- **禁止**: 照合していない写し (`public/finance-cards/cities`・`similar-averages.json`) の値を画面に出さない。
+- **完了条件**: 市区町村の財政のページに、照合済みの値からの推移の図が出て、localhost で 1 団体の値を原典と照らした記録がある。
+- **観測 (2026-12-19)** 2026-12-19 オーナー判断: 2022 年度までの図を先に出さず、LOCAL-FINANCE-METRICS-01 の取り込みが本番に入ってから、2024 年度までの照合済みの値で作る。
 
 ### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
@@ -94,15 +106,18 @@ updated: 2026-12-15
 - **担当工程** [S] `open-data-curator` リリース後に `open-data-source-archive.yml` を `soumu-local-finance` で起動し、`data/open-data/snapshots/` に 9 データセットの sha256 が書かれたことを確かめる。
 
 - **起点**: #1389 の照合 (`data/reviews/analyses/2026-12-18-local-finance-verification.md`)。サイトの市区町村の財政 5 指標は e-Stat の社会・人口統計体系が出どころで 2022年度まで、特別区 23 区は財政力指数と実質収支比率が無い。決算カードは令和6年度、健全化判断比率は令和7年度まで公表済みで、2022年度の値は全件一致した。
-- **判断**: ① 2023年度以降を決算カード (と基礎数値) から足して、出どころの違う年を 1 つの指標に混ぜるか、別の指標にするか ② 特別区を足すか。
-- **次**: 原典を private R2 に保存 (上の担当工程。workflow は main から動くのでリリース待ち) → 判断に沿って `ingest-settlement-card.mjs` の stage から R2 `app/stats/<metric>/cities.json` へ書く経路を作る (書き込みは R2 の正本の上書きなので承認が要る) → 毎年の公表を検知する仕組みを、既存の公表暦か source-watch に 1 行足す。
+- **判断 (2026-12-19 オーナー)**: ① 同じ指標に 2023・2024 年度を足す (都道府県の財政 4 指標も同時に)。出典は年を添えて表示する。② 特別区は未決。取り込みは 2022 年度までの公開値の扱いに合わせ、財政力指数・実質収支比率を null のままにしている (足すならオーナー判断)。
+- **済**: 取り込みの経路 (`packages/ops/src/open-data/ingest-local-finance-years.mjs`・`external-metric-ingest.yml` の `local-finance-years`) と、e-Stat の再取り込みが足した年を消さない補完 (`supplementalSources` の `retained-published`)。9 指標の定義は 2024 年度まで。手元の原本で 9 ファイルを作り、事前の差分と全行一致・上げる前の検査 PASS。
+- **次**: main へ出たあと ① `open-data-source-archive.yml` で決算カード 3 年度・基礎数値 2 年度を保全 (snapshots に sha256) ② `external-metric-ingest.yml` を `local-finance-years`・dry run で起動して差分を確認 ③ オーナー承認後に dry_run=false (R2 の正本の上書き) ④ 毎年の公表の検知を公表暦か source-watch に 1 行足す。2025 年度の健全化判断比率 (公表済み) を足すかは別判断。
 - **禁止**: 照合 (基礎数値・前年度カード) を通らない値を書かない。既知の誤り 3 件以外の食い違いで止まる取り込みの判定を緩めない。
 - **完了条件**: 市区町村の財政 5 指標の最新年度が原典の公表と同じ年度になり、取り込みの照合が PASS の記録を残している。
 - **起票元** #1389
+- **観測 (2026-12-19)** 2026-12-19 オーナー「推奨案で全部進めて」: 取り込み (#1400) と県の推移の図 (#1402) は develop に入った。本番は翌日 (2026-12-20) 以降のまとめたリリースで出す。特別区の財政力指数・実質収支比率は null のまま、2025 年度の健全化判断比率は今は足さない。main に出たら保全 → dry run → 承認 → 本実行の順。
 
 ### [LOCAL-FINANCE-KDP-01] 議員向けの地方財政の本 (共通の基礎と県別版) と、サイトの入口を作って出す
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-18] [領域:商品] [待ち:承認] [待ち:判断]
 
+- **検査 2026-12-19** develop de79407d3 で `node .claude/scripts/lib/check-maintenance-debt.cjs --baseline` が `[SITE_IDENTITY_LITERAL] .claude/scripts/analysis/local-finance-book.ts:316` で失敗。生成処理側で固定URLを共通設定 SITE.origin に寄せ、リンク先が不変かつ同検査が通ることを確認する。 [CI 50413528904](https://github.com/uruhayato373/stats47/actions/runs/50413528904) では同じ生成元が `node packages/area/scripts/check-area-year-entrypoint.mjs`（県コード・県数の直書き）と `node .claude/scripts/lib/check-datasets.mjs`（358行の固定パス、K-S1-17 の data/facts.json と links.json の配置）でも失敗。共通の地域関数と台帳の参照・保存規約にそろえ、3検査で再確認する。
 - **担当工程** [M] `kindle-publisher` 共通の基礎 9 章のうち 1 章を書き下ろし、書き下ろし比率の検査に通す。
 
 - **起点**: issue [#1389](https://github.com/uruhayato373/stats47/issues/1389) と追記 (県別版・原典の保存・毎年の改訂)。
@@ -113,12 +128,13 @@ updated: 2026-12-15
 - **完了条件**: 共通の基礎と試作 1 県の原稿が書き下ろし比率の検査を通り、EPUB が生成でき、オーナーが出版の可否を判断できる状態になる。
 - **起票元** #1389
 - **観測 (2026-12-18)** 2026-12-18 オーナー判断で試作に兵庫県を加え 4 県 (北海道・長野・埼玉・兵庫)。兵庫県の章は公開値と全国・同じ型との比較の事実だけ、県そのものは数字の位置まで、「本人の確認が要る」と印を付けてほかの県より先に公開・出版しない (設計案の兵庫県の節)
+- **観測 (2026-12-19)** 2026-12-19 全国版1冊に組み直し、K-S1-17 の原稿下書き全15章・図6・47県の要約・導線(links.json・入口ページ案・QR14)を develop へ。書き下ろし比率100%・58,179字。残り: 書き下ろし章の図がEPUBに同梱されない(build-book.ts は blog 章の画像だけ詰める)・カタログ未登録(題・価格・表紙・design はオーナー判断)・兵庫県の節の本人確認・入口ページの実装と公開承認
 
 ### [REGIONAL-AD-YIELD-01] 市区町村ランキング・地図・調査ページの広告収益を分け、公開時期別に集客を比較する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-18] [領域:サイト]
 
 - **観測** 2026-12-18。packages/ops/src/metrics/page-type.mjs の classifyPageType で /municipalities/ranking/total-population と県内版、/survey/census、/geo/population-flood-risk がすべて other。根拠は data/reviews/analyses/2026-12-18-regional-coverage.md。
-- **担当工程** [M] ga4-analyst が旧分類を再集計できる内訳を追加。全国市区町村・県内市区町村・GIS・調査別を分け、同期間の広告収益とPVを週次保存。実公開日と同時期の未拡充群を使い、検索流入と公開後28日・56日の収益差を読めるようにする。
+- **担当工程** [M] `ga4-analyst` 旧分類を再集計できる内訳を追加。全国市区町村・県内市区町村・GIS・調査別を分け、同期間の広告収益とPVを週次保存。実公開日と同時期の未拡充群を使い、検索流入と公開後28日・56日の収益差を読めるようにする。
 - **停止条件** 旧集計の遡及按分、未収録のゼロ補完、国内PVと全世界収益の混用、対照のない増分の断定をしない。
 - **完了条件** パス別テストで重複なし、旧分類へ合算可能、週次集計と管理画面で期間・母数・欠測が一致。過去の履歴を壊さない。
 - **観測 (2026-12-18)** 掲載面 (ページ種別の内訳 19 区分) を足した。分類は packages/ops/src/metrics/page-type.mjs の classifyPageSurface で、親のページ種別は classifyPageType と必ず一致する (page-surface.test.mjs で固定。ページ種別とその履歴・収益の重みは変えていない)。週次は fetch-adsense-page-types が同じ GA4 の行から snapshots/<週>/page-surfaces.csv を書き、metrics:digest が data/adsense/history-page-surfaces.csv と LATEST.md の節を作る。過去は按分せず GA4 から同じ窓で取り直した (--surfaces-only。W43〜W49)。W45〜W49 は種別ごとの差 0、W43・W44 は 11-12 のテーマの分類変更より前の記録なので地域とテーマの間で差が出る (記録は書き換えていない)。W46〜W49 の実測: 合計 3,761.98 円のうち全国市区町村ランキング 363.39 円 (5,690 PV)・県内市区町村ランキング 244.12 円 (2,684 PV)・調査 46.23 円 (834 PV)・GIS データ 22.90 円 (444 PV)・GIS 分析 2.59 円 (651 PV・広告の表示 59 回)・市別テーマ 0 円 (160 PV・広告の表示 0 回。原因は未確認)。残り: 管理画面への表示、GSC の検索実績を同じ掲載面で集計、公開日 (公開バッチ) 別の 28 日・56 日の比較、CI の定期実行で page-surfaces.csv が書き戻されることの確認
@@ -128,7 +144,7 @@ updated: 2026-12-15
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-18] [領域:データ]
 
 - **観測** 2026-12-18。packages/estat-api/src/catalog/normalize.mjs の has47Pref は同一軸の一致40件が閾値。0004065579 cat03 の01000は全産業でも県コード47個一致、0004069458 は品目・年・地域の複合軸。小地域7,535表は通常一覧と別。根拠は data/reviews/analyses/2026-12-18-regional-coverage.md。
-- **担当工程** [M] estat-researcher が上の2表と住民移動0004044331で地域名・コード対応と複数軸を検証。data-ingester が候補と47県実数充足を分け、通常・searchKind=2・ファイル名簿の母集団、更新日差、廃止候補を別々に出す。0004026922 の旧表を次版へ自動で切り替えない。
+- **担当工程** [M] `estat-researcher` 上の2表と住民移動0004044331で地域名・コード対応と複数軸を検証。data-ingester が候補と47県実数充足を分け、通常・searchKind=2・ファイル名簿の母集団、更新日差、廃止候補を別々に出す。0004026922 の旧表を次版へ自動で切り替えない。
 - **停止条件** 地域の意味や単位・時点を確定できない表は保留。全表の値取得や無断公開はしない。
 - **完了条件** 偽陽性・コード重複・2軸・複合軸の回帰試験が通り、区分別の掲載差と再調査件数を再計算できる。
 - **観測 (2026-12-18)** 地域判定を直した (packages/estat-api/src/catalog/normalize.mjs の summarizeMeta)。has47Pref は「47 県の比較軸と確かめた」ときだけ真 (県コード 40 以上 + コードと正式な県名の組 40 以上 + 重複なし + 地域を表す軸名 + 地域軸が 1 つ)。候補は regionStatus (confirmed / candidate / none) と regionReasons (軸ごとの理由) に残し、カタログの索引にも保存する (catalog.mjs。既存の索引は次の更新から入る)。areaKind は市区町村の表を従来どおり municipality に保ち、県の候補は prefecture-candidate。実物のメタで確認 (getMetaInfo): 0004065579・0004065580 は産業分類の軸が県コード 47 個と一致するが名称の組は 0 で none、0004069480・0004069479・0004069458 は複合軸の候補 (分類名に県名 47)、0004044331 は移動前と移動後の 2 軸で候補、0004026922 は getMetaInfo が応答なし (後継へは切り替えていない)。取り込み中の 222 表を修正の前後で比べた: 確認済みのまま 156、市区町村のまま 33、none のまま 13、取得できず 4、県の候補へ変わったもの 16 (うち旧判定が真だったのは 3 表: 0003423613 人口移動の 2 軸・0004005665 本所所在地の軸と地域の 2 軸・0003130816 港湾の軸)。この 3 表を使う 16 指標は areaAxis を宣言していないので、表の写しと棚卸し (estat-table-snapshot / estat-table-inventory。手動の道具) は県の軸を持たない表として扱う。残り: 16 指標に areaAxis を宣言する、通常・小地域 (searchKind=2)・ファイルの 3 つの母集団の件数を別々に出す、34,879 表の候補を regionStatus で再判定する (カタログの次回更新で新しい項目が入ってから)
@@ -274,6 +290,7 @@ updated: 2026-12-15
 ### [ADSENSE-AUTOADS-TOP-CLS-01] 上部広告の設定変更後にスマホの表示ずれと収益を検証する
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
 
+- 12-19 公開後の[実広告検査](../../data/reviews/analyses/2026-12-18-ui-ux.md)。スマホ8条件すべて配信あり、見出し上の自動枠0、CLS最大0.03467。12-18付PSIも19件すべて0.1以下。設定変更日の確認が先で、UI公開日を除外設定日に流用しない。PCは追従の境界確認済み、追従枠自体の配信は未確認。
 - **担当工程** [S] `performance-auditor` ADSENSE-AUTO-TOP-CLS-01の設定日記録後、同じ期間のスマホCLSと収益の基準を固定。
 - **分担** 設定変更とその可否は ADSENSE-AUTO-TOP-CLS-01 だけで扱う。変更日が確認できるまで測定を開始しない。以下の設定前の記録を基準にする。
 - **12-15 再確認** `sed -n '9,31p' data/psi/LATEST.md` の12-12スマホ19件全てでCLSが0.1超、8件でLCPが2.5秒超。ADSENSE-AUTO-TOP-CLS-01 と同じ設定・測定を二重に行わない。見出しのずれを除いた後も総人口のLCPが遅ければ最大描画要素を別に特定する。検索減との因果は未確認。
@@ -315,6 +332,8 @@ updated: 2026-12-15
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 - **観測 (2026-12-18)** 2026-12-18: 定例は launchd ではなく Claude のスケジュール済みタスク (stats47-daily・stats47-weekly-review-2) に移ったので、launchd の登録はもう要らない。キーチェーンの stats47-measurement-gsc の ID 違いは、GSC が自動ログインをしないので管理画面では要対応に出さない。使わないなら消してよい
+- **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が専用 clone /Users/mini/stats47-measurement に .env.local が無く 'R2 authentication unavailable' で落ちた。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
+- **観測 (2026-12-19)** 2026-12-19 訂正: 同日の estat-ssds の失敗は移行が原因ではない。12-17 に足した非公開 R2 を読む段が初回から認証を持たなかったため。原因と対策は ESTAT-TABLE-SNAPSHOTS-01 に記録した
 
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト] [待ち:承認]
@@ -471,6 +490,8 @@ updated: 2026-12-15
 - **停止条件**: パスワード・2 段階認証・CAPTCHA を自動で通さない。欠測を 0 円で埋めない。main へのマージと本番デプロイをタスクから行わない。
 - **完了条件**: 管理画面のホームで週次収益と有料購入が金額と件数で出る週があり、土曜のタスクがレビューと計画の保存まで 1 回通った。
 - **変更 (2026-12-17)** AdSense の明細は 11-28 まで (12-05 取得)。W50 の取得分がまだ明細に入っていない。12-19 の土曜のタスクの後に、11-30 までの延びと、レビュー・計画の保存まで通ったかを確かめる
+- **観測 (2026-12-19)** 2026-12-19 W50: KPI ツリーは NSM を 1101・ok と出し、週次メトリクス要約は楽天の週の記録が 12-02 から更新されず (17 日・上限 10 日) 判定不能。楽天の認証付き取得は pass・rows=9 なのに週の収益に入らない
+- **観測 (2026-12-19)** 2026-12-19 原因の切り分け: (1) 楽天の月次台帳 data/affiliate/rakuten-results.json は 12-02 観測のまま (日別明細 data/revenue/daily/rakuten-2026-12.json は 12-18 まで取れている)。collect.mjs は台帳を capture で保管庫へ送るだけで、git へ戻す restore.mjs は CI の fetch-metrics-weekly.yml が gsc にしか呼ばず、Mac の measurement-collect-local.sh の commit_records も data/affiliate を git add しない。A8 の a8-results.json も 11-29 から同じ形。直し方は fetch-metrics-weekly に rakuten・a8 の restore を足すか、commit_records に 2 台帳を足すかの判断が要る。(2) W50 の週次収益の総額を判定不能にしたのは楽天ではなく、GA4 アフィリエイトの取得 (affiliate-ga4-weekly.yml) が 12-03 に廃止されて最終観測 11-28 のまま上限 10 日を超えたため。廃止した取得元を総額の条件から外すかは収益の契約の判断
 
 ### [OPENDATA-ARCHIVE-01] e-Stat 外の原本を非公開 R2 に一度だけ固定し、共通スキーマ経由で展開する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:データ] [待ち:判断]
@@ -906,6 +927,7 @@ updated: 2026-12-15
 - **別のカードで決めるもの**: 同じ記事が別 URL に複数回公開されている 8 組は `NOTE-PUBLISHED-DUPLICATES-DECISION-01`。
 - **完了条件**: 1〜3 の操作が済み、`npm run weekly:audits -- --only note-circulation` で `missing_magazine_membership` が 0 件、ハッシュタグの `--audit-only` で `draft_blocked` が 0 件。4 は決めた内容を、足すなら指標のカードに、足さないならこの行の削除で記録する。
 - **4. 指標を足すか決める (2026-11-24・旧 REFERENCE-EXPANSION-NOTE-01 の ③)**: `b-ref-dev-a05`・`a09`・`a15`・`a40` は問いが求める指標 (子育て世帯の貧困率・通学時間と進学率・最新年の貯蓄・自家用車で通う人の割合) が無く、答えの一部を「このデータでは判断できない」としたまま公開した。
+- **観測 (2026-12-19)** 2026-12-19 週次監査: note-product-cards が FAIL 31 件 (有料noteカードの更新が未適用 21・家計調査の有料記事 n554a047cf5be を指すカードが無い 10。12-12 も 31 件で同じ)。note-circulation は errors 0 / warnings 127 で gate が落ちる (サイトへのリンク 343/360・関連 note 322/360・マガジン 207/360、12-12 も 127)。どちらも公開中の note 記事の編集が要るので承認と note の画面の操作待ち。ログ .local/weekly-audits/2026-12-19/note-{product-cards,circulation}.log
 
 ### [NOTE-FIGURE-ROLLOUT-01] 公開中の note 記事の図を共通の型へ差し替える
 タグ: [コンテンツ品質] [種類:改善] [実行:別環境] [起票:2026-11-05] [領域:チャネル] [待ち:ログイン] [待ち:判断]
@@ -948,6 +970,7 @@ updated: 2026-12-15
 - **道具の癖**: `update-published-navigation.mjs` は途中で止まると下書きが残り、次の実行が止まる。文言の置き換えは dry-run の `wouldRewriteDatasetWording` で見る。
 - **完了条件**: 採点が週次で更新され、59 点以下の記事が 0 本になり、「元データ」カードの扱いが決まって台帳で確かめられる。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開。理由: 台帳の再検証と dry-run の差分確認つき
+- **観測 (2026-12-19)** 2026-12-19 週次監査 note-published が 360 本中 231 本を取得できず台帳を更新しなかった (取得の故障)。ログ .local/weekly-audits/2026-12-19/note-published.log
 
 ### [PPTX-RANK-ORDER-01] 商品パックの PowerPoint で「上位 10」の棒グラフの 1 位が一番下に並ぶ
 タグ: [収益化] [種類:不具合] [実行:対話] [検証:npm run test:run --workspace=@stats47/product-factory] [起票:2026-10-28] [領域:商品] [待ち:ログイン]
@@ -1190,6 +1213,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 公開中の鶏肉の記事の「7,300g以上」は 7,299.6g の丸めで正しくは以上でない。食の 3 品の記事の「西日本の県は熊本だけ」も要確認。どちらも差し替えのときに直す
 - **観測 (2026-12-17)** #1355 の原因を全記事の図 979 件で探し、同じ食い違いがもう 1 件あった: 公開中の prefectural-debt-future-burden の図 data/burden-score-top-bottom は、見出しが「将来負担スコア 上位10・下位10」なのに、絵と source.json は地方債現在高の割合 (local-debt-current-ratio、2026-06-23 生成)。次: 本文の将来負担スコアの定義から図を作り直し、審査の後に公開の承認を取る。完了条件: 図・データ・source.json・本文の上位が一致する
 - **観測 (2026-12-17)** 市区町村ランキング manufacturing-shipment-amount の解説と FAQ (R2 の ai-content.json) が、対象を「従業者4人以上の事業所」と書いている。2021 年以降の値は全事業所が対象。次: 解説と FAQ の該当の文だけを直し、R2 の上書きの承認を取る
+- **観測 (2026-12-19)** 2026-12-19 週次監査 blog-remediation の chart-axes が 0 → 4。公開中の散布図 4 枚に source.json の axes が無い (fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter・manufacturing-strength-factory-size/workforce-productivity-scatter・vacant-houses-population-decline の population-vs-abandoned-vacancy-scatter と population-vs-rental-vacancy-scatter)。ほかに low-birthweight-rate-prefecture-gap の時系列の図 1 枚が指標の今の値と違う。直すには generate-article-charts で作り直して R2 の記事データを上書きする (承認が要る)。再現: npx tsx .claude/scripts/blog/audit-chart-axes.ts
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1235,6 +1259,7 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 2026-12-18 夕: develop の検査に Ops Package Tests・Lib Contracts・Critical Coverage の 3 段を足した (f4b15c3d8。CI 上での実走は次の develop の run で確かめる)。R2 に書く workflow は同じ直列の枠で待ちが 1 件しか残らず、外部指標の取り込みを 2 本続けて起動したら、デプロイが起動した data-refresh (run 50276119043) が押し出されて打ち切られた。続けて起動するときは前の run が始まってからにする
 - **観測 (2026-12-19)** 2026-12-19: main への PR #1395 が Repository Hygiene で落ちた (run 50401696954)。夜間の自動コミットが書いた 2 ファイルが 1 MiB の上限を超えた: data/ga4/snapshots/2026-W50/related-articles.csv 1,252,189 バイト (W48 5,248 行→W50 8,772 行)、data/ranking/color-policies/policies.json 1,188,766 バイト (6,317 行。指標の拡充で増えた)。どちらも増え続ける。恒久策の候補は、色の方針を分割するか R2 に置く、関連記事の計測を集計してから保存する。再現: node .claude/scripts/lib/check-repo-hygiene.cjs --baseline。別件: PR の先頭が [skip ci] の自動コミットのとき pr-skip-ci-head-guard は success で終わったのに品質検査を起動しなかった (12-18・12-19 の 2 回)。別件: expansion-withdrawn のテストは CI でだけ台帳に withdrawn の空配列が入っていて落ちた (618ae9c7f で欄の有無に依らない形に直した。CI でだけ入る理由は未確認)
 - **観測 (2026-12-19)** 2026-12-19 オーナー決定: 上限を超えた 2 ファイル (related-articles.csv W50・color-policies/policies.json) を repo-hygiene-baseline に足してリリースを通す。恒久の直し (色の方針の分割か R2 への移動、関連記事の計測の集計) が済んだら一覧から外す。週次の csv は週ごとに別のパスになるので、W51 でも同じ指摘が出る見込み
+- **観測 (2026-12-19)** 2026-12-19 PR #1406: 先頭が [skip ci] の記録コミット (0745d719b) のとき、pr-skip-ci-head-guard は pr-quality-check を workflow_dispatch で起動した (run 50437934187)。ただし workflow_dispatch の run が同じ SHA に Code Quality Check の成功を 2 本付けても (check run 155634239250・155639651810)、PR は BLOCKED のままで gh pr merge が通らなかった。branch protection の必須は contexts ["Code Quality Check"]・app_id 15368、strict false、レビュー必須なし。12-18 の #1392・12-19 の #1395 も、マージできたのは pull_request で起動した run が通ったあとだった。guard の冒頭の「起動した run は…手で push し直さなくてもマージできる」は実 CI では成り立っていない。再現: gh api repos/uruhayato373/stats47/pulls/1406 -q .mergeable_state。別件: 手動の dispatch を重ねると同じ concurrency の枠で先の run が打ち切られる (12-19 に私が 1 回起こした)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1551,6 +1576,7 @@ updated: 2026-12-15
 ### [MEDIA-AFFILIATE-RELEASE-01] 媒体別画像と記事別アフィリエイト監査を公開まで完了する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx .claude/scripts/ads/audit-affiliate-relevance.ts --check] [起票:2026-09-17] [領域:広告] [待ち:承認]
 
+- 12-19 [今回の公開検査](../../data/reviews/analyses/2026-12-18-ui-ux.md)。週次指摘の48記事の図表と3記事の暗色画像は通常URL124点を照合済み。次の週次で再発したキーだけ再点検。全ブログのモバイル専用版とnoteは別範囲。
 - **担当工程** [S] `affiliate-manager` 承認後に対象1記事の媒体画像と広告関連性の監査を再確認。
 - **2026-12-04 前提の変更**: アフィリエイトは停止中。記事ごとのアフィリエイト監査は進めず、画像の部分だけ残す。
 
@@ -1721,6 +1747,7 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 2026-12-18 未照合だった候補 48 件の値の突き合わせ (e-Stat の値・47 県): 同じ値 19 = 採用しない (実質収支比率 #D01102・経常収支比率 #D01401・財政力指数 #D0110101、消費者物価の変化率 C5115〜C5128 の 13 件、人口増減率 #A05111・自然増減率 #A05221・人口性比 #A02105)。違う値 7 = 別の指標 (在庫変動 名目 C131302、財貨・サービスの移出入 純 名目 C1314 — どちらも相手の既存は isActive:false の基準違い、国保の診療費 J4105、高齢者対応型共同住宅の非木造 H140320、題名が算式の人口増減率 #A05101・自然増減率 #A05201・人口性比 #A02101 — 既存と微差で、読者には同じ指標に見えるので採用は勧めない)。判定できない 22 = 年が重ならない旧系列 20 (火災保険の 1 年版 6 は 2016 年まで・病院報告の看護師 6 は 2016 年まで・地域差指数 C5301/C5303 は 2009 年まで・預貯金系 4 は 2014 年まで・家族従業者 F2503 は調査が別・貸家用 H380413 は 2018 年まで)、相手が無い 2 (県民総所得 実質 C1408、現住居以外の所有住宅 主世帯 H380510)。次に定義にできるのは国保の診療費 J4105 と高齢者対応型共同住宅の非木造 H140320。旧系列を載せるかはオーナー判断
 - **観測 (2026-12-18)** 2026-12-18 夕: PR #1392 を main へマージし、新しいランキング 1,994 ページを本番に出した (標本で 200 を確認)。県の特徴の件数の不足で全県を止める決まりを外した (8a7e55633・オーナー決定)。放課後児童クラブ 2 指標と配偶者暴力相談の値を external-metric-ingest で R2 に入れた (後者は workflow に選択肢を足した c0545e594)。別の指標と確かめた 2 件 (J4105・H140320) を定義にし、作り直しの 1 コマンド (metrics:regen-derived) と取り下げ台帳 (withdrawn) を develop に入れた。追加 32 指標の値は data-refresh run 50277441171 で取り込み中。値が入ったあとの公開は次の main リリースが要る
 - **観測 (2026-12-18)** 2026-12-18 夜: data-refresh run 50277441171 が最後まで成功 (取得 ok=53 fail=0。派生の作り直しも通り、静岡の件数の不足は警告だけで R2 へ書いた。issue #1390 は自動で閉じた)。sync-ranking-keys は走らないので公開の一覧を手元で作り直し、37 件を加えて develop に入れた。本番に出すのは次の main リリース
+- **観測 (2026-12-19)** 2026-12-19: PR #1395 を main へマージし (dab33c6a)、デプロイ run 50406741075 が成功。新しい 37 ページを本番で全件開き、37 件とも 200。残り: 検査済みの候補 約 1,961 件の展開、古い系列 22 件の採否 (オーナー判断)、registry を 1 つの JSON にする枝 (worktree-agent-ab1ffa926fe4fa8d1) の採否
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run validate:config --workspace=@stats47/data-configs] [起票:2026-09-16] [領域:サイト] [待ち:承認]
@@ -1754,6 +1781,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 本文の表の数が古い。12-17 の照合では 166 表が確認済みだった
 - **観測 (2026-12-17)** 正規の関数 (collectReferences) で数えると、使っている表は 216、写しの無い表は 51。内訳: いま取り込める主な出典の表 18 (港湾 4・意匠と特許 3・人口移動 2・給与と勤続 2・ジニ係数 2・負債・公民館・中絶・乳牛・フェリー)、前の年を継ぎ足す表 22 (2025 年国勢調査など。公開中の値が次のリリースと data-refresh の後に変わるので、照合はその後)、調査の固有の取得を通る表と目録の無い表 11。写しの書き込み先 estat-tables/ は正本の区分 (authoritative) の非公開 R2
 - **変更 (2026-12-17)** 残る 51 表の写しは、非公開 R2 の正本 (estat-tables/) への書き込みが要る。22 表は次のリリースと指標の取り直しの後でないと照合できない
+- **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が ❌。a6032246e (#1382・12-17) で監査に足した audit-ssds-observations.mjs が非公開 R2 の表の写しを読むが、Mac の週次監査の専用 clone (/Users/mini/stats47-measurement) には wrangler のログイン (~/.wrangler・~/Library/Preferences/.wrangler とも無し) も S3 の鍵の環境変数も無く 'R2 authentication unavailable' で落ちた。12-12 は段が無かったので通っていた。直すには clone に R2 の読み取り権限を渡す (オーナーの作業) か、この段を R2 secrets のある CI に移す。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト] [待ち:承認]
@@ -1772,6 +1800,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 公開待ち 14 本の品質ゲートと審査記録を照合した。14 本とも blocker 0・PASS。審査記録の SHA-256 と今の本文が違うのは automotive-industry-transformation-map・livable-prefecture-composite-ranking・chicken-consumption-quantity・food-trio-prefecture-map の 4 本で、公開の前に差分の再審査をする (published を true に戻した値が記録と一致する本は再審査不要)。per-capita-income-gap は検索語の重なりの確認が先
 - **観測 (2026-12-17)** 審査記録と本文が違っていた 4 本 (automotive・livable-prefecture・chicken・food-trio) を公開 R2 の値から再計算して審査し直し、4 本とも PASS (BLOCK・MAJOR 0)。公開の前に直せる MINOR: chicken の「牛肉も年7,300g以上」は大分が 7,299.6g、food-trio の「西日本の県は熊本だけ」は九州・中国・近畿に限る。per-capita-income-gap は GSC 12-13 週に検索語の重なりを確かめてから出す。年の古い記事の残りは是正キュー (data-refresh の段) が週次で扱う
 - **変更 (2026-12-17)** 差し替え稿 14 本はすべて審査 PASS・検査 0 件で、残りは公開 (R2 の記事の上書き) の承認
+- **観測 (2026-12-19)** 2026-12-19 note の公開記事の採点 (node .claude/scripts/note/audit-note-published.mjs --check) で stale_year が 6 本になり、上限 3 本を超えた。台帳 data/note/published-audit-latest.json (ef20cbc86)
 
 ### [CI-SKIPCI-HEAD-BLOCKS-PR-01] 自動コミットが develop の先頭に積まれるたびに develop→main の PR の必須検査が外れる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-09] [領域:管理] [待ち:承認]

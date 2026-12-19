@@ -98,3 +98,12 @@ test("gh issue create に渡すカスタムラベルは同じ workflow で ensur
     `gh label create で ensure されていないラベルがある (アラートが飛ばなくなる):\n${violations.join("\n")}`,
   );
 });
+
+test("連続公開では検査とアラートが同じ配信コミットを参照する", () => {
+  const source = fs.readFileSync(path.join(ROOT, ".github/workflows/post-deploy-smoke.yml"), "utf8");
+  const ref = "${{ github.event.workflow_run.head_sha || github.sha }}";
+  const checkout = source.split("- name: Setup Node.js")[0];
+  assert.ok(checkout.includes("github.event.workflow_run.head_repository.full_name == github.repository"));
+  assert.ok(checkout.includes("ref: " + ref));
+  assert.ok(source.includes("HEAD_SHA: " + ref));
+});

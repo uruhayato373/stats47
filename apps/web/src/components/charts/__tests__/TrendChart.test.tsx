@@ -80,3 +80,32 @@ describe('TrendChart (axis="none") pointer interaction', () => {
     expect(slider.getAttribute('aria-valuenow')).toBe('2023');
   });
 });
+
+/**
+ * 比べる基準の線 (都道府県の財政の比率と 47 都道府県の中央値など)。基準が線の範囲の外にあっても
+ * 同じ縦軸で読めるように範囲へ含め、どの破線が何かを読み上げで伝える。
+ */
+describe('TrendChart referenceSeries', () => {
+  it('基準の破線を描き、縦軸の範囲に基準の値を含める', () => {
+    const { container } = render(
+      <TrendChart
+        axis="years"
+        points={[{ year: 2023, value: 10 }, { year: 2024, value: 11 }]}
+        referenceSeries={{ label: '47都道府県の中央値', points: [{ year: 2023, value: 20 }, { year: 2024, value: 21 }] }}
+        label="兵庫県"
+        unit="%"
+      />,
+    );
+    const svg = container.querySelector('[data-chart="trend"]')!;
+    expect(svg.querySelector('[data-series="reference"]')?.getAttribute('d')).toBeTruthy();
+    expect(Number(svg.getAttribute('data-domain-max'))).toBeGreaterThanOrEqual(21);
+    expect(svg.getAttribute('aria-label')).toContain('破線は47都道府県の中央値');
+  });
+
+  it('基準を渡さなければ破線を描かない', () => {
+    const { container } = render(
+      <TrendChart axis="years" points={[{ year: 2023, value: 10 }, { year: 2024, value: 11 }]} label="兵庫県" />,
+    );
+    expect(container.querySelector('[data-series="reference"]')).toBeNull();
+  });
+});

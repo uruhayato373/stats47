@@ -40,7 +40,7 @@ SEO と家計調査は特定のページ種別に結べないので、並べ替�
 |---|---|---|---|
 | ランキングの追加 | `/ranking/*` | `.claude/skills/management/expand-rankings/SKILL.md` | ranking-expander |
 | ブログ記事 | `/blog/*` | `.claude/skills/blog/plan-article-queue/SKILL.md` → `draft-from-trend` | article-writer |
-| 市区町村 | `/municipalities/ranking/*` (分類は「その他」) | `MUNI-AI-CONTENT-EXPAND-01` の経路 (`generate-municipality-ranking.ts`) | ranking-content-author |
+| 市区町村 | `/municipalities/ranking/*` (分類は「その他」) | `MUNI-PREF-RANKING-WAVES-01` の経路 (`generate-municipality-ranking.ts`) | ranking-content-author |
 | テーマページの説明 | `/themes/*` | `.claude/skills/theme/optimize-themes/SKILL.md` | theme-designer |
 | 都道府県のページ | `/areas/*` | `.claude/skills/area/databook-editorial/SKILL.md` | area-curator |
 | SEO 改善 (横断) | 全ページ | `.claude/skills/analytics/search-growth/SKILL.md` | gsc-analyst |

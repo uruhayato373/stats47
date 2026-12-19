@@ -145,4 +145,6 @@ test('August-like monthly report yields exactly one K-S1-02 observation and drop
 test('the Mac collection commits the sales ledger written by the summary', () => {
   const workflow = readFileSync(new URL("../../../../../scripts/scheduled/measurement-collect-local.sh", import.meta.url), 'utf8');
   assert.match(workflow, /git add data\/authenticated\/latest\.json data\/authenticated\/revenue-history\.json data\/products\/sales-ledger\.json/);
+  // 楽天・A8 の月次の台帳も同じ commit に積む (積まないと次の reset で消え、週次の要約が古いと判定する)
+  for (const ledger of ['rakuten-results', 'a8-results', 'a8-report-log', 'a8-ui-last-run']) assert.ok(workflow.includes(`data/affiliate/${ledger}.json`), ledger);
 });

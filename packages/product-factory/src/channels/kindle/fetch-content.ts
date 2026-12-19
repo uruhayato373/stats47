@@ -68,7 +68,7 @@ function parseFrontmatter(md: string): { fm: Frontmatter; body: string } {
 }
 
 /** SVG バイト列を PNG に変換する (density 288 = Retina 2x・幅上限 1600px)。 */
-async function svgToPng(svg: Buffer): Promise<Buffer> {
+export async function svgToPng(svg: Buffer): Promise<Buffer> {
   const text = svg.toString("utf8");
   const m = text.match(/viewBox="0 0 (\d+(?:\.\d+)?) /);
   const logicalW = m ? parseFloat(m[1]) : 680;

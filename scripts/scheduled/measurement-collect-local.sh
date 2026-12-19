@@ -44,6 +44,11 @@ commit_records() {
   # ここで積まないと次回の reset で消える (2026-11-11。週フォルダの submitted-totals.json は保管庫経由で CI が戻す)。
   if [ -f data/gsc/coverage-submitted-history.csv ]; then git add data/gsc/coverage-submitted-history.csv || return 1; fi
   if [ -d data/revenue ]; then git add data/revenue || return 1; fi
+  # 楽天・A8 の月次の台帳は取得 (collect.mjs) がこの clone に書くが、ここで積まないと次の reset で消える (2026-12-19。
+  # 楽天は 12-02、A8 は 11-29 の観測のまま止まり、週次の要約が楽天を古いと判定していた)
+  for ledger in data/affiliate/rakuten-results.json data/affiliate/a8-results.json data/affiliate/a8-report-log.json data/affiliate/a8-ui-last-run.json; do
+    if [ -f "$ledger" ]; then git add "$ledger" || return 1; fi
+  done
   git diff --cached --quiet && return 0
   # データだけの記録なので pre-commit (型検査など数分) は通さない。CI の record job も同じ扱いだった。
   git -c core.hooksPath=/dev/null commit --quiet -m 'chore(metrics): authenticated measurement status (Mac)'

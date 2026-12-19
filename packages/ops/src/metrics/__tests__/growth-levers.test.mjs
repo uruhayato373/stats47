@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { cardState, computeGrowthLevers, renderGrowthLevers } from "../growth-levers.mjs";
+import { LEVERS, cardState, computeGrowthLevers, renderGrowthLevers } from "../growth-levers.mjs";
 
 const row = (week, page_type, page_views, revenue_yen) => ({ week, page_type, page_views, revenue_yen });
 const rows = [
@@ -25,7 +25,8 @@ test("直近の週を前の 3 週の平均と比べ、PV +10% の収益の目安
 });
 
 test("待ちのカードがある施策は、目安が大きくても下に回し、理由と期日を出す", () => {
-  const cards = [{ id: "AI-CONTENT-PREF-VALUE-SCALE-01", waits: ["観測"], due: "2026-12-12" }];
+  const rankingCard = LEVERS.find((l) => l.id === "ranking").cards[0];
+  const cards = [{ id: rankingCard, waits: ["観測"], due: "2026-12-12" }];
   const r = computeGrowthLevers({ rows, cards });
   assert.equal(r.levers.at(-1).id, "ranking");
   assert.equal(r.levers.at(-1).blocked, "待ち: 観測 (期日 2026-12-12)");
