@@ -17,7 +17,7 @@ primary_agent: knowledge-curator
 2. 変更前に `npm run docs:report` を実行し、現状のerror・warningを把握する。
 3. 新規作成要求でも、既存SSOT、`.claude/todo/`、コード近傍README、skill/rule、
    state/referenceの順に統合先を探す。
-4. レビュー・監査は全文を保存せず、恒久判断を既存SSOT、未完了策をTODOへ反映する。
+4. レビュー・監査の記録は `docs-vs-issues.md` の「分析と提案の記録」と `data-storage.md` で保存先を判断する。恒久判断を既存SSOT、未完了策をTODOへ反映する。
 5. 完了・撤退・superseded文書は参照元を更新して削除する。archiveは作らない。
 6. `npm run docs:fix` で生成管理された実装計画INDEXを同期する。
 7. `npm run docs:check` を通す。
