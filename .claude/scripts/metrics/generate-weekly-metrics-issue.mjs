@@ -16,6 +16,7 @@
  *   - gh issue list --label auto-generated (残存アラート Issue 集計)
  */
 
+import { trafficSummary } from "../../../packages/ops/src/metrics/traffic-watch.mjs";
 import { isoWeekRange } from "../../../packages/ops/src/metrics/periods.mjs";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -418,6 +419,8 @@ function main() {
   lines.push("## 📊 GA4（サイトアクセス）");
   lines.push("");
   lines.push(ga4Section(week));
+  const watchPath = join(PROJECT_ROOT, datasetDir("ga4.snapshots"), week, "traffic-watch.json");
+  if (existsSync(watchPath)) lines.push(trafficSummary(JSON.parse(readFileSync(watchPath, "utf8"))));
   lines.push("## 💰 週次収益（NSM）");
   lines.push("");
   lines.push(revenueSection(week));

@@ -18,6 +18,7 @@ Repository Variables に置く。Workflow では前者を `secrets.*`、後者�
 
 | Secret                    | 用途                                                                                                                                                            | 形式                                                      |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| `BING_WEBMASTER_API_KEY` | Bing Webmaster Tools の週次検索表示・クリックと対象ページの順位 | 任意。GA4 の取得ステップだけで参照し、未設定時は検索実績だけ欠測。API キーはユーザー単位のため [権限の範囲](https://learn.microsoft.com/bingwebmaster/getting-access) を確認する |
 | `CLOUDFLARE_API_TOKEN`       | Cloudflareデプロイ認証                                                                                                                                          | 40文字の英数字（Workers Scripts と R2 の編集権限が必要。デプロイは D1 を使わないので D1 の編集権限は要らない） |
 | `AUTH_SECRET`                | NextAuth認証シークレット                                                                                                                                        | 32文字以上のランダム文字列                                |
 | `WORKER_CACHE_PURGE_SECRET`  | R2公開後にWorkers Cacheを全体/tag purgeする内部APIのBearer認証。deploy時に同名Worker secretへ同期する                                                           | `openssl rand -hex 32`。Variable やログへ出さない         |

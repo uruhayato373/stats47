@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, appendFileSync } 
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { trafficLines } from "../../../packages/ops/src/cloudflare/html-traffic.mjs";
 import { renderMarkdown as renderRouteCpu } from "../../../packages/ops/src/cloudflare/route-cpu.mjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..");
@@ -157,6 +158,9 @@ function writeLatest() {
   lines.push("");
   lines.push(latest.routeCpu?.status === "ok" ? renderRouteCpu(latest.routeCpu) : `取得不能: ${latest.routeCpu?.reason ?? "記録なし"}`);
   lines.push("");
+
+  const weekAgo = new Date(Date.parse(latest.date) - 7 * 86400000).toISOString().slice(0, 10);
+  lines.push(...trafficLines(latest, loadSnapshot(weekAgo)));
 
   // R2
   lines.push("## R2");

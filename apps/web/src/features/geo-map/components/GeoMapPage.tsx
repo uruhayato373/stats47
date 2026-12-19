@@ -2,17 +2,15 @@ import { INFRA_SCOPE_REGIONS } from '@stats47/gis/infra-history';
 import { GEO_SUBJECTS } from '@stats47/gis/subjects';
 
 import { ExternalAnchor } from '@/components/atoms/ExternalAnchor';
-import Link from '@/components/atoms/SiteLink';
 import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';
 import { PanelGrid } from '@/components/layout/PageShell';
-import { LinkRowFrame, LinkRowNav, linkRowItemClass } from '@/components/navigation/StatisticsScopeNav';
+import { LinkRowFrame, linkRowItemClass } from '@/components/navigation/StatisticsScopeNav';
 import { SurfaceCard } from '@/components/surface';
 
-import { navSurfaceProps } from '@/lib/analytics/events';
-
-import { DROP_REASON_TEXT, geoMapHref, prefName, type GeoMapSelection } from '../lib/geo-map-selection';
+import { DROP_REASON_TEXT, GEO_MAP_PATH, geoMapFields, prefName, type GeoMapSelection } from '../lib/geo-map-selection';
 import { loadGeoMapLayers, type GeoMapLayer, type GeoMapUnavailable } from '../lib/load-geo-map';
 
+import { GeoMapForm } from './GeoMapForm';
 import { GeoSubjectMap } from './GeoSubjectMap';
 
 const UNAVAILABLE_TEXT: Record<GeoMapUnavailable['reason'], string> = {
@@ -56,10 +54,27 @@ function scopeNavItems(selection: GeoMapSelection, baseId: string | null, overla
   ].map((item) => ({
     key: item.key,
     label: item.label,
-    href: geoMapHref(baseId, overlayIds, item.slug),
+    fields: geoMapFields(baseId, overlayIds, item.slug),
     current: item.slug === scope.slug || (scope.kind === 'prefecture' && regionOfScope?.code === item.key && regionOfScope.prefCodes.length > 1),
   }));
   return { top, region: regionOfScope && regionOfScope.prefCodes.length > 1 ? regionOfScope : null };
+}
+
+function GeoOptions({ label, items }: {
+  label: string;
+  items: { key: string; label: string; fields: ReturnType<typeof geoMapFields>; current: boolean }[];
+}) {
+  return (
+    <LinkRowFrame label={label} surface="geo_map_control">
+      {items.map((item) => (
+        <GeoMapForm action={GEO_MAP_PATH} key={item.key} fields={item.fields} label={item.label}>
+          <button type="submit" data-slot="button" aria-pressed={item.current} className={linkRowItemClass(item.current)}>
+            {item.label}
+          </button>
+        </GeoMapForm>
+      ))}
+    </LinkRowFrame>
+  );
 }
 
 export async function GeoMapPage({ selection }: { selection: GeoMapSelection }) {
@@ -92,44 +107,46 @@ export async function GeoMapPage({ selection }: { selection: GeoMapSelection }) 
       }
     >
       <PanelGrid>
-        <div className="space-y-1" {...navSurfaceProps('geo_map_control')}>
-          <LinkRowNav label="表示する範囲" items={scopeNav.top} />
+        <div className="space-y-1">
+          <GeoOptions label="表示する範囲" items={scopeNav.top} />
           {scopeNav.region && (
-            <LinkRowNav
+            <GeoOptions
               label={`${scopeNav.region.name}の県`}
               items={scopeNav.region.prefCodes.map((code) => ({
                 key: code,
                 label: prefName(code),
-                href: geoMapHref(baseId, overlayIds, code),
+                fields: geoMapFields(baseId, overlayIds, code),
                 current: scope.slug === code,
               }))}
             />
           )}
           {/* 背景 (塗り分け) は 1 つだけ選ぶ。全国では市区町村の塗り分けを描かないので選択肢が出ない */}
           {baseChoices.length > 0 && (
-            <LinkRowNav
+            <GeoOptions
               label="背景"
               items={[
-                { key: 'none', label: '背景なし', href: geoMapHref(null, overlayIds, scope.slug), current: base === null },
+                { key: 'none', label: '背景なし', fields: geoMapFields(null, overlayIds, scope.slug), current: base === null },
                 ...baseChoices.map((subject) => ({
                   key: subject.id,
                   label: subject.label,
-                  href: geoMapHref(subject.id, overlayIds, scope.slug),
+                  fields: geoMapFields(subject.id, overlayIds, scope.slug),
                   current: subject.id === baseId,
                 })),
               ]}
             />
           )}
           {/* 重ねるもの (線・点) は押すたびに足す・外す。表示中かどうかは見た目と読み上げの両方で示す */}
-          <LinkRowFrame label="重ねるもの">
+          <LinkRowFrame label="重ねるもの" surface="geo_map_control">
             {overlayChoices.map((subject) => {
               const isSelected = overlayIds.includes(subject.id);
               const next = isSelected ? overlayIds.filter((id) => id !== subject.id) : [...overlayIds, subject.id];
               return (
-                <Link key={subject.id} href={geoMapHref(baseId, next, scope.slug)} data-slot="button" className={linkRowItemClass(isSelected)}>
-                  {subject.label}
-                  <span className="sr-only">{isSelected ? '（表示中。押すと外す）' : '（押すと重ねる）'}</span>
-                </Link>
+                <GeoMapForm action={GEO_MAP_PATH} key={subject.id} fields={geoMapFields(baseId, next, scope.slug)} label={subject.label}>
+                  <button type="submit" data-slot="button" aria-pressed={isSelected} className={linkRowItemClass(isSelected)}>
+                    {subject.label}
+                    <span className="sr-only">{isSelected ? '（表示中。押すと外す）' : '（押すと重ねる）'}</span>
+                  </button>
+                </GeoMapForm>
               );
             })}
           </LinkRowFrame>

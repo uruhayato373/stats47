@@ -1,0 +1,562 @@
+{
+  "datasetId": "soumu-financial-status-materials-fy2024",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "soumu-financial-status-materials-fy2024",
+      "version": "fy2024",
+      "sha256": "264e5f25c3e040acf2458b2676b7109d50d5c7dcd429f8f9512e1d27011c6e66",
+      "recipeSha256": "0b27398a783f28198d7df85a88b28aa7d590e19c5842664d85146c08a79728af",
+      "retrievedAt": "2026-12-19T05:25:22.303Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0001.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063376.xlsx",
+          "sha256": "a40b8e0ae13b2c109c993a11ec62da35f269715322467eade1b7bc597f7bf007",
+          "bytes": 829701,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:17.109Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0002.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063377.xlsx",
+          "sha256": "2ab43bcacaf25149d624c70069666331a226a83b1ce6df0f9a9b800f5d9fb678",
+          "bytes": 811796,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:17.358Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0003.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063378.xlsx",
+          "sha256": "bdb8ff8b223f46358ae2519d50d1912c42a6b05b085e81e25621c68d46cf70bc",
+          "bytes": 840247,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:18.326Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0004.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063379.xlsx",
+          "sha256": "4a331f39d5089c117eb47d4179ce873373374aac87964f65e53a6e243f03e72a",
+          "bytes": 827877,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:19.321Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0005.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063380.xlsx",
+          "sha256": "bf15530b5e932748cd4a7e218a51bf0d1633b7759ddc46381e36d339db8efe65",
+          "bytes": 873507,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:20.322Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0006.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063381.xlsx",
+          "sha256": "659c722404ce2b0f91918cebe669c5a56b364607a6e452b9a828286ffd6b3bdf",
+          "bytes": 700293,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:21.304Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0007.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063382.xlsx",
+          "sha256": "87b8d61a81f3cd18266d1cac635ddf1b89a59f32a47cb095b4c4e155fe17c431",
+          "bytes": 842395,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:22.339Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0008.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063383.xlsx",
+          "sha256": "ccbc0c7dcc50ef32ba2ba20141cc66a1b0e8c692d905b68369625b356312205f",
+          "bytes": 684229,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:23.302Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0009.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063384.xlsx",
+          "sha256": "056a0a6fd8712e4266f85194d7b6651d55ec3d383185a0427106419dcf849972",
+          "bytes": 817818,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:24.335Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0010.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063385.xlsx",
+          "sha256": "4a261c97721c98e1e218427b76b4133f132885f48e68a9a0158593aa16c76d85",
+          "bytes": 817348,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:25.334Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0011.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063386.xlsx",
+          "sha256": "799cc21088d2541337a93fe83c85520521108cc3355f4ffd43491c36afea22ae",
+          "bytes": 808872,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:26.312Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0012.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063387.xlsx",
+          "sha256": "22edabfa96253b0d71a9ebe2722bfc64155dffaffae6f836f195d1070f15a844",
+          "bytes": 833042,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:27.335Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0013.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063388.xlsx",
+          "sha256": "72c3d455527877d8b63cfc2b3eb30311b68c5e436703d41421cebd8b6776c927",
+          "bytes": 744642,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:28.328Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0014.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063389.xlsx",
+          "sha256": "718e47eb3c5dbbc3e616205c814f6d783fd70f8a1f60464192e0f1187fc73e4f",
+          "bytes": 827795,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:29.334Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0015.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063390.xlsx",
+          "sha256": "ebbb0b4d8307c68e5dc4796ed640754af85d9220fc37949dcef0dbdbbdb729bd",
+          "bytes": 830681,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:30.313Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0016.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063391.xlsx",
+          "sha256": "b4ad4c2a519bb4ea484c0c56a8d6642845c0a655f6b3450b45d100a301faf8fc",
+          "bytes": 840309,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:31.338Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0017.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063392.xlsx",
+          "sha256": "c9d34582a70fa15f738b15add65346454fe77847e6df92f1cc76a3279106938a",
+          "bytes": 860076,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:32.378Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0018.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063393.xlsx",
+          "sha256": "c8df3b26beef276a3ec55e847148755d47654b69b7318e208cd22bfb7e8c754d",
+          "bytes": 835576,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:33.335Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0019.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063394.xlsx",
+          "sha256": "83a3f5c30e5c2a44349970721893ba5107b3a7d5bd5128650b2371934171074a",
+          "bytes": 812262,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:34.335Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0020.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063395.xlsx",
+          "sha256": "6255762a1647ab2a7a4f1a79a4aa6e2c0671d26d98e8e80e506f88ca8fb2fbca",
+          "bytes": 830118,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:35.312Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0021.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063396.xlsx",
+          "sha256": "e2a0b3dd1c8096e1e2ecb5266e6cb1a91639eab8c31cdd751bba495f4541cc28",
+          "bytes": 818507,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:36.310Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0022.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063397.xlsx",
+          "sha256": "8b74366b2dcb853457275c7a89bf689f216977d6956209305508785b4824076e",
+          "bytes": 870265,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:37.339Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0023.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063398.xlsx",
+          "sha256": "8903b9b8304ad56abd1eb7940ace12398446030111b248578ee29d9d18f4bc5b",
+          "bytes": 833667,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:38.335Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0024.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063399.xlsx",
+          "sha256": "f1c58adbafe127ac09dfccb689d5087470ad353e937aa1e4722e7a13b8328bd0",
+          "bytes": 825012,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:39.331Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0025.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063400.xlsx",
+          "sha256": "16364d7687d77615e09444be0c410c937b4de4ee30f6467577d098b3480bd055",
+          "bytes": 840332,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:40.311Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0026.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063401.xlsx",
+          "sha256": "0964de266a86ff30b50362bfac59e8f1045a224b6a26742cacb7ec6928268ab3",
+          "bytes": 772683,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:41.337Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0027.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063402.xlsx",
+          "sha256": "1e15f231268b7ae7840ec2fe8aac93e2bd859bfc46b3b8b5140c296e164dff04",
+          "bytes": 796165,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:42.306Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0028.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063403.xlsx",
+          "sha256": "09740508cc6a02ed93ee3a4553f58f3d8039e690a26808fe2308c73f0ba4d33e",
+          "bytes": 843810,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:43.310Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0029.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063404.xlsx",
+          "sha256": "0beb5b77fbee52b4775c3b83b4387f0840742e5b9b2a9c30eb500e427b378cad",
+          "bytes": 830000,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:44.308Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0030.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063405.xlsx",
+          "sha256": "6c0d534b0c5cd16e6124df9b1a502937848cd7d5d1fd12f44979114b6894495e",
+          "bytes": 838568,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:45.309Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0031.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063406.xlsx",
+          "sha256": "fbdc5664f32f7678f5fb0773d10c141d1253d2d13c53d348473a027416122a12",
+          "bytes": 846308,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:46.331Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0032.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063407.xlsx",
+          "sha256": "3ed1a088aa2cf28d6f7c3c71700d8d0a438e5d7bfad5b716e60ad8a0ed707366",
+          "bytes": 799375,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:47.334Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0033.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063408.xlsx",
+          "sha256": "23d5b98dcb0cd88b03424e3b94cb9c9775454bce6f65e08e70d62ee1bb10e09c",
+          "bytes": 852446,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:48.311Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0034.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063409.xlsx",
+          "sha256": "0fa98d1033a2bdd4434d116d2fa8f15fb33bdbd842a04e5e486f300a6f463ec6",
+          "bytes": 691087,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:49.323Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0035.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063410.xlsx",
+          "sha256": "b15419cf3b83103cff45cbe4cc7e1f91c794f106e19eb9a19b05e5292a5b5fc0",
+          "bytes": 840394,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:50.310Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0036.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063411.xlsx",
+          "sha256": "11a856eb564abc637905500227a50354d67aeaff0acdf996839ee0c4a86e0412",
+          "bytes": 858190,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:51.313Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0037.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063412.xlsx",
+          "sha256": "611953826c41111e28234b30fdc49317c21790a060cce5df94328c87e56182bb",
+          "bytes": 830713,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:52.311Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0038.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063413.xlsx",
+          "sha256": "515eab26952fa54f85606041cfe68e7092c1b37feadc5e77adca894345344efc",
+          "bytes": 835292,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:53.311Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0039.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063414.xlsx",
+          "sha256": "291876c2dda3fa195df0bdc6841e517aeade5d600926459a1051d1703996101a",
+          "bytes": 848014,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:54.312Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0040.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063415.xlsx",
+          "sha256": "10cfffb0934ef4674e829c8849b7c7648c4899c4fafe04bdfeb7bb7916dc9462",
+          "bytes": 831821,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:55.311Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0041.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063416.xlsx",
+          "sha256": "e5d7f8a8ca630ee0dbb54373fca4ec636af421050413cec036515464dac4d3c4",
+          "bytes": 837508,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:56.341Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0042.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063417.xlsx",
+          "sha256": "32bb4c452a4c44a2505b8ce377ffc6d2f63c21b06c87b5c7b69c2f2ad89f4fdb",
+          "bytes": 839519,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:57.336Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0043.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063418.xlsx",
+          "sha256": "82ad2d76b2e8b8285d337c02685583cc9342797e900bc43f86e3e877aedf4004",
+          "bytes": 846483,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:58.366Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0044.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063419.xlsx",
+          "sha256": "7f601c0a441cfbef6d086bb577da5fd5b7f16c1dc9b7dec72d61367319ac6e30",
+          "bytes": 827624,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:24:59.333Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0045.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063420.xlsx",
+          "sha256": "b3b6be5d082c2c698118f7c181e0c74a21814c6194a131c610748e5c791b9554",
+          "bytes": 829022,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:00.336Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0046.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063421.xlsx",
+          "sha256": "931c8f8c33312ea3f3c283dd2ae0a4543227080b3eac2f326f9ef2013b6d453b",
+          "bytes": 842225,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:01.313Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0047.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063422.xlsx",
+          "sha256": "b4bb2afe3cbec19c3308b69fa331ffb243d964268b57f8ecb9c9b9e68104e07b",
+          "bytes": 839860,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:02.339Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0048.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063423.xlsx",
+          "sha256": "58bfa461761f27113c692634b089176e03d8817bee636a0b7434a410d81746bb",
+          "bytes": 660703,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:03.298Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0049.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063424.xlsx",
+          "sha256": "a88d6f577744b078b5daa76dcd1352b36b70ab3b934463308992c5e55466830e",
+          "bytes": 665858,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:04.320Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0050.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063425.xlsx",
+          "sha256": "12cd6626ec4fbfaee7a9c482943f1b3f152b5574dfe65665a419b0a432159f27",
+          "bytes": 648256,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:05.298Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0051.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063426.xlsx",
+          "sha256": "cfa7af73a7f593fd353bb9d03516925fd4e6c153ac3efa86c043328b0ebae01f",
+          "bytes": 646984,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:06.300Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0052.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063427.xlsx",
+          "sha256": "912835d44e794a30c99e6ff39de75a91e3b69e52ef3bc9ca756dae78b3d3c59a",
+          "bytes": 643363,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:07.297Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0053.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063428.xlsx",
+          "sha256": "93ec7a9498b070a00b906084c10e3fb0acb993bc3d1ff2a8d3df9feff1c7bf24",
+          "bytes": 664226,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:08.298Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0054.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063429.xlsx",
+          "sha256": "75c7192c9f155b3065c7827c79065cb2ecff1dd62c71315d1340218a83d4469d",
+          "bytes": 657003,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:09.298Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0055.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063430.xlsx",
+          "sha256": "84714b91eddd8b30ebfd09b6820f60eeb16d5b64932b64b32712c3cbb46f94e1",
+          "bytes": 663460,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:10.327Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0056.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063431.xlsx",
+          "sha256": "a986224634af7657557589c702c51ed020bb15a5be516756bfcd801565413678",
+          "bytes": 670259,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:11.355Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0057.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063432.xlsx",
+          "sha256": "63bceac6d2963b91b7a1366bbe786119c2ff1801a8ef0b6d4e0c48bf2db646e8",
+          "bytes": 656271,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:12.321Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0058.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063433.xlsx",
+          "sha256": "78b45d99f24a19ffe22f5685933704e34eb34b70ce9ff1553c581b3b81db94f5",
+          "bytes": 644225,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:13.322Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0059.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063434.xlsx",
+          "sha256": "43432a6eac698654dc79fc6bce9ea79cb89dd44202511cb6581acba15676e4f9",
+          "bytes": 650741,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:14.299Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0060.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063435.xlsx",
+          "sha256": "f57a8ad944179d4e312fd0a3318280563e164081793e11f14bbec2170fad69c7",
+          "bytes": 647538,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:15.299Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0061.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063436.xlsx",
+          "sha256": "fc84319f2be24bf700bf3598d6248de0e11fecab38eaee17168bd1c26e4536b7",
+          "bytes": 655539,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:16.299Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0062.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063437.xlsx",
+          "sha256": "4c8de40e165822865ddae5116e338031a1dfba6a02c98af1374c7b955aeb0aea",
+          "bytes": 668138,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:17.358Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0063.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063438.xlsx",
+          "sha256": "1c7566405ae78e7ee65b887d61b2cfcff5aab4669b4df83661a2e3678668ee0c",
+          "bytes": 660080,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:18.299Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0064.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063439.xlsx",
+          "sha256": "2fd29e9123d02faf381a0917c6e2788ca45f8d0af5734334391cd5c89c04b6cd",
+          "bytes": 652780,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:19.321Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0065.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063440.xlsx",
+          "sha256": "b49337329055fde1770f6fe2ef640b36c495648a2951291cf111116cb4d1e246",
+          "bytes": 664648,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:20.300Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0066.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063441.xlsx",
+          "sha256": "536e08e53d6dedd8a3c8f923d6aacecf80a1bd8d37767ee12ef3ca4296d2bb06",
+          "bytes": 676083,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:21.301Z"
+        },
+        {
+          "key": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/0067.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001063442.xlsx",
+          "sha256": "69a68d79317a412194d9a6d840a23a6b72797e9eaee6988f1ed5e84a564f2599",
+          "bytes": 663891,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:25:22.302Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/soumu-financial-status-materials-fy2024/fy2024/manifest.json",
+      "manifestSha256": "648b2c15bd420b861382fcd34629feafddd3d16e1b3c044a28b196dd0c1fa05b",
+      "bytes": 51793520,
+      "status": "archived"
+    }
+  ]
+}

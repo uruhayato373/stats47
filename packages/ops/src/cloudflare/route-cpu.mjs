@@ -104,6 +104,24 @@ export function readGroups(response) {
     .sort((a, b) => b.cpuMs - a.cpuMs);
 }
 
+// geo 全体の内数。route の順位付けには加算しない。ダッシュボードの trigger と同じ条件。
+export function mapQueries({ from, to }) {
+  const filters = [{ key: "$metadata.trigger", operation: "eq", type: "string", value: "GET /geo/map" }];
+  return [
+    { id: "map", body: buildQuery({ queryId: `map-${to}`, from, to, filters, calculations: WITH_UNIQ_URL }) },
+    { id: "mapUa", body: buildQuery({ queryId: `map-ua-${to}`, from, to, filters, calculations: TOTALS, groupBy: UA_KEY, limit: 1 }) },
+  ];
+}
+
+export function mapCpu(responses, total) {
+  const all = readTotals(responses.map);
+  const top = readGroups(responses.mapUa)[0];
+  if (!(total.cpuMs > 0) || !(all.requests > 0) || !(all.uniqueUrls > 0) ||
+      !(all.cpuMs > 0) || all.cpuMs > total.cpuMs) return { status: "unavailable" };
+  return { status: "ok", ...all, cpuShare: round1(100 * all.cpuMs / total.cpuMs),
+    topUaShare: top?.cpuMs > 0 && top.cpuMs <= all.cpuMs ? round1(100 * top.cpuMs / all.cpuMs) : null };
+}
+
 const round1 = (n) => Math.round(n * 10) / 10;
 
 /**
@@ -136,7 +154,13 @@ export function buildRecord({ responses, from, to, days }) {
     total: { cpuMs: total.cpuMs, requests: total.requests, dailyCpuMs: Math.round(total.cpuMs / days) },
     versionsSeen,
     routes,
-    topUserAgentsByFullRenderCpu: readGroups(responses.ua).slice(0, 10),
+    map: mapCpu(responses, total),
+    // 生 UA は保持しない。上位の個々の UA を大まかな種類で表示する（ボットの認証ではない）。
+    topUserAgentsByFullRenderCpu: readGroups(responses.ua).slice(0, 10).map(({ key, cpuMs, requests }) => ({
+      key: ["Googlebot", "bingbot", "Applebot", "Chrome", "Firefox", "Safari"].find(name =>
+        String(key).toLowerCase().includes(name.toLowerCase())) ?? "other",
+      cpuMs, requests,
+    })),
   };
 }
 

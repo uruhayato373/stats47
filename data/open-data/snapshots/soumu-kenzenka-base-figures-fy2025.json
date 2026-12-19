@@ -1,0 +1,42 @@
+{
+  "datasetId": "soumu-kenzenka-base-figures-fy2025",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "soumu-kenzenka-base-figures-fy2025",
+      "version": "fy2025",
+      "sha256": "e1dd77af187a6309a5cacbf80fa4d986d893ee9600c4214a5f0765b61ee7f4ce",
+      "recipeSha256": "deb05690ced312cb1cc6d2b04ea0bbd2d88e6a847f113853c5d281375c49a2d5",
+      "retrievedAt": "2026-12-19T05:22:53.734Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/soumu-kenzenka-base-figures-fy2025/fy2025/0001.xlsm",
+          "url": "https://www.soumu.go.jp/main_content/001106523.xlsm",
+          "sha256": "ce7eb069746b70c0739ddf9221f6e4766ce744a5c580d96002016de106e1204c",
+          "bytes": 600112,
+          "contentType": "application/vnd.ms-excel.sheet.macroEnabled.12",
+          "retrievedAt": "2026-12-19T05:22:52.838Z"
+        },
+        {
+          "key": "open-data/raw/soumu-kenzenka-base-figures-fy2025/fy2025/0002.xlsm",
+          "url": "https://www.soumu.go.jp/main_content/001106524.xlsm",
+          "sha256": "9b8f00e98d42f002e432785a9935070b965b54d95776ae5731d6cb34eff9d57c",
+          "bytes": 17883853,
+          "contentType": "application/vnd.ms-excel.sheet.macroEnabled.12",
+          "retrievedAt": "2026-12-19T05:22:53.733Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/soumu-kenzenka-base-figures-fy2025/fy2025/manifest.json",
+      "manifestSha256": "bb70f260e6f9264ccfcc61ba2b9391cc63943857654a1e2cc27124b85277b340",
+      "bytes": 18483965,
+      "status": "archived"
+    }
+  ]
+}

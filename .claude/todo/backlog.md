@@ -113,6 +113,7 @@ updated: 2026-12-15
 - **完了条件**: 市区町村の財政 5 指標の最新年度が原典の公表と同じ年度になり、取り込みの照合が PASS の記録を残している。
 - **起票元** #1389
 - **観測 (2026-12-19)** 2026-12-19 オーナー「推奨案で全部進めて」: 取り込み (#1400) と県の推移の図 (#1402) は develop に入った。本番は翌日 (2026-12-20) 以降のまとめたリリースで出す。特別区の財政力指数・実質収支比率は null のまま、2025 年度の健全化判断比率は今は足さない。main に出たら保全 → dry run → 承認 → 本実行の順。
+- **観測 (2026-12-19)** 2026-12-19 オーナー「進めてデプロイまでやって」: ① open-data-source-archive.yml (source:soumu-local-finance) を試行 (run 50446656950・9 データセットとも原典に届く) のあと本実行 (run 50447444599)。9 データセットの sha256 を data/open-data/snapshots/ に記録した (4380e3c04)。② external-metric-ingest の local-finance-years の試行 (run 50450155482) は「原本が保全されていない」で止まった。取り込みは main を checkout して snapshots を読むため、保全の記録を main に出してから試行し直す
 
 ### [LOCAL-FINANCE-KDP-01] 議員向けの地方財政の本 (共通の基礎と県別版) と、サイトの入口を作って出す
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-18] [領域:商品] [待ち:承認] [待ち:判断]
@@ -530,6 +531,7 @@ updated: 2026-12-15
   6. **オーナー作業**: CI の `CLOUDFLARE_API_TOKEN` (ダッシュボードの名前は `stats47` と見られる・未確認) に Workers Observability の読み取り権限を足す。足すまで `fetch-usage.mjs` の route 別 CPU は「取得不能」のまま (CPU 合計は取れる)。トークンの値は変わらないので GitHub Secrets の更新は不要。権限の追加はセキュリティ設定なのでエージェントは行わない。
 - **停止条件**: robots の変更・WAF・予算アラートの設定はオーナー承認の後。計測なしに対策を足さない。
 - **完了条件**: 2〜6 がそれぞれ「済み」か「やらない (理由)」になり、`CF-CPU-ISR-01` の判定期日 (2026-11-24) の実測が改善ログにある。
+- **地図の検収（2026-12-19）** [調査記録](../../data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md) で地図CPUは24時間の31.8%。広告なしの地図をGETフォームに変更。6 の権限復旧後に日次 `routeCpu.map` の取得と公開日を確認し、既存共有URL・範囲・主題の追加解除を検収。公開後14日以上の同曜日で地図・全体のCPU、URL数、HTMLとGA4を比較して改善ログへ。欠測は保留。操作が壊れたら戻す。国・UAだけで遮断しない。
 - **CF-CPU-ROUTE-WEEKLY-01 を統合 (2026-11-24)**: 6 のトークンへの Observability 読み取り権限の追加で、日次 snapshot の `routeCpu.status` が `ok` になり、週次の Cloudflare の行に route 上位が出ることも確かめる (集計は `packages/ops/src/cloudflare/route-cpu.mjs` で実装済み)。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 判定「届いた」(11-23〜28 平均 23,414 秒/日、基準 41,062 から -17,648、目標 -15,000)。品質監査クローラーを週替わりに絞る。robots での遮断は保留 / 本番反映
 - **統合 (2026-11-30・CF-RENDER-CPU-01・PERF-THEME-HTML-SIZE-01)**: Worker の CPU 課金を月 $5〜10 へ下げる枝を 1 枚にする。(a) 本番反映後に代表 3 route の平均 CPU を前後で比べ、下がらなければ cachedFindRankingItem の移設を判断する (計測なしに最適化しない・11-30 判断) (b) household-food-spending の HTML 2.9MB (テーマは 11-23 実測 4.7MB) を、RSC payload の指標キー別の集計から目安 900KB へ縮める
@@ -1010,7 +1012,7 @@ updated: 2026-12-15
 - **実行順** stats47.jp の「最適化 → テスト」で全画面のみオフ、アンカーなど他設定固定、対象50%、当該テストの自動適用オフ。サイトへの直接適用はしない。実施中表示とIDを記録。12-28中間確認、1-03までの14日間を1-04に評価。不足時は1-11まで延長。Googleの表示期間満了を待たず結果を確認する。
 - **停止・完了** 出典の書き換えや操作妨害は即停止。台帳の基準で両群収益・ページRPM、GA4国内閲覧、CLS・LCP、同時変更の有無を確認。アンカーとCookie帯の重なりも実広告で再確認。判定不能なら元設定。採否をオーナー確認後、終了結果と設定を記録し、恒久方針変更時は事業戦略 §4.1 に反映。
 - **週次の検証** `npm run metrics:adsense-impact` と収益画面が同じ試験台帳から判定する。実験の両群は Google 画面で確認できた期間・値だけを trial.evidence に記録。日別データの遅延やPSIの欠測では採否を保留。終了後の次候補は国内PCのランキング本文枠。国別の同一枠で2週そろうまで配置を変更しない。
-- **国内PCと海外の切り分け** `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md` の照会を週次で再実行。Bingは年間日照時間の表示・順位・クリックを検索パフォーマンスで照合。国内は本文と右上を比較し、全画面試験・観測終了まで先読みも固定。海外は中国の直接・未設定と英国の計測差を再確認し、継続時だけ国・端末・期間を合わせて照合。欠測時は保留。結果を広告改善ログに残し、全画面の両群判定には使わない。
+- **国内PCと海外の切り分け** `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md`  に沿い、週次の `data/ga4/snapshots/<週>/traffic-watch.json` を確認。次の確定週は訪日・農業・パンの表示と順位、日照時間の同一語CTRを再確認。表示減だけで改題しない。国内は本文と右上を比較し、全画面試験・観測終了まで先読みも固定。海外は中国PC・英国モバイルの直接・未設定と市区町村PVを同曜日で再確認。地図の負荷は CF-CPU-FOLLOWUP-01 へ。欠測時は保留。結果を広告改善ログに残し、全画面の両群判定には使わない。
 - **関連未確認** ブログ段落内の広告枠による hydration 警告が本番でも出るかを確認する。
 
 ### [TRACKED-SECRET-FILE-CHECK-01] 秘密情報らしい名前の追跡ファイル 2 本に、本物の秘密が入っていないかを確かめる
@@ -1104,13 +1106,19 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 表紙を生成し、原寸と幅 320px の審査を通して登録した (NCI-00506)。残りは note へのログインが要る公開だけ
 - **変更 (2026-12-17)** QGIS の記事は原稿・画像・表紙・審査の指摘の反映まで済み。残りは note にログインした Mac の Chrome からの公開 (2026-11-30 承認済み)
 
+### [BING-WEBMASTER-READ-01] Bing検索表示とページ別順位の週次取得を接続する
+タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-12-19] [領域:サイト]
+
+- **担当工程** [S] オーナーが [API の対象範囲](https://learn.microsoft.com/bingwebmaster/getting-access) を確認。キーはユーザー単位で他の確認済みサイトにも使えるため、許容できる場合だけ GitHub Actions のリポジトリシークレット `BING_WEBMASTER_API_KEY` に登録。チャット・git に値を貼らない。既存キーを失効させない。
+- **検収** workflow 変更が既定ブランチに反映された後、次の週次実行で `data/ga4/snapshots/<週>/traffic-watch.json` の bing.site が両週7日分、bing.pages が対象ページだけであることを管理画面と突合する。対象違い・欠測時は保留し、GA4の国内PC入口と海外集計は継続。連携しない場合は手動比較に決めた理由を残す。
+
 ### [GSC-USER-ACTIONS-01] Cloudflare のトークンに Googlebot の集計を読む権限を足す
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [領域:サイト] [期日:2026-12-19]
 
 - **担当工程** [S] `gsc-analyst` オーナー操作の翌日に、Googlebot の集計が記録されたかを確認。
 - **オーナーの作業 (約 3 分)**: Cloudflare の「API トークン」の画面で、トークン「stats47」に「ゾーン / Analytics / 読み取り」(対象 stats47.jp) を足す。トークンの値は変わらないので、ほかの設定は触らない。
 - **観測（2026-12-19）** 12月17日分のCIは成功してもZone Analyticsの取得は権限不足。権限はオーナーだけが変更し、値を渡さない。日次データはR2へ移行したので管理画面の警告消失だけで完了にしない。
-- **完了条件** 翌日の取得後に `npm run state:pull -- cloudflare/snapshots` を実行し、`data/cloudflare/live/snapshots/<日付>.json` で googlebot.status が ok かつ集計値があることを確認。海外の国別HTMLは別集計。再確認の手順は `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md` に記録。
+- **完了条件** 翌日の取得後に `npm run state:pull -- cloudflare/snapshots` を実行し、`data/cloudflare/live/snapshots/<日付>.json` で googlebot.status が ok かつ集計値があることを確認。国別HTMLは同じファイルの `html.status` が ok で site と map を確認。経路別CPUの権限は CF-CPU-FOLLOWUP-01 の6。再確認の手順は `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md` に記録。
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]
@@ -1260,6 +1268,7 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19: main への PR #1395 が Repository Hygiene で落ちた (run 50401696954)。夜間の自動コミットが書いた 2 ファイルが 1 MiB の上限を超えた: data/ga4/snapshots/2026-W50/related-articles.csv 1,252,189 バイト (W48 5,248 行→W50 8,772 行)、data/ranking/color-policies/policies.json 1,188,766 バイト (6,317 行。指標の拡充で増えた)。どちらも増え続ける。恒久策の候補は、色の方針を分割するか R2 に置く、関連記事の計測を集計してから保存する。再現: node .claude/scripts/lib/check-repo-hygiene.cjs --baseline。別件: PR の先頭が [skip ci] の自動コミットのとき pr-skip-ci-head-guard は success で終わったのに品質検査を起動しなかった (12-18・12-19 の 2 回)。別件: expansion-withdrawn のテストは CI でだけ台帳に withdrawn の空配列が入っていて落ちた (618ae9c7f で欄の有無に依らない形に直した。CI でだけ入る理由は未確認)
 - **観測 (2026-12-19)** 2026-12-19 オーナー決定: 上限を超えた 2 ファイル (related-articles.csv W50・color-policies/policies.json) を repo-hygiene-baseline に足してリリースを通す。恒久の直し (色の方針の分割か R2 への移動、関連記事の計測の集計) が済んだら一覧から外す。週次の csv は週ごとに別のパスになるので、W51 でも同じ指摘が出る見込み
 - **観測 (2026-12-19)** 2026-12-19 PR #1406: 先頭が [skip ci] の記録コミット (0745d719b) のとき、pr-skip-ci-head-guard は pr-quality-check を workflow_dispatch で起動した (run 50437934187)。ただし workflow_dispatch の run が同じ SHA に Code Quality Check の成功を 2 本付けても (check run 155634239250・155639651810)、PR は BLOCKED のままで gh pr merge が通らなかった。branch protection の必須は contexts ["Code Quality Check"]・app_id 15368、strict false、レビュー必須なし。12-18 の #1392・12-19 の #1395 も、マージできたのは pull_request で起動した run が通ったあとだった。guard の冒頭の「起動した run は…手で push し直さなくてもマージできる」は実 CI では成り立っていない。再現: gh api repos/uruhayato373/stats47/pulls/1406 -q .mergeable_state。別件: 手動の dispatch を重ねると同じ concurrency の枠で先の run が打ち切られる (12-19 に私が 1 回起こした)
+- **観測 (2026-12-19)** 2026-12-19 片付け: オーナー指示で main・develop 以外の枝と作業ツリーを片付けた。消す前に枝ごとに develop と中身を突き合わせたが、片付けの直前に作られた codex/pc-research-1219 (c2eaf71d0・国内 PC の広告の視認率の追跡) を突き合わせずに消し、すぐ同じコミットで作り直した。残したのは codex/pc-research-1219 (Codex の作業途中) と worktree-agent-ab1ffa926fe4fa8d1 (registry を 1 つの JSON にする 315d4a0a7。Workers の起動時間を測ってから採否を決める)。教訓: 一括で消すときは、確かめた一覧の枝だけを名指しで消す
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

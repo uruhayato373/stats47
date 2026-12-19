@@ -1,0 +1,50 @@
+{
+  "datasetId": "soumu-kenzenka-gazette-summary",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "soumu-kenzenka-gazette-summary",
+      "version": "fy2022-fy2024",
+      "sha256": "57c146964cd0c70247026307a2ed2e2d1a59bf70b383ab8822b5da4f5dc2e6a5",
+      "recipeSha256": "8aef49108c0c3a3a112d1dc8f6e4184111dec1bd503686497f04889b429610b0",
+      "retrievedAt": "2026-12-19T05:23:07.163Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (総務省ホームページの利用規約)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/soumu-kenzenka-gazette-summary/fy2022-fy2024/0001.xls",
+          "url": "https://www.soumu.go.jp/main_content/000941189.xls",
+          "sha256": "4bced94e5d4fd0571f70541370e7639dda0200b4a4b79c398fdb89b14149521c",
+          "bytes": 911872,
+          "contentType": "application/vnd.ms-excel",
+          "retrievedAt": "2026-12-19T05:23:05.999Z"
+        },
+        {
+          "key": "open-data/raw/soumu-kenzenka-gazette-summary/fy2022-fy2024/0002.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001001455.xlsx",
+          "sha256": "11907acc7349c6813e70de2153d4dca5e0da3d41dd6f9262af76d26c467627bf",
+          "bytes": 255927,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:23:06.185Z"
+        },
+        {
+          "key": "open-data/raw/soumu-kenzenka-gazette-summary/fy2022-fy2024/0003.xlsx",
+          "url": "https://www.soumu.go.jp/main_content/001060123.xlsx",
+          "sha256": "978ca62e812e03ccabfefdeef13ddc0274512fa6658dd010db728bd6d732c464",
+          "bytes": 252311,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "retrievedAt": "2026-12-19T05:23:07.163Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/soumu-kenzenka-gazette-summary/fy2022-fy2024/manifest.json",
+      "manifestSha256": "5fec112a6d703136679c91a44c9063922f61e0c313be6e60e5c2aecf53ac89dc",
+      "bytes": 1420110,
+      "status": "archived"
+    }
+  ]
+}

@@ -212,6 +212,14 @@
       ]
     },
     {
+      "name": "BING_WEBMASTER_API_KEY",
+      "visibility": "secret",
+      "contexts": [
+        "process",
+        "secret"
+      ]
+    },
+    {
       "name": "BLOG_DIR",
       "visibility": "server",
       "contexts": [
