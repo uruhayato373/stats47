@@ -24,6 +24,9 @@ export interface ChartPoint {
  */
 export type TrendChartAxis = 'full' | 'years' | 'none';
 
+/** 基準の線 (referenceSeries) の色。主の線より目立たせない */
+const REFERENCE_COLOR = 'hsl(var(--muted-foreground))';
+
 /** 実幅を測る前 (SSR・初回描画) に使う幅。測ったあとは実幅に置き換える。 */
 const FALLBACK_WIDTH = 400;
 /** 既定の高さ (px)。fillHeight のときは最小の高さになる (h-32 と同じ)。 */
@@ -81,6 +84,7 @@ export function TrendChart({
   fillHeight = false,
   axis = 'full',
   areaSeries,
+  referenceSeries,
   lineColor = 'hsl(var(--chart-1))',
   formatYear = (year) => `${year}年`,
   tooltipItems,
@@ -98,6 +102,8 @@ export function TrendChart({
   axis?: TrendChartAxis;
   /** domainPolicy がある面は独立した縦軸を使う。欠測は NaN にして線をつながない。 */
   areaSeries?: { label: string; points: ChartPoint[]; color: string; domainPolicy?: NumericDomainPolicy };
+  /** 比べる基準の線 (全国の中央値・同じ類型の平均など)。同じ縦軸に破線で描き、ツールチップに並べる */
+  referenceSeries?: { label: string; points: ChartPoint[] };
   lineColor?: string;
   formatYear?: (year: number) => string;
   tooltipItems?: (point: ChartPoint) => TooltipSeriesItem[];
@@ -109,7 +115,7 @@ export function TrendChart({
   const [svgRef, measured, isMounted] = useMeasuredSize<SVGSVGElement>(isBare ? BARE_FALLBACK_WIDTH : FALLBACK_WIDTH);
   const [hoveredYear, setHoveredYear] = useState<number | null>(null);
   const { showStackedTooltip, hideTooltip } = useD3Tooltip();
-  useEffect(() => { hideTooltip(); }, [points, areaSeries, hideTooltip]);
+  useEffect(() => { hideTooltip(); }, [points, areaSeries, referenceSeries, hideTooltip]);
   const width = measured.width;
   const data = points
     .filter(
@@ -118,8 +124,9 @@ export function TrendChart({
     .sort((a, b) => a.year - b.year);
   const areaValues = new Map(areaSeries?.points.map((point) => [point.year, point.value]));
   const hasIndependentArea = areaSeries?.domainPolicy !== undefined;
+  const referenceValues = new Map(referenceSeries?.points.filter((point) => Number.isFinite(point.value)).map((point) => [point.year, point.value]));
   const domain = resolveNumericDomain(
-    [...data.map((point) => point.value), ...(areaSeries && !hasIndependentArea ? [...areaValues.values(), 0] : [])],
+    [...data.map((point) => point.value), ...referenceValues.values(), ...(areaSeries && !hasIndependentArea ? [...areaValues.values(), 0] : [])],
     policy
   );
   if (isBare && !domain) {
@@ -188,6 +195,13 @@ export function TrendChart({
     .x(xAt)
     .y0(areaY(0))
     .y1((point) => areaY(areaValues.get(point.year)!));
+  const referencePath = referenceSeries
+    ? line<ChartPoint>()
+        .defined((point) => referenceValues.has(point.year))
+        .x(xAt)
+        .y((point) => y(referenceValues.get(point.year)!))
+        .curve(curve)(data)
+    : null;
   const areaPath = areaGenerator(data);
   const areaOutlinePath = areaGenerator.lineY1()(data);
   const selected = data.find((point) => point.year === selectedYear && typeof point.value === "number" && Number.isFinite(point.value));
@@ -207,6 +221,9 @@ export function TrendChart({
       ? [{ name: areaSeries.label, value: areaValues.get(point.year)!, color: areaSeries.color }]
       : []),
     { name: label, value: point.value, color: lineColor },
+    ...(referenceSeries && referenceValues.has(point.year)
+      ? [{ name: referenceSeries.label, value: referenceValues.get(point.year)!, color: REFERENCE_COLOR }]
+      : []),
   ];
   const showPoint = (point: ChartPoint, event: MouseEvent) => {
     setHoveredYear(point.year);
@@ -241,7 +258,7 @@ export function TrendChart({
     className: isBare ? 'h-21 w-full cursor-crosshair' : fillHeight ? 'min-h-32 w-full flex-1' : 'h-32 w-full',
     // 中に操作できる slider を持つので img にしない (img の子は読み上げられず、axe の nested-interactive になる。UI-FOLLOWUP-02)
     role: 'group',
-    'aria-label': `${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}${unit ? `。単位: ${unit}` : ''}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`,
+    'aria-label': `${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}${unit ? `。単位: ${unit}` : ''}${referenceSeries ? `。破線は${referenceSeries.label}` : ''}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`,
   };
   // 置き場の端まで描く図は、サーバーの HTML に仮の幅の線を入れず、ブラウザーで幅を測ってから描く
   if (isBare && !isMounted) return <svg {...frame} />;
@@ -299,6 +316,8 @@ export function TrendChart({
         <path d={areaOutlinePath ?? undefined} fill="none" stroke={areaSeries.color}
           strokeWidth="1.5" strokeDasharray="2 3" data-series="total-outline" />
       </g>}
+      {referencePath && <path d={referencePath} fill="none" stroke={REFERENCE_COLOR} strokeWidth="1.5"
+        strokeDasharray="4 3" clipPath={`url(#${clipId})`} data-series="reference" />}
       {softFillPath && data.length > 1 && <path d={softFillPath} fill={`url(#${fillId})`} data-series="line-fill" />}
       <path
         d={path ?? undefined}
