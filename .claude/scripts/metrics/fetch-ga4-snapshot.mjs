@@ -23,7 +23,7 @@
  *   (check-period-contract.mjs が後段で検出する)。全滅は exit 1。
  */
 
-import { writeFileSync, mkdirSync } from "node:fs";
+import { appendFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import {
   PROJECT_ROOT,
@@ -31,6 +31,7 @@ import {
   isoWeekToDateRange,
   toCsv,
 } from "../../../packages/ops/src/metrics/lib/auth.mjs";
+import { trafficWatch, trafficSummary } from "../../../packages/ops/src/metrics/traffic-watch.mjs";
 import { resolvePeriods } from "../../../packages/ops/src/metrics/periods.mjs";
 import { buildGa4Summary, SUMMARY_FILE } from "../../../packages/ops/src/metrics/lib/weekly-summary.mjs";
 
@@ -408,6 +409,16 @@ async function main() {
   } catch (e) {
     errors.push(`jp-finalized7d: ${e.message}`);
     console.error("[ga4-snapshot] jp-finalized7d failed:", e.message);
+  }
+
+  // 集客診断はKPIの分母に混ぜない。Bing認証が無くても国内入口・海外は記録する。
+  const traffic = await trafficWatch({ client: analyticsdata, property, periods, key: process.env.BING_WEBMASTER_API_KEY });
+  writeFileSync(join(outDir, "traffic-watch.json"), JSON.stringify(traffic, null, 2) + "\n");
+  const comparison = trafficSummary(traffic);
+  console.log(comparison);
+  if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, comparison + "\n");
+  if (comparison.includes("欠測") || traffic.bing.pages?.status !== "ok") {
+    console.warn("::warning::流入の比較に欠測あり。traffic-watch.json と Bing の認証・対象期間を確認");
   }
 
   const summary = buildGa4Summary({

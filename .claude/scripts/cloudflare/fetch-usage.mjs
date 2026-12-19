@@ -25,7 +25,8 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir } from "../../../config/datasets.mjs";
 import { GOOGLEBOT_QUERY, GOOGLEBOT_UA_LIKE, aggregateGooglebot, unavailableGooglebot } from "../../../packages/ops/src/cloudflare/googlebot.mjs";
-import { buildRecord, planQueries } from "../../../packages/ops/src/cloudflare/route-cpu.mjs";
+import { collectHtml } from "../../../packages/ops/src/cloudflare/html-traffic.mjs";
+import { buildRecord, mapQueries, planQueries } from "../../../packages/ops/src/cloudflare/route-cpu.mjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..");
 const SNAPSHOTS_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.snapshots"));
@@ -241,10 +242,9 @@ async function cfRest(path) {
  * Googlebot のリクエスト集計 (zone の httpRequestsAdaptiveGroups)。権限不足・取得失敗で日次全体を落とさず、
  * 0 で埋めずに status: "unavailable" と理由を記録する。
  */
-async function fetchGooglebot(since, until) {
+async function fetchGooglebot(zone, since, until) {
   try {
-    const zones = await cfRest("/zones?name=stats47.jp");
-    const zoneId = zones[0]?.id;
+    const zoneId = await zone;
     if (!zoneId) throw new Error("zone stats47.jp が見つからない");
     const data = await gql(GOOGLEBOT_QUERY, {
       z: zoneId,
@@ -266,7 +266,7 @@ async function fetchRouteCpu(accountTag, since, until) {
   const to = Date.parse(until) + 1;
   try {
     const responses = {};
-    for (const { id, body } of planQueries({ from, to })) {
+    async function query({ id, body }) {
       const res = await fetch(
         `https://api.cloudflare.com/client/v4/accounts/${accountTag}/workers/observability/telemetry/query`,
         { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify(body) },
@@ -274,6 +274,11 @@ async function fetchRouteCpu(accountTag, since, until) {
       const json = await res.json();
       if (!json.success) throw new Error(`telemetry query ${id}: HTTP ${res.status} ${JSON.stringify(json.errors).slice(0, 200)}`);
       responses[id] = json;
+    }
+    for (const request of planQueries({ from, to })) await query(request);
+    // 追加の集計が失敗しても他の経路は残す
+    for (const request of mapQueries({ from, to })) {
+      try { await query(request); } catch { console.warn("地図の経路別集計を取得できませんでした", request.id); }
     }
     const record = buildRecord({ responses, from, to, days: 1 });
     return { status: "ok", ...record };
@@ -294,13 +299,15 @@ async function main() {
 
   console.log(`Cloudflare usage snapshot: ${date} (UTC) [${since} - ${until}]`);
 
-  const [d1, workers, workersCpu, r2Ops, r2Storage, googlebot, routeCpu] = await Promise.all([
+  const zone = cfRest("/zones?name=stats47.jp").then((rows) => rows.find((z) => z.name === "stats47.jp")?.id);
+  const [d1, workers, workersCpu, r2Ops, r2Storage, googlebot, html, routeCpu] = await Promise.all([
     fetchD1(accountTag, since, until),
     fetchWorkers(accountTag, since, until),
     fetchWorkersCpuTotal(accountTag, since, until),
     fetchR2Operations(accountTag, since, until),
     fetchR2Storage(accountTag),
-    fetchGooglebot(since, until),
+    fetchGooglebot(zone, since, until),
+    collectHtml(gql, zone, since, until),
     fetchRouteCpu(accountTag, since, until),
   ]);
 
@@ -313,6 +320,7 @@ async function main() {
     r2_operations: r2Ops,
     r2_storage: r2Storage,
     googlebot,
+    html,
     routeCpu,
   };
 
@@ -329,6 +337,7 @@ async function main() {
   console.log(googlebot.status === "ok"
     ? `   Googlebot: ${googlebot.total} reqs (POST path types: ${JSON.stringify(googlebot.postByPathType)})`
     : `   Googlebot: 取得不能 (${googlebot.reason})`);
+  if (html.status !== "ok" || routeCpu.map?.status !== "ok") console.warn(`::warning::HTML=${html.status}, map CPU=${routeCpu.map?.status ?? "unavailable"}。権限と集計応答を確認`);
   console.log(routeCpu.status === "ok"
     ? `   Route CPU: top ${routeCpu.routes.slice(0, 3).map((r) => `${r.route} ${r.cpuShare}% (${r.fullRendersPerUrlPerDay ?? "-"} renders/url)`).join(", ")}`
     : `   Route CPU: 取得不能 (${routeCpu.reason})`);

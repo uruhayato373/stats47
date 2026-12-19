@@ -12,6 +12,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { trafficLines } from "./html-traffic.mjs";
 import { routeCpuMetrics } from "./route-cpu.mjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..", "..");
@@ -277,6 +278,7 @@ export function buildReport({ snapshot, metrics, violations }) {
   for (const [bucketName, storage] of Object.entries(snapshot.r2_storage.byBucket ?? {})) {
     lines.push(`| R2 bucket: ${bucketName} | ${(storage.bytes / 1e9).toFixed(2)} GB / ${storage.objects.toLocaleString()} objects |`);
   }
+  lines.push("", ...trafficLines(snapshot));
   return lines.join("\n") + "\n";
 }
 
