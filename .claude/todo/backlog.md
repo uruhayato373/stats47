@@ -77,6 +77,7 @@ updated: 2026-12-15
 - **次**: `LOCAL-FINANCE-METRICS-01` の取り込みが本番に入ったあと、県ごとの推移の派生ファイル (R2 の regenerable) を作り、市区町村のページにその町・同じ類型の中央値・全国の中央値の線を出す。`public/finance-cards/cities` の写しは、使う所が無ければ消すか、照合済みの値から作り直す。
 - **禁止**: 照合していない写し (`public/finance-cards/cities`・`similar-averages.json`) の値を画面に出さない。
 - **完了条件**: 市区町村の財政のページに、照合済みの値からの推移の図が出て、localhost で 1 団体の値を原典と照らした記録がある。
+- **観測 (2026-12-19)** 2026-12-19 オーナー判断: 2022 年度までの図を先に出さず、LOCAL-FINANCE-METRICS-01 の取り込みが本番に入ってから、2024 年度までの照合済みの値で作る。
 
 ### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
