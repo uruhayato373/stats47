@@ -47,6 +47,7 @@ export function triageAlerts(issues, { now = new Date(), staleDays, marker, ids 
 }
 
 /**
+ * @param {ReturnType<typeof triageAlerts>} rows
  * @param {{staleDays: number, marker: string, heading?: string, noun?: string}} opts
  *   heading / noun は Muse の週次提案 (label muse-weekly) の取り込み漏れにも同じ判定を使うため。
  *   提案は取り込んだら閉じる運用なので、開いたまま staleDays を過ぎて振り分けの無いものが取り込み漏れになる。
