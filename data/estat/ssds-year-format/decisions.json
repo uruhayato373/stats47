@@ -215,6 +215,11 @@
       "survey": "被保護者調査",
       "yearFormat": "fiscal",
       "evidence": "2026-12-16 にe-Stat の統計表一覧ページで表題「令和８年度被保護者調査」「令和７年度被保護者調査」(年度で呼ぶ) を確認 (https://www.e-stat.go.jp/stat-search/files?toukei=00450312)。期間は 7月31日"
+    },
+    {
+      "survey": "患者調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-20 に e-Stat の統計表一覧 API getStatsList (searchWord=患者調査) の表題で確認した。調査名は「平成26年患者調査」「平成23年患者調査」のように暦年で呼ばれ、調査期間 (SURVEY_DATE) は 201401-201412 (暦年)。期間は 10月 (推計患者数は 10月中旬の 3 日間のうち医療施設ごとに定めた 1 日)"
     }
   ],
   "itemOverrides": [
