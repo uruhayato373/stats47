@@ -65,10 +65,12 @@ async function run() {
   const active = pilotDay(today);
   const persist = active && (daily || apply);
   const second = slots.find((s) => s.post.id === 1200);
-  if (daily && active && second?.entry.date === today && process.env.STATS47_NOTICE_FILE)
+  const food = slots.find((s) => s.pagePath);
+  const firstLink = [second, food].find((s) => s?.entry.date === today);
+  if (daily && active && firstLink && process.env.STATS47_NOTICE_FILE)
     appendFileSync(
       process.env.STATS47_NOTICE_FILE,
-      'Instagramの「' + second.profileLabel + '」をプロフィールの先頭へ（URLは変更しない）\n'
+      'Instagramの「' + firstLink.profileLabel + '」をプロフィールの先頭へ（URLは変更しない）\n'
     );
   if (persist) git('fetch', '--no-tags', 'origin', 'develop');
   let rev = git('rev-parse', persist ? 'origin/develop' : 'HEAD');
