@@ -2,6 +2,7 @@
   "name": "stats47-monorepo",
   "private": true,
   "scripts": {
+    "areas:folktale-copy": "tsx packages/data-configs/scripts/check-folktale-copy.ts",
     "open-data:fetch": "node .claude/scripts/open-data/fetch-source.mjs",
     "open-data:restore": "node packages/ops/src/open-data/restore-source.mjs",
     "open-data:normalize": "node packages/ops/src/open-data/normalize-source.mjs",
