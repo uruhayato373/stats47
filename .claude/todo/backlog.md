@@ -49,6 +49,21 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [SNS-NEXT-WEEK-DATA-PATH-01] 次週案の制作スクリプトが data/metrics をパスの直書きで読み check-datasets を落とす
+タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run check-datasets] [起票:2026-12-20] [領域:チャネル]
+
+`npm run check-datasets` が error 1 で落ちる (2026-12-20 観測)。
+
+```
+✗ data/ の直書き: apps/remotion/scripts/pipeline/next-week.ts:64 (台帳の datasetPath(id) / datasetDir(id) で引く。置き場は .claude/rules/data-storage.md)
+```
+
+原因: commit 7bda6e2f1 (SNS の次週案の自動制作) が `import('../../../../data/metrics/' + key + '.ts')` で指標定義をパスの直書きで読んでいる。
+
+再現: `npm run check-datasets`
+
+完了条件: next-week.ts が指標定義を台帳経由 (`datasetPath` / `datasetDir`、または `@stats47/data-configs/registry`) で引き、`npm run check-datasets` が error 0 になる。
+
 ### [AREA-FOLKTALES-03] 残り 44 県の昔話と伝説を書く
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [進行中]
 
