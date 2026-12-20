@@ -53,6 +53,14 @@ export function DecisionNav() {
   );
 }
 
+function shortTitle(title: string) {
+  const subject = title
+    .replace(/^\d{4}-\d{2}-\d{2}\s*に(?:公開した|本番へ出した)\s*/, '')
+    .split(/[（(。]|が、/)[0]
+    .trim();
+  return subject.length > 24 ? subject.slice(0, 23) + '…' : subject;
+}
+
 export function Decisions() {
   const d = readDecisions();
   if (hasError(d))
@@ -171,15 +179,9 @@ export function Decisions() {
                   className={link + ' mr-3 break-all'}
                   key={r.id}
                   href={'/strategy/effects?id=' + encodeURIComponent(r.id)}
-                  title={r.id}
+                  title={r.id + '　' + r.title}
                 >
-                  {r.title
-                    .replace(
-                      /^\d{4}-\d{2}-\d{2}\s*に(?:公開した|本番へ出した)\s*/,
-                      ''
-                    )
-                    .slice(0, 22) || r.id}
-                  （{r.due}）
+                  {shortTitle(r.title) || r.id}（{r.due}）
                 </Link>
               ))}
             </p>
@@ -233,9 +235,9 @@ export function Decisions() {
             columns={[
               '対象',
               'PV',
-              'PV増減',
+              'PV増減（対3週平均）',
               '収益',
-              '収益増減',
+              '収益増減（対3週平均）',
               '千PV単価',
               '確認事項',
             ]}
