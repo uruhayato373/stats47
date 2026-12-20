@@ -83,5 +83,40 @@
       "sourceUrl": "https://www.town.owani.lg.jp/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "hebi-mukoiri",
+      "kind": "mukashibanashi",
+      "title": "蛇婿入り",
+      "place": "八戸市",
+      "summary": "八戸の町の鍛冶屋に、見事な働きぶりの若者が弟子入りし、年季が明けたら一人娘の婿にする約束を交わした。ところが祝言の前に出された仕事を一番鶏までに仕上げられず、若者は悔しがって出て行った。家の者が後をつけると、若者は山の岩屋で仲間に、娘にはもう自分の子を宿らせたと話していた。仲間は、二月九日に八皿酒を飲まれたら子は流れてしまうと笑う。家の者は急いで帰って娘に酒を飲ませ、これが八皿の行事の始まりになったという。",
+      "sources": [
+        {
+          "label": "青森県史 民俗編 資料 南部（県史テキストデータベース）",
+          "url": "https://kenshi-archives.pref.aomori.lg.jp/il/meta_pub/G0000004txt_Fork_MN1_810110",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "hachiro-taro",
+      "kind": "legend",
+      "title": "八郎太郎",
+      "place": "十和田湖",
+      "summary": "マタギの八郎太郎は山仕事の途中、仲間の分まで岩魚を食べてしまい、のどが渇いて川の水を飲み続けるうちに大蛇の姿になった。谷をせき止めて湖を作り、その主として暮らしたが、のちに熊野の神のお告げを受けた僧・南祖坊がやって来て主の座を争う。法華経の力を得た南祖坊に敗れた八郎太郎は十和田湖を去り、八郎潟へ移った。十和田湖・八郎潟・田沢湖を結ぶ三湖伝説の始まりにあたる話で、湖の周りには二人にちなむ場所が残る。",
+      "sources": [
+        {
+          "label": "十和田湖国立公園協会「十和田湖伝説」",
+          "url": "https://towadako.or.jp/rekishi-densetsu/towadako-densetsu/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "青森県「十和田湖伝説（南祖坊伝説）」",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ka-renkei/files/2016-0330-1652.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

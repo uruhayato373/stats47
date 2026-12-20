@@ -13,7 +13,7 @@ import {
   BreadcrumbSeparator,
 } from '@stats47/components/atoms/ui/breadcrumb';
 import { Skeleton } from '@stats47/components/atoms/ui/skeleton';
-import { AREA_DATABOOK_TEMPLATE, getMetricConfig } from '@stats47/data-configs';
+import { AREA_DATABOOK_TEMPLATE, AREA_EDITORIALS, getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { MUNICIPALITY_PREFECTURE_RANKING_KEYS } from '@stats47/data-configs/geo-scope';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
@@ -67,6 +67,12 @@ const AREA_DATABOOK_TOC_ITEMS = [...AREA_DATABOOK_TEMPLATE.sections]
     label: section.title,
     href: `#databook-${section.sectionKey}`,
   }));
+
+/** 昔話と伝説は書いた県にだけ節が出るので、書いていない県の目次からは外す (行き先の無い項目を作らない)。 */
+function areaDatabookTocItems(areaCode: string) {
+  const hasFolktales = (AREA_EDITORIALS[areaCode]?.folktales?.length ?? 0) > 0;
+  return AREA_DATABOOK_TOC_ITEMS.filter((item) => item.key !== 'folktales' || hasFolktales);
+}
 
 /** 特別区を持つのは東京都だけ (カードの見出しの「市区町村 / 市町村」) */
 const TOKYO_AREA_CODE = '13000';
@@ -230,7 +236,7 @@ export default async function AreaProfilePage({ params }: PageProps) {
 
         <LinkRowNav
           label={`${profile.areaName}の目次`}
-          items={AREA_DATABOOK_TOC_ITEMS}
+          items={areaDatabookTocItems(areaCode)}
           className="mb-4"
           wrap
         />

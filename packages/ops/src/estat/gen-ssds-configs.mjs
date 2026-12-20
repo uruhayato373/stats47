@@ -23,7 +23,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isOfficialRate } from "../../../data-configs/src/estat/ssds-rate-name.mjs";
-import { judgeTitle, splitQualifier } from "./title-collision.mjs";
+import { findDuplicateTitleClash, judgeTitle, readMetricFields, splitQualifier } from "./title-collision.mjs";
 import { buildRules, decideYearFormat, indexDefinitions } from "./ssds-year-format.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "..");
@@ -39,10 +39,10 @@ const existKeys = new Set(), existMetrics = [];
 for (const f of fs.readdirSync(DIR)) {
   if (!f.endsWith(".ts")) continue;
   const t = fs.readFileSync(path.join(DIR, f), "utf8");
-  const k = t.match(/"key":\s*"([^"]+)"/); if (k) existKeys.add(k[1]);
-  const ti = t.match(/"title":\s*"([^"]+)"/); if (!k || !ti) continue;
-  const statsDataId = t.match(/"statsDataId":\s*"([^"]+)"/)?.[1], cdCat01 = t.match(/"cdCat01":\s*"([^"]+)"/)?.[1];
-  existMetrics.push({ key: k[1], title: ti[1], isRate: isOfficialRate(PROJECT_ROOT, { statsDataId, cdCat01 }, rateNameCache) });
+  const fields = readMetricFields(t); if (!fields) continue;
+  existKeys.add(fields.key);
+  existMetrics.push({ key: fields.key, title: fields.title, subtitle: fields.subtitle,
+    isRate: isOfficialRate(PROJECT_ROOT, { statsDataId: fields.statsDataId, cdCat01: fields.cdCat01 }, rateNameCache) });
 }
 
 // GONE キー (410対象)。isActive:true で被ると ranking-key-consistency test が fail するので除外。
@@ -170,6 +170,11 @@ for (const s of BATCH) {
   if ("against" in verdict) {
     if (!sp.subtitle || sameTotal) { skipped.push(`${s.key}(dup-title: ${verdict.against.join("/")})`); continue; }
   } else sp.subtitle ??= verdict.subtitle;
+  // 既存に区別子の無い同名があると、生成後の validate:config が dup-title (error) で落ちる。先に止めて、足す相手を示す
+  const clash = findDuplicateTitleClash(sp.title, sp.subtitle, existMetrics);
+  if (clash.unqualified.length) {
+    skipped.push(`${s.key}(dup-title: 既存 ${clash.unqualified.join("/")} に区別子が要る)`); continue;
+  }
   const label = `${sp.title}|${sp.subtitle ?? ""}`;
   if (seenInBatch.has(label)) { skipped.push(`${s.key}(dup-title: 同じ束の中に同名)`); continue; }
   seenInBatch.add(label);

@@ -1,17 +1,18 @@
 import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
 import type { MetricConfig } from "../../packages/data-configs/src/types";
 
-export const broadbandServiceContractsExcludingMobile394g: MetricConfig = {
+export const grossCapitalFormationNominalH23: MetricConfig = {
   "isActive": true,
-  "key": "broadband-service-contracts-excluding-mobile-3-9-4g",
-  "title": "ブロードバンドサービス契約数",
-  "subtitle": "3.9〜4世代携帯電話アクセスサービス契約数を除く",
-  "unit": "契約",
-  "category": "infrastructure",
+  "seriesEnd": { "lastYear": 2018, "reason": "県民経済計算の平成23年基準の系列は 2018 年度までで、以後は平成27年基準に引き継がれた" },
+  "key": "gross-capital-formation-nominal-h23",
+  "title": "県内総資本形成",
+  "subtitle": "名目・平成23年基準",
+  "unit": "百万円",
+  "category": "economy",
   "source": {
     "kind": "estat",
-    "statsDataId": "0000010108",
-    "cdCat01": "H7704",
+    "statsDataId": "0000010103",
+    "cdCat01": "C1313",
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
@@ -22,7 +23,7 @@ export const broadbandServiceContractsExcludingMobile394g: MetricConfig = {
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
-    "colorScheme": "interpolateBlues",
+    "colorScheme": "interpolatePurples",
     "colorSchemeType": "sequential"
   },
   "display": {
@@ -35,17 +36,9 @@ export const broadbandServiceContractsExcludingMobile394g: MetricConfig = {
       {
         "denominator": {
           "kind": "population",
-          "per": 100000
+          "per": 1
         },
-        "unit": "契約/10万人",
-        "decimalPlaces": 1
-      },
-      {
-        "denominator": {
-          "kind": "area",
-          "per": 100
-        },
-        "unit": "契約/100km²",
+        "unit": "百万円/人",
         "decimalPlaces": 2
       }
     ]

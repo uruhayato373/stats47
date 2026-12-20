@@ -1,8 +1,8 @@
 // X 地図実験。予約から公開は推定しない。X は経過時間、GA4 は日本の暦日。
-import { addDays, jstDateOf } from '../../metrics/periods.mjs';
+import { jstDateOf } from '../../metrics/periods.mjs';
 import { isDecemberMap, xDay7Metric } from './pilot.cjs';
 
-import { natural, periods, tag } from './pilot-traffic.mjs';
+import { checkedAds, needsTraffic, natural, periods, tag } from './pilot-traffic.mjs';
 export { periods, parseTraffic } from './pilot-traffic.mjs';
 
 const DAY = 86400000;
@@ -135,6 +135,7 @@ export function sampleFor(p, records, w) {
     (r) =>
       r.id === p.id &&
       r.key === key &&
+      r.pagePath === undefined &&
       r.periodStart === w.periodStart &&
       r.periodEnd === w.periodEnd &&
       r.days === w.days &&
@@ -179,13 +180,13 @@ export function evaluate(p, metrics, records, now) {
     const traffic = sample?.traffic ?? null;
     const due = posted && jstDateOf(now) >= w.due;
     const collect =
-      due &&
-      !traffic &&
-      (!sample || (jstDateOf(now) > jstDateOf(sample.at) && jstDateOf(now) <= addDays(w.due, 3)));
+      posted && needsTraffic(sample, jstDateOf(now), w.due);
     return {
       ...w,
       traffic,
       collect,
+      ads: checkedAds(sample?.ads),
+      adsFailed: !!sample?.adsFailed,
       at: sample?.at,
       verdict: assess(social && { impressions: Number(social.impressions) }, traffic),
       state: traffic ? '取得済み' : sample ? '該当行なし' : due ? '未取得' : '集計待ち',

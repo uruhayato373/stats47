@@ -207,16 +207,21 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await page.goto('/channel/image-templates/review#experiments');
   const panel = page.locator('#experiments');
   await expect(panel).toContainText('型の採用と投稿の承認は別');
-  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(9);
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(10);
   await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(10);
   await expect(page.locator('#shared-assets')).toContainText('素材欠損');
   await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
-  const mediaCount = await panel.locator('img, video').count();
+  const mediaCount = await panel.locator('img, video').count() - await panel.locator('#ig-food video').count();
   if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(30);
   await expect(panel.getByText('講評と変更点',{exact:true})).toHaveCount(8);
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
   const pilot = panel.locator('#pilot');
-  await expect(pilot.locator('article')).toHaveCount(4);
+  await expect(pilot.locator('article')).toHaveCount(9);
+  const food=pilot.locator('#ig-food');
+  expect(await food.locator('video').count()+await food.getByText('動画は素材を保全したDriveを接続して確認できます。').count()).toBe(5);
+  await expect(food.locator('article')).toHaveCount(5);
+  await expect(food).toContainText('utm_campaign=kakei-dec26');
+  for(const id of [1213,1214,1215,1216,1217]) await expect(food.locator('article').filter({hasText:'#'+id})).toHaveCount(1);
   const reels = pilot.locator('article').filter({hasText:'共用プロフィール経由の国内流入'});
   await expect(reels).toHaveCount(2);
   await expect(reels.first()).toContainText('国内7日');
@@ -226,14 +231,14 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
   await expect(pilot).not.toContainText('{{url}}');
   await expect(pilot.locator('article a[href^="/channel/"]')).toHaveCount(4);
-  const additional = pilot.locator('details').filter({hasText:'X地図の効果検証'});
-  await additional.locator('summary').click();
+  const additional = pilot.locator('ul').filter({has:page.locator('a[href="/channel/1201"]')});
+  await pilot.getByRole('button',{name:/X地図の効果検証/}).click();
   await expect(additional.locator('a[href^="/channel/"]')).toHaveCount(14);
   await expect(additional.locator('a[href="/channel/1197"]')).toContainText('千代田区');
   await expect(additional).toContainText('国内7日');
   await expect(additional).toContainText('国内28日');
   await expect(additional.locator('a[href="/channel/1201"]')).toContainText('人口密度');
-  await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
+  await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(3);
   await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));
   for(const label of ['銭湯の数','簡易宿所の数']){
     const card=pilot.locator('article').filter({hasText:label});
@@ -329,4 +334,37 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
       expect((await response.body()).length).toBe(64);
     }
   }
+});
+
+test('投稿比較で21本から経路別に絞り、次の問いと期間を確認する', async ({
+  page,
+}) => {
+  await fixture(page);
+  await page.goto('/channel#impact');
+  const panel = page.locator('#impact');
+  const rows = panel.getByRole('button', { name: /の比較詳細/ });
+  await expect(rows).toHaveCount(5);
+  await panel.getByRole('button', { name: '全21本を表示' }).click();
+  await expect(rows).toHaveCount(21);
+  const scope = panel.getByLabel('比較する導線');
+  for (const [value, n] of [
+    ['x', 14],
+    ['ig', 7],
+    ['profile', 2],
+    ['food', 5],
+  ] as const) {
+    await scope.selectOption(value);
+    await expect(rows).toHaveCount(n);
+  }
+  await panel.getByLabel('投稿比較の並び順').selectOption('yen');
+  await panel.getByRole('button', { name: /#1213 / }).click();
+  await expect(
+    panel.getByRole('link', { name: /いかを多く買う街/ })
+  ).toHaveAttribute('href', /\/ranking\/squid-consumption-expenditure$/);
+  await panel.getByLabel('流入と収益の期間').selectOption('28');
+  await expect(panel.getByText('公開前を含む28日間の参考値')).toBeVisible();
+  await expect(panel.getByText('次に試す題材')).toHaveCount(0);
+  expect(
+    await panel.evaluate((el) => el.scrollWidth - el.clientWidth)
+  ).toBeLessThanOrEqual(1);
 });

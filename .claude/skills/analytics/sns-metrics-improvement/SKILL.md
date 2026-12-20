@@ -9,6 +9,8 @@ X / Instagram の投稿メトリクス（impressions / views / likes / engagemen
 
 実証ベース判定ルール（`.claude/rules/evidence-based-judgment.md`）に従い、すべての effect/* ラベルは実測値を根拠とする。
 
+2026年12月20〜26日の限定実験は [21本の比較と次の題材選定](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#21本の比較と次の題材選定) に従う。管理画面 `/channel#impact` から初週の候補と保留理由を週次レビューに記録する。プロフィール経由の収益を個別動画に帰属させない。
+
 ## データの保管場所
 
 | データ | 保管先 |

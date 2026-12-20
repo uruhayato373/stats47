@@ -66,7 +66,7 @@ export async function collect({
     for (const w of windows.filter((w) => w.collect)) {
       const key = w.days + '-' + w.periodStart;
       if (!groups.has(key)) groups.set(key, { w, targets: [] });
-      groups.get(key).targets.push(p);
+      groups.get(key).targets.push({ ...p, priorTraffic: w.traffic });
     }
   }
   const result = await collectTraffic(groups, report, clock);

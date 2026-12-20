@@ -66,5 +66,59 @@
       "sourceUrl": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/nousanbutsu.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "ryugu-doji",
+      "kind": "mukashibanashi",
+      "title": "竜宮童子",
+      "place": "登米市",
+      "summary": "登米の善王寺に住む心の優しい爺さまは、暮れに門松を売りに出た帰り、残した一つを川へ流して竜宮へ供えるのを毎年の習いにしていた。ある年越しの晩、竜宮の使いだという怖い顔の大男が訪ねてきて、かまどのそばに座り込んだまま動かない。二人は嫌な顔一つせず毎日ご飯を出したが、やがて米が尽きかけた。翌朝、男は姿を消し、かまどの裏には男の残した金の塊が積まれていた。二人が男に似せた面を土で作ってかまどの柱に掛けたのが、福を呼ぶ釜男の面の始まりという。",
+      "sources": [
+        {
+          "label": "登米市「登米の昔話 竜宮童子」",
+          "url": "https://www.city.tome.miyagi.jp/koshitu/tourism/library/mukashibanashi/tm_03.html",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "国立国会図書館 レファレンス協同データベース「竈神の起源について」",
+          "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000190702&page=ref_view",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "saigyo-modoshi-no-matsu",
+      "kind": "legend",
+      "title": "西行戻しの松",
+      "place": "松島町",
+      "summary": "諸国を旅していた歌人の西行法師が松島へ向かう途中、松の大木の下で一人の童子に出会った。二人は禅問答を交わしたが、西行は童子に言い負かされてしまい、松島へ行くのをあきらめて来た道を引き返したという。その松が「西行戻しの松」と呼ばれ、いまも柵に囲まれた大きな松が残る。一帯は西行戻しの松公園として整えられ、桜の名所であるとともに、展望台から松島湾の島々を見渡せる場所として親しまれている。",
+      "sources": [
+        {
+          "label": "松島観光協会「西行戻しの松公園」",
+          "url": "https://www.matsushima-kanko.com/miru/detail.php?id=137",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "松島観光ナビ「西行戻しの松公園」",
+          "url": "https://matsushima.miyaginavi.jp/tourist_attractions/1158.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kacchu-do",
+      "kind": "legend",
+      "title": "甲冑堂",
+      "place": "白石市",
+      "summary": "源義経に仕えた佐藤継信・忠信の兄弟は、義経の身代わりとなって戦で命を落とした。息子たちを失って嘆く老母を慰めようと、兄弟の妻の楓と初音は夫の形見の鎧と兜を身に着け、二人が無事に戻ったかのように装って見せたと伝えられる。白石市斎川の田村神社の境内にある甲冑堂には、甲冑姿の二人の妻の木像が納められている。堂は明治の初めに焼けたが、昭和の初めに県内の小学生の寄付をもとに建て直された。",
+      "sources": [
+        {
+          "label": "しろいし観光ナビ「甲冑堂」",
+          "url": "https://shiroishi-navi.jp/detail/detail_2530/",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

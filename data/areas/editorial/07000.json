@@ -66,5 +66,35 @@
       "sourceUrl": "https://iwaki-megumi-navi.com/vegetables/article.html?id=27",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "nanzan-bakamuko",
+      "kind": "mukashibanashi",
+      "title": "南山の馬鹿婿",
+      "place": "川俣町",
+      "summary": "南山の婿が舅の家を訪ねると、舅は節のない材木で立派な家を建てたところだった。ところが柱に一つだけ節があり、舅が玉に傷だと嘆くと、婿は火伏せの祈祷のお札を貼って隠せばよいと答えた。愚か者と聞いていたのに案外かしこいと舅は感心したが、続いて馬を見せると、婿は馬の尻を見て、ここにも火伏せのお札を貼ればよいと言ったという。川俣町には、同じ南山の婿が失敗を重ねる話がいくつも伝わる。",
+      "sources": [
+        {
+          "label": "川俣町「馬のしりにお札（南山のばかむこの話）」",
+          "url": "https://www.town.kawamata.lg.jp/site/mukasi-banasi/umanosiri.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "toramaru-choja",
+      "kind": "legend",
+      "title": "虎丸長者伝説",
+      "place": "二本松市",
+      "summary": "後三年の役のころ、奥州へ向かう八幡太郎義家が大雨にあい、長者宮の豪族である虎丸長者に一夜の宿を頼んだが、断られてしまった。義家はこの長者を危ういと見て、仮宿という所から屋敷に火矢を射かけ、屋敷は七日七晩燃え続けたという。のちに焼け跡には黄金や米が埋まっているという歌が広まり、幕末に二本松藩主が掘らせたところ、多くの焼け米が出てきた。この場所は古代の安達郡の役所の跡とわかったという。",
+      "sources": [
+        {
+          "label": "安達地方広域行政組合「あだち野のむかし物語 虎丸長者と焼き米」",
+          "url": "https://www.adachikouiki.lg.jp/mukashi_monogatari/tales1/13.htm",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

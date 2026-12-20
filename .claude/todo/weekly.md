@@ -93,7 +93,7 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
 | 計測の鮮度 | 9/11 (degraded) | W49 7/11。affiliate・sns |
 | データ品質ゲート通過率 | 100.0% | 前回 100.0% |
 | インデックス登録率 | 86.8% (12-02・stale) | 12-17 の取得は 88.4% |
-| SNS 投稿 | 判定不能 | Instagram は 0 件。リール 2 本を 01-14・01-21 に予約済み |
+| SNS 投稿 | 判定不能 | Instagram は 0 件。リール 2 本を 12-20・12-21 へ前倒し。追加５本も承認・予約済み。12-20〜26の各19:03以降、翌朝に実公開を照合 |
 | GSC運用サイクル | review-input PASS 10/10 | FAIL 0 |
 | backlog | 136 枚 / 目安 200 | W51 起票 21・閉じた 88。承認待ち 46・ログイン待ち 28 |
 
@@ -138,7 +138,7 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
   12-18 に認証と権限は確かめた (run 50193426927・`data/sns/metric-snapshots/2026-12-18/account.json`) が、W50 の計測の鮮度は sns が missing のまま 9/11。ガードレールの悪化なので重点より先に置く。
   ① 12-25 (金) 05:30 JST の `sns-metrics-weekly` の run と `data/sns/metric-snapshots/<取得日のUTC日付>/account.json` を照合する。12-20 の手動計測は成功 (run 50576586014)。
   ② `data/measurement-cycle/latest.json` の `operations.sns` は投稿別の観測行がなければ missing のまま。投稿 0 件でも認証と権限が有効なら取得成功として区別する。
-  完了条件: run ID・snapshot の有無・sns の鮮度の状態がカードに観測として書かれている。リールの予約 (01-14・01-21) は動かさない。使用 agent: sns-metrics-sync。
+  完了条件: run ID・snapshot の有無・sns の鮮度の状態がカードに観測として書かれている。12-20・21のリールは翌朝の公開照合と12-28・29の反応も確認する。追加５本は個別承認とリンク確認が必要。使用 agent: sns-metrics-sync。
 - [ ] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定して記録する** [S] — `RELATED-ARTICLES-EFFECT-01`（重点1・KPI `site-circulation-rate`）。
   W50 の Must 2 は未達で、W51 で窓を W49〜W51 に直し判定期日を 12-21 にした。今週は判定の記録だけにする (PV の施策の結論は 12-14 に記録済み)。
   ① 12-21 に W51 (12-14〜12-20) の ranking→blog の遷移を `ga4-query.mjs` で取り、improvements.md の判定規則を 3 週に当てる

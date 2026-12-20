@@ -59,5 +59,40 @@
       "sourceUrl": "https://oganavi.com/tai/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "ono-no-komachi",
+      "kind": "mukashibanashi",
+      "title": "小野小町",
+      "place": "湯沢市小野",
+      "summary": "小野小町は出羽国の小野の里に生まれ、都で宮仕えをしたのち、三十六歳で故郷へ戻ったと伝えられる。小町を慕って都から下ってきた深草少将に、小町は百日のあいだ毎日芍薬を一株ずつ植えてくれれば思いに応えると返事をした。少将は一日も欠かさず九十九株を植えたが、百日目の雨の夜、増水した川の橋ごと流されて亡くなった。小町は少将を弔い、岩屋堂で晩年を過ごしたという。湯沢市では毎年六月に小町まつりが開かれている。",
+      "sources": [
+        {
+          "label": "詩の街ゆざわ「小野小町誕生伝説」",
+          "url": "https://www.utanomachi-yuzawa.com/legend/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "湯沢市「小町まつり」",
+          "url": "https://www.city-yuzawa.jp/site/yuzawatrip/689.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kagetori-numa",
+      "kind": "legend",
+      "title": "影とり沼",
+      "place": "横手市",
+      "summary": "横手市川西地区の板井田の南に、水面に人や馬の影が映ると、その人が沼に引き込まれて溺れてしまうという恐ろしい沼があった。困った土地の人々が訴え出ると、平泉の藤原秀衡が、沼にすむ五尺ほどのヒキガエルのような姿の怪しい魚を退治したという。影を取る沼であることから「影取沼」と呼ばれるようになった。横手市はこの話を、地域に伝わる無形の民俗の一つとして歴史文化の資料に挙げている。",
+      "sources": [
+        {
+          "label": "横手市「横手市の歴史文化の特徴」",
+          "url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/005/314/07-02.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

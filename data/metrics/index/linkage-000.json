@@ -2992,6 +2992,41 @@
       "themes": []
     },
     {
+      "metricKey": "administrative-case-count",
+      "pageId": null,
+      "title": "行政事件件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K4702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K4702"
+        },
+        "derived": false,
+        "configHash": "a9af429b5e3b2858"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:administrative-case-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "admission-game-fees-group-consumption-expenditure",
       "pageId": "ranking:admission-game-fees-group-consumption-expenditure",
       "title": "入場・観覧・ゲーム代消費支出額",
@@ -12103,38 +12138,6 @@
       "themes": [
         "climate"
       ]
-    },
-    {
-      "metricKey": "annual-cloudy-days",
-      "pageId": "ranking:annual-cloudy-days",
-      "title": "年間曇天日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B4105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B4105"
-        },
-        "derived": false,
-        "configHash": "18c6641f7d3453f8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:annual-cloudy-days",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

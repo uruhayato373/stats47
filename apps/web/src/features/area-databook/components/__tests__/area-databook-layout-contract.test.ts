@@ -22,7 +22,7 @@ describe("県データブックの情報密度契約", () => {
       "civic-economy",
       "civic-living",
     ]);
-    expect(ordered.slice(-2)).toEqual(["symbols", "specialties"]);
+    expect(ordered.slice(-3)).toEqual(["symbols", "specialties", "folktales"]);
   });
 
   it("章をChartPanelで囲まず、複数の半幅チャートだけを2列にする", () => {

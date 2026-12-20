@@ -12,8 +12,10 @@ const dir = datasetDir("metrics.definitions");
 const metricKeys = new Set(fs.readdirSync(dir).filter(f => f.endsWith(".ts") && f !== "index.ts")
   .map(f => /"key":\s*"([^"]+)"/.exec(fs.readFileSync(path.join(dir, f), "utf8"))?.[1]).filter(Boolean));
 const ledger = read("estat.ssds-level-exceptions");
+const queue = read("estat.expansion-queue").queue;
 const errors = validateLedger(ledger, {
-  queueIds: new Set(read("estat.expansion-queue").queue.map(e => e.id)),
+  queueIds: new Set(queue.map(e => e.id)),
+  settledIds: new Set(queue.filter(e => e.status !== "candidate").map(e => e.id)),
   audit: read("estat.expansion-audit"), metricKeys, verifiedProposal });
 for (const e of errors) console.error("✗ " + e);
 if (errors.length) process.exit(1);

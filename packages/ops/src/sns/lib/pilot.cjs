@@ -165,9 +165,10 @@ function reelBookings({ slots, gate, existing, now }) {
   if (!gate.ok) throw Error('予約の条件が揃っていません: ' + gate.items.filter((i) => !i.ok).map((i) => i.label).join(' / '));
   const reels = slots.filter((s) => s.entry && s.post.status !== 'posted');
   for (const { post, proposedAt, entry } of reels) {
+    if (post.approval?.state !== 'approved' || post.deleted_at) throw Error('個別の承認を確認 #' + post.id);
     if (post.status !== 'draft' || post.external_id || post.post_url || post.posted_at) throw Error('下書き以外は予約できません #' + post.id);
     if (now >= Date.parse(proposedAt)) throw Error('予定時刻を過ぎています。自動繰り越し不可 #' + post.id);
-    if (existing.some((e) => e.post_id === post.id || (e.date === entry.date && e.content_key === entry.content_key)))
+    if (existing.some((e) => e.post_id === post.id || e.date === entry.date))
       throw Error('既に予約表にあります #' + post.id);
   }
   return reels.map((s) => s.entry);

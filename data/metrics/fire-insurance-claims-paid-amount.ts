@@ -5,6 +5,7 @@ export const fireInsuranceClaimsPaidAmount: MetricConfig = {
   "isActive": true,
   "key": "fire-insurance-claims-paid-amount",
   "title": "火災保険保険金支払金額",
+  "subtitle": "すべての保険期間",
   "unit": "千円",
   "category": "safetyenvironment",
   "source": {

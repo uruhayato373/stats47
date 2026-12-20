@@ -5,6 +5,7 @@ export const fireInsuranceHousingGeneralNewContractInsuredAmount: MetricConfig =
   "isActive": true,
   "key": "fire-insurance-housing-general-new-contract-insured-amount",
   "title": "火災保険住宅物件・一般物件新契約保険金額",
+  "subtitle": "すべての保険期間",
   "unit": "百万円",
   "category": "safetyenvironment",
   "source": {

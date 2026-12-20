@@ -10,7 +10,8 @@
       ],
       "reason": "既存の県版 projected-population-2025 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2025-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {
@@ -38,7 +39,8 @@
       ],
       "reason": "既存の県版 projected-population-2030 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2030-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {
@@ -66,7 +68,8 @@
       ],
       "reason": "既存の県版 projected-population-2035 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2035-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {
@@ -94,7 +97,8 @@
       ],
       "reason": "既存の県版 projected-population-2040 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2040-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {
@@ -122,7 +126,8 @@
       ],
       "reason": "既存の県版 projected-population-2045 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2045-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {
@@ -150,7 +155,8 @@
       ],
       "reason": "既存の県版 projected-population-2050 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2050-city の県版追加にはしない",
       "auditIssues": [
-        "既存定義と同名"
+        "既存定義と同名",
+        "別名の指標が既存定義にある"
       ],
       "evidence": [
         {

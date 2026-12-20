@@ -368,6 +368,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "new-condo-starts",
         "title": "着工新設分譲住宅数",
         "readerLabel": "着工新設分譲住宅数",
+        "subtitle": "総数",
         "hook": "着工新設分譲住宅数が最も多い県は？"
       },
       {

@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "県の本文 (特産品・県シンボル)",
+  "title": "県の本文 (特産品・県シンボル・昔話と伝説)",
   "description": "data/areas/editorial/<code>.json の形状契約。県データブック (県ページ /areas/<code>) の県ごとの本文で、1 県 1 ファイル。ファイル名は areaCode と同じ 5 桁 (一致は generate-editorial-index が止める)。品名・産地は事実で、description は書籍の文言を複製せず出典から書き起こす。slug は県内で一意の kebab-case で、R2 のイラストのキー (app/areas/<code>/specialty/<slug>.webp) なので変えない (一意は validate-area-databook が止める)。sourceNote は書籍の出典と使い方の注記で、読み込み口は export に出さない。件数・字数・出典の規約は .claude/rules/area-databook-standards.md §5 で、validate-area-databook (npm run validate:area-databook) が同じ範囲を検査する。読み込みは packages/data-configs/src/area-databook/editorial/index.ts (generate-editorial-index が作る)。",
   "type": "object",
   "required": ["areaCode", "sourceNote", "symbols", "specialties"],
@@ -40,6 +40,38 @@
           "description": { "description": "独自の解説 60〜160 字。出典に基づき書き起こす", "type": "string", "minLength": 60, "maxLength": 160 },
           "sourceUrl": { "description": "解説の根拠 (県公式・市町村・JA 等の一次情報)", "type": "string", "pattern": "^https?://" },
           "accessedAt": { "$ref": "common.schema.json#/$defs/date" }
+        }
+      }
+    },
+    "folktales": {
+      "description": "昔話と伝説。それぞれ 1〜3 話 (種類ごとの件数は validate-area-databook が止める)。題名・伝わる土地は事実で、summary は『47都道府県・民話百科』の文言を使わず、sources の公開資料から独自に書き起こす (仕様書 docs/02_実装計画/46 §4.5)",
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["slug", "kind", "title", "place", "summary", "sources"],
+        "additionalProperties": false,
+        "properties": {
+          "slug": { "description": "英小文字 kebab-case。県内で一意", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "kind": { "enum": ["mukashibanashi", "legend"] },
+          "title": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "place": { "description": "伝わる土地 (市町村名など)", "type": "string", "minLength": 1, "maxLength": 40 },
+          "summary": { "description": "独自のあらすじ 120〜260 字", "type": "string", "minLength": 120, "maxLength": 260 },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["label", "url", "accessedAt"],
+              "additionalProperties": false,
+              "properties": {
+                "label": { "type": "string", "minLength": 1 },
+                "url": { "type": "string", "pattern": "^https://" },
+                "accessedAt": { "$ref": "common.schema.json#/$defs/date" }
+              }
+            }
+          }
         }
       }
     }

@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const goodsServicesNetExportsImportsNominalH27: MetricConfig = {
   "key": "goods-services-net-exports-imports-nominal-h27",
   "title": "財貨・サービスの移出入（純）",
+  "subtitle": "名目・平成27年基準",
   "unit": "百万円",
   "category": "economy",
   "source": {

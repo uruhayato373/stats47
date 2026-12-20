@@ -1,5 +1,5 @@
-// 限定リール 2 本 (#1198・#1200) の予約の関門。引数なしは条件の表示だけで、何も書かない。
-//   --link-checked  オーナーがアプリの実機で 2 本のリンクを確かめた、と台帳に記録する (本人の確認の後にだけ使う)
+// 限定リール (既定は1198・1200、--foodは承認済みの追加分) の予約の関門。引数なしは条件の表示だけで、何も書かない。
+//   --link-checked  オーナーがアプリの実機で対象のリンクを確かめた、と台帳に記録する (本人の確認の後にだけ使う)
 //   --book          予約表へ足す行を表示する。--apply を付けたときだけ予約表と投稿台帳を書く
 // 投稿はしない。投稿するのは post-instagram-scheduled.yml (当日の予約時刻以降) だけ。
 import fs from 'node:fs';
@@ -11,7 +11,9 @@ import store from '../../../packages/ops/src/sns/sns-posts-store.cjs';
 import { isoWeekOf } from '../../../packages/ops/src/metrics/periods.mjs';
 import site from '../../../packages/types/mirror/site-config.cjs';
 
-const args = process.argv.slice(2);
+import { approvedShopping, shoppingSlots } from '../../../packages/ops/src/sns/lib/shopping-reels.cjs';
+const food = process.argv.slice(2).includes('--food');
+const args = process.argv.slice(2).filter(a=>a!=='--food');
 const allowed = ['--link-checked', '--book', '--apply'];
 if (args.some((a) => !allowed.includes(a)) || (args.includes('--apply') && !args.includes('--book')) || (args.includes('--link-checked') && args.length > 1))
   throw Error('指定できる引数は --link-checked / --book / --book --apply');
@@ -26,19 +28,20 @@ const latest = (dir, file) => {
 };
 
 if (args.includes('--link-checked')) {
-  const reels = pilotSlots(ledger.trials, store.loadAll()).filter((s) => s.entry);
+  const reels = food ? shoppingSlots(ledger,store.loadAll()).slice(0,1) : pilotSlots(ledger.trials, store.loadAll()).filter((s) => s.entry);
   for (const { url, profileLabel } of reels) {
     const res = await fetch(url, { redirect: 'manual' });
     if (res.status !== 200) throw Error(`「${profileLabel}」の URL が 200 を返しません (${res.status})`);
   }
   const at = new Date(now + 9 * 3600000).toISOString().slice(0, 19) + '+09:00';
+  if (food) ledger.shopping.profileCheckedAt = at;
   const ids = new Set(reels.map((s) => s.post.id));
   for (const trial of ledger.trials) for (const v of trial.variants) if (v.pilot && ids.has(v.postIds[0])) v.pilot.profileCheckedAt = at;
   fs.writeFileSync(ledgerFile, JSON.stringify(ledger, null, 2) + '\n');
-  console.log(`2 本のリンクの実機確認を ${at} として記録しました`);
+  console.log(`${reels.length} 本のリンクの実機確認を ${at} として記録しました`);
 }
 
-const slots = pilotSlots(ledger.trials, store.loadAll());
+const slots = food ? (args.includes('--book') ? approvedShopping : shoppingSlots)(ledger,store.loadAll()) : pilotSlots(ledger.trials, store.loadAll());
 const gate = reelGate({
   slots,
   account: latest(datasetDir('sns.metric-snapshots'), 'account.json'),

@@ -2,6 +2,837 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "cpi-change-rate-miscellaneous",
+      "pageId": "ranking:cpi-change-rate-miscellaneous",
+      "title": "消費者物価指数変化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04113"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04113"
+        },
+        "derived": false,
+        "configHash": "d851fdff4073536c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-change-rate-miscellaneous",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-change-rate-total",
+      "pageId": "ranking:cpi-change-rate-total",
+      "title": "消費者物価指数変化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04101"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0001"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04101"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0001",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "51e8c72d6c1073e0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:cpi-change-regional-pattern",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:inflation-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:cpi-change-rate-total",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
+      "metricKey": "cpi-change-rate-total-incl-owner-rent",
+      "pageId": "ranking:cpi-change-rate-total-incl-owner-rent",
+      "title": "消費者物価指数変化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5114"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5114"
+        },
+        "derived": false,
+        "configHash": "cf74692877f7097b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-change-rate-total-incl-owner-rent",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-change-rate-transport-communication",
+      "pageId": "ranking:cpi-change-rate-transport-communication",
+      "title": "消費者物価指数変化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04110"
+        },
+        "derived": false,
+        "configHash": "1f35b5ac518824f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-change-rate-transport-communication",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-change-rate-utilities",
+      "pageId": "ranking:cpi-change-rate-utilities",
+      "title": "消費者物価指数変化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04106"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0054"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04106"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0054",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a3b1262029f7429b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:cpi-change-regional-pattern",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:electricity-bill-hike-impact",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:inflation-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:cpi-change-rate-utilities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-regional-difference-index-food-51cities100",
+      "pageId": "ranking:cpi-regional-difference-index-food-51cities100",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L0420303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L0420303"
+        },
+        "derived": false,
+        "configHash": "ea3b43c0e1e6f483"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-regional-difference-index-food-51cities100",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-regional-difference-index-food-tokyo100",
+      "pageId": "ranking:cpi-regional-difference-index-food-tokyo100",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04203"
+        },
+        "derived": false,
+        "configHash": "619fcc731e4cdab0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-regional-difference-index-food-tokyo100",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-regional-difference-index-total-51cities100",
+      "pageId": "ranking:cpi-regional-difference-index-total-51cities100",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L0420101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L0420101"
+        },
+        "derived": false,
+        "configHash": "909858502a5d1eb3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-regional-difference-index-total-51cities100",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cpi-regional-difference-index-total-tokyo100",
+      "pageId": "ranking:cpi-regional-difference-index-total-tokyo100",
+      "title": "消費者物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L04201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L04201"
+        },
+        "derived": false,
+        "configHash": "535fb5310a48ad0a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cpi-regional-difference-index-total-tokyo100",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "crab-consumption-expenditure",
+      "pageId": "ranking:crab-consumption-expenditure",
+      "title": "かに消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010211140",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010211140",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b04fbe54f8a322cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:crab-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fresh-seafood-east-west-boundary",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:crab-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
       "metricKey": "crab-consumption-quantity",
       "pageId": "ranking:crab-consumption-quantity",
       "title": "かに消費量",
@@ -11626,1108 +12457,6 @@
       ],
       "themes": [
         "healthcare"
-      ]
-    },
-    {
-      "metricKey": "deaths-infectious-parasitic-diseases",
-      "pageId": "ranking:deaths-infectious-parasitic-diseases",
-      "title": "感染症及び寄生虫症による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9112"
-        },
-        "derived": false,
-        "configHash": "182af0f218087a71"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:deaths-infectious-parasitic-diseases",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "deaths-lifestyle-diseases",
-      "pageId": "ranking:deaths-lifestyle-diseases",
-      "title": "生活習慣病による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9101"
-        },
-        "derived": false,
-        "configHash": "58e0f522568a6b9d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:deaths-lifestyle-diseases-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:deaths-lifestyle-diseases",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "deaths-lifestyle-diseases-per-100k",
-      "pageId": null,
-      "title": "生活習慣病による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I06101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I06101"
-        },
-        "derived": false,
-        "configHash": "cc33d21721ba59ec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:deaths-lifestyle-diseases-per-100k",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "deaths-malignant-neoplasms",
-      "pageId": "ranking:deaths-malignant-neoplasms",
-      "title": "悪性新生物（腫瘍）による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9102"
-        },
-        "derived": false,
-        "configHash": "aeeb3f9197bfdf86"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:deaths-malignant-neoplasms",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "deaths-malignant-neoplasms-per-100k",
-      "pageId": "ranking:deaths-malignant-neoplasms-per-100k",
-      "title": "腫瘍による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I06102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I06102"
-        },
-        "derived": false,
-        "configHash": "101bf6282998c893"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:deaths-malignant-neoplasms-per-100k",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "deaths-pregnancy-childbirth-puerperium",
-      "pageId": "ranking:deaths-pregnancy-childbirth-puerperium",
-      "title": "妊娠、分娩及び産じょくによる死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9111"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9111"
-        },
-        "derived": false,
-        "configHash": "ae4c7ca12c1e0582"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:deaths-pregnancy-childbirth-puerperium",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "deaths-respiratory-diseases",
-      "pageId": "ranking:deaths-respiratory-diseases",
-      "title": "呼吸器系の疾患による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9114"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9114"
-        },
-        "derived": false,
-        "configHash": "b894a9ccf488b66f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:deaths-respiratory-diseases",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "deaths-tuberculosis",
-      "pageId": "ranking:deaths-tuberculosis",
-      "title": "結核による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I9113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I9113"
-        },
-        "derived": false,
-        "configHash": "116fe85b982b7fb8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:deaths-tuberculosis",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "debris-flow-special-warning-zone-count",
-      "pageId": "ranking:debris-flow-special-warning-zone-count",
-      "title": "土石流の特別警戒区域数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "c70ba9d36e19c3e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:debris-flow-special-warning-zone-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:landslide-exposure",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "landslide-exposure"
-      ]
-    },
-    {
-      "metricKey": "debris-flow-warning-zone-count",
-      "pageId": "ranking:debris-flow-warning-zone-count",
-      "title": "土石流の警戒区域数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "c70ba9d36e19c3e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:debris-flow-warning-zone-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:landslide-exposure",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "landslide-exposure"
       ]
     }
   ]

@@ -82,5 +82,54 @@
       "sourceUrl": "https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "obasuteyama",
+      "kind": "mukashibanashi",
+      "title": "姨捨山",
+      "place": "千曲市",
+      "summary": "六十歳になった年寄りを山へ捨てよという殿様の命令に従い、若者は母を背負って山奥へ向かった。母は道すがら小枝を折って落としておき、帰り道に迷った息子に、それを目印にして帰りなさいと伝える。母の思いに心を打たれた息子は命令に背き、母を家にかくまった。やがて隣の国から、灰で縄を作れ、曲がりくねった穴の玉に糸を通せといった無理な要求が届くが、母の知恵で次々に解き、隣国は攻めるのをやめた。わけを知った殿様は考えを改め、年寄りを捨てる命令を取りやめた。",
+      "sources": [
+        {
+          "label": "長野県 キッズチャンネル・ながの「姨捨山」",
+          "url": "https://www.pref.nagano.lg.jp/koho/kids/menu03/minwah01.html",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "千曲市「月の都 千曲」日本遺産ストーリー",
+          "url": "https://www.city.chikuma.lg.jp/material/files/group/35/story.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "nezame-no-toko-urashima",
+      "kind": "legend",
+      "title": "寝覚の床の浦島太郎",
+      "place": "木曽郡上松町",
+      "summary": "木曽川の流れが花崗岩を削ってできた景勝地、寝覚の床に伝わる伝説。竜宮城から戻った浦島太郎は、故郷ではすでに三百年がたっていたと知り、各地をめぐる旅に出た。木曽の谷を通りかかった太郎は、この地の景色を気に入って住みつく。ある日、竜宮城から持ち帰った玉手箱を開けたところ、長い夢から覚めたような心地になったという。この話が寝覚という地名の由来とされ、川を見下ろす岩の上には、太郎をまつった小さな浦島堂が立つ。",
+      "sources": [
+        {
+          "label": "長野県公式観光サイト Go! NAGANO「浦島太郎伝説が残る木曽『寝覚の床』」",
+          "url": "https://www.go-nagano.net/tradition-and-culture/id22664",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kijo-momiji",
+      "kind": "legend",
+      "title": "戸隠山の鬼女紅葉",
+      "place": "長野市戸隠・鬼無里",
+      "summary": "平安時代、源経基のそばに仕えた紅葉という美しく賢い女性が、正妻をのろったとされて都を追われ、信濃の鬼無里へ流された。紅葉ははじめ村の人々と仲良く暮らしていたが、やがて戸隠の荒倉山にこもって悪事を働く鬼女になったという。朝廷から討伐を命じられた平維茂は、妖術で姿を隠す紅葉の居場所を占うために矢を放ち、激しい戦いの末に紅葉を討った。矢を射た場所とされる矢本神社や、紅葉が住んだという荒倉山の岩屋など、ゆかりの地が今も残っている。",
+      "sources": [
+        {
+          "label": "長野県公式観光サイト Go! NAGANO「ディープ戸隠ルポ・めくるめく『鬼女紅葉伝説』の世界へ」",
+          "url": "https://www.go-nagano.net/tradition-and-culture/id19631",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

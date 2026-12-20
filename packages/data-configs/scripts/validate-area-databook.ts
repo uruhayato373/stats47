@@ -12,6 +12,8 @@ import { isPrefectureAreaCode } from "@stats47/area";
  *   - chart.sortOrder 重複
  *   - editorial: areaCode 不正 / specialties 件数 5〜9 逸脱 / description 60〜160 字逸脱 /
  *     sourceUrl が http(s) でない / accessedAt が ISO date でない / slug 重複・非 kebab
+ *   - editorial folktales (任意): 昔話・伝説それぞれ 1〜3 話 / summary 120〜260 字 /
+ *     sources 1 件以上・URL が https・accessedAt が ISO date / slug 重複・非 kebab
  * warn (exit 0 / 表示のみ, --strict で error):
  *   - ranked-kpi-grid 指標の selection 未記入
  *   - editorial 未登録県 (47 県に満たない間は残数を表示)
@@ -164,6 +166,31 @@ function main() {
         errors.push(`[editorial-date] ${stag}: accessedAt が ISO date でない ("${sp.accessedAt}")`);
       }
       if (!sp.municipality) errors.push(`[editorial-muni] ${stag}: municipality が空`);
+    }
+    if (ed.folktales) {
+      const seenTales = new Set<string>();
+      for (const kind of ["mukashibanashi", "legend"] as const) {
+        const n = ed.folktales.filter((f) => f.kind === kind).length;
+        if (n < 1 || n > 3) {
+          errors.push(`[editorial-folktale-count] ${tag}: ${kind} ${n} 話 (1〜3 話が必須)`);
+        }
+      }
+      for (const f of ed.folktales) {
+        const ftag = `${tag}/folktale ${f.slug}`;
+        if (!KEBAB.test(f.slug)) errors.push(`[editorial-folktale-slug] ${ftag}: slug が kebab-case でない`);
+        if (seenTales.has(f.slug)) errors.push(`[editorial-folktale-slug] ${ftag}: slug 重複`);
+        seenTales.add(f.slug);
+        const len = [...f.summary].length;
+        if (len < 120 || len > 260) {
+          errors.push(`[editorial-folktale-summary] ${ftag}: summary ${len} 字 (120〜260 字が必須)`);
+        }
+        if (!f.title || !f.place) errors.push(`[editorial-folktale-field] ${ftag}: title / place が空`);
+        if (f.sources.length === 0) errors.push(`[editorial-folktale-source] ${ftag}: sources が空`);
+        for (const s of f.sources) {
+          if (!/^https:\/\//.test(s.url)) errors.push(`[editorial-folktale-source] ${ftag}: url が https でない ("${s.url}")`);
+          if (!ISO_DATE.test(s.accessedAt)) errors.push(`[editorial-folktale-date] ${ftag}: accessedAt が ISO date でない`);
+        }
+      }
     }
     if (!/^https?:\/\//.test(ed.symbols.sourceUrl)) {
       errors.push(`[editorial-source] ${tag}: symbols.sourceUrl が http(s) でない`);

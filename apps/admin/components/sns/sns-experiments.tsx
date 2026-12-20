@@ -56,6 +56,9 @@ export function SnsExperiments() {
           <a className="underline" href="#shared-assets">
             過去の共有素材
           </a>
+          <Link href="/channel#impact" className="underline">
+            投稿ごとの反応・流入・広告収益
+          </Link>
           <Link href="/channel#referrals" className="underline">
             訪問とPV
           </Link>

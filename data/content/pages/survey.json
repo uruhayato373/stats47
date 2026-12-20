@@ -546,6 +546,14 @@
       "published": true
     },
     {
+      "id": "survey:labor-dispute-statistics",
+      "kind": "survey",
+      "key": "labor-dispute-statistics",
+      "title": "労働争議統計調査",
+      "href": "/survey/labor-dispute-statistics",
+      "published": false
+    },
+    {
       "id": "survey:labor-market-annual",
       "kind": "survey",
       "key": "labor-market-annual",
@@ -730,12 +738,28 @@
       "published": true
     },
     {
+      "id": "survey:monthly-labour-survey",
+      "kind": "survey",
+      "key": "monthly-labour-survey",
+      "title": "毎月勤労統計調査",
+      "href": "/survey/monthly-labour-survey",
+      "published": false
+    },
+    {
       "id": "survey:motor-vehicle-transport-statistics",
       "kind": "survey",
       "key": "motor-vehicle-transport-statistics",
       "title": "交通関連統計資料集",
       "href": "/survey/motor-vehicle-transport-statistics",
       "published": true
+    },
+    {
+      "id": "survey:motor-vehicle-transport-survey",
+      "kind": "survey",
+      "key": "motor-vehicle-transport-survey",
+      "title": "自動車輸送統計調査",
+      "href": "/survey/motor-vehicle-transport-survey",
+      "published": false
     },
     {
       "id": "survey:municipal-settlement-survey",
@@ -1087,6 +1111,14 @@
       "key": "school-ict-environment-survey",
       "title": "学校における教育の情報化の実態等に関する調査",
       "href": "/survey/school-ict-environment-survey",
+      "published": false
+    },
+    {
+      "id": "survey:service-industry-dynamics-survey",
+      "kind": "survey",
+      "key": "service-industry-dynamics-survey",
+      "title": "サービス産業動向調査",
+      "href": "/survey/service-industry-dynamics-survey",
       "published": false
     },
     {

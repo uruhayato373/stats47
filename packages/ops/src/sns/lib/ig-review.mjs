@@ -1,11 +1,25 @@
-import { addDays, jstDateOf } from '../../metrics/periods.mjs';
-import { collectTraffic, natural, periods, tag } from './pilot-traffic.mjs';
+import { jstDateOf } from '../../metrics/periods.mjs';
+import {
+  collectTraffic,
+  checkedAds,
+  needsTraffic,
+  natural,
+  periods,
+  tag,
+} from './pilot-traffic.mjs';
+import { foodUrl } from './shopping-reels.cjs';
 import { isReelUrl } from './ig-pilot.cjs';
 const DAY = 86400000;
 
 // 動画への直接帰属はできない。プロフィールの案内先ごとの再検証候補だけを出す。
 export function verdict(social, traffic) {
-  if (!social?.views || social.saves == null || social.shares == null || !traffic) return '保留';
+  if (
+    !social?.views ||
+    social.saves == null ||
+    social.shares == null ||
+    !traffic
+  )
+    return '保留';
   if (!traffic.sessions) return 'プロフィールの案内を点検';
   return traffic.engaged ? '関与あり・同じ導線で再検証' : '着地先を点検';
 }
@@ -13,7 +27,11 @@ export function verdict(social, traffic) {
 export function inspectReel(slot, observations, records, now) {
   const { post, proposedAt, url } = slot;
   const key = tag({ utm_url: url });
-  if (key !== 'instagram|social|' + post.content_key + '|profile')
+  if (
+    slot.pagePath
+      ? url !== foodUrl || slot.pagePath !== '/ranking/' + post.content_key
+      : key !== 'instagram|social|' + post.content_key + '|profile'
+  )
     throw Error('プロフィールの計測リンク不一致');
   const seen = observations
     .filter((o) => o.id === post.id)
@@ -52,7 +70,8 @@ export function inspectReel(slot, observations, records, now) {
   if (sample) {
     const m = sample.point;
     const n = (v) => (natural(v) ? Number(v) : null);
-    const decimal = (v) => (/^\d+(\.\d+)?$/.test(v) && Number.isFinite(+v) ? +v : null);
+    const decimal = (v) =>
+      /^\d+(\.\d+)?$/.test(v) && Number.isFinite(+v) ? +v : null;
     const skip = decimal(m.skip_rate);
     social = {
       fetched: sample.checkedAt,
@@ -72,6 +91,7 @@ export function inspectReel(slot, observations, records, now) {
       records.find(
         (r) =>
           r.id === post.id &&
+          r.pagePath === slot.pagePath &&
           r.key === key &&
           r.days === w.days &&
           r.postedAt === proof.posted_at &&
@@ -92,18 +112,22 @@ export function inspectReel(slot, observations, records, now) {
     )
       throw Error('Instagram国内集計が不正');
     const today = jstDateOf(now);
-    const collect =
-      !!proof &&
-      today >= w.due &&
-      !traffic &&
-      (!r || (today > jstDateOf(r.at) && today <= addDays(w.due, 3)));
+    const collect = !!proof && needsTraffic(r, today, w.due);
     return {
       ...w,
       collect,
       traffic,
+      ads: checkedAds(r?.ads),
+      adsFailed: !!r?.adsFailed,
       at: r?.at,
       verdict: verdict(social, traffic),
-      state: traffic ? '取得済み' : r ? '該当行なし' : today < w.due ? '集計待ち' : '未取得',
+      state: traffic
+        ? '取得済み'
+        : r
+          ? '該当行なし'
+          : today < w.due
+            ? '集計待ち'
+            : '未取得',
     };
   });
   const status = !proof
@@ -117,10 +141,19 @@ export function inspectReel(slot, observations, records, now) {
         : now < check + DAY
           ? '反応取得待ち'
           : '反応欠測';
-  return { id: post.id, proposedAt, url, proof, social, windows, check, status };
+  return {
+    id: post.id,
+    proposedAt,
+    url,
+    proof,
+    social,
+    windows,
+    check,
+    status,
+  };
 }
 
-// 取り直すのは計測のみ。金曜の定期実行が遅れたときはその終了を待つ。
+// 取り直すのは計測のみ。金曜などの定期実行が遅れたときはその終了を待つ。
 export function retryAction(rows, runs, now) {
   if (
     !rows.some(
@@ -134,16 +167,27 @@ export function retryAction(rows, runs, now) {
     return 'none';
   if (runs.some((r) => r.status !== 'completed')) return 'wait';
   if (
-    runs.some((r) => r.event === 'workflow_dispatch' && jstDateOf(r.createdAt) === jstDateOf(now))
+    runs.some(
+      (r) =>
+        r.event === 'workflow_dispatch' &&
+        jstDateOf(r.createdAt) === jstDateOf(now)
+    )
   )
     return 'none';
   return 'measure';
 }
 
-export async function reviewReels({ slots, observations, records, clock, report }) {
+export async function reviewReels({
+  slots,
+  observations,
+  records,
+  clock,
+  report,
+}) {
   const groups = new Map();
   const errors = [];
-  const rows = () => slots.map((slot) => inspectReel(slot, observations, records, clock()));
+  const rows = () =>
+    slots.map((slot) => inspectReel(slot, observations, records, clock()));
   const pending = rows();
   for (const [index, r] of pending.entries()) {
     if (
@@ -153,9 +197,17 @@ export async function reviewReels({ slots, observations, records, clock, report 
     )
       errors.push(r.status + ' #' + r.id);
     for (const w of r.windows.filter((w) => w.collect)) {
-      const key = w.days + '-' + w.periodStart;
-      if (!groups.has(key)) groups.set(key, { w, targets: [] });
-      groups.get(key).targets.push({ ...slots[index].post, ...r.proof, utm_url: r.url });
+      const pagePath = slots[index].pagePath;
+      const key = w.days + '-' + w.periodStart + (pagePath ?? '');
+      if (!groups.has(key)) groups.set(key, { w, targets: [], pagePath });
+      groups
+        .get(key)
+        .targets.push({
+          ...slots[index].post,
+          ...r.proof,
+          utm_url: r.url,
+          priorTraffic: w.traffic,
+        });
     }
   }
   const result = await collectTraffic(groups, report, clock);
@@ -163,6 +215,8 @@ export async function reviewReels({ slots, observations, records, clock, report 
   return {
     records: updated,
     errors: [...errors, ...result.errors],
-    rows: slots.map((slot) => inspectReel(slot, observations, updated, clock())),
+    rows: slots.map((slot) =>
+      inspectReel(slot, observations, updated, clock())
+    ),
   };
 }

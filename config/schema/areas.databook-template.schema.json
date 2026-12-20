@@ -17,7 +17,7 @@
           "sectionKey": { "description": "アンカー id。英小文字 kebab-case でテンプレ内一意", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
           "kind": {
             "enum": [
-              "symbols", "specialties", "agriculture", "food", "civic-population", "civic-living", "civic-economy", "civic-industry",
+              "symbols", "specialties", "folktales", "agriculture", "food", "civic-population", "civic-living", "civic-economy", "civic-industry",
               "household", "climate", "gender", "land-price", "tourism", "education-facility", "consumption"
             ]
           },
@@ -131,7 +131,7 @@
                   "required": ["blockType", "blockKey"],
                   "additionalProperties": false,
                   "properties": {
-                    "blockType": { "enum": ["agri-top10", "specialty-list", "symbol-card"] },
+                    "blockType": { "enum": ["agri-top10", "specialty-list", "symbol-card", "folktale-list"] },
                     "blockKey": { "$ref": "#/definitions/blockKey" }
                   }
                 }

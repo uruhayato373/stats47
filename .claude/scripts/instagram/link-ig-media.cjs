@@ -29,7 +29,7 @@ if (!args.includes("--media") || !mediaFile) {
 
 const media = JSON.parse(fs.readFileSync(mediaFile, "utf8"));
 const { datasetPath } = require("../../../config/datasets.mjs");
-const { pilotSlots } = require("../../../packages/ops/src/sns/lib/pilot.cjs");
+const { reelSlots } = require("../../../packages/ops/src/sns/lib/shopping-reels.cjs");
 const { weeklyProof, pilotDay } = require("../../../packages/ops/src/sns/lib/ig-pilot.cjs");
 const posts = store.loadAll();
 // 投稿と計測は別の実行。CIは金曜JSTの朝（CSVのフォルダは前日UTC）。
@@ -37,9 +37,10 @@ const day = new Date().toISOString().slice(0,10);
 const dir = path.join(metricsStore.BASE_DIR,day);
 const accountFile = path.join(dir,"account.json");
 const active = pilotDay(new Date(Date.now()+9*3600000).toISOString().slice(0,10));
-const slots = active ? pilotSlots(JSON.parse(fs.readFileSync(datasetPath("sns.experiments"),"utf8")).trials,posts).filter(s=>s.entry) : [];
+const slots = active ? reelSlots(JSON.parse(fs.readFileSync(datasetPath("sns.experiments"),"utf8")),posts) : [];
 const reserved = new Set(slots.map(s=>s.post.id));
-// 予約した2本は、既存のURLだけ・本文だけによる汎用の紐付けから外す。
+for (const p of posts) if (p.platform==="instagram" && p.id>=1213 && p.id<=1217) reserved.add(p.id);
+// 予約した動画は、既存のURLだけ・本文だけによる汎用の紐付けから外す。
 const { patches, mediaToId, conflicts, unmatchedRows } = matchIgMediaToLedger(posts.filter(p=>!reserved.has(p.id)), media);
 let proof;
 if (active && fs.existsSync(accountFile)) {

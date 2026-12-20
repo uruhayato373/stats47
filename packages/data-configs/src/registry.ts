@@ -32,6 +32,7 @@ import { acupuncturistRate } from "../../../data/metrics/acupuncturist-rate";
 import { additionalWorkSeekersJobHunting } from "../../../data/metrics/additional-work-seekers-job-hunting";
 import { additionalWorkSeekers } from "../../../data/metrics/additional-work-seekers";
 import { administrativeAreaPopulation } from "../../../data/metrics/administrative-area-population";
+import { administrativeCaseCount } from "../../../data/metrics/administrative-case-count";
 import { admissionGameFeesGroupConsumptionExpenditure } from "../../../data/metrics/admission-game-fees-group-consumption-expenditure";
 import { adultClassLectureCountPerMillion } from "../../../data/metrics/adult-class-lecture-count-per-million";
 import { adultGeneralClassLectureCount } from "../../../data/metrics/adult-general-class-lecture-count";
@@ -319,12 +320,12 @@ import { breadGroupConsumptionQuantity } from "../../../data/metrics/bread-group
 import { breastCancerAsr75MortalityFemale } from "../../../data/metrics/breast-cancer-asr75-mortality-female";
 import { broadbandContractCountExcluding394g } from "../../../data/metrics/broadband-contract-count-excluding-39-4g";
 import { broadbandServiceContractCount } from "../../../data/metrics/broadband-service-contract-count";
-import { broadbandServiceContractsExcludingMobile394g } from "../../../data/metrics/broadband-service-contracts-excluding-mobile-3-9-4g";
 import { broadcastMediaTimeAll } from "../../../data/metrics/broadcast-media-time-all";
 import { broadcastReceptionContracts } from "../../../data/metrics/broadcast-reception-contracts";
 import { broadcastingFeesGroupConsumptionExpenditure } from "../../../data/metrics/broadcasting-fees-group-consumption-expenditure";
 import { broccoliConsumptionExpenditure } from "../../../data/metrics/broccoli-consumption-expenditure";
 import { broccoliConsumptionQuantity } from "../../../data/metrics/broccoli-consumption-quantity";
+import { buddhistBelieversCount } from "../../../data/metrics/buddhist-believers-count";
 import { bufferGreenSpaceArea } from "../../../data/metrics/buffer-green-space-area";
 import { buildingFireBurnedFloorArea } from "../../../data/metrics/building-fire-burned-floor-area";
 import { buildingFireCountPer100ThousandPeople } from "../../../data/metrics/building-fire-count-per-100-thousand-people";
@@ -342,6 +343,7 @@ import { busCommuterPassConsumptionExpenditure } from "../../../data/metrics/bus
 import { busDriverAnnualIncome } from "../../../data/metrics/bus-driver-annual-income";
 import { busFareConsumptionExpenditure } from "../../../data/metrics/bus-fare-consumption-expenditure";
 import { busOperators } from "../../../data/metrics/bus-operators";
+import { busPassengerTransportPersonsCommercial } from "../../../data/metrics/bus-passenger-transport-persons-commercial";
 import { busStudentPassConsumptionExpenditure } from "../../../data/metrics/bus-student-pass-consumption-expenditure";
 import { businessClosureEstablishments } from "../../../data/metrics/business-closure-establishments";
 import { businessClosureRate } from "../../../data/metrics/business-closure-rate";
@@ -357,6 +359,7 @@ import { butterConsumptionExpenditure } from "../../../data/metrics/butter-consu
 import { butterConsumptionQuantity } from "../../../data/metrics/butter-consumption-quantity";
 import { cabbageConsumptionExpenditure } from "../../../data/metrics/cabbage-consumption-expenditure";
 import { cabbageConsumptionQuantity } from "../../../data/metrics/cabbage-consumption-quantity";
+import { cableTelevisionSubscribingHouseholds } from "../../../data/metrics/cable-television-subscribing-households";
 import { cableTvFeeConsumptionExpenditure } from "../../../data/metrics/cable-tv-fee-consumption-expenditure";
 import { cakeConsumptionExpenditure } from "../../../data/metrics/cake-consumption-expenditure";
 import { cameraConsumptionExpenditure } from "../../../data/metrics/camera-consumption-expenditure";
@@ -390,6 +393,11 @@ import { censusHouseholdChangeRate5y } from "../../../data/metrics/census-househ
 import { censusPopulationChange5y } from "../../../data/metrics/census-population-change-5y";
 import { censusPopulationChangeRate5y } from "../../../data/metrics/census-population-change-rate-5y";
 import { cerealsGroupConsumptionExpenditure } from "../../../data/metrics/cereals-group-consumption-expenditure";
+import { certifiedChildCenterCountIntegrated } from "../../../data/metrics/certified-child-center-count-integrated";
+import { certifiedChildCenterCountKindergartenType } from "../../../data/metrics/certified-child-center-count-kindergarten-type";
+import { certifiedChildCenterCountLocalDiscretionType } from "../../../data/metrics/certified-child-center-count-local-discretion-type";
+import { certifiedChildCenterCountNurseryType } from "../../../data/metrics/certified-child-center-count-nursery-type";
+import { certifiedChildCenterCountTotal } from "../../../data/metrics/certified-child-center-count-total";
 import { certifiedChildcareCenterCountPer100k05 } from "../../../data/metrics/certified-childcare-center-count-per-100k-0-5";
 import { certifiedChildcareCenterEducationCostPerStudent } from "../../../data/metrics/certified-childcare-center-education-cost-per-student";
 import { charcoalProduction } from "../../../data/metrics/charcoal-production";
@@ -449,6 +457,7 @@ import { chineseNoodlesConsumptionQuantity } from "../../../data/metrics/chinese
 import { chiropracticAcupunctureConsumptionExpenditure } from "../../../data/metrics/chiropractic-acupuncture-consumption-expenditure";
 import { chocolateConsumptionExpenditure } from "../../../data/metrics/chocolate-consumption-expenditure";
 import { chocolateSnackConsumptionExpenditure } from "../../../data/metrics/chocolate-snack-consumption-expenditure";
+import { christianBelieversCount } from "../../../data/metrics/christian-believers-count";
 import { chuhaiConsumptionExpenditure } from "../../../data/metrics/chuhai-consumption-expenditure";
 import { chuhaiConsumptionQuantity } from "../../../data/metrics/chuhai-consumption-quantity";
 import { churchCount } from "../../../data/metrics/church-count";
@@ -460,6 +469,7 @@ import { cityGasSupplyAreaHouseholdRatio } from "../../../data/metrics/city-gas-
 import { cityGasSupplyAreaHouseholds } from "../../../data/metrics/city-gas-supply-area-households";
 import { cityPlanningExpenseMunicipal } from "../../../data/metrics/city-planning-expense-municipal";
 import { cityWardAssemblyMembers } from "../../../data/metrics/city-ward-assembly-members";
+import { civilCaseCount } from "../../../data/metrics/civil-case-count";
 import { civilEngineeringExpenseMunicipal } from "../../../data/metrics/civil-engineering-expense-municipal";
 import { clamConsumptionExpenditure } from "../../../data/metrics/clam-consumption-expenditure";
 import { clamConsumptionQuantity } from "../../../data/metrics/clam-consumption-quantity";
@@ -871,6 +881,8 @@ import { depositBalance } from "../../../data/metrics/deposit-balance";
 import { depositWithdrawalsWorkerHouseholds } from "../../../data/metrics/deposit-withdrawals-worker-households";
 import { depositsLiquidTimeWorkerHouseholds } from "../../../data/metrics/deposits-liquid-time-worker-households";
 import { depositsMultiPersonHouseholds } from "../../../data/metrics/deposits-multi-person-households";
+import { depositsWorkerHouseholdsHouseholdSurvey } from "../../../data/metrics/deposits-worker-households-household-survey";
+import { depositsWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/deposits-worker-households-national-household-survey";
 import { designApplicationCount } from "../../../data/metrics/design-application-count";
 import { designRegistrationCount } from "../../../data/metrics/design-registration-count";
 import { designatedDifficultDisease } from "../../../data/metrics/designated-difficult-disease";
@@ -896,6 +908,7 @@ import { disabledJobPlacementCount } from "../../../data/metrics/disabled-job-pl
 import { disabledJobRatioPer1000 } from "../../../data/metrics/disabled-job-ratio-per-1000";
 import { disasterDamageAmountPerPerson } from "../../../data/metrics/disaster-damage-amount-per-person";
 import { disasterDamageAmount } from "../../../data/metrics/disaster-damage-amount";
+import { disasterHousingLossCount } from "../../../data/metrics/disaster-housing-loss-count";
 import { disasterRecoveryExpenditureRatioPrefFinance } from "../../../data/metrics/disaster-recovery-expenditure-ratio-pref-finance";
 import { disasterRecoveryExpenseMunicipal } from "../../../data/metrics/disaster-recovery-expense-municipal";
 import { disasterRecoveryExpensesPrefecture } from "../../../data/metrics/disaster-recovery-expenses-prefecture";
@@ -908,6 +921,7 @@ import { dischargedPatientsPsychiatricHospital } from "../../../data/metrics/dis
 import { dischargedPatients } from "../../../data/metrics/discharged-patients";
 import { dispatchedWorkers } from "../../../data/metrics/dispatched-workers";
 import { disposableIncomeAfterRent } from "../../../data/metrics/disposable-income-after-rent";
+import { disposableIncomeWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/disposable-income-worker-households-national-household-survey";
 import { disposableIncomeWorkerHouseholdsNationalSurvey } from "../../../data/metrics/disposable-income-worker-households-national-survey";
 import { disposableIncomeWorkerHouseholds } from "../../../data/metrics/disposable-income-worker-households";
 import { districtParkCount } from "../../../data/metrics/district-park-count";
@@ -1378,6 +1392,9 @@ import { factorIncomeFromOutsidePrefectureNominalH27 } from "../../../data/metri
 import { factoryEstablishmentCount } from "../../../data/metrics/factory-establishment-count";
 import { factoryIndustrialParkRate } from "../../../data/metrics/factory-industrial-park-rate";
 import { factoryLocationAreaAnnual } from "../../../data/metrics/factory-location-area-annual";
+import { familyCaseCountMediation } from "../../../data/metrics/family-case-count-mediation";
+import { familyCaseCountTotal } from "../../../data/metrics/family-case-count-total";
+import { familyWorkersEmploymentStatusSurvey } from "../../../data/metrics/family-workers-employment-status-survey";
 import { familyWorkers } from "../../../data/metrics/family-workers";
 import { farmExpenditureAvgPropensityToConsume } from "../../../data/metrics/farm-expenditure-avg-propensity-to-consume";
 import { farmExpenditureHouseholdExpenses } from "../../../data/metrics/farm-expenditure-household-expenses";
@@ -1433,21 +1450,31 @@ import { fireDepartmentEmployees } from "../../../data/metrics/fire-department-e
 import { fireDepartmentMemberCountPer100ThousandPeople } from "../../../data/metrics/fire-department-member-count-per-100-thousand-people";
 import { fireDepartmentPumpCarCountPer100ThousandPeople } from "../../../data/metrics/fire-department-pump-car-count-per-100-thousand-people";
 import { fireDepartmentWaterCountPer100ThousandPeople } from "../../../data/metrics/fire-department-water-count-per-100-thousand-people";
+import { fireDispatchCountFire } from "../../../data/metrics/fire-dispatch-count-fire";
+import { fireDispatchCountTotal } from "../../../data/metrics/fire-dispatch-count-total";
 import { fireDispatchForBuildingFireCountPer100k } from "../../../data/metrics/fire-dispatch-for-building-fire-count-per-100k";
+import { fireDispatchPersonnelFire } from "../../../data/metrics/fire-dispatch-personnel-fire";
+import { fireDispatchPersonnelTotal } from "../../../data/metrics/fire-dispatch-personnel-total";
 import { fireEarthquakeInsuranceConsumptionExpenditure } from "../../../data/metrics/fire-earthquake-insurance-consumption-expenditure";
 import { fireIncidentCount } from "../../../data/metrics/fire-incident-count";
 import { fireInsuranceAmountReceivedPerContractAlt } from "../../../data/metrics/fire-insurance-amount-received-per-contract-alt";
 import { fireInsuranceAmountReceivedPerContract } from "../../../data/metrics/fire-insurance-amount-received-per-contract";
+import { fireInsuranceClaimsPaidAmount1Year } from "../../../data/metrics/fire-insurance-claims-paid-amount-1-year";
 import { fireInsuranceClaimsPaidAmount } from "../../../data/metrics/fire-insurance-claims-paid-amount";
+import { fireInsuranceClaimsPaidCount1Year } from "../../../data/metrics/fire-insurance-claims-paid-count-1-year";
 import { fireInsuranceClaimsPaidCount } from "../../../data/metrics/fire-insurance-claims-paid-count";
 import { fireInsuranceClaimsReceivedPer1000HouseholdsAlt } from "../../../data/metrics/fire-insurance-claims-received-per-1000-households-alt";
 import { fireInsuranceClaimsReceivedPer1000Households } from "../../../data/metrics/fire-insurance-claims-received-per-1000-households";
+import { fireInsuranceHousingGeneralClaimsPaidAmount1Year } from "../../../data/metrics/fire-insurance-housing-general-claims-paid-amount-1-year";
 import { fireInsuranceHousingGeneralClaimsPaidAmount } from "../../../data/metrics/fire-insurance-housing-general-claims-paid-amount";
+import { fireInsuranceHousingGeneralClaimsPaidCount1Year } from "../../../data/metrics/fire-insurance-housing-general-claims-paid-count-1-year";
 import { fireInsuranceHousingGeneralClaimsPaidCount } from "../../../data/metrics/fire-insurance-housing-general-claims-paid-count";
 import { fireInsuranceHousingGeneralNewContractCount1Year } from "../../../data/metrics/fire-insurance-housing-general-new-contract-count-1-year";
 import { fireInsuranceHousingGeneralNewContractCount } from "../../../data/metrics/fire-insurance-housing-general-new-contract-count";
+import { fireInsuranceHousingGeneralNewContractInsuredAmount1Year } from "../../../data/metrics/fire-insurance-housing-general-new-contract-insured-amount-1-year";
 import { fireInsuranceHousingGeneralNewContractInsuredAmount } from "../../../data/metrics/fire-insurance-housing-general-new-contract-insured-amount";
 import { fireInsuranceNewContractCount1Year } from "../../../data/metrics/fire-insurance-new-contract-count-1-year";
+import { fireInsuranceNewContractInsuredAmount1Year } from "../../../data/metrics/fire-insurance-new-contract-insured-amount-1-year";
 import { fireInsuranceNewContractInsuredAmount } from "../../../data/metrics/fire-insurance-new-contract-insured-amount";
 import { fireInsuranceNewContractsPer1000HouseholdsAlt } from "../../../data/metrics/fire-insurance-new-contracts-per-1000-households-alt";
 import { fireInsuranceNewContractsPer1000Households } from "../../../data/metrics/fire-insurance-new-contracts-per-1000-households";
@@ -1551,6 +1578,7 @@ import { foodExpenditureWorkerHouseholdsNationalSurvey } from "../../../data/met
 import { foodManufacturingEmployees } from "../../../data/metrics/food-manufacturing-employees";
 import { foodManufacturingEstablishments } from "../../../data/metrics/food-manufacturing-establishments";
 import { foodManufacturingShipmentAmount } from "../../../data/metrics/food-manufacturing-shipment-amount";
+import { foodPoisoningPatientsAnnual } from "../../../data/metrics/food-poisoning-patients-annual";
 import { foodRetailFloorArea } from "../../../data/metrics/food-retail-floor-area";
 import { foodRetailStoreCountPer1000Alt } from "../../../data/metrics/food-retail-store-count-per-1000-alt";
 import { foodRetailStoreCountPer1000 } from "../../../data/metrics/food-retail-store-count-per-1000";
@@ -1580,6 +1608,9 @@ import { foreignResidentCountUsaPer100k } from "../../../data/metrics/foreign-re
 import { foreignResidentCountUsa } from "../../../data/metrics/foreign-resident-count-usa";
 import { foreignResidentCount } from "../../../data/metrics/foreign-resident-count";
 import { foreignResidentPopulation } from "../../../data/metrics/foreign-resident-population";
+import { foreignSuspectCasesDisposedCount } from "../../../data/metrics/foreign-suspect-cases-disposed-count";
+import { foreignSuspectCasesPendingCount } from "../../../data/metrics/foreign-suspect-cases-pending-count";
+import { foreignSuspectCasesReceivedCount } from "../../../data/metrics/foreign-suspect-cases-received-count";
 import { foreignWorkerCount } from "../../../data/metrics/foreign-worker-count";
 import { forestAreaRatio } from "../../../data/metrics/forest-area-ratio";
 import { forestArea } from "../../../data/metrics/forest-area";
@@ -1730,6 +1761,7 @@ import { generalDustEmissionFacilityCount } from "../../../data/metrics/general-
 import { generalFundsPrefecture } from "../../../data/metrics/general-funds-prefecture";
 import { generalFurnitureGroupConsumptionExpenditure } from "../../../data/metrics/general-furniture-group-consumption-expenditure";
 import { generalHospitalAssistantNurseCount } from "../../../data/metrics/general-hospital-assistant-nurse-count";
+import { generalHospitalAssistantNursesHospitalReport } from "../../../data/metrics/general-hospital-assistant-nurses-hospital-report";
 import { generalHospitalAvgLengthOfStay } from "../../../data/metrics/general-hospital-avg-length-of-stay";
 import { generalHospitalBedCountPer100k } from "../../../data/metrics/general-hospital-bed-count-per-100k";
 import { generalHospitalBedCountPublicInterestMedicalInstitutions } from "../../../data/metrics/general-hospital-bed-count-public-interest-medical-institutions";
@@ -1800,6 +1832,7 @@ import { generalHospitalFullTimeDoctorsPer100Beds } from "../../../data/metrics/
 import { generalHospitalInpatientsPerDoctorPerDay } from "../../../data/metrics/general-hospital-inpatients-per-doctor-per-day";
 import { generalHospitalInpatientsPerNursePerDay } from "../../../data/metrics/general-hospital-inpatients-per-nurse-per-day";
 import { generalHospitalNurseCount } from "../../../data/metrics/general-hospital-nurse-count";
+import { generalHospitalNursesHospitalReport } from "../../../data/metrics/general-hospital-nurses-hospital-report";
 import { generalHospitalNursesPer100Beds } from "../../../data/metrics/general-hospital-nurses-per-100-beds";
 import { generalHospitalOutpatientsPerDoctorPerDay } from "../../../data/metrics/general-hospital-outpatients-per-doctor-per-day";
 import { generalHospitalPer100k } from "../../../data/metrics/general-hospital-per-100k";
@@ -1814,6 +1847,7 @@ import { generalHouseholdsOutsideDwellings } from "../../../data/metrics/general
 import { generalHouseholds } from "../../../data/metrics/general-households";
 import { generalMerchandiseRetailFloorArea } from "../../../data/metrics/general-merchandise-retail-floor-area";
 import { generalMerchandiseStoreCount } from "../../../data/metrics/general-merchandise-store-count";
+import { generalPassportIssuanceCount } from "../../../data/metrics/general-passport-issuance-count";
 import { generalPerinatalCenterCount } from "../../../data/metrics/general-perinatal-center-count";
 import { generalProjectInvestmentAgricultureForestryFisheries } from "../../../data/metrics/general-project-investment-agriculture-forestry-fisheries";
 import { generalProjectInvestmentDisasterRecovery } from "../../../data/metrics/general-project-investment-disaster-recovery";
@@ -1852,7 +1886,10 @@ import { golfEquipmentConsumptionExpenditure } from "../../../data/metrics/golf-
 import { golfGreenFeeConsumptionExpenditure } from "../../../data/metrics/golf-green-fee-consumption-expenditure";
 import { goodsInventoryWholesaleRetail } from "../../../data/metrics/goods-inventory-wholesale-retail";
 import { goodsServicesExpenseMunicipal } from "../../../data/metrics/goods-services-expense-municipal";
+import { goodsServicesNetExportsImportsNominalH23 } from "../../../data/metrics/goods-services-net-exports-imports-nominal-h23";
 import { goodsServicesNetExportsImportsNominalH27 } from "../../../data/metrics/goods-services-net-exports-imports-nominal-h27";
+import { governmentFinalConsumptionExpenditureNominalH23 } from "../../../data/metrics/government-final-consumption-expenditure-nominal-h23";
+import { governmentFinalConsumptionExpenditureRealH23 } from "../../../data/metrics/government-final-consumption-expenditure-real-h23";
 import { governorSalaryPrefecture } from "../../../data/metrics/governor-salary-prefecture";
 import { govtHealthInsuranceVisitExpenseDependentsPerPerson } from "../../../data/metrics/govt-health-insurance-visit-expense-dependents-per-person";
 import { govtHealthInsuranceVisitExpenseInsuredPerPerson } from "../../../data/metrics/govt-health-insurance-visit-expense-insured-per-person";
@@ -1872,48 +1909,77 @@ import { greenPepperConsumptionExpenditure } from "../../../data/metrics/green-p
 import { greenPepperConsumptionQuantity } from "../../../data/metrics/green-pepper-consumption-quantity";
 import { greenTeaConsumptionExpenditure } from "../../../data/metrics/green-tea-consumption-expenditure";
 import { greenTeaConsumptionQuantity } from "../../../data/metrics/green-tea-consumption-quantity";
+import { greenhouseGasCalculatedEmissions } from "../../../data/metrics/greenhouse-gas-calculated-emissions";
 import { greenwayArea } from "../../../data/metrics/greenway-area";
 import { grilledEelConsumptionExpenditure } from "../../../data/metrics/grilled-eel-consumption-expenditure";
+import { grossCapitalFormationNominalH23 } from "../../../data/metrics/gross-capital-formation-nominal-h23";
 import { grossCapitalFormationNominalH27 } from "../../../data/metrics/gross-capital-formation-nominal-h27";
+import { grossCapitalFormationRealH23 } from "../../../data/metrics/gross-capital-formation-real-h23";
 import { grossCapitalFormationRealH27 } from "../../../data/metrics/gross-capital-formation-real-h27";
+import { grossFixedCapitalFormationNominalH23 } from "../../../data/metrics/gross-fixed-capital-formation-nominal-h23";
 import { grossFixedCapitalFormationNominalH27 } from "../../../data/metrics/gross-fixed-capital-formation-nominal-h27";
+import { grossFixedCapitalFormationRealH23 } from "../../../data/metrics/gross-fixed-capital-formation-real-h23";
 import { grossFixedCapitalFormationRealH27 } from "../../../data/metrics/gross-fixed-capital-formation-real-h27";
+import { grossPrefecturalExpenditureNominalH23 } from "../../../data/metrics/gross-prefectural-expenditure-nominal-h23";
+import { grossPrefecturalExpenditureRealH23 } from "../../../data/metrics/gross-prefectural-expenditure-real-h23";
+import { grossPrefecturalExpenditureRealH27 } from "../../../data/metrics/gross-prefectural-expenditure-real-h27";
 import { grossPrefecturalIncomeGrowthRateNominalH17 } from "../../../data/metrics/gross-prefectural-income-growth-rate-nominal-h17";
 import { grossPrefecturalIncomeGrowthRateNominalH23 } from "../../../data/metrics/gross-prefectural-income-growth-rate-nominal-h23";
 import { grossPrefecturalIncomeGrowthRateNominalH27 } from "../../../data/metrics/gross-prefectural-income-growth-rate-nominal-h27";
 import { grossPrefecturalIncomeGrowthRateRealH17 } from "../../../data/metrics/gross-prefectural-income-growth-rate-real-h17";
+import { grossPrefecturalIncomeNominalH23 } from "../../../data/metrics/gross-prefectural-income-nominal-h23";
 import { grossPrefecturalIncomeNominalH27 } from "../../../data/metrics/gross-prefectural-income-nominal-h27";
+import { grossPrefecturalProductAccommodationFoodH23 } from "../../../data/metrics/gross-prefectural-product-accommodation-food-h23";
 import { grossPrefecturalProductAccommodationFoodH27 } from "../../../data/metrics/gross-prefectural-product-accommodation-food-h27";
+import { grossPrefecturalProductAgricultureForestryFisheriesH23 } from "../../../data/metrics/gross-prefectural-product-agriculture-forestry-fisheries-h23";
 import { grossPrefecturalProductAgricultureForestryFisheriesH27 } from "../../../data/metrics/gross-prefectural-product-agriculture-forestry-fisheries-h27";
+import { grossPrefecturalProductAgricultureH23 } from "../../../data/metrics/gross-prefectural-product-agriculture-h23";
 import { grossPrefecturalProductAgricultureH27 } from "../../../data/metrics/gross-prefectural-product-agriculture-h27";
+import { grossPrefecturalProductConstructionH23 } from "../../../data/metrics/gross-prefectural-product-construction-h23";
 import { grossPrefecturalProductConstructionH27 } from "../../../data/metrics/gross-prefectural-product-construction-h27";
 import { grossPrefecturalProductEducationH27 } from "../../../data/metrics/gross-prefectural-product-education-h27";
 import { grossPrefecturalProductElectricityGasWaterWasteH27 } from "../../../data/metrics/gross-prefectural-product-electricity-gas-water-waste-h27";
 import { grossPrefecturalProductElectricityGasWater } from "../../../data/metrics/gross-prefectural-product-electricity-gas-water";
 import { grossPrefecturalProductExpenditureNominalH27 } from "../../../data/metrics/gross-prefectural-product-expenditure-nominal-h27";
+import { grossPrefecturalProductFinanceInsuranceH23 } from "../../../data/metrics/gross-prefectural-product-finance-insurance-h23";
 import { grossPrefecturalProductFinanceInsuranceH27 } from "../../../data/metrics/gross-prefectural-product-finance-insurance-h27";
+import { grossPrefecturalProductFisheriesH23 } from "../../../data/metrics/gross-prefectural-product-fisheries-h23";
 import { grossPrefecturalProductFisheriesH27 } from "../../../data/metrics/gross-prefectural-product-fisheries-h27";
+import { grossPrefecturalProductForestryH23 } from "../../../data/metrics/gross-prefectural-product-forestry-h23";
 import { grossPrefecturalProductForestryH27 } from "../../../data/metrics/gross-prefectural-product-forestry-h27";
 import { grossPrefecturalProductGovernmentServiceProducersElectricityGasWater } from "../../../data/metrics/gross-prefectural-product-government-service-producers-electricity-gas-water";
 import { grossPrefecturalProductGovernmentServiceProducersPublicAdministration } from "../../../data/metrics/gross-prefectural-product-government-service-producers-public-administration";
 import { grossPrefecturalProductGovernmentServiceProducersServices } from "../../../data/metrics/gross-prefectural-product-government-service-producers-services";
 import { grossPrefecturalProductGovernmentServiceProducers } from "../../../data/metrics/gross-prefectural-product-government-service-producers";
+import { grossPrefecturalProductHealthSocialH23 } from "../../../data/metrics/gross-prefectural-product-health-social-h23";
 import { grossPrefecturalProductHealthSocialH27 } from "../../../data/metrics/gross-prefectural-product-health-social-h27";
 import { grossPrefecturalProductIndustry } from "../../../data/metrics/gross-prefectural-product-industry";
+import { grossPrefecturalProductInformationCommunicationH23 } from "../../../data/metrics/gross-prefectural-product-information-communication-h23";
 import { grossPrefecturalProductInformationCommunicationH27 } from "../../../data/metrics/gross-prefectural-product-information-communication-h27";
+import { grossPrefecturalProductManufacturingH23 } from "../../../data/metrics/gross-prefectural-product-manufacturing-h23";
 import { grossPrefecturalProductManufacturingH27 } from "../../../data/metrics/gross-prefectural-product-manufacturing-h27";
+import { grossPrefecturalProductMiningH23 } from "../../../data/metrics/gross-prefectural-product-mining-h23";
 import { grossPrefecturalProductMiningH27 } from "../../../data/metrics/gross-prefectural-product-mining-h27";
+import { grossPrefecturalProductOtherServicesH23 } from "../../../data/metrics/gross-prefectural-product-other-services-h23";
+import { grossPrefecturalProductOtherServicesH27 } from "../../../data/metrics/gross-prefectural-product-other-services-h27";
+import { grossPrefecturalProductPrimaryH23 } from "../../../data/metrics/gross-prefectural-product-primary-h23";
 import { grossPrefecturalProductPrimaryIndustryH27 } from "../../../data/metrics/gross-prefectural-product-primary-industry-h27";
 import { grossPrefecturalProductPrivateNonprofitServiceProducers } from "../../../data/metrics/gross-prefectural-product-private-nonprofit-service-producers";
 import { grossPrefecturalProductProfessionalScientificSupportH27 } from "../../../data/metrics/gross-prefectural-product-professional-scientific-support-h27";
 import { grossPrefecturalProductProfessionalScientificSupport } from "../../../data/metrics/gross-prefectural-product-professional-scientific-support";
 import { grossPrefecturalProductPublicH27 } from "../../../data/metrics/gross-prefectural-product-public-h27";
+import { grossPrefecturalProductRealEstateH23 } from "../../../data/metrics/gross-prefectural-product-real-estate-h23";
 import { grossPrefecturalProductRealEstateH27 } from "../../../data/metrics/gross-prefectural-product-real-estate-h27";
+import { grossPrefecturalProductSecondaryH23 } from "../../../data/metrics/gross-prefectural-product-secondary-h23";
 import { grossPrefecturalProductSecondaryIndustryH27 } from "../../../data/metrics/gross-prefectural-product-secondary-industry-h27";
 import { grossPrefecturalProductServices } from "../../../data/metrics/gross-prefectural-product-services";
+import { grossPrefecturalProductTertiaryH23 } from "../../../data/metrics/gross-prefectural-product-tertiary-h23";
 import { grossPrefecturalProductTertiaryIndustryH27 } from "../../../data/metrics/gross-prefectural-product-tertiary-industry-h27";
+import { grossPrefecturalProductTransportPostalH23 } from "../../../data/metrics/gross-prefectural-product-transport-postal-h23";
 import { grossPrefecturalProductTransportPostalH27 } from "../../../data/metrics/gross-prefectural-product-transport-postal-h27";
 import { grossPrefecturalProductTransport } from "../../../data/metrics/gross-prefectural-product-transport";
+import { grossPrefecturalProductUtilitiesWasteH23 } from "../../../data/metrics/gross-prefectural-product-utilities-waste-h23";
+import { grossPrefecturalProductWholesaleRetailH23 } from "../../../data/metrics/gross-prefectural-product-wholesale-retail-h23";
 import { grossPrefecturalProductWholesaleRetailH27 } from "../../../data/metrics/gross-prefectural-product-wholesale-retail-h27";
 import { groundMeatConsumptionExpenditure } from "../../../data/metrics/ground-meat-consumption-expenditure";
 import { groundMeatConsumptionQuantity } from "../../../data/metrics/ground-meat-consumption-quantity";
@@ -2096,6 +2162,7 @@ import { homemakingLessonConsumptionExpenditure } from "../../../data/metrics/ho
 import { horseMackerelConsumptionExpenditure } from "../../../data/metrics/horse-mackerel-consumption-expenditure";
 import { horseMackerelConsumptionQuantity } from "../../../data/metrics/horse-mackerel-consumption-quantity";
 import { hospitalAssistantNurseCount } from "../../../data/metrics/hospital-assistant-nurse-count";
+import { hospitalAssistantNursesHospitalReport } from "../../../data/metrics/hospital-assistant-nurses-hospital-report";
 import { hospitalBedCountCity } from "../../../data/metrics/hospital-bed-count-city";
 import { hospitalBedCountPublicInterestMedicalInstitutions } from "../../../data/metrics/hospital-bed-count-public-interest-medical-institutions";
 import { hospitalBedCountPublicMedicalInstitutions } from "../../../data/metrics/hospital-bed-count-public-medical-institutions";
@@ -2111,6 +2178,7 @@ import { hospitalCountPublicMedicalInstitutions } from "../../../data/metrics/ho
 import { hospitalDentistCountFulltime } from "../../../data/metrics/hospital-dentist-count-fulltime";
 import { hospitalDentistsFullTimeHospitalReport } from "../../../data/metrics/hospital-dentists-full-time-hospital-report";
 import { hospitalNurseCount } from "../../../data/metrics/hospital-nurse-count";
+import { hospitalNursesHospitalReport } from "../../../data/metrics/hospital-nurses-hospital-report";
 import { hospitalPharmacistCount } from "../../../data/metrics/hospital-pharmacist-count";
 import { hospitalPhysicianCountFulltime } from "../../../data/metrics/hospital-physician-count-fulltime";
 import { hospitalPhysiciansFullTimeHospitalReport } from "../../../data/metrics/hospital-physicians-full-time-hospital-report";
@@ -2122,6 +2190,7 @@ import { householdDurablesGroupConsumptionExpenditure } from "../../../data/metr
 import { householdHeadAllowanceConsumptionExpenditure } from "../../../data/metrics/household-head-allowance-consumption-expenditure";
 import { householdHeadAnnualIncomePerHousehold } from "../../../data/metrics/household-head-annual-income-per-household";
 import { householdHeadIncomeAnnualIncome } from "../../../data/metrics/household-head-income-annual-income";
+import { householdHeadIncomeWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/household-head-income-worker-households-national-household-survey";
 import { householdHeadIncomeWorkerHouseholdsPerMonth } from "../../../data/metrics/household-head-income-worker-households-per-month";
 import { householdHousingDebtBalance } from "../../../data/metrics/household-housing-debt-balance";
 import { householdIncomeByType } from "../../../data/metrics/household-income-by-type";
@@ -2166,6 +2235,7 @@ import { houseworkDurablesGroupConsumptionExpenditure } from "../../../data/metr
 import { housingBudgetShareKakei } from "../../../data/metrics/housing-budget-share-kakei";
 import { housingChargesConsumptionExpenditure } from "../../../data/metrics/housing-charges-consumption-expenditure";
 import { housingCostAllHouseholds } from "../../../data/metrics/housing-cost-all-households";
+import { housingDemolitionCount } from "../../../data/metrics/housing-demolition-count";
 import { housingExpenditureMultiPersonHouseholdsKakei } from "../../../data/metrics/housing-expenditure-multi-person-households-kakei";
 import { housingExpenditureMultiPersonHouseholdsNationalSurvey } from "../../../data/metrics/housing-expenditure-multi-person-households-national-survey";
 import { housingExpenditureRatioMultiPersonHouseholds } from "../../../data/metrics/housing-expenditure-ratio-multi-person-households";
@@ -2178,6 +2248,9 @@ import { housingFloorArea } from "../../../data/metrics/housing-floor-area";
 import { housingLandBorrowingWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/housing-land-borrowing-worker-households-two-or-more-person";
 import { housingLandDebtPerHousehold } from "../../../data/metrics/housing-land-debt-per-household";
 import { housingLandLiabilitiesRatioMultiPersonHouseholds } from "../../../data/metrics/housing-land-liabilities-ratio-multi-person-households";
+import { housingLandLiabilitiesTwoOrMorePersonHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/housing-land-liabilities-two-or-more-person-households-national-household-survey";
+import { housingLandLiabilitiesWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/housing-land-liabilities-worker-households-national-household-survey";
+import { housingLossCount } from "../../../data/metrics/housing-loss-count";
 import { housingMaterialsGroupConsumptionExpenditure } from "../../../data/metrics/housing-materials-group-consumption-expenditure";
 import { housingRepairServicesGroupConsumptionExpenditure } from "../../../data/metrics/housing-repair-services-group-consumption-expenditure";
 import { housingRepairsGroupConsumptionExpenditure } from "../../../data/metrics/housing-repairs-group-consumption-expenditure";
@@ -2199,6 +2272,7 @@ import { inPrefectureGraduatesEnteringOtherPrefectureUniversity } from "../../..
 import { inboundTravelConsumptionByDestination } from "../../../data/metrics/inbound-travel-consumption-by-destination";
 import { inboundVisitSampleByDestination } from "../../../data/metrics/inbound-visit-sample-by-destination";
 import { inboundVisitorsByDestination } from "../../../data/metrics/inbound-visitors-by-destination";
+import { incomeFromOutsidePrefectureNominalH23 } from "../../../data/metrics/income-from-outside-prefecture-nominal-h23";
 import { incomeFromOutsidePrefectureReal } from "../../../data/metrics/income-from-outside-prefecture-real";
 import { independentRevenuePrefecture } from "../../../data/metrics/independent-revenue-prefecture";
 import { individualEvacuationPlanCoverageRate } from "../../../data/metrics/individual-evacuation-plan-coverage-rate";
@@ -2286,7 +2360,10 @@ import { internetFeeConsumptionExpenditure } from "../../../data/metrics/interne
 import { internetUsageRate10plus } from "../../../data/metrics/internet-usage-rate-10plus";
 import { interprefectureNetMigrationAge15to24 } from "../../../data/metrics/interprefecture-net-migration-age15to24";
 import { interprefectureNetMigrationAge25to34 } from "../../../data/metrics/interprefecture-net-migration-age25to34";
+import { inventoryChangeNominalH23 } from "../../../data/metrics/inventory-change-nominal-h23";
 import { inventoryChangeNominalH27 } from "../../../data/metrics/inventory-change-nominal-h27";
+import { inventoryChangeRealH23 } from "../../../data/metrics/inventory-change-real-h23";
+import { inventoryChangeRealH27 } from "../../../data/metrics/inventory-change-real-h27";
 import { inventoryIncreaseNominal } from "../../../data/metrics/inventory-increase-nominal";
 import { inventoryIncreaseReal } from "../../../data/metrics/inventory-increase-real";
 import { investmentContributionsPrefecture } from "../../../data/metrics/investment-contributions-prefecture";
@@ -2296,9 +2373,21 @@ import { investmentExpensesPrefecture } from "../../../data/metrics/investment-e
 import { investmentsAndCapitalMunicipal } from "../../../data/metrics/investments-and-capital-municipal";
 import { jamConsumptionExpenditure } from "../../../data/metrics/jam-consumption-expenditure";
 import { jamConsumptionQuantity } from "../../../data/metrics/jam-consumption-quantity";
+import { japanHealthInsuranceSocietyBenefitAmountMedicalFeeDependents } from "../../../data/metrics/japan-health-insurance-society-benefit-amount-medical-fee-dependents";
+import { japanHealthInsuranceSocietyBenefitAmountMedicalFeeInsured } from "../../../data/metrics/japan-health-insurance-society-benefit-amount-medical-fee-insured";
+import { japanHealthInsuranceSocietyBenefitAmountMedicalFee } from "../../../data/metrics/japan-health-insurance-society-benefit-amount-medical-fee";
+import { japanHealthInsuranceSocietyBenefitAmount } from "../../../data/metrics/japan-health-insurance-society-benefit-amount";
+import { japanHealthInsuranceSocietyBenefitCountMedicalFeeDependents } from "../../../data/metrics/japan-health-insurance-society-benefit-count-medical-fee-dependents";
+import { japanHealthInsuranceSocietyBenefitCountMedicalFeeInsured } from "../../../data/metrics/japan-health-insurance-society-benefit-count-medical-fee-insured";
+import { japanHealthInsuranceSocietyBenefitCountMedicalFee } from "../../../data/metrics/japan-health-insurance-society-benefit-count-medical-fee";
+import { japanHealthInsuranceSocietyBenefitCount } from "../../../data/metrics/japan-health-insurance-society-benefit-count";
+import { japanHealthInsuranceSocietyDependentsCount } from "../../../data/metrics/japan-health-insurance-society-dependents-count";
 import { japanHealthInsuranceSocietyEnrolleesPer1000 } from "../../../data/metrics/japan-health-insurance-society-enrollees-per-1000";
+import { japanHealthInsuranceSocietyEstablishmentCount } from "../../../data/metrics/japan-health-insurance-society-establishment-count";
+import { japanHealthInsuranceSocietyInsuredCount } from "../../../data/metrics/japan-health-insurance-society-insured-count";
 import { japanHealthInsuranceSocietyMedicalExpenseDependentsPerPerson } from "../../../data/metrics/japan-health-insurance-society-medical-expense-dependents-per-person";
 import { japanHealthInsuranceSocietyMedicalExpenseInsuredPerPerson } from "../../../data/metrics/japan-health-insurance-society-medical-expense-insured-per-person";
+import { japanHealthInsuranceSocietyMedicalExpensePerPersonTotal } from "../../../data/metrics/japan-health-insurance-society-medical-expense-per-person-total";
 import { japanHealthInsuranceSocietyVisitRateDependentsPer1000 } from "../../../data/metrics/japan-health-insurance-society-visit-rate-dependents-per-1000";
 import { japanHealthInsuranceSocietyVisitRateInsuredPer1000 } from "../../../data/metrics/japan-health-insurance-society-visit-rate-insured-per-1000";
 import { japaneseClothingGroupConsumptionExpenditure } from "../../../data/metrics/japanese-clothing-group-consumption-expenditure";
@@ -2398,6 +2487,7 @@ import { juvenileCriminalArrestPersonPerPopulation } from "../../../data/metrics
 import { juvenileCriminalArrestPerson } from "../../../data/metrics/juvenile-criminal-arrest-person";
 import { juvenileFraudCrimeArrestees } from "../../../data/metrics/juvenile-fraud-crime-arrestees";
 import { juvenileLawViolatorsGuided } from "../../../data/metrics/juvenile-law-violators-guided";
+import { juvenileProtectionCaseNewReceivedCount } from "../../../data/metrics/juvenile-protection-case-new-received-count";
 import { juvenileSeriousCrimeArrestees } from "../../../data/metrics/juvenile-serious-crime-arrestees";
 import { juvenileSexCrimeArrestees } from "../../../data/metrics/juvenile-sex-crime-arrestees";
 import { juvenileTheftArrestees } from "../../../data/metrics/juvenile-theft-arrestees";
@@ -2449,6 +2539,8 @@ import { konbuTsukudaniConsumptionQuantity } from "../../../data/metrics/konbu-t
 import { konnyakuConsumptionExpenditure } from "../../../data/metrics/konnyaku-consumption-expenditure";
 import { laborAccidentSeverityRate } from "../../../data/metrics/labor-accident-severity-rate";
 import { laborAdministrationExpensesPrefecture } from "../../../data/metrics/labor-administration-expenses-prefecture";
+import { laborDisputeLostWorkingDays } from "../../../data/metrics/labor-dispute-lost-working-days";
+import { laborDisputeParticipantsCount } from "../../../data/metrics/labor-dispute-participants-count";
 import { laborExpenditureRatioPrefFinance } from "../../../data/metrics/labor-expenditure-ratio-pref-finance";
 import { laborExpenseMunicipal } from "../../../data/metrics/labor-expense-municipal";
 import { laborExpensesPrefecture } from "../../../data/metrics/labor-expenses-prefecture";
@@ -2515,6 +2607,8 @@ import { lifeExpectancy0Male } from "../../../data/metrics/life-expectancy-0-mal
 import { lifeExpectancy65Male } from "../../../data/metrics/life-expectancy-65-male";
 import { lifeExpectancyAtBirthFemale } from "../../../data/metrics/life-expectancy-at-birth-female";
 import { lifeExpectancyAtBirthMale } from "../../../data/metrics/life-expectancy-at-birth-male";
+import { lifeInsuranceTwoOrMorePersonHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/life-insurance-two-or-more-person-households-national-household-survey";
+import { lifeInsuranceWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/life-insurance-worker-households-national-household-survey";
 import { lifelongLearningCorporationCount } from "../../../data/metrics/lifelong-learning-corporation-count";
 import { lightAndSmallSpecialVehicleCount } from "../../../data/metrics/light-and-small-special-vehicle-count";
 import { lightBulbsConsumptionExpenditure } from "../../../data/metrics/light-bulbs-consumption-expenditure";
@@ -2722,6 +2816,7 @@ import { mentalDisabilityCertificatesIssuedGrade2 } from "../../../data/metrics/
 import { mentalDisabilityCertificatesIssuedGrade3 } from "../../../data/metrics/mental-disability-certificates-issued-grade3";
 import { mentalDisabilityCertificatesIssued } from "../../../data/metrics/mental-disability-certificates-issued";
 import { mentalHealthApplication } from "../../../data/metrics/mental-health-application";
+import { mentalHealthConsultationPersonsCount } from "../../../data/metrics/mental-health-consultation-persons-count";
 import { mentalHealthExpensesPrefecture } from "../../../data/metrics/mental-health-expenses-prefecture";
 import { mentallyDisabledRehabilitationFacilityCount } from "../../../data/metrics/mentally-disabled-rehabilitation-facility-count";
 import { metabolicSyndromePrevalenceAmongCheckupRecipients } from "../../../data/metrics/metabolic-syndrome-prevalence-among-checkup-recipients";
@@ -2769,6 +2864,7 @@ import { mobilePhoneBillConsumptionExpenditure } from "../../../data/metrics/mob
 import { mobilePhoneConsumptionExpenditure } from "../../../data/metrics/mobile-phone-consumption-expenditure";
 import { mobilePhoneContractCountPer1000 } from "../../../data/metrics/mobile-phone-contract-count-per-1000";
 import { mobilePhoneOwnershipMultiPersonHouseholdsPer1000 } from "../../../data/metrics/mobile-phone-ownership-multi-person-households-per-1000";
+import { mobilePhonePhsContractCount } from "../../../data/metrics/mobile-phone-phs-contract-count";
 import { mochiConsumptionExpenditure } from "../../../data/metrics/mochi-consumption-expenditure";
 import { mochiConsumptionQuantity } from "../../../data/metrics/mochi-consumption-quantity";
 import { monthlyActiveJobOpeningsGeneralAnnualTotal } from "../../../data/metrics/monthly-active-job-openings-general-annual-total";
@@ -2778,6 +2874,7 @@ import { monthlyAverageActualWorkingHoursFemale } from "../../../data/metrics/mo
 import { monthlyAverageActualWorkingHoursMalePre2019 } from "../../../data/metrics/monthly-average-actual-working-hours-male-pre2019";
 import { monthlyAverageActualWorkingHoursMale } from "../../../data/metrics/monthly-average-actual-working-hours-male";
 import { monthlyParkingConsumptionExpenditure } from "../../../data/metrics/monthly-parking-consumption-expenditure";
+import { monthlyWorkingDays } from "../../../data/metrics/monthly-working-days";
 import { mopedCount5090cc } from "../../../data/metrics/moped-count-50-90cc";
 import { mopedCount50ccOrLess } from "../../../data/metrics/moped-count-50cc-or-less";
 import { mopedCountOver90cc } from "../../../data/metrics/moped-count-over-90cc";
@@ -2895,6 +2992,8 @@ import { neighborhoodParkCount } from "../../../data/metrics/neighborhood-park-c
 import { neonatalDeaths } from "../../../data/metrics/neonatal-deaths";
 import { neonatalMortalityRatePer1000Births } from "../../../data/metrics/neonatal-mortality-rate-per-1000-births";
 import { netDecreaseRateLandHouseLoansWorkerHouseholds } from "../../../data/metrics/net-decrease-rate-land-house-loans-worker-households";
+import { netExportsImportsDiscrepancyRealH23 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h23";
+import { netExportsImportsDiscrepancyRealH27 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h27";
 import { netIncreaseRateDepositsWorkerHouseholds } from "../../../data/metrics/net-increase-rate-deposits-worker-households";
 import { netValueAddedPrivateNonAgricultureExclPublic } from "../../../data/metrics/net-value-added-private-non-agriculture-excl-public";
 import { netValueAddedPrivateRetail } from "../../../data/metrics/net-value-added-private-retail";
@@ -3039,6 +3138,7 @@ import { nursingHomeStaffPer100k65plus } from "../../../data/metrics/nursing-hom
 import { nursingWelfareFacilitiesBasicTabulation6510Per } from "../../../data/metrics/nursing-welfare-facilities-basic-tabulation-6510-per";
 import { nursingWelfareFacilitiesDetailedTabulation6510Per } from "../../../data/metrics/nursing-welfare-facilities-detailed-tabulation-6510-per";
 import { nursingWelfareFacilityCountPer100k65plus } from "../../../data/metrics/nursing-welfare-facility-count-per-100k-65plus";
+import { nutritionGuidancePersonsCount } from "../../../data/metrics/nutrition-guidance-persons-count";
 import { obstetricianCountMedicalFacilities } from "../../../data/metrics/obstetrician-count-medical-facilities";
 import { obstetricianGynecologistCountMedicalFacilities } from "../../../data/metrics/obstetrician-gynecologist-count-medical-facilities";
 import { occupationAgricultureForestryFisheryEmployeeWorkers } from "../../../data/metrics/occupation-agriculture-forestry-fishery-employee-workers";
@@ -3174,6 +3274,8 @@ import { otherHouseholdConsumablesConsumptionExpenditure } from "../../../data/m
 import { otherHouseholdConsumablesGroupConsumptionExpenditure } from "../../../data/metrics/other-household-consumables-group-consumption-expenditure";
 import { otherHouseholdDurablesConsumptionExpenditure } from "../../../data/metrics/other-household-durables-consumption-expenditure";
 import { otherHouseholdGoodsConsumptionExpenditure } from "../../../data/metrics/other-household-goods-consumption-expenditure";
+import { otherHouseholdMembersIncomeWorkerHouseholdsHouseholdSurvey } from "../../../data/metrics/other-household-members-income-worker-households-household-survey";
+import { otherHouseholdMembersIncomeWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/other-household-members-income-worker-households-national-household-survey";
 import { otherIndoorFurnishingConsumptionExpenditure } from "../../../data/metrics/other-indoor-furnishing-consumption-expenditure";
 import { otherJapaneseSweetsConsumptionExpenditure } from "../../../data/metrics/other-japanese-sweets-consumption-expenditure";
 import { otherKitchenSuppliesConsumptionExpenditure } from "../../../data/metrics/other-kitchen-supplies-consumption-expenditure";
@@ -3222,6 +3324,7 @@ import { otherRegularIncomeWorkerHouseholdsNationalSurvey } from "../../../data/
 import { otherRegularIncomeWorkerHouseholds } from "../../../data/metrics/other-regular-income-worker-households";
 import { otherRelativeHouseholdMembersWith65plus } from "../../../data/metrics/other-relative-household-members-with-65plus";
 import { otherRelativeHouseholdsWith65plus } from "../../../data/metrics/other-relative-households-with-65plus";
+import { otherReligionBelieversCount } from "../../../data/metrics/other-religion-believers-count";
 import { otherRemittanceConsumptionExpenditure } from "../../../data/metrics/other-remittance-consumption-expenditure";
 import { otherRentLandConsumptionExpenditure } from "../../../data/metrics/other-rent-land-consumption-expenditure";
 import { otherResidentialLandHoldingsMainHouseholdsOwnerOccupied } from "../../../data/metrics/other-residential-land-holdings-main-households-owner-occupied";
@@ -3294,6 +3397,7 @@ import { ownerHousingFloorAreaStarts } from "../../../data/metrics/owner-housing
 import { ownerOccupiedDwellingsSeismicRetrofitSince2009 } from "../../../data/metrics/owner-occupied-dwellings-seismic-retrofit-since-2009";
 import { ownerOccupiedDwellings } from "../../../data/metrics/owner-occupied-dwellings";
 import { ownerOccupiedHousingRatio } from "../../../data/metrics/owner-occupied-housing-ratio";
+import { ownerOccupiedHousingStartsUrbanRenaissanceAgency } from "../../../data/metrics/owner-occupied-housing-starts-urban-renaissance-agency";
 import { oysterConsumptionExpenditure } from "../../../data/metrics/oyster-consumption-expenditure";
 import { oysterConsumptionQuantity } from "../../../data/metrics/oyster-consumption-quantity";
 import { pachinkoShopDensityPer10k } from "../../../data/metrics/pachinko-shop-density-per-10k";
@@ -3315,6 +3419,7 @@ import { parttimeMonthlyActiveJobSeekersRegularAnnualTotal } from "../../../data
 import { parttimeMonthlyActiveJobSeekersTemporaryAnnualTotal } from "../../../data/metrics/parttime-monthly-active-job-seekers-temporary-annual-total";
 import { parttimeNewJobApplicationsRegular } from "../../../data/metrics/parttime-new-job-applications-regular";
 import { parttimeNewJobApplicationsTemporary } from "../../../data/metrics/parttime-new-job-applications-temporary";
+import { passengerCarTransportPersonsCommercial } from "../../../data/metrics/passenger-car-transport-persons-commercial";
 import { passengerShipTransport } from "../../../data/metrics/passenger-ship-transport";
 import { passportIssuanceCountPerThousand } from "../../../data/metrics/passport-issuance-count-per-thousand";
 import { pastaConsumptionExpenditure } from "../../../data/metrics/pasta-consumption-expenditure";
@@ -3324,6 +3429,34 @@ import { patentInventorCount } from "../../../data/metrics/patent-inventor-count
 import { patentRegistrationCount } from "../../../data/metrics/patent-registration-count";
 import { patientReceivingRateByAge } from "../../../data/metrics/patient-receiving-rate-by-age";
 import { patientReceivingRateByDisease } from "../../../data/metrics/patient-receiving-rate-by-disease";
+import { patientSurveyInpatientsCerebrovascularDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-cerebrovascular-disease-facility-location";
+import { patientSurveyInpatientsCerebrovascularDiseasePatientResidence } from "../../../data/metrics/patient-survey-inpatients-cerebrovascular-disease-patient-residence";
+import { patientSurveyInpatientsDiabetesFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-diabetes-facility-location";
+import { patientSurveyInpatientsDiabetesPatientResidence } from "../../../data/metrics/patient-survey-inpatients-diabetes-patient-residence";
+import { patientSurveyInpatientsHeartDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-heart-disease-facility-location";
+import { patientSurveyInpatientsHeartDiseasePatientResidence } from "../../../data/metrics/patient-survey-inpatients-heart-disease-patient-residence";
+import { patientSurveyInpatientsHypertensiveDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-hypertensive-disease-facility-location";
+import { patientSurveyInpatientsHypertensiveDiseasePatientResidence } from "../../../data/metrics/patient-survey-inpatients-hypertensive-disease-patient-residence";
+import { patientSurveyInpatientsLifestyleDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-lifestyle-disease-facility-location";
+import { patientSurveyInpatientsLifestyleDiseasePatientResidence } from "../../../data/metrics/patient-survey-inpatients-lifestyle-disease-patient-residence";
+import { patientSurveyInpatientsMalignantNeoplasmFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-malignant-neoplasm-facility-location";
+import { patientSurveyInpatientsMalignantNeoplasmPatientResidence } from "../../../data/metrics/patient-survey-inpatients-malignant-neoplasm-patient-residence";
+import { patientSurveyInpatientsTotalFacilityLocation } from "../../../data/metrics/patient-survey-inpatients-total-facility-location";
+import { patientSurveyInpatientsTotalPatientResidence } from "../../../data/metrics/patient-survey-inpatients-total-patient-residence";
+import { patientSurveyOutpatientsCerebrovascularDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-cerebrovascular-disease-facility-location";
+import { patientSurveyOutpatientsCerebrovascularDiseasePatientResidence } from "../../../data/metrics/patient-survey-outpatients-cerebrovascular-disease-patient-residence";
+import { patientSurveyOutpatientsDiabetesFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-diabetes-facility-location";
+import { patientSurveyOutpatientsDiabetesPatientResidence } from "../../../data/metrics/patient-survey-outpatients-diabetes-patient-residence";
+import { patientSurveyOutpatientsHeartDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-heart-disease-facility-location";
+import { patientSurveyOutpatientsHeartDiseasePatientResidence } from "../../../data/metrics/patient-survey-outpatients-heart-disease-patient-residence";
+import { patientSurveyOutpatientsHypertensiveDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-hypertensive-disease-facility-location";
+import { patientSurveyOutpatientsHypertensiveDiseasePatientResidence } from "../../../data/metrics/patient-survey-outpatients-hypertensive-disease-patient-residence";
+import { patientSurveyOutpatientsLifestyleDiseaseFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-lifestyle-disease-facility-location";
+import { patientSurveyOutpatientsLifestyleDiseasePatientResidence } from "../../../data/metrics/patient-survey-outpatients-lifestyle-disease-patient-residence";
+import { patientSurveyOutpatientsMalignantNeoplasmFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-malignant-neoplasm-facility-location";
+import { patientSurveyOutpatientsMalignantNeoplasmPatientResidence } from "../../../data/metrics/patient-survey-outpatients-malignant-neoplasm-patient-residence";
+import { patientSurveyOutpatientsTotalFacilityLocation } from "../../../data/metrics/patient-survey-outpatients-total-facility-location";
+import { patientSurveyOutpatientsTotalPatientResidence } from "../../../data/metrics/patient-survey-outpatients-total-patient-residence";
 import { pavedRoadLengthGeneralPrefecturalRoad } from "../../../data/metrics/paved-road-length-general-prefectural-road";
 import { pavedRoadLengthMainPrefecturalRoad } from "../../../data/metrics/paved-road-length-main-prefectural-road";
 import { pavedRoadLengthNationalHighway } from "../../../data/metrics/paved-road-length-national-highway";
@@ -3461,6 +3594,9 @@ import { policeExpenditureRatioPrefFinance } from "../../../data/metrics/police-
 import { policeExpensesPrefecture } from "../../../data/metrics/police-expenses-prefecture";
 import { policeOfficerCountPerPopulation } from "../../../data/metrics/police-officer-count-per-population";
 import { policeOfficerCount } from "../../../data/metrics/police-officer-count";
+import { pollutionComplaintHandledCount } from "../../../data/metrics/pollution-complaint-handled-count";
+import { pollutionComplaintReceivedTypical7Count } from "../../../data/metrics/pollution-complaint-received-typical-7-count";
+import { pollutionComplaintResolvedCount } from "../../../data/metrics/pollution-complaint-resolved-count";
 import { pollutionComplaintsReceivedPer100k } from "../../../data/metrics/pollution-complaints-received-per-100k";
 import { population15plusEmploymentStructureSurvey } from "../../../data/metrics/population-15plus-employment-structure-survey";
 import { populationAge04 } from "../../../data/metrics/population-age-0-4";
@@ -3692,7 +3828,9 @@ import { privateEstablishmentsSize3049 } from "../../../data/metrics/private-est
 import { privateEstablishmentsSize59 } from "../../../data/metrics/private-establishments-size-5-9";
 import { privateEstablishmentsSize5099 } from "../../../data/metrics/private-establishments-size-50-99";
 import { privateEstablishments } from "../../../data/metrics/private-establishments";
+import { privateFinalConsumptionExpenditureNominalH23 } from "../../../data/metrics/private-final-consumption-expenditure-nominal-h23";
 import { privateFinalConsumptionExpenditureNominalH27 } from "../../../data/metrics/private-final-consumption-expenditure-nominal-h27";
+import { privateFinalConsumptionExpenditureRealH23 } from "../../../data/metrics/private-final-consumption-expenditure-real-h23";
 import { privateFinalConsumptionExpenditureRealH27 } from "../../../data/metrics/private-final-consumption-expenditure-real-h27";
 import { privateHighSchoolConsumptionExpenditure } from "../../../data/metrics/private-high-school-consumption-expenditure";
 import { privateJuniorHighSchoolConsumptionExpenditure } from "../../../data/metrics/private-junior-high-school-consumption-expenditure";
@@ -3759,6 +3897,7 @@ import { protectiveFacilityCount } from "../../../data/metrics/protective-facili
 import { psychiatricBedCountPer100k } from "../../../data/metrics/psychiatric-bed-count-per-100k";
 import { psychiatricBedCount } from "../../../data/metrics/psychiatric-bed-count";
 import { psychiatricHospitalAssistantNurseCount } from "../../../data/metrics/psychiatric-hospital-assistant-nurse-count";
+import { psychiatricHospitalAssistantNursesHospitalReport } from "../../../data/metrics/psychiatric-hospital-assistant-nurses-hospital-report";
 import { psychiatricHospitalAvgLengthOfStay } from "../../../data/metrics/psychiatric-hospital-avg-length-of-stay";
 import { psychiatricHospitalBedCountPublicMedicalInstitutions } from "../../../data/metrics/psychiatric-hospital-bed-count-public-medical-institutions";
 import { psychiatricHospitalBedCount } from "../../../data/metrics/psychiatric-hospital-bed-count";
@@ -3769,6 +3908,7 @@ import { psychiatricHospitalCount } from "../../../data/metrics/psychiatric-hosp
 import { psychiatricHospitalInpatientsPerDoctorPerDay } from "../../../data/metrics/psychiatric-hospital-inpatients-per-doctor-per-day";
 import { psychiatricHospitalInpatientsPerNursePerDay } from "../../../data/metrics/psychiatric-hospital-inpatients-per-nurse-per-day";
 import { psychiatricHospitalNurseCount } from "../../../data/metrics/psychiatric-hospital-nurse-count";
+import { psychiatricHospitalNursesHospitalReport } from "../../../data/metrics/psychiatric-hospital-nurses-hospital-report";
 import { psychiatricHospitalOutpatientsPerDoctorPerDay } from "../../../data/metrics/psychiatric-hospital-outpatients-per-doctor-per-day";
 import { psychiatricHospitalPhysicianCountFulltime } from "../../../data/metrics/psychiatric-hospital-physician-count-fulltime";
 import { psychiatricHospitalPhysiciansFullTimeHospitalReport } from "../../../data/metrics/psychiatric-hospital-physicians-full-time-hospital-report";
@@ -3897,6 +4037,7 @@ import { realEstateLeasingPrivateEmployees } from "../../../data/metrics/real-es
 import { realEstateLeasingPrivateEstablishments } from "../../../data/metrics/real-estate-leasing-private-establishments";
 import { realEstateLeasingPrivateNetValueAdded } from "../../../data/metrics/real-estate-leasing-private-net-value-added";
 import { realEstateLeasingPrivateSales } from "../../../data/metrics/real-estate-leasing-private-sales";
+import { realGrossPrefecturalIncomeH17 } from "../../../data/metrics/real-gross-prefectural-income-h17";
 import { realPublicDebtServiceRatioCity } from "../../../data/metrics/real-public-debt-service-ratio-city";
 import { realPublicDebtServiceRatio } from "../../../data/metrics/real-public-debt-service-ratio";
 import { receiptsOtherThanActualIncomeWorkerHouseholds } from "../../../data/metrics/receipts-other-than-actual-income-worker-households";
@@ -3959,7 +4100,9 @@ import { relativesOnlyHouseholdMembersWith65plus } from "../../../data/metrics/r
 import { relativesOnlyHouseholds } from "../../../data/metrics/relatives-only-households";
 import { relaxationAvgTimeFemale } from "../../../data/metrics/relaxation-avg-time-female";
 import { relaxationAvgTimeMale } from "../../../data/metrics/relaxation-avg-time-male";
+import { religiousBelieversTotal } from "../../../data/metrics/religious-believers-total";
 import { religiousExpenseConsumptionExpenditure } from "../../../data/metrics/religious-expense-consumption-expenditure";
+import { religiousOrganizationCount } from "../../../data/metrics/religious-organization-count";
 import { remittancesGroupConsumptionExpenditure } from "../../../data/metrics/remittances-group-consumption-expenditure";
 import { remoteAreaNurseryCount } from "../../../data/metrics/remote-area-nursery-count";
 import { remoteAreaNurseryEnrolledChildren } from "../../../data/metrics/remote-area-nursery-enrolled-children";
@@ -4168,6 +4311,7 @@ import { secondaryIndustryWorkers } from "../../../data/metrics/secondary-indust
 import { secondaryJobBusinessIncomeWorkerHouseholds } from "../../../data/metrics/secondary-job-business-income-worker-households";
 import { securitiesBalance } from "../../../data/metrics/securities-balance";
 import { securitiesMultiPersonHouseholds } from "../../../data/metrics/securities-multi-person-households";
+import { securitiesWorkerHouseholdsNationalHouseholdSurvey } from "../../../data/metrics/securities-worker-households-national-household-survey";
 import { securityGuardAnnualIncome } from "../../../data/metrics/security-guard-annual-income";
 import { securityWorkersFrom2010 } from "../../../data/metrics/security-workers-from2010";
 import { securityWorkersUpto2005 } from "../../../data/metrics/security-workers-upto2005";
@@ -4222,6 +4366,7 @@ import { shellfishGroupConsumptionExpenditure } from "../../../data/metrics/shel
 import { shellfishGroupConsumptionQuantity } from "../../../data/metrics/shellfish-group-consumption-quantity";
 import { shimejiConsumptionExpenditure } from "../../../data/metrics/shimeji-consumption-expenditure";
 import { shimejiConsumptionQuantity } from "../../../data/metrics/shimeji-consumption-quantity";
+import { shintoBelieversCount } from "../../../data/metrics/shinto-believers-count";
 import { shirtsSweatersGroupConsumptionExpenditure } from "../../../data/metrics/shirts-sweaters-group-consumption-expenditure";
 import { shochuConsumptionExpenditure } from "../../../data/metrics/shochu-consumption-expenditure";
 import { shochuConsumptionQuantity } from "../../../data/metrics/shochu-consumption-quantity";
@@ -4442,6 +4587,7 @@ import { startingSalaryUniversity } from "../../../data/metrics/starting-salary-
 import { stationPassengersAnnualTotal } from "../../../data/metrics/station-passengers-annual-total";
 import { stationWithin1kmHouseholdRatio } from "../../../data/metrics/station-within-1km-household-ratio";
 import { stationeryGroupConsumptionExpenditure } from "../../../data/metrics/stationery-group-consumption-expenditure";
+import { statisticalDiscrepancyNominalH23 } from "../../../data/metrics/statistical-discrepancy-nominal-h23";
 import { statisticalDiscrepancyNominalH27 } from "../../../data/metrics/statistical-discrepancy-nominal-h27";
 import { steelFrameDwellings } from "../../../data/metrics/steel-frame-dwellings";
 import { steepSlopeSpecialWarningZoneCount } from "../../../data/metrics/steep-slope-special-warning-zone-count";
@@ -4806,6 +4952,8 @@ import { universityTeachersNational } from "../../../data/metrics/university-tea
 import { universityTeachersPrivate } from "../../../data/metrics/university-teachers-private";
 import { universityTeachersPublic } from "../../../data/metrics/university-teachers-public";
 import { universityTeachers } from "../../../data/metrics/university-teachers";
+import { unlicensedNurseryChildrenCount } from "../../../data/metrics/unlicensed-nursery-children-count";
+import { unlicensedNurseryFacilityCount } from "../../../data/metrics/unlicensed-nursery-facility-count";
 import { unmarriedRatioFemale2529 } from "../../../data/metrics/unmarried-ratio-female-25-29";
 import { unmarriedRatioFemale3034 } from "../../../data/metrics/unmarried-ratio-female-30-34";
 import { unmarriedRatioFemale3539 } from "../../../data/metrics/unmarried-ratio-female-35-39";
@@ -5077,6 +5225,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "additional-work-seekers-job-hunting": additionalWorkSeekersJobHunting,
   "additional-work-seekers": additionalWorkSeekers,
   "administrative-area-population": administrativeAreaPopulation,
+  "administrative-case-count": administrativeCaseCount,
   "admission-game-fees-group-consumption-expenditure": admissionGameFeesGroupConsumptionExpenditure,
   "adult-class-lecture-count-per-million": adultClassLectureCountPerMillion,
   "adult-general-class-lecture-count": adultGeneralClassLectureCount,
@@ -5364,12 +5513,12 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "breast-cancer-asr75-mortality-female": breastCancerAsr75MortalityFemale,
   "broadband-contract-count-excluding-39-4g": broadbandContractCountExcluding394g,
   "broadband-service-contract-count": broadbandServiceContractCount,
-  "broadband-service-contracts-excluding-mobile-3-9-4g": broadbandServiceContractsExcludingMobile394g,
   "broadcast-media-time-all": broadcastMediaTimeAll,
   "broadcast-reception-contracts": broadcastReceptionContracts,
   "broadcasting-fees-group-consumption-expenditure": broadcastingFeesGroupConsumptionExpenditure,
   "broccoli-consumption-expenditure": broccoliConsumptionExpenditure,
   "broccoli-consumption-quantity": broccoliConsumptionQuantity,
+  "buddhist-believers-count": buddhistBelieversCount,
   "buffer-green-space-area": bufferGreenSpaceArea,
   "building-fire-burned-floor-area": buildingFireBurnedFloorArea,
   "building-fire-count-per-100-thousand-people": buildingFireCountPer100ThousandPeople,
@@ -5387,6 +5536,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "bus-driver-annual-income": busDriverAnnualIncome,
   "bus-fare-consumption-expenditure": busFareConsumptionExpenditure,
   "bus-operators": busOperators,
+  "bus-passenger-transport-persons-commercial": busPassengerTransportPersonsCommercial,
   "bus-student-pass-consumption-expenditure": busStudentPassConsumptionExpenditure,
   "business-closure-establishments": businessClosureEstablishments,
   "business-closure-rate": businessClosureRate,
@@ -5402,6 +5552,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "butter-consumption-quantity": butterConsumptionQuantity,
   "cabbage-consumption-expenditure": cabbageConsumptionExpenditure,
   "cabbage-consumption-quantity": cabbageConsumptionQuantity,
+  "cable-television-subscribing-households": cableTelevisionSubscribingHouseholds,
   "cable-tv-fee-consumption-expenditure": cableTvFeeConsumptionExpenditure,
   "cake-consumption-expenditure": cakeConsumptionExpenditure,
   "camera-consumption-expenditure": cameraConsumptionExpenditure,
@@ -5435,6 +5586,11 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "census-population-change-5y": censusPopulationChange5y,
   "census-population-change-rate-5y": censusPopulationChangeRate5y,
   "cereals-group-consumption-expenditure": cerealsGroupConsumptionExpenditure,
+  "certified-child-center-count-integrated": certifiedChildCenterCountIntegrated,
+  "certified-child-center-count-kindergarten-type": certifiedChildCenterCountKindergartenType,
+  "certified-child-center-count-local-discretion-type": certifiedChildCenterCountLocalDiscretionType,
+  "certified-child-center-count-nursery-type": certifiedChildCenterCountNurseryType,
+  "certified-child-center-count-total": certifiedChildCenterCountTotal,
   "certified-childcare-center-count-per-100k-0-5": certifiedChildcareCenterCountPer100k05,
   "certified-childcare-center-education-cost-per-student": certifiedChildcareCenterEducationCostPerStudent,
   "charcoal-production": charcoalProduction,
@@ -5494,6 +5650,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "chiropractic-acupuncture-consumption-expenditure": chiropracticAcupunctureConsumptionExpenditure,
   "chocolate-consumption-expenditure": chocolateConsumptionExpenditure,
   "chocolate-snack-consumption-expenditure": chocolateSnackConsumptionExpenditure,
+  "christian-believers-count": christianBelieversCount,
   "chuhai-consumption-expenditure": chuhaiConsumptionExpenditure,
   "chuhai-consumption-quantity": chuhaiConsumptionQuantity,
   "church-count": churchCount,
@@ -5505,6 +5662,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "city-gas-supply-area-households": cityGasSupplyAreaHouseholds,
   "city-planning-expense-municipal": cityPlanningExpenseMunicipal,
   "city-ward-assembly-members": cityWardAssemblyMembers,
+  "civil-case-count": civilCaseCount,
   "civil-engineering-expense-municipal": civilEngineeringExpenseMunicipal,
   "clam-consumption-expenditure": clamConsumptionExpenditure,
   "clam-consumption-quantity": clamConsumptionQuantity,
@@ -5916,6 +6074,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "deposit-withdrawals-worker-households": depositWithdrawalsWorkerHouseholds,
   "deposits-liquid-time-worker-households": depositsLiquidTimeWorkerHouseholds,
   "deposits-multi-person-households": depositsMultiPersonHouseholds,
+  "deposits-worker-households-household-survey": depositsWorkerHouseholdsHouseholdSurvey,
+  "deposits-worker-households-national-household-survey": depositsWorkerHouseholdsNationalHouseholdSurvey,
   "design-application-count": designApplicationCount,
   "design-registration-count": designRegistrationCount,
   "designated-difficult-disease": designatedDifficultDisease,
@@ -5941,6 +6101,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "disabled-job-ratio-per-1000": disabledJobRatioPer1000,
   "disaster-damage-amount-per-person": disasterDamageAmountPerPerson,
   "disaster-damage-amount": disasterDamageAmount,
+  "disaster-housing-loss-count": disasterHousingLossCount,
   "disaster-recovery-expenditure-ratio-pref-finance": disasterRecoveryExpenditureRatioPrefFinance,
   "disaster-recovery-expense-municipal": disasterRecoveryExpenseMunicipal,
   "disaster-recovery-expenses-prefecture": disasterRecoveryExpensesPrefecture,
@@ -5953,6 +6114,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "discharged-patients": dischargedPatients,
   "dispatched-workers": dispatchedWorkers,
   "disposable-income-after-rent": disposableIncomeAfterRent,
+  "disposable-income-worker-households-national-household-survey": disposableIncomeWorkerHouseholdsNationalHouseholdSurvey,
   "disposable-income-worker-households-national-survey": disposableIncomeWorkerHouseholdsNationalSurvey,
   "disposable-income-worker-households": disposableIncomeWorkerHouseholds,
   "district-park-count": districtParkCount,
@@ -6423,6 +6585,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "factory-establishment-count": factoryEstablishmentCount,
   "factory-industrial-park-rate": factoryIndustrialParkRate,
   "factory-location-area-annual": factoryLocationAreaAnnual,
+  "family-case-count-mediation": familyCaseCountMediation,
+  "family-case-count-total": familyCaseCountTotal,
+  "family-workers-employment-status-survey": familyWorkersEmploymentStatusSurvey,
   "family-workers": familyWorkers,
   "farm-expenditure-avg-propensity-to-consume": farmExpenditureAvgPropensityToConsume,
   "farm-expenditure-household-expenses": farmExpenditureHouseholdExpenses,
@@ -6478,21 +6643,31 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "fire-department-member-count-per-100-thousand-people": fireDepartmentMemberCountPer100ThousandPeople,
   "fire-department-pump-car-count-per-100-thousand-people": fireDepartmentPumpCarCountPer100ThousandPeople,
   "fire-department-water-count-per-100-thousand-people": fireDepartmentWaterCountPer100ThousandPeople,
+  "fire-dispatch-count-fire": fireDispatchCountFire,
+  "fire-dispatch-count-total": fireDispatchCountTotal,
   "fire-dispatch-for-building-fire-count-per-100k": fireDispatchForBuildingFireCountPer100k,
+  "fire-dispatch-personnel-fire": fireDispatchPersonnelFire,
+  "fire-dispatch-personnel-total": fireDispatchPersonnelTotal,
   "fire-earthquake-insurance-consumption-expenditure": fireEarthquakeInsuranceConsumptionExpenditure,
   "fire-incident-count": fireIncidentCount,
   "fire-insurance-amount-received-per-contract-alt": fireInsuranceAmountReceivedPerContractAlt,
   "fire-insurance-amount-received-per-contract": fireInsuranceAmountReceivedPerContract,
+  "fire-insurance-claims-paid-amount-1-year": fireInsuranceClaimsPaidAmount1Year,
   "fire-insurance-claims-paid-amount": fireInsuranceClaimsPaidAmount,
+  "fire-insurance-claims-paid-count-1-year": fireInsuranceClaimsPaidCount1Year,
   "fire-insurance-claims-paid-count": fireInsuranceClaimsPaidCount,
   "fire-insurance-claims-received-per-1000-households-alt": fireInsuranceClaimsReceivedPer1000HouseholdsAlt,
   "fire-insurance-claims-received-per-1000-households": fireInsuranceClaimsReceivedPer1000Households,
+  "fire-insurance-housing-general-claims-paid-amount-1-year": fireInsuranceHousingGeneralClaimsPaidAmount1Year,
   "fire-insurance-housing-general-claims-paid-amount": fireInsuranceHousingGeneralClaimsPaidAmount,
+  "fire-insurance-housing-general-claims-paid-count-1-year": fireInsuranceHousingGeneralClaimsPaidCount1Year,
   "fire-insurance-housing-general-claims-paid-count": fireInsuranceHousingGeneralClaimsPaidCount,
   "fire-insurance-housing-general-new-contract-count-1-year": fireInsuranceHousingGeneralNewContractCount1Year,
   "fire-insurance-housing-general-new-contract-count": fireInsuranceHousingGeneralNewContractCount,
+  "fire-insurance-housing-general-new-contract-insured-amount-1-year": fireInsuranceHousingGeneralNewContractInsuredAmount1Year,
   "fire-insurance-housing-general-new-contract-insured-amount": fireInsuranceHousingGeneralNewContractInsuredAmount,
   "fire-insurance-new-contract-count-1-year": fireInsuranceNewContractCount1Year,
+  "fire-insurance-new-contract-insured-amount-1-year": fireInsuranceNewContractInsuredAmount1Year,
   "fire-insurance-new-contract-insured-amount": fireInsuranceNewContractInsuredAmount,
   "fire-insurance-new-contracts-per-1000-households-alt": fireInsuranceNewContractsPer1000HouseholdsAlt,
   "fire-insurance-new-contracts-per-1000-households": fireInsuranceNewContractsPer1000Households,
@@ -6596,6 +6771,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "food-manufacturing-employees": foodManufacturingEmployees,
   "food-manufacturing-establishments": foodManufacturingEstablishments,
   "food-manufacturing-shipment-amount": foodManufacturingShipmentAmount,
+  "food-poisoning-patients-annual": foodPoisoningPatientsAnnual,
   "food-retail-floor-area": foodRetailFloorArea,
   "food-retail-store-count-per-1000-alt": foodRetailStoreCountPer1000Alt,
   "food-retail-store-count-per-1000": foodRetailStoreCountPer1000,
@@ -6625,6 +6801,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "foreign-resident-count-usa": foreignResidentCountUsa,
   "foreign-resident-count": foreignResidentCount,
   "foreign-resident-population": foreignResidentPopulation,
+  "foreign-suspect-cases-disposed-count": foreignSuspectCasesDisposedCount,
+  "foreign-suspect-cases-pending-count": foreignSuspectCasesPendingCount,
+  "foreign-suspect-cases-received-count": foreignSuspectCasesReceivedCount,
   "foreign-worker-count": foreignWorkerCount,
   "forest-area-ratio": forestAreaRatio,
   "forest-area": forestArea,
@@ -6775,6 +6954,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "general-funds-prefecture": generalFundsPrefecture,
   "general-furniture-group-consumption-expenditure": generalFurnitureGroupConsumptionExpenditure,
   "general-hospital-assistant-nurse-count": generalHospitalAssistantNurseCount,
+  "general-hospital-assistant-nurses-hospital-report": generalHospitalAssistantNursesHospitalReport,
   "general-hospital-avg-length-of-stay": generalHospitalAvgLengthOfStay,
   "general-hospital-bed-count-per-100k": generalHospitalBedCountPer100k,
   "general-hospital-bed-count-public-interest-medical-institutions": generalHospitalBedCountPublicInterestMedicalInstitutions,
@@ -6845,6 +7025,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "general-hospital-inpatients-per-doctor-per-day": generalHospitalInpatientsPerDoctorPerDay,
   "general-hospital-inpatients-per-nurse-per-day": generalHospitalInpatientsPerNursePerDay,
   "general-hospital-nurse-count": generalHospitalNurseCount,
+  "general-hospital-nurses-hospital-report": generalHospitalNursesHospitalReport,
   "general-hospital-nurses-per-100-beds": generalHospitalNursesPer100Beds,
   "general-hospital-outpatients-per-doctor-per-day": generalHospitalOutpatientsPerDoctorPerDay,
   "general-hospital-per-100k": generalHospitalPer100k,
@@ -6859,6 +7040,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "general-households": generalHouseholds,
   "general-merchandise-retail-floor-area": generalMerchandiseRetailFloorArea,
   "general-merchandise-store-count": generalMerchandiseStoreCount,
+  "general-passport-issuance-count": generalPassportIssuanceCount,
   "general-perinatal-center-count": generalPerinatalCenterCount,
   "general-project-investment-agriculture-forestry-fisheries": generalProjectInvestmentAgricultureForestryFisheries,
   "general-project-investment-disaster-recovery": generalProjectInvestmentDisasterRecovery,
@@ -6897,7 +7079,10 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "golf-green-fee-consumption-expenditure": golfGreenFeeConsumptionExpenditure,
   "goods-inventory-wholesale-retail": goodsInventoryWholesaleRetail,
   "goods-services-expense-municipal": goodsServicesExpenseMunicipal,
+  "goods-services-net-exports-imports-nominal-h23": goodsServicesNetExportsImportsNominalH23,
   "goods-services-net-exports-imports-nominal-h27": goodsServicesNetExportsImportsNominalH27,
+  "government-final-consumption-expenditure-nominal-h23": governmentFinalConsumptionExpenditureNominalH23,
+  "government-final-consumption-expenditure-real-h23": governmentFinalConsumptionExpenditureRealH23,
   "governor-salary-prefecture": governorSalaryPrefecture,
   "govt-health-insurance-visit-expense-dependents-per-person": govtHealthInsuranceVisitExpenseDependentsPerPerson,
   "govt-health-insurance-visit-expense-insured-per-person": govtHealthInsuranceVisitExpenseInsuredPerPerson,
@@ -6917,48 +7102,77 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "green-pepper-consumption-quantity": greenPepperConsumptionQuantity,
   "green-tea-consumption-expenditure": greenTeaConsumptionExpenditure,
   "green-tea-consumption-quantity": greenTeaConsumptionQuantity,
+  "greenhouse-gas-calculated-emissions": greenhouseGasCalculatedEmissions,
   "greenway-area": greenwayArea,
   "grilled-eel-consumption-expenditure": grilledEelConsumptionExpenditure,
+  "gross-capital-formation-nominal-h23": grossCapitalFormationNominalH23,
   "gross-capital-formation-nominal-h27": grossCapitalFormationNominalH27,
+  "gross-capital-formation-real-h23": grossCapitalFormationRealH23,
   "gross-capital-formation-real-h27": grossCapitalFormationRealH27,
+  "gross-fixed-capital-formation-nominal-h23": grossFixedCapitalFormationNominalH23,
   "gross-fixed-capital-formation-nominal-h27": grossFixedCapitalFormationNominalH27,
+  "gross-fixed-capital-formation-real-h23": grossFixedCapitalFormationRealH23,
   "gross-fixed-capital-formation-real-h27": grossFixedCapitalFormationRealH27,
+  "gross-prefectural-expenditure-nominal-h23": grossPrefecturalExpenditureNominalH23,
+  "gross-prefectural-expenditure-real-h23": grossPrefecturalExpenditureRealH23,
+  "gross-prefectural-expenditure-real-h27": grossPrefecturalExpenditureRealH27,
   "gross-prefectural-income-growth-rate-nominal-h17": grossPrefecturalIncomeGrowthRateNominalH17,
   "gross-prefectural-income-growth-rate-nominal-h23": grossPrefecturalIncomeGrowthRateNominalH23,
   "gross-prefectural-income-growth-rate-nominal-h27": grossPrefecturalIncomeGrowthRateNominalH27,
   "gross-prefectural-income-growth-rate-real-h17": grossPrefecturalIncomeGrowthRateRealH17,
+  "gross-prefectural-income-nominal-h23": grossPrefecturalIncomeNominalH23,
   "gross-prefectural-income-nominal-h27": grossPrefecturalIncomeNominalH27,
+  "gross-prefectural-product-accommodation-food-h23": grossPrefecturalProductAccommodationFoodH23,
   "gross-prefectural-product-accommodation-food-h27": grossPrefecturalProductAccommodationFoodH27,
+  "gross-prefectural-product-agriculture-forestry-fisheries-h23": grossPrefecturalProductAgricultureForestryFisheriesH23,
   "gross-prefectural-product-agriculture-forestry-fisheries-h27": grossPrefecturalProductAgricultureForestryFisheriesH27,
+  "gross-prefectural-product-agriculture-h23": grossPrefecturalProductAgricultureH23,
   "gross-prefectural-product-agriculture-h27": grossPrefecturalProductAgricultureH27,
+  "gross-prefectural-product-construction-h23": grossPrefecturalProductConstructionH23,
   "gross-prefectural-product-construction-h27": grossPrefecturalProductConstructionH27,
   "gross-prefectural-product-education-h27": grossPrefecturalProductEducationH27,
   "gross-prefectural-product-electricity-gas-water-waste-h27": grossPrefecturalProductElectricityGasWaterWasteH27,
   "gross-prefectural-product-electricity-gas-water": grossPrefecturalProductElectricityGasWater,
   "gross-prefectural-product-expenditure-nominal-h27": grossPrefecturalProductExpenditureNominalH27,
+  "gross-prefectural-product-finance-insurance-h23": grossPrefecturalProductFinanceInsuranceH23,
   "gross-prefectural-product-finance-insurance-h27": grossPrefecturalProductFinanceInsuranceH27,
+  "gross-prefectural-product-fisheries-h23": grossPrefecturalProductFisheriesH23,
   "gross-prefectural-product-fisheries-h27": grossPrefecturalProductFisheriesH27,
+  "gross-prefectural-product-forestry-h23": grossPrefecturalProductForestryH23,
   "gross-prefectural-product-forestry-h27": grossPrefecturalProductForestryH27,
   "gross-prefectural-product-government-service-producers-electricity-gas-water": grossPrefecturalProductGovernmentServiceProducersElectricityGasWater,
   "gross-prefectural-product-government-service-producers-public-administration": grossPrefecturalProductGovernmentServiceProducersPublicAdministration,
   "gross-prefectural-product-government-service-producers-services": grossPrefecturalProductGovernmentServiceProducersServices,
   "gross-prefectural-product-government-service-producers": grossPrefecturalProductGovernmentServiceProducers,
+  "gross-prefectural-product-health-social-h23": grossPrefecturalProductHealthSocialH23,
   "gross-prefectural-product-health-social-h27": grossPrefecturalProductHealthSocialH27,
   "gross-prefectural-product-industry": grossPrefecturalProductIndustry,
+  "gross-prefectural-product-information-communication-h23": grossPrefecturalProductInformationCommunicationH23,
   "gross-prefectural-product-information-communication-h27": grossPrefecturalProductInformationCommunicationH27,
+  "gross-prefectural-product-manufacturing-h23": grossPrefecturalProductManufacturingH23,
   "gross-prefectural-product-manufacturing-h27": grossPrefecturalProductManufacturingH27,
+  "gross-prefectural-product-mining-h23": grossPrefecturalProductMiningH23,
   "gross-prefectural-product-mining-h27": grossPrefecturalProductMiningH27,
+  "gross-prefectural-product-other-services-h23": grossPrefecturalProductOtherServicesH23,
+  "gross-prefectural-product-other-services-h27": grossPrefecturalProductOtherServicesH27,
+  "gross-prefectural-product-primary-h23": grossPrefecturalProductPrimaryH23,
   "gross-prefectural-product-primary-industry-h27": grossPrefecturalProductPrimaryIndustryH27,
   "gross-prefectural-product-private-nonprofit-service-producers": grossPrefecturalProductPrivateNonprofitServiceProducers,
   "gross-prefectural-product-professional-scientific-support-h27": grossPrefecturalProductProfessionalScientificSupportH27,
   "gross-prefectural-product-professional-scientific-support": grossPrefecturalProductProfessionalScientificSupport,
   "gross-prefectural-product-public-h27": grossPrefecturalProductPublicH27,
+  "gross-prefectural-product-real-estate-h23": grossPrefecturalProductRealEstateH23,
   "gross-prefectural-product-real-estate-h27": grossPrefecturalProductRealEstateH27,
+  "gross-prefectural-product-secondary-h23": grossPrefecturalProductSecondaryH23,
   "gross-prefectural-product-secondary-industry-h27": grossPrefecturalProductSecondaryIndustryH27,
   "gross-prefectural-product-services": grossPrefecturalProductServices,
+  "gross-prefectural-product-tertiary-h23": grossPrefecturalProductTertiaryH23,
   "gross-prefectural-product-tertiary-industry-h27": grossPrefecturalProductTertiaryIndustryH27,
+  "gross-prefectural-product-transport-postal-h23": grossPrefecturalProductTransportPostalH23,
   "gross-prefectural-product-transport-postal-h27": grossPrefecturalProductTransportPostalH27,
   "gross-prefectural-product-transport": grossPrefecturalProductTransport,
+  "gross-prefectural-product-utilities-waste-h23": grossPrefecturalProductUtilitiesWasteH23,
+  "gross-prefectural-product-wholesale-retail-h23": grossPrefecturalProductWholesaleRetailH23,
   "gross-prefectural-product-wholesale-retail-h27": grossPrefecturalProductWholesaleRetailH27,
   "ground-meat-consumption-expenditure": groundMeatConsumptionExpenditure,
   "ground-meat-consumption-quantity": groundMeatConsumptionQuantity,
@@ -7141,6 +7355,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "horse-mackerel-consumption-expenditure": horseMackerelConsumptionExpenditure,
   "horse-mackerel-consumption-quantity": horseMackerelConsumptionQuantity,
   "hospital-assistant-nurse-count": hospitalAssistantNurseCount,
+  "hospital-assistant-nurses-hospital-report": hospitalAssistantNursesHospitalReport,
   "hospital-bed-count-city": hospitalBedCountCity,
   "hospital-bed-count-public-interest-medical-institutions": hospitalBedCountPublicInterestMedicalInstitutions,
   "hospital-bed-count-public-medical-institutions": hospitalBedCountPublicMedicalInstitutions,
@@ -7156,6 +7371,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "hospital-dentist-count-fulltime": hospitalDentistCountFulltime,
   "hospital-dentists-full-time-hospital-report": hospitalDentistsFullTimeHospitalReport,
   "hospital-nurse-count": hospitalNurseCount,
+  "hospital-nurses-hospital-report": hospitalNursesHospitalReport,
   "hospital-pharmacist-count": hospitalPharmacistCount,
   "hospital-physician-count-fulltime": hospitalPhysicianCountFulltime,
   "hospital-physicians-full-time-hospital-report": hospitalPhysiciansFullTimeHospitalReport,
@@ -7167,6 +7383,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "household-head-allowance-consumption-expenditure": householdHeadAllowanceConsumptionExpenditure,
   "household-head-annual-income-per-household": householdHeadAnnualIncomePerHousehold,
   "household-head-income-annual-income": householdHeadIncomeAnnualIncome,
+  "household-head-income-worker-households-national-household-survey": householdHeadIncomeWorkerHouseholdsNationalHouseholdSurvey,
   "household-head-income-worker-households-per-month": householdHeadIncomeWorkerHouseholdsPerMonth,
   "household-housing-debt-balance": householdHousingDebtBalance,
   "household-income-by-type": householdIncomeByType,
@@ -7211,6 +7428,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "housing-budget-share-kakei": housingBudgetShareKakei,
   "housing-charges-consumption-expenditure": housingChargesConsumptionExpenditure,
   "housing-cost-all-households": housingCostAllHouseholds,
+  "housing-demolition-count": housingDemolitionCount,
   "housing-expenditure-multi-person-households-kakei": housingExpenditureMultiPersonHouseholdsKakei,
   "housing-expenditure-multi-person-households-national-survey": housingExpenditureMultiPersonHouseholdsNationalSurvey,
   "housing-expenditure-ratio-multi-person-households": housingExpenditureRatioMultiPersonHouseholds,
@@ -7223,6 +7441,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "housing-land-borrowing-worker-households-two-or-more-person": housingLandBorrowingWorkerHouseholdsTwoOrMorePerson,
   "housing-land-debt-per-household": housingLandDebtPerHousehold,
   "housing-land-liabilities-ratio-multi-person-households": housingLandLiabilitiesRatioMultiPersonHouseholds,
+  "housing-land-liabilities-two-or-more-person-households-national-household-survey": housingLandLiabilitiesTwoOrMorePersonHouseholdsNationalHouseholdSurvey,
+  "housing-land-liabilities-worker-households-national-household-survey": housingLandLiabilitiesWorkerHouseholdsNationalHouseholdSurvey,
+  "housing-loss-count": housingLossCount,
   "housing-materials-group-consumption-expenditure": housingMaterialsGroupConsumptionExpenditure,
   "housing-repair-services-group-consumption-expenditure": housingRepairServicesGroupConsumptionExpenditure,
   "housing-repairs-group-consumption-expenditure": housingRepairsGroupConsumptionExpenditure,
@@ -7244,6 +7465,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "inbound-travel-consumption-by-destination": inboundTravelConsumptionByDestination,
   "inbound-visit-sample-by-destination": inboundVisitSampleByDestination,
   "inbound-visitors-by-destination": inboundVisitorsByDestination,
+  "income-from-outside-prefecture-nominal-h23": incomeFromOutsidePrefectureNominalH23,
   "income-from-outside-prefecture-real": incomeFromOutsidePrefectureReal,
   "independent-revenue-prefecture": independentRevenuePrefecture,
   "individual-evacuation-plan-coverage-rate": individualEvacuationPlanCoverageRate,
@@ -7331,7 +7553,10 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "internet-usage-rate-10plus": internetUsageRate10plus,
   "interprefecture-net-migration-age15to24": interprefectureNetMigrationAge15to24,
   "interprefecture-net-migration-age25to34": interprefectureNetMigrationAge25to34,
+  "inventory-change-nominal-h23": inventoryChangeNominalH23,
   "inventory-change-nominal-h27": inventoryChangeNominalH27,
+  "inventory-change-real-h23": inventoryChangeRealH23,
+  "inventory-change-real-h27": inventoryChangeRealH27,
   "inventory-increase-nominal": inventoryIncreaseNominal,
   "inventory-increase-real": inventoryIncreaseReal,
   "investment-contributions-prefecture": investmentContributionsPrefecture,
@@ -7341,9 +7566,21 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "investments-and-capital-municipal": investmentsAndCapitalMunicipal,
   "jam-consumption-expenditure": jamConsumptionExpenditure,
   "jam-consumption-quantity": jamConsumptionQuantity,
+  "japan-health-insurance-society-benefit-amount-medical-fee-dependents": japanHealthInsuranceSocietyBenefitAmountMedicalFeeDependents,
+  "japan-health-insurance-society-benefit-amount-medical-fee-insured": japanHealthInsuranceSocietyBenefitAmountMedicalFeeInsured,
+  "japan-health-insurance-society-benefit-amount-medical-fee": japanHealthInsuranceSocietyBenefitAmountMedicalFee,
+  "japan-health-insurance-society-benefit-amount": japanHealthInsuranceSocietyBenefitAmount,
+  "japan-health-insurance-society-benefit-count-medical-fee-dependents": japanHealthInsuranceSocietyBenefitCountMedicalFeeDependents,
+  "japan-health-insurance-society-benefit-count-medical-fee-insured": japanHealthInsuranceSocietyBenefitCountMedicalFeeInsured,
+  "japan-health-insurance-society-benefit-count-medical-fee": japanHealthInsuranceSocietyBenefitCountMedicalFee,
+  "japan-health-insurance-society-benefit-count": japanHealthInsuranceSocietyBenefitCount,
+  "japan-health-insurance-society-dependents-count": japanHealthInsuranceSocietyDependentsCount,
   "japan-health-insurance-society-enrollees-per-1000": japanHealthInsuranceSocietyEnrolleesPer1000,
+  "japan-health-insurance-society-establishment-count": japanHealthInsuranceSocietyEstablishmentCount,
+  "japan-health-insurance-society-insured-count": japanHealthInsuranceSocietyInsuredCount,
   "japan-health-insurance-society-medical-expense-dependents-per-person": japanHealthInsuranceSocietyMedicalExpenseDependentsPerPerson,
   "japan-health-insurance-society-medical-expense-insured-per-person": japanHealthInsuranceSocietyMedicalExpenseInsuredPerPerson,
+  "japan-health-insurance-society-medical-expense-per-person-total": japanHealthInsuranceSocietyMedicalExpensePerPersonTotal,
   "japan-health-insurance-society-visit-rate-dependents-per-1000": japanHealthInsuranceSocietyVisitRateDependentsPer1000,
   "japan-health-insurance-society-visit-rate-insured-per-1000": japanHealthInsuranceSocietyVisitRateInsuredPer1000,
   "japanese-clothing-group-consumption-expenditure": japaneseClothingGroupConsumptionExpenditure,
@@ -7443,6 +7680,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "juvenile-criminal-arrest-person": juvenileCriminalArrestPerson,
   "juvenile-fraud-crime-arrestees": juvenileFraudCrimeArrestees,
   "juvenile-law-violators-guided": juvenileLawViolatorsGuided,
+  "juvenile-protection-case-new-received-count": juvenileProtectionCaseNewReceivedCount,
   "juvenile-serious-crime-arrestees": juvenileSeriousCrimeArrestees,
   "juvenile-sex-crime-arrestees": juvenileSexCrimeArrestees,
   "juvenile-theft-arrestees": juvenileTheftArrestees,
@@ -7494,6 +7732,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "konnyaku-consumption-expenditure": konnyakuConsumptionExpenditure,
   "labor-accident-severity-rate": laborAccidentSeverityRate,
   "labor-administration-expenses-prefecture": laborAdministrationExpensesPrefecture,
+  "labor-dispute-lost-working-days": laborDisputeLostWorkingDays,
+  "labor-dispute-participants-count": laborDisputeParticipantsCount,
   "labor-expenditure-ratio-pref-finance": laborExpenditureRatioPrefFinance,
   "labor-expense-municipal": laborExpenseMunicipal,
   "labor-expenses-prefecture": laborExpensesPrefecture,
@@ -7560,6 +7800,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "life-expectancy-65-male": lifeExpectancy65Male,
   "life-expectancy-at-birth-female": lifeExpectancyAtBirthFemale,
   "life-expectancy-at-birth-male": lifeExpectancyAtBirthMale,
+  "life-insurance-two-or-more-person-households-national-household-survey": lifeInsuranceTwoOrMorePersonHouseholdsNationalHouseholdSurvey,
+  "life-insurance-worker-households-national-household-survey": lifeInsuranceWorkerHouseholdsNationalHouseholdSurvey,
   "lifelong-learning-corporation-count": lifelongLearningCorporationCount,
   "light-and-small-special-vehicle-count": lightAndSmallSpecialVehicleCount,
   "light-bulbs-consumption-expenditure": lightBulbsConsumptionExpenditure,
@@ -7767,6 +8009,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "mental-disability-certificates-issued-grade3": mentalDisabilityCertificatesIssuedGrade3,
   "mental-disability-certificates-issued": mentalDisabilityCertificatesIssued,
   "mental-health-application": mentalHealthApplication,
+  "mental-health-consultation-persons-count": mentalHealthConsultationPersonsCount,
   "mental-health-expenses-prefecture": mentalHealthExpensesPrefecture,
   "mentally-disabled-rehabilitation-facility-count": mentallyDisabledRehabilitationFacilityCount,
   "metabolic-syndrome-prevalence-among-checkup-recipients": metabolicSyndromePrevalenceAmongCheckupRecipients,
@@ -7814,6 +8057,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "mobile-phone-consumption-expenditure": mobilePhoneConsumptionExpenditure,
   "mobile-phone-contract-count-per-1000": mobilePhoneContractCountPer1000,
   "mobile-phone-ownership-multi-person-households-per-1000": mobilePhoneOwnershipMultiPersonHouseholdsPer1000,
+  "mobile-phone-phs-contract-count": mobilePhonePhsContractCount,
   "mochi-consumption-expenditure": mochiConsumptionExpenditure,
   "mochi-consumption-quantity": mochiConsumptionQuantity,
   "monthly-active-job-openings-general-annual-total": monthlyActiveJobOpeningsGeneralAnnualTotal,
@@ -7823,6 +8067,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "monthly-average-actual-working-hours-male-pre2019": monthlyAverageActualWorkingHoursMalePre2019,
   "monthly-average-actual-working-hours-male": monthlyAverageActualWorkingHoursMale,
   "monthly-parking-consumption-expenditure": monthlyParkingConsumptionExpenditure,
+  "monthly-working-days": monthlyWorkingDays,
   "moped-count-50-90cc": mopedCount5090cc,
   "moped-count-50cc-or-less": mopedCount50ccOrLess,
   "moped-count-over-90cc": mopedCountOver90cc,
@@ -7940,6 +8185,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "neonatal-deaths": neonatalDeaths,
   "neonatal-mortality-rate-per-1000-births": neonatalMortalityRatePer1000Births,
   "net-decrease-rate-land-house-loans-worker-households": netDecreaseRateLandHouseLoansWorkerHouseholds,
+  "net-exports-imports-discrepancy-real-h23": netExportsImportsDiscrepancyRealH23,
+  "net-exports-imports-discrepancy-real-h27": netExportsImportsDiscrepancyRealH27,
   "net-increase-rate-deposits-worker-households": netIncreaseRateDepositsWorkerHouseholds,
   "net-value-added-private-non-agriculture-excl-public": netValueAddedPrivateNonAgricultureExclPublic,
   "net-value-added-private-retail": netValueAddedPrivateRetail,
@@ -8084,6 +8331,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "nursing-welfare-facilities-basic-tabulation-6510-per": nursingWelfareFacilitiesBasicTabulation6510Per,
   "nursing-welfare-facilities-detailed-tabulation-6510-per": nursingWelfareFacilitiesDetailedTabulation6510Per,
   "nursing-welfare-facility-count-per-100k-65plus": nursingWelfareFacilityCountPer100k65plus,
+  "nutrition-guidance-persons-count": nutritionGuidancePersonsCount,
   "obstetrician-count-medical-facilities": obstetricianCountMedicalFacilities,
   "obstetrician-gynecologist-count-medical-facilities": obstetricianGynecologistCountMedicalFacilities,
   "occupation-agriculture-forestry-fishery-employee-workers": occupationAgricultureForestryFisheryEmployeeWorkers,
@@ -8219,6 +8467,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "other-household-consumables-group-consumption-expenditure": otherHouseholdConsumablesGroupConsumptionExpenditure,
   "other-household-durables-consumption-expenditure": otherHouseholdDurablesConsumptionExpenditure,
   "other-household-goods-consumption-expenditure": otherHouseholdGoodsConsumptionExpenditure,
+  "other-household-members-income-worker-households-household-survey": otherHouseholdMembersIncomeWorkerHouseholdsHouseholdSurvey,
+  "other-household-members-income-worker-households-national-household-survey": otherHouseholdMembersIncomeWorkerHouseholdsNationalHouseholdSurvey,
   "other-indoor-furnishing-consumption-expenditure": otherIndoorFurnishingConsumptionExpenditure,
   "other-japanese-sweets-consumption-expenditure": otherJapaneseSweetsConsumptionExpenditure,
   "other-kitchen-supplies-consumption-expenditure": otherKitchenSuppliesConsumptionExpenditure,
@@ -8267,6 +8517,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "other-regular-income-worker-households": otherRegularIncomeWorkerHouseholds,
   "other-relative-household-members-with-65plus": otherRelativeHouseholdMembersWith65plus,
   "other-relative-households-with-65plus": otherRelativeHouseholdsWith65plus,
+  "other-religion-believers-count": otherReligionBelieversCount,
   "other-remittance-consumption-expenditure": otherRemittanceConsumptionExpenditure,
   "other-rent-land-consumption-expenditure": otherRentLandConsumptionExpenditure,
   "other-residential-land-holdings-main-households-owner-occupied": otherResidentialLandHoldingsMainHouseholdsOwnerOccupied,
@@ -8339,6 +8590,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "owner-occupied-dwellings-seismic-retrofit-since-2009": ownerOccupiedDwellingsSeismicRetrofitSince2009,
   "owner-occupied-dwellings": ownerOccupiedDwellings,
   "owner-occupied-housing-ratio": ownerOccupiedHousingRatio,
+  "owner-occupied-housing-starts-urban-renaissance-agency": ownerOccupiedHousingStartsUrbanRenaissanceAgency,
   "oyster-consumption-expenditure": oysterConsumptionExpenditure,
   "oyster-consumption-quantity": oysterConsumptionQuantity,
   "pachinko-shop-density-per-10k": pachinkoShopDensityPer10k,
@@ -8360,6 +8612,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "parttime-monthly-active-job-seekers-temporary-annual-total": parttimeMonthlyActiveJobSeekersTemporaryAnnualTotal,
   "parttime-new-job-applications-regular": parttimeNewJobApplicationsRegular,
   "parttime-new-job-applications-temporary": parttimeNewJobApplicationsTemporary,
+  "passenger-car-transport-persons-commercial": passengerCarTransportPersonsCommercial,
   "passenger-ship-transport": passengerShipTransport,
   "passport-issuance-count-per-thousand": passportIssuanceCountPerThousand,
   "pasta-consumption-expenditure": pastaConsumptionExpenditure,
@@ -8369,6 +8622,34 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "patent-registration-count": patentRegistrationCount,
   "patient-receiving-rate-by-age": patientReceivingRateByAge,
   "patient-receiving-rate-by-disease": patientReceivingRateByDisease,
+  "patient-survey-inpatients-cerebrovascular-disease-facility-location": patientSurveyInpatientsCerebrovascularDiseaseFacilityLocation,
+  "patient-survey-inpatients-cerebrovascular-disease-patient-residence": patientSurveyInpatientsCerebrovascularDiseasePatientResidence,
+  "patient-survey-inpatients-diabetes-facility-location": patientSurveyInpatientsDiabetesFacilityLocation,
+  "patient-survey-inpatients-diabetes-patient-residence": patientSurveyInpatientsDiabetesPatientResidence,
+  "patient-survey-inpatients-heart-disease-facility-location": patientSurveyInpatientsHeartDiseaseFacilityLocation,
+  "patient-survey-inpatients-heart-disease-patient-residence": patientSurveyInpatientsHeartDiseasePatientResidence,
+  "patient-survey-inpatients-hypertensive-disease-facility-location": patientSurveyInpatientsHypertensiveDiseaseFacilityLocation,
+  "patient-survey-inpatients-hypertensive-disease-patient-residence": patientSurveyInpatientsHypertensiveDiseasePatientResidence,
+  "patient-survey-inpatients-lifestyle-disease-facility-location": patientSurveyInpatientsLifestyleDiseaseFacilityLocation,
+  "patient-survey-inpatients-lifestyle-disease-patient-residence": patientSurveyInpatientsLifestyleDiseasePatientResidence,
+  "patient-survey-inpatients-malignant-neoplasm-facility-location": patientSurveyInpatientsMalignantNeoplasmFacilityLocation,
+  "patient-survey-inpatients-malignant-neoplasm-patient-residence": patientSurveyInpatientsMalignantNeoplasmPatientResidence,
+  "patient-survey-inpatients-total-facility-location": patientSurveyInpatientsTotalFacilityLocation,
+  "patient-survey-inpatients-total-patient-residence": patientSurveyInpatientsTotalPatientResidence,
+  "patient-survey-outpatients-cerebrovascular-disease-facility-location": patientSurveyOutpatientsCerebrovascularDiseaseFacilityLocation,
+  "patient-survey-outpatients-cerebrovascular-disease-patient-residence": patientSurveyOutpatientsCerebrovascularDiseasePatientResidence,
+  "patient-survey-outpatients-diabetes-facility-location": patientSurveyOutpatientsDiabetesFacilityLocation,
+  "patient-survey-outpatients-diabetes-patient-residence": patientSurveyOutpatientsDiabetesPatientResidence,
+  "patient-survey-outpatients-heart-disease-facility-location": patientSurveyOutpatientsHeartDiseaseFacilityLocation,
+  "patient-survey-outpatients-heart-disease-patient-residence": patientSurveyOutpatientsHeartDiseasePatientResidence,
+  "patient-survey-outpatients-hypertensive-disease-facility-location": patientSurveyOutpatientsHypertensiveDiseaseFacilityLocation,
+  "patient-survey-outpatients-hypertensive-disease-patient-residence": patientSurveyOutpatientsHypertensiveDiseasePatientResidence,
+  "patient-survey-outpatients-lifestyle-disease-facility-location": patientSurveyOutpatientsLifestyleDiseaseFacilityLocation,
+  "patient-survey-outpatients-lifestyle-disease-patient-residence": patientSurveyOutpatientsLifestyleDiseasePatientResidence,
+  "patient-survey-outpatients-malignant-neoplasm-facility-location": patientSurveyOutpatientsMalignantNeoplasmFacilityLocation,
+  "patient-survey-outpatients-malignant-neoplasm-patient-residence": patientSurveyOutpatientsMalignantNeoplasmPatientResidence,
+  "patient-survey-outpatients-total-facility-location": patientSurveyOutpatientsTotalFacilityLocation,
+  "patient-survey-outpatients-total-patient-residence": patientSurveyOutpatientsTotalPatientResidence,
   "paved-road-length-general-prefectural-road": pavedRoadLengthGeneralPrefecturalRoad,
   "paved-road-length-main-prefectural-road": pavedRoadLengthMainPrefecturalRoad,
   "paved-road-length-national-highway": pavedRoadLengthNationalHighway,
@@ -8506,6 +8787,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "police-expenses-prefecture": policeExpensesPrefecture,
   "police-officer-count-per-population": policeOfficerCountPerPopulation,
   "police-officer-count": policeOfficerCount,
+  "pollution-complaint-handled-count": pollutionComplaintHandledCount,
+  "pollution-complaint-received-typical-7-count": pollutionComplaintReceivedTypical7Count,
+  "pollution-complaint-resolved-count": pollutionComplaintResolvedCount,
   "pollution-complaints-received-per-100k": pollutionComplaintsReceivedPer100k,
   "population-15plus-employment-structure-survey": population15plusEmploymentStructureSurvey,
   "population-age-0-4": populationAge04,
@@ -8737,7 +9021,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "private-establishments-size-5-9": privateEstablishmentsSize59,
   "private-establishments-size-50-99": privateEstablishmentsSize5099,
   "private-establishments": privateEstablishments,
+  "private-final-consumption-expenditure-nominal-h23": privateFinalConsumptionExpenditureNominalH23,
   "private-final-consumption-expenditure-nominal-h27": privateFinalConsumptionExpenditureNominalH27,
+  "private-final-consumption-expenditure-real-h23": privateFinalConsumptionExpenditureRealH23,
   "private-final-consumption-expenditure-real-h27": privateFinalConsumptionExpenditureRealH27,
   "private-high-school-consumption-expenditure": privateHighSchoolConsumptionExpenditure,
   "private-junior-high-school-consumption-expenditure": privateJuniorHighSchoolConsumptionExpenditure,
@@ -8804,6 +9090,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "psychiatric-bed-count-per-100k": psychiatricBedCountPer100k,
   "psychiatric-bed-count": psychiatricBedCount,
   "psychiatric-hospital-assistant-nurse-count": psychiatricHospitalAssistantNurseCount,
+  "psychiatric-hospital-assistant-nurses-hospital-report": psychiatricHospitalAssistantNursesHospitalReport,
   "psychiatric-hospital-avg-length-of-stay": psychiatricHospitalAvgLengthOfStay,
   "psychiatric-hospital-bed-count-public-medical-institutions": psychiatricHospitalBedCountPublicMedicalInstitutions,
   "psychiatric-hospital-bed-count": psychiatricHospitalBedCount,
@@ -8814,6 +9101,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "psychiatric-hospital-inpatients-per-doctor-per-day": psychiatricHospitalInpatientsPerDoctorPerDay,
   "psychiatric-hospital-inpatients-per-nurse-per-day": psychiatricHospitalInpatientsPerNursePerDay,
   "psychiatric-hospital-nurse-count": psychiatricHospitalNurseCount,
+  "psychiatric-hospital-nurses-hospital-report": psychiatricHospitalNursesHospitalReport,
   "psychiatric-hospital-outpatients-per-doctor-per-day": psychiatricHospitalOutpatientsPerDoctorPerDay,
   "psychiatric-hospital-physician-count-fulltime": psychiatricHospitalPhysicianCountFulltime,
   "psychiatric-hospital-physicians-full-time-hospital-report": psychiatricHospitalPhysiciansFullTimeHospitalReport,
@@ -8942,6 +9230,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "real-estate-leasing-private-establishments": realEstateLeasingPrivateEstablishments,
   "real-estate-leasing-private-net-value-added": realEstateLeasingPrivateNetValueAdded,
   "real-estate-leasing-private-sales": realEstateLeasingPrivateSales,
+  "real-gross-prefectural-income-h17": realGrossPrefecturalIncomeH17,
   "real-public-debt-service-ratio-city": realPublicDebtServiceRatioCity,
   "real-public-debt-service-ratio": realPublicDebtServiceRatio,
   "receipts-other-than-actual-income-worker-households": receiptsOtherThanActualIncomeWorkerHouseholds,
@@ -9004,7 +9293,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "relatives-only-households": relativesOnlyHouseholds,
   "relaxation-avg-time-female": relaxationAvgTimeFemale,
   "relaxation-avg-time-male": relaxationAvgTimeMale,
+  "religious-believers-total": religiousBelieversTotal,
   "religious-expense-consumption-expenditure": religiousExpenseConsumptionExpenditure,
+  "religious-organization-count": religiousOrganizationCount,
   "remittances-group-consumption-expenditure": remittancesGroupConsumptionExpenditure,
   "remote-area-nursery-count": remoteAreaNurseryCount,
   "remote-area-nursery-enrolled-children": remoteAreaNurseryEnrolledChildren,
@@ -9213,6 +9504,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "secondary-job-business-income-worker-households": secondaryJobBusinessIncomeWorkerHouseholds,
   "securities-balance": securitiesBalance,
   "securities-multi-person-households": securitiesMultiPersonHouseholds,
+  "securities-worker-households-national-household-survey": securitiesWorkerHouseholdsNationalHouseholdSurvey,
   "security-guard-annual-income": securityGuardAnnualIncome,
   "security-workers-from2010": securityWorkersFrom2010,
   "security-workers-upto2005": securityWorkersUpto2005,
@@ -9267,6 +9559,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "shellfish-group-consumption-quantity": shellfishGroupConsumptionQuantity,
   "shimeji-consumption-expenditure": shimejiConsumptionExpenditure,
   "shimeji-consumption-quantity": shimejiConsumptionQuantity,
+  "shinto-believers-count": shintoBelieversCount,
   "shirts-sweaters-group-consumption-expenditure": shirtsSweatersGroupConsumptionExpenditure,
   "shochu-consumption-expenditure": shochuConsumptionExpenditure,
   "shochu-consumption-quantity": shochuConsumptionQuantity,
@@ -9487,6 +9780,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "station-passengers-annual-total": stationPassengersAnnualTotal,
   "station-within-1km-household-ratio": stationWithin1kmHouseholdRatio,
   "stationery-group-consumption-expenditure": stationeryGroupConsumptionExpenditure,
+  "statistical-discrepancy-nominal-h23": statisticalDiscrepancyNominalH23,
   "statistical-discrepancy-nominal-h27": statisticalDiscrepancyNominalH27,
   "steel-frame-dwellings": steelFrameDwellings,
   "steep-slope-special-warning-zone-count": steepSlopeSpecialWarningZoneCount,
@@ -9851,6 +10145,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "university-teachers-private": universityTeachersPrivate,
   "university-teachers-public": universityTeachersPublic,
   "university-teachers": universityTeachers,
+  "unlicensed-nursery-children-count": unlicensedNurseryChildrenCount,
+  "unlicensed-nursery-facility-count": unlicensedNurseryFacilityCount,
   "unmarried-ratio-female-25-29": unmarriedRatioFemale2529,
   "unmarried-ratio-female-30-34": unmarriedRatioFemale3034,
   "unmarried-ratio-female-35-39": unmarriedRatioFemale3539,

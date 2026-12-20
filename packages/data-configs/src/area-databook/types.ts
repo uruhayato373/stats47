@@ -45,6 +45,7 @@ export type AreaDatabookChartType = (typeof AREA_DATABOOK_CHART_TYPES)[number];
 export const DATABOOK_SECTION_KINDS = [
   "symbols", // 県シンボル (木/花/鳥など)
   "specialties", // 特産品 (editorial)
+  "folktales", // 昔話と伝説 (editorial)
   "agriculture", // 農業生産 (産出額内訳・上位品目)
   "food", // 県の食 (耕地/コメ/畜産/漁獲/自給率など)
   "civic-population", // 県民力: 人口
@@ -138,6 +139,11 @@ export type DatabookBlock =
       /** 県シンボルカード (areas.editorial の symbols を描画) */
       blockType: "symbol-card";
       blockKey: string;
+    }
+  | {
+      /** 昔話と伝説 (areas.editorial の folktales を描画) */
+      blockType: "folktale-list";
+      blockKey: string;
     };
 
 /** データブックの 1 セクション (ページ内目次の 1 項目)。 */
@@ -194,6 +200,33 @@ export interface PrefSpecialty {
   accessedAt: string;
 }
 
+/** 昔話・伝説のあらすじの出典 1 件。 */
+export interface FolktaleSource {
+  /** 資料名 (例: 柳田國男『遠野物語』(青空文庫)) */
+  label: string;
+  url: string;
+  /** アクセス日 (ISO date) */
+  accessedAt: string;
+}
+
+/**
+ * 昔話または伝説 1 話。題名・伝承地は事実、あらすじは公開資料からの独自の書き起こし。
+ * 『47都道府県・民話百科』は題材の索引にだけ使い、本文・要約・言い換えを載せない。
+ * 規約: `.claude/rules/area-databook-standards.md` §5
+ */
+export interface PrefFolktale {
+  /** 英小文字 kebab-case。県内で一意 */
+  slug: string;
+  kind: "mukashibanashi" | "legend";
+  title: string;
+  /** 伝わる土地 (市町村名など) */
+  place: string;
+  /** 独自のあらすじ 120〜260 字 (validator error) */
+  summary: string;
+  /** 1 件以上 */
+  sources: FolktaleSource[];
+}
+
 /** 県別の編集コンテンツ (area-curator が単一オーナー)。 */
 export interface AreaEditorial {
   /** 5 桁県コード ("01000"〜"47000") */
@@ -201,4 +234,6 @@ export interface AreaEditorial {
   symbols: PrefSymbols;
   /** 5〜9 件 (validator error) */
   specialties: PrefSpecialty[];
+  /** 昔話・伝説それぞれ 1〜3 話 (validator error)。未執筆の県は無い */
+  folktales?: PrefFolktale[];
 }

@@ -7,6 +7,44 @@
     "trials"
   ],
   "properties": {
+    "followUps": {
+      "type": "array",
+      "minItems": 21,
+      "maxItems": 21,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "pageId", "question"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 1197, "maximum": 1217 },
+          "pageId": { "type": "string", "pattern": "^(municipality-)?ranking:[a-z0-9-]+$" },
+          "question": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "shopping": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profileCheckedAt", "reviews"],
+      "properties": {
+        "profileCheckedAt": { "type": ["string", "null"], "format": "date-time" },
+        "reviews": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "hash"],
+            "properties": {
+              "id": { "type": "integer", "minimum": 1213, "maximum": 1217 },
+              "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+            }
+          }
+        }
+      }
+    },
     "trials": {
       "type": "array",
       "items": {

@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const statisticalDiscrepancyNominalH27: MetricConfig = {
   "key": "statistical-discrepancy-nominal-h27",
   "title": "統計上の不突合",
+  "subtitle": "名目・平成27年基準",
   "unit": "百万円",
   "category": "economy",
   "source": {

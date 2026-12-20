@@ -203,8 +203,13 @@ export function snsExperiments() {
   });
 }
 
-// 金曜のGraph API確認とMacの集計を表示。予約や送信APIの応答だけで公開扱いにしない。
-function reelEvidence(post: Post, proposedAt: string, url: string) {
+// 日次のGraph API確認とMacの集計を表示。予約や送信APIの応答だけで公開扱いにしない。
+export function reelEvidence(
+  post: Post,
+  proposedAt: string,
+  url: string,
+  pagePath?: string
+) {
   const dir = datasetDir('sns.metric-snapshots');
   const day = fs
     .readdirSync(statePath(dir))
@@ -223,6 +228,7 @@ function reelEvidence(post: Post, proposedAt: string, url: string) {
     post,
     proposedAt,
     url,
+    pagePath,
     entry: { date: proposedAt.slice(0, 10) },
   };
   return {

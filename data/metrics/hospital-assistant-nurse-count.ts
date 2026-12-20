@@ -5,6 +5,7 @@ export const hospitalAssistantNurseCount: MetricConfig = {
   "isActive": true,
   "key": "hospital-assistant-nurse-count",
   "title": "病院准看護師数",
+  "subtitle": "医療施設調査",
   "unit": "人",
   "category": "socialsecurity",
   "source": {

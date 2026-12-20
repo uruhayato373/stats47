@@ -143,7 +143,7 @@
             ]
           },
           "pilot": {
-            "proposedAt": "2027-01-14T19:03:00+09:00",
+            "proposedAt": "2026-12-20T19:03:00+09:00",
             "text": "1996年度の銭湯は東京1,503か所、大阪1,502か所。差はたった1か所でした。\n\nその翌年、何か所差で逆転したと思いますか？ 1996〜2023年度の6時点で、一般公衆浴場の数を追いました。\n\nプロフィールの「銭湯の数」から「表」を選び、1997年度に切り替えると逆転の差がわかります。地元の銭湯は何か所ありましたか？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#銭湯 #東京 #大阪 #都道府県ランキング #統計",
             "profileLabel": "銭湯の数",
             "profileCheckedAt": "2026-12-18T11:58:53+09:00"
@@ -339,7 +339,7 @@
             ]
           },
           "pilot": {
-            "proposedAt": "2027-01-21T19:03:00+09:00",
+            "proposedAt": "2026-12-21T19:03:00+09:00",
             "text": "首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。\n\n2019年度の簡易宿所の施設数です。2017〜2023年度の6時点を追うと、最後に首位に立つのはどこでしょう？\n\nプロフィールの「簡易宿所の数」から「表」を選び、2020年度に切り替えると首位の交代を確かめられます。あなたの地元は何位？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#簡易宿所 #沖縄 #京都 #長野 #都道府県ランキング",
             "profileLabel": "簡易宿所の数",
             "profileCheckedAt": "2026-12-18T11:58:53+09:00"
@@ -532,6 +532,138 @@
           "label": "ヒントと答え"
         }
       ]
+    }
+  ],
+  "shopping": {
+    "profileCheckedAt": "2026-12-20T13:29:46+09:00",
+    "reviews": [
+      {
+        "id": 1213,
+        "hash": "c9d84b6549d4e43276ecc5e693bb1b63244c1fe44a80c014c1cb010c56bdcbaf"
+      },
+      {
+        "id": 1214,
+        "hash": "14261fa1fe67f65d54695ba50e759365e8f6e2f04abd62ebd92f81af695f94cb"
+      },
+      {
+        "id": 1215,
+        "hash": "3c5ea8edc63af0b45c6216586c232f5e367ac3eb386cfeb5af372154b1b78be3"
+      },
+      {
+        "id": 1216,
+        "hash": "c876ec096cd00878976848e7172103fb5ff6e2de6deb2cd9b7fa1a1ca7f8dcd0"
+      },
+      {
+        "id": 1217,
+        "hash": "b9f53507955880566644bf3bb45327328693a8b8e15d5949be1a0eef9ed1d211"
+      }
+    ]
+  },
+  "followUps": [
+    {
+      "id": 1197,
+      "pageId": "municipality-ranking:commuter-ratio-from-other-municipalities",
+      "question": "昼の人口が多い街は、ほかの街から通う人の割合も高い？"
+    },
+    {
+      "id": 1198,
+      "pageId": "ranking:public-bath-consumption-expenditure",
+      "question": "温泉・銭湯の入浴料に一番お金を使う街は？"
+    },
+    {
+      "id": 1199,
+      "pageId": "municipality-ranking:births",
+      "question": "子どもの割合と生まれた人数で上位の街はどう変わる？"
+    },
+    {
+      "id": 1200,
+      "pageId": "ranking:total-overnight-guests",
+      "question": "宿泊施設の数と延べ宿泊者数で、上位の県は入れ替わる？"
+    },
+    {
+      "id": 1201,
+      "pageId": "ranking:population-density-per-km2-inhabitable-area",
+      "question": "人が住める面積に限ると、人口密度の順位はどう変わる？"
+    },
+    {
+      "id": 1202,
+      "pageId": "ranking:floor-area-per-dwelling-owner",
+      "question": "持ち家に絞っても、家の広さで上位の県は同じ？"
+    },
+    {
+      "id": 1203,
+      "pageId": "ranking:apartment-ratio",
+      "question": "共同住宅の割合が最も高い県はどこ？"
+    },
+    {
+      "id": 1204,
+      "pageId": "ranking:onsen-flow-rate",
+      "question": "源泉の数と湧き出る湯の量で、首位は同じ？"
+    },
+    {
+      "id": 1205,
+      "pageId": "ranking:historical-park-count",
+      "question": "歴史公園が多いのはどの地域？"
+    },
+    {
+      "id": 1206,
+      "pageId": "ranking:history-museum-count",
+      "question": "歴史を学べる博物館が多い県はどこ？"
+    },
+    {
+      "id": 1207,
+      "pageId": "ranking:dairy-cattle-count",
+      "question": "生乳の生産量と乳牛の頭数で上位はどう変わる？"
+    },
+    {
+      "id": 1208,
+      "pageId": "ranking:number-of-hotel-rooms",
+      "question": "旅館からホテルに変えると、客室数の首位はどこ？"
+    },
+    {
+      "id": 1209,
+      "pageId": "ranking:woodland-area",
+      "question": "森林の割合と面積で順位が大きく変わる県は？"
+    },
+    {
+      "id": 1210,
+      "pageId": "ranking:sports-participation-rate-hiking",
+      "question": "スキーから登山・ハイキングに変えると、参加する人の割合はどう変わる？"
+    },
+    {
+      "id": 1211,
+      "pageId": "ranking:church-count",
+      "question": "寺院や神社と教会で、分布はどう違う？"
+    },
+    {
+      "id": 1212,
+      "pageId": "ranking:religious-expense-consumption-expenditure",
+      "question": "信仰・祭祀費への年間支出が多い街は？"
+    },
+    {
+      "id": 1213,
+      "pageId": "ranking:squid-consumption-expenditure",
+      "question": "いかを多く買う街は、支出額でも首位？"
+    },
+    {
+      "id": 1214,
+      "pageId": "ranking:chicken-consumption-quantity",
+      "question": "鶏肉を金額から重さに変えると、首位はどこ？"
+    },
+    {
+      "id": 1215,
+      "pageId": "ranking:pudding-consumption-expenditure",
+      "question": "ケーキからプリンに変えても、支出額の上位は同じ街？"
+    },
+    {
+      "id": 1216,
+      "pageId": "ranking:yellowtail-consumption-expenditure",
+      "question": "ぶりの購入量が競った北陸の街、支出額の差は？"
+    },
+    {
+      "id": 1217,
+      "pageId": "ranking:mochi-consumption-expenditure",
+      "question": "もちの購入量と支出額で、首位の交代は同じ年？"
     }
   ]
 }
