@@ -1,2 +1,3 @@
 export * from './read-municipality-ranking-snapshots';
 export * from './read-city-databook';
+export * from './read-city-finance-trend';

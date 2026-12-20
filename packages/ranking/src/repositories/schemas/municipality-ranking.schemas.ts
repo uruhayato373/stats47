@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { assertMetricPresentation } from '@stats47/types';
 
 import type { CityDatabookSnapshot } from '../../types/city-databook';
+import { CITY_FINANCE_TREND_METRIC_KEYS, type CityFinanceTrendSnapshot } from '../../types/city-finance-trend';
 import type {
   MunicipalityRankingItemSnapshot,
   MunicipalityRankingValuesSnapshot,
@@ -171,4 +172,46 @@ export function parseCityDatabookSnapshot(value: unknown): CityDatabookSnapshot 
     throw new Error(`city databook references missing metrics: ${missing.join(', ')}`);
   }
   return parsed;
+}
+
+const CityFinanceTrendSeriesSchema = z.array(z.number().finite().nullable());
+
+const CityFinanceTrendMetricSchema = z
+  .object({
+    unit: z.string(),
+    national: CityFinanceTrendSeriesSchema,
+    types: z.record(z.string(), CityFinanceTrendSeriesSchema),
+  })
+  .strict();
+
+export const CityFinanceTrendSnapshotSchema = z
+  .object({
+    schemaVersion: z.literal(1),
+    prefectureCode: z.string().regex(PREFECTURE_AREA_CODE_RE),
+    years: z.array(z.number().int()).min(2),
+    metrics: z.partialRecord(z.enum(CITY_FINANCE_TREND_METRIC_KEYS), CityFinanceTrendMetricSchema),
+    cities: z.record(
+      z.string().regex(/^\d{5}$/),
+      z
+        .object({
+          type: z.string().min(1).nullable(),
+          values: z.partialRecord(z.enum(CITY_FINANCE_TREND_METRIC_KEYS), CityFinanceTrendSeriesSchema),
+        })
+        .strict()
+    ),
+  })
+  .strict();
+
+/** 並びの長さが years と同じであることまで確かめる (ずれたまま描くと別の年の値が並ぶ)。 */
+export function parseCityFinanceTrendSnapshot(value: unknown): CityFinanceTrendSnapshot {
+  const parsed = CityFinanceTrendSnapshotSchema.parse(value);
+  const width = parsed.years.length;
+  const lists = [
+    ...Object.values(parsed.metrics).flatMap((metric) => [metric.national, ...Object.values(metric.types)]),
+    ...Object.values(parsed.cities).flatMap((city) => Object.values(city.values)),
+  ];
+  if (lists.some((list) => list.length !== width)) {
+    throw new Error(`city finance trend ${parsed.prefectureCode}: series length differs from years (${width})`);
+  }
+  return parsed as CityFinanceTrendSnapshot;
 }

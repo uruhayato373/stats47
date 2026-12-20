@@ -40,6 +40,7 @@ export const METRIC_RELEASE_KINDS = [
     reason: "テーマのトップ (全国) の解説。都道府県×テーマのページの解説と同じく、E2E で確かめるまでは手元から返さない",
   },
   { id: "city-databook", pattern: String.raw`areas\/[0-9]{5}\/cities\/[0-9]{5}\/databook\.json`, overlay: true },
+  { id: "city-finance-trend", pattern: String.raw`areas\/[0-9]{5}\/cities\/local-finance-trend\.json`, overlay: true },
   {
     id: "categories",
     pattern: String.raw`categories\/(?:all\.json|[a-z0-9-]+\/items\.json)`,
