@@ -562,6 +562,22 @@
       "published": true
     },
     {
+      "id": "ranking:agriculture-forestry-private-net-value-added",
+      "kind": "ranking",
+      "key": "agriculture-forestry-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "href": "/ranking/agriculture-forestry-private-net-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:agriculture-forestry-private-sales",
+      "kind": "ranking",
+      "key": "agriculture-forestry-private-sales",
+      "title": "売上金額",
+      "href": "/ranking/agriculture-forestry-private-sales",
+      "published": false
+    },
+    {
       "id": "ranking:air-cargo-transport",
       "kind": "ranking",
       "key": "air-cargo-transport",
@@ -2306,6 +2322,14 @@
       "published": false
     },
     {
+      "id": "ranking:blood-donation-donors-count",
+      "kind": "ranking",
+      "key": "blood-donation-donors-count",
+      "title": "献血者数",
+      "href": "/ranking/blood-donation-donors-count",
+      "published": false
+    },
+    {
       "id": "ranking:blouse-consumption-expenditure",
       "kind": "ranking",
       "key": "blouse-consumption-expenditure",
@@ -2386,6 +2410,14 @@
       "published": false
     },
     {
+      "id": "ranking:book-magazine-retail-establishments",
+      "kind": "ranking",
+      "key": "book-magazine-retail-establishments",
+      "title": "書籍・雑誌小売業事業所数",
+      "href": "/ranking/book-magazine-retail-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:books-consumption-expenditure",
       "kind": "ranking",
       "key": "books-consumption-expenditure",
@@ -2432,6 +2464,14 @@
       "title": "書籍・文房具小売業年間商品販売額",
       "href": "/ranking/bookstore-stationery-retail-annual-sales",
       "published": true
+    },
+    {
+      "id": "ranking:bookstore-stationery-retail-establishments",
+      "kind": "ranking",
+      "key": "bookstore-stationery-retail-establishments",
+      "title": "書籍・文房具小売業事業所数",
+      "href": "/ranking/bookstore-stationery-retail-establishments",
+      "published": false
     },
     {
       "id": "ranking:botanical-garden-count",
@@ -2504,6 +2544,14 @@
       "title": "乳がん 75歳未満年齢調整死亡率",
       "href": "/ranking/breast-cancer-asr75-mortality-female",
       "published": true
+    },
+    {
+      "id": "ranking:breast-cancer-screening-recipients-workplace",
+      "kind": "ranking",
+      "key": "breast-cancer-screening-recipients-workplace",
+      "title": "乳がん検診受診者数",
+      "href": "/ranking/breast-cancer-screening-recipients-workplace",
+      "published": false
     },
     {
       "id": "ranking:broadband-contract-count-excluding-39-4g",
@@ -3162,6 +3210,14 @@
       "published": true
     },
     {
+      "id": "ranking:cervical-cancer-screening-recipients-workplace",
+      "kind": "ranking",
+      "key": "cervical-cancer-screening-recipients-workplace",
+      "title": "子宮頸がん検診受診者数",
+      "href": "/ranking/cervical-cancer-screening-recipients-workplace",
+      "published": false
+    },
+    {
       "id": "ranking:charcoal-production",
       "kind": "ranking",
       "key": "charcoal-production",
@@ -3808,6 +3864,14 @@
       "title": "一般診療所病床数",
       "href": "/ranking/clinic-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:clinical-laboratory-test-count",
+      "kind": "ranking",
+      "key": "clinical-laboratory-test-count",
+      "title": "臨床学的検査件数",
+      "href": "/ranking/clinical-laboratory-test-count",
+      "published": false
     },
     {
       "id": "ranking:clinics-with-beds",
@@ -6594,6 +6658,14 @@
       "published": true
     },
     {
+      "id": "ranking:dental-checkup-guidance-person-days-municipality-infants",
+      "kind": "ranking",
+      "key": "dental-checkup-guidance-person-days-municipality-infants",
+      "title": "歯科健診・保健指導延人員",
+      "href": "/ranking/dental-checkup-guidance-person-days-municipality-infants",
+      "published": false
+    },
+    {
       "id": "ranking:dental-checkup-guidance-person-days-other",
       "kind": "ranking",
       "key": "dental-checkup-guidance-person-days-other",
@@ -7138,6 +7210,30 @@
       "published": true
     },
     {
+      "id": "ranking:digital-textbook-deployment-rate-elementary",
+      "kind": "ranking",
+      "key": "digital-textbook-deployment-rate-elementary",
+      "title": "デジタル教科書の整備率",
+      "href": "/ranking/digital-textbook-deployment-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-textbook-deployment-rate-high-school",
+      "kind": "ranking",
+      "key": "digital-textbook-deployment-rate-high-school",
+      "title": "デジタル教科書の整備率",
+      "href": "/ranking/digital-textbook-deployment-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-textbook-deployment-rate-junior-high",
+      "kind": "ranking",
+      "key": "digital-textbook-deployment-rate-junior-high",
+      "title": "デジタル教科書の整備率",
+      "href": "/ranking/digital-textbook-deployment-rate-junior-high",
+      "published": false
+    },
+    {
       "id": "ranking:dining-out-consumption-expenditure",
       "kind": "ranking",
       "key": "dining-out-consumption-expenditure",
@@ -7600,6 +7696,110 @@
       "title": "飲酒代消費支出額",
       "href": "/ranking/drinking-out-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:drinking-water-quality-test-count",
+      "kind": "ranking",
+      "key": "drinking-water-quality-test-count",
+      "title": "飲用水の水質検査件数",
+      "href": "/ranking/drinking-water-quality-test-count",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-large",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-large",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-large",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-large-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-large-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-large-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-medium",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-medium",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-medium",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-medium-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-medium-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-medium-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-medium-under-11t",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-medium-under-11t",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-medium-under-11t",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-medium-under-11t-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-medium-under-11t-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-medium-under-11t-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-ordinary",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-ordinary",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-ordinary",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-ordinary-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-ordinary-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-ordinary-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-ordinary-under-3-5t",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-ordinary-under-3-5t",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-ordinary-under-3-5t",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-ordinary-under-3-5t-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-ordinary-under-3-5t-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-ordinary-under-3-5t-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-semi-medium-under-7-5t",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-semi-medium-under-7-5t",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-semi-medium-under-7-5t",
+      "published": false
+    },
+    {
+      "id": "ranking:driver-license-holders-class1-semi-medium-under-7-5t-75plus",
+      "kind": "ranking",
+      "key": "driver-license-holders-class1-semi-medium-under-7-5t-75plus",
+      "title": "運転免許保有者数",
+      "href": "/ranking/driver-license-holders-class1-semi-medium-under-7-5t-75plus",
+      "published": false
     },
     {
       "id": "ranking:driving-school-consumption-expenditure",
@@ -8712,6 +8912,38 @@
       "title": "65歳以上人口に占める一人暮らしの割合",
       "href": "/ranking/elderly-living-alone-rate",
       "published": true
+    },
+    {
+      "id": "ranking:elderly-medical-benefit-case-count",
+      "kind": "ranking",
+      "key": "elderly-medical-benefit-case-count",
+      "title": "老人医療受給件数",
+      "href": "/ranking/elderly-medical-benefit-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-medical-benefit-case-count-treatment",
+      "kind": "ranking",
+      "key": "elderly-medical-benefit-case-count-treatment",
+      "title": "老人医療受給件数",
+      "href": "/ranking/elderly-medical-benefit-case-count-treatment",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-medical-expense-treatment",
+      "kind": "ranking",
+      "key": "elderly-medical-expense-treatment",
+      "title": "老人医療費",
+      "href": "/ranking/elderly-medical-expense-treatment",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-medical-visit-rate",
+      "kind": "ranking",
+      "key": "elderly-medical-visit-rate",
+      "title": "老人医療受診率",
+      "href": "/ranking/elderly-medical-visit-rate",
+      "published": false
     },
     {
       "id": "ranking:elderly-on-public-assistance-per-1000-65plus",
@@ -10194,12 +10426,60 @@
       "published": true
     },
     {
+      "id": "ranking:employees-pension-disability-beneficiary-count",
+      "kind": "ranking",
+      "key": "employees-pension-disability-beneficiary-count",
+      "title": "厚生年金保険の障害年金受給権者数",
+      "href": "/ranking/employees-pension-disability-beneficiary-count",
+      "published": false
+    },
+    {
       "id": "ranking:employees-pension-insured-count",
       "kind": "ranking",
       "key": "employees-pension-insured-count",
       "title": "厚生年金保険被保険者数",
       "href": "/ranking/employees-pension-insured-count",
       "published": true
+    },
+    {
+      "id": "ranking:employees-pension-old-age-beneficiary-count",
+      "kind": "ranking",
+      "key": "employees-pension-old-age-beneficiary-count",
+      "title": "厚生年金保険の老齢年金受給権者数",
+      "href": "/ranking/employees-pension-old-age-beneficiary-count",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-old-age-benefit-total-amount",
+      "kind": "ranking",
+      "key": "employees-pension-old-age-benefit-total-amount",
+      "title": "厚生年金保険の老齢年金受給権者年金総額",
+      "href": "/ranking/employees-pension-old-age-benefit-total-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-survivor-beneficiary-count",
+      "kind": "ranking",
+      "key": "employees-pension-survivor-beneficiary-count",
+      "title": "厚生年金保険の遺族年金受給権者数",
+      "href": "/ranking/employees-pension-survivor-beneficiary-count",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-transitional-old-age-beneficiary-count",
+      "kind": "ranking",
+      "key": "employees-pension-transitional-old-age-beneficiary-count",
+      "title": "厚生年金保険の通算老齢年金受給権者数",
+      "href": "/ranking/employees-pension-transitional-old-age-beneficiary-count",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-transitional-survivor-beneficiary-count",
+      "kind": "ranking",
+      "key": "employees-pension-transitional-survivor-beneficiary-count",
+      "title": "厚生年金保険の通算遺族年金受給権者数",
+      "href": "/ranking/employees-pension-transitional-survivor-beneficiary-count",
+      "published": false
     },
     {
       "id": "ranking:employees-personal-services-entertainment",

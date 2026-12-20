@@ -2,6 +2,282 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "comprehensive-park-count",
+      "pageId": "ranking:comprehensive-park-count",
+      "title": "総合公園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H9107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H9107"
+        },
+        "derived": false,
+        "configHash": "90acee8e4ff0eb35"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:comprehensive-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-claims-paid-amount",
+      "pageId": "ranking:compulsory-auto-insurance-claims-paid-amount",
+      "title": "自動車損害賠償責任保険保険金支払金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3407"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3407"
+        },
+        "derived": false,
+        "configHash": "bc7e09acdcb64af7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-claims-paid-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-claims-paid-count",
+      "pageId": "ranking:compulsory-auto-insurance-claims-paid-count",
+      "title": "自動車損害賠償責任保険保険金支払件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3405"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3405"
+        },
+        "derived": false,
+        "configHash": "7120e186e59a6511"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-claims-paid-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-new-contract-premiums",
+      "pageId": "ranking:compulsory-auto-insurance-new-contract-premiums",
+      "title": "自動車損害賠償責任保険新契約保険料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3403"
+        },
+        "derived": false,
+        "configHash": "2d3d1510fc450913"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-new-contract-premiums",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-new-contract-vehicles",
+      "pageId": "ranking:compulsory-auto-insurance-new-contract-vehicles",
+      "title": "自動車損害賠償責任保険新契約台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3401"
+        },
+        "derived": false,
+        "configHash": "e30a311aa8f22a2d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-new-contract-vehicles",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-private-car-claims-paid-amount",
+      "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
+      "title": "自動車損害賠償責任保険自家用乗用車保険金支払金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3408"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3408"
+        },
+        "derived": false,
+        "configHash": "68018e334d1ff7d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-private-car-claims-paid-count",
+      "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-count",
+      "title": "自動車損害賠償責任保険自家用乗用車保険金支払件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3406"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3406"
+        },
+        "derived": false,
+        "configHash": "0418232da2afd29e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-private-car-new-contract-premiums",
+      "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
+      "title": "自動車損害賠償責任保険自家用乗用車新契約保険料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3404"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3404"
+        },
+        "derived": false,
+        "configHash": "c7d4d2f79c7d0c40"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "compulsory-auto-insurance-private-car-new-contract-vehicles",
       "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-vehicles",
       "title": "自動車損害賠償責任保険自家用乗用車新契約台数",
@@ -10763,332 +11039,6 @@
       "consumers": [
         {
           "pageId": "ranking:cpi-change-rate-excl-food-energy",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-excl-fresh-food",
-      "pageId": "ranking:cpi-change-rate-excl-fresh-food",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04103"
-        },
-        "derived": false,
-        "configHash": "7eb4ec78fb7840db"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-excl-fresh-food",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-excl-fresh-food-energy",
-      "pageId": "ranking:cpi-change-rate-excl-fresh-food-energy",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04115"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04115"
-        },
-        "derived": false,
-        "configHash": "a9d63bf19be600a6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-excl-fresh-food-energy",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-excl-owner-rent",
-      "pageId": "ranking:cpi-change-rate-excl-owner-rent",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04102"
-        },
-        "derived": false,
-        "configHash": "d2c5daf947dbbe22"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-excl-owner-rent",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-food",
-      "pageId": "ranking:cpi-change-rate-food",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04104"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004052037",
-          "filters": {
-            "cdTab": "2",
-            "cdCat01": "0002"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04104"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004052037",
-                "cdCat01": "0002",
-                "cdTab": "2"
-              },
-              "timeScope": "annual",
-              "areaRemap": "capital-city-code"
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "585ad4dfc639af26"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:cpi-change-rate-food-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:cpi-change-regional-pattern",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:inflation-rate-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:cpi-change-rate-food",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-furniture",
-      "pageId": "ranking:cpi-change-rate-furniture",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04107"
-        },
-        "derived": false,
-        "configHash": "7074bed44f055417"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-furniture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-healthcare",
-      "pageId": "ranking:cpi-change-rate-healthcare",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04109"
-        },
-        "derived": false,
-        "configHash": "f070ff928b80b599"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-healthcare",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-housing",
-      "pageId": "ranking:cpi-change-rate-housing",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04105"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004052037",
-          "filters": {
-            "cdTab": "2",
-            "cdCat01": "0045"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04105"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004052037",
-                "cdCat01": "0045",
-                "cdTab": "2"
-              },
-              "timeScope": "annual",
-              "areaRemap": "capital-city-code"
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "205a6639acf8a1cc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:inflation-rate-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:cpi-change-rate-housing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-housing-incl-owner-rent",
-      "pageId": "ranking:cpi-change-rate-housing-incl-owner-rent",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5118"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5118"
-        },
-        "derived": false,
-        "configHash": "0cd77e2485aed267"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:cpi-change-rate-housing-incl-owner-rent",
           "kind": "ranking"
         }
       ],

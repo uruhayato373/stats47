@@ -2,6 +2,74 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "average-life-expectancy-male",
+      "pageId": "ranking:average-life-expectancy-male",
+      "title": "平均余命",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I0520201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I0520201"
+        },
+        "derived": false,
+        "configHash": "90c5bd3b71bc5d4c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-life-expectancy-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
+      "pageId": "ranking:average-payment-amount-of-workers-compensation-insurance-benefits",
+      "title": "労働者災害補償保険給付平均支給額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F08102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F08102"
+        },
+        "derived": false,
+        "configHash": "e788611eeafec02d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:workplace-accident-regional-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:average-payment-amount-of-workers-compensation-insurance-benefits",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-persons-per-general-household",
       "pageId": "ranking:average-persons-per-general-household",
       "title": "一般世帯の平均人員",
@@ -11597,6 +11665,41 @@
       "themes": []
     },
     {
+      "metricKey": "blood-donation-donors-count",
+      "pageId": null,
+      "title": "献血者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6230"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6230"
+        },
+        "derived": false,
+        "configHash": "d52c8e3424eb651f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:blood-donation-donors-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "blouse-consumption-expenditure",
       "pageId": "ranking:blouse-consumption-expenditure",
       "title": "ブラウス消費支出額",
@@ -12728,115 +12831,6 @@
       "consumers": [
         {
           "pageId": "ranking:book-magazine-retail-annual-sales",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "book-magazine-retail-annual-sales-per-capita",
-      "pageId": null,
-      "title": "書籍・雑誌小売業年間商品販売額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010207",
-          "filters": {
-            "cdCat01": "#G05102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010207",
-          "cdCat01": "#G05102"
-        },
-        "derived": false,
-        "configHash": "a29834d56390fc3e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:book-magazine-retail-annual-sales-per-capita",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "books-consumption-expenditure",
-      "pageId": "ranking:books-consumption-expenditure",
-      "title": "書籍消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090300030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090300030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "f30d5d7fc47f5ab8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:books-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:books-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "books-printed-matter-expenditure-all-households",
-      "pageId": "ranking:books-printed-matter-expenditure-all-households",
-      "title": "書籍・他の印刷物費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3201092"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3201092"
-        },
-        "derived": false,
-        "configHash": "db79d5cfb796a82e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:books-printed-matter-expenditure-all-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:books-printed-matter-expenditure-all-households",
           "kind": "ranking"
         }
       ],

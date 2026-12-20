@@ -2,6 +2,268 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "anma-massage-count",
+      "pageId": "ranking:anma-massage-count",
+      "title": "あんま・マッサージ師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I6901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I6901"
+        },
+        "derived": false,
+        "configHash": "aec0d3c344f79a14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:anma-massage-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "annual-clear-days",
+      "pageId": "ranking:annual-clear-days",
+      "title": "年間快晴日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B4104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B4104"
+        },
+        "derived": false,
+        "configHash": "b9b6c8f64d5137c9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:sunshine-pacific-vs-nihonkai",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:annual-clear-days",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:climate",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "climate"
+      ]
+    },
+    {
       "metricKey": "annual-cloudy-days",
       "pageId": "ranking:annual-cloudy-days",
       "title": "年間曇天日数",
@@ -9681,74 +9943,6 @@
       "themes": [
         "healthcare"
       ]
-    },
-    {
-      "metricKey": "average-life-expectancy-male",
-      "pageId": "ranking:average-life-expectancy-male",
-      "title": "平均余命",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0520201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0520201"
-        },
-        "derived": false,
-        "configHash": "90c5bd3b71bc5d4c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:average-life-expectancy-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
-      "pageId": "ranking:average-payment-amount-of-workers-compensation-insurance-benefits",
-      "title": "労働者災害補償保険給付平均支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F08102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F08102"
-        },
-        "derived": false,
-        "configHash": "e788611eeafec02d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:workplace-accident-regional-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:average-payment-amount-of-workers-compensation-insurance-benefits",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }
