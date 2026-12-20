@@ -112,7 +112,7 @@
       "asps": {
         "moshimo": {
           "promotionId": "3831",
-          "status": "approved",
+          "status": "unavailable",
           "rewardYen": 500,
           "history": [
             {
@@ -128,6 +128,11 @@
               "at": "2026-11-03T06:20:59.975Z",
               "status": "approved",
               "note": "affiliate-status 実機一覧の正一致"
+            },
+            {
+              "at": "2026-12-14T05:00:00.000Z",
+              "status": "unavailable",
+              "note": "もしもの通知メール「一時停止」(2026-12-14 15:30 JST 受信) で、同日 14:00 JST に終了。再開時期は未定。掲載中の広告は無い (2026-12-20 に develop と main で確認)。再開の通知が来たら実機一覧で確かめて戻す"
             }
           ],
           "appliedAt": "2026-09-08T01:45:15.044Z"
@@ -6736,17 +6741,22 @@
       }
     },
     "moshimo-3802": {
-      "name": null,
+      "name": "リクルートエージェント｜転職支援サービスの新規会員登録",
       "vertical": null,
       "asps": {
         "moshimo": {
           "promotionId": "3802",
-          "status": "applying",
+          "status": "unavailable",
           "history": [
             {
               "at": "2026-11-03T06:20:59.977Z",
               "status": "applying",
               "note": "affiliate-status --write が実機一覧から取り込み"
+            },
+            {
+              "at": "2026-12-15T03:00:03.000Z",
+              "status": "unavailable",
+              "note": "もしもの通知メール「案件終了」(2026-12-15 12:00 JST 受信) で、リクルートエージェント｜転職支援サービスの新規会員登録が 2026-12-31 23:59:59 JST に終了。新しく掲載しない。掲載中の広告は無い (2026-12-20 に develop と main で確認)"
             }
           ]
         }
