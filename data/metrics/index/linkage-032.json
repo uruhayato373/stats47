@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "ordinary-households-with-employee-head-owner-occupied",
-      "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied",
-      "title": "家計を主に支える者が雇用者である普通世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7402"
-        },
-        "derived": false,
-        "configHash": "0912140473edf847"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
       "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
@@ -5295,6 +5260,41 @@
       "consumers": [
         {
           "pageId": "ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-owned-dwellings-second-home-villa-vacant",
+      "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
+      "title": "現住居以外の所有住宅数（二次的住宅・別荘用）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380412"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380412"
+        },
+        "derived": false,
+        "configHash": "c1cae3b709022540"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
           "kind": "ranking"
         }
       ],

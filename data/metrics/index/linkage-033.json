@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "other-owned-dwellings-second-home-villa-vacant",
-      "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
-      "title": "現住居以外の所有住宅数（二次的住宅・別荘用）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H380412"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H380412"
-        },
-        "derived": false,
-        "configHash": "c1cae3b709022540"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "other-parking-fee-consumption-expenditure",
       "pageId": "ranking:other-parking-fee-consumption-expenditure",
       "title": "他の駐車場借料消費支出額",
@@ -4705,41 +4670,6 @@
       ]
     },
     {
-      "metricKey": "owner-occupied-housing-starts-urban-renaissance-agency",
-      "pageId": null,
-      "title": "着工新設分譲住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H180302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H180302"
-        },
-        "derived": false,
-        "configHash": "8a01ab013cb6f522"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:owner-occupied-housing-starts-urban-renaissance-agency",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "oyster-consumption-expenditure",
       "pageId": "ranking:oyster-consumption-expenditure",
       "title": "かき(貝)消費支出額",
@@ -5305,6 +5235,85 @@
         },
         {
           "pageId": "ranking:paid-nursing-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-count-per-100k-65plus",
+      "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
+      "title": "有料老人ホーム数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02204"
+        },
+        "derived": false,
+        "configHash": "9b6d97bef6c269f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-residents",
+      "pageId": "ranking:paid-nursing-home-residents",
+      "title": "有料老人ホーム在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230223"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J230223"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230223"
+        },
+        "derived": false,
+        "configHash": "eb144872780a22fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:paid-nursing-home-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:paid-nursing-home-residents",
           "kind": "ranking"
         }
       ],

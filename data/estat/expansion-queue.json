@@ -11,7 +11,7 @@
   "addablePending": 323,
   "levelGapPending": 95,
   "excludedByTitle": 56,
-  "withdrawn": 76,
+  "withdrawn": 79,
   "categoryTraffic": {}
  },
  "queue": [
@@ -29749,23 +29749,6 @@
    "priority": 5
   },
   {
-   "id": "0000010105|E620110",
-   "statsDataId": "0000010105",
-   "cdCat01": "E620110",
-   "title": "短期大学教員数（国立）",
-   "subtitleHint": "国立",
-   "category": "educationsports",
-   "unit": "人",
-   "key": "national-junior-college-teachers",
-   "status": "generated",
-   "score": 4,
-   "fine": false,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 4
-  },
-  {
    "id": "0000010105|E630110",
    "statsDataId": "0000010105",
    "cdCat01": "E630110",
@@ -29791,23 +29774,6 @@
    "category": "educationsports",
    "unit": "人",
    "key": "miscellaneous-school-students-agriculture",
-   "status": "generated",
-   "score": 4,
-   "fine": false,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 4
-  },
-  {
-   "id": "0000010108|H180302",
-   "statsDataId": "0000010108",
-   "cdCat01": "H180302",
-   "title": "着工新設分譲住宅数（都市再生機構）",
-   "subtitleHint": "都市再生機構",
-   "category": "infrastructure",
-   "unit": "戸",
-   "key": "owner-occupied-housing-starts-urban-renaissance-agency",
    "status": "generated",
    "score": 4,
    "fine": false,
@@ -31134,23 +31100,6 @@
    "category": "safetyenvironment",
    "unit": "件",
    "key": "pollution-complaint-resolved-count",
-   "status": "generated",
-   "score": 2,
-   "fine": false,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 2
-  },
-  {
-   "id": "0000010111|K610503",
-   "statsDataId": "0000010111",
-   "cdCat01": "K610503",
-   "title": "特定粉じん発生施設数",
-   "subtitleHint": null,
-   "category": "safetyenvironment",
-   "unit": "施設",
-   "key": "specified-dust-emitting-facilities",
    "status": "generated",
    "score": 2,
    "fine": false,
@@ -69403,6 +69352,24 @@
    "key": "broadband-contract-count-excluding-39-4g",
    "reason": "既存の broadband-contract-count-excluding-39-4g と同じ項目 (H7704)。2026-12-20 に 24ad57226 で作った重複を外した (本番は 410 のまま)",
    "at": "2026-12-20T04:43:49.584Z"
+  },
+  {
+   "id": "0000010105|E620110",
+   "key": "national-junior-college-teachers",
+   "reason": "最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "at": "2026-12-20T06:44:03.735Z"
+  },
+  {
+   "id": "0000010108|H180302",
+   "key": "owner-occupied-housing-starts-urban-renaissance-agency",
+   "reason": "最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "at": "2026-12-20T06:44:03.778Z"
+  },
+  {
+   "id": "0000010111|K610503",
+   "key": "specified-dust-emitting-facilities",
+   "reason": "最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "at": "2026-12-20T06:44:03.818Z"
   }
  ],
  "excluded": [
@@ -70657,6 +70624,30 @@
    "reason": "取り下げ済み: 既存の broadband-contract-count-excluding-39-4g と同じ項目 (H7704)。2026-12-20 に 24ad57226 で作った重複を外した (本番は 410 のまま)",
    "against": null,
    "withdrawnAt": "2026-12-20T04:43:49.584Z"
+  },
+  {
+   "id": "0000010105|E620110",
+   "title": "短期大学教員数（国立）",
+   "key": "national-junior-college-teachers",
+   "reason": "取り下げ済み: 最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "against": null,
+   "withdrawnAt": "2026-12-20T06:44:03.735Z"
+  },
+  {
+   "id": "0000010108|H180302",
+   "title": "着工新設分譲住宅数（都市再生機構）",
+   "key": "owner-occupied-housing-starts-urban-renaissance-agency",
+   "reason": "取り下げ済み: 最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "against": null,
+   "withdrawnAt": "2026-12-20T06:44:03.778Z"
+  },
+  {
+   "id": "0000010111|K610503",
+   "title": "特定粉じん発生施設数",
+   "key": "specified-dust-emitting-facilities",
+   "reason": "取り下げ済み: 最新年の 47 県がすべて 0 で順位が成立しない (2026-12-20 の data-refresh run 50584791793 の形状検査)。本番に値を出したことは無い",
+   "against": null,
+   "withdrawnAt": "2026-12-20T06:44:03.818Z"
   }
  ]
 }

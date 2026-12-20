@@ -2944,7 +2944,6 @@ import { nationalHealthInsuranceTreatmentCostPerInsured } from "../../../data/me
 import { nationalHealthInsuranceVisitRatePer1000 } from "../../../data/metrics/national-health-insurance-visit-rate-per-1000";
 import { nationalJuniorCollegeCount } from "../../../data/metrics/national-junior-college-count";
 import { nationalJuniorCollegeStudents } from "../../../data/metrics/national-junior-college-students";
-import { nationalJuniorCollegeTeachers } from "../../../data/metrics/national-junior-college-teachers";
 import { nationalMedicalExpenseInpatient } from "../../../data/metrics/national-medical-expense-inpatient";
 import { nationalMedicalExpensePerPerson } from "../../../data/metrics/national-medical-expense-per-person";
 import { nationalMedicalExpenseTotal } from "../../../data/metrics/national-medical-expense-total";
@@ -3397,7 +3396,6 @@ import { ownerHousingFloorAreaStarts } from "../../../data/metrics/owner-housing
 import { ownerOccupiedDwellingsSeismicRetrofitSince2009 } from "../../../data/metrics/owner-occupied-dwellings-seismic-retrofit-since-2009";
 import { ownerOccupiedDwellings } from "../../../data/metrics/owner-occupied-dwellings";
 import { ownerOccupiedHousingRatio } from "../../../data/metrics/owner-occupied-housing-ratio";
-import { ownerOccupiedHousingStartsUrbanRenaissanceAgency } from "../../../data/metrics/owner-occupied-housing-starts-urban-renaissance-agency";
 import { oysterConsumptionExpenditure } from "../../../data/metrics/oyster-consumption-expenditure";
 import { oysterConsumptionQuantity } from "../../../data/metrics/oyster-consumption-quantity";
 import { pachinkoShopDensityPer10k } from "../../../data/metrics/pachinko-shop-density-per-10k";
@@ -4523,7 +4521,6 @@ import { specializedSchoolStudents } from "../../../data/metrics/specialized-sch
 import { specialtySupermarkets } from "../../../data/metrics/specialty-supermarkets";
 import { specificHealthCheckupParticipationRate } from "../../../data/metrics/specific-health-checkup-participation-rate";
 import { specificHealthGuidanceCompletionRate } from "../../../data/metrics/specific-health-guidance-completion-rate";
-import { specifiedDustEmittingFacilities } from "../../../data/metrics/specified-dust-emitting-facilities";
 import { specifiedSmallMopedCount } from "../../../data/metrics/specified-small-moped-count";
 import { spinachConsumptionExpenditure } from "../../../data/metrics/spinach-consumption-expenditure";
 import { spinachConsumptionQuantity } from "../../../data/metrics/spinach-consumption-quantity";
@@ -8137,7 +8134,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "national-health-insurance-visit-rate-per-1000": nationalHealthInsuranceVisitRatePer1000,
   "national-junior-college-count": nationalJuniorCollegeCount,
   "national-junior-college-students": nationalJuniorCollegeStudents,
-  "national-junior-college-teachers": nationalJuniorCollegeTeachers,
   "national-medical-expense-inpatient": nationalMedicalExpenseInpatient,
   "national-medical-expense-per-person": nationalMedicalExpensePerPerson,
   "national-medical-expense-total": nationalMedicalExpenseTotal,
@@ -8590,7 +8586,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "owner-occupied-dwellings-seismic-retrofit-since-2009": ownerOccupiedDwellingsSeismicRetrofitSince2009,
   "owner-occupied-dwellings": ownerOccupiedDwellings,
   "owner-occupied-housing-ratio": ownerOccupiedHousingRatio,
-  "owner-occupied-housing-starts-urban-renaissance-agency": ownerOccupiedHousingStartsUrbanRenaissanceAgency,
   "oyster-consumption-expenditure": oysterConsumptionExpenditure,
   "oyster-consumption-quantity": oysterConsumptionQuantity,
   "pachinko-shop-density-per-10k": pachinkoShopDensityPer10k,
@@ -9716,7 +9711,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "specialty-supermarkets": specialtySupermarkets,
   "specific-health-checkup-participation-rate": specificHealthCheckupParticipationRate,
   "specific-health-guidance-completion-rate": specificHealthGuidanceCompletionRate,
-  "specified-dust-emitting-facilities": specifiedDustEmittingFacilities,
   "specified-small-moped-count": specifiedSmallMopedCount,
   "spinach-consumption-expenditure": spinachConsumptionExpenditure,
   "spinach-consumption-quantity": spinachConsumptionQuantity,

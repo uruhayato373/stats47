@@ -2,83 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "private-auto-insurance-penetration-rate-vehicle",
-      "pageId": "ranking:private-auto-insurance-penetration-rate-vehicle",
-      "title": "任意自動車保険普及率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K10501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K10501"
-        },
-        "derived": false,
-        "configHash": "186b8a0ba1969730"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:safe-driving-5-features",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:traffic-accident-deaths-regional-risk",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:private-auto-insurance-penetration-rate-vehicle",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-elementary-school-consumption-expenditure",
-      "pageId": "ranking:private-elementary-school-consumption-expenditure",
-      "title": "私立小学校消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "080100020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "080100020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "05e3238df413f64e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:private-elementary-school-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "private-employees",
       "pageId": "ranking:private-employees",
       "title": "従業者数",
@@ -5590,6 +5513,70 @@
       "consumers": [
         {
           "pageId": "ranking:psychiatric-hospital-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-inpatients-per-doctor-per-day",
+      "pageId": "ranking:psychiatric-hospital-inpatients-per-doctor-per-day",
+      "title": "精神科病院在院患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10202"
+        },
+        "derived": false,
+        "configHash": "5902c378fc9fbd7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-inpatients-per-doctor-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-inpatients-per-nurse-per-day",
+      "pageId": "ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
+      "title": "精神科病院在院患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10203"
+        },
+        "derived": false,
+        "configHash": "08b3e9298d4164e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
           "kind": "ranking"
         }
       ],
