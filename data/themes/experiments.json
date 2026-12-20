@@ -25441,6 +25441,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 46,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 2668,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 8.74,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25552,6 +25597,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 13,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1307,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 18.46,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },
@@ -25666,6 +25756,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 28,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1808,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 8.13,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25776,6 +25911,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 17,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1231,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 10.19,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25881,6 +26061,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 8,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1457,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 10.4,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },
@@ -25996,6 +26221,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 1,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 505,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 14.71,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },
@@ -26117,6 +26387,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 14,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1386,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 9.38,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -26227,6 +26542,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 18,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1681,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 14.09,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -26336,6 +26696,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 15,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1181,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 7.35,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },
@@ -26451,6 +26856,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 14,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 736,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 11.17,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -26556,6 +27006,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 6,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 847,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 10.95,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },
@@ -26668,6 +27163,51 @@
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
           ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 17,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 2466,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 20.8,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -26773,6 +27313,51 @@
           "constraints": [
             "gsc.impressions: window-includes-pre-publication",
             "gsc.avgPosition: window-includes-pre-publication"
+          ]
+        },
+        "rechecks": {
+          "d28": [
+            {
+              "observedAt": "2026-12-20",
+              "values": {
+                "gsc.clicks": {
+                  "value": 17,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 947,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                },
+                "gsc.avgPosition": {
+                  "value": 11.08,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-13",
+                  "periodEnd": "2026-12-10",
+                  "weeks": [
+                    "2026-W50"
+                  ]
+                }
+              },
+              "status": "provisional",
+              "reasons": [],
+              "constraints": []
+            }
           ]
         }
       },

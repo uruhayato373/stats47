@@ -145,7 +145,10 @@ function displayTextProblems(text, maxChars) {
 }
 
 /** improvements.md の Metric 値から領域を引く。`ga4/note` は対応のある最後の語で決める。 */
-function resolveImprovementLane(metric, lanes) {
+function resolveImprovementLane(metric, lanes, kpis = []) {
+  // 測定元 (GA4 など) は複数領域で共用。施策の KPI から担当が一意の時だけ優先する。
+  const owners = lanes.filter((lane) => kpis.some((id) => lane.kpis?.includes(id)));
+  if (owners.length === 1) return owners[0].name;
   const tokens = String(metric ?? '').split('/').map((t) => t.trim()).filter(Boolean);
   for (let i = tokens.length - 1; i >= 0; i -= 1) {
     const lane = lanes.find((l) => l.improvementMetrics.includes(tokens[i]));
@@ -373,7 +376,7 @@ function auditLaneAlignment({ stances, domains = null, backlogText, annualText =
   issues.push(...discipline.issues);
   for (const row of improvementRows) {
     if (!idIndex.has(row.id)) {
-      idIndex.set(row.id, { lane: resolveImprovementLane(row.metric, lanes), kind: null, source: 'improvements', title: row.id });
+      idIndex.set(row.id, { lane: resolveImprovementLane(row.metric, lanes, row.kpis), kind: null, source: 'improvements', title: row.id });
     }
   }
 

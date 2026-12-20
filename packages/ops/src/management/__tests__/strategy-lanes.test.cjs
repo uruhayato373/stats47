@@ -142,6 +142,9 @@ test('改善Metric は対応のある最後の語で領域を引く', () => {
   assert.strictEqual(resolveImprovementLane('ga4/note', lanes), 'SNS');
   assert.strictEqual(resolveImprovementLane('ga4/unknown', lanes), '計測');
   assert.strictEqual(resolveImprovementLane('performance', lanes), null);
+  const owners = [...lanes, {name: 'サイト', kpis: ['navigation','search'], improvementMetrics: []}, {name: 'データ', kpis:['search'], improvementMetrics: []}];
+  assert.strictEqual(resolveImprovementLane('ga4', owners, ['navigation']), 'サイト');
+  assert.strictEqual(resolveImprovementLane('ga4', owners, ['search']), '計測');
 });
 
 test('focus_domains は inline と block の両形式を読み、無ければ null', () => {

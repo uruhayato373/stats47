@@ -150,3 +150,22 @@ hit していれば `effect/pending` に留まり、確定ラベルは付かな�
 - **検証コマンド**　`npm run admin` で `/site/page-audit?tab=impact&release=2026-12-19` を開き、2回目は `&period=second` を追加する。公開週を除き、2026-11-15〜12-12を基準に、12-20〜2027-01-16と01-17〜02-13を比べる。
 - **実測**　12-19の[公開検査](../../reviews/analyses/2026-12-18-ui-ux.md)に広告の配信状況とCLSを記録。GA4の効果は週次データ待ち。
 - **判定**　effect/pending。初週は経路別の計測行を確認し、各4週分が揃ってから回遊と端末別ページRPMを併読する。欠測・流入構成・広告設定変更がある期間は結論を保留する。
+
+### [MUNI-PRODUCT-CARD-EFFECT-01] 2026-12-20　製造品出荷額の商品カードの28日観測を終了
+
+変更 26718dd70 を含む #1286（6e97f19a5）の [Deploy 44298526417](https://github.com/uruhayato373/stats47/actions/runs/44298526417) は 11-18 21:08 JST に完了。翌日から28日を対象にし、12-19 のPC広告テストを含めていない。
+
+| GA4 国内 | 全国版の表示イベント / PV | 県別の表示イベント / PV | 対象ページの product_click | 商品LPのPV |
+|---|---:|---:|---:|---:|
+| 基準 10-11〜11-07 | 77 / 2,202（3.5%） | 行なし / 165 | 行なし | 行なし |
+| 公開後 11-19〜12-16 | 252 / 707（35.6%） | 176 / 275（64.0%） | 行なし | 4 |
+
+全国版では閲覧当たりの表示が増えた。対象からのクリック1件以上を確認できず、送客増の条件は満たしていない。公開後のサイト全体には product_click が2件ある。LPの閲覧元は特定できない。県別カードも同時に追加され、閲覧母数も異なるためレイアウトの因果効果は未確定。観測を延長せず、送客増を前提とした他ページへの横展開は見送る。広告・表示・リンクの変更なし。
+
+再現は下の期間を基準にも置き換える。表示数は同じページ条件で `--dims eventName,customEvent:link_position` とし、product_impression と product_click に絞った結果の municipality_ranking_product、municipality_ranking_pref_product とも一致。
+
+```sh
+node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-19 --end 2026-12-16 --dims pagePath,eventName --metrics eventCount --filter 'pagePath^=/municipalities/ranking/manufacturing-shipment-amount' --filter 'eventName=in:product_impression|product_click|page_view' --japan
+node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-19 --end 2026-12-16 --dims pagePath --metrics screenPageViews --filter 'pagePath==/products/data-muni-manufacturing' --japan
+node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-19 --end 2026-12-16 --dims eventName --metrics eventCount --filter 'eventName==product_click' --japan
+```

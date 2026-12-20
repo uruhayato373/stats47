@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@stats47/components";
 
 import { Cell, DataTable, EmptyRow, PanelCard, Row, StatCard, StatusBadge, TrendChart } from "@/components/admin-ui";
 import { Grid } from "@/components/layout-primitives";
@@ -75,7 +76,8 @@ export default function StatusPage() {
   const { now, limits, flow, kpis, sources, balances, automation, byExecutor, slack } = view.status;
   const musts = todoBoard().weeklyTasks.filter((t) => t.group === TOP_GROUP);
   const thisWeek = flow.outcomes.at(-1);
-  const overdue = now.overdue.length + now.overdueEffects.length;
+  const review = now.overdue.filter(c => c.annual);
+  const active = now.overdue.filter(c => !c.annual);
 
   return (
     <>
@@ -91,7 +93,8 @@ export default function StatusPage() {
         <StatCard label="自動で進められる" value={now.automatic.length} sub="待ちの無い自動処理の作業" />
         <StatCard label="オーナーの操作待ち" value={now.ownerActions.length} sub="ログインか本人の作業" tone={now.ownerActions.length ? "warn" : "neutral"} />
         <StatCard label="効果の判定待ち" value={now.measuring.effects} sub={`ほかに結果の確認待ち ${now.measuring.checks}`} />
-        <StatCard label="期限超過" value={overdue} tone={overdue ? "bad" : "good"} />
+        <StatCard label="効果判定の期限超過" value={now.overdueEffects.length} sub="改善施策の判定待ちのうち期日を過ぎたもの" tone={now.overdueEffects.length ? "bad" : "good"} />
+        <StatCard label="作業の期限超過" value={now.overdue.length} sub={`バックログ ${active.length}・年間計画 ${review.length}`} tone={now.overdue.length ? "warn" : "good"} />
         <StatCard label="長期滞留" value={now.aged.length} sub="30 日を超えて誰も着手していない" tone={now.aged.length ? "warn" : "good"} />
         <StatCard
           label="今週の成果"
@@ -219,7 +222,27 @@ export default function StatusPage() {
         </DataTable>
       </PanelCard>
 
-      <CardPanel title={`期限を過ぎた作業 (古い順に ${Math.min(LIST_MAX, now.overdue.length)} / ${now.overdue.length} 件)`} cards={now.overdue.slice(0, LIST_MAX)} empty="ありません" />
+      {now.overdueEffects.length > 0 && (
+        <PanelCard title="期限を過ぎた効果判定" description="対象期間と観測結果を確認してから、継続・変更・終了を記録します。">
+          {now.overdueEffects.map(effect => (
+            <Link className={`block ${LINK}`} key={effect.id} href={`/strategy/effects?id=${encodeURIComponent(effect.id)}`}>
+              {effect.due}　{effect.id}
+            </Link>
+          ))}
+        </PanelCard>
+      )}
+      {[
+        { title: "期限を過ぎたバックログ", cards: active },
+        { title: "確認日を過ぎた年間計画", cards: review },
+      ].filter(group => group.cards.length).map(({ title, cards }) => (
+        <Collapsible key={title}>
+          <CollapsibleTrigger className="cursor-pointer font-medium">{title}（{cards.length}件）を開く・閉じる</CollapsibleTrigger>
+          <CollapsibleContent>
+            <CardPanel title={title} description="期日の古い順です。原票で待ち条件と最新の観測を照合します。"
+              cards={cards.map(c => ({ ...c, reason: c.waits.length ? `待ち条件　${c.waits.join("・")}` : undefined }))} empty="ありません" />
+          </CollapsibleContent>
+        </Collapsible>
+      ))}
       <CardPanel title={`長期滞留 (優先順に ${Math.min(LIST_MAX, now.aged.length)} / ${now.aged.length} 件)`} cards={now.aged.slice(0, LIST_MAX)} empty="ありません" />
 
       <p className="m-0 text-sm text-muted-foreground">

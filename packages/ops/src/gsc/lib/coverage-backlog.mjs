@@ -121,6 +121,7 @@ function renderCard({ id, def, urls, queue, today, refs }) {
     "",
     `タグ: [インフラ・計測] [種類:${def.kind}] [実行:sweep] [検証:${QUEUE_CLI} --assert-handled ${file}] [起票:${today}] [領域:サイト]`,
     "",
+    "- **担当工程** [S] `gsc-analyst` 是正キューの対象と現在の公開状態を照合する。",
     `- **自動起票**: \`sync-coverage-backlog.mjs\` が是正キュー (\`${datasetPath("gsc.coverage-queue")}\`) の pending から作った。対象 URL の一覧は \`${file}\`。手順の正典は \`${RUNBOOK}\` Phase 4。`,
     "- **対象**:",
     ...urls.map((url) => `  - ${url} (${describe(byUrl.get(url) ?? {})})`),
