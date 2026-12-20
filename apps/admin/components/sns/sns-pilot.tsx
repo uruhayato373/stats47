@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
 import { reelGate } from '../../../../packages/ops/src/sns/lib/pilot.cjs';
+import { ShoppingReels } from './shopping-reels';
 import { XPilot } from './x-pilot';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
@@ -72,11 +73,12 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       aria-label="小規模配信実験"
       className="min-w-0 scroll-mt-14 border-t pt-4"
     >
-      <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
+      <h2 className="font-semibold">小規模配信実験　第一候補{plans.length}案</h2>
       <p className="my-2 text-sm leading-relaxed">
         日時は日本時間です。Xの14件には第一候補の2件を含みます。Instagramの訪問は共用プロフィールのリンク別に表示します。
       </p>
       <XPilot />
+      <ShoppingReels />
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
         Instagramの投稿別の最終保存　
@@ -87,7 +89,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       </p>
       <div className="mb-3 rounded-lg border p-3 text-sm leading-relaxed">
         <p className="font-medium">
-          Instagramの新規予約の条件　
+          Instagramの第一候補２本の予約条件　
           {gate.ok ? '揃っています' : '未確認の項目があります'}
         </p>
         <ul>

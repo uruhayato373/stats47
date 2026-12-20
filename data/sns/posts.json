@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1027,
-    "nextId": 1213
+    "count": 1032,
+    "nextId": 1218
   },
   "posts": [
     {
@@ -42976,7 +42976,7 @@
         "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
       },
       "created_at": "2026-12-15T11:27:23.745Z",
-      "updated_at": "2026-12-18T03:05:39.976Z",
+      "updated_at": "2026-12-20T03:52:03.542Z",
       "platform": "instagram",
       "post_type": "reel",
       "domain": "ranking",
@@ -42984,7 +42984,7 @@
       "template": "ranking-reversal",
       "media_path": ".local/r2/sns/pilot-2027-01/pilot-race-5af928f6f838-edit-a.mp4",
       "caption": "1996年度の銭湯は東京1,503か所、大阪1,502か所。差はたった1か所でした。\n\nその翌年、何か所差で逆転したと思いますか？ 1996〜2023年度の6時点で、一般公衆浴場の数を追いました。\n\nプロフィールの「銭湯の数」から「表」を選び、1997年度に切り替えると逆転の差がわかります。地元の銭湯は何か所ありましたか？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#銭湯 #東京 #大阪 #都道府県ランキング #統計",
-      "scheduled_at": "2027-01-14T10:03:00.000Z",
+      "scheduled_at": "2026-12-20T10:03:00.000Z",
       "has_link": 0,
       "metric_keys": [
         "public-bath-count"
@@ -43061,7 +43061,7 @@
         "note": "2026-12-18 オーナーが描き直し版を承認 (2020 年度の見出しを「長野が３位から首位に復帰」に修正。SHA-256 af3cfa64…)。Instagramはプロフィールの2リンクと計測を確認後に配信。"
       },
       "created_at": "2026-12-15T11:27:23.756Z",
-      "updated_at": "2026-12-18T03:05:39.988Z",
+      "updated_at": "2026-12-20T03:52:03.542Z",
       "platform": "instagram",
       "post_type": "reel",
       "domain": "ranking",
@@ -43069,7 +43069,7 @@
       "template": "ranking-reversal",
       "media_path": ".local/r2/sns/pilot-2027-01/pilot-race-f01412afecd7-edit-b.mp4",
       "caption": "首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。\n\n2019年度の簡易宿所の施設数です。2017〜2023年度の6時点を追うと、最後に首位に立つのはどこでしょう？\n\nプロフィールの「簡易宿所の数」から「表」を選び、2020年度に切り替えると首位の交代を確かめられます。あなたの地元は何位？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#簡易宿所 #沖縄 #京都 #長野 #都道府県ランキング",
-      "scheduled_at": "2027-01-21T10:03:00.000Z",
+      "scheduled_at": "2026-12-21T10:03:00.000Z",
       "has_link": 0,
       "metric_keys": [
         "number-of-simple-lodging-facilities"
@@ -43662,6 +43662,221 @@
           "source": ".local/r2/sns/buzz-map/dec26-shrine-count/x/stills/dec26-shrine-count-45.png",
           "width": 1080,
           "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1213,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-20T03:57:49.058Z",
+      "updated_at": "2026-12-20T03:58:15.019Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "squid-consumption-quantity",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/ig-dec26/squid-consumption-quantity.mp4",
+      "caption": "いかの年間購入量、たった8g差で逆転。\n\n2024年の1位は富山市。翌年、富山市の1,669gをわずかに上回ったのは、2023年にも首位だったあの街です。\n\n地元は何位？ プロフィールの「食費」から家計調査の一覧を開き、「いか」の消費量をチェック。\n\n総務省統計局「家計調査」2022〜2025年。二人以上の世帯の1世帯あたり年間値。都道府県庁所在市と東京都区部の47地点で比較しています。\n#いか #鳥取市 #富山市 #家計調査 #地域ランキング",
+      "scheduled_at": "2026-12-22T10:03:00.000Z",
+      "utm_url": "https://stats47.jp/survey/kakei-chousa?utm_source=instagram&utm_medium=social&utm_campaign=kakei-dec26&utm_content=profile",
+      "has_link": 0,
+      "metric_keys": [
+        "squid-consumption-quantity"
+      ],
+      "survey_ids": "[\"kakei-chousa\"]",
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2026-12-20",
+        "title": "いかの年間購入量、たった8g差で逆転。",
+        "preview_only": false,
+        "note": "8gは2025年の鳥取市と富山市の差。2022年の差と混同しないよう冒頭に対象年を追加。"
+      },
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1213/video-1.mp4",
+          "sha256": "81e2174b794d83bade464a45f40e656a2f5db6e3f600a444168e6368dbdacd63",
+          "bytes": 831251,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/ig-dec26/squid-consumption-quantity.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1214,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-20T03:57:49.069Z",
+      "updated_at": "2026-12-20T03:58:15.140Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "chicken-consumption-expenditure",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/ig-dec26/chicken-consumption-expenditure.mp4",
+      "caption": "鶏肉に年2万5千円以上。前年3位から首位に立った街は？\n\n2023年は大分市、2024年は熊本市。2025年は、前年の22,585円から25,879円に伸びた街が1位になりました。\n\n地元は何位？ プロフィールの「食費」から家計調査の一覧を開き、「鶏肉」の消費支出額をチェック。\n\n総務省統計局「家計調査」2022〜2025年。二人以上の世帯の1世帯あたり年間値。都道府県庁所在市と東京都区部の47地点で比較しています。\n#鶏肉 #九州 #食費 #家計調査 #地域ランキング",
+      "scheduled_at": "2026-12-23T10:03:00.000Z",
+      "utm_url": "https://stats47.jp/survey/kakei-chousa?utm_source=instagram&utm_medium=social&utm_campaign=kakei-dec26&utm_content=profile",
+      "has_link": 0,
+      "metric_keys": [
+        "chicken-consumption-expenditure"
+      ],
+      "survey_ids": "[\"kakei-chousa\"]",
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2026-12-20",
+        "title": "鶏肉に年2万5千円以上。前年3位から首位に立った街は？",
+        "preview_only": false,
+        "note": "前年3位の鹿児島市が1位。数量やクリスマスの支出と区別し、年間金額で表示。"
+      },
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1214/video-1.mp4",
+          "sha256": "9b40526d6e4906b8e1425dde484f15c9caee66ca3ed7f72e86aea1ea6480794a",
+          "bytes": 727561,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/ig-dec26/chicken-consumption-expenditure.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1215,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-20T03:57:49.075Z",
+      "updated_at": "2026-12-20T03:58:15.259Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "cake-consumption-expenditure",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/ig-dec26/cake-consumption-expenditure.mp4",
+      "caption": "ケーキにいちばんお金を使う街。金沢市を抜いて3年連続1位はどこ？\n\n2022年は金沢市が9,484円で首位。2023年からは別の街が3連覇しました。2025年は2位の宇都宮市と337円差です。\n\n地元は何位？ プロフィールの「食費」から家計調査の一覧を開き、「ケーキ」の消費支出額をチェック。\n\n総務省統計局「家計調査」2022〜2025年。二人以上の世帯の1世帯あたり年間値。都道府県庁所在市と東京都区部の47地点で比較しています。\n#ケーキ #金沢市 #クリスマス #家計調査 #地域ランキング",
+      "scheduled_at": "2026-12-24T10:03:00.000Z",
+      "utm_url": "https://stats47.jp/survey/kakei-chousa?utm_source=instagram&utm_medium=social&utm_campaign=kakei-dec26&utm_content=profile",
+      "has_link": 0,
+      "metric_keys": [
+        "cake-consumption-expenditure"
+      ],
+      "survey_ids": "[\"kakei-chousa\"]",
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2026-12-20",
+        "title": "ケーキにいちばんお金を使う街。金沢市を抜いて3年連続1位はどこ？",
+        "preview_only": false,
+        "note": "2023〜25年はさいたま市が3連覇。12月だけの支出と誤読しないよう年単位を明示。"
+      },
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1215/video-1.mp4",
+          "sha256": "7adf0048ae0211d10231e1072c91f7303d9be810a1c1dd811bd8690bcd56edde",
+          "bytes": 763590,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/ig-dec26/cake-consumption-expenditure.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1216,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-20T03:57:49.080Z",
+      "updated_at": "2026-12-20T03:58:15.394Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "yellowtail-consumption-quantity",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/ig-dec26/yellowtail-consumption-quantity.mp4",
+      "caption": "ぶりの年間購入量。富山市を65g差で抜いたのは？\n\n2024年の首位は富山市で3,040g。翌年は前年3位の街が2,318gで首位に。北陸の2都市が競り合いました。\n\n地元は何位？ プロフィールの「食費」から家計調査の一覧を開き、「ぶり」の消費量をチェック。\n\n総務省統計局「家計調査」2022〜2025年。二人以上の世帯の1世帯あたり年間値。都道府県庁所在市と東京都区部の47地点で比較しています。\n#ぶり #富山市 #北陸 #家計調査 #地域ランキング",
+      "scheduled_at": "2026-12-25T10:03:00.000Z",
+      "utm_url": "https://stats47.jp/survey/kakei-chousa?utm_source=instagram&utm_medium=social&utm_campaign=kakei-dec26&utm_content=profile",
+      "has_link": 0,
+      "metric_keys": [
+        "yellowtail-consumption-quantity"
+      ],
+      "survey_ids": "[\"kakei-chousa\"]",
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2026-12-20",
+        "title": "ぶりの年間購入量。富山市を65g差で抜いたのは？",
+        "preview_only": false,
+        "note": "2025年の金沢市と富山市の差は65g。漁獲量や生産地のランキングと区別。"
+      },
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1216/video-1.mp4",
+          "sha256": "48a5354d3d70ce0f02d77b7c3a4029c8a1f2602f3796b56c74744f501952ebb0",
+          "bytes": 761543,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/ig-dec26/yellowtail-consumption-quantity.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1217,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-20T03:57:49.086Z",
+      "updated_at": "2026-12-20T03:58:15.518Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "mochi-consumption-quantity",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/ig-dec26/mochi-consumption-quantity.mp4",
+      "caption": "もちをいちばん買う街、4年続けて別の街でした。\n\n金沢市、新潟市、水戸市と首位が移り、2025年は3,080gで北関東の別の街が1位。お正月のもち、あなたの家ではどう食べますか？\n\n地元は何位？ プロフィールの「食費」から家計調査の一覧を開き、「もち」の消費量をチェック。\n\n総務省統計局「家計調査」2022〜2025年。二人以上の世帯の1世帯あたり年間値。都道府県庁所在市と東京都区部の47地点で比較しています。\n#もち #お正月 #お雑煮 #家計調査 #地域ランキング",
+      "scheduled_at": "2026-12-26T10:03:00.000Z",
+      "utm_url": "https://stats47.jp/survey/kakei-chousa?utm_source=instagram&utm_medium=social&utm_campaign=kakei-dec26&utm_content=profile",
+      "has_link": 0,
+      "metric_keys": [
+        "mochi-consumption-quantity"
+      ],
+      "survey_ids": "[\"kakei-chousa\"]",
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2026-12-20",
+        "title": "もちをいちばん買う街、4年続けて別の街でした。",
+        "preview_only": false,
+        "note": "4年の首位はすべて別の都市。自家製を含む消費量とは区別して購入量と表示。"
+      },
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1217/video-1.mp4",
+          "sha256": "6f7763c48c1980075902e58d55754cbf2faa339b4a9fefc0e9b063ed75f9c88b",
+          "bytes": 797472,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/ig-dec26/mochi-consumption-quantity.mp4"
         }
       ]
     }

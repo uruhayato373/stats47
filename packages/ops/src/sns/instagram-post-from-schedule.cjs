@@ -2,8 +2,8 @@
 /**
  * GitHub Actions 用 IG 予約投稿スクリプト
  *
- * `data/sns/instagram-w*-schedule.json` を読み、前日・今日 (JST) の未投稿
- * エントリを検索する。2026-12-15 の限定配信中、実投稿は当日予約済みの対象リールのみ。
+ * `data/sns/instagram-w*-schedule.json` を読み、今日 (JST) の未投稿
+ * エントリを検索する。2026-12-20 の限定配信中、実投稿は当日予約済みの対象リールのみ。
  *
  * 設計:
  * - 限定リールは台帳の本文とSHA-256で照合したR2の動画を使用
@@ -33,7 +33,7 @@
  * 台帳へ登録して書き戻す) が承認済みのものだけを投稿する。投稿すべき時刻のエントリが承認待ち・未登録なら
  * 投稿せず exit 3 で止める (Actions の失敗通知で気づけるように。黙って空振りさせない)。
  * 投稿後は台帳の post_id 行へ media_id (external_id)・permalink・posted_at を書く。台帳の書き込みに
- * 失敗しても投稿は取り消せないので警告に留め、record-posted.cjs と週次の link-ig-media.cjs が補う。
+ * 失敗しても投稿は取り消せないので警告に留め、record-posted.cjs と翌朝の link-ig-media.cjs が補う。
  */
 
 const fs = require("node:fs");
@@ -41,7 +41,8 @@ const path = require("node:path");
 const { R2_PUBLIC_BASE_URL } = require("../../../types/mirror/site-config.cjs");
 const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 const store = require("./sns-posts-store.cjs");
-const { pilotSlots, matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
+const { reelSlots } = require("./lib/shopping-reels.cjs");
+const { matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
 const { confirmReel, caption: normalizedCaption } = require("./lib/ig-pilot.cjs");
 const { IG_GRAPH, IG_USERNAME } = require("./lib/instagram-api.cjs");
 
@@ -168,17 +169,16 @@ function loadPostedSet() {
   return set;
 }
 
-/** 前日の未投稿と、当日で time が現在時刻以前の未投稿から最早の 1 件を返す (選び方は selectDueEntry)。 */
+/** 当日で time が現在時刻以前の未投稿から最早の 1 件を返す (選び方は selectDueEntry)。 */
 async function findTodayEntry() {
   const today = getJstDate();
-  const yesterday = shiftDate(today, -1);
   const nowTime = getJstTime();
   console.log(`[post-from-schedule] today (JST): ${today} ${nowTime}`);
-  const entries = loadScheduleEntries([yesterday, today]);
+  // 限定配信の前日分は再送せず、当日分を塞がない。
+  const entries = loadScheduleEntries([today]);
   if (!entries.length) return null;
   const { next, upcoming, blocked } = selectDueEntry(entries, {
     today,
-    yesterday,
     nowTime,
     posted: loadPostedSet(),
     isApproved: isEntryApproved,
@@ -198,9 +198,6 @@ async function findTodayEntry() {
     console.log(
       `[post-from-schedule] 未投稿 ${upcoming.length} 件はすべて time > ${nowTime} (次: ${upcoming[0].time})、skip`,
     );
-  }
-  if (next && next.date !== today) {
-    console.log(`[post-from-schedule] 前日 (${next.date} ${next.time}) の未投稿を繰り越して投稿する`);
   }
   return next;
 }
@@ -327,14 +324,14 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
     throw new Error(`publish 失敗: ${JSON.stringify(publishJson)}`);
   }
 
-  // 送信は一度だけ。公開詳細の反映が遅くてもIDを失わず、週次の本人メディア一覧で再照合する。
+  // 送信は一度だけ。公開詳細の反映が遅くてもIDを失わず、翌朝の本人メディア一覧で再照合する。
   let verified = null;
   if (pilot) {
     try {
       const res = await fetch(`${IG_GRAPH}/${publishJson.id}?fields=id,caption,permalink,timestamp,media_product_type&access_token=${TOKEN}`, {signal:AbortSignal.timeout(15000)});
       if (res.ok) verified = confirmReel({...pilot,post:{...pilot.post,external_id:publishJson.id}}, [await res.json()], store.loadAll(), Date.now());
     } catch { /* 書き込みの再試行は禁止 */ }
-    if (!verified) console.warn("::warning::Instagram 受付済み。公開の実時刻とURLは金曜に確認");
+    if (!verified) console.warn("::warning::Instagram 受付済み。公開の実時刻とURLは翌朝に確認");
   }
   const permalink = pilot ? verified?.post_url || "" : await fetchPermalink(publishJson.id);
   console.log(`✅ 投稿完了 media id: ${publishJson.id}`);
@@ -505,8 +502,8 @@ async function main() {
   }
 
   console.log(`[post-from-schedule] 投稿対象: ${JSON.stringify(entry)}`);
-  const trials = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("sns.experiments")))).trials;
-  const slots = pilotSlots(trials, store.loadAll());
+  const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("sns.experiments"))));
+  const slots = reelSlots(ledger, store.loadAll());
   const pilot = slots.some(s => s.entry && s.post.id === entry.post_id) ? matchReel(slots,entry) : null;
   if (!process.env.IG_DRY_RUN) {
     scheduledReel(slots, entry, Date.now());
@@ -517,8 +514,8 @@ async function main() {
     if (!account.ok || (await account.json()).username !== IG_USERNAME)
       throw Error("Instagram対象アカウントの照合に失敗しました");
     if (pilot) {
-      if (slots.filter(s=>s.entry).some(s=>!(Date.parse(s.profileCheckedAt)<Date.parse(s.proposedAt)) || Date.parse(s.profileCheckedAt)>Date.now()))
-        throw Error("プロフィールの2リンクの確認記録が不足しています");
+      if (!(Date.parse(pilot.profileCheckedAt)<Date.parse(pilot.proposedAt)) || Date.parse(pilot.profileCheckedAt)>Date.now())
+        throw Error("プロフィールのリンクの確認記録が不足しています");
       for (const endpoint of ["content_publishing_limit?fields=quota_usage", "insights?metric=reach&period=day&metric_type=total_value"]) {
         const check = await fetch(`${IG_GRAPH}/${IG_USER_ID}/${endpoint}&access_token=${TOKEN}`);
         if (!check.ok || !Array.isArray((await check.json()).data)) throw Error("Instagram 投稿・計測権限の照合に失敗しました");
@@ -593,7 +590,7 @@ function recordToLedger(entry, { mediaId, permalink, postedAt }, caption) {
     });
     console.log(`📝 台帳 id=${entry.post_id} を posted に更新 (media_id=${mediaId})`);
   } catch (e) {
-    console.error(`⚠ 台帳の更新に失敗 (id=${entry.post_id})。record-posted.cjs と週次の link-ig-media.cjs が補う: ${e.message || e}`);
+    console.error(`⚠ 台帳の更新に失敗 (id=${entry.post_id})。record-posted.cjs と翌朝の link-ig-media.cjs が補う: ${e.message || e}`);
   }
 }
 

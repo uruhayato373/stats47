@@ -1,4 +1,9 @@
-import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from '../../metrics/periods.mjs';
+import {
+  addDays,
+  isoWeekOf,
+  isoWeekRange,
+  jstDateOf,
+} from '../../metrics/periods.mjs';
 import { MEASUREMENT_REPORTS } from '../../metrics/lib/journey-ga4-reports.mjs';
 
 export function tag(p) {
@@ -16,12 +21,23 @@ export function periods(postedAt) {
   const day = jstDateOf(postedAt);
   const end = addDays(isoWeekRange(isoWeekOf(day)).sunday, 6);
   return [
-    { days: 7, periodStart: day, periodEnd: addDays(day, 6), due: addDays(day, 8) },
-    { days: 28, periodStart: addDays(end, -27), periodEnd: end, due: addDays(end, 7) },
+    {
+      days: 7,
+      periodStart: day,
+      periodEnd: addDays(day, 6),
+      due: addDays(day, 8),
+    },
+    {
+      days: 28,
+      periodStart: addDays(end, -27),
+      periodEnd: end,
+      due: addDays(end, 7),
+    },
   ];
 }
 
-export const natural = (v) => /^(0|[1-9]\d*)$/.test(v) && Number.isSafeInteger(Number(v));
+export const natural = (v) =>
+  /^(0|[1-9]\d*)$/.test(v) && Number.isSafeInteger(Number(v));
 export function parseTraffic(data, report, targets) {
   const meta = data.metadata;
   const rows = data.rows ?? [];
@@ -45,14 +61,18 @@ export function parseTraffic(data, report, targets) {
     if (engaged > sessions) throw Error('GA4の関与数が不正');
     result.set(key, { sessions, engaged, views });
   }
-  return targets.map((p) => ({ id: p.id, key: tag(p), traffic: result.get(tag(p)) ?? null }));
+  return targets.map((p) => ({
+    id: p.id,
+    key: tag(p),
+    traffic: result.get(tag(p)) ?? null,
+  }));
 }
 
 export async function collectTraffic(groups, report, clock) {
   const inbound = [],
     errors = [];
   const spec = MEASUREMENT_REPORTS['sns-inbound'];
-  for (const { w, targets } of groups.values()) {
+  for (const { w, targets, pagePath } of groups.values()) {
     try {
       const request = spec.request(w);
       request.dimensionFilter.andGroup.expressions.push({
@@ -60,16 +80,30 @@ export async function collectTraffic(groups, report, clock) {
           fieldName: 'sessionCampaignName',
           inListFilter: {
             caseSensitive: true,
-            values: targets.map((p) => new URL(p.utm_url).searchParams.get('utm_campaign')),
+            values: targets.map((p) =>
+              new URL(p.utm_url).searchParams.get('utm_campaign')
+            ),
           },
         },
       });
+      if (pagePath)
+        request.dimensionFilter.andGroup.expressions.push({
+          filter: {
+            fieldName: 'pagePath',
+            stringFilter: {
+              matchType: 'EXACT',
+              value: pagePath,
+              caseSensitive: true,
+            },
+          },
+        });
       const data = await report(request);
       const result = parseTraffic(data, spec, targets);
       const { days, periodStart, periodEnd } = w;
       result.forEach((item, i) =>
         inbound.push({
           ...item,
+          ...(pagePath ? { pagePath } : {}),
           days,
           periodStart,
           periodEnd,
@@ -79,7 +113,9 @@ export async function collectTraffic(groups, report, clock) {
         })
       );
     } catch {
-      errors.push('国内GA4の認証・集計を確認 ' + w.periodStart + '〜' + w.periodEnd);
+      errors.push(
+        '国内GA4の認証・集計を確認 ' + w.periodStart + '〜' + w.periodEnd
+      );
     }
   }
   return { inbound, errors };

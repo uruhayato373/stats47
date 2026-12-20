@@ -1,4 +1,4 @@
-// 金曜の本人メディアと同時取得したCSVを参照する。共有作業ツリーのpull・投稿・再送は行わない。
+// 日次の本人メディアと同時取得したCSVを参照する。共有作業ツリーのpull・投稿・再送は行わない。
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, readFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,7 +11,7 @@ import { withFileLock, writeFileAtomic } from '../management/file-lock.cjs';
 import { jstDateOf } from '../metrics/periods.mjs';
 import { loadAll } from './sns-posts-store.cjs';
 import { parseMetricsCsv } from './sns-metrics-store.cjs';
-import { pilotSlots } from './lib/pilot.cjs';
+import { reelSlots } from './lib/shopping-reels.cjs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { pilotDay } from './lib/ig-pilot.cjs';
 import { inspectReel, retryAction, reviewReels } from './lib/ig-review.mjs';
@@ -29,9 +29,7 @@ const git = (...args) =>
 const dir = datasetDir('sns.metric-snapshots');
 const today = jstDateOf();
 const json = (file) => JSON.parse(readFileSync(file, 'utf8'));
-const slots = pilotSlots(json(datasetPath('sns.experiments')).trials, loadAll()).filter(
-  (s) => s.entry
-);
+const slots = reelSlots(json(datasetPath('sns.experiments')), loadAll());
 
 function readWeekly(rev) {
   const list = git('ls-tree', '-r', '--name-only', rev, '--', dir).split('\n');
@@ -113,7 +111,7 @@ async function run() {
           if (retryAction(pending(), [], Date.now()) === 'none') break;
         }
     } catch {
-      console.warn('金曜の再計測を確認できません。公開PR・GitHubの実行履歴を確認してください');
+      console.warn('Instagramの計測を確認できません。公開PR・GitHubの実行履歴を確認してください');
     }
   }
   const result = await reviewReels({
