@@ -52,3 +52,22 @@ export function judgeTitle(title, metrics, seenTitles = new Set()) {
   if (!qualifier && seenTitles.has(title)) return { keep: false, reason: "同名の候補が先にある", against: [] };
   return { keep: true, subtitle: qualifier ?? (same.length > 0 ? TOTAL_SUBTITLE : null) };
 }
+
+/**
+ * validate:config の dup-title (括弧の中を除いた題が同じ指標が 2 件以上あり、区別子 (subtitle) の無いものがある) を、生成の前に見つける。
+ * 生成の束の題は「題（区別子）」の形で、分けたあとの基底の題と区別子で既存の指標と照らす。
+ * 既存に区別子の無い同名があると、新しい指標に区別子を付けても既存の側が error になる (2026-12-20 に 17 件が生成後に落ちた)。
+ * そのときは既存の題名に区別子を足してから生成し直す (key と URL は変えない)。
+ *
+ * @param {string} base 新しい指標の題 (区別子を除いたもの)
+ * @param {string | null | undefined} subtitle 新しい指標の区別子
+ * @param {{key: string, title: string, subtitle?: string | null}[]} metrics 既にある指標
+ * @returns {{ unqualified: string[], same: string[] }} unqualified = 区別子の無い既存の同名 (足してから生成し直す相手)。same = 同名の既存すべて
+ */
+export function findDuplicateTitleClash(base, subtitle, metrics) {
+  const target = normalizeTitle(base);
+  const same = metrics.filter((m) => normalizeTitle(m.title) === target);
+  const unqualified = same.filter((m) => !m.subtitle).map((m) => m.key);
+  // 新しい指標に区別子が無ければ、同名の既存すべてが衝突の相手になる
+  return { unqualified: same.length && !subtitle ? same.map((m) => m.key) : unqualified, same: same.map((m) => m.key) };
+}

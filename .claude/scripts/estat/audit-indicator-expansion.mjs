@@ -15,6 +15,7 @@ import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
 import { financeNote, unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
+import { baseItemTwin, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
 
@@ -97,6 +98,16 @@ const normalize = title => title.normalize("NFKC").replace(/[\s()]/g, "").replac
 const existing = Object.groupBy(Object.values(registry).filter(m => m.entities.includes("prefecture")),
   m => normalize(m.title + (m.subtitle ?? "")));
 const sameTitle = Object.groupBy(pending, x => normalize(x.title));
+// 「#符号_」付きの県版項目は、計算式が基礎項目の別名なら、基礎項目が既に指標か候補のとき同じ量として止める
+const indicators = new Map(data("estat.ssds-definitions").indicators.map(i => [i.code, i]));
+const existingKeys = new Map();
+for (const m of Object.values(registry)) {
+  const s = m.source;
+  if (s?.kind !== "estat" || !s.cdCat01) continue;
+  const id = s.statsDataId + "|" + s.cdCat01;
+  existingKeys.set(id, [...(existingKeys.get(id) ?? []), m.key]);
+}
+const pendingIds = new Set(pending.map(x => x.id));
 const links = new Map(data("estat.ssds-level-links").links.map(l => [l.prefStatsDataId + "|" + l.prefCat01, l]));
 const proposals = [];
 const checks = {};
@@ -123,8 +134,12 @@ const candidates = pending.map(x => {
     if (m.seriesEnd) reasons.push("系列終了");
   }
   const review = [];
-  const conflicts = existing[normalize(x.title)] ?? [];
+  // 題名の先頭の「#符号_」を残したままだと、同じ量の既存の指標と一致しない
+  const conflicts = existing[normalize(stripIndicatorCode(x.title))] ?? [];
   if (conflicts.length) review.push("既存定義と同名");
+  const twin = baseItemTwin(x, indicators, existingKeys, pendingIds);
+  if (twin?.existing.length) review.push("元の項目が既存定義と同量");
+  else if (twin) review.push("元の項目の候補と同量");
   if (sameTitle[normalize(x.title)].length > 1) review.push("候補内で同名");
   const requiredNote = x.title.includes("市町村財政") ? financeNote(exceptions, x.id) : undefined;
   if (requiredNote === null) review.push("県集計の純計・総計を確認");
@@ -146,7 +161,7 @@ const candidates = pending.map(x => {
     issues: [...reasons, ...review], cityKey: x.cityMetricKey ?? null };
   const group = x.levelGap ? "県版追加" : x.fine ? "細分" : "新規";
   const row = { 区分: group, 判定: reasons.length ? "保留" : "一次通過", 保留理由: reasons.join("・"),
-    要確認: review.join("・"), 既存同名キー: join(conflicts.map(c => c.key)),
+    要確認: review.join("・"), 既存同名キー: join([...conflicts.map(c => c.key), ...(twin?.existing ?? [])]),
     指標: x.title, 単位: o.unit, 最終収録年: o.last, 最新47県充足年: o.latestFull, 充足年数: o.fullYears,
     年区分: decision.yearFormat, 調査: join(sources.map(s => s.name)), 表ID: x.statsDataId, コード: x.cdCat01,
     市区町村キー: x.cityMetricKey, 市区町村単位: m?.unit, 市区町村テーマ: page?.市区町村テーマ,

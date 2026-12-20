@@ -1,0 +1,51 @@
+/**
+ * SSDS の「#」付きの項目 (県版の指標。題名が「#A011000_総人口」のように符号を持つ) を、元の項目まで辿って重複を見つける。
+ *
+ * 題名の先頭の「#符号_」を残したまま既存の指標の題名と比べると、同じ量でも一致せず、検査が重複を見逃す
+ * (2026-12-20 の拡充で 19 件。総人口 #A011000 は A1101、実質収支比率 #D01102 は D2102 の別名だった)。
+ * 「#」付きの項目の計算式 (data/estat/ssds-year-format/definitions.json の indicators) が、基礎項目 1 つへ名前を付けただけ
+ * (「総人口 A1101」) のときは、その基礎項目と同じ量である。基礎項目が既に指標になっていれば重複として止める。
+ * 割り算や足し算を含む計算式 (「A1101/A1101[-1]」など) は、同じ量かどうかを機械では決めないので何も言わない。
+ */
+
+/** 題名の先頭の「#符号_」 (#A011000_ / A1101_) を落とす。city-source.ts の stripCatCodePrefix と同じ規則 */
+export const stripIndicatorCode = (title) => title.replace(/^#?[A-Za-z0-9]+[_＿]/, "").trim();
+
+/** 県の「#」付きの指標の表 (00000102NN) → 基礎項目の表 (00000101NN)。対応しない表は null */
+export function baseTableOf(statsDataId) {
+  const m = /^0000010(2)(\d{2})$/.exec(statsDataId ?? "");
+  return m ? `00000101${m[2]}` : null;
+}
+
+/**
+ * 計算式が基礎項目 1 つへ名前を付けただけなら、その基礎項目の符号。それ以外は null。
+ * 「名前 符号」の形で、符号がちょうど 1 つ (計算式の末尾) のときだけ。演算の記号や括弧の添字を持つ式は含まない。
+ * @param {{ formula: string, baseItems: string[] } | undefined} indicator
+ */
+export function aliasedBaseItem(indicator) {
+  if (!indicator || indicator.baseItems?.length !== 1) return null;
+  const [code] = indicator.baseItems;
+  const formula = indicator.formula.replace(/\s+/g, " ").trim();
+  if (!formula.endsWith(` ${code}`)) return null;
+  const head = formula.slice(0, -code.length - 1);
+  return /[A-M][0-9]{2,8}/.test(head) ? null : code;
+}
+
+/**
+ * 候補 (「#」付きの項目) が、元の基礎項目と同じ量で、その基礎項目が既に定義・候補になっているときの相手を返す。
+ * @param {{ statsDataId: string, cdCat01: string }} candidate
+ * @param {Map<string, { formula: string, baseItems: string[] }>} indicators 指標符号 (#A011000) → 計算式
+ * @param {Map<string, string[]>} existingKeys 「統計表ID|符号」→ その項目を出典にしている既存の指標の key
+ * @param {Set<string>} pendingIds 「統計表ID|符号」の形の、まだ定義にしていない候補
+ * @returns {{ baseId: string, existing: string[], pending: boolean } | null}
+ */
+export function baseItemTwin(candidate, indicators, existingKeys, pendingIds) {
+  if (!candidate.cdCat01.startsWith("#")) return null;
+  const table = baseTableOf(candidate.statsDataId);
+  const base = aliasedBaseItem(indicators.get(candidate.cdCat01));
+  if (!table || !base) return null;
+  const baseId = `${table}|${base}`;
+  const existing = existingKeys.get(baseId) ?? [];
+  const pending = pendingIds.has(baseId);
+  return existing.length || pending ? { baseId, existing, pending } : null;
+}
