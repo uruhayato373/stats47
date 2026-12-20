@@ -1,4 +1,4 @@
-# GSC カバレッジ是正 — 2026-W51 (2026-12-19)
+# GSC カバレッジ是正 — 2026-W51 (2026-12-20)
 
 > SSOT: `data/gsc/coverage-remediation/coverage-remediation-queue.json` / 正典: `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md`
 > 入力観測日: 2026-12-17 / 入力週齢: 0 週
@@ -24,13 +24,13 @@
 
 ## 是正キュー (本番 HTTP 実測ベース)
 
-- 追跡 URL: **2529** / 要対応 pending: **534**
+- 追跡 URL: **2529** / 要対応 pending: **524**
 - URL Inspection で登録を確認して done にした URL: **0** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
 
 | action | 分類総数 | pending | 意味 |
 |---|---:|---:|---|
 | observe-after-fix | 504 | 504 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
-| sitemap-gap | 29 | 29 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
+| sitemap-gap | 29 | 19 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
 | recheck | 1 | 1 | timeout=再測定 |
 | none | 1995 | 0 | 意図的/解消済=放置 |
 
