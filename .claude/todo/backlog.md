@@ -76,6 +76,7 @@ updated: 2026-12-15
 - **前提**: AREA-FOLKTALES-02 のオーナー判定 (書き方・件数・字数を直すかどうか) を受けてから着手する。
 - **やること**: 残り 44 県の `folktales` を、02 で決めた書き方・出典・gate のまま地方ごとに 4 回程度に分けて書く (1 回 = 1 PR)。県ごとのカードは作らない。
 - **完了条件**: 47 県すべての editorial に `folktales` があり、`npm run validate:area-databook --workspace=@stats47/data-configs` と写し取り検査 (13 字以上の一致 0 件) が通る。本番反映の後、28 日後に GSC で「<県> 昔話/伝説/民話」の表示を読む行を improvement-triage 経由で `improvements.md` に渡した。
+- **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): 44 県も 02 と同じ振り分け (原資料探し = NotebookLM、下書き = headless claude -p か Codex、合否 = 決定的検査、Claude 本体は地方ごとの意味レビュー 1 回)。Agent tool で 1 県ずつ書かせない (CLAUDE.md と rules を毎回読み 1 件の費用が大きい)
 
 ### [AREA-FOLKTALES-02] 県ページに「昔話と伝説」の節を作り、先行 3 県を公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [待ち:承認]
@@ -87,6 +88,7 @@ updated: 2026-12-15
 - **先行 3 県**: 索引で公開出典の多い県から地方の違う 3 県 (候補: 岩手 = 『遠野物語』が青空文庫にある)。読み手目線のレビュー 1 回とオーナーの目視で判定する。
 - **触るファイル**: `config/schema/areas.editorial.schema.json`・`packages/data-configs/src/area-databook/types.ts`・`AreaDatabookSection.tsx`・新部品 `FolktaleList`・`validate-area-databook.ts`・`.claude/rules/area-databook-standards.md` §5。
 - **完了条件**: `npm run validate:area-databook --workspace=@stats47/data-configs` と `npm run check-datasets` が通り、写し取り検査 0 件、localhost で 3 県の節と出典リンクが表示され、editorial の無い県で節が出ないことを確かめ、オーナーが判定した。本番反映はオーナーの指示で行う。
+- **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): トークン節約の振り分け。① 原資料探しは Claude の Web 検索でなく NotebookLM (地方ごとのノートブックに索引の題名を投げ、引用付きで公開資料を集める。この Mac は ~/.notebooklm-venv が無いので notebooklm-research スキルの手順で入れ直し、ログインはオーナー)。出典 URL は curl で 200 と題名の文字列を確かめる決定的検査を通ったものだけ使う ② あらすじの下書きは headless claude -p (sonnet・repo 外 cwd・tools 無し。generate-parallel.ts と同じ形で 1 件約 7K トークン) か Codex に、集めた原資料の本文だけを渡して書かせる。本の OCR は書き手に渡さない ③ 写し取り検査は本の OCR だけでなく原資料の本文とも比べる ④ Claude 本体は 3 県分の意味レビュー 1 回だけ
 
 ### [AREA-FOLKTALES-01] 民話百科を参考文献として保全し、47 県の昔話・伝説の索引を作る
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
@@ -99,6 +101,7 @@ updated: 2026-12-15
 - **禁止**: 本の本文・要約・言い換えをリポや公開物に入れない。
 - **次**: AREA-FOLKTALES-02。
 - **起票元** vault セッションからの依頼 (2026-12-20)
+- **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): トークン節約の振り分け。ページ範囲は決定的スクリプト (LLM なし)。いちばん重い画像約 120 枚の題名・伝承地・出典・ページの読み取りは、オーナーが Gemini のノートブックに PDF を入れて決まった JSON の形で出させる (Claude は画像を読まない。ノートブックは共有しない)。Claude は出てきた JSON を Schema・47 県の埋まり・ページが県の範囲内か・伝承地の地名がその頁の OCR に出るかの機械検査にかけるだけ。目視照合 (見出し欠落 12 県 + 地方ごと 1 県) は残す
 
 ### [MUSE-DRAFTS-INTAKE-01] Muse の照合済み原稿 4 本を contents/blog へ取り込み、照合・critic・公開前の検査を通して公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
