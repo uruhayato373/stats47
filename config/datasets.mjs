@@ -1223,6 +1223,10 @@ export const DATASETS = [
       { field: "analyses[].surveyIds[]", to: "surveys.master", key: "[].id" },
     ],
   }),
+  d("source-inventory.folktales-index", "data/source-inventory/folktales-encyclopedia/2019/index.json", "ledger", "data", "data", "47都道府県・民話百科の県ごとの昔話・伝説の索引 (題名・伝わる地名・本が挙げる出典資料名・本のページだけ。本文は持たない)。県ページの節「昔話と伝説」の題材選定に使う (AREA-FOLKTALES-01〜03)", {
+    schema: "config/schema/source-inventory.folktales-index.schema.json",
+    refs: [{ field: "prefectures[].areaCode", to: "areas.prefectures", key: "[].prefCode" }],
+  }),
   d("source-inventory.analyses-schema", "data/source-inventory/analyses.schema.json", "schema", "data", "data", "上の分析企画の JSON Schema"),
   d("source-inventory.inventory", "data/source-inventory/{name}/{name}/inventory.json", "state", "data", "data", "参考文献のページ・項目単位の解決台帳 (source-inventory build が分析企画から生成)"),
   d("source-inventory.summary", "data/source-inventory/{name}/{name}/summary.json", "state", "data", "data", "上の解決台帳の集計"),

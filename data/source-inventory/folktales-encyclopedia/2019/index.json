@@ -1,0 +1,4797 @@
+{
+  "$schema": "../../../../config/schema/source-inventory.folktales-index.schema.json",
+  "sourceKey": "folktales-encyclopedia",
+  "edition": "2019",
+  "pageMapping": {
+    "rule": "本 p203 までは画像番号 = 本のページ + 5、本 p204 からは + 7。県の範囲は目次 (画像 p0005) の開始ページから決めた",
+    "duplicateImages": [
+      209,
+      210
+    ]
+  },
+  "prefectures": [
+    {
+      "areaCode": "01000",
+      "name": "北海道",
+      "bookPages": [
+        22,
+        27
+      ],
+      "imagePages": [
+        27,
+        32
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "銀の滴降る",
+          "place": null,
+          "bookSources": [
+            "アイヌ神謡集"
+          ],
+          "bookPage": 24,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "血に咲く鈴蘭",
+          "place": "銭亀澤",
+          "bookSources": [
+            "アイヌの伝説と其情話"
+          ],
+          "bookPage": 25,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "ピーピーヒョロヒョロジュウージュウープー",
+          "place": "札幌",
+          "bookSources": [],
+          "bookPage": 25,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "大蛇神社",
+          "place": "旧広島村",
+          "bookSources": [
+            "郷土研究広島村"
+          ],
+          "bookPage": 26,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "義経伝説",
+          "place": null,
+          "bookSources": [
+            "北海道の口碑伝説"
+          ],
+          "bookPage": 27,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "02000",
+      "name": "青森県",
+      "bookPages": [
+        28,
+        32
+      ],
+      "imagePages": [
+        33,
+        37
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇婿入り",
+          "place": null,
+          "bookSources": [
+            "下北半島西通りの民俗"
+          ],
+          "bookPage": 29,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鼠の浄土",
+          "place": null,
+          "bookSources": [
+            "手っきり姉さま"
+          ],
+          "bookPage": 30,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "食わず女房",
+          "place": null,
+          "bookSources": [
+            "木造町のむがしコ集"
+          ],
+          "bookPage": 30,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "ジュネ畑",
+          "place": "三戸郡南郷村（現・八戸市）",
+          "bookSources": [
+            "陸奥の伝説"
+          ],
+          "bookPage": 30,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "仏ガ浦",
+          "place": "下北郡佐井村",
+          "bookSources": [
+            "陸奥の伝説"
+          ],
+          "bookPage": 30,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "風祈り観音",
+          "place": "東津軽郡三厩村（現・外ヶ浜町）",
+          "bookSources": [
+            "陸奥の伝説"
+          ],
+          "bookPage": 31,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "八郎太郎",
+          "place": "十和田湖",
+          "bookSources": [
+            "三国伝記",
+            "津軽一統志"
+          ],
+          "bookPage": 31,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "03000",
+      "name": "岩手県",
+      "bookPages": [
+        33,
+        38
+      ],
+      "imagePages": [
+        38,
+        43
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "マオ鳥",
+          "place": null,
+          "bookSources": [
+            "読みがたり 岩手のむかし話"
+          ],
+          "bookPage": 34,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "すねこたんぱこ",
+          "place": null,
+          "bookSources": [
+            "すねこ・たんぱこ"
+          ],
+          "bookPage": 35,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "南部と伊達の藩境",
+          "place": "北上市",
+          "bookSources": [
+            "ふるさと北上の昔話"
+          ],
+          "bookPage": 35,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "岩手山と姫神山と早池峰山",
+          "place": null,
+          "bookSources": [
+            "岩手の伝説"
+          ],
+          "bookPage": 35,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "遠野三山",
+          "place": "遠野",
+          "bookSources": [
+            "正部家ミヤ昔話集"
+          ],
+          "bookPage": 36,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "義経伝説",
+          "place": "平泉、岩谷堂、気仙、遠野、釜石、久慈、一関市大東町、江刺市井出",
+          "bookSources": [],
+          "bookPage": 36,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "さんさ踊りの始まり",
+          "place": "盛岡",
+          "bookSources": [
+            "岩手のむがしッコ"
+          ],
+          "bookPage": 37,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "だんぶり長者",
+          "place": "二戸郡田山",
+          "bookSources": [
+            "岩手の伝説"
+          ],
+          "bookPage": 37,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "04000",
+      "name": "宮城県",
+      "bookPages": [
+        39,
+        44
+      ],
+      "imagePages": [
+        44,
+        49
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "釜神さまのはじまり",
+          "place": "旧志津川町（現・南三陸町）",
+          "bookSources": [
+            "南三陸町入谷の伝承"
+          ],
+          "bookPage": 40,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鱈の化け物",
+          "place": "旧南方町（現・登米市）、気仙沼、本吉地方",
+          "bookSources": [
+            "永浦誠喜翁の昔話"
+          ],
+          "bookPage": 41,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "与茂吉話",
+          "place": "登米市、旧桃生郡西部、赤生津（旧・豊里町）",
+          "bookSources": [
+            "陸前の昔話"
+          ],
+          "bookPage": 42,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "西行戻しの松",
+          "place": "松島",
+          "bookSources": [
+            "松島町史（資料編）",
+            "陸前の伝説",
+            "廻国雑記"
+          ],
+          "bookPage": 42,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "甲冑堂",
+          "place": "白石市",
+          "bookSources": [
+            "宮城の伝説",
+            "高等小学校読本",
+            "奥の細道",
+            "東遊記",
+            "宮城県史21"
+          ],
+          "bookPage": 43,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "05000",
+      "name": "秋田県",
+      "bookPages": [
+        45,
+        50
+      ],
+      "imagePages": [
+        50,
+        55
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "小野小町",
+          "place": null,
+          "bookSources": [
+            "秋田むがしこ"
+          ],
+          "bookPage": 46,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃内小太郎",
+          "place": null,
+          "bookSources": [
+            "角館昔話集"
+          ],
+          "bookPage": 47,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "近江の国のひやみ太郎",
+          "place": null,
+          "bookSources": [
+            "伝承文藝"
+          ],
+          "bookPage": 47,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "うそつき男",
+          "place": null,
+          "bookSources": [
+            "秋田むがしこ"
+          ],
+          "bookPage": 48,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "伊勢参りの松",
+          "place": "河辺郡雄和町水沢（現・秋田市雄和町水沢）",
+          "bookSources": [
+            "羽後の伝説"
+          ],
+          "bookPage": 48,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "熊野山神社由来（三十人小屋場）",
+          "place": "横手市山内黒沢",
+          "bookSources": [
+            "伝承文藝"
+          ],
+          "bookPage": 49,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "影とり沼",
+          "place": "角間川、平鹿郡板井田村、横手市大森",
+          "bookSources": [
+            "羽後の伝説"
+          ],
+          "bookPage": 49,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "06000",
+      "name": "山形県",
+      "bookPages": [
+        51,
+        56
+      ],
+      "imagePages": [
+        56,
+        61
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "瓜子姫",
+          "place": "山形県、最上地方、酒田市、真室川町",
+          "bookSources": [
+            "飯豊山麓中津川昔話集 上",
+            "ふるさとお話の旅 山形"
+          ],
+          "bookPage": 52,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "せんとくの金",
+          "place": null,
+          "bookSources": [
+            "出羽の民話"
+          ],
+          "bookPage": 53,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "牛方山姥",
+          "place": "庄内地方、酒田、鶴岡、最上地方、村山地方、置賜地方",
+          "bookSources": [
+            "真室川昔話集"
+          ],
+          "bookPage": 53,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猿地蔵",
+          "place": null,
+          "bookSources": [
+            "関澤幸右衛門昔話集"
+          ],
+          "bookPage": 54,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鶴女房",
+          "place": "南陽市、南陽市漆山地区",
+          "bookSources": [
+            "ふるさとお話の旅 山形",
+            "南陽市史 民俗編"
+          ],
+          "bookPage": 54,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "佐兵話・酒の籠抜け",
+          "place": "高畠村、米沢城下",
+          "bookSources": [
+            "木小屋話"
+          ],
+          "bookPage": 54,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "佐兵話・豆腐のすだれ",
+          "place": "米沢城下、置賜地方、高畠町亀岡地区露藤",
+          "bookSources": [
+            "木小屋話"
+          ],
+          "bookPage": 55,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "山伏狐",
+          "place": "置賜地方",
+          "bookSources": [
+            "羽前小国昔話集",
+            "飯豊山麓の昔話"
+          ],
+          "bookPage": 55,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "与蔵沼",
+          "place": "鮭川村、最上地方、庄内地方",
+          "bookSources": [
+            "萩野才兵衛昔話集",
+            "山形県伝説集・総合編"
+          ],
+          "bookPage": 55,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "阿古屋の松",
+          "place": "山形市、宮城県柴田郡川崎町",
+          "bookSources": [
+            "出羽の伝説",
+            "出羽の民話",
+            "平家物語",
+            "古事談"
+          ],
+          "bookPage": 56,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "07000",
+      "name": "福島県",
+      "bookPages": [
+        57,
+        62
+      ],
+      "imagePages": [
+        62,
+        67
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "時鳥の姉妹",
+          "place": "南会津郡只見町",
+          "bookSources": [
+            "会津百話"
+          ],
+          "bookPage": 58,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇智入",
+          "place": "南会津郡桧枝岐村",
+          "bookSources": [
+            "河童火やろう"
+          ],
+          "bookPage": 58,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "南山の馬鹿婿",
+          "place": "福島市",
+          "bookSources": [
+            "遠藤登志子の語り―福島の民話―"
+          ],
+          "bookPage": 59,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "うば棄て山",
+          "place": "田村郡小野町",
+          "bookSources": [
+            "小野町のむかしばなし"
+          ],
+          "bookPage": 60,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "三枚の護符",
+          "place": "いわき市小名浜",
+          "bookSources": [
+            "福島県磐城地方昔話集"
+          ],
+          "bookPage": 60,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "虎丸長者伝説",
+          "place": "福島県郡山市",
+          "bookSources": [
+            "郡山の伝説"
+          ],
+          "bookPage": 60,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "和泉式部伝説",
+          "place": "石川郡石川町",
+          "bookSources": [
+            "石川郡のざっと昔―福島県石川郡昔話集―"
+          ],
+          "bookPage": 61,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "安達ヶ原鬼婆伝説",
+          "place": "安達ヶ原",
+          "bookSources": [
+            "あだち野のむかし物語"
+          ],
+          "bookPage": 61,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "08000",
+      "name": "茨城県",
+      "bookPages": [
+        63,
+        68
+      ],
+      "imagePages": [
+        68,
+        73
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "おさととおみつ",
+          "place": null,
+          "bookSources": [
+            "高萩の昔話と伝説"
+          ],
+          "bookPage": 64,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "盗人女房",
+          "place": null,
+          "bookSources": [
+            "茨城の昔話"
+          ],
+          "bookPage": 65,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "額田の達才",
+          "place": "額田",
+          "bookSources": [
+            "勝田の昔話と伝説"
+          ],
+          "bookPage": 65,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "安寺持方話",
+          "place": "安寺持方村",
+          "bookSources": [
+            "茨城の昔話"
+          ],
+          "bookPage": 66,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "金色姫と蚕",
+          "place": "つくば市",
+          "bookSources": [
+            "日本伝説大系4"
+          ],
+          "bookPage": 67,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "女化稲荷",
+          "place": "土浦",
+          "bookSources": [
+            "茨城の伝説"
+          ],
+          "bookPage": 67,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "名馬里が淵の馬",
+          "place": "名馬里",
+          "bookSources": [
+            "高萩の昔話と伝説"
+          ],
+          "bookPage": 68,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "09000",
+      "name": "栃木県",
+      "bookPages": [
+        69,
+        74
+      ],
+      "imagePages": [
+        74,
+        79
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "大晦日の火",
+          "place": null,
+          "bookSources": [
+            "湯津上村誌"
+          ],
+          "bookPage": 70,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "へっぴり嫁",
+          "place": null,
+          "bookSources": [
+            "芳賀町史通史編民俗"
+          ],
+          "bookPage": 70,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "ばか婿さま",
+          "place": null,
+          "bookSources": [],
+          "bookPage": 71,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "半殺し皆殺し",
+          "place": "芳賀町",
+          "bookSources": [
+            "芳賀町史通史編民俗"
+          ],
+          "bookPage": 71,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "お小夜沼",
+          "place": "室の八島",
+          "bookSources": [
+            "栃木の民話第1集"
+          ],
+          "bookPage": 72,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "竜宮のお膳",
+          "place": "手彦子",
+          "bookSources": [
+            "芳賀町史通史編民俗"
+          ],
+          "bookPage": 72,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "小丸山の鬼退治",
+          "place": "高林",
+          "bookSources": [
+            "黒磯市誌"
+          ],
+          "bookPage": 72,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "見（乾）養院（黒羽堀之内）の西行桜",
+          "place": "黒羽堀之内",
+          "bookSources": [
+            "ふるさとと雑記一世代間の対話"
+          ],
+          "bookPage": 73,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "足尾のねずみ",
+          "place": "足尾",
+          "bookSources": [
+            "栃木の民話第2集"
+          ],
+          "bookPage": 73,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "10000",
+      "name": "群馬県",
+      "bookPages": [
+        75,
+        80
+      ],
+      "imagePages": [
+        80,
+        85
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "猿蟹合戦",
+          "place": null,
+          "bookSources": [
+            "吾妻昔話集"
+          ],
+          "bookPage": 76,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "団子聟",
+          "place": "新治村",
+          "bookSources": [
+            "やぶづかの昔がたり"
+          ],
+          "bookPage": 77,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "米ぼこ糠ぼこ",
+          "place": "吾妻郡中之条町の六合地域",
+          "bookSources": [
+            "吾妻昔話集"
+          ],
+          "bookPage": 77,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "三枚のお札",
+          "place": "長野原町",
+          "bookSources": [
+            "長野原町の伝承 小山ふみさん・篠原きぬさんのむかしあったって"
+          ],
+          "bookPage": 78,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "赤城と日光の戦",
+          "place": "赤城",
+          "bookSources": [
+            "上州路（伝説篇）"
+          ],
+          "bookPage": 79,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "木部姫伝説",
+          "place": "高崎市木部町",
+          "bookSources": [
+            "群馬県史資料編27 民俗3"
+          ],
+          "bookPage": 79,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "11000",
+      "name": "埼玉県",
+      "bookPages": [
+        81,
+        85
+      ],
+      "imagePages": [
+        86,
+        90
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "雨降れ降れ",
+          "place": "秩父地方",
+          "bookSources": [
+            "武蔵の昔話"
+          ],
+          "bookPage": 82,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "暗闇から牛でござる",
+          "place": null,
+          "bookSources": [
+            "川越地方昔話集"
+          ],
+          "bookPage": 83,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "麦とそば",
+          "place": null,
+          "bookSources": [
+            "武蔵の昔話"
+          ],
+          "bookPage": 83,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "西行戻しの橋",
+          "place": "秩父地方、ときがわ町",
+          "bookSources": [
+            "埼玉の伝説",
+            "埼玉県伝説集成 分類と解説"
+          ],
+          "bookPage": 84,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "悪竜退治と尻あぶり",
+          "place": "比企郡、入間郡",
+          "bookSources": [
+            "新編埼玉県史 別編2 民俗2"
+          ],
+          "bookPage": 84,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "日高の大男ダイダラ坊",
+          "place": "秩父、高麗、飯能市",
+          "bookSources": [
+            "新編埼玉県史 別編2 民俗2"
+          ],
+          "bookPage": 85,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "12000",
+      "name": "千葉県",
+      "bookPages": [
+        86,
+        91
+      ],
+      "imagePages": [
+        91,
+        96
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "くらっこ鳥",
+          "place": null,
+          "bookSources": [
+            "南総の俚俗",
+            "長柄町の民俗",
+            "日東本草図纂"
+          ],
+          "bookPage": 87,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "燕報恩",
+          "place": "木更津、流山市、南房総市、富津市",
+          "bookSources": [
+            "木更津郷土誌",
+            "房総の昔話",
+            "日本昔話通観9",
+            "日本伝説叢書 安房の巻"
+          ],
+          "bookPage": 87,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "一目千両",
+          "place": "老川村（現・大多喜町）、市原市田淵",
+          "bookSources": [
+            "日本の民話4 関東",
+            "房総の昔話",
+            "ふるさと千葉県の民話"
+          ],
+          "bookPage": 88,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "天人女房",
+          "place": "富津市、千葉",
+          "bookSources": [
+            "房総の昔話",
+            "日本の伝説6 房総の伝説"
+          ],
+          "bookPage": 88,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "角なし栄螺",
+          "place": "鋸南町、勝山、富浦の南無谷、安房、木更津沖、岩和田（夷隅郡御宿町）",
+          "bookSources": [
+            "ふるさととお話の旅 千葉 南房総ちょっとむかし3",
+            "日本の伝説6 房総の伝説",
+            "千葉県の民話"
+          ],
+          "bookPage": 89,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "布良星",
+          "place": "館山市布良、浦安",
+          "bookSources": [
+            "浦安の世間話"
+          ],
+          "bookPage": 89,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "真間の手児奈",
+          "place": "市川市真間",
+          "bookSources": [
+            "万葉集",
+            "日本伝説叢書 下総の巻",
+            "千葉県東葛飾郡誌",
+            "房総の伝説",
+            "千葉県の民話",
+            "雨月物語"
+          ],
+          "bookPage": 89,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "里見氏の話",
+          "place": "安房郡、旧富山町（現・南房総市）",
+          "bookSources": [
+            "南総里見八犬伝",
+            "常設展示解説",
+            "日本の民俗12 千葉",
+            "房総の伝説",
+            "富浦町のはなし"
+          ],
+          "bookPage": 90,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "八幡の藪知らず",
+          "place": "市川市、行徳",
+          "bookSources": [
+            "千葉県東葛飾郡誌",
+            "市川の伝承民話",
+            "日本の民俗12 千葉",
+            "遊歴雑記初編上32",
+            "翻刻・般若心経輸入講釈",
+            "無罣礙故無有恐怖"
+          ],
+          "bookPage": 90,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "13000",
+      "name": "東京都",
+      "bookPages": [
+        92,
+        97
+      ],
+      "imagePages": [
+        97,
+        102
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "津波の話",
+          "place": "八丈島",
+          "bookSources": [
+            "文化財の保護"
+          ],
+          "bookPage": 93,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": "小金井市",
+          "bookSources": [
+            "昔話研究2"
+          ],
+          "bookPage": 94,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "かちかち山",
+          "place": "大田区",
+          "bookSources": [
+            "大田区の文化財22"
+          ],
+          "bookPage": 94,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猿蟹合戦",
+          "place": "大田区、府中、青梅",
+          "bookSources": [
+            "大田区の文化財22",
+            "中野の昔話・伝説・世間話",
+            "続 中野の昔話・伝説・世間話",
+            "府中の口伝え集",
+            "青梅市の民俗"
+          ],
+          "bookPage": 95,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "高尾山の天狗",
+          "place": "高尾山",
+          "bookSources": [
+            "八王子ふるさとのむかし話1"
+          ],
+          "bookPage": 96,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "平将門伝説",
+          "place": "大手町、青梅",
+          "bookSources": [
+            "平将門伝説"
+          ],
+          "bookPage": 96,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "14000",
+      "name": "神奈川県",
+      "bookPages": [
+        98,
+        103
+      ],
+      "imagePages": [
+        103,
+        108
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "食わず女房",
+          "place": "平塚市",
+          "bookSources": [
+            "かながわのむかし話3",
+            "全国昔話資料集成35 武相昔話集",
+            "日本伝奇伝説大辞典"
+          ],
+          "bookPage": 99,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猫とかぼちゃ（胡瓜）",
+          "place": "東浦賀",
+          "bookSources": [
+            "全国昔話資料集成35 武相昔話集"
+          ],
+          "bookPage": 100,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "屁の問答（鍬取り物語）",
+          "place": null,
+          "bookSources": [
+            "丹沢山麓秦野の民話 中"
+          ],
+          "bookPage": 100,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "大歳の火",
+          "place": "橋戸",
+          "bookSources": [
+            "横浜の民話"
+          ],
+          "bookPage": 101,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "朝茶は魔除け",
+          "place": null,
+          "bookSources": [
+            "丹沢山麓秦野の民話 上"
+          ],
+          "bookPage": 101,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "禅師丸柿",
+          "place": "王禅寺",
+          "bookSources": [
+            "川崎の民話と伝説",
+            "王禅寺の柿の木",
+            "神奈川こども伝承文化発掘・収集報告書",
+            "日本の伝説20 神奈川の伝説"
+          ],
+          "bookPage": 101,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "だいだらぼっち",
+          "place": "相模原、長沢",
+          "bookSources": [
+            "かながわのむかしばなし五〇選",
+            "三浦半島の伝説"
+          ],
+          "bookPage": 102,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "蕎麦を作らない村",
+          "place": "厚木市棚沢市島",
+          "bookSources": [
+            "あつぎのむかしむかし"
+          ],
+          "bookPage": 102,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "瞽女淵と土手番さま",
+          "place": "横浜市",
+          "bookSources": [
+            "藤沢の民話第2集",
+            "神奈川県昔話集"
+          ],
+          "bookPage": 103,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "15000",
+      "name": "新潟県",
+      "bookPages": [
+        104,
+        109
+      ],
+      "imagePages": [
+        109,
+        114
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": false
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "大歳の客",
+          "place": null,
+          "bookSources": [
+            "波多野ヨスミ女昔話集",
+            "日本民話 瞽女のごめんなんしょ昔"
+          ],
+          "bookPage": 105,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "絵姿女房",
+          "place": "本町",
+          "bookSources": [
+            "越後宮内昔話集"
+          ],
+          "bookPage": 105,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "夢買長者",
+          "place": "長岡蓬平",
+          "bookSources": [
+            "新潟県の昔話と語り手"
+          ],
+          "bookPage": 106,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鶯のほけきょう",
+          "place": "三国峠",
+          "bookSources": [
+            "加無波良夜譚",
+            "南蒲原郡昔話集"
+          ],
+          "bookPage": 107,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "八百比丘尼",
+          "place": "大石の浜",
+          "bookSources": [
+            "越後佐渡の伝説"
+          ],
+          "bookPage": 107,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "弥三郎婆",
+          "place": "新潟県西蒲原郡弥彦村",
+          "bookSources": [
+            "加無波良夜譚"
+          ],
+          "bookPage": 108,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "16000",
+      "name": "富山県",
+      "bookPages": [
+        110,
+        115
+      ],
+      "imagePages": [
+        115,
+        120
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": false
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "雀孝行 蚯蚓と土 蛙と蛇",
+          "place": "入善町",
+          "bookSources": [
+            "越中・八尾地方の昔話 上",
+            "富山県下新川郡朝日町・入善町の昔話"
+          ],
+          "bookPage": 111,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "継子話（継子と笛）",
+          "place": "入善町",
+          "bookSources": [
+            "越中射水の昔話",
+            "富山県下新川郡朝日町・入善町の昔話"
+          ],
+          "bookPage": 111,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "姥捨山",
+          "place": null,
+          "bookSources": [
+            "越中射水の昔話"
+          ],
+          "bookPage": 112,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "嫁と姑",
+          "place": "朝日町",
+          "bookSources": [
+            "越中射水の昔話",
+            "富山県下新川郡朝日町・入善町の昔話"
+          ],
+          "bookPage": 112,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "爺と婆の餅争い",
+          "place": "石川県能登地方、射水地方、南砺市利賀村",
+          "bookSources": [
+            "越中・八尾地方の昔話 下"
+          ],
+          "bookPage": 113,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "和尚と小僧",
+          "place": null,
+          "bookSources": [
+            "富山県下新川郡朝日町・入善町の昔話",
+            "沙石集",
+            "雑談集",
+            "醒睡笑"
+          ],
+          "bookPage": 113,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "だらな兄ま",
+          "place": null,
+          "bookSources": [
+            "富山県下新川郡朝日町・入善町の昔話"
+          ],
+          "bookPage": 114,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "坂東長者",
+          "place": "入善町椚山、宇奈月町下立、明日",
+          "bookSources": [
+            "富山県下新川郡朝日町・入善町の昔話"
+          ],
+          "bookPage": 114,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "愛本橋伝説",
+          "place": "黒部川上流の愛本橋",
+          "bookSources": [
+            "越中・八尾地方の昔話 下"
+          ],
+          "bookPage": 115,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "上清お虎",
+          "place": "黒部、若狭",
+          "bookSources": [
+            "とやま民俗"
+          ],
+          "bookPage": 115,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "17000",
+      "name": "石川県",
+      "bookPages": [
+        116,
+        121
+      ],
+      "imagePages": [
+        121,
+        126
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "時鳥と兄弟",
+          "place": "南加賀・白山麓地方・金沢地方",
+          "bookSources": [
+            "白山麓・手取川流域昔話集"
+          ],
+          "bookPage": 117,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": "南加賀・山中町",
+          "bookSources": [
+            "加賀江沼郡昔話集"
+          ],
+          "bookPage": 118,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇聟入（水乞型）",
+          "place": "山中町",
+          "bookSources": [
+            "南加賀の昔話"
+          ],
+          "bookPage": 118,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "食わず女房",
+          "place": null,
+          "bookSources": [
+            "南加賀の昔話"
+          ],
+          "bookPage": 119,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "子育て幽霊",
+          "place": "金沢市",
+          "bookSources": [
+            "金沢の昔話と伝説"
+          ],
+          "bookPage": 119,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "女房の首",
+          "place": null,
+          "bookSources": [
+            "南加賀の昔話",
+            "加賀江沼郡昔話集"
+          ],
+          "bookPage": 119,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "引砂の三右衛門話",
+          "place": "珠洲市三崎町引砂",
+          "bookSources": [
+            "三右衛門話"
+          ],
+          "bookPage": 120,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "山の背比べ",
+          "place": null,
+          "bookSources": [
+            "河内村史 下"
+          ],
+          "bookPage": 120,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "芋掘り藤五郎",
+          "place": "金沢市",
+          "bookSources": [
+            "金沢の昔話と伝説",
+            "藤五物語"
+          ],
+          "bookPage": 121,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "18000",
+      "name": "福井県",
+      "bookPages": [
+        122,
+        127
+      ],
+      "imagePages": [
+        127,
+        132
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "熊と兎と川獺",
+          "place": null,
+          "bookSources": [
+            "奥越地方昔話集"
+          ],
+          "bookPage": 123,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇女房",
+          "place": "若狭地方",
+          "bookSources": [
+            "奥越地方昔話集",
+            "若狭の昔話"
+          ],
+          "bookPage": 124,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "太郎次郎三郎",
+          "place": null,
+          "bookSources": [
+            "越前の民話",
+            "奥越地方昔話集"
+          ],
+          "bookPage": 124,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "山田白滝",
+          "place": "敦賀市",
+          "bookSources": [
+            "奥越地方昔話集"
+          ],
+          "bookPage": 125,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "飛び立ったはったい粉",
+          "place": "美浜町",
+          "bookSources": [
+            "若狭の昔話",
+            "若狭路の民話"
+          ],
+          "bookPage": 125,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "常宮の善坊",
+          "place": "敦賀の常宮",
+          "bookSources": [
+            "若狭路の民話"
+          ],
+          "bookPage": 125,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "弁慶の大力",
+          "place": "美浜町",
+          "bookSources": [
+            "若狭路の民話"
+          ],
+          "bookPage": 126,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "肉付面",
+          "place": "吉崎",
+          "bookSources": [
+            "奥越地方昔話集"
+          ],
+          "bookPage": 126,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "八百比丘尼",
+          "place": "小浜市",
+          "bookSources": [
+            "福井県の伝説"
+          ],
+          "bookPage": 127,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "19000",
+      "name": "山梨県",
+      "bookPages": [
+        128,
+        133
+      ],
+      "imagePages": [
+        133,
+        138
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "猿蟹合戦",
+          "place": null,
+          "bookSources": [
+            "山梨県の民話と伝説―ふるさとの民話研究―"
+          ],
+          "bookPage": 129,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇息子",
+          "place": null,
+          "bookSources": [
+            "甲斐昔話集"
+          ],
+          "bookPage": 130,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "ピピンピヨドリ",
+          "place": null,
+          "bookSources": [
+            "甲州昔話集"
+          ],
+          "bookPage": 130,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "どっこいしょ買い",
+          "place": "山梨県北巨摩郡江草村（現在の北杜市）",
+          "bookSources": [
+            "和尚と小僧",
+            "日本昔話事典"
+          ],
+          "bookPage": 131,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "山の背くらべ",
+          "place": null,
+          "bookSources": [
+            "甲斐の伝説",
+            "日本伝奇伝説大事典",
+            "甲斐国志"
+          ],
+          "bookPage": 131,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "夢見山",
+          "place": "甲府市",
+          "bookSources": [
+            "山梨県の武田氏伝説",
+            "裏見寒話",
+            "山梨県の民話"
+          ],
+          "bookPage": 132,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "疫病神の帳面",
+          "place": "大月市真木",
+          "bookSources": [
+            "富士吉田市史 民俗編2",
+            "コト八日―二月八日と十二月八日―",
+            "甲州年中行事"
+          ],
+          "bookPage": 132,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "20000",
+      "name": "長野県",
+      "bookPages": [
+        134,
+        139
+      ],
+      "imagePages": [
+        139,
+        144
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "牛方と山姥",
+          "place": "北安曇郡小谷村",
+          "bookSources": [
+            "信州の民話伝説集成・中信編"
+          ],
+          "bookPage": 135,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猫絵とねずみ",
+          "place": null,
+          "bookSources": [
+            "長野のむかし話"
+          ],
+          "bookPage": 136,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "愚か村話（代官と村人）",
+          "place": "下水内郡栄村",
+          "bookSources": [
+            "信州の民話伝説集成・東信編"
+          ],
+          "bookPage": 136,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "姨捨山",
+          "place": "千曲市・下水内郡栄村",
+          "bookSources": [
+            "大和物語",
+            "古今和歌集",
+            "今昔物語集",
+            "公民館報ちくま",
+            "長野のむかし話"
+          ],
+          "bookPage": 137,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "戸隠山の鬼女紅葉",
+          "place": "戸隠・鬼無里",
+          "bookSources": [
+            "和漢三才図会",
+            "信府統記",
+            "信濃奇勝録"
+          ],
+          "bookPage": 138,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "寝覚の床の浦島太郎",
+          "place": "木曽郡上松町",
+          "bookSources": [
+            "木曽路紀行",
+            "木曽路之記"
+          ],
+          "bookPage": 138,
+          "caution": true,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "21000",
+      "name": "岐阜県",
+      "bookPages": [
+        140,
+        145
+      ],
+      "imagePages": [
+        145,
+        150
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "味噌買橋（夢の夢）",
+          "place": "丹生川村澤上、高山市",
+          "bookSources": [
+            "丹生川昔話集",
+            "飛騨探訪日誌続",
+            "世界童話大系",
+            "口承文芸研究"
+          ],
+          "bookPage": 141,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "人影花（椿の花一つ）",
+          "place": null,
+          "bookSources": [
+            "しゃみしゃっきり",
+            "法苑珠林"
+          ],
+          "bookPage": 142,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "西行さんと大井川",
+          "place": null,
+          "bookSources": [
+            "恵那昔話集"
+          ],
+          "bookPage": 142,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "博労と閻魔",
+          "place": null,
+          "bookSources": [
+            "荘川村の民話　昔話編",
+            "中国民話集"
+          ],
+          "bookPage": 143,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "夜叉ヶ池",
+          "place": "安八郡神戸、坂口村",
+          "bookSources": [
+            "美濃の昔話",
+            "美濃国諸旧記"
+          ],
+          "bookPage": 143,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "貸し椀淵",
+          "place": "大野口",
+          "bookSources": [
+            "美濃の昔話"
+          ],
+          "bookPage": 144,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "22000",
+      "name": "静岡県",
+      "bookPages": [
+        146,
+        151
+      ],
+      "imagePages": [
+        151,
+        156
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "羽衣（天人女房）",
+          "place": "静岡市清水区",
+          "bookSources": [
+            "駿河国風土記"
+          ],
+          "bookPage": 147,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "しっぺい太郎（猿神退治）",
+          "place": "磐田市",
+          "bookSources": [
+            "民話の手帳"
+          ],
+          "bookPage": 148,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猫檀家",
+          "place": "浜松市天竜区水窪町",
+          "bookSources": [
+            "みさくぼの民話"
+          ],
+          "bookPage": 148,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "大きい歌・小さい歌",
+          "place": null,
+          "bookSources": [
+            "伊豆昔話集"
+          ],
+          "bookPage": 148,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "浄蓮の滝の女郎蜘蛛（賢淵）",
+          "place": "伊豆",
+          "bookSources": [
+            "伊豆伝説集"
+          ],
+          "bookPage": 148,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "かぐや姫",
+          "place": "富士市比奈",
+          "bookSources": [
+            "皇国地誌編輯",
+            "静岡県の歴史散歩"
+          ],
+          "bookPage": 149,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "嫁田",
+          "place": "掛川市",
+          "bookSources": [
+            "静岡県伝説昔話集",
+            "民話の手帖"
+          ],
+          "bookPage": 149,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "遠州七不思議",
+          "place": "御前崎市佐倉、掛川市、浜松市天竜区春野町",
+          "bookSources": [
+            "遠州七不思議"
+          ],
+          "bookPage": 150,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "23000",
+      "name": "愛知県",
+      "bookPages": [
+        152,
+        157
+      ],
+      "imagePages": [
+        157,
+        162
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "もろぞ恐ろしや",
+          "place": "設楽町",
+          "bookSources": [
+            "愛知県北設楽地方の生活文化昔話集資料編"
+          ],
+          "bookPage": 153,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "竜宮でもらった玉手箱",
+          "place": "蒲郡市",
+          "bookSources": [
+            "三河の民話"
+          ],
+          "bookPage": 154,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "大石さま",
+          "place": "須佐・豊浜",
+          "bookSources": [
+            "南知多の昔ばなし"
+          ],
+          "bookPage": 155,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "犬頭の白糸",
+          "place": "矢作の里（岡崎市）・豊川市",
+          "bookSources": [
+            "矢作の里"
+          ],
+          "bookPage": 155,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "浄瑠璃姫",
+          "place": "岡崎市（矢作の里）",
+          "bookSources": [
+            "愛知県伝説集(増補)"
+          ],
+          "bookPage": 156,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "五月の節句にのぼりは立てぬ",
+          "place": "瀬戸（宮脇）・長久手市",
+          "bookSources": [
+            "尾張の民話"
+          ],
+          "bookPage": 156,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "24000",
+      "name": "三重県",
+      "bookPages": [
+        158,
+        163
+      ],
+      "imagePages": [
+        163,
+        168
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "三井寺の鐘",
+          "place": "志摩",
+          "bookSources": [
+            "鳥羽志摩の民俗",
+            "日本昔話事典"
+          ],
+          "bookPage": 159,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "取っつく引っつく",
+          "place": "桑名",
+          "bookSources": [
+            "伊勢・志摩の民話",
+            "日本昔話通観15"
+          ],
+          "bookPage": 160,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "徐福伝説",
+          "place": "熊野",
+          "bookSources": [
+            "徐福論―いまを生きる伝説―"
+          ],
+          "bookPage": 160,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "だんだらぼっち",
+          "place": "波切",
+          "bookSources": [
+            "伊勢・志摩の民話",
+            "生きている民俗探訪 三重"
+          ],
+          "bookPage": 161,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "蘇民将来と巨旦将来",
+          "place": "伊勢",
+          "bookSources": [
+            "伊勢・志摩の民話",
+            "日本昔話事典"
+          ],
+          "bookPage": 162,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "25000",
+      "name": "滋賀県",
+      "bookPages": [
+        164,
+        169
+      ],
+      "imagePages": [
+        169,
+        174
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "姥捨山",
+          "place": "長浜市、米原市、甲賀市、高島市、愛荘町、竜王町",
+          "bookSources": [
+            "西浅井むかし話",
+            "米原町むかし話"
+          ],
+          "bookPage": 165,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇女房",
+          "place": "近江八幡市、米原市",
+          "bookSources": [
+            "近江むかし話",
+            "伊吹町の民話"
+          ],
+          "bookPage": 166,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "千足狼",
+          "place": "長浜市余呉町、長浜市塩津浜、高島市、高島市マキノ町、柳ヶ瀬、海津",
+          "bookSources": [
+            "滋賀県湖北昔話集",
+            "余呉の伝説",
+            "マキノのむかしばなし"
+          ],
+          "bookPage": 166,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猿婿入り",
+          "place": null,
+          "bookSources": [
+            "滋賀県長浜昔話集"
+          ],
+          "bookPage": 166,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "団子爺",
+          "place": "甲賀市、竜王町、愛荘町",
+          "bookSources": [
+            "近江竜王町の昔話",
+            "近江愛知川町の昔話"
+          ],
+          "bookPage": 167,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "琵琶湖と富士山",
+          "place": "日野町中山、野洲市",
+          "bookSources": [
+            "続近江むかし話"
+          ],
+          "bookPage": 167,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "阿曽津婆",
+          "place": "阿曽津、堅田、長浜市",
+          "bookSources": [
+            "高月町のむかし話",
+            "地震で沈んだ湖底の村"
+          ],
+          "bookPage": 168,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "愛知川の竜",
+          "place": "五個荘、東近江市萱尾",
+          "bookSources": [
+            "近江愛知川町の昔話",
+            "八日市のむかし話",
+            "湖国夜話"
+          ],
+          "bookPage": 168,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "26000",
+      "name": "京都府",
+      "bookPages": [
+        170,
+        175
+      ],
+      "imagePages": [
+        175,
+        180
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "蟹満寺縁起",
+          "place": "木津川市山城町綺田、山城国久世郡",
+          "bookSources": [
+            "今昔物語集 巻16",
+            "京都の伝説 乙訓・南山城を歩く"
+          ],
+          "bookPage": 171,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "舌切り雀",
+          "place": "京丹後市丹後町尾和",
+          "bookSources": [
+            "日本昔話通観28 昔話タイプ・インデックス",
+            "ふるさとの民話―丹後町の昔話―"
+          ],
+          "bookPage": 171,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "竹切り爺",
+          "place": "与謝郡伊根町本坂",
+          "bookSources": [
+            "日本昔話通観14 京都",
+            "丹後伊根の昔話 京都府与謝郡伊根町"
+          ],
+          "bookPage": 172,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "愚か村話",
+          "place": "綾部市黒谷、船井郡和知町中、京丹後市弥栄町野間、京丹後市網野町切畑",
+          "bookSources": [
+            "日本昔話事典",
+            "丹波和知の昔話―京都府船井郡和知町―",
+            "日本昔話通観14 京都"
+          ],
+          "bookPage": 172,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "丹波の始まり",
+          "place": "亀岡市、南丹市",
+          "bookSources": [
+            "京都 丹波・丹後の伝説",
+            "日本伝説大系8 北近畿編",
+            "京都の伝説 丹波を歩く",
+            "口丹波口碑集"
+          ],
+          "bookPage": 173,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "浦島太郎",
+          "place": "与謝郡伊根町本庄浜、京丹後市網野町",
+          "bookSources": [
+            "延喜式神名帳",
+            "万葉集 巻9",
+            "日本書紀",
+            "丹後国風土記逸文",
+            "御伽草子",
+            "丹哥府志",
+            "日本伝説大系8 北近畿編",
+            "京都の伝説 丹後を歩く"
+          ],
+          "bookPage": 173,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "足跡池",
+          "place": "乙訓郡旧大谷新田村（京都市西京区大枝西長町）、京都市右京区嵯峨",
+          "bookSources": [
+            "ダイダラ坊の足跡",
+            "都花月名所",
+            "京城勝覧",
+            "都名所図会",
+            "ひげとちょんまげ 生きている映画史"
+          ],
+          "bookPage": 174,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "蛸薬師",
+          "place": "京都市中京区新京極東側町",
+          "bookSources": [
+            "京都の伝説 洛中・洛外を歩く",
+            "蛸",
+            "新京極今昔話 その1"
+          ],
+          "bookPage": 174,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "27000",
+      "name": "大阪府",
+      "bookPages": [
+        176,
+        180
+      ],
+      "imagePages": [
+        181,
+        185
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "藁しべ長者",
+          "place": null,
+          "bookSources": [
+            "浪速の昔話",
+            "今昔物語集",
+            "宇治拾遺物語",
+            "古本説話集"
+          ],
+          "bookPage": 177,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鳥呑爺",
+          "place": null,
+          "bookSources": [
+            "浪速の昔話"
+          ],
+          "bookPage": 178,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "蟻通明神",
+          "place": "泉南郡長滝村（現・泉佐野市長滝）",
+          "bookSources": [
+            "枕草子",
+            "親棄山",
+            "村と学童",
+            "法苑珠林",
+            "雑宝蔵経",
+            "祖庭事苑",
+            "広益俗説弁",
+            "河社",
+            "東湖随筆"
+          ],
+          "bookPage": 178,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "長良橋人柱",
+          "place": "豊能郡垂水村",
+          "bookSources": [
+            "摂陽群談",
+            "摂津名所図絵",
+            "河内名所図絵",
+            "上方"
+          ],
+          "bookPage": 179,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "山蔭中納言",
+          "place": "穂積村（現・高槻市）",
+          "bookSources": [
+            "今昔物語集",
+            "大阪の伝説"
+          ],
+          "bookPage": 179,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "鉢かづき",
+          "place": "河内国交野",
+          "bookSources": [
+            "御伽草子"
+          ],
+          "bookPage": 180,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "茨木童子",
+          "place": "茨木村、摂津国",
+          "bookSources": [
+            "摂陽群談",
+            "茨木市史",
+            "平家物語",
+            "謡曲",
+            "御伽草子"
+          ],
+          "bookPage": 180,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "28000",
+      "name": "兵庫県",
+      "bookPages": [
+        181,
+        186
+      ],
+      "imagePages": [
+        186,
+        191
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "舌切雀",
+          "place": "美方町新屋",
+          "bookSources": [
+            "但馬昔話集"
+          ],
+          "bookPage": 182,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "隣の寝太郎",
+          "place": "氷上郡柏原",
+          "bookSources": [
+            "旅と伝説"
+          ],
+          "bookPage": 183,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "横行の爺",
+          "place": "養父郡大屋町横行",
+          "bookSources": [
+            "但馬昔話集",
+            "故郷七十年"
+          ],
+          "bookPage": 184,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "飾磨のかちん染め",
+          "place": "姫路",
+          "bookSources": [
+            "伝説の兵庫県",
+            "播磨鑑"
+          ],
+          "bookPage": 184,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "件の話",
+          "place": null,
+          "bookSources": [
+            "民話の炉ばた"
+          ],
+          "bookPage": 185,
+          "caution": true,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "29000",
+      "name": "奈良県",
+      "bookPages": [
+        187,
+        192
+      ],
+      "imagePages": [
+        192,
+        197
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "雀孝行",
+          "place": "五條市、旧月ヶ瀬村、曽爾村、吉野郡",
+          "bookSources": [
+            "紀伊半島の昔話",
+            "東吉野の民話",
+            "十津川村の昔話"
+          ],
+          "bookPage": 188,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "山姥あの話",
+          "place": "吉野郡野迫川村、香芝町",
+          "bookSources": [
+            "近畿民俗",
+            "昔話―研究と資料―"
+          ],
+          "bookPage": 189,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "狼の玉",
+          "place": "北葛城郡広陵町、旧大塔村、吉野郡",
+          "bookSources": [
+            "近畿民俗",
+            "吉野西奥民俗採訪録",
+            "昔話覚書",
+            "九二歳の語り手松本智恵子"
+          ],
+          "bookPage": 189,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鳥食い婆",
+          "place": "吉野郡下北山村",
+          "bookSources": [
+            "奈良県吉野郡昔話集",
+            "下北山村の昔話",
+            "紀伊半島の昔話",
+            "日本昔話事典"
+          ],
+          "bookPage": 190,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "良弁杉",
+          "place": "奈良",
+          "bookSources": [
+            "大和の民話 奈良市編",
+            "奈良伝説探訪"
+          ],
+          "bookPage": 190,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "天狗の石合戦",
+          "place": "山添村、奈良市",
+          "bookSources": [
+            "奈良市民間説話調査報告書",
+            "やまぞえ双書2 村の語りべ"
+          ],
+          "bookPage": 190,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "三輪山",
+          "place": "桜井市三輪、吉野郡",
+          "bookSources": [
+            "大和の伝説",
+            "古事記",
+            "野迫川村史",
+            "十津川村の昔話",
+            "奈良県吉野郡大塔村の昔話",
+            "野迫川村の昔話"
+          ],
+          "bookPage": 191,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "伯母峯の一本足",
+          "place": "吉野郡",
+          "bookSources": [
+            "大和の伝説",
+            "奈良県吉野郡昔話集",
+            "川上村の昔話"
+          ],
+          "bookPage": 191,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "30000",
+      "name": "和歌山県",
+      "bookPages": [
+        193,
+        198
+      ],
+      "imagePages": [
+        198,
+        203
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "鴨取り権兵衛",
+          "place": "すさみ町",
+          "bookSources": [
+            "桃山の民話",
+            "紀伊半島の昔話"
+          ],
+          "bookPage": 194,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "芋掘り長者",
+          "place": "日高郡中津村、有田郡広川町",
+          "bookSources": [
+            "日本昔話通観15",
+            "南紀土俗資料"
+          ],
+          "bookPage": 195,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "水ひょろ",
+          "place": null,
+          "bookSources": [
+            "熊野・中辺路の民話"
+          ],
+          "bookPage": 195,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "鯨のお礼",
+          "place": "串本町",
+          "bookSources": [
+            "紀州 民話の旅"
+          ],
+          "bookPage": 196,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "狼報恩",
+          "place": "すさみ町大附",
+          "bookSources": [
+            "紀伊半島の昔話"
+          ],
+          "bookPage": 196,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "31000",
+      "name": "鳥取県",
+      "bookPages": [
+        199,
+        203
+      ],
+      "imagePages": [
+        204,
+        208
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": false
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "旅人馬",
+          "place": "智頭町",
+          "bookSources": [
+            "山陰の民話とわらべ歌"
+          ],
+          "bookPage": 200,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蟹のふんどし",
+          "place": "さじ",
+          "bookSources": [
+            "復刻 佐治谷のむかしばなし"
+          ],
+          "bookPage": 200,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鳩と蟻",
+          "place": null,
+          "bookSources": [
+            "因幡智頭の昔話"
+          ],
+          "bookPage": 201,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "湖山長者",
+          "place": "鳥取市湖山町",
+          "bookSources": [
+            "ふるさとの民話6 鳥取県西部編"
+          ],
+          "bookPage": 201,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "打吹山の天女",
+          "place": "倉吉市",
+          "bookSources": [
+            "ふるさとの民話5 鳥取県中部編"
+          ],
+          "bookPage": 202,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "大山の背比べ",
+          "place": null,
+          "bookSources": [
+            "日本の伝説47 鳥取の伝説"
+          ],
+          "bookPage": 202,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "32000",
+      "name": "島根県",
+      "bookPages": [
+        204,
+        208
+      ],
+      "imagePages": [
+        211,
+        215
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "竹切り爺",
+          "place": "仁多郡奥出雲町竹崎",
+          "bookSources": [
+            "日本昔話通観18 島根",
+            "日本昔話通観 島根"
+          ],
+          "bookPage": 205,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鼠の浄土",
+          "place": "隠岐郡知夫村薄毛",
+          "bookSources": [
+            "日本昔話通観18 島根",
+            "山陰の口承文芸論"
+          ],
+          "bookPage": 206,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": "松江市八束町",
+          "bookSources": [
+            "山陰の口承文芸論"
+          ],
+          "bookPage": 206,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "古屋の漏り",
+          "place": "大田市静間町",
+          "bookSources": [
+            "日本昔話通観18 島根"
+          ],
+          "bookPage": 207,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "弁慶森と弁慶島",
+          "place": "松江市長海町",
+          "bookSources": [
+            "出雲隠岐の伝説"
+          ],
+          "bookPage": 207,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "菅原道真",
+          "place": "松江市宍道町上来待",
+          "bookSources": [
+            "島根県口碑伝説集"
+          ],
+          "bookPage": 208,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "33000",
+      "name": "岡山県",
+      "bookPages": [
+        209,
+        213
+      ],
+      "imagePages": [
+        216,
+        220
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": "岡山市",
+          "bookSources": [
+            "なんと昔があったげな 上"
+          ],
+          "bookPage": 210,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "取っ付く引っ付く",
+          "place": null,
+          "bookSources": [
+            "なんと昔があったげな 上",
+            "奥備中の昔話"
+          ],
+          "bookPage": 211,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "鼠浄土",
+          "place": null,
+          "bookSources": [
+            "なんと昔があったげな 上"
+          ],
+          "bookPage": 211,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "狼報恩",
+          "place": null,
+          "bookSources": [
+            "なんと昔があったげな 上",
+            "奥備中の昔話"
+          ],
+          "bookPage": 211,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "佐治谷話",
+          "place": "鳥取県佐治村（現・鳥取市）",
+          "bookSources": [
+            "岡山の民話"
+          ],
+          "bookPage": 212,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "猿神退治",
+          "place": "津山市",
+          "bookSources": [
+            "今昔物語集"
+          ],
+          "bookPage": 212,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "玄賓僧都",
+          "place": "新見市",
+          "bookSources": [
+            "隠徳のひじり玄賓僧都の伝説"
+          ],
+          "bookPage": 212,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "犬島",
+          "place": "岡山市",
+          "bookSources": [
+            "岡山の伝説"
+          ],
+          "bookPage": 212,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "後醍醐天皇",
+          "place": "美作市、真庭市、勝央町、美咲町、津山市、新見市",
+          "bookSources": [
+            "岡山県大佐町の後醍醐天皇伝説"
+          ],
+          "bookPage": 213,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "34000",
+      "name": "広島県",
+      "bookPages": [
+        214,
+        219
+      ],
+      "imagePages": [
+        221,
+        226
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "浦島太郎",
+          "place": "尾道（三成地区）・福山市",
+          "bookSources": [
+            "尾道の民話・伝説"
+          ],
+          "bookPage": 215,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "猫と南瓜",
+          "place": "山県郡豊平町川迫・三原市沼田東",
+          "bookSources": [
+            "芸備昔話集"
+          ],
+          "bookPage": 215,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "ほら比べ―三次が商売の町として繁盛したわけ",
+          "place": "三次市",
+          "bookSources": [
+            "採訪記録 ひろしまの民話 第1集"
+          ],
+          "bookPage": 216,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "竹伐り爺",
+          "place": "神石郡・佐伯郡大柿町・福山市鞆町",
+          "bookSources": [
+            "芸備昔話集"
+          ],
+          "bookPage": 216,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "大歳の客",
+          "place": "尾道・旧御調郡久井町（現・三原市）",
+          "bookSources": [
+            "芸備昔話集"
+          ],
+          "bookPage": 217,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "清盛の日招き",
+          "place": "宮島・呉市・倉橋島",
+          "bookSources": [
+            "日本伝説大系10 山陽"
+          ],
+          "bookPage": 217,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "松虫鈴虫",
+          "place": "生口島",
+          "bookSources": [
+            "瀬戸内海の十字路せとだ"
+          ],
+          "bookPage": 218,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "御袖天満宮の由来",
+          "place": "尾道市・向島",
+          "bookSources": [
+            "尾道の民話・伝説"
+          ],
+          "bookPage": 218,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "35000",
+      "name": "山口県",
+      "bookPages": [
+        220,
+        225
+      ],
+      "imagePages": [
+        227,
+        232
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "三年寝太郎",
+          "place": "厚狭",
+          "bookSources": [
+            "ながとの民話",
+            "風土注進案"
+          ],
+          "bookPage": 221,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "耳なし芳一",
+          "place": null,
+          "bookSources": [
+            "ふるさと叢書Ⅱ 周防長門の伝説",
+            "怪談",
+            "臥遊奇談",
+            "御伽物語"
+          ],
+          "bookPage": 222,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "まぁだまだわからん",
+          "place": "熊毛町勝間",
+          "bookSources": [
+            "周防・長門の民話 第1集"
+          ],
+          "bookPage": 222,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "なまこにまけた鯨",
+          "place": "北浦（下関市北部、長門、萩市）",
+          "bookSources": [
+            "周防・長門の民話 第1集"
+          ],
+          "bookPage": 223,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "吉吾ばなし",
+          "place": "長門地方",
+          "bookSources": [
+            "ふるさと豊北の伝説と昔話 第2集浜出祭特集"
+          ],
+          "bookPage": 223,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "白狐の湯",
+          "place": "山口市湯田",
+          "bookSources": [
+            "山口の伝説"
+          ],
+          "bookPage": 224,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "般若姫物語",
+          "place": "柳井市平生町、大畠瀬戸、周防大島町東三浦",
+          "bookSources": [
+            "満野長者旧記"
+          ],
+          "bookPage": 224,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "36000",
+      "name": "徳島県",
+      "bookPages": [
+        226,
+        231
+      ],
+      "imagePages": [
+        233,
+        238
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": false
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "あめご三貫目",
+          "place": "名頃",
+          "bookSources": [
+            "あめご八の昔話"
+          ],
+          "bookPage": 227,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": null,
+          "bookSources": [
+            "あめご八の昔話",
+            "新・桃太郎の誕生",
+            "郷土研究",
+            "徳島県井内谷昔話集"
+          ],
+          "bookPage": 228,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "鯖大師",
+          "place": "海部郡牟岐町・鯖瀬村",
+          "bookSources": [
+            "阿波名所図会"
+          ],
+          "bookPage": 229,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "鳴門の渦潮",
+          "place": "鳴門・撫養の里",
+          "bookSources": [
+            "阿波名所図会",
+            "かさぬ草紙",
+            "謡曲末百番"
+          ],
+          "bookPage": 229,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "旗山の義経",
+          "place": "小松島市芝生・吉野川市山川町",
+          "bookSources": [
+            "平家物語",
+            "阿波のタヌキあれこれ!?"
+          ],
+          "bookPage": 230,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "37000",
+      "name": "香川県",
+      "bookPages": [
+        232,
+        237
+      ],
+      "imagePages": [
+        239,
+        244
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "ふぐとひらめ",
+          "place": "粟島",
+          "bookSources": [
+            "日本の昔話12 東瀬戸内の昔話"
+          ],
+          "bookPage": 233,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "桃太郎",
+          "place": "佐柳島、三豊市、高松市（鬼無・女木島）",
+          "bookSources": [
+            "佐柳島志々島昔話集",
+            "日本の民話5 讃岐の民話",
+            "西讃岐地方昔話集"
+          ],
+          "bookPage": 233,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "手なし娘",
+          "place": "仲多度郡多度津町、丸亀市",
+          "bookSources": [
+            "西讃岐地方昔話集"
+          ],
+          "bookPage": 235,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "玉取姫",
+          "place": "さぬき市志度町",
+          "bookSources": [
+            "寺院縁起と他界"
+          ],
+          "bookPage": 235,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "阿波と讃岐と大阪の人",
+          "place": "綾川町",
+          "bookSources": [
+            "西讃岐地方昔話集"
+          ],
+          "bookPage": 236,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "讃岐の狸",
+          "place": "屋島、高松市番町、佐柳島",
+          "bookSources": [
+            "讃岐丸亀地方の伝承",
+            "東讃岐昔話集",
+            "讃岐伝説玩具",
+            "讃岐民俗稿本",
+            "讃岐の民話",
+            "侯えばくばく"
+          ],
+          "bookPage": 236,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "満濃池の竜",
+          "place": "満濃池",
+          "bookSources": [
+            "今昔物語集",
+            "讃岐の伝説"
+          ],
+          "bookPage": 237,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "38000",
+      "name": "愛媛県",
+      "bookPages": [
+        238,
+        243
+      ],
+      "imagePages": [
+        245,
+        250
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "トッポ話",
+          "place": "南宇和郡御荘町、北宇和郡津島町、南宇和郡城辺町",
+          "bookSources": [
+            "愛媛県史 民俗 下"
+          ],
+          "bookPage": 239,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "幽霊和尚（子育て幽霊）",
+          "place": "西宇和郡保内町、今治市、松山市、南宇和郡城辺町太場、南宇和郡城辺町西柳、大三島",
+          "bookSources": [
+            "日本伝説大系12"
+          ],
+          "bookPage": 239,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "犬の足",
+          "place": "愛媛県上浮穴郡、西宇和郡保内町",
+          "bookSources": [
+            "初音草噺大鑑",
+            "日本昔話通観 22 愛媛・高知"
+          ],
+          "bookPage": 240,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "衛門三郎と弘法大師",
+          "place": "道後温泉、石手寺、荏原郷",
+          "bookSources": [
+            "愛媛県史 民俗 下"
+          ],
+          "bookPage": 240,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "大森彦七と鬼女",
+          "place": "西条市、今治市、伊予郡砥部町、松前",
+          "bookSources": [
+            "太平記",
+            "伊予路の伝説"
+          ],
+          "bookPage": 241,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "水軍の母・和気姫",
+          "place": "松山市興居島、大三島",
+          "bookSources": [
+            "予章記",
+            "尾道市立大学日本文学論叢"
+          ],
+          "bookPage": 241,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "39000",
+      "name": "高知県",
+      "bookPages": [
+        244,
+        249
+      ],
+      "imagePages": [
+        251,
+        256
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "播磨糸長",
+          "place": "土佐市、吾川郡池川町",
+          "bookSources": [
+            "猿の生肝―土佐の昔話―",
+            "土佐の昔話"
+          ],
+          "bookPage": 245,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "山の神と乙姫さま",
+          "place": null,
+          "bookSources": [
+            "土佐とんと昔―高知県の伝説と昔話―",
+            "土佐昔話集",
+            "東祖谷昔話集"
+          ],
+          "bookPage": 246,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "泰作話",
+          "place": "幡多郡大月町",
+          "bookSources": [
+            "土佐昔話集"
+          ],
+          "bookPage": 246,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "七人みさき",
+          "place": "幡多郡宿毛、高岡郡久礼",
+          "bookSources": [
+            "土佐の伝説"
+          ],
+          "bookPage": 247,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "横波三里の海坊主",
+          "place": "土佐市宇佐",
+          "bookSources": [
+            "土佐奇談実話集"
+          ],
+          "bookPage": 247,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "40000",
+      "name": "福岡県",
+      "bookPages": [
+        250,
+        254
+      ],
+      "imagePages": [
+        257,
+        261
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": false,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "歌い骸骨",
+          "place": "筑前",
+          "bookSources": [
+            "福岡の民話"
+          ],
+          "bookPage": 251,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "ツガニの恩返し",
+          "place": "筑後、三池山",
+          "bookSources": [
+            "福岡の民話"
+          ],
+          "bookPage": 251,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "吉五の話／福間の又兵衛",
+          "place": "豊前、筑前",
+          "bookSources": [
+            "福岡昔話集"
+          ],
+          "bookPage": 252,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "寒田噺／野間話",
+          "place": "築上郡築上町寒田、宗像郡",
+          "bookSources": [
+            "福岡の民話"
+          ],
+          "bookPage": 252,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "神功皇后伝説",
+          "place": "糸島市、宗像市、甘木市、朝倉市、築上郡、朝倉郡三輪町、福岡市、宇美市、筑紫郡、粕屋郡",
+          "bookSources": [
+            "豊国筑紫路の伝説"
+          ],
+          "bookPage": 252,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "菅原道真伝説",
+          "place": "北九州市、福岡市、築城町、筑紫野市",
+          "bookSources": [
+            "豊国筑紫野の伝説"
+          ],
+          "bookPage": 253,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "三池長者",
+          "place": "久留米市、朝倉郡、三井郡",
+          "bookSources": [
+            "筑紫野民譚集"
+          ],
+          "bookPage": 253,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "41000",
+      "name": "佐賀県",
+      "bookPages": [
+        255,
+        260
+      ],
+      "imagePages": [
+        262,
+        267
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "潮水鳥の親不孝",
+          "place": "佐賀市諸富町、川副町、東与賀町、久保田町、小城市芦刈町",
+          "bookSources": [
+            "新佐賀市の民話"
+          ],
+          "bookPage": 256,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "継子と尺八",
+          "place": null,
+          "bookSources": [
+            "大和町の民話"
+          ],
+          "bookPage": 257,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "初歩き",
+          "place": null,
+          "bookSources": [
+            "日本昔話大成",
+            "蒲原タツエ媼の語る843話"
+          ],
+          "bookPage": 257,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "子育て幽霊",
+          "place": "佐賀市周辺部",
+          "bookSources": [
+            "鳥栖の口承文芸"
+          ],
+          "bookPage": 258,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "泥鰌汁（勘右衛門話）",
+          "place": "唐津市、太良町、みやき町",
+          "bookSources": [
+            "厳木の民話"
+          ],
+          "bookPage": 258,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "三谷城の松",
+          "place": "杵島山",
+          "bookSources": [
+            "蒲原タツエ媼の語る843話"
+          ],
+          "bookPage": 258,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "徐福伝説",
+          "place": "佐賀市諸富町、佐賀市金立町",
+          "bookSources": [
+            "諸富の民話"
+          ],
+          "bookPage": 259,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "松浦佐用姫伝説",
+          "place": "呼子の加部島、伊万里市山代地区",
+          "bookSources": [
+            "Web版 佐賀の昔話",
+            "肥前国風土記"
+          ],
+          "bookPage": 259,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "42000",
+      "name": "長崎県",
+      "bookPages": [
+        261,
+        266
+      ],
+      "imagePages": [
+        268,
+        273
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "難題婿",
+          "place": null,
+          "bookSources": [
+            "島原半島昔話集",
+            "日本昔話名彙"
+          ],
+          "bookPage": 262,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "食わず女房",
+          "place": null,
+          "bookSources": [
+            "くったんじじいの話"
+          ],
+          "bookPage": 263,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇女房",
+          "place": "深江村",
+          "bookSources": [
+            "島原半島昔話集"
+          ],
+          "bookPage": 263,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "「きんぷくりん」と「かんぷくりん」",
+          "place": null,
+          "bookSources": [
+            "全国昔話資料集成21 島原半島昔話集",
+            "醒睡笑"
+          ],
+          "bookPage": 264,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "長崎の魚石",
+          "place": "長崎",
+          "bookSources": [
+            "長安の春",
+            "日本昔話 上"
+          ],
+          "bookPage": 264,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "水蜘蛛",
+          "place": "箱崎村",
+          "bookSources": [
+            "吉野秀政説話集",
+            "山口麻太郎著作集1 説話篇",
+            "今昔物語",
+            "宇治拾遺物語"
+          ],
+          "bookPage": 264,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "鯖腐れ石",
+          "place": "浦上・時津町",
+          "bookSources": [
+            "長崎県郷土誌"
+          ],
+          "bookPage": 265,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "43000",
+      "name": "熊本県",
+      "bookPages": [
+        267,
+        272
+      ],
+      "imagePages": [
+        274,
+        279
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "猿とがにゃの餅争い",
+          "place": null,
+          "bookSources": [],
+          "bookPage": 268,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "彦一のがらっぱ釣り",
+          "place": "八代市出町",
+          "bookSources": [
+            "肥後の昔話"
+          ],
+          "bookPage": 269,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "子を殺してその胃袋を割いて見せた武士の話",
+          "place": null,
+          "bookSources": [
+            "肥後民話集"
+          ],
+          "bookPage": 270,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "木原山に何故九十九も谷があるかの話",
+          "place": null,
+          "bookSources": [
+            "肥後民話集"
+          ],
+          "bookPage": 270,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "尾藤金じゃあどん",
+          "place": null,
+          "bookSources": [
+            "肥後の笑話"
+          ],
+          "bookPage": 271,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "44000",
+      "name": "大分県",
+      "bookPages": [
+        273,
+        278
+      ],
+      "imagePages": [
+        280,
+        285
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "吉四六話",
+          "place": "臼杵市野津、国東半島、中津",
+          "bookSources": [
+            "全国昔話資料集成17 大分昔話集"
+          ],
+          "bookPage": 274,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇婿入り（苧環）",
+          "place": "大野市緒方、臼杵市深田",
+          "bookSources": [
+            "平家物語"
+          ],
+          "bookPage": 275,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "亀の報恩",
+          "place": null,
+          "bookSources": [
+            "大分昔話集",
+            "日本昔話通観23"
+          ],
+          "bookPage": 276,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "浮島伝説",
+          "place": "姫島",
+          "bookSources": [
+            "豊後伝説集増補",
+            "三国遺事"
+          ],
+          "bookPage": 276,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "炭焼き長者",
+          "place": "臼杵市深田、三重町",
+          "bookSources": [
+            "臼杵博識史"
+          ],
+          "bookPage": 276,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "朝日長者",
+          "place": "九重、野上村奥双石",
+          "bookSources": [
+            "大分県郷土伝説及民話"
+          ],
+          "bookPage": 277,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "瓜生島伝説",
+          "place": null,
+          "bookSources": [
+            "大分の伝説",
+            "母の昔話"
+          ],
+          "bookPage": 278,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "45000",
+      "name": "宮崎県",
+      "bookPages": [
+        279,
+        284
+      ],
+      "imagePages": [
+        286,
+        291
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": false,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "龍宮のみやげ",
+          "place": "西都市、宮崎市",
+          "bookSources": [
+            "塩吹き臼"
+          ],
+          "bookPage": 280,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "姥捨て山",
+          "place": "北郷町",
+          "bookSources": [
+            "日向民俗22・23"
+          ],
+          "bookPage": 281,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "すねこ太郎",
+          "place": "西都市",
+          "bookSources": [
+            "塩吹き臼"
+          ],
+          "bookPage": 281,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "千石岩と鬼岩",
+          "place": "えびの市",
+          "bookSources": [
+            "えびの市史"
+          ],
+          "bookPage": 282,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "法華嶽の薬師と和泉式部",
+          "place": "東諸県郡国富町、八代村、宮崎市佐土原鹿野田村",
+          "bookSources": [
+            "日向の伝説"
+          ],
+          "bookPage": 283,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "46000",
+      "name": "鹿児島県",
+      "bookPages": [
+        285,
+        290
+      ],
+      "imagePages": [
+        292,
+        297
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "天人女房",
+          "place": "徳之島",
+          "bookSources": [
+            "徳之島の昔話",
+            "奄美大島昔話集",
+            "日本昔話通観25 鹿児島"
+          ],
+          "bookPage": 286,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "食わず女房",
+          "place": "甑島",
+          "bookSources": [
+            "甑島昔話集"
+          ],
+          "bookPage": 287,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "小島の暗河",
+          "place": "徳之島小島",
+          "bookSources": [
+            "徳之島の昔話"
+          ],
+          "bookPage": 289,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "areaCode": "47000",
+      "name": "沖縄県",
+      "bookPages": [
+        291,
+        296
+      ],
+      "imagePages": [
+        298,
+        303
+      ],
+      "headingsInOcr": {
+        "mukashibanashi": true,
+        "legend": true
+      },
+      "visualCheck": {
+        "required": true,
+        "checkedAt": null
+      },
+      "stories": [
+        {
+          "kind": "mukashibanashi",
+          "title": "天人女房",
+          "place": null,
+          "bookSources": [
+            "中山世鑑",
+            "中山世譜",
+            "球陽"
+          ],
+          "bookPage": 292,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "蛇聟入",
+          "place": "宮古島",
+          "bookSources": [],
+          "bookPage": 293,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "大歳の客",
+          "place": "石垣島川平の久場川（上の村）",
+          "bookSources": [],
+          "bookPage": 293,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "絵姿女房",
+          "place": "首里のアンニャ（安仁屋）村",
+          "bookSources": [],
+          "bookPage": 294,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "mukashibanashi",
+          "title": "産神問答",
+          "place": null,
+          "bookSources": [],
+          "bookPage": 294,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "白銀堂",
+          "place": "糸満市",
+          "bookSources": [
+            "遺老説伝"
+          ],
+          "bookPage": 294,
+          "caution": false,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "赤犬子",
+          "place": "読谷村楚辺、津堅島",
+          "bookSources": [
+            "おもろさうし",
+            "琉歌百控"
+          ],
+          "bookPage": 295,
+          "caution": true,
+          "status": "candidate"
+        },
+        {
+          "kind": "legend",
+          "title": "真玉橋の人柱伝説",
+          "place": "首里城から那覇港",
+          "bookSources": [],
+          "bookPage": 295,
+          "caution": false,
+          "status": "candidate"
+        }
+      ]
+    }
+  ]
+}

@@ -104,6 +104,7 @@ updated: 2026-12-15
 - **起票元** vault セッションからの依頼 (2026-12-20)
 - **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): トークン節約の振り分け。ページ範囲は決定的スクリプト (LLM なし)。いちばん重い画像約 120 枚の題名・伝承地・出典・ページの読み取りは、オーナーが Gemini のノートブックに PDF を入れて決まった JSON の形で出させる (Claude は画像を読まない。ノートブックは共有しない)。Claude は出てきた JSON を Schema・47 県の埋まり・ページが県の範囲内か・伝承地の地名がその頁の OCR に出るかの機械検査にかけるだけ。目視照合 (見出し欠落 12 県 + 地方ごと 1 県) は残す
 - **変更 (2026-12-20)** 2026-12-20 オーナー指示で着手
+- **観測 (2026-12-20)** 2026-12-20 段 0 済み (Drive stats47/参考文献/47都道府県・民話百科/2019年版・manifest 317 file・仕様書 46 §4.5)。段 1: 目次 (画像 p0005) で県の範囲を決め (本 p203 までは画像 = 本 + 5、p204 からは + 7。画像 209・210 は撮り直しの重複)、県ごとの PDF を NotebookLM「stats47: 民話百科 索引 (非公開)」に入れて題名を JSON で取り、索引 index.json (324 話・昔話 186・伝説 138・47 県とも両方あり・全話の頁が範囲内) を作った。北海道の 5 題は画像で一致を確認。残り: 目視対象 24 県 (OCR に見出しが無い県・地名が OCR で照合できない県・北海道と岩手) をオーナーが照合し visualCheck.checkedAt を埋める。確認用 HTML は手元の一時フォルダで作り直せる
 
 ### [MUSE-DRAFTS-INTAKE-01] Muse の照合済み原稿 4 本を contents/blog へ取り込み、照合・critic・公開前の検査を通して公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
@@ -137,6 +138,7 @@ updated: 2026-12-15
 - **完了条件**: 市区町村の財政のページに、照合済みの値からの推移の図が出て、localhost で 1 団体の値を原典と照らした記録がある。
 - **観測 (2026-12-19)** 2026-12-19 オーナー判断: 2022 年度までの図を先に出さず、LOCAL-FINANCE-METRICS-01 の取り込みが本番に入ってから、2024 年度までの照合済みの値で作る。
 - **観測 (2026-12-20)** 2026-12-20 実装を worktree ブランチへコミット (未 push・未デプロイ)。生成 packages/ranking/src/scripts/generate-city-finance-trend.ts → app/areas/<県>/cities/local-finance-trend.json (deploy-workers の exact manifest・sync-snapshots city-finance-trend に配線)。localhost (R2 中継) で /areas/01000/cities/01403/local-finance の図と、泊村 2020-2024 経常収支比率 39.4・46.8・44.5・47.8・52.8 が cities.json と一致することを確認。残り: 本番デプロイ後に本番の同ページで確認。類型の名前だけ public/finance-cards/cities の写しから引く (数値は読まない) ので、写しを消すなら類型の出どころを決める
+- **観測 (2026-12-20)** 2026-12-20 実装を develop に取り込んだ (a76867741)。派生ファイル app/areas/<県>/cities/local-finance-trend.json はデプロイのたびに作る配線 (deploy-workers.yml)。泊村の経常収支比率・八千代市の実質公債費比率・全国の中央値 91.5 が cities.json と一致。未決: 「同じ類型」の名前だけを照合していない写し public/finance-cards/cities の type から団体名で引いている (数値は読まない)。写しを消す前に類型の出どころを決める (ingest-settlement-card.mjs が読む類型を保存する案)。data-refresh の市区町村の範囲には生成を足していない。本番で 1 団体の図を確かめるのは次のデプロイの後
 
 ### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
@@ -1343,6 +1345,7 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19 ISR の保存版を消しても旧版が残る: purge-cdn.yml に isr_routes を足し (d1a5c7358)、県のランキング 2 ページの R2 の保存版を消した (run 50465815966・削除 2・失敗 0)。31 分後に Workers Cache を消し直しても (2 回目の run) 2 ページは x-nextjs-cache: HIT のまま「最新 2022年度」。@opennextjs/cloudflare 1.20.19 の regional-cache.js の putToCache は long-lived の控えの寿命を entry.value.revalidate (ランキングは 86400 秒) にし、控えに当たると store から読み直して控えを更新するだけで、store に無いときは控えを残す。purge-cdn.yml と open-next.config.ts の注記「控えは最大 30 分」は revalidate を持つページには当たらない。即時に出すにはデプロイで buildId を変えるしかない。直す候補: ① 注記の訂正 ② defaultLongLivedTtlSec ではなく revalidate が効くことを踏まえ、データの作り直しの後の反映をデプロイか revalidate の短縮に寄せるかを決める
 - **観測 (2026-12-20)** 2026-12-20 子エージェントの worktree で: metrics:regen-derived の最後の分析パックの段が e-Stat の STATUS=100 (appId が無い) で止まる。新しい worktree には apps/web・apps/admin の node_modules が無く、全体の type-check が環境の理由で落ちる。worktree で動かす子エージェントには、この 2 段を手元の作業ツリーで回す前提を brief に書く
 - **観測 (2026-12-20)** 2026-12-20 develop に入った別セッションのコミット 4c8e54be0 (feat(sns): X 地図 14 件の公開照合) で preflight:pr が 2 つ落ちる。① check-claude-boundary: packages/ops/src/sns/measure-x-pilot.mjs が .claude を 1 か所で読む ② 生の <details>: apps/admin/components/sns/x-pilot.tsx が 0 から 1。再現: npm run preflight:pr。作業中のセッションのファイルなので、この回では触らない。次のリリースの前に直す
+- **観測 (2026-12-20)** 2026-12-20 worktree で apps/web の tsc が TS2688 で落ちる原因: apps/web/tsconfig.json の typeRoots が ../../node_modules/@types 固定で、.claude/worktrees/* の入れ子では親の node_modules を辿れない (再現: worktree 内で cd apps/web && npx tsc --noEmit)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
