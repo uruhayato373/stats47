@@ -20,6 +20,7 @@ export * from "./municipalities/municipality-prefecture-ranking";
 export * from "./municipalities/prefecture-strip-groups";
 export * from "./municipalities/municipality-value-text";
 export * from "./municipalities/build-city-databooks";
+export * from "./municipalities/build-city-finance-trend";
 // home/featured.json 派生の pure helper (R2 非依存)。exporter と apps/web の dev 補完が共用する
 export {
   bakeHomeFeaturedItem,

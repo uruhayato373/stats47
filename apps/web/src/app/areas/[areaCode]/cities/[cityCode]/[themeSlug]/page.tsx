@@ -1,6 +1,6 @@
 import { notFound, permanentRedirect } from 'next/navigation';
 
-import { StatTile, StatTileGrid } from '@stats47/components';
+import { ChartLegend, StatTile, StatTileGrid } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
@@ -12,14 +12,15 @@ import {
 } from '@stats47/data-configs/geo-scope';
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from '@stats47/data-configs/geo-scope/scope-theme-map';
 import { formatUnitForDisplay } from '@stats47/data-configs/unit';
-import { buildMunicipalityPrefectureRanking, municipalityRankingDisplayTitle } from '@stats47/ranking';
+import { CITY_FINANCE_TREND_METRIC_KEYS, buildMunicipalityPrefectureRanking, municipalityRankingDisplayTitle, type CityFinanceTrendMetricKey } from '@stats47/ranking';
 
 import Link from '@/components/atoms/SiteLink';
 import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
-import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
+import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
+import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
 
@@ -113,11 +114,24 @@ export default async function CityThemePage({ params }: PageProps) {
     })
   );
   const metrics = loaded.filter((entry) => entry !== null);
+  // 財政の指標の推移 (照合した観測値から作った派生ファイル)。まだ無い県・町は図なしで値だけを出す
+  const trendKeys = new Set<string>(CITY_FINANCE_TREND_METRIC_KEYS);
+  const trend = metrics.some((metric) => trendKeys.has(metric.rankingKey)) ? await readCityFinanceTrend(areaCode) : null;
+  const trendViews = new Map(
+    metrics.flatMap(({ rankingKey }) => {
+      const view = trendKeys.has(rankingKey) ? cityFinanceTrendView(trend, cityCode, rankingKey as CityFinanceTrendMetricKey) : null;
+      return view ? [[rankingKey, view] as const] : [];
+    })
+  );
+  const trendType = trend?.cities[cityCode]?.type ?? null;
   const metricByKey = new Map(metrics.map((metric) => [metric.rankingKey, metric]));
   // 値のある指標だけを、市区町村テーマのまとまりに分ける。まとまりが 1 つのテーマは見出しを出さない (h1 と同じ意味になる)
   const groups = municipalityMetricGroupsForPrefectureTheme(theme.themeKey)
     .map((group) => ({ ...group, metrics: group.metricKeys.flatMap((key) => metricByKey.get(key) ?? []) }))
     .filter((group) => group.metrics.length > 0);
+  const trendGroupSlugs = new Set(
+    groups.filter((group) => group.metrics.some((metric) => trendViews.has(metric.rankingKey))).map((group) => group.slug)
+  );
   const prefectureCities = prefectureCityOptions(areaCode);
 
   return (
@@ -160,8 +174,25 @@ export default async function CityThemePage({ params }: PageProps) {
                 className="scroll-mt-16"
               >
                 {groups.length > 1 && <SectionHeader title={group.title} hideRule className="mb-0" />}
+                {trendGroupSlugs.has(group.slug) && (
+                  <>
+                    <ChartLegend
+                      items={[
+                        { label: context.cityShortName, color: 'hsl(var(--chart-1))', marker: 'line' },
+                        ...(trendType ? [{ label: cityFinanceTypeLabel(trendType), color: 'hsl(var(--muted-foreground))', marker: 'dashed-line' as const }] : []),
+                        { label: CITY_FINANCE_NATIONAL_LABEL, color: 'hsl(var(--muted-foreground))', marker: trendType ? ('dotted-line' as const) : ('dashed-line' as const) },
+                      ]}
+                      className="px-4"
+                    />
+                    <p className="px-4 text-xs text-muted-foreground">
+                      推移の線は 2020〜2024 年度の決算カードの値です。中央値は、その年度に値のある団体だけで数えています。
+                    </p>
+                  </>
+                )}
                 <StatTileGrid>
-                  {group.metrics.map(({ rankingKey, item, values, row, prefectureRank }) => (
+                  {group.metrics.map(({ rankingKey, item, values, row, prefectureRank }) => {
+                    const trendView = trendViews.get(rankingKey);
+                    return (
                     <StatTile
                       key={rankingKey}
                       label={
@@ -185,8 +216,14 @@ export default async function CityThemePage({ params }: PageProps) {
                       ]
                         .filter(Boolean)
                         .join('・')}
+                      chart={
+                        trendView ? (
+                          <CityFinanceTrendChart view={trendView} label={context.cityShortName} unit={formatUnitForDisplay(values.unit)} />
+                        ) : undefined
+                      }
                     />
-                  ))}
+                    );
+                  })}
                 </StatTileGrid>
               </PanelGrid>
             ))}

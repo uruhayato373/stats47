@@ -7,3 +7,4 @@ export {
   readMunicipalityRankingCommentary,
 } from './services/read-municipality-ranking';
 export { getComparableMunicipalityCodes, getSpecialWardCodes } from './services/special-ward-codes';
+export { readCityFinanceTrend } from './services/read-city-finance-trend';

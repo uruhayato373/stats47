@@ -102,6 +102,25 @@ describe('TrendChart referenceSeries', () => {
     expect(svg.getAttribute('aria-label')).toContain('破線は47都道府県の中央値');
   });
 
+  it('基準を 2 本渡すと、1 本目は破線・2 本目は点線で描き、読み上げに両方の名前を入れる', () => {
+    const { container } = render(
+      <TrendChart
+        axis="years"
+        points={[{ year: 2023, value: 10 }, { year: 2024, value: 11 }]}
+        referenceSeries={[
+          { label: '同じ類型の中央値', points: [{ year: 2023, value: 12 }, { year: 2024, value: 13 }] },
+          { label: '全国の中央値', points: [{ year: 2023, value: 30 }, { year: 2024, value: 31 }] },
+        ]}
+        label="泊村"
+      />,
+    );
+    const svg = container.querySelector('[data-chart="trend"]')!;
+    const lines = svg.querySelectorAll('[data-series="reference"]');
+    expect([...lines].map((line) => line.getAttribute('stroke-dasharray'))).toEqual(['4 3', '1.5 3']);
+    expect(Number(svg.getAttribute('data-domain-max'))).toBeGreaterThanOrEqual(31);
+    expect(svg.getAttribute('aria-label')).toContain('破線は同じ類型の中央値、点線は全国の中央値');
+  });
+
   it('基準を渡さなければ破線を描かない', () => {
     const { container } = render(
       <TrendChart axis="years" points={[{ year: 2023, value: 10 }, { year: 2024, value: 11 }]} label="兵庫県" />,
