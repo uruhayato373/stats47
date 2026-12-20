@@ -135,9 +135,14 @@ test(
       sns + 'check-x-post-budget.cjs',
       'exports.canSchedule=()=>({ok:true})'
     );
+    // 予約の道具はルートの npm script (sns:publish-x) から呼ばれる。偽の道具を同じ script 名で差し込む
+    write('package.json', {
+      private: true,
+      scripts: { 'sns:publish-x': 'node bin/publish-x.cjs' },
+    });
     write(
-      '.claude/skills/sns/publish-x/publish-x.ts',
-      `const store=require('../../../../packages/ops/src/sns/sns-posts-store.cjs');const p=store.getById(1401);if(p.approval.note!==process.env.STATS47_NEXT_REVIEW||p.approval.state!=='approved'||!process.argv.includes('--from-queue'))process.exit(1);store.updateById(1401,{status:'scheduled'});`
+      'bin/publish-x.cjs',
+      `const store=require('../packages/ops/src/sns/sns-posts-store.cjs');const p=store.getById(1401);if(p.approval.note!==process.env.STATS47_NEXT_REVIEW||p.approval.state!=='approved'||!process.argv.includes('--from-queue'))process.exit(1);store.updateById(1401,{status:'scheduled'});`
     );
     write(
       'packages/r2-storage/src/scripts/push-exact-r2-assets.ts',

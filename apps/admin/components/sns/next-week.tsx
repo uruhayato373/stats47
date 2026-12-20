@@ -2,7 +2,12 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Button } from '@stats47/components';
+import {
+  Button,
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from '@stats47/components';
 import { PanelCard } from '@/components/admin-ui/panel-card';
 
 export type WeekCard = {
@@ -32,17 +37,17 @@ function Proposal({
   const [confirmed, setConfirmed] = useState(false);
   const { ig, id, time, caption, title, asset, status } = item;
   return (
-    <details
+    <Collapsible
       className="py-3 text-sm"
-      onToggle={(e) => {
-        if (e.currentTarget.open) setOpened(true);
+      onOpenChange={(open) => {
+        if (open) setOpened(true);
       }}
     >
-      <summary className="cursor-pointer break-words font-medium">
+      <CollapsibleTrigger className="w-full cursor-pointer break-words text-left font-medium">
         {time}　{ig ? 'Instagram' : 'X'}　#{id}　{title}　
         <span className="text-muted-foreground">{status}</span>
-      </summary>
-      <div className="mt-3 grid gap-4 md:grid-cols-[minmax(0,16rem)_minmax(0,1fr)]">
+      </CollapsibleTrigger>
+      <CollapsibleContent className="mt-3 grid gap-4 md:grid-cols-[minmax(0,16rem)_minmax(0,1fr)]">
         {!opened ? null : ig ? (
           <video
             className="w-full rounded-md"
@@ -122,8 +127,8 @@ function Proposal({
             </>
           )}
         </div>
-      </div>
-    </details>
+      </CollapsibleContent>
+    </Collapsible>
   );
 }
 export function NextWeek({

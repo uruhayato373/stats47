@@ -9,6 +9,7 @@ import { BUZZ_MAP_THEMES } from '../buzz-map/tokens';
 import { useBuzzMapFonts } from '../buzz-map/useBuzzMapFonts';
 import { labelDefects } from './legibility';
 import { computeBuzzMapGeo } from '../buzz-map/geo';
+import { PREFECTURE_COUNT } from '@stats47/area';
 // 地図と統計は同じ都道府県コードで照合する。
 const c = BUZZ_MAP_THEMES.dark;
 export type MapInput = {
@@ -36,7 +37,7 @@ function NextMap({ japan, title, period, source, ranks, top }: MapInput) {
   }, [ready]);
   if (!ready) return null;
   if (
-    new Set(shapes.map((s) => s.code)).size !== 47 ||
+    new Set(shapes.map((s) => s.code)).size !== PREFECTURE_COUNT ||
     shapes.some((s) => !s.d || !ranks[s.code])
   )
     throw Error('県境と統計の対応を確認');
