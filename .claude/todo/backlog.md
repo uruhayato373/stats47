@@ -139,6 +139,7 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19 オーナー判断: 2022 年度までの図を先に出さず、LOCAL-FINANCE-METRICS-01 の取り込みが本番に入ってから、2024 年度までの照合済みの値で作る。
 - **観測 (2026-12-20)** 2026-12-20 実装を worktree ブランチへコミット (未 push・未デプロイ)。生成 packages/ranking/src/scripts/generate-city-finance-trend.ts → app/areas/<県>/cities/local-finance-trend.json (deploy-workers の exact manifest・sync-snapshots city-finance-trend に配線)。localhost (R2 中継) で /areas/01000/cities/01403/local-finance の図と、泊村 2020-2024 経常収支比率 39.4・46.8・44.5・47.8・52.8 が cities.json と一致することを確認。残り: 本番デプロイ後に本番の同ページで確認。類型の名前だけ public/finance-cards/cities の写しから引く (数値は読まない) ので、写しを消すなら類型の出どころを決める
 - **観測 (2026-12-20)** 2026-12-20 実装を develop に取り込んだ (a76867741)。派生ファイル app/areas/<県>/cities/local-finance-trend.json はデプロイのたびに作る配線 (deploy-workers.yml)。泊村の経常収支比率・八千代市の実質公債費比率・全国の中央値 91.5 が cities.json と一致。未決: 「同じ類型」の名前だけを照合していない写し public/finance-cards/cities の type から団体名で引いている (数値は読まない)。写しを消す前に類型の出どころを決める (ingest-settlement-card.mjs が読む類型を保存する案)。data-refresh の市区町村の範囲には生成を足していない。本番で 1 団体の図を確かめるのは次のデプロイの後
+- **観測 (2026-12-20)** 2026-12-20 オーナー決定: 推移の図の「同じ類型」の類型の名前は、決算カードの写し public/finance-cards/cities の type から引いてよい (数値は写しから読まない禁止はそのまま)。写しを消すときは先に類型の出どころを用意する
 
 ### [GSC-COV-SITEMAP-20261219] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
