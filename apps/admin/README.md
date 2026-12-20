@@ -56,11 +56,11 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 
 | データ                   | SSOT                                                                                                                     | 扱い                                                                                                                             |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| SNS 投稿台帳             | `data/sns/posts.json`                                                                                                    | ID台帳・画像一覧から確認。下書き本文の保存だけadminから既存store経由で実行。予約・投稿はowner agent/skill                        |
+| SNS 投稿台帳             | `data/sns/posts.json`                                                                                                    | ID台帳・画像一覧から確認。既存store経由で本文を保存。次週案の個別承認は下記の専用経路                        |
 | note編集メタ / 本文      | `.claude/scripts/note/catalog/` (git TS) / R2 `note/<vertical>/<slug>/`                                                  | `/channel/note` は正規化表示のみ。`note-published-urls.json` は派生で手編集しない                                                |
 | Kindle設計 / 原稿 / 出品 | `products.kindle-books` / `manuscripts/<id>/` / `data/products/kdp/listings.json` / `data/products/kindle-archives.json`              | `/channel/kindle` は突合表示のみ。ローカル成果物とR2 revision、KDP状態を別々に表示                                               |
 | 参考文献展開             | `data/source-inventory/` + Theme/Japan/survey/blog/note/Kindle/SNSの既存SSOT + `contents/blog/`・`docs/31_note記事原稿/` | `/data/references` は制作単位×12チャネルを実行時に重複排除し、context-onlyも全件集約する。原本・OCR・crop・Drive IDは読まない |
-| IG 予約                  | `data/sns/instagram-w*-schedule.json`                                                                                    | adminはposts.jsonとの差分表示だけ。予約agentが更新                                                                               |
+| IG 予約                  | `data/sns/instagram-w*-schedule.json`                                                                                    | 次週案の個別承認時のみ予約処理がGitHub側を更新。通常は差分表示だけ                                                                               |
 | ローカル素材             | `.local/r2/sns` / `.local/ogp-pilot`                                                                                     | `/media` で配信 (読み取り)                                                                                              |
 | X 成功時刻               | `.local/sns-gallery-state.json`                                                                                          | 投稿agentが更新し、adminは残枠表示のために読む                                                                                   |
 | 配信素材                 | R2 (`storage.stats47.jp`)                                                                                                | 公開 URL で読む。list しない                                                                                                     |
@@ -89,6 +89,8 @@ note家計の媒体展開は同じ投稿IDの`production.input`で固定数値�
 `/channel/image-templates/review#experiments` で内部見本を比較し、`PATCH /api/sns-experiments` で各案の評価・確認項目・理由・実測作業分を `data/sns/experiments.json` に保存する。企画の版と描画物のSHA-256を再確認し、変更時には保存を拒否する。企画の採否・投稿ID・投稿状態は変更しない。描画と評価の分担は [SNSコンテンツ設計](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) に従う。過去の素材は `#shared-assets` から使用先に移動できる。
 
 `/channel#referrals` は国内28日間の流入元と、同期間の取得に成功した `sns-inbound` のリンク別内訳を表示する。未取得と該当行なしを区別し、リンク別内訳を媒体合計に足さない。
+
+`/channel#next-week` は[次週案の制作と承認](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#次週案の制作と承認)の入口。`POST /api/sns-next-week` は同一接続元から、ID・審査した版・操作・確認の４項目だけを受け付ける。固定の `book-next-week.mjs` が再照合して予約する。任意のコマンド・日時・ファイル・本文は渡せない。
 
 ## 安全ガード
 

@@ -368,3 +368,14 @@ test('投稿比較で21本から経路別に絞り、次の問いと期間を確
     await panel.evaluate((el) => el.scrollWidth - el.clientWidth)
   ).toBeLessThanOrEqual(1);
 });
+
+test('次週の制作と承認は投稿比較から参照し、初回表示だけでは予約しない',async({page})=>{
+ await fixture(page);
+ let writes=0;
+ await page.route('**/api/sns-next-week',r=>{writes++;return r.abort()});
+ await page.goto('/channel#impact');
+ await page.getByRole('link',{name:'次の7日間を確認・承認'}).click();
+ await expect(page.locator('#next-week')).toBeVisible();
+ await expect(page.locator('#next-week')).toContainText('初週の計測後に1回だけ制作');
+ expect(writes).toBe(0);
+});

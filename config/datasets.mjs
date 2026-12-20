@@ -761,6 +761,8 @@ export const DATASETS = [
     refs: [
       { field: "trials[].metricKeys[]", to: "registry:metrics" },
       { field: "trials[].ideaId", where: { series: ["map"] }, to: "sns.buzz-map-curated-ideas", key: "ideas[].ideaId" },
+      { field: "nextTopics[].parent", to: "sns.posts", key: "posts[].id" },
+      { field: "nextTopics[].pageId", to: "content.pages", key: "pages[].id" },
       { field: "followUps[].id", to: "sns.posts", key: "posts[].id" },
       { field: "followUps[].pageId", to: "content.pages", key: "pages[].id" },
       { field: "shopping.reviews[].id", to: "sns.posts", key: "posts[].id" },

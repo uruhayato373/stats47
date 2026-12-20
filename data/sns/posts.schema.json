@@ -348,6 +348,15 @@
             "pattern": "^(x|instagram)/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+$"
           }
         },
+        "next_week": {
+          "type": "object", "additionalProperties": false,
+          "required": ["start", "input", "review"],
+          "properties": {
+            "start": {"type":"string","format":"date"},
+            "input": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+            "review": {"type":"string","pattern":"^[a-f0-9]{64}$"}
+          }
+        },
         "planning": {
           "type": "object",
           "additionalProperties": false,

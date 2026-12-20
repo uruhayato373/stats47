@@ -7,6 +7,16 @@
     "trials"
   ],
   "properties": {
+    "nextTopics": {
+      "type": "array", "uniqueItems": true, "items": {
+        "type": "object", "additionalProperties": false, "required": ["parent", "pageId", "label"],
+        "properties": {
+          "parent": { "type": "integer", "minimum": 1197, "maximum": 1217 },
+          "pageId": { "type": "string", "pattern": "^ranking:[a-z0-9-]+$" },
+          "label": { "type": "string", "minLength": 1, "maxLength": 16 }
+        }
+      }
+    },
     "followUps": {
       "type": "array",
       "minItems": 21,

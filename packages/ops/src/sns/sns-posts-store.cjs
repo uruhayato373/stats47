@@ -175,6 +175,20 @@ function getById(id) {
   return read().posts.find((p) => p.id === id) ?? null;
 }
 
+// 素材の保全を終えた次週案を一括登録する。採番が進んだら書き直さず停止。
+function insertWeek(rows) {
+  const data = read();
+  const first = Math.max(data._meta.nextId || 1, maxId(data.posts) + 1);
+  if (!rows.length || data.posts.some(p => p.next_week)) throw Error("次週案を確認");
+  rows.forEach((row,i)=>{
+    if (row.id !== first+i || !row.next_week || row.status !== "draft" || row.approval?.state !== "pending") throw Error("未承認の連続IDが必要です");
+    assertRecordIntegrity(row);
+    assertContentTypeDecided(row);
+  });
+  data.posts.push(...rows);
+  write(data);
+}
+
 /**
  * 新規レコードを追加し、採番した id 付きで返す (旧 INSERT INTO sns_posts 相当)。
  * created_at / updated_at が未指定なら現在時刻 (UTC ISO) を補完する。
@@ -291,6 +305,7 @@ module.exports = {
   isApproved,
   externalIdOf,
   insert,
+  insertWeek,
   updateById,
   updateMany,
 };

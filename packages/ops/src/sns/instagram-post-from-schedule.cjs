@@ -504,6 +504,9 @@ async function main() {
   console.log(`[post-from-schedule] 投稿対象: ${JSON.stringify(entry)}`);
   const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("sns.experiments"))));
   const slots = reelSlots(ledger, store.loadAll());
+  // 12月の照合と混ぜず、当該予約だけを同じ送信前検査に追加する。
+  const next=store.getById(entry.post_id);
+  if (next?.next_week) slots.push(require('./lib/next-week.cjs').reelSlot(next,ledger.shopping?.profileCheckedAt));
   const pilot = slots.some(s => s.entry && s.post.id === entry.post_id) ? matchReel(slots,entry) : null;
   if (!process.env.IG_DRY_RUN) {
     scheduledReel(slots, entry, Date.now());

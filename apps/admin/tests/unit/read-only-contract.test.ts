@@ -33,6 +33,14 @@ describe("admin read-only contract", () => {
           expect(source).not.toMatch(/export\s+(?:async\s+)?function\s+(POST|PUT|DELETE)/);
           return [];
         }
+        if(rel==="app/api/sns-next-week/route.ts"){
+          expect(source).toMatch(/export async function POST/);
+          expect(source).not.toMatch(/export\s+(?:async\s+)?function\s+(GET|PATCH|PUT|DELETE)|shell:/);
+          expect(source).toContain("workspaceJson(req)");
+          expect(source).toContain("confirmed: z.literal(true)");
+          expect(source).toContain("packages/ops/src/sns/book-next-week.mjs");
+          return [];
+        }
         if(rel==="app/api/media-library/[id]/candidate/route.ts"){
           expect(source).toMatch(/export async function POST/);
           expect(source).not.toMatch(/export\s+(?:async\s+)?function\s+(PATCH|PUT|DELETE)/);

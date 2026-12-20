@@ -49,7 +49,18 @@ const PROJECT_ROOT = path.resolve(__dirname, "../../../..");
 import PROFILE_DIR from "../../../../packages/ops/src/sns/lib/x-profile.cjs";
 const DEBUG_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-debug");
 
+import { ownerApproved } from "../../../../packages/ops/src/sns/lib/next-week.cjs";
+import { verifyBytes } from "../../../../packages/ops/src/sns/lib/pilot.cjs";
 let IS_DRY_RUN = false;
+const weekReview = process.env.STATS47_NEXT_REVIEW;
+function verifyNext(post:PostConfig) {
+ if(!weekReview)return;
+ const p=store.getById(post.recordId);
+ if(!p || !ownerApproved(p) || p.status!=="draft" || p.next_week.review!==weekReview || EXPECT_ACCOUNT!=="stats47jp373" ||
+ post.scheduledDate?.toISOString()!==p.scheduled_at || Date.parse(p.scheduled_at)<=Date.now() || fs.readFileSync(post.captionPath,"utf8")!==p.caption || post.imagePaths.length!==1)
+ throw Error("次週の個別承認と予約日時を確認");
+ verifyBytes(p.assets[0],fs.readFileSync(post.imagePaths[0]));
+}
 // --approve: 直接指定・引用RT の投稿をオーナーの承認として記録する
 let APPROVE = false;
 // 台帳を書いた行。最後に素材を保全する
@@ -162,6 +173,7 @@ function parseArgs(): { posts: PostConfig[]; immediate: boolean; fromQueue?: boo
       .filter(
         (p: Record<string, unknown>) =>
           p.platform === "x" &&
+          (weekReview ? (p.next_week as {review?:string} | undefined)?.review===weekReview : !p.next_week) &&
           p.status === "draft" &&
           p.post_type !== "quote_rt" &&
           p.scheduled_at &&
@@ -772,6 +784,7 @@ async function publishPost(
       await saveScreenshot(page, post.contentKey, "schedule-btn-missing");
       return false;
     }
+    verifyNext(post);
     await saveScreenshot(page, post.contentKey, "schedule-before-post");
     await postBtn.evaluate((el: HTMLElement) => el.click());
 
@@ -900,7 +913,7 @@ function updateDb(
     // --from-queue: 元 draft レコードだけを id 指定で更新する (content_key で一括更新しない。
     // 同一 key で複数テンプレの draft が並ぶため、他の draft を巻き込まない)。
     if (post.recordId != null) {
-      ARCHIVE_IDS.push(post.recordId);
+      if (!weekReview) ARCHIVE_IDS.push(post.recordId);
       store.updateById(post.recordId, {
         status, // 予約成功で 'scheduled'
         scheduled_at: post.scheduledDate
@@ -1090,6 +1103,7 @@ async function main() {
           continue;
         }
       }
+      verifyNext(post);
       const success = await publishPost(page, post, i, posts.length);
       results.push({ key: post.contentKey, success });
       if (success) updateDb(post, true);
