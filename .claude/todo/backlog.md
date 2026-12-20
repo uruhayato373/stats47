@@ -1303,6 +1303,7 @@ updated: 2026-12-15
 - **観測 (2026-12-20)** 2026-12-20 子エージェントの worktree で: metrics:regen-derived の最後の分析パックの段が e-Stat の STATUS=100 (appId が無い) で止まる。新しい worktree には apps/web・apps/admin の node_modules が無く、全体の type-check が環境の理由で落ちる。worktree で動かす子エージェントには、この 2 段を手元の作業ツリーで回す前提を brief に書く
 - **観測 (2026-12-20)** 2026-12-20 develop に入った別セッションのコミット 4c8e54be0 (feat(sns): X 地図 14 件の公開照合) で preflight:pr が 2 つ落ちる。① check-claude-boundary: packages/ops/src/sns/measure-x-pilot.mjs が .claude を 1 か所で読む ② 生の <details>: apps/admin/components/sns/x-pilot.tsx が 0 から 1。再現: npm run preflight:pr。作業中のセッションのファイルなので、この回では触らない。次のリリースの前に直す
 - **観測 (2026-12-20)** 2026-12-20 worktree で apps/web の tsc が TS2688 で落ちる原因: apps/web/tsconfig.json の typeRoots が ../../node_modules/@types 固定で、.claude/worktrees/* の入れ子では親の node_modules を辿れない (再現: worktree 内で cd apps/web && npx tsc --noEmit)
+- **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

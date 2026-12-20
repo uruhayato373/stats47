@@ -12,7 +12,7 @@ import { datasetPath } from '../../../../config/datasets.mjs';
 import { observations } from '../../src/features/sns-review/inputs';
 import type { ShoppingProps } from '../../src/features/sns-review/ShoppingRace';
 
-const root = path.resolve(import.meta.dirname, '../../../..');
+const root = path.resolve(import.meta.dirname ?? __dirname, '../../../..');
 const cities: { prefectureCode: string; name: string }[] = JSON.parse(
   fs.readFileSync(path.join(root, datasetPath('areas.capital-cities')), 'utf8')
 );
