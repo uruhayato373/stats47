@@ -29,7 +29,7 @@ W50 のレビューの「来週への申し送り」を照合した。
 |---|---|---|
 | 関連記事の施策の判定 (12-21) | `RELATED-ARTICLES-EFFECT-01` | **Must 2** ([分割]) |
 | backlog 200 枚以下 | 定常 | 136 枚で目安内。今週は計画に入れない |
-| Instagram の計測が投稿 0 件で行を作らない | `SNS-PILOT-IG-AUTH-01` | **Must 1** (🔴 1 番目・不具合・計測の鮮度) |
+| Instagram の週次計測が投稿 0 件でもアカウントを記録するか確認 | `SNS-PILOT-IG-AUTH-01` | **Must 1** (12-25 観測・不具合・計測の鮮度) |
 | wave-1 の判定 (2027-01-04 以降) | `MUNI-PREF-RANKING-WAVES-01` | 定常 (W52 にやる段は無い。W01 に監査を読む) |
 | EXP-007 の判定の記録の確認 | `MUNI-DATA-PRODUCT-PILOT-01` / EXP-007 | Should 1 (W51 に記録が無いときだけ) |
 | 類似団体のデータ一式 | `MUNI-PEER-DATASET-01` | Should 1 の ② |
@@ -134,10 +134,10 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
 
 ### Must（絶対達成、3件）
 
-- [ ] **Instagram の週次の計測が投稿 0 件でも記録を残し、計測の鮮度から sns が外れるかを確かめる** [S] — `SNS-PILOT-IG-AUTH-01`（🔴 1 番目・`[種類:不具合]`・ガードレール KPI「計測の鮮度」）。
+- [ ] **Instagram の週次の計測が投稿 0 件でも記録を残し、計測の鮮度から sns が外れるかを確かめる** [S] — `SNS-PILOT-IG-AUTH-01`（12-25 観測・`[種類:不具合]`・ガードレール KPI「計測の鮮度」）。
   12-18 に認証と権限は確かめた (run 50193426927・`data/sns/metric-snapshots/2026-12-18/account.json`) が、W50 の計測の鮮度は sns が missing のまま 9/11。ガードレールの悪化なので重点より先に置く。
-  ① 12-26 (金) の `sns-metrics-weekly` の run が成功し、`data/sns/metric-snapshots/2026-12-26/account.json` が入るかを読む
-  ② `data/measurement-cycle/latest.json` の sources で sns が missing から外れたかを確かめる。外れなければ、投稿 0 件の週を「欠測」と「0 件」のどちらとして扱うかの判定箇所をカードに書く (直すかは判断を添える)
+  ① 12-25 (金) 05:30 JST の `sns-metrics-weekly` の run と `data/sns/metric-snapshots/<取得日のUTC日付>/account.json` を照合する。12-20 の手動計測は成功 (run 50576586014)。
+  ② `data/measurement-cycle/latest.json` の `operations.sns` は投稿別の観測行がなければ missing のまま。投稿 0 件でも認証と権限が有効なら取得成功として区別する。
   完了条件: run ID・snapshot の有無・sns の鮮度の状態がカードに観測として書かれている。リールの予約 (01-14・01-21) は動かさない。使用 agent: sns-metrics-sync。
 - [ ] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定して記録する** [S] — `RELATED-ARTICLES-EFFECT-01`（重点1・KPI `site-circulation-rate`）。
   W50 の Must 2 は未達で、W51 で窓を W49〜W51 に直し判定期日を 12-21 にした。今週は判定の記録だけにする (PV の施策の結論は 12-14 に記録済み)。
@@ -195,14 +195,15 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
 
 > **先週と同じ失敗を繰り返していないか？** 関連記事の判定は W50・W51 と続けて Must に入り、判定日が来るたびに延びた。今週は判定日 12-21 が週の初日で、完了条件を「判定か pending の理由の記録」にして延期でも記録が残る形にした ([分割])。W51 の Must 3 (EXP-007) は記録を確かめられないので、Must に再掲せず Should に条件付きで置いた。
 
-> **今週でなければ意味がないことは？** 関連記事の判定 (12-21)、EXP-013 の判定 (12-26)、12-26 の sns-metrics-weekly の観測 (投稿 0 件の扱いを確かめる最初の週)。期日を過ぎた 7 件の効果観測は、引き直さないと期日超過の数が膨らみ判定待ちの数え方の食い違いが続く。
+> **今週でなければ意味がないことは？** 関連記事の判定 (12-21)、EXP-013 の判定 (12-26)、12-25 の sns-metrics-weekly の観測 (投稿 0 件の扱いを確かめる最初の週)。期日を過ぎた 7 件の効果観測は、引き直さないと期日超過の数が膨らみ判定待ちの数え方の食い違いが続く。
 
 ## 関連ドキュメント・施策
 
 - 前週レビュー: `data/reviews/weekly/2026-W50.md` (W51 のレビューは 12-26)
 - 今月の重点: `.claude/todo/monthly.md` (12 月、12-04 更新)
 - 計測サイクル: `data/measurement-cycle/latest.json` (W50)
-- backlog: `SNS-PILOT-IG-AUTH-01` / `MUNI-PREF-RANKING-WAVES-01` / `NSM-REVENUE-INPUTS-01` / `REGIONAL-AD-YIELD-01` / `GSC-COV-SITEMAP-20261219` / `MAC-MINI-MIGRATION-01` / `LOCAL-FINANCE-KDP-01` / `BLOG-CTR-TITLE-BATCH-04` / `KNOWHOW-PRODUCT-PILOT-01`
+- annual: `SNS-PILOT-IG-AUTH-01`
+- backlog: `MUNI-PREF-RANKING-WAVES-01` / `NSM-REVENUE-INPUTS-01` / `REGIONAL-AD-YIELD-01` / `GSC-COV-SITEMAP-20261219` / `MAC-MINI-MIGRATION-01` / `LOCAL-FINANCE-KDP-01` / `BLOG-CTR-TITLE-BATCH-04` / `KNOWHOW-PRODUCT-PILOT-01`
 - 年間計画: `MUNI-DATA-PRODUCT-PILOT-01` / `MUNI-PEER-DATASET-01` / `PV-100K-LEVERS-01` / `SIMPLIFY-FAILING-AUTOMATION-01` / `AUTH-CREDENTIAL-REGISTER-01` / `GSC-SOURCE-FRESHNESS-01` / `GSC-MESSAGE-TRIAGE-01`
 - 改善施策: `RELATED-ARTICLES-EFFECT-01` / `PRODUCT-REFERRAL-OBS-01` / `OPENDATA-RANKING-EFFECT-01` / `OPENDATA-NDB-EFFECT-01` / `KAKEI-REFLECT-EFFECT-01` / `MUNI-PRODUCT-CARD-EFFECT-01` / `ADSENSE-PLACEMENT-01` / `ADSENSE-DESKTOP-AUTOADS-01` / `CF-CPU-URL-01` / `CULTURE-RANKINGS-EFFECT-01`
 - 打ち手の台帳: `data/business/experiments.json` (EXP-007・EXP-013・EXP-015)
