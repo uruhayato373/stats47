@@ -139,6 +139,7 @@
     "sns:test": "node --import tsx --test .claude/scripts/lib/__tests__/buzz-map-publish-policy.test.mjs apps/remotion/scripts/__tests__/*.test.ts packages/ops/src/sns/__tests__/*.test.ts packages/ops/src/sns/__tests__/*.test.mjs packages/ops/src/sns/__tests__/*.test.cjs packages/ops/src/sns/lib/__tests__/*.test.mjs .claude/scripts/sns/lib/__tests__/*.test.mjs",
     "sns:pilot:measure": "node packages/ops/src/sns/measure-x-pilot.mjs",
     "sns:pilot:check": "node .claude/scripts/sns/check-pilot.mjs",
+    "sns:pilot:instagram": "node packages/ops/src/sns/measure-ig-pilot.mjs",
     "sns:pilot:reels": "node .claude/scripts/sns/pilot-reels.mjs",
     "sns:trace:check": "node .claude/scripts/sns/check-post-trace.mjs",
     "sns:trace:test": "node --test packages/ops/src/sns/__tests__/post-trace-core.test.mjs packages/ops/src/sns/__tests__/sns-posts-store.test.cjs",

@@ -1,5 +1,5 @@
-import { approved, evaluate, publication, reaction, parseTraffic } from './x-pilot.mjs';
-import { MEASUREMENT_REPORTS } from '../../metrics/lib/journey-ga4-reports.mjs';
+import { approved, evaluate, publication, reaction } from './x-pilot.mjs';
+import { collectTraffic } from './pilot-traffic.mjs';
 
 export async function collect({
   posts,
@@ -69,36 +69,8 @@ export async function collect({
       groups.get(key).targets.push(p);
     }
   }
-  const spec = MEASUREMENT_REPORTS['sns-inbound'];
-  for (const { w, targets } of groups.values()) {
-    try {
-      const request = spec.request(w);
-      request.dimensionFilter.andGroup.expressions.push({
-        filter: {
-          fieldName: 'sessionCampaignName',
-          inListFilter: {
-            caseSensitive: true,
-            values: targets.map((p) => new URL(p.utm_url).searchParams.get('utm_campaign')),
-          },
-        },
-      });
-      const data = await report(request);
-      const result = parseTraffic(data, spec, targets);
-      const { days, periodStart, periodEnd } = w;
-      result.forEach((item, i) =>
-        inbound.push({
-          ...item,
-          days,
-          periodStart,
-          periodEnd,
-          at: new Date(clock()).toISOString(),
-          postedAt: targets[i].posted_at,
-          url: targets[i].post_url,
-        })
-      );
-    } catch {
-      errors.push('国内GA4の認証・集計を確認 ' + w.periodStart + '〜' + w.periodEnd);
-    }
-  }
+  const result = await collectTraffic(groups, report, clock);
+  inbound.push(...result.inbound);
+  errors.push(...result.errors);
   return { patches, samples, inbound, errors };
 }

@@ -42,7 +42,8 @@ const { R2_PUBLIC_BASE_URL } = require("../../../types/mirror/site-config.cjs");
 const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 const store = require("./sns-posts-store.cjs");
 const { pilotSlots, matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
-const { IG_GRAPH } = require("./lib/instagram-api.cjs");
+const { confirmReel, caption: normalizedCaption } = require("./lib/ig-pilot.cjs");
+const { IG_GRAPH, IG_USERNAME } = require("./lib/instagram-api.cjs");
 
 const TOKEN = process.env.INSTAGRAM_ACCESS_TOKEN;
 const IG_USER_ID = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
@@ -258,7 +259,7 @@ function mediaUrlFor(type, domain, contentKey) {
   return `${PUBLIC_R2_BASE}/sns/${domain}/${contentKey}/instagram/stills/slide-1-cover-1080x1350.png`;
 }
 
-async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame = false }) {
+async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame = false, pilot }) {
   // カバー画像が R2 に存在するか確認（存在すれば cover_url で指定）
   const coverUrl = `${PUBLIC_R2_BASE}/sns/${domain}/${contentKey}/instagram/stills/cover.png`;
   let useCoverUrl = false;
@@ -326,10 +327,19 @@ async function postReels({ contentKey, caption, videoUrl, domain, useFirstFrame 
     throw new Error(`publish 失敗: ${JSON.stringify(publishJson)}`);
   }
 
-  const permalink = await fetchPermalink(publishJson.id);
+  // 送信は一度だけ。公開詳細の反映が遅くてもIDを失わず、週次の本人メディア一覧で再照合する。
+  let verified = null;
+  if (pilot) {
+    try {
+      const res = await fetch(`${IG_GRAPH}/${publishJson.id}?fields=id,caption,permalink,timestamp,media_product_type&access_token=${TOKEN}`, {signal:AbortSignal.timeout(15000)});
+      if (res.ok) verified = confirmReel({...pilot,post:{...pilot.post,external_id:publishJson.id}}, [await res.json()], store.loadAll(), Date.now());
+    } catch { /* 書き込みの再試行は禁止 */ }
+    if (!verified) console.warn("::warning::Instagram 受付済み。公開の実時刻とURLは金曜に確認");
+  }
+  const permalink = pilot ? verified?.post_url || "" : await fetchPermalink(publishJson.id);
   console.log(`✅ 投稿完了 media id: ${publishJson.id}`);
   console.log(`PERMALINK=${permalink}`);
-  return { mediaId: publishJson.id, permalink };
+  return { mediaId: publishJson.id, permalink, postedAt: verified?.posted_at };
 }
 
 async function fetchPermalink(mediaId) {
@@ -483,7 +493,7 @@ async function assertNotPublished(post, fetcher) {
   const res = await fetcher(`${IG_GRAPH}/${IG_USER_ID}/media?fields=id,caption&limit=50&access_token=${TOKEN}`);
   const json = await res.json();
   if (!res.ok || !Array.isArray(json.data)) throw Error("公開済みの投稿の一覧を読めません。二重投稿を避けるため止めます #" + post.id);
-  const same = json.data.find((m) => m.caption === post.caption);
+  const same = json.data.find((m) => normalizedCaption(m.caption) === normalizedCaption(post.caption));
   if (same) throw Error(`同じ本文の投稿が既にあります (media ${same.id})。再投稿せず link-ig-media.cjs で台帳に結び付けてください #${post.id}`);
 }
 
@@ -504,9 +514,17 @@ async function main() {
       throw Error("限定配信の日時・予約表の強制指定はできません");
     assertToken();
     const account = await fetch(`${IG_GRAPH}/${IG_USER_ID}?fields=username&access_token=${TOKEN}`);
-    if (!account.ok || (await account.json()).username !== "stats47jp")
+    if (!account.ok || (await account.json()).username !== IG_USERNAME)
       throw Error("Instagram対象アカウントの照合に失敗しました");
-    if (pilot) await assertNotPublished(pilot.post, fetch);
+    if (pilot) {
+      if (slots.filter(s=>s.entry).some(s=>!(Date.parse(s.profileCheckedAt)<Date.parse(s.proposedAt)) || Date.parse(s.profileCheckedAt)>Date.now()))
+        throw Error("プロフィールの2リンクの確認記録が不足しています");
+      for (const endpoint of ["content_publishing_limit?fields=quota_usage", "insights?metric=reach&period=day&metric_type=total_value"]) {
+        const check = await fetch(`${IG_GRAPH}/${IG_USER_ID}/${endpoint}&access_token=${TOKEN}`);
+        if (!check.ok || !Array.isArray((await check.json()).data)) throw Error("Instagram 投稿・計測権限の照合に失敗しました");
+      }
+      await assertNotPublished(pilot.post, fetch);
+    }
   }
   // GHA が grep で取得できるよう構造化ログを出力
   // POST_DATE はエントリの予約日。前日分を繰り越したとき実行日で記録すると、次の実行が
@@ -546,7 +564,7 @@ async function main() {
 
   let result;
   if (entry.type === "reels") {
-    result = await postReels({ contentKey: entry.content_key, caption, videoUrl: mediaUrl, domain: entry.domain, useFirstFrame: Boolean(pilot) });
+    result = await postReels({ contentKey: entry.content_key, caption, videoUrl: mediaUrl, domain: entry.domain, useFirstFrame: Boolean(pilot), pilot });
   } else if (entry.type === "carousel") {
     result = await postCarousel({ caption, imageUrls: mediaUrls });
   } else {
@@ -558,11 +576,16 @@ async function main() {
 }
 
 /** 投稿した post_id 行へ外部 ID・URL・本文を書く。投稿は取り消せないので失敗しても止めない */
-function recordToLedger(entry, { mediaId, permalink }, caption) {
+function recordToLedger(entry, { mediaId, permalink, postedAt }, caption) {
   try {
+    if (entry.type === "reels" && (!postedAt || !permalink)) {
+      store.updateById(entry.post_id, { external_id: mediaId });
+      console.warn("公開未確認。受付IDのみ記録し再送を停止 #" + entry.post_id);
+      return;
+    }
     store.updateById(entry.post_id, {
       status: "posted",
-      posted_at: new Date().toISOString(),
+      posted_at: postedAt || new Date().toISOString(),
       post_url: permalink,
       external_id: mediaId,
       post_type: ledgerPostTypeFor(entry),

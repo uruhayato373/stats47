@@ -35,6 +35,9 @@ function decideLedgerAction({ domain, contentKey, permalink, postedAt, postType,
         (p.external_id && p.external_id !== mediaId) || (p.post_url && permalink && p.post_url !== permalink) ||
         existing.some(r => r.platform === "instagram" && r.id !== postId && r.external_id === mediaId))
       throw Error("Instagram 公開記録が台帳と不一致 #" + postId);
+    // 受付IDだけ確保したリールは再送禁止。週次に本人の公開時刻とURLが揃うまで昇格しない。
+    if (p.status === "scheduled" && p.post_type === "reel" && p.external_id === mediaId && !permalink)
+      return { action:"skip", reason:"awaiting-publication" };
     if (p.status === "posted" && p.external_id === mediaId && (!permalink || p.post_url))
       return { action:"skip", reason:"already-posted" };
     return {action:"update", id:p.id, reason:"promote-by-id", patch:{

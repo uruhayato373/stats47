@@ -217,6 +217,10 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
   const pilot = panel.locator('#pilot');
   await expect(pilot.locator('article')).toHaveCount(4);
+  const reels = pilot.locator('article').filter({hasText:'共用プロフィール経由の国内流入'});
+  await expect(reels).toHaveCount(2);
+  await expect(reels.first()).toContainText('国内7日');
+  await expect(reels.last()).toContainText('国内28日');
   for(const detail of await pilot.getByRole('button',{name:'本文と計測リンク'}).all())await detail.click();
   await expect(pilot.locator('article').filter({hasText:'utm_source=x'})).toHaveCount(2);
   await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);

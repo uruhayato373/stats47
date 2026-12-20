@@ -1,22 +1,14 @@
 // X 地図実験。予約から公開は推定しない。X は経過時間、GA4 は日本の暦日。
-import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from '../../metrics/periods.mjs';
+import { addDays, jstDateOf } from '../../metrics/periods.mjs';
 import { isDecemberMap, xDay7Metric } from './pilot.cjs';
+
+import { natural, periods, tag } from './pilot-traffic.mjs';
+export { periods, parseTraffic } from './pilot-traffic.mjs';
 
 const DAY = 86400000;
 const own = /^https:\/\/x\.com\/stats47jp373\/status\/\d+$/;
 export const inPilot = (p) => p.id === 1197 || p.id === 1199 || isDecemberMap(p);
 export const activeDay = (day) => day >= '2026-12-20' && day <= '2027-01-13';
-
-function tag(p) {
-  try {
-    const u = new URL(p.utm_url);
-    const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
-    if (!keys.every((k) => u.searchParams.getAll(k).length === 1)) return null;
-    return keys.map((k) => u.searchParams.get(k)).join('|');
-  } catch {
-    return null;
-  }
-}
 
 /**
  * @typedef {{id:number, platform:string, domain:string|null, post_type:string|null, status:string,
@@ -128,42 +120,6 @@ export function reaction(p, detail, now) {
     comments: count(detail.replies, /^(返信|[Rr]epl(?:y|ies)\b)/),
     saves: count(detail.bookmarks, /^(ブックマーク|[Bb]ookmarks?\b)/),
   };
-}
-
-export function periods(postedAt) {
-  const day = jstDateOf(postedAt);
-  const end = addDays(isoWeekRange(isoWeekOf(day)).sunday, 6);
-  return [
-    { days: 7, periodStart: day, periodEnd: addDays(day, 6), due: addDays(day, 8) },
-    { days: 28, periodStart: addDays(end, -27), periodEnd: end, due: addDays(end, 7) },
-  ];
-}
-
-const natural = (v) => /^(0|[1-9]\d*)$/.test(v) && Number.isSafeInteger(Number(v));
-export function parseTraffic(data, report, targets) {
-  const meta = data.metadata;
-  const rows = data.rows ?? [];
-  if (
-    meta?.timeZone !== 'Asia/Tokyo' ||
-    meta.subjectToThresholding ||
-    meta.dataLossFromOtherRow ||
-    meta.samplingMetadatas?.length ||
-    (data.rowCount ?? 0) !== rows.length ||
-    data.dimensionHeaders?.map((h) => h.name).join() !== report.dims.join() ||
-    data.metricHeaders?.map((h) => h.name).join() !== report.metrics.join()
-  )
-    throw Error('GA4集計が不完全です');
-  const result = new Map();
-  for (const r of rows) {
-    const key = r.dimensionValues.map((v) => v.value).join('|');
-    const values = r.metricValues.map((v) => v.value);
-    if (result.has(key) || values.length !== 3 || !values.every(natural))
-      throw Error('GA4の重複・異常値');
-    const [sessions, engaged, views] = values.map(Number);
-    if (engaged > sessions) throw Error('GA4の関与数が不正');
-    result.set(key, { sessions, engaged, views });
-  }
-  return targets.map((p) => ({ id: p.id, key: tag(p), traffic: result.get(tag(p)) ?? null }));
 }
 
 export function assess(social, traffic) {

@@ -1,11 +1,13 @@
 ---
 name: fetch-instagram-data
 domain: channel
-description: Instagram Graph API v21 から自アカウント (stats47jp) のプロフィール・投稿・インサイトを取得する。Use when user says "Instagramデータ", "Instagram分析", "IG確認". リーチ・エンゲージメント・投稿別パフォーマンス対応。
+description: Instagram Graph API から自アカウント (stats47jp) のプロフィール・投稿・インサイトを取得する。Use when user says "Instagramデータ", "Instagram分析", "IG確認". リーチ・エンゲージメント・投稿別パフォーマンス対応。
 primary_agent: instagram-strategist
 ---
 
-Instagram Graph API v21（Instagram Login 新フロー）から `stats47jp` の media・insights・プロフィールを取得する。browser-use スクレイピングではなく**純 API 実装**。
+承認済みの1198・1200は[限定リールの公開と送客の確認](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#instagramの限定リールの公開と送客の確認)に従う。`npm run sns:pilot:instagram` は外部通信や書き込みをせず、記録を確認する。再送は行わない。
+
+Instagram Graph API（Instagram Login 新フロー）から `stats47jp` の media・insights・プロフィールを取得する。browser-use スクレイピングではなく**純 API 実装**。
 
 ## 用途
 

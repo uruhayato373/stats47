@@ -31,6 +31,7 @@ import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync, spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { pilotDay } from '../sns/lib/ig-pilot.cjs';
 import { activeDay } from '../sns/lib/x-pilot.mjs';
 import { jstDateOf } from '../metrics/periods.mjs';
 import { summaryAttention } from './morning-summary.mjs';
@@ -58,7 +59,9 @@ export const SLOTS = [
     // 金曜だけ、土曜の取得に要る全部を同じ経路で確かめる (無人の取得の前に本人が入り直せるように)。切れていればこの段が 1 回だけ
     // 入り直すので、毎朝の入り直しの段は回さない。結果は続く session-preflight が状態にまとめて 1 通で知らせる
     steps: (day) => [day.getDay() === AUTH_CHECK_DAY ? 'auth-check' : 'session-relogin', 'session-preflight',
-      ...(activeDay(jstDateOf(day)) ? ['x-pilot'] : []), 'local-resources', 'morning-summary'] },
+      ...(activeDay(jstDateOf(day)) ? ['x-pilot'] : []),
+      ...(pilotDay(jstDateOf(day)) ? ['ig-pilot'] : []),
+      'local-resources', 'morning-summary'] },
 ];
 
 /** 段。既存のスクリプトを呼ぶだけ。capture: 'summary' の段は標準出力の JSON を記録の summary に入れる */
@@ -69,6 +72,7 @@ export function buildSteps(root) {
     'session-relogin': { label: '切れたセッションの入り直し (a8・kdp・note)', argv: node('packages/ops/src/measurement/relogin-expired.mjs') },
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'auth-check': { label: '土曜の取得に要るログインの事前確認 (金曜)', argv: node('packages/ops/src/measurement/auth-cli.mjs', 'check') },
+    'ig-pilot': { label: 'Instagram限定リールの公開・7日後の反応・国内流入', argv: node('packages/ops/src/sns/measure-ig-pilot.mjs', '--daily') },
     'x-pilot': { label: 'X地図14件の公開・7日後の反応・国内流入', argv: node('packages/ops/src/sns/measure-x-pilot.mjs', '--daily') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },

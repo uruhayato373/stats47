@@ -5,7 +5,12 @@ import type { Assessment } from '../sns-assessment';
 import { recordedSnsMetrics } from './post-trace';
 import { experimentResults } from '@stats47/ops/sns/lib/experiments.mjs';
 import { datasetDir, datasetPath } from '../../../../config/datasets.mjs';
-import { inPilot, periods, sampleFor } from '../../../../packages/ops/src/sns/lib/x-pilot.mjs';
+import {
+  inPilot,
+  periods,
+  sampleFor,
+} from '../../../../packages/ops/src/sns/lib/x-pilot.mjs';
+import { inspectReel } from '../../../../packages/ops/src/sns/lib/ig-review.mjs';
 import { history } from '../../../../packages/ops/src/sns/lib/x-pilot-history.mjs';
 import { loadAll, type Post } from './posts-store';
 import { SITE } from './project-root';
@@ -25,7 +30,12 @@ export type Trial = {
   note: string;
   guide?: string;
   variants: {
-    pilot?: { proposedAt: string; text: string; profileLabel?: string; profileCheckedAt?: string };
+    pilot?: {
+      proposedAt: string;
+      text: string;
+      profileLabel?: string;
+      profileCheckedAt?: string;
+    };
     headline?: string;
     revisionOf?: string;
     critique?: string;
@@ -193,6 +203,40 @@ export function snsExperiments() {
   });
 }
 
+// 金曜のGraph API確認とMacの集計を表示。予約や送信APIの応答だけで公開扱いにしない。
+function reelEvidence(post: Post, proposedAt: string, url: string) {
+  const dir = datasetDir('sns.metric-snapshots');
+  const day = fs
+    .readdirSync(statePath(dir))
+    .sort()
+    .reverse()
+    .find((d) => fileExists(dir + '/' + d + '/ig-review.json'));
+  const saved = day
+    ? readJson<{
+        observations: unknown[];
+        records: unknown[];
+        at: string;
+        errors: string[];
+      }>(dir + '/' + day + '/ig-review.json')
+    : null;
+  const slot = {
+    post,
+    proposedAt,
+    url,
+    entry: { date: proposedAt.slice(0, 10) },
+  };
+  return {
+    ...inspectReel(
+      slot,
+      saved?.observations ?? [],
+      saved?.records ?? [],
+      Date.now()
+    ),
+    last: saved?.at,
+    errors: saved?.errors ?? [],
+  };
+}
+
 // 公開記録がない間は計画だけを返す。共用リンクの過去実績を今回の結果にしない。
 export function pilotPlan(
   trial: Trial,
@@ -241,13 +285,25 @@ export function pilotPlan(
   );
   const approvedDraft =
     matched && p.status === 'draft' && p.approval?.state === 'approved';
-  const postedAt = valid ? p?.posted_at : null;
+  const reel =
+    matched &&
+    !x &&
+    (id === 1198 || id === 1200) &&
+    p.approval?.state === 'approved'
+      ? reelEvidence(p, pilot.proposedAt, link.url)
+      : null;
+  const postedAt = reel
+    ? ((reel.proof?.posted_at as string | undefined) ?? null)
+    : valid
+      ? p?.posted_at
+      : null;
   const start = Date.parse(postedAt || pilot.proposedAt);
   const [, window] = periods(start);
   const { periodEnd } = window;
   const base = {
     ...pilot,
-    scheduled,
+    reel,
+    scheduled: scheduled && !postedAt,
     postId: matched ? p.id : null,
     text: pilot.text.replace('{{url}}', link.url),
     url: link.url,
@@ -261,31 +317,48 @@ export function pilotPlan(
       ...base,
       social: null,
       traffic: null,
-      status: scheduled
-        ? '予約済み・公開待ち'
-        : approvedDraft
-          ? x
-            ? '承認済み・未予約'
-            : '承認済み・未予約（予約の条件の確認待ち）'
-          : variant.postIds.length
-            ? '保留・公開記録や対象リンクを確認'
-            : '未配信・予約なし',
+      status:
+        reel?.status ??
+        (scheduled
+          ? '予約済み・公開待ち'
+          : approvedDraft
+            ? x
+              ? '承認済み・未予約'
+              : '承認済み・未予約（予約の条件の確認待ち）'
+            : variant.postIds.length
+              ? '保留・公開記録や対象リンクを確認'
+              : '未配信・予約なし'),
+    };
+  if (reel)
+    return {
+      ...base,
+      postedAt,
+      status: reel.status,
+      social: reel.social ? { ...reel.social, impressions: null } : null,
+      traffic: null,
     };
   const social = results.find((r) => r.id === id)?.day7 ?? null;
   // 14件は限定実験で保存した同一期間の値を優先し、週次表と加算しない。
-  const measured = x && p && inPilot(p)
-    ? sampleFor(p, history(statePath(datasetDir('sns.metric-snapshots'))).records, window)
-    : null;
+  const measured =
+    x && p && inPilot(p)
+      ? sampleFor(
+          p,
+          history(statePath(datasetDir('sns.metric-snapshots'))).records,
+          window
+        )
+      : null;
   const rows = measured ? [] : taggedAt(periodEnd);
   const query = new URL(link.url).searchParams;
-  const traffic = measured ? measured.traffic : Array.isArray(rows)
-    ? (rows.find(
-        (row) =>
-          row.source === trial.channel &&
-          row.campaign === query.get('utm_campaign') &&
-          row.content === query.get('utm_content')
-      ) ?? null)
-    : null;
+  const traffic = measured
+    ? measured.traffic
+    : Array.isArray(rows)
+      ? (rows.find(
+          (row) =>
+            row.source === trial.channel &&
+            row.campaign === query.get('utm_campaign') &&
+            row.content === query.get('utm_content')
+        ) ?? null)
+      : null;
   const status = hasError(rows)
     ? '保留・集計不備'
     : !rows
