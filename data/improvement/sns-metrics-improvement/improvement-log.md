@@ -154,3 +154,9 @@ _（次回 `/update-sns-metrics` 実行後・週次レビュー時に追記）_
 - `/update-sns-metrics` を定期実行して時系列を厚くする
 - `/sns-weekly-report` でプラットフォーム別エンゲージメント率の変動を観察
 - 改善候補実験は `/nsm-experiment propose` → experiments.json に登録する
+
+## 2026-12-20　限定配信21本の国内流入と広告収益（SNS-REFERRAL-MEASURE-01）
+
+- 実装 `d0ff329af`。管理画面 `/channel#impact` にXの地図14本とInstagramのリール７本を集約。投稿・承認・広告設定は変更しない。
+- [比較方法と判定条件](../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#21本の比較と次の題材選定) に沿って、７日後の反応と初週の国内GA4を突合する。予定通りなら12月28日〜１月３日に初週を取得。公開前を含む28日は参考。プロフィール経由の広告収益は各リールの増収額にしない。
+- 計測開始前のため効果判定は保留。次の週次レビューで欠測と再取得を確認し、選んだ投稿ID・次の問い・変更点を記録する。対象ごとの記録は `data/sns/metric-snapshots/<日付>/` の `metrics.csv`・`x-pilot.json`・`ig-review.json` を参照する。
