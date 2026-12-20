@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:04:32.090Z",
-  "stage": "review",
-  "status": "pass",
+  "generatedAt": "2026-12-20T16:17:13.989Z",
+  "stage": "monitor",
+  "status": "fail",
   "measurementWeek": "2026-W50",
-  "expectedCompletedWeek": "2026-W50",
+  "expectedCompletedWeek": "2026-W51",
   "expectedPlanWeek": "2026-W52",
   "currentMonth": "2026-12",
   "summary": {
-    "pass": 12,
+    "pass": 14,
     "warn": 0,
-    "fail": 0
+    "fail": 1
   },
   "checks": [
     {
@@ -21,9 +21,9 @@
     },
     {
       "code": "snapshot-freshness",
-      "level": "pass",
-      "detail": "latest=2026-W50, expected>=2026-W50",
-      "action": null
+      "level": "fail",
+      "detail": "latest=2026-W50, expected>=2026-W51",
+      "action": "npm run fetch-gsc-snapshot -- 2026-W51"
     },
     {
       "code": "effect-verdict",
@@ -52,7 +52,7 @@
     {
       "code": "search-growth-freshness",
       "level": "pass",
-      "detail": "week=2026-W51, age=1d",
+      "detail": "week=2026-W51, age=3d",
       "action": null
     },
     {
@@ -70,19 +70,37 @@
     {
       "code": "url-inspection-freshness",
       "level": "pass",
-      "detail": "latest=2026-12-19, age=0d",
+      "detail": "latest=2026-12-19, age=2d",
       "action": null
     },
     {
       "code": "submitted-view-freshness",
       "level": "pass",
-      "detail": "latest captured=2026-12-19, age=0d",
+      "detail": "latest captured=2026-12-19, age=2d",
       "action": null
     },
     {
       "code": "weekly-review",
       "level": "pass",
       "detail": "2026-W50 review の search-growth 節=あり",
+      "action": null
+    },
+    {
+      "code": "weekly-plan",
+      "level": "pass",
+      "detail": "plan=2026-W52, expected=2026-W52",
+      "action": null
+    },
+    {
+      "code": "monthly-plan",
+      "level": "pass",
+      "detail": "month=2026-12, GSC運用サイクル節=あり",
+      "action": null
+    },
+    {
+      "code": "monthly-review-coverage",
+      "level": "pass",
+      "detail": "直近4週レビュー 4/4（必要 3以上）",
       "action": null
     }
   ]
