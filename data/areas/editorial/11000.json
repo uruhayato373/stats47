@@ -82,5 +82,54 @@
       "sourceUrl": "https://www.pref.saitama.lg.jp/saitama-wassyoi/know/recommend/item/chikusan02.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "suzume-to-tsubame",
+      "kind": "mukashibanashi",
+      "title": "スズメとツバメ",
+      "place": "加須市",
+      "summary": "お釈迦さまが亡くなりそうだと聞いて、多くの弟子や動物が集まった。スズメはふだん着のまま真っ先に駆けつけ、心がけをほめられて米や麦を食べてよいと言われた。一方のツバメは、白と黒の晴れ着でめかしこんで遅れてやって来たため、こんな時に着飾るとは何事かとしかられ、虫を食べて暮らすよう言い渡された。それでスズメは地味な姿で穀物を食べ、ツバメは白黒の姿で虫を取るようになったという。",
+      "sources": [
+        {
+          "label": "加須市教育委員会「加須インターネット博物館 スズメとツバメ」",
+          "url": "https://www.kazo-dmuseum.jp/05story/mukashi/onsei_07.htm",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "iwadono-akuryu",
+      "kind": "legend",
+      "title": "悪竜退治と尻あぶり",
+      "place": "東松山市岩殿",
+      "summary": "岩殿山に悪い竜がすみつき、村人を困らせていた。東へ向かう途中の坂上田村麻呂が退治を引き受け、観音堂にこもって祈ると、真夏なのに山に雪が積もり、一か所だけ雪の解けた所に竜の居場所が示された。田村麻呂は矢と剣で竜を倒し、その首を埋めた所は蛙の鳴かない池になったという。凍えた田村麻呂を村人が火で尻を温めながら饅頭でもてなしたことが、岩殿観音のしりあぶりの行事として伝わる。",
+      "sources": [
+        {
+          "label": "岩殿観音正法寺「岩殿観音の伝説」",
+          "url": "https://iwadonosan-shoboji.org/legends/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "岩殿観音正法寺「しりあぶり」",
+          "url": "https://iwadonosan-shoboji.org/shiriaburi/",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "hidaka-daidarabotchi",
+      "kind": "legend",
+      "title": "日高の大男ダイダラ坊",
+      "place": "日高市",
+      "summary": "昔、大男のデーダラボッチが、日和田山と多峯主山の二つの山を天秤棒でかついで運んでいた。巾着田のあたりで一休みしようと棒を下ろしたとき、多峯主山はどさりと乱暴に置いたせいで山の形が崩れ、日和田山のほうはそっと置いたので山の形がそのまま残ったという。日高市は、この話を市内の地域物語の一つとして、日和田山をめぐる道の案内とともに紹介している。",
+      "sources": [
+        {
+          "label": "日高市「地域物語 日和田山とデーダラボッチ伝説」",
+          "url": "https://www.city.hidaka.lg.jp/hidaka_rekishi/monogatari_ichiran/27787.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

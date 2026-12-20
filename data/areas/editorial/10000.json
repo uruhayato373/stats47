@@ -75,5 +75,40 @@
       "sourceUrl": "https://www.town.kanna.gunma.jp/kanko/taberu_tokusan/index.html",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "komeboko-nukaboko",
+      "kind": "mukashibanashi",
+      "title": "米ぼこ糠ぼこ",
+      "place": "中之条町六合",
+      "summary": "米ぼこと糠ぼこという二人の娘がいて、継子の糠ぼこだけがいつもつらい仕事を言いつけられていた。母が米ぼこを連れて芝居見物に出かけた日も、糠ぼこは家に残されて麦をつかされる。けれども糠ぼこは手に入れた打出の槌で美しい小袖と白馬を出し、遅れて芝居へ出かけると、見物の人々はみな糠ぼこに見とれた。たちまち評判になって嫁にほしいという話が相次ぎ、糠ぼこは良い家に嫁いだという。",
+      "sources": [
+        {
+          "label": "中之条町「六合の昔かたり 米ぼこ糠ぼこ」(PDF)",
+          "url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/3943.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "akagi-nikko-shinsen",
+      "kind": "legend",
+      "title": "赤城と日光の戦",
+      "place": "沼田市利根町老神",
+      "summary": "昔、上野国の赤城山の神は大蛇に、下野国の二荒山の神は大むかでに姿を変え、日光の戦場ヶ原で争ったという。戦いで深手を負った赤城の神は麓まで逃れ、刺さった矢を抜いて地面に突き立てると、そこから湯が湧き出した。この湯で傷を癒やした神は力を取り戻して相手を追い返したので、追い神が転じて老神温泉の名になったと伝えられる。老神温泉では毎年五月に大蛇まつりが開かれている。",
+      "sources": [
+        {
+          "label": "沼田市「老神温泉」",
+          "url": "https://www.city.numata.gunma.jp/kanko/tone/1001830.html",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "群馬県観光物産国際協会「老神温泉の伝説を訪ねて」",
+          "url": "https://gunma-kanko.jp/features/279",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }
