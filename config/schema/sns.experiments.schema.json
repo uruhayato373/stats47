@@ -7,6 +7,22 @@
     "trials"
   ],
   "properties": {
+    "followUps": {
+      "type": "array",
+      "minItems": 21,
+      "maxItems": 21,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "pageId", "question"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 1197, "maximum": 1217 },
+          "pageId": { "type": "string", "pattern": "^(municipality-)?ranking:[a-z0-9-]+$" },
+          "question": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
     "shopping": {
       "type": "object",
       "additionalProperties": false,

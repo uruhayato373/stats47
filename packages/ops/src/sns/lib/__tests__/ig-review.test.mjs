@@ -1,3 +1,4 @@
+import { adFixture } from './ad-fixture.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -247,9 +248,11 @@ test('2本の公開、各翌朝の実測、国内初週と28日の共用リン�
             'Japan'
           );
           const campaign =
-            request.dimensionFilter.andGroup.expressions.at(-1).filter
-              .inListFilter.values[0];
-          return ga(slots.find((s) => s.post.content_key === campaign));
+            request.dimensionFilter.andGroup.expressions.find(
+              (e) => e.filter.fieldName === 'sessionCampaignName' && e.filter.inListFilter
+            ).filter.inListFilter.values[0];
+          const data = ga(slots.find((s) => s.post.content_key === campaign));
+          return request.currencyCode ? adFixture(data) : data;
         },
       });
     const result = await run();
@@ -257,7 +260,8 @@ test('2本の公開、各翌朝の実測、国内初週と28日の共用リン�
     records = result.records;
     assert.deepEqual((await run()).records, records);
   }
-  assert.equal(calls, 4);
+  assert.equal(calls, 8);
+  assert.ok(records.every((r) => r.ads?.yen === 0.01234));
   assert.equal(records.length, 4);
   for (const s of [a, b]) {
     const r = inspectReel(s, observations, records, Date.parse('2027-02-07'));
@@ -404,7 +408,7 @@ test('７日連続の公開・翌朝と７日後・国内２期間を再現。�
                 )
               : all.find((s) => s.post.content_key === campaign);
           assert.ok(target);
-          return ga(target);
+          return request.currencyCode ? adFixture(ga(target)) : ga(target);
         },
       });
     const result = await run();
@@ -412,7 +416,8 @@ test('７日連続の公開・翌朝と７日後・国内２期間を再現。�
     records = result.records;
     assert.deepEqual((await run()).records, records);
   }
-  assert.equal(calls, 14);
+  assert.equal(calls, 28);
+  assert.ok(records.every((r) => r.ads?.yen === 0.01234));
   assert.equal(records.filter((r) => r.pagePath).length, 10);
   for (const s of all) {
     const row = inspectReel(s, observations, records, Date.parse('2027-01-14'));

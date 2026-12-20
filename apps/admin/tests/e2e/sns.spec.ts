@@ -335,3 +335,36 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
     }
   }
 });
+
+test('投稿比較で21本から経路別に絞り、次の問いと期間を確認する', async ({
+  page,
+}) => {
+  await fixture(page);
+  await page.goto('/channel#impact');
+  const panel = page.locator('#impact');
+  const rows = panel.getByRole('button', { name: /の比較詳細/ });
+  await expect(rows).toHaveCount(5);
+  await panel.getByRole('button', { name: '全21本を表示' }).click();
+  await expect(rows).toHaveCount(21);
+  const scope = panel.getByLabel('比較する導線');
+  for (const [value, n] of [
+    ['x', 14],
+    ['ig', 7],
+    ['profile', 2],
+    ['food', 5],
+  ] as const) {
+    await scope.selectOption(value);
+    await expect(rows).toHaveCount(n);
+  }
+  await panel.getByLabel('投稿比較の並び順').selectOption('yen');
+  await panel.getByRole('button', { name: /#1213 / }).click();
+  await expect(
+    panel.getByRole('link', { name: /いかを多く買う街/ })
+  ).toHaveAttribute('href', /\/ranking\/squid-consumption-expenditure$/);
+  await panel.getByLabel('流入と収益の期間').selectOption('28');
+  await expect(panel.getByText('公開前を含む28日間の参考値')).toBeVisible();
+  await expect(panel.getByText('次に試す題材')).toHaveCount(0);
+  expect(
+    await panel.evaluate((el) => el.scrollWidth - el.clientWidth)
+  ).toBeLessThanOrEqual(1);
+});
