@@ -58,5 +58,35 @@
       "sourceUrl": "https://www.biwako-visitors.jp/feature/detail/hinona-shiga/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "mame-osho-tanuki",
+      "kind": "mukashibanashi",
+      "title": "豆の好きな和尚さんと狸",
+      "place": "甲賀市水口町",
+      "summary": "水口のある寺に、煎り豆の好きな和尚がいた。裏山の狸が豆をねだりに来るので、和尚は分けてやるようになった。ところがある日、しつこくねだる狸を懲らしめようと、煎りたての熱い豆を投げつけてしまう。それきり狸は姿を見せなくなった。しばらくして昼寝中の和尚の前に観音さまが現れたが、よく見ると狸が化けた姿だった。和尚は罪のない狸にひどいことをしたと気づき、裏山に向かって大声でわびたという。",
+      "sources": [
+        {
+          "label": "甲賀市「甲賀のむかしばなし 水口町」",
+          "url": "https://www.city.koka.lg.jp/4545.htm",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "yogo-kikuishi",
+      "kind": "legend",
+      "title": "余呉湖の菊石伝説",
+      "place": "長浜市余呉町川並",
+      "summary": "余呉湖のほとりの川並には、蛇の姿で生まれた菊石が湖に入って龍になったという伝説がある。龍は育ててくれた女に形見として片方の目を与えたが、その目の効き目を聞いたお上に、もう一方の目まで差し出させられた。両目を失った菊石は、時を知らせる鐘つき堂を湖のまわりに建ててほしいと頼んで姿を消したという。湖の西には、菊石が投げた目の跡とされるくぼみを持つ目玉石が残る。",
+      "sources": [
+        {
+          "label": "滋賀県文化財保護協会「新近江名所圖会 第292回 余呉湖に眠るもうひとつの伝説」",
+          "url": "https://www.shiga-bunkazai.jp/shigabun-shinbun/best-place-in-shiga/httpshiga-bunkazai-jp%E6%96%B0%E8%BF%91%E6%B1%9F%E5%90%8D%E6%89%80%E5%9C%96%E6%9C%83-%E7%AC%AC271%E5%9B%9E%E3%80%80%E7%BE%BD%E8%A1%A3%E4%BC%9D%E8%AA%AC%E3%81%AE%E6%AE%8B%E3%82%8B%E7%A5%9E%E7%A7%98/",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

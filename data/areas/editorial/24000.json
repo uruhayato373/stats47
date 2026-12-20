@@ -84,5 +84,49 @@
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/aosanori.html",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "yurei-ame",
+      "kind": "mukashibanashi",
+      "title": "幽霊飴",
+      "place": "桑名市清水町（浄土寺）",
+      "summary": "桑名の浄土寺の門前にあった飴屋に、毎晩同じ女の人が飴を買いに来た。売上を数えると決まって木の葉が一枚まじるので、主人が後を追うと、女の人は寺の墓地で姿を消した。翌朝、住職と新しい墓を確かめると赤ん坊が見つかり、亡くなった母親が飴で子を育てていたと分かった。二人は母親をていねいに葬り、子は無事に育った。店は評判になり、地蔵盆に売る粉をまぶした飴は「幽霊飴」と呼ばれた。",
+      "sources": [
+        {
+          "label": "桑名市「桑名の伝説・昔話［幽霊飴・平群池］」",
+          "url": "https://www.city.kuwana.lg.jp/brand/bunka/rekishibunkazai/24-11220-234-410.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "jofuku-densetsu",
+      "kind": "legend",
+      "title": "徐福伝説",
+      "place": "熊野市波田須町",
+      "summary": "秦の始皇帝の命で不老不死の薬を探しに東の海へ出た徐福は、嵐で船団とはぐれ、熊野の矢賀の浜にたどり着いたと伝えられる。帰国をあきらめた徐福はこの地に住み、焼き物の作り方を村人に教えたほか、土木や農耕、捕鯨、薬の知識も伝えたという。秦の人が住んだことから「秦住」と呼ばれ、それが波田須の地名になったとされる。丸山と呼ばれる小山には徐福の墓と伝わる石碑がある。",
+      "sources": [
+        {
+          "label": "熊野市「徐福の宮」",
+          "url": "https://www.city.kumano.lg.jp/tourism/?content=200",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "hahako-kujira",
+      "kind": "legend",
+      "title": "母子くじらの話",
+      "place": "北牟婁郡紀北町（旧海山町）白浦",
+      "summary": "鯨漁で栄えた白浦の村に、鯨がまったく来なくなった年があった。ある夜、寺の和尚の夢に女の人が現れ、子を産みに南の海へ行くので見逃してほしいと頼んだ。和尚が知らせに走ったときには漁師はもう沖へ出ており、捕れた鯨の腹には子がいた。その後、村では病や海の事故が続いたため、人々は母子の鯨の墓を建てて弔い、災いはおさまったという。墓は今も白浦の入口の丘にある。",
+      "sources": [
+        {
+          "label": "三重県紀州地域「民話・伝承一覧」(PDF)",
+          "url": "https://www.pref.mie.lg.jp/kishup/hp/center/story/pdf/minwa.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }
