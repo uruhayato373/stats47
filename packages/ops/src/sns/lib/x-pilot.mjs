@@ -18,7 +18,13 @@ function tag(p) {
   }
 }
 
-/** @template T
+/**
+ * @typedef {{id:number, platform:string, domain:string|null, post_type:string|null, status:string,
+ *   content_key:string|null, caption:string|null, approval?:{state:string}, utm_url:string|null,
+ *   scheduled_at:string|null, posted_at:string|null, post_url:string|null, deleted_at:string|null}} PilotRow
+ */
+
+/** @template {PilotRow} T
  * @param {T[]} posts
  * @returns {T[]}
  */
