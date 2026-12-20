@@ -835,7 +835,7 @@
     },
     {
       "metricKey": "greenhouse-gas-calculated-emissions",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-gas-calculated-emissions",
       "title": "温室効果ガス算定排出量",
       "sources": [
         {
@@ -1139,7 +1139,7 @@
     },
     {
       "metricKey": "gross-capital-formation-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-capital-formation-nominal-h23",
       "title": "県内総資本形成",
       "sources": [
         {
@@ -1205,7 +1205,7 @@
     },
     {
       "metricKey": "gross-capital-formation-real-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-capital-formation-real-h23",
       "title": "県内総資本形成",
       "sources": [
         {
@@ -1271,7 +1271,7 @@
     },
     {
       "metricKey": "gross-fixed-capital-formation-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-fixed-capital-formation-nominal-h23",
       "title": "総固定資本形成",
       "sources": [
         {
@@ -1337,7 +1337,7 @@
     },
     {
       "metricKey": "gross-fixed-capital-formation-real-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-fixed-capital-formation-real-h23",
       "title": "総固定資本形成",
       "sources": [
         {
@@ -1403,7 +1403,7 @@
     },
     {
       "metricKey": "gross-prefectural-expenditure-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-expenditure-nominal-h23",
       "title": "県内総生産（支出側）",
       "sources": [
         {
@@ -1437,7 +1437,7 @@
     },
     {
       "metricKey": "gross-prefectural-expenditure-real-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-expenditure-real-h23",
       "title": "県内総生産（支出側）",
       "sources": [
         {
@@ -1471,7 +1471,7 @@
     },
     {
       "metricKey": "gross-prefectural-expenditure-real-h27",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-expenditure-real-h27",
       "title": "県内総生産（支出側）",
       "sources": [
         {
@@ -1633,7 +1633,7 @@
     },
     {
       "metricKey": "gross-prefectural-income-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-income-nominal-h23",
       "title": "県民総所得",
       "sources": [
         {
@@ -1699,7 +1699,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-accommodation-food-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-accommodation-food-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -1765,7 +1765,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-agriculture-forestry-fisheries-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-agriculture-forestry-fisheries-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -1831,7 +1831,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-agriculture-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-agriculture-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -1897,7 +1897,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-construction-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-construction-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2093,7 +2093,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-finance-insurance-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-finance-insurance-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2159,7 +2159,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-fisheries-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-fisheries-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2225,7 +2225,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-forestry-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-forestry-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2427,7 +2427,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-health-social-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-health-social-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2527,7 +2527,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-information-communication-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-information-communication-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2791,7 +2791,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-manufacturing-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-manufacturing-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2857,7 +2857,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-mining-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-mining-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2923,7 +2923,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-other-services-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-other-services-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2957,7 +2957,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-other-services-h27",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-other-services-h27",
       "title": "県内総生産額",
       "sources": [
         {
@@ -2991,7 +2991,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-primary-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-primary-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3189,7 +3189,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-real-estate-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-real-estate-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3255,7 +3255,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-secondary-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-secondary-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3355,7 +3355,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-tertiary-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-tertiary-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3455,7 +3455,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-transport-postal-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-transport-postal-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3521,7 +3521,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-utilities-waste-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-utilities-waste-h23",
       "title": "県内総生産額",
       "sources": [
         {
@@ -3555,7 +3555,7 @@
     },
     {
       "metricKey": "gross-prefectural-product-wholesale-retail-h23",
-      "pageId": null,
+      "pageId": "ranking:gross-prefectural-product-wholesale-retail-h23",
       "title": "県内総生産額",
       "sources": [
         {

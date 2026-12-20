@@ -58,5 +58,40 @@
       "sourceUrl": "https://www.pref.oita.jp/soshiki/15084/toyonohishi.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "kitchomu-banashi",
+      "kind": "mukashibanashi",
+      "title": "吉四六話",
+      "place": "臼杵市野津町",
+      "summary": "吉四六話は、とんちのきく吉四六さんが主人公の笑い話で、大分県の中部・西部・南部を中心に県内全域で語られてきた。モデルは野津町に実在したとされる広田吉右衛門で、地元の寺に墓と位牌が残る。「天のぼり」などの頓知話に、愚か者やほら吹きの話も加わり、今では二百話を超えるという。権威に知恵で立ち向かう姿が人々に好まれ、定期の口演や祭りを通じて今も語り継がれている。",
+      "sources": [
+        {
+          "label": "おおいた遺産「吉四六さん」",
+          "url": "https://oitaisan.com/heritage/%E5%90%89%E5%9B%9B%E5%85%AD%E3%81%95%E3%82%93/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "レファレンス協同データベース（大分県立図書館）「吉四六話で方言での会話が書いてある資料」",
+          "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000269819&page=ref_view",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "sumiyaki-choja",
+      "kind": "legend",
+      "title": "炭焼き長者",
+      "place": "豊後大野市三重町（蓮城寺）",
+      "summary": "昔、奈良の都の玉津姫は顔にあざがあって良い縁に恵まれず、三輪明神のお告げに従って豊後国の玉田へ向かった。そこで一人で炭を焼いて暮らす貧しい若者、小五郎と出会い、お告げのとおり夫婦になる。近くの金亀が淵で体を洗ったところ、姫の顔のあざが消え、小五郎も見違えるような若者になった。淵で見つけた黄金を持ち帰った二人は真名野長者と呼ばれ、のちに蓮城寺（内山観音）を建てたと伝わる。",
+      "sources": [
+        {
+          "label": "豊後大野市図書館 パスファインダー「真名野長者伝説について」(PDF)",
+          "url": "https://www.bungo-ohno.jp/docs/2020112400077/file_contents/pasufainda-manano.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

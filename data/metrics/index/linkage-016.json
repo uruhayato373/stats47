@@ -509,7 +509,7 @@
     },
     {
       "metricKey": "foreign-suspect-cases-disposed-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-suspect-cases-disposed-count",
       "title": "外国人被疑事件既済人員",
       "sources": [
         {
@@ -544,7 +544,7 @@
     },
     {
       "metricKey": "foreign-suspect-cases-pending-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-suspect-cases-pending-count",
       "title": "外国人被疑事件未済人員",
       "sources": [
         {
@@ -579,7 +579,7 @@
     },
     {
       "metricKey": "foreign-suspect-cases-received-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-suspect-cases-received-count",
       "title": "外国人被疑事件受理人員",
       "sources": [
         {

@@ -82,5 +82,35 @@
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kokutou.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "kappa-no-ongaeshi",
+      "kind": "mukashibanashi",
+      "title": "カッパの恩がえし",
+      "place": "いちき串木野市川上",
+      "summary": "昔、川で洗濯をしていた娘に河童がひと目ぼれし、立派な若者に化けて一夜の宿を求めた。娘も若者を気に入り、両親の許しを得て若者は婿入りする。やがて娘は十二人の子を産んだが、子らは産湯から跳び出して川へ消えてしまった。それからは毎朝、囲炉裏の自在鉤に新しい川魚が掛けてあり、河童の礼だと家の人は喜んだ。自在鉤を鉄製に替えると魚は届かなくなり、のちにこの河童は水神として祀られたという。",
+      "sources": [
+        {
+          "label": "いちき串木野市郷土史料集「民話・祭り編」(PDF)",
+          "url": "https://www.city.ichikikushikino.lg.jp/bunka1/documents/kyoudo1.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "sanada-no-osada",
+      "kind": "legend",
+      "title": "狭名田の長田",
+      "place": "霧島市",
+      "summary": "霧島市の狭名田の長田は、天孫降臨の神話で知られる瓊瓊杵尊が初めて稲を作った田と言い伝えられ、日本最古の水田ともいわれる。后の木花開耶姫が彦火火出見尊を産んだときに狭名田と名づけたとされ、新しい米でその誕生を祝ったとも、母乳が足りずに甘酒を作って育てたとも伝わる。江戸時代には田の神が建てられ、のちに「狭名田の跡」の碑も置かれて、今は霧島神宮の神田として守られている。",
+      "sources": [
+        {
+          "label": "霧島市「狭名田の長田伝説」",
+          "url": "https://www.city-kirishima.jp/kirikan/kanko/bunka/sanada.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

@@ -4337,7 +4337,7 @@
     },
     {
       "metricKey": "christian-believers-count",
-      "pageId": null,
+      "pageId": "ranking:christian-believers-count",
       "title": "キリスト教系信者数",
       "sources": [
         {
@@ -4840,7 +4840,7 @@
     },
     {
       "metricKey": "civil-case-count",
-      "pageId": null,
+      "pageId": "ranking:civil-case-count",
       "title": "民事事件件数",
       "sources": [
         {

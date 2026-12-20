@@ -38,7 +38,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-nurses-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-nurses-hospital-report",
       "title": "精神科病院看護師数",
       "sources": [
         {
@@ -140,7 +140,7 @@
     },
     {
       "metricKey": "psychiatric-hospital-physicians-full-time-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-hospital-physicians-full-time-hospital-report",
       "title": "精神科病院医師数",
       "sources": [
         {

@@ -2158,7 +2158,7 @@
     },
     {
       "metricKey": "labor-dispute-lost-working-days",
-      "pageId": null,
+      "pageId": "ranking:labor-dispute-lost-working-days",
       "title": "労働損失日数",
       "sources": [
         {
@@ -2193,7 +2193,7 @@
     },
     {
       "metricKey": "labor-dispute-participants-count",
-      "pageId": null,
+      "pageId": "ranking:labor-dispute-participants-count",
       "title": "争議行為参加人員",
       "sources": [
         {

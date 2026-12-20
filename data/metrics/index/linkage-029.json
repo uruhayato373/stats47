@@ -2736,7 +2736,7 @@
     },
     {
       "metricKey": "national-junior-college-count",
-      "pageId": null,
+      "pageId": "ranking:national-junior-college-count",
       "title": "短期大学数",
       "sources": [
         {
@@ -2768,7 +2768,7 @@
     },
     {
       "metricKey": "national-junior-college-students",
-      "pageId": null,
+      "pageId": "ranking:national-junior-college-students",
       "title": "短期大学学生数",
       "sources": [
         {
@@ -7358,7 +7358,7 @@
     },
     {
       "metricKey": "net-exports-imports-discrepancy-real-h23",
-      "pageId": null,
+      "pageId": "ranking:net-exports-imports-discrepancy-real-h23",
       "title": "財貨・サービスの移出入（純）・統計上の不突合・開差",
       "sources": [
         {
@@ -7390,7 +7390,7 @@
     },
     {
       "metricKey": "net-exports-imports-discrepancy-real-h27",
-      "pageId": null,
+      "pageId": "ranking:net-exports-imports-discrepancy-real-h27",
       "title": "財貨・サービスの移出入（純）・統計上の不突合・開差",
       "sources": [
         {

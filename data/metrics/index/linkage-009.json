@@ -499,7 +499,7 @@
     },
     {
       "metricKey": "disaster-housing-loss-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-housing-loss-count",
       "title": "災害住宅戸数",
       "sources": [
         {
@@ -1820,7 +1820,7 @@
     },
     {
       "metricKey": "disposable-income-worker-households-national-household-survey",
-      "pageId": null,
+      "pageId": "ranking:disposable-income-worker-households-national-household-survey",
       "title": "可処分所得",
       "sources": [
         {

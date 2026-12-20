@@ -5013,7 +5013,7 @@
     },
     {
       "metricKey": "housing-demolition-count",
-      "pageId": null,
+      "pageId": "ranking:housing-demolition-count",
       "title": "除却住宅戸数",
       "sources": [
         {
@@ -5383,7 +5383,7 @@
     },
     {
       "metricKey": "housing-land-borrowing-worker-households-two-or-more-person",
-      "pageId": null,
+      "pageId": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
       "title": "土地家屋借入金",
       "sources": [
         {
@@ -5875,7 +5875,7 @@
     },
     {
       "metricKey": "housing-land-liabilities-two-or-more-person-households-national-household-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
       "title": "住宅・土地のための負債",
       "sources": [
         {
@@ -5907,7 +5907,7 @@
     },
     {
       "metricKey": "housing-land-liabilities-worker-households-national-household-survey",
-      "pageId": null,
+      "pageId": "ranking:housing-land-liabilities-worker-households-national-household-survey",
       "title": "住宅・土地のための負債",
       "sources": [
         {
@@ -5939,7 +5939,7 @@
     },
     {
       "metricKey": "housing-loss-count",
-      "pageId": null,
+      "pageId": "ranking:housing-loss-count",
       "title": "滅失住宅戸数",
       "sources": [
         {
@@ -7678,7 +7678,7 @@
     },
     {
       "metricKey": "income-from-outside-prefecture-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:income-from-outside-prefecture-nominal-h23",
       "title": "県外からの所得",
       "sources": [
         {

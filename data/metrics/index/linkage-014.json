@@ -3121,7 +3121,7 @@
     },
     {
       "metricKey": "financial-liabilities-balance-worker-households-two-or-more-person",
-      "pageId": null,
+      "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
       "title": "金融負債残高",
       "sources": [
         {
@@ -5086,7 +5086,7 @@
     },
     {
       "metricKey": "fire-dispatch-count-fire",
-      "pageId": null,
+      "pageId": "ranking:fire-dispatch-count-fire",
       "title": "消防機関出動回数",
       "sources": [
         {
@@ -5121,7 +5121,7 @@
     },
     {
       "metricKey": "fire-dispatch-count-total",
-      "pageId": null,
+      "pageId": "ranking:fire-dispatch-count-total",
       "title": "消防機関出動回数",
       "sources": [
         {
@@ -5188,7 +5188,7 @@
     },
     {
       "metricKey": "fire-dispatch-personnel-fire",
-      "pageId": null,
+      "pageId": "ranking:fire-dispatch-personnel-fire",
       "title": "消防機関出動延人員",
       "sources": [
         {
@@ -5223,7 +5223,7 @@
     },
     {
       "metricKey": "fire-dispatch-personnel-total",
-      "pageId": null,
+      "pageId": "ranking:fire-dispatch-personnel-total",
       "title": "消防機関出動延人員",
       "sources": [
         {
@@ -5626,7 +5626,7 @@
     },
     {
       "metricKey": "fire-insurance-claims-paid-amount-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-claims-paid-amount-1-year",
       "title": "火災保険保険金支払金額",
       "sources": [
         {
@@ -5695,7 +5695,7 @@
     },
     {
       "metricKey": "fire-insurance-claims-paid-count-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-claims-paid-count-1-year",
       "title": "火災保険保険金支払件数",
       "sources": [
         {
@@ -5828,7 +5828,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-claims-paid-amount-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount-1-year",
       "title": "火災保険住宅物件・一般物件保険金支払金額",
       "sources": [
         {
@@ -5897,7 +5897,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-claims-paid-count-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-claims-paid-count-1-year",
       "title": "火災保険住宅物件・一般物件保険金支払件数",
       "sources": [
         {
@@ -6036,7 +6036,7 @@
     },
     {
       "metricKey": "fire-insurance-housing-general-new-contract-insured-amount-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-housing-general-new-contract-insured-amount-1-year",
       "title": "火災保険住宅物件・一般物件新契約保険金額",
       "sources": [
         {
@@ -6139,7 +6139,7 @@
     },
     {
       "metricKey": "fire-insurance-new-contract-insured-amount-1-year",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-new-contract-insured-amount-1-year",
       "title": "火災保険新契約保険金額",
       "sources": [
         {
