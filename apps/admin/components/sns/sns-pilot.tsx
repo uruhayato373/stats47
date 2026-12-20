@@ -39,6 +39,15 @@ export function SnsPilot({ trials }: { trials: Trials }) {
   const instagram = hasError(context)
     ? null
     : context.measurements.find((row) => row.name === 'Instagram');
+  const lastMeasurement = [
+    instagram?.date,
+    ...plans.map(({ plan }) =>
+      plan.reel?.proof ? jstDateOf(plan.reel.proof.checkedAt) : null
+    ),
+  ]
+    .filter(Boolean)
+    .sort()
+    .at(-1);
   const link = plans[0].t.links[0];
   // 予約の条件は予約の命令 (npm run sns:pilot:reels) と同じ判定で出す。画面からは何も変えない
   const now = Date.now();
@@ -71,17 +80,15 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
         Instagramの投稿別の最終保存　
-        {instagram?.date ?? '未確認'}　
+        {lastMeasurement ?? '未確認'}　
         <Link href="/channel#referrals" className="underline">
           計測状況を見る
         </Link>
       </p>
       <div className="mb-3 rounded-lg border p-3 text-sm leading-relaxed">
         <p className="font-medium">
-          Instagramの予約の条件　
-          {gate.ok
-            ? '揃っています'
-            : '揃っていません（予約と投稿はできません）'}
+          Instagramの新規予約の条件　
+          {gate.ok ? '揃っています' : '未確認の項目があります'}
         </p>
         <ul>
           {gate.items.map((i) => (

@@ -1,6 +1,6 @@
 // 金曜の本人メディアと同時取得したCSVを参照する。共有作業ツリーのpull・投稿・再送は行わない。
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync, mkdirSync, readdirSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
@@ -66,6 +66,12 @@ async function run() {
   const prior = lastDay ? json(join(dir, lastDay, path)) : null;
   const active = pilotDay(today);
   const persist = active && (daily || apply);
+  const second = slots.find((s) => s.post.id === 1200);
+  if (daily && active && second?.entry.date === today && process.env.STATS47_NOTICE_FILE)
+    appendFileSync(
+      process.env.STATS47_NOTICE_FILE,
+      'Instagramの「' + second.profileLabel + '」をプロフィールの先頭へ（URLは変更しない）\n'
+    );
   if (persist) git('fetch', '--no-tags', 'origin', 'develop');
   let rev = git('rev-parse', persist ? 'origin/develop' : 'HEAD');
   let observations = readWeekly(rev);
@@ -144,7 +150,15 @@ async function run() {
   )
     throw Error('Instagramの確認記録に巻き戻りがあります');
   const file = join(dir, today, path);
-  const evidence = { observations, records: result.records, errors: result.errors };
+  const fileList = git('ls-tree', '-r', '--name-only', rev, '--', dir).split('\n');
+  const latest = fileList
+    .filter((f) => f.endsWith('/account.json'))
+    .sort()
+    .at(-1);
+  const account = latest ? JSON.parse(git('show', rev + ':' + latest)) : null;
+  if (account?.username !== 'stats47jp' || !Number.isFinite(Date.parse(account.fetched_at)))
+    throw Error('Instagramの本人確認と取得時刻が不正です');
+  const evidence = { account, observations, records: result.records, errors: result.errors };
   const changed = Object.keys(evidence).some(
     (k) => JSON.stringify(evidence[k]) !== JSON.stringify(prior?.[k])
   );

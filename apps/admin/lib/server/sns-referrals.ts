@@ -131,11 +131,14 @@ function latestMeasurements() {
 function latestInstagramAccount() {
   const dir = datasetDir("sns.metric-snapshots");
   if (!fs.existsSync(statePath(dir))) return null;
-  const date = fs.readdirSync(statePath(dir)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse()
-    .find((d) => fileExists(`${dir}/${d}/account.json`));
-  return date
-    ? readJson<{ fetched_at: string; followers_count: number | null; media_count: number | null; permissions: Record<string, string> }>(`${dir}/${date}/account.json`)
-    : null;
+  type Account = { fetched_at: string; followers_count: number | null; media_count: number | null; permissions: Record<string, string> };
+  const days = fs.readdirSync(statePath(dir)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
+  const date = days.find((d) => fileExists(`${dir}/${d}/account.json`));
+  const review = days.find((d) => fileExists(`${dir}/${d}/ig-review.json`));
+  const local = date ? readJson<Account>(`${dir}/${date}/account.json`) : null;
+  // 朝の確認が読んだGitHubの実測。ローカルの台帳に他作業の変更があっても古い値に戻さない。
+  const remote = review ? readJson<{account?:Account}>(`${dir}/${review}/ig-review.json`).account : null;
+  return remote && (!local || Date.parse(remote.fetched_at)>Date.parse(local.fetched_at)) ? remote : local;
 }
 
 export function snsContext() {
