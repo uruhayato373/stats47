@@ -22,8 +22,9 @@ export function unitAccepted(ledger, id, observed, city) {
  * - 根拠は 1 件以上で、取得日付き
  * - 判断時の検査の issues が、今の検査結果と食い違えば再判断が要る
  * - merge / hold が検査を通過扱い (verifiedProposal) になっていない
+ * settledIds: 候補でなくなった (定義にして公開した) 項目の ID。検査は候補だけを対象にするので、検査結果が無くてよい
  */
-export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedProposal }) {
+export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedProposal, settledIds = new Set() }) {
   const errors = [];
   const seen = new Set();
   for (const d of ledger.decisions) {
@@ -39,7 +40,7 @@ export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedPr
     if (d.decision === "hold" && !d.recheck?.condition) errors.push(`${at}: 保留に再検査条件が無い`);
     if (d.decision === "independent" && d.unitAccepted && !d.evidence.length) errors.push(`${at}: 単位の根拠が無い`);
     const check = audit.checks[d.id];
-    if (!check) { errors.push(`${at}: 検査結果が無い`); continue; }
+    if (!check) { if (!settledIds.has(d.id)) errors.push(`${at}: 検査結果が無い`); continue; }
     const now = new Set(check.issues);
     const known = new Set(d.auditIssues);
     const stale = [...now].filter(i => !known.has(i));

@@ -9,7 +9,8 @@ const audit = JSON.parse(fs.readFileSync(new URL('../../../../../data/estat/expa
 const queue = JSON.parse(fs.readFileSync(new URL('../../../../../data/estat/expansion-queue.json', import.meta.url), 'utf8')).queue;
 const metricKeys = new Set(fs.readdirSync(new URL('../../../../../data/metrics/', import.meta.url))
   .filter(f => f.endsWith('.ts') && f !== 'index.ts').map(f => f.slice(0, -3)));
-const ctx = { queueIds: new Set(queue.map(e => e.id)), audit, metricKeys, verifiedProposal };
+const ctx = { queueIds: new Set(queue.map(e => e.id)), audit, metricKeys, verifiedProposal,
+  settledIds: new Set(queue.filter(e => e.status !== 'candidate').map(e => e.id)) };
 
 test('SSDS の例外 11 件が統合・独立・保留のどれかに分類され、実データの検査と矛盾しない', () => {
   assert.equal(ledger.decisions.length, 11);
@@ -73,4 +74,12 @@ test('市町村財政は、市区町村の合計と突き合わせた項目だ�
   const dropped = structuredClone(ledger);
   dropped.finance.items = dropped.finance.items.filter(f => f.id !== heldId);
   assert.ok(validateLedger(dropped, ctx).includes(`財政 ${heldId}: 未分類`));
+});
+
+test('定義にして公開した (候補でなくなった) 項目は検査結果が無くてよいが、候補のままなら検査結果を要る', () => {
+  const noCheck = structuredClone(audit);
+  delete noCheck.checks['0000010108|H7701'];
+  assert.match(validateLedger(ledger, { ...ctx, audit: noCheck }).join('\n'), /H7701.*検査結果が無い/);
+  const settled = { ...ctx, audit: noCheck, settledIds: new Set(['0000010108|H7701']) };
+  assert.doesNotMatch(validateLedger(ledger, settled).join('\n'), /H7701.*検査結果が無い/);
 });

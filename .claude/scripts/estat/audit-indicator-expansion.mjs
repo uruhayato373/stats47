@@ -15,7 +15,7 @@ import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
 import { financeNote, unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
-import { baseItemTwin, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
+import { baseItemTwin, distinctTitleKey, hasBasisQualifier, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
 
@@ -97,7 +97,12 @@ if (obs.size !== pending.length || observations.length !== obs.size) throw new E
 const normalize = title => title.normalize("NFKC").replace(/[\s()]/g, "").replace(/年推計$/, "年");
 const existing = Object.groupBy(Object.values(registry).filter(m => m.entities.includes("prefecture")),
   m => normalize(m.title + (m.subtitle ?? "")));
-const sameTitle = Object.groupBy(pending, x => normalize(x.title));
+// 候補同士の同名は、基準年の区別子 (県民経済計算の平成17・23・27年基準) と出典の調査が同じものだけを重複とする。
+// キューの題は基準年を落としているので、項目名の原文で比べる。基準年や調査が違えば別の系列
+const rawNames = new Map(read(path.join(datasetDir("estat.candidates"), "ssds-candidates.json")).map(c => [c.statsDataId + "|" + c.cdCat01, c.name]));
+const surveyIdsOf = x => resolveProvenanceByParams(x.statsDataId, x.cdCat01).map(s => s.id).sort().join("+");
+const titleKeyOf = x => distinctTitleKey(rawNames.get(x.id) ?? x.title) + "|" + surveyIdsOf(x);
+const sameTitle = Object.groupBy(pending, titleKeyOf);
 // 「#符号_」付きの県版項目は、計算式が基礎項目の別名なら、基礎項目が既に指標か候補のとき同じ量として止める
 const indicators = new Map(data("estat.ssds-definitions").indicators.map(i => [i.code, i]));
 const existingKeys = new Map();
@@ -135,12 +140,16 @@ const candidates = pending.map(x => {
   }
   const review = [];
   // 題名の先頭の「#符号_」を残したままだと、同じ量の既存の指標と一致しない
-  const conflicts = existing[normalize(stripIndicatorCode(x.title))] ?? [];
+  // 基準年の区別子を持つ項目は、基準年を含めた題名で比べる (既存の題名は基準年を持たないので別の系列になる)
+  const raw = rawNames.get(x.id) ?? x.title;
+  const conflicts = existing[hasBasisQualifier(raw) ? distinctTitleKey(raw) : normalize(stripIndicatorCode(x.title))] ?? [];
   if (conflicts.length) review.push("既存定義と同名");
+  // 手で書いた定義は取り込みの索引に載らず、同じ項目がキューに候補として残る。出典の組そのものが既存なら止める
+  if (existingKeys.has(x.id)) review.push("既存定義と同じ項目");
   const twin = baseItemTwin(x, indicators, existingKeys, pendingIds);
   if (twin?.existing.length) review.push("元の項目が既存定義と同量");
   else if (twin) review.push("元の項目の候補と同量");
-  if (sameTitle[normalize(x.title)].length > 1) review.push("候補内で同名");
+  if (sameTitle[titleKeyOf(x)].length > 1) review.push("候補内で同名");
   const requiredNote = x.title.includes("市町村財政") ? financeNote(exceptions, x.id) : undefined;
   if (requiredNote === null) review.push("県集計の純計・総計を確認");
   if (x.levelGap && !reasons.length) {

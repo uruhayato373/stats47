@@ -71,3 +71,18 @@ export function findDuplicateTitleClash(base, subtitle, metrics) {
   // 新しい指標に区別子が無ければ、同名の既存すべてが衝突の相手になる
   return { unqualified: same.length && !subtitle ? same.map((m) => m.key) : unqualified, same: same.map((m) => m.key) };
 }
+
+/**
+ * 指標の定義ファイル (data/metrics/<key>.ts) から、重複の判定に要る項目を読む。
+ * 生成器が書く JSON 形 ("key": "…") だけでなく、手で書いた定義 (key: '…') も読む。
+ * 前者だけを読むと、手で書いた定義が既存として見えず、同じ項目を候補に残し、題名の衝突も生成の前に見つけられない。
+ * @param {string} text ファイルの中身
+ * @returns {{ key: string, title: string, subtitle: string | null, statsDataId?: string, cdCat01?: string } | null}
+ */
+export function readMetricFields(text) {
+  const field = (name) => new RegExp(`(?:"${name}"|\\b${name})\\s*:\\s*(["'])((?:(?!\\1).)*)\\1`).exec(text)?.[2];
+  const key = field("key");
+  const title = field("title");
+  if (!key || !title) return null;
+  return { key, title, subtitle: field("subtitle") ?? null, statsDataId: field("statsDataId"), cdCat01: field("cdCat01") };
+}

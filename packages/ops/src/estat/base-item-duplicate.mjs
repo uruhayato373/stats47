@@ -49,3 +49,15 @@ export function baseItemTwin(candidate, indicators, existingKeys, pendingIds) {
   const pending = pendingIds.has(baseId);
   return existing.length || pending ? { baseId, existing, pending } : null;
 }
+
+/** 題名の「（平成23年基準）」のような基準年の区別子 (括弧の中に「基準」を含むもの) */
+const BASIS_QUALIFIER = /[（(][^（）()]*基準[^（）()]*[）)]/;
+
+/** 項目名 (符号つき) が基準年の区別子を持つか。基準年が違う系列は、題名が同じでも別の系列 (県民経済計算の平成17・23・27年基準) */
+export const hasBasisQualifier = (rawName) => BASIS_QUALIFIER.test(rawName);
+
+/**
+ * 候補同士・既存との題名の比較に使う鍵。符号を落とし、括弧と空白を除く。基準年の区別子は残す (キューの題は落としている)。
+ * 同じ鍵でも出典の調査が違えば別の系列 (家計調査と全国家計構造調査の同名の項目) なので、呼び手は調査の id を足して比べる。
+ */
+export const distinctTitleKey = (rawName) => stripIndicatorCode(rawName).normalize("NFKC").replace(/[\s()]/g, "").replace(/年推計$/, "年");

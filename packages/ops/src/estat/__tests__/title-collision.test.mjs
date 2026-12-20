@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { findDuplicateTitleClash, judgeTitle, normalizeTitle, splitQualifier } from '../title-collision.mjs';
+import { findDuplicateTitleClash, judgeTitle, normalizeTitle, readMetricFields, splitQualifier } from '../title-collision.mjs';
 
 const rate = { key: 'compulsory-education-school-count-per-100k-6-14', title: '義務教育学校数', isRate: true };
 
@@ -44,4 +44,12 @@ test('既存に区別子があり、新規にも区別子があれば衝突し�
   assert.deepEqual(findDuplicateTitleClash('病院看護師数', '常勤・病院報告', existing), { unqualified: [], same: ['a', 'b'] });
   assert.deepEqual(findDuplicateTitleClash('病院看護師数', null, existing).unqualified, ['a', 'b']);
   assert.deepEqual(findDuplicateTitleClash('別の題', null, existing), { unqualified: [], same: [] });
+});
+
+test('手で書いた定義 (単引用符・引用符なしの鍵) も、生成器が書いた JSON 形の定義も読む', () => {
+  const handWritten = `export const retailEmployees: MetricConfig = {\n  key: 'retail-employees',\n  title: '小売業従業者数',\n  note: 'title: 別の題',\n  source: {\n    statsDataId: '0000010103',\n    cdCat01: 'C350302',\n  },\n};`;
+  assert.deepEqual(readMetricFields(handWritten), { key: 'retail-employees', title: '小売業従業者数', subtitle: null, statsDataId: '0000010103', cdCat01: 'C350302' });
+  const generated = `export const x = {\n  "key": "fire-insurance-claims-paid-count",\n  "title": "火災保険保険金支払件数",\n  "subtitle": "1年",\n  "source": { "statsDataId": "0000010111", "cdCat01": "K2205" }\n};`;
+  assert.deepEqual(readMetricFields(generated), { key: 'fire-insurance-claims-paid-count', title: '火災保険保険金支払件数', subtitle: '1年', statsDataId: '0000010111', cdCat01: 'K2205' });
+  assert.equal(readMetricFields('export {};'), null);
 });

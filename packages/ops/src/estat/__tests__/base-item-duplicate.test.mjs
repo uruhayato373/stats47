@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { aliasedBaseItem, baseItemTwin, baseTableOf, stripIndicatorCode } from '../base-item-duplicate.mjs';
+import { aliasedBaseItem, baseItemTwin, baseTableOf, distinctTitleKey, hasBasisQualifier, stripIndicatorCode } from '../base-item-duplicate.mjs';
 
 const ind = (code, name, formula, baseItems) => [code, { code, name, formula, baseItems }];
 const indicators = new Map([
@@ -45,4 +45,13 @@ test('基礎項目がまだ候補のときも相手として返し、どちら�
   assert.equal(baseItemTwin({ statsDataId: '0000010202', cdCat01: '#B02301' }, indicators, existing, new Set()), null);
   assert.equal(baseItemTwin({ statsDataId: '0000010201', cdCat01: '#A05101' }, indicators, existing, new Set()), null);
   assert.equal(baseItemTwin({ statsDataId: '0000010101', cdCat01: 'A1101' }, indicators, existing, new Set()), null);
+});
+
+test('基準年だけが違う項目は、符号を落としても題名の鍵が分かれ、基準年のない同名は同じ鍵になる', () => {
+  const a = distinctTitleKey('C110205_県内総生産額（鉱業）（平成17年基準）');
+  const b = distinctTitleKey('C111205_県内総生産額（鉱業）（平成23年基準）');
+  assert.notEqual(a, b);
+  assert.equal(hasBasisQualifier('C110205_県内総生産額（鉱業）（平成17年基準）'), true);
+  assert.equal(hasBasisQualifier('L3111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'), false);
+  assert.equal(distinctTitleKey('L3111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'), distinctTitleKey('L7111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'));
 });
