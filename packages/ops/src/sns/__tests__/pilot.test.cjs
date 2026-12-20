@@ -175,3 +175,14 @@ test('予約の関門は、認証・権限・国内集計・リンクの実機�
   assert.throws(() => book({ existing: [{ date: '2027-01-21', content_key: 'number-of-simple-lodging-facilities' }] }), /既に予約表にあります #1200/);
   assert.throws(() => book({ slots: draft.map((s) => (s.post.id === 1198 ? { ...s, post: { ...s.post, status: 'scheduled' } } : s)) }), /下書き以外/);
 });
+
+test('12月の追加地図は第一候補と分離し、他媒体、削除済み、対象外IDを含めない', () => {
+  const { isDecemberMap } = require('../lib/pilot.cjs');
+  const maps = posts.filter(isDecemberMap);
+  assert.deepEqual(maps.map((p) => p.id), Array.from({ length: 12 }, (_, i) => 1201 + i));
+  assert.equal(new Set(maps.map((p) => p.utm_url)).size, 12);
+  for (const patch of [{ id: 1213 }, { platform: 'threads' }, { deleted_at: '2026-12-25' },
+    { content_key: 'other' }, { domain: 'ranking' }, { post_type: 'quote_rt' }]) {
+    assert.equal(isDecemberMap({ ...maps[0], ...patch }), false);
+  }
+});

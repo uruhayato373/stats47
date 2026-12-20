@@ -29,7 +29,7 @@ const core = require(path.join(__dirname, "../../../packages/ops/src/sns/sns-pos
 const fs = require("node:fs");
 
 // publish-x と同じ専用プロファイル
-const PROFILE_DIR = "/Users/minamidaisuke/stats47/.local/playwright-x-profile";
+const PROFILE_DIR = require("../../../packages/ops/src/sns/lib/x-profile.cjs");
 const ACCOUNT = "stats47jp373";
 const SCROLLS = 6;
 /** 確認できた status URL の記録 (git 管理外)。台帳への反映は --apply */

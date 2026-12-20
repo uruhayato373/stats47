@@ -2,10 +2,8 @@
  * X の予約投稿一覧を確認するスクリプト
  */
 import { chromium } from "playwright";
-import * as path from "path";
 
-const PROJECT_ROOT = "/Users/minamidaisuke/stats47";
-const PROFILE_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-profile");
+import PROFILE_DIR from "../../../../packages/ops/src/sns/lib/x-profile.cjs";
 
 async function main() {
   const context = await chromium.launchPersistentContext(PROFILE_DIR, {

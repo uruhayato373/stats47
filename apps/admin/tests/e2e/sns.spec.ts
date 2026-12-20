@@ -221,7 +221,11 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(pilot.locator('article').filter({hasText:'utm_source=x'})).toHaveCount(2);
   await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
   await expect(pilot).not.toContainText('{{url}}');
-  await expect(pilot.locator('a[href^="/channel/"]')).toHaveCount(4);
+  await expect(pilot.locator('article a[href^="/channel/"]')).toHaveCount(4);
+  const additional = pilot.locator('details').filter({hasText:'Xの追加地図'});
+  await additional.locator('summary').click();
+  await expect(additional.getByRole('link')).toHaveCount(12);
+  await expect(additional.locator('a[href="/channel/1201"]')).toContainText('人口密度');
   await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
   await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));
   for(const label of ['銭湯の数','簡易宿所の数']){

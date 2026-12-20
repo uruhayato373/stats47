@@ -6,7 +6,8 @@ import {
 import Link from 'next/link';
 import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
-import { reelGate } from '@stats47/ops/sns/lib/pilot.cjs';
+import { isDecemberMap, reelGate } from '../../../../packages/ops/src/sns/lib/pilot.cjs';
+import { query } from '@/lib/server/posts-store';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
 import type { snsExperiments } from '@/lib/server/sns-experiments';
@@ -34,6 +35,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     )
     .sort((a, b) => a.plan.proposedAt.localeCompare(b.plan.proposedAt));
   if (!plans.length) return null;
+  const maps = query(isDecemberMap).sort((a, b) => a.id - b.id);
   const context = snsContext();
   const instagram = hasError(context)
     ? null
@@ -64,8 +66,28 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     >
       <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
       <p className="my-2 text-sm leading-relaxed">
-        日時は日本時間です。配信はこの４本に限定します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
+        日時は日本時間です。第一候補と、12月のX追加候補を分けて表示します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
       </p>
+      {maps.length > 0 && (
+        <details className="mb-3 rounded-lg border p-3 text-sm">
+          <summary className="cursor-pointer">
+            Xの追加地図　{maps.length}案　予約済み {maps.filter((p) => p.status === 'scheduled').length}件　公開済み {maps.filter((p) => p.status === 'posted').length}件
+          </summary>
+          <ul className="mt-2 divide-y">
+            {maps.map((p) => (
+              <li key={p.id} className="py-2">
+                {p.scheduled_at && date.format(new Date(p.scheduled_at))}　
+                {p.status === 'posted' ? '公開済み' : p.status === 'scheduled' ? '予約済み' :
+                  p.approval?.state === 'approved' ? '承認済み・未予約' :
+                  p.approval?.state === 'rejected' ? '見送り' : '承認待ち'}　
+                <Link href={'/channel/' + p.id} className="underline">
+                  #{p.id} {p.caption?.split('\n')[0]}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
         Instagramの投稿別の最終保存　{instagram?.date ?? '未確認'}　

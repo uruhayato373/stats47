@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { datasetPath } from '../../../config/datasets.mjs';
-import { pilotSlots, xDay7Metric } from '../../../packages/ops/src/sns/lib/pilot.cjs';
+import { isDecemberMap, pilotSlots, xDay7Metric } from '../../../packages/ops/src/sns/lib/pilot.cjs';
 import { loadAll } from '../../../packages/ops/src/sns/sns-posts-store.cjs';
 import { readByDate, upsertMetric } from '../../../packages/ops/src/sns/sns-metrics-store.cjs';
 
@@ -17,7 +17,12 @@ const { values } = parseArgs({
   },
 });
 const trials = JSON.parse(readFileSync(datasetPath('sns.experiments'))).trials;
-const row = xDay7Metric(pilotSlots(trials, loadAll()), values, Date.now());
+const posts = loadAll();
+const slots = pilotSlots(trials, posts);
+for (const post of posts) {
+  if (isDecemberMap(post) && post.approval?.state === 'approved') slots.push({ post });
+}
+const row = xDay7Metric(slots, values, Date.now());
 const existing = readByDate(row.fetched_at.slice(0, 10)).find(
   (r) => Number(r.sns_post_id) === row.sns_post_id && Date.parse(r.fetched_at) === Date.parse(row.fetched_at)
 );

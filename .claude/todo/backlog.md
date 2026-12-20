@@ -25,6 +25,14 @@ updated: 2026-12-15
 段内の掲載順は週次計画の参照順。上限10件。今月の重点は monthly.md、日々の着手は `npm run backlog:next` で全体から選ぶ。
 
 
+### [SNS-X-7D] X地図の追加12案を審査し、承認された枠だけ予約する
+タグ: [SNS・マーケ] [種類:制作] [実行:対話] [検証:npm run sns:trace:check] [起票:2026-12-20] [期日:2026-12-21] [領域:チャネル] [待ち:承認]
+
+- **対象** [投稿台帳](../../data/sns/posts.json)の1201〜1212のみ。初日の1197・1199は既存予約を12月20日に前倒し済み。再予約しない。Instagramは別管理。
+- **手順** x-strategist が管理画面 /channel/image-templates/review#pilot から画像・本文・予定を確認し、オーナーが選んだIDのみ approve-posts で承認する。publish-x の --from-queue --filter-domain buzz-map --content-prefix dec26- --expect-account stats47jp373 で対象を絞る。初めに --dry-run。12月21〜26日の昼・夜各１件まで。
+- **停止条件** アカウント・日時・本文・画像の不一致、承認待ち、期限超過、既存予約との重複は送らない。保存結果が曖昧なら再実行せず一覧を照合する。
+- **完了条件** 各IDの予約と見送りを区別し、予約はXの一覧と照合。公開後は verify-x-posted.cjs で実URLを照合し、SNS-REFERRAL-MEASURE-01 で送客を確認する。
+
 ### [SNS-PILOT-IG-AUTH-01] Instagramの認証と計測を復旧し、承認済みリール２本のみ配信する
 タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run sns:trace:check] [起票:2026-12-15] [領域:チャネル] [待ち:ログイン]
 
