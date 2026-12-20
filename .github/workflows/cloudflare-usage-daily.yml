@@ -94,6 +94,8 @@ jobs:
           EXIT_CODE=$?
           set -e
           echo "exit_code=${EXIT_CODE}" >> "$GITHUB_OUTPUT"
+          # skip 時に未定義の出力が数値 0 と同じ扱いになっても、明示的な正常判定なしでは閉じない。
+          if [ "$EXIT_CODE" = 0 ]; then echo "alert_state=clear" >> "$GITHUB_OUTPUT"; fi
           echo "Threshold check exit code: ${EXIT_CODE}"
 
       - name: 📄 Write GitHub Step Summary
@@ -134,7 +136,7 @@ jobs:
           retention-days: 30
 
       - name: 🚨 Open issue on threshold violations
-        if: inputs.restore_run == '' && steps.check.outputs.exit_code != '0'
+        if: inputs.restore_run == '' && steps.check.outcome == 'success' && steps.check.outputs.exit_code != '0'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -161,7 +163,7 @@ jobs:
           fi
 
       - name: ✅ Close recovered Cloudflare alert
-        if: steps.check.outputs.exit_code == '0'
+        if: inputs.restore_run == '' && steps.check.outcome == 'success' && steps.check.outputs.alert_state == 'clear'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
