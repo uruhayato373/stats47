@@ -60,8 +60,8 @@ export function readKpiSummary(): Wrapped<KpiSummary> {
   return cached("kpi-summary", TTL.weekly, () =>
     wrap(() => {
       const cycle = readJson<CycleFile>(CYCLE);
-      const tree = fileExists(TREE) ? readJson<{ nodes: { id: string; target?: KpiTarget }[] }>(TREE) : { nodes: [] };
-      const targets = new Map(tree.nodes.map((n) => [n.id, n.target ?? null]));
+      const tree = fileExists(TREE) ? readJson<{ nodes: { id: string; label: string; unit: string; target?: KpiTarget }[] }>(TREE) : { nodes: [] };
+      const definitions = new Map(tree.nodes.map((n) => [n.id, n]));
       // 週次収益の行は入力の記録から同じ関数で作り直す (CI の再生成前でも、ホームのタイルと表が同じ値になる)
       const revenue = readWeeklyRevenue(cycle.week);
       const revenueNode = hasError(revenue) ? null : weeklyRevenueNode(revenue);
@@ -74,7 +74,9 @@ export function readKpiSummary(): Wrapped<KpiSummary> {
         nodes: cycle.kpiTree.nodes.map((n) => ({
           ...n,
           ...(n.id === "weekly-revenue" && revenueNode ? revenueNode : {}),
-          target: targets.get(n.id) ?? null,
+          label: definitions.get(n.id)?.label ?? n.label,
+          unit: definitions.get(n.id)?.unit ?? n.unit,
+          target: definitions.get(n.id)?.target ?? null,
         })),
       };
     }),

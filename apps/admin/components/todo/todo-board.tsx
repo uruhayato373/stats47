@@ -389,7 +389,7 @@ function WeeklyPlan({ tasks, sections, board, abs }: { tasks: WeeklyTask[]; sect
 }
 
 /** 1 つの層を描く。層は呼び出し側のページ (URL のパス) が決める */
-export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
+export function TodoBoardView({ layer, q, review }: { layer: LayerId; q: TodoQuery; review?: React.ReactNode }) {
   const board = todoBoard();
   const today = new Date().toISOString().slice(0, 10);
 
@@ -406,6 +406,7 @@ export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
   const allLayerCards = board.items.filter((c) => c.layer === layer);
   // ?id= はその 1 枚だけを表示する。この層に無ければ 0 枚になり、下で「見つからない」と出す
   const pinned = q.id ?? null;
+  const effects = pinned ? board.improvements.filter(r=>r.id===pinned) : board.improvements;
   const layerCards = pinned ? allLayerCards.filter((c) => c.id === pinned) : allLayerCards;
   // 種類タグを持つのは backlog だけ。他層で空の絞り込みを出さない
   const faceted = layer === "backlog";
@@ -479,16 +480,18 @@ export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
       ) : layer === "improvements" ? (
         <>
           <Grid min="sm">
-            <StatCard label="施策" icon={<ListTodoIcon />} value={board.improvements.length} />
+            <StatCard label="施策" icon={<ListTodoIcon />} value={effects.length} />
             <StatCard
               label="期日超過"
               icon={<CalendarClockIcon />}
-              value={board.improvements.filter((r) => r.due && r.due < today).length}
-              tone={board.improvements.some((r) => r.due && r.due < today) ? "bad" : "good"}
+              value={effects.filter((r) => r.due && r.due < today).length}
+              tone={effects.some((r) => r.due && r.due < today) ? "bad" : "good"}
             />
           </Grid>
-          <p className="text-xs text-muted-foreground">improvement-triage の排他 write。効果測定項目の 6 列テーブル (v3-unified カードの対象外)。</p>
-          <ImprovementsByKpi rows={board.improvements} abs={layerMeta?.abs ?? ""} today={today} />
+          {pinned && <p>{effects.length ? pinned+" を表示中" : "該当する判定待ちはありません"}　<Link href="/strategy/effects" className="underline">すべて表示</Link></p>}
+          <p className="text-sm"><Link className="underline" href="/site/page-audit?tab=impact">公開日から操作と収益を比較</Link>　<Link className="underline" href="/strategy/revenue">広告の実験結果</Link>　<Link className="underline" href="/channel#impact">SNSの検証</Link></p>
+          {review}
+          <ImprovementsByKpi rows={effects} abs={layerMeta?.abs ?? ""} today={today} />
         </>
       ) : (
         <>

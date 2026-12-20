@@ -459,6 +459,9 @@ jobs:
       # continue-on-error は使わない (例外の台帳 quality-exceptions.json の許容数は減らすだけ)。取れなかった週は記録を書かず、警告を出して次へ進む
       - name: 💰 Fetch AdSense by page type (GA4)
         env:
+          R2_S3_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
           GOOGLE_SERVICE_ACCOUNT_KEY_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY_JSON }}
           GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
         run: npm run fetch-adsense-page-types -- ${{ steps.week.outputs.week }} || echo "::warning title=AdSense by page type::GA4 から取れなかった。この週のページの種類ごとの記録は無い"

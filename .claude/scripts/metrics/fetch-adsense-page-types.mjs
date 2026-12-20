@@ -23,6 +23,7 @@ import { PROJECT_ROOT, parseWeekArg, toCsv } from "../../../packages/ops/src/met
 import { resolvePeriods } from "../../../packages/ops/src/metrics/periods.mjs";
 import {
   GA4_PAGE_TYPE_METRICS,
+  publishedRevenue,
   PAGE_TYPE_FIELDS,
   PAGE_TYPES_SNAPSHOT_FILE,
   PAGE_TYPES_HISTORY_FILE,
@@ -34,6 +35,8 @@ import {
   buildPageSurfaceRows,
   upsertPageSurfaceHistory,
 } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
+import { savePageRevenue } from "../../../packages/ops/src/metrics/private-page-revenue.mjs";
+import { readCatalogPages } from "../../../packages/ops/src/content-types/content-types-io.mjs";
 import { GA4_PROPERTY_ID } from "../../../packages/types/mirror/site-config.cjs";
 import { createGa4DataClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
@@ -47,6 +50,8 @@ async function fetchPageRows(analyticsdata, property, periodStart, periodEnd) {
     const res = await analyticsdata.properties.runReport({
       property,
       requestBody: {
+        currencyCode: "JPY",
+        orderBys: [{ dimension: { dimensionName: "pagePath" } }],
         dateRanges: [{ startDate: periodStart, endDate: periodEnd }],
         dimensions: [{ name: "pagePath" }],
         metrics: GA4_PAGE_TYPE_METRICS.map((name) => ({ name })),
@@ -54,15 +59,21 @@ async function fetchPageRows(analyticsdata, property, periodStart, periodEnd) {
         offset,
       },
     });
+    if (res.data.metadata?.currencyCode && res.data.metadata.currencyCode !== "JPY") throw Error("GA4の通貨不一致");
     const batch = res.data.rows ?? [];
     for (const r of batch) {
       const row = { pagePath: r.dimensionValues?.[0]?.value ?? "" };
       GA4_PAGE_TYPE_METRICS.forEach((name, i) => {
-        row[name] = r.metricValues?.[i]?.value ?? "0";
+        const value = r.metricValues?.[i]?.value;
+        if (value == null || !String(value).trim() || !Number.isFinite(Number(value))) throw Error("GA4の数値欠測 " + name);
+        row[name] = value;
       });
       rows.push(row);
     }
-    if (batch.length < PAGE_SIZE) break;
+    if (batch.length < PAGE_SIZE) {
+      if (res.data.rowCount != null && rows.length !== Number(res.data.rowCount)) throw Error("GA4の取得件数が不一致");
+      break;
+    }
   }
   return rows;
 }
@@ -85,13 +96,22 @@ async function main() {
   }
   const rows = buildPageTypeRows(ga4Rows);
   const surfaceRows = buildPageSurfaceRows(ga4Rows);
+  const snapshot = toCsv(surfaceRows, [...PAGE_SURFACE_FIELDS]);
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, PAGE_SURFACES_SNAPSHOT_FILE), toCsv(surfaceRows, [...PAGE_SURFACE_FIELDS]));
+  writeFileSync(join(outDir, PAGE_SURFACES_SNAPSHOT_FILE), snapshot);
   if (process.argv.includes("--surfaces-only")) {
     backfillSurfaceHistory(week, rows, surfaceRows);
     return;
   }
   writeFileSync(outPath, toCsv(rows, [...PAGE_TYPE_FIELDS]));
+  // 明細が欠測でも既存の種別・掲載面の記録を止めない。
+  try {
+    const published = publishedRevenue(readCatalogPages(PROJECT_ROOT), ga4Rows, week);
+    await savePageRevenue(week, snapshot, published);
+    console.log("公開ページ別の記録を非公開R2で照合済み");
+  } catch {
+    console.warn("::warning title=Private page revenue::公開ページ索引・GA4明細・非公開R2の保存権限を確認してください");
+  }
   const total = rows.reduce((s, r) => s + Number(r.revenue_yen), 0);
   console.log(`[adsense-page-types] ${ga4Rows.length} ページ → ページ種別 ${rows.length} 行 (収益の合計 ¥${total.toFixed(0)})`);
 }

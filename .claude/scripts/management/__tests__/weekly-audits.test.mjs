@@ -55,7 +55,7 @@ test("入口の一覧と台本のファイルが 1 対 1 で、台本は失敗�
     assert.match(script(id), /^cd "\$\(dirname "\$0"\)\/\.\.\/\.\.\/\.\.\/\.\."$/m, `${id}: リポジトリの根へ移っていない`);
   }
   // consistency は他の監査が書き終えた文書を検査するので最後に置く
-  assert.equal(ids.length, 16);
+  assert.equal(ids.length, 17);
   assert.match(runner, /\{ id: "consistency"[^\n]*\n\];/);
   // 時間制限では台本の子の node までグループごと止める (bash だけ止めると後続の監査が始まらない)
   assert.match(runner, /detached: true/);
@@ -120,4 +120,9 @@ test("土曜ランナー: GSC の入り直しと認証付き計測の後に週�
   // どれかの段が落ちたら最後に exit 1 (落ちた段を飛ばして成功に見せない)
   assert.match(runnerSh, /log_run "\$name" "\$@" \|\| failed\+=\("\$name"\)/);
   assert.match(runnerSh, /if \[ "\$\{#failed\[@\]\}" -gt 0 \]; then[\s\S]*?exit 1/);
+});
+
+test("収益比較の取得不整合が監査の失敗として伝わる",()=>{
+  assert.equal(runScript("revenue-decisions").status,0);
+  assert.equal(runScript("revenue-decisions",{FAIL_ON:"growth-levers.mjs"}).status,1);
 });

@@ -1,3 +1,4 @@
+import { parseKpiMarker } from "@stats47/ops/management/improvement-markers.mjs";
 /**
  * 効果の判定待ち (improvements.md の行) を KPI ごとに束ねる。React にもファイルにも依存しない純モジュール。
  * 所属は各行のタイトルの `[kpi: <id>]` から読む (台帳が正本・DG079 で必須)。週次の計測サイクルが持つ
@@ -7,10 +8,8 @@
 /** KPI ツリーに無い id・タグの無い行を入れるグループの id */
 export const NO_KPI = "none";
 
-const KPI_TAG = /\[kpi:\s*([a-z0-9-]+)\s*\]/i;
-
 export function kpiIdOf(title: string): string | null {
-  return title.match(KPI_TAG)?.[1].toLowerCase() ?? null;
+  return parseKpiMarker(title)?.[0] ?? null;
 }
 
 export interface KpiGroup<Row, Node> {

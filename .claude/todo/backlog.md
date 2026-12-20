@@ -49,21 +49,6 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [SNS-NEXT-WEEK-DATA-PATH-01] 次週案の制作スクリプトが data/metrics をパスの直書きで読み check-datasets を落とす
-タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run check-datasets] [起票:2026-12-20] [領域:チャネル]
-
-`npm run check-datasets` が error 1 で落ちる (2026-12-20 観測)。
-
-```
-✗ data/ の直書き: apps/remotion/scripts/pipeline/next-week.ts:64 (台帳の datasetPath(id) / datasetDir(id) で引く。置き場は .claude/rules/data-storage.md)
-```
-
-原因: commit 7bda6e2f1 (SNS の次週案の自動制作) が `import('../../../../data/metrics/' + key + '.ts')` で指標定義をパスの直書きで読んでいる。
-
-再現: `npm run check-datasets`
-
-完了条件: next-week.ts が指標定義を台帳経由 (`datasetPath` / `datasetDir`、または `@stats47/data-configs/registry`) で引き、`npm run check-datasets` が error 0 になる。
-
 ### [AREA-FOLKTALES-03] 残り 44 県の昔話と伝説を書く
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [進行中]
 
@@ -178,6 +163,7 @@ updated: 2026-12-15
 - **完了条件** パス別テストで重複なし、旧分類へ合算可能、週次集計と管理画面で期間・母数・欠測が一致。過去の履歴を壊さない。
 - **観測 (2026-12-18)** 掲載面 (ページ種別の内訳 19 区分) を足した。分類は packages/ops/src/metrics/page-type.mjs の classifyPageSurface で、親のページ種別は classifyPageType と必ず一致する (page-surface.test.mjs で固定。ページ種別とその履歴・収益の重みは変えていない)。週次は fetch-adsense-page-types が同じ GA4 の行から snapshots/<週>/page-surfaces.csv を書き、metrics:digest が data/adsense/history-page-surfaces.csv と LATEST.md の節を作る。過去は按分せず GA4 から同じ窓で取り直した (--surfaces-only。W43〜W49)。W45〜W49 は種別ごとの差 0、W43・W44 は 11-12 のテーマの分類変更より前の記録なので地域とテーマの間で差が出る (記録は書き換えていない)。W46〜W49 の実測: 合計 3,761.98 円のうち全国市区町村ランキング 363.39 円 (5,690 PV)・県内市区町村ランキング 244.12 円 (2,684 PV)・調査 46.23 円 (834 PV)・GIS データ 22.90 円 (444 PV)・GIS 分析 2.59 円 (651 PV・広告の表示 59 回)・市別テーマ 0 円 (160 PV・広告の表示 0 回。原因は未確認)。残り: 管理画面への表示、GSC の検索実績を同じ掲載面で集計、公開日 (公開バッチ) 別の 28 日・56 日の比較、CI の定期実行で page-surfaces.csv が書き戻されることの確認
 - **観測 (2026-12-18)** 管理画面 /strategy/revenue に「掲載面別 (直近 4 週の合算)」を出した。集計は CLI (npm run adsense:surfaces) と同じ関数 summarizePageSurfaceWindow・attachSearchToPageSurfaces で、W46〜W49 は合計 3,761.98 円 / 62,494 PV で両者が一致 (2026-12-18 に画面と CLI を突き合わせ)。同じ週の検索実績 (GSC のページ別・確定 7 日) を掲載面ごとに並べた: 都道府県ランキング 6,442 クリック、ブログ 4,256、全国市区町村ランキング 1,363、県内市区町村ランキング 1,257、県別テーマ 968、市区町村ページ 771、調査別 123、GIS 分析 96。収益 (GA4・全世界) と検索 (GSC のページ単位) は母集団が違うので割り算の列は作らず、ページ別の写しが無い週は 0 にせず未取得と出す。残り: 公開の束ごとの 28 日・56 日の比較と、週次 CI の定期実行が page-surfaces.csv を書くことの確認 (次の金曜の fetch-metrics-weekly の後)
+- **観測 (2026-12-20)** 管理画面ホームと週次選定を掲載面単位で統一。/strategy/revenue?tab=pages に公開ID別の検索・国内PV・広告実績を追加。次の本番週次取得後に非公開R2の書込・読戻し、同週の表示と欠測率を照合する。保存警告・集計版ずれ時は判定を止める。未収録期間は按分しない。公開時期別28日・56日の検証は既存の完了条件に従う。
 
 ### [ESTAT-REGION-META-01] e-Statの地域軸判定で産業コードを県と誤認する問題を直し、小地域とファイルの未収録分を分ける
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-18] [領域:データ]
@@ -1622,6 +1608,7 @@ updated: 2026-12-15
   - 別件 (オーナー判断): `kakkom@stats47` がプロジェクトのオーナー権限と鍵を持つ (未使用なら鍵を削除するか)。
 - **完了条件**: `npm run google-admin:audit-api` で Phase 4 の全件が confirmed-registered、key events 4 件、BigQuery link 1 件、拡張計測の二重 page_view 警告なし。次の日曜 snapshot に Phase 5・6 の新ファイルが出る。
 - **変更 (2026-12-17)** 残る Phase 6 は GCP の画面で BigQuery の課金と接続を確かめるまで始められない。fetch-ga4-bigquery.mjs はまだ無い
+- **観測 (2026-12-20)** W50の国内28日間で nav_click 13544 件中 2825 件は部品不明。広告単独試験とSNS配信の比較期間中は公開側を固定。終了後に上位の未分類箇所のイベント付与を確認し、同じ条件で再取得して不明率とイベント総数を比較。欠測・二重発火時は採否保留。管理画面 /site/page-audit?tab=impact で関連記事の表示とクリックを端末・型別に確認可能。
 
 ### [AREA-SPECIALTY-IMAGES-01] 都道府県ページの特産品画像が未生成で頭文字タイルのまま
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:週次 page-quality の degraded_images が prefecture-detail で 0] [起票:2026-09-23] [領域:サイト] [待ち:判断]

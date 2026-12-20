@@ -4,7 +4,8 @@ import fs from "node:fs";
 
 import { KDP_LISTINGS } from "../../../../config/paths.mjs";
 import { isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
-import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE, summarizePageSurfaceWindow } from "@stats47/ops/metrics/lib/adsense-page-types.mjs";
+import { readSurfaceWindow } from "@stats47/ops/metrics/decision-report.mjs";
+import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE } from "@stats47/ops/metrics/lib/adsense-page-types.mjs";
 
 import {
   cached,
@@ -164,7 +165,7 @@ function readPageSurfaces(): RevenueSummary["pageSurfaces"] {
   return wrap(() => {
     const rel = `${ADSENSE}/${PAGE_SURFACES_HISTORY_FILE}`;
     if (!fileExists(rel)) return null;
-    const base = summarizePageSurfaceWindow(readCsv(rel), 4);
+    const base = readSurfaceWindow(readText);
     if (!base) return null;
     const pagesByWeek: Record<string, unknown[]> = {};
     for (const w of base.weeks as string[]) {

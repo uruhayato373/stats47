@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { unitResults } from "@/lib/server/ad-unit-results";
+import { hasError } from "@/lib/server/state-io";
+import { DecisionNav } from "@/components/home/decisions";
 import Link from "next/link";
 
 import { Cell, DataTable, PanelCard, Row, StatusBadge } from "@/components/admin-ui";
@@ -138,6 +141,7 @@ function ScopePanel({
   scope: { id: string | null; label: string | null; url: string };
   defs: PlacementDefinition[];
 }) {
+  const result = unitResults();
   const shots = manifest.widths.map((w) =>
     manifest.shots.find((s) => s.pageType === pageType.id && (s.scope ?? null) === scope.id && s.width === w),
   );
@@ -165,6 +169,14 @@ function ScopePanel({
         })}
       </div>
 
+      {!hasError(result) && <DataTable columns={["撮影された手動枠",result.week+" 表示回数","視認率","推定収益"]}>
+        {[...new Set(shots.flatMap(s=>s?.ads.flatMap(a=>a.kind==="adsense" && a.unit ? [a.unit] : [])??[]))].map(id=>{
+          const r=result.units.get(id);
+          return <Row key={id}><Cell>{id}</Cell><Cell>{r?.impressions?.toLocaleString("ja-JP")??"—"}</Cell>
+            <Cell>{r?.visibility!=null?r.visibility.toFixed(1)+"%":"—"}</Cell>
+            <Cell>{r?.earnings!=null?"¥"+r.earnings.toLocaleString("ja-JP"):"—"}</Cell></Row>;
+        })}
+      </DataTable>}
       <DataTable columns={["幅", "種類", "ユニット・中身", "場所", "上端 y", "幅 × 高さ"]}>
         {shots.flatMap((shot) =>
           shot
@@ -231,6 +243,7 @@ export default async function AdLayoutPage({ searchParams }: { searchParams: Pro
     );
   }
 
+  const results = unitResults();
   const definitions = placementDefinitions();
   const pageFilter = manifest.pageTypes.some((p) => p.id === params.page) ? params.page : undefined;
   const pageTypes = manifest.pageTypes.filter((p) => !pageFilter || p.id === pageFilter);
@@ -239,7 +252,9 @@ export default async function AdLayoutPage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHeading title="広告の配置" source={`${AD_LAYOUT_ROOT}/${manifest.date}/manifest.json + ${ADS_PLACEMENTS}`} />
+      <DecisionNav />
       <Stack>
+        <p className="text-sm">枠の数値は全ページ・全端末を合わせた週次実績です。同一枠は合算しないでください。自動広告や紐付けのない枠には収益を割り当てません。{hasError(results) && <span className="text-warning">{results.error}</span>}　<Link href="/site/layout-review" className="underline">配置案の比較</Link></p>
         <p className="m-0 text-sm text-muted-foreground">
           {new Date(manifest.generatedAt).toLocaleString("ja-JP")} に {manifest.baseUrl} から撮影 ({manifest.shots.length} 枚
           {failed > 0 ? `・撮れなかった ${failed} 枚` : ""})。赤い枠は AdSense (開発中は代わりの表示)、橙の枠は PR。PR の括弧の中は出ている案件の名前。

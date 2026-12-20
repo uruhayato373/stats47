@@ -5,11 +5,11 @@ import { StatCard, StatusBadge, type StatTrend } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote } from "@/components/ops/primitives";
 import { hasError } from "@/lib/server/state-io";
-import { isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
+import { kpiPeriod } from "@/lib/kpi-period";
 import { readKpiSummary, readWeeklyRevenue, type KpiNode } from "@/lib/server/kpi";
 
 /**
- * ホーム最上段: KGI (週次収益 = NSM) とチャネル別の内訳、重点 KPI のタイル。
+ * ホームの補足指標: KGI (週次収益 = NSM) とチャネル別の内訳、重点 KPI のタイル。
  * 値は KPI ツリーと同じ週・同じ計算 (weekly-revenue.mjs / measurement-cycle) を読むだけ。欠測は 0 にせず「判定不能」と出す。
  */
 
@@ -20,8 +20,6 @@ function formatValue(v: string): string {
   return /^-?\d+(\.\d+)?$/.test(v) ? Number(v).toLocaleString("ja-JP") : v;
 }
 
-const md = (iso: string) => `${Number(iso.slice(5, 7))}月${Number(iso.slice(8, 10))}日`;
-
 /** 増減は数値のチップに出し、比べた相手・目標は乗せたときの詳細の枠に出す */
 function trendOf(n: KpiNode, fallbackCompareWeek: string): StatTrend | undefined {
   const now = Number.parseFloat(n.value ?? "");
@@ -29,12 +27,10 @@ function trendOf(n: KpiNode, fallbackCompareWeek: string): StatTrend | undefined
   if (!Number.isFinite(now) || !Number.isFinite(prev) || prev === 0) return undefined;
   const pct = ((now - prev) / Math.abs(prev)) * 100;
   const week = n.compareWeek ?? fallbackCompareWeek;
-  const range = isoWeekRange(week);
+
   const rows: NonNullable<StatTrend["rows"]> = [
     { label: "増減", value: `${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%` },
-    // 期間の長さは指標名に書かず、乗せたときの詳細に出す (単位に「28日」があれば 28 日の値)
-    { label: "期間", value: n.unit.includes("28日") ? "直近 28 日" : "1 週間" },
-    { label: "比べた相手", value: `${week} (${md(range.monday)}〜${md(range.sunday)})` },
+    { label: "比較対象", value: kpiPeriod(n.id,n.unit,week) },
     { label: "その値", value: formatValue(n.previous ?? "") },
   ];
   if (n.target) {
@@ -80,42 +76,15 @@ export function KpiHeadline() {
   const attention = summary.nodes.filter((n) => ATTENTION.has(n.status)).length;
   return (
     <>
-      <Section
-        id="kgi"
-        title={
-          <>
-            KGI: 週次収益
-            <DetailLink href="/strategy/revenue" label="売上の画面でチャネル別を見る" />
-          </>
-        }
-      >
-        {hasError(revenue) ? (
-          <ErrorNote error={revenue.error} />
-        ) : (
-          <>
-            <Grid min="sm">
-              <StatCard
-                label="週次収益"
-                value={revenue.status === "ok" ? yen(revenue.totalYen ?? 0) : "判定不能"}
-                tone={revenue.status === "ok" ? "neutral" : "warn"}
-                sub={revenue.status === "ok" ? undefined : `判定できた分 ${yen(revenue.measuredYen)}`}
-              />
-              {revenue.channels
-                .filter((c) => c.inTotal)
-                .map((c) => (
-                  <StatCard
-                    key={c.id}
-                    label={c.label}
-                    value={c.status === "ok" ? yen(c.yen ?? 0) : "判定不能"}
-                    tone={c.status === "ok" ? "neutral" : "warn"}
-                    sub={c.status === "ok" ? undefined : c.detail}
-                  />
-                ))}
-            </Grid>
-          </>
+      <Section id="kgi" title={<>週次収益 <DetailLink href="/strategy/revenue" label="売上の画面でチャネル別を見る" /></>}>
+        {hasError(revenue) ? <ErrorNote error={revenue.error} /> : (
+          <p className="text-sm">
+            <strong className="text-lg">{revenue.status === "ok" && revenue.totalYen != null ? yen(revenue.totalYen) : "判定不能"}</strong>
+            {"　"}{summary.week}　{revenue.channels.filter(c=>c.inTotal).map(c=>c.label+" "+(c.status==="ok" && c.yen!=null?yen(c.yen):"判定不能")).join(" ／ ")}
+            <span className="block text-muted-foreground">AdSense は日〜土の推定値。販売・提携は月〜日。各収益の集計範囲は売上画面で確認できます。</span>
+          </p>
         )}
       </Section>
-
       <Section
         id="focus-kpi"
         title={
@@ -140,11 +109,16 @@ export function KpiHeadline() {
                 value={n.value ? formatValue(n.value) : "判定不能"}
                 tone={n.value ? "neutral" : "warn"}
                 trend={trend}
-                sub={trend ? undefined : (targetText(n) ?? (n.value ? undefined : n.note))}
+                sub={<>{kpiPeriod(n.id,n.unit,summary.week)}{n.compareWeek && trend && <span className="block">比較 {n.compareWeek}{n.id==="site-circulation-rate"?"（21日重複）":""}</span>}{!trend && <span className="block">{targetText(n) ?? n.note}</span>}</>}
               />
             );
           })}
         </Grid>
+        {attention>0 && <ul className="space-y-1 text-sm">
+          {summary.nodes.filter(n=>ATTENTION.has(n.status)).map(n=><li key={n.id}>
+            <Link className="underline" href={n.id==="index-coverage-rate"?"/site/index-coverage":"/ops/auth"}>{n.label}</Link>　{n.note ?? n.status}
+          </li>)}
+        </ul>}
       </Section>
     </>
   );

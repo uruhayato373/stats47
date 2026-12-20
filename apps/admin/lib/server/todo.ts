@@ -1,3 +1,4 @@
+import { parseImprovementRows } from "@stats47/ops/management/improvement-markers.mjs";
 import "server-only";
 
 import fs from "node:fs";
@@ -226,25 +227,6 @@ function weeklyTasksOf(md: string): WeeklyTask[] {
   return parseWeeklyTasks(lines.slice(start + 1, end < 0 ? undefined : end).join("\n"), start + 2);
 }
 
-/** improvements.md: `## Tier N` 見出し + 6 列 pipe テーブル */
-function parseImprovements(md: string): ImprovementRow[] {
-  const rows: ImprovementRow[] = [];
-  let tierLabel = "";
-  md.split(/\r?\n/).forEach((ln, i) => {
-    const h = ln.match(/^## (Tier .+)$/);
-    if (h) {
-      tierLabel = h[1];
-      return;
-    }
-    if (!tierLabel || !ln.startsWith("|")) return;
-    const cells = ln.split("|").slice(1, -1).map((c) => c.trim());
-    if (cells.length !== 6 || cells[0] === "ID" || /^[-:\s]+$/.test(cells[0])) return;
-    const [id, title, status, due, owner, metric] = cells;
-    rows.push({ tierLabel, id, title, status, due, owner, metric, line: i + 1 });
-  });
-  return rows;
-}
-
 export function todoBoard(): TodoBoard {
   try {
     const root = projectRoot();
@@ -297,7 +279,7 @@ export function todoBoard(): TodoBoard {
         count = cards.length;
         if (meta.id === "weekly") weeklyTasks = weeklyTasksOf(md);
       } else {
-        improvements = parseImprovements(md);
+        improvements = parseImprovementRows(md);
         count = improvements.length;
       }
       layers.push({

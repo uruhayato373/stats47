@@ -31,13 +31,17 @@ export function readDraftSlugs(root) {
     .map((e) => e.name);
 }
 
-export function readClassifyInputs(root) {
+export function readCatalogPages(root) {
   const pagesDir = datasetDir("content.pages");
+  return readdirSync(join(root, pagesDir))
+    .filter((f) => f.endsWith(".json"))
+    .flatMap((f) => readJson(root, `${pagesDir}/${f}`).pages);
+}
+
+export function readClassifyInputs(root) {
   return {
     ledger: readContentTypesLedger(root),
-    pages: readdirSync(join(root, pagesDir))
-      .filter((f) => f.endsWith(".json"))
-      .flatMap((f) => readJson(root, `${pagesDir}/${f}`).pages),
+    pages: readCatalogPages(root),
     answerPages: readAnswerPages(root),
     notes: readJson(root, datasetPath("note.articles")).articles,
     posts: readJson(root, datasetPath("sns.posts")).posts,

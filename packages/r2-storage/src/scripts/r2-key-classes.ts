@@ -163,6 +163,8 @@ export const R2_KEY_CLASSES: readonly R2KeyClassRule[] = [
   row(P, "archive/kindle-encrypted/", "KDP へ送った Kindle 書籍の暗号化アーカイブ", "authoritative", "mac", ["kindle-archive.ts"], `${DESIGN} 保持の表 (KDP 送信版)`),
 
   // ── private bucket ──
+  row(V, "metrics/page-revenue/", "公開ページID別のGA4広告実績。週と掲載面集計のSHAで照合", "authoritative", "ci", ["fetch-metrics-weekly.yml"],
+    "管理画面の週次比較用。個別収益を公開Gitに保存しない"),
   row(V, "open-data/raw/", "e-Stat 外の政府・自治体オープンデータの原本 (版と SHA を固定、上書き禁止)", "authoritative", "ci", ["open-data-source-archive.yml"],
     "e-Stat 外原本。版・SHAを固定し上書き禁止"),
   row(V, "open-data/normalized/", "オープンデータの正規化済み縦持ち表 (原本と recipe から再生成する)", "regenerable", "ci", ["open-data-source-archive.yml"],

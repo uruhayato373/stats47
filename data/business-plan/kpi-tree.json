@@ -8,7 +8,7 @@
       "tier": "nsm",
       "cadence": "weekly",
       "measurementStatus": "partially-measured",
-      "unit": "円/月換算",
+      "unit": "円/週",
       "source": "data/"
     },
     {
@@ -17,7 +17,7 @@
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "partially-measured",
-      "unit": "件/累計",
+      "unit": "件/週",
       "source": "note / product ledger"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "id": "site-circulation-rate",
-      "label": "サイト内回遊率",
+      "label": "ブログからランキングへの遷移率",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
