@@ -66,5 +66,40 @@
       "sourceUrl": "https://sagapin.jp/sagapin2/product/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "kosodate-yurei",
+      "kind": "mukashibanashi",
+      "title": "子育て幽霊",
+      "place": "佐賀市長瀬町",
+      "summary": "寺の近くの飴がた屋に、夜更けに顔色の悪い女が一文銭で飴がたを買いに来るようになり、それが六晩続いたあと、ぱったり来なくなった。不審に思った店のおばあさんが寺の和尚に話すと、和尚は先日葬った女が身ごもっていたことを思い出す。二人で墓へ行くと子どもの泣き声がし、掘ると赤ん坊が元気に育っていた。佐賀ではこの話が、身ごもった女性を葬るときの習わしの由来としても語られてきた。",
+      "sources": [
+        {
+          "label": "佐賀県立図書館「Web版 佐賀の昔話」タイトル一覧",
+          "url": "https://www2.tosyo-saga.jp/kentosyo/web-mukashibanashi/title.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "jofuku",
+      "kind": "legend",
+      "title": "徐福伝説",
+      "place": "佐賀市諸富町・金立町",
+      "summary": "秦の始皇帝から不老不死の霊薬を探すよう命じられた徐福は、多くの若い男女を連れ、五穀の種を積んで東の海へ船出したと伝えられる。佐賀の伝説では、一行は有明海に面した諸富町に上陸し、北の金立山をめざしたという。道中には徐福にちなむ地名が残り、上陸の証として植えたとされるビャクシンが新北神社にある。金立神社は徐福を祭神の一柱に加え、一行の道をたどる祭りを50年に一度行ってきた。",
+      "sources": [
+        {
+          "label": "佐賀市 文化財関係資料 (PDF)",
+          "url": "https://www.city.saga.lg.jp/material/files/group/63/p1jgo7jertki9n41pvc1afu1bg75.pdf",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "国土交通省九州地方整備局「九州のストーリー 徐福伝説」",
+          "url": "https://www.qsr.mlit.go.jp/suishin/story2019/06_1.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

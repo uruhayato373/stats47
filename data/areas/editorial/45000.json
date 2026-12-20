@@ -82,5 +82,35 @@
       "sourceUrl": "https://www.pref.miyazaki.lg.jp/sanson-mokuzai/shigoto/ringyo/tokuyorinsan/20241119131718.html",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "suneko-taro",
+      "kind": "mukashibanashi",
+      "title": "すねこ太郎",
+      "place": "宮崎県内各地",
+      "summary": "子のいない爺さんと婆さんが観音さまに願をかけて毎日お参りしていると、婆さんが参道の石段で転んで痛めたすねがふくらみ、そこから小さな男の子が生まれた。すねこ太郎は大きくならなかったが、お椀の舟に箸の櫂で川を下って鬼が島へ渡る。鬼たちのもとでよく働いて知恵を貸すと、打ち出の小槌で一人前の男前にしてもらった。三年後、鬼が作ってくれた船で里へ帰ると、小槌で宝を出して爺さん婆さんと金持ちになったという。",
+      "sources": [
+        {
+          "label": "宮崎県立図書館『みやざきの言の葉』民話編 (PDF)",
+          "url": "https://www.lib.pref.miyazaki.lg.jp/ct/other000002000/minwa_hen.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "hitotsuba-kannon",
+      "kind": "legend",
+      "title": "一ツ葉浜の観音様",
+      "place": "宮崎市（一ツ葉浜・正光寺）",
+      "summary": "一ツ葉浜の入り江で漁をしていた若い漁師が、魚のとれない朝に見慣れない美しい娘と出会い、嫁にと申し込んだ。娘は観音経を覚えて翌朝網を入れよと告げる。言われたとおりにすると、最後の網に黄金の観音像がかかった。像を正光寺に納めに行くと、門前にあの娘が待っており、観音のお告げで日向の四十右衛門に嫁ぐよう言われて来たという。それは漁師自身の名で、二人は夫婦になり豊かに暮らした。",
+      "sources": [
+        {
+          "label": "宮崎県立図書館『みやざきの言の葉』神話・伝承編 (PDF)",
+          "url": "https://www.lib.pref.miyazaki.lg.jp/ct/other000002000/shinwa_densho_hen.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

@@ -83,5 +83,35 @@
       "sourceUrl": "https://www.pref.nagasaki.jp/bunrui/kanko-kyoiku-bunka/kanko-bussan/megumi/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "ebi-no-koshi",
+      "kind": "mukashibanashi",
+      "title": "エビの腰曲がり",
+      "place": "諫早市有喜町",
+      "summary": "昔、自分より大きなものはいないといばって空を飛ぶ大きな鳥がいた。海の上で疲れ、流れてきた木に止まると、それはエビのひげで、鳥は負けを認めて山へ逃げ帰った。今度はエビが天下一の大きさを自慢して海中を泳ぎ回り、疲れて手ごろな穴で休んだ。ところがそこはエイの鼻の穴で、エイの大きなくしゃみで吹き飛ばされ、岩に腰を打ってしまう。それでエビの腰は曲がったままだという。",
+      "sources": [
+        {
+          "label": "諫早市「いさはやよもやま話」えびの腰曲がり",
+          "url": "https://www.city.isahaya.nagasaki.jp/soshiki/51/7900.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "saba-kusare-ishi",
+      "kind": "legend",
+      "title": "鯖腐れ石",
+      "place": "西彼杵郡時津町（継石坊主）",
+      "summary": "時津町の井手園の近くに、突き出た岩の上へ坊主の頭のような大岩が載った奇岩「継石坊主」がある。昔、鯖を売り歩く魚屋がこの岩を見上げ、今にも落ちそうだから落ちるところを見届けようと一日じゅう待ち続けた。しかし岩はいっこうに落ちず、そのうちに売り物の鯖が腐ってしまったという。そこから「鯖くさらかし岩」とも呼ばれ、今では落ちない岩として合格祈願にも親しまれている。",
+      "sources": [
+        {
+          "label": "時津町公式サイト「鯖くさらかし岩」",
+          "url": "https://sabakusarakashiiwa.com/",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }
