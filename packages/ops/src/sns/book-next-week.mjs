@@ -321,13 +321,15 @@ async function book() {
   const file = await ensureSnsImageLocal(p, root);
   verifyBytes(p.assets[0], fs.readFileSync(file));
   claim(p);
+  // 予約は X の予約スキルの道具で行う。道具の置き場はルートの npm script が持つ (パッケージから .claude を名指ししない)
   run(
     root,
-    process.execPath,
+    'npm',
     [
-      '--import',
-      'tsx',
-      '.claude/skills/sns/publish-x/publish-x.ts',
+      'run',
+      '--silent',
+      'sns:publish-x',
+      '--',
       '--from-queue',
       '--limit',
       '1',
