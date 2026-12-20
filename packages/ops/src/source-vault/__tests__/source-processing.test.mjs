@@ -31,7 +31,7 @@ test('all source profiles have a restorable processing contract', async () => {
   const readiness = JSON.parse(stdout);
   assert.equal(readiness.ready, true);
   assert.equal(readiness.contractOnly, true);
-  assert.equal(readiness.profiles.length, 15);
+  assert.equal(readiness.profiles.length, 16);
   assert.deepEqual(
     readiness.profiles.map((profile) => profile.profile).sort(),
     [
@@ -40,6 +40,7 @@ test('all source profiles have a restorable processing contract', async () => {
       'capital-city-guide',
       'claude-skills-guide-2026',
       'color-japan-map',
+      'folktales-encyclopedia',
       'gis-business-guide',
       'japan-zue',
       'kakei-marketing-2015',

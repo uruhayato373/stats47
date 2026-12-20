@@ -97,6 +97,7 @@ test('source vault profiles follow the canonical private Drive hierarchy', async
       'visual-japan-data': '参考文献/ビジュアルでわかる日本 データに隠された真実/2023年版',
       'color-japan-map': '参考文献/統計から読み解く色分け日本地図/2022年版',
       'tokyo-kakusa-data': '参考文献/データでわかる東京格差/2025年版',
+      'folktales-encyclopedia': '参考文献/47都道府県・民話百科/2019年版',
     }
   );
   assert.deepEqual(config.profiles['prefecture-deviation'].bibliography, {
