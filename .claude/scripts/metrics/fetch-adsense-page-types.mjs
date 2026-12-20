@@ -37,7 +37,8 @@ import {
   upsertPageSurfaceHistory,
 } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
 import { savePageRevenue, readPageRevenue } from "../../../packages/ops/src/metrics/private-page-revenue.mjs";
-import { tsImport } from "tsx/esm/api";
+// Node 22 でも通常の workspace exports を解決する。索引は明細取得時だけ読み込む。
+import "tsx";
 import { GA4_PROPERTY_ID } from "../../../packages/types/mirror/site-config.cjs";
 import { createGa4DataClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
@@ -80,7 +81,7 @@ async function fetchPageRows(analyticsdata, property, periodStart, periodEnd) {
 }
 
 async function storeDetails(ga4Rows,week,snapshot) {
-    const { revenueCatalog } = await tsImport("../../../packages/ops/src/metrics/revenue-catalog.ts",import.meta.url);
+    const { revenueCatalog } = await import("../../../packages/ops/src/metrics/revenue-catalog.ts");
     const published = publishedRevenue(revenueCatalog(PROJECT_ROOT), ga4Rows, week);
     if(process.argv.includes("--private-only")) {
       const existing=await readPageRevenue(week,snapshot);

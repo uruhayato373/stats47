@@ -99,8 +99,8 @@ test('索引に一致する公開パスだけをIDに変換。公開URLや任意
 });
 
 test('収益の照合対象に公開済みの県内ランキングと地図を含み、IDは重複しない', async () => {
-  const { tsImport } = await import('tsx/esm/api');
-  const { revenueCatalog } = await tsImport('../revenue-catalog.ts', import.meta.url);
+  await import('tsx');
+  const { revenueCatalog } = await import('../revenue-catalog.ts');
   const { fileURLToPath } = await import('node:url');
   const pages = revenueCatalog(fileURLToPath(new URL('../../../../../', import.meta.url))).filter(p => p.published);
   const extra = pages.filter(p => p.kind === 'route');
