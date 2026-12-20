@@ -52,7 +52,8 @@ const NO_RIGHT_RAIL_PAGES = ['src/app/areas/[areaCode]/page.tsx'];
 // AREA-TOC-MOBILE-01 (2026-10-26 オーナー決定): 県の目次は節が多いので、1 行の横スクロールにせず折り返して全件を出す
 it('都道府県ページの目次は折り返すリンクの並び (LinkRowNav wrap) で全ての節を出す', () => {
   const source = read('src/app/areas/[areaCode]/page.tsx');
-  const itemsIndex = source.indexOf('items={AREA_DATABOOK_TOC_ITEMS}');
+  // 昔話と伝説は書いた県にだけ出すので、目次の項目は areaDatabookTocItems が節の一覧から作る (ae1bfbc54)
+  const itemsIndex = source.indexOf('items={areaDatabookTocItems(areaCode)}');
   expect(itemsIndex).toBeGreaterThan(-1);
   const tocTag = source.slice(source.lastIndexOf('<', itemsIndex), source.indexOf('/>', itemsIndex));
   expect(tocTag).toContain('<LinkRowNav');
