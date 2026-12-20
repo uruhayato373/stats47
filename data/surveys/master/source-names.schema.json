@@ -34,6 +34,12 @@
         "items": { "type": "string", "minLength": 1 }
       }
     },
+    "administrativeSources": {
+      "description": "統計調査でなく行政業務の集計・記録が原典の原典名 → 理由。調査マスタへは登録しない。この原典だけの指標は、定義に surveyScope: \"not-applicable\" と理由を書く (survey-linkage-standards.md)。拡充の検査は、未解決の原典がすべてここにあれば調査未解決にしない",
+      "type": "object",
+      "propertyNames": { "minLength": 1 },
+      "additionalProperties": { "type": "string", "minLength": 10 }
+    },
     "displayNameToSurvey": {
       "description": "SSDS 以外の estat 指標の source.displayName → 調査 id",
       "$ref": "#/definitions/nameToSurvey"

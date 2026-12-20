@@ -11,10 +11,10 @@
 /** 題名の先頭の「#符号_」 (#A011000_ / A1101_) を落とす。city-source.ts の stripCatCodePrefix と同じ規則 */
 export const stripIndicatorCode = (title) => title.replace(/^#?[A-Za-z0-9]+[_＿]/, "").trim();
 
-/** 県の「#」付きの指標の表 (00000102NN) → 基礎項目の表 (00000101NN)。対応しない表は null */
-export function baseTableOf(statsDataId) {
-  const m = /^0000010(2)(\d{2})$/.exec(statsDataId ?? "");
-  return m ? `00000101${m[2]}` : null;
+/** 基礎項目の符号 (C5701) → 基礎項目の表 (A=0000010101 … L=0000010112)。分野の文字が表を決める。「#」付きの指標は別の分野の基礎項目を指すことがある */
+export function tableOfItemCode(code) {
+  const field = "ABCDEFGHIJKL".indexOf(code?.[0]);
+  return field < 0 ? null : `00000101${String(field + 1).padStart(2, "0")}`;
 }
 
 /**
@@ -41,9 +41,9 @@ export function aliasedBaseItem(indicator) {
  */
 export function baseItemTwin(candidate, indicators, existingKeys, pendingIds) {
   if (!candidate.cdCat01.startsWith("#")) return null;
-  const table = baseTableOf(candidate.statsDataId);
   const base = aliasedBaseItem(indicators.get(candidate.cdCat01));
-  if (!table || !base) return null;
+  const table = base && tableOfItemCode(base);
+  if (!table) return null;
   const baseId = `${table}|${base}`;
   const existing = existingKeys.get(baseId) ?? [];
   const pending = pendingIds.has(baseId);
@@ -61,3 +61,24 @@ export const hasBasisQualifier = (rawName) => BASIS_QUALIFIER.test(rawName);
  * 同じ鍵でも出典の調査が違えば別の系列 (家計調査と全国家計構造調査の同名の項目) なので、呼び手は調査の id を足して比べる。
  */
 export const distinctTitleKey = (rawName) => stripIndicatorCode(rawName).normalize("NFKC").replace(/[\s()]/g, "").replace(/年推計$/, "年");
+
+/**
+ * 既存の指標が「#」付きの項目 (基礎項目の別名) を出典にしているとき、その基礎項目の組 → 既存の指標の key。
+ * 候補が基礎項目の側 (消費者物価地域差指数 C5701 など) なら、別名で既に公開している指標と同じ量になる。
+ * @param {Map<string, string[]>} existingKeys 「統計表ID|符号」→ 既存の指標の key
+ * @param {Map<string, { formula: string, baseItems: string[] }>} indicators
+ * @returns {Map<string, string[]>} 「基礎項目の表ID|符号」→ 別名を出典にしている既存の指標の key
+ */
+export function indexAliasedExisting(existingKeys, indicators) {
+  const out = new Map();
+  for (const [id, keys] of existingKeys) {
+    const code = id.split("|")[1];
+    if (!code?.startsWith("#")) continue;
+    const base = aliasedBaseItem(indicators.get(code));
+    const table = base && tableOfItemCode(base);
+    if (!table) continue;
+    const baseId = `${table}|${base}`;
+    out.set(baseId, [...(out.get(baseId) ?? []), ...keys]);
+  }
+  return out;
+}

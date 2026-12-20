@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { aliasedBaseItem, baseItemTwin, baseTableOf, distinctTitleKey, hasBasisQualifier, stripIndicatorCode } from '../base-item-duplicate.mjs';
+import { aliasedBaseItem, indexAliasedExisting, baseItemTwin, tableOfItemCode, distinctTitleKey, hasBasisQualifier, stripIndicatorCode } from '../base-item-duplicate.mjs';
 
 const ind = (code, name, formula, baseItems) => [code, { code, name, formula, baseItems }];
 const indicators = new Map([
@@ -18,10 +18,17 @@ test('題名の先頭の「#符号_」を落として既存の題名と比べら
   assert.equal(stripIndicatorCode('総人口'), '総人口');
 });
 
-test('「#」付きの指標の表を基礎項目の表へ写す', () => {
-  assert.equal(baseTableOf('0000010204'), '0000010104');
-  assert.equal(baseTableOf('0000010101'), null);
-  assert.equal(baseTableOf('0000020201'), null);
+test('基礎項目の符号の分野の文字から、基礎項目の表を決める (別の分野の項目を指す指標も辿れる)', () => {
+  assert.equal(tableOfItemCode('D2102'), '0000010104');
+  assert.equal(tableOfItemCode('C5701'), '0000010103');
+  assert.equal(tableOfItemCode('L430102'), '0000010112');
+  assert.equal(tableOfItemCode('#A011000'), null);
+});
+
+test('別の分野の基礎項目の別名 (L 表の「#」指標が C 表の項目を指す) も、基礎項目が既に指標なら重複', () => {
+  const alias = new Map([['#L04414', { code: '#L04414', formula: '消費者物価地域差指数（総合） C5701', baseItems: ['C5701'] }]]);
+  const twin = baseItemTwin({ statsDataId: '0000010212', cdCat01: '#L04414' }, alias, new Map([['0000010103|C5701', ['k']]]), new Set());
+  assert.deepEqual(twin, { baseId: '0000010103|C5701', existing: ['k'], pending: false });
 });
 
 test('名前を付けただけの計算式は基礎項目の符号を返し、演算を含む式は返さない', () => {
@@ -54,4 +61,11 @@ test('基準年だけが違う項目は、符号を落としても題名の鍵�
   assert.equal(hasBasisQualifier('C110205_県内総生産額（鉱業）（平成17年基準）'), true);
   assert.equal(hasBasisQualifier('L3111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'), false);
   assert.equal(distinctTitleKey('L3111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'), distinctTitleKey('L7111011_世帯主収入（二人以上の世帯のうち勤労者世帯）'));
+});
+
+test('既存の指標が「#」付きの別名を出典にしていれば、基礎項目の側の候補は別名の指標と同じ量として引ける', () => {
+  const alias = new Map([['#L04414', { code: '#L04414', formula: '消費者物価地域差指数（総合） C5701', baseItems: ['C5701'] }]]);
+  const index = indexAliasedExisting(new Map([['0000010212|#L04414', ['consumer-price-difference-index-overall'], ], ['0000010101|A1101', ['total-population']]]), alias);
+  assert.deepEqual(index.get('0000010103|C5701'), ['consumer-price-difference-index-overall']);
+  assert.equal(index.has('0000010101|A1101'), false);
 });

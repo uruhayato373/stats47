@@ -23,6 +23,7 @@
           "issues": { "type": "array", "items": { "type": "string" } },
           "cityTable": { "type": "string" },
           "cityKey": { "type": ["string", "null"] },
+          "administrativeSources": { "type": "array", "items": { "type": "string" } },
           "extension": {
             "type": "object",
             "additionalProperties": false,
