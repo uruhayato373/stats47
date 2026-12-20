@@ -533,5 +533,30 @@
         }
       ]
     }
-  ]
+  ],
+  "shopping": {
+    "profileCheckedAt": null,
+    "reviews": [
+      {
+        "id": 1213,
+        "hash": "c9d84b6549d4e43276ecc5e693bb1b63244c1fe44a80c014c1cb010c56bdcbaf"
+      },
+      {
+        "id": 1214,
+        "hash": "14261fa1fe67f65d54695ba50e759365e8f6e2f04abd62ebd92f81af695f94cb"
+      },
+      {
+        "id": 1215,
+        "hash": "3c5ea8edc63af0b45c6216586c232f5e367ac3eb386cfeb5af372154b1b78be3"
+      },
+      {
+        "id": 1216,
+        "hash": "c876ec096cd00878976848e7172103fb5ff6e2de6deb2cd9b7fa1a1ca7f8dcd0"
+      },
+      {
+        "id": 1217,
+        "hash": "b9f53507955880566644bf3bb45327328693a8b8e15d5949be1a0eef9ed1d211"
+      }
+    ]
+  }
 }
