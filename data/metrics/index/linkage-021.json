@@ -2,6 +2,2418 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "hospital-count-city",
+      "pageId": "ranking:hospital-count-city",
+      "title": "病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5101"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020209",
+          "filters": {
+            "cdCat01": "I5101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5101"
+        },
+        "derived": false,
+        "configHash": "895a935e860df221"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:hospital-count-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:hospital-count-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-count-public-interest-medical-institutions",
+      "pageId": "ranking:hospital-count-public-interest-medical-institutions",
+      "title": "病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510102"
+        },
+        "derived": false,
+        "configHash": "2fb655640978ac9f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-count-public-interest-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-count-public-medical-institutions",
+      "pageId": "ranking:hospital-count-public-medical-institutions",
+      "title": "病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510101"
+        },
+        "derived": false,
+        "configHash": "13eb44571894d4cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-dentist-count-fulltime",
+      "pageId": "ranking:hospital-dentist-count-fulltime",
+      "title": "病院歯科医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I621110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I621110"
+        },
+        "derived": false,
+        "configHash": "79f1dcc4e9fe8a67"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-dentist-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-dentists-full-time-hospital-report",
+      "pageId": null,
+      "title": "病院歯科医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I620110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I620110"
+        },
+        "derived": false,
+        "configHash": "c56e533354917ed4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-nurse-count",
+      "pageId": "ranking:hospital-nurse-count",
+      "title": "病院看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I641110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I641110"
+        },
+        "derived": false,
+        "configHash": "503de9e26d91d601"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-nurse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-pharmacist-count",
+      "pageId": "ranking:hospital-pharmacist-count",
+      "title": "病院薬剤師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I631210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I631210"
+        },
+        "derived": false,
+        "configHash": "90e1b226e6674d5d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-pharmacist-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-physician-count-fulltime",
+      "pageId": "ranking:hospital-physician-count-fulltime",
+      "title": "病院医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I611110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I611110"
+        },
+        "derived": false,
+        "configHash": "47259a1fa1d026e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-physician-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-physicians-full-time-hospital-report",
+      "pageId": null,
+      "title": "病院医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I610110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I610110"
+        },
+        "derived": false,
+        "configHash": "c62557407f008973"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-staff-by-occupation",
+      "pageId": "ranking:hospital-staff-by-occupation",
+      "title": "保健所常勤職員数（総数）（地域保健事業報告）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004027744",
+          "filters": {
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004027744",
+          "cdCat01": "100"
+        },
+        "derived": false,
+        "configHash": "794d5cd6fe686445"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-staff-by-occupation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospitals-with-long-term-care-beds",
+      "pageId": "ranking:hospitals-with-long-term-care-beds",
+      "title": "療養病床を有する病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510150"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020209",
+          "filters": {
+            "cdCat01": "I510150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510150"
+        },
+        "derived": false,
+        "configHash": "9fb9501dda2821de"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:hospitals-with-long-term-care-beds",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:hospitals-with-long-term-care-beds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-consumables-group-consumption-expenditure",
+      "pageId": "ranking:household-consumables-group-consumption-expenditure",
+      "title": "家事用消耗品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "040500000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "040500000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "9260464f0e1f28b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:household-consumables-group-consumption-expenditure",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-consumables-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-debt-balance",
+      "pageId": "ranking:household-debt-balance",
+      "title": "負債現在高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002210008",
+          "filters": {
+            "cdCat01": "028",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002210008",
+          "cdCat01": "028",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "eeda29a7d6bd68f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-debt-balance",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-assets-debt",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-assets-debt"
+      ]
+    },
+    {
+      "metricKey": "household-durables-group-consumption-expenditure",
+      "pageId": "ranking:household-durables-group-consumption-expenditure",
+      "title": "家庭用耐久財消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "040100000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "040100000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "1b0f0c33e75fa74c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:household-durables-group-consumption-expenditure-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-durables-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-head-allowance-consumption-expenditure",
+      "pageId": "ranking:household-head-allowance-consumption-expenditure",
+      "title": "世帯主こづかい消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "100200010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "100200010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "be94f39a2fc49179"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:household-head-allowance-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-head-annual-income-per-household",
+      "pageId": "ranking:household-head-annual-income-per-household",
+      "title": "年間世帯主収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L07602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L07602"
+        },
+        "derived": false,
+        "configHash": "d42868634ebb25f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:household-head-annual-income-per-household",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-head-income-annual-income",
+      "pageId": "ranking:household-head-income-annual-income",
+      "title": "世帯主収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L761101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L761101"
+        },
+        "derived": false,
+        "configHash": "1db20eb8b61cae3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:household-head-income-annual-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:household-head-income-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-head-income-worker-households-per-month",
+      "pageId": "ranking:household-head-income-worker-households-per-month",
+      "title": "世帯主収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L01204"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "022",
+            "cdCat02": "04"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L01204"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat01": "022",
+                "cdCat02": "04",
+                "cdTab": "01"
+              },
+              "areaRemap": "kakei-capital-city",
+              "valueScale": 0.001
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ffbc96cc068e9fdf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:dual-income-reversal",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:savings-balance-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-head-income-worker-households-per-month",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-housing-debt-balance",
+      "pageId": "ranking:household-housing-debt-balance",
+      "title": "住宅・土地のための負債",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002210008",
+          "filters": {
+            "cdCat01": "029",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002210008",
+          "cdCat01": "029",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "680d5eb0124c1e43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-housing-debt-balance",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-assets-debt",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-assets-debt"
+      ]
+    },
+    {
+      "metricKey": "household-income-by-type",
+      "pageId": "ranking:household-income-by-type",
+      "title": "年間収入階級別主世帯数（総数）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003355488",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003355488",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat03": "0"
+        },
+        "derived": false,
+        "configHash": "1359923c895a034f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:household-income-by-type",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-members-outside-dwellings",
+      "pageId": "ranking:household-members-outside-dwellings",
+      "title": "住宅以外の建物に居住の世帯人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3314"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H3314"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3314"
+        },
+        "derived": false,
+        "configHash": "23e0daeabc807e5d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:household-members-outside-dwellings",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:household-members-outside-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-members-with-65plus",
+      "pageId": "ranking:household-members-with-65plus",
+      "title": "65歳以上の世帯員のいる世帯人員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A8112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A8112"
+        },
+        "derived": false,
+        "configHash": "119e4bdd8da68d8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:household-members-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-ratio-above-minimum-housing-area",
+      "pageId": "ranking:household-ratio-above-minimum-housing-area",
+      "title": "最低居住面積水準以上世帯割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H02602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H02602"
+        },
+        "derived": false,
+        "configHash": "79fa85a79f58aae4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-ratio-above-minimum-housing-area",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:living-housing",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "living-housing"
+      ]
+    },
+    {
+      "metricKey": "household-ratio-main-earner-employee-commute-90min",
+      "pageId": "ranking:household-ratio-main-earner-employee-commute-90min",
+      "title": "雇用者世帯の通勤時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H03101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H03101"
+        },
+        "derived": false,
+        "configHash": "6adf1cc08dce03fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:long-commute-telework-potential",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-ratio-main-earner-employee-commute-90min",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "household-ratio-with-65plus",
+      "pageId": "ranking:household-ratio-with-65plus",
+      "title": "65歳以上の世帯員のいる世帯割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A06301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A06301"
+        },
+        "derived": false,
+        "configHash": "e37748499b83820a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-ratio-with-65plus",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:aging-society",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "aging-society"
+      ]
+    },
+    {
+      "metricKey": "household-savings-balance",
+      "pageId": "ranking:household-savings-balance",
+      "title": "貯蓄現在高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002210008",
+          "filters": {
+            "cdCat01": "012",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002210008",
+          "cdCat01": "012",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "ae996eaef2911881"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-savings-balance",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-assets-debt",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-assets-debt"
+      ]
+    },
+    {
+      "metricKey": "household-securities-balance",
+      "pageId": "ranking:household-securities-balance",
+      "title": "有価証券の現在高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002210008",
+          "filters": {
+            "cdCat01": "021",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002210008",
+          "cdCat01": "021",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "3eccd2e8c2f4c55b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:household-securities-balance",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-assets-debt",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-assets-debt"
+      ]
+    },
+    {
+      "metricKey": "household-survey-clothing-footwear-expenditure",
+      "pageId": "ranking:household-survey-clothing-footwear-expenditure",
+      "title": "被服及び履物支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L720105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L720105"
+        },
+        "derived": false,
+        "configHash": "568bd437254d1824"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:real-income",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:household-survey-clothing-footwear-expenditure-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:household-survey-clothing-footwear-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:real-income",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "real-income"
+      ]
+    },
+    {
       "metricKey": "household-survey-consumption-expenditure",
       "pageId": "ranking:household-survey-consumption-expenditure",
       "title": "全国家計構造調査の消費支出",
@@ -6033,6 +8445,33 @@
       "themes": []
     },
     {
+      "metricKey": "housing-land-borrowing-worker-households-two-or-more-person",
+      "pageId": null,
+      "title": "土地家屋借入金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L3123"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L3123"
+        },
+        "derived": false,
+        "configHash": "047df0cd86b978f2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [],
+      "themes": []
+    },
+    {
       "metricKey": "housing-land-debt-per-household",
       "pageId": "ranking:housing-land-debt-per-household",
       "title": "住宅・土地のための負債残高",
@@ -9551,2291 +11990,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "industrial-and-quasi-industrial-area",
-      "pageId": "ranking:industrial-and-quasi-industrial-area",
-      "title": "工業・準工業地域面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H810409"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H810409"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H810409"
-        },
-        "derived": false,
-        "configHash": "4cb331ab7b36ac78"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:industrial-and-quasi-industrial-area",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:industrial-and-quasi-industrial-area",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-and-semi-industrial-area-ratio",
-      "pageId": "ranking:industrial-and-semi-industrial-area-ratio",
-      "title": "工業・準工業地域面積比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H0720205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H0720205"
-        },
-        "derived": false,
-        "configHash": "8d486fad1b435b42"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:industrial-and-semi-industrial-area-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-district-area",
-      "pageId": "ranking:industrial-district-area",
-      "title": "工業地域面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H810406"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H810406"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H810406"
-        },
-        "derived": false,
-        "configHash": "81a4bce46715df1f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:industrial-district-area",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:industrial-district-area",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-exclusive-area-ratio",
-      "pageId": "ranking:industrial-exclusive-area-ratio",
-      "title": "工業専用地域面積比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H0720206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H0720206"
-        },
-        "derived": false,
-        "configHash": "1171df72607b7c35"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:industrial-exclusive-area-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-land-price",
-      "pageId": null,
-      "title": "標準価格",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5405"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5405"
-        },
-        "derived": false,
-        "configHash": "5b1c08efe4a78ad0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:industrial-land-price",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:industrial-land-price",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-land-price-change-rate",
-      "pageId": "ranking:industrial-land-price-change-rate",
-      "title": "標準価格変動率（工業地）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5505"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5505"
-        },
-        "derived": false,
-        "configHash": "217a792afab5ba4d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:land-property-market",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:industrial-land-price-change-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:land-property-market",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:manufacturing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "land-property-market",
-        "manufacturing"
-      ]
-    },
-    {
-      "metricKey": "industrial-water-usage",
-      "pageId": "ranking:industrial-water-usage",
-      "title": "工業用水量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3406"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3406"
-        },
-        "derived": false,
-        "configHash": "d51b44822ef2805d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:manufacturing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:industrial-water-manufacturing-nexus",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:industrial-water-usage",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:manufacturing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "manufacturing"
-      ]
-    },
-    {
-      "metricKey": "industrial-water-volume-freshwater",
-      "pageId": "ranking:industrial-water-volume-freshwater",
-      "title": "工業用水量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C340601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C340601"
-        },
-        "derived": false,
-        "configHash": "c9cb522fece334b4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:industrial-water-volume-freshwater",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "industrial-water-volume-seawater",
-      "pageId": "ranking:industrial-water-volume-seawater",
-      "title": "工業用水量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C340602"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C340602"
-        },
-        "derived": false,
-        "configHash": "8cb24658ae0171d3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:industrial-water-volume-seawater",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-clothes-consumption-expenditure",
-      "pageId": "ranking:infant-clothes-consumption-expenditure",
-      "title": "乳児服消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050230020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050230020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "657fd0061ee08eed"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-clothes-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-clothes-consumption-quantity",
-      "pageId": "ranking:infant-clothes-consumption-quantity",
-      "title": "乳児服購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050230020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050230020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "c8790543caeec6e4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-clothes-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-deaths",
-      "pageId": "ranking:infant-deaths",
-      "title": "乳児死亡数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A4281"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003411562",
-          "filters": {
-            "cdCat01": "00180"
-          },
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A4281"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2024
-              ],
-              "estatParams": {
-                "statsDataId": "0003411562",
-                "cdCat01": "00180"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "1eb9576b3cb1abee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:infant-deaths-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:infant-deaths",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "infant-health-guidance-count",
-      "pageId": "ranking:infant-health-guidance-count",
-      "title": "乳幼児保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2212"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2212"
-        },
-        "derived": false,
-        "configHash": "c456335851cec223"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-health-guidance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-health-guidance-count-health-center",
-      "pageId": "ranking:infant-health-guidance-count-health-center",
-      "title": "乳幼児保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I221210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I221210"
-        },
-        "derived": false,
-        "configHash": "19cd153bafaae144"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-health-guidance-count-health-center",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-health-guidance-count-municipality",
-      "pageId": "ranking:infant-health-guidance-count-municipality",
-      "title": "乳幼児保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I221220"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I221220"
-        },
-        "derived": false,
-        "configHash": "5bdcb3c6d95b84a9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-health-guidance-count-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-capacity",
-      "pageId": "ranking:infant-home-capacity",
-      "title": "乳児院定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2514"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2514"
-        },
-        "derived": false,
-        "configHash": "3ba6f268622f002b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-capacity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-count",
-      "pageId": "ranking:infant-home-count",
-      "title": "乳児院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2513"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2513"
-        },
-        "derived": false,
-        "configHash": "8409d0dfceed65f0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-residents",
-      "pageId": "ranking:infant-home-residents",
-      "title": "乳児院在所者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2515"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2515"
-        },
-        "derived": false,
-        "configHash": "2247afa5646d76b2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-residents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-staff-count-fulltime",
-      "pageId": "ranking:infant-home-staff-count-fulltime",
-      "title": "乳児院従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2528"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2528"
-        },
-        "derived": false,
-        "configHash": "81e14c35667ca1fa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-staff-count-fulltime",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-visit-count",
-      "pageId": "ranking:infant-home-visit-count",
-      "title": "乳幼児訪問指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2222"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2222"
-        },
-        "derived": false,
-        "configHash": "1831f26daad64e8e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-visit-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-home-visit-count-municipality",
-      "pageId": "ranking:infant-home-visit-count-municipality",
-      "title": "乳幼児訪問指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I222220"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I222220"
-        },
-        "derived": false,
-        "configHash": "18db84e75d5ccab0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infant-home-visit-count-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "infant-mortality-rate-per-1000-births",
-      "pageId": "ranking:infant-mortality-rate-per-1000-births",
-      "title": "乳児死亡率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I07104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I07104"
-        },
-        "derived": false,
-        "configHash": "87448ef9c59f56ce"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:childcare-friendly-prefecture-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:infant-mortality-rate-per-1000-births",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "infectious-disease-bed-count",
-      "pageId": "ranking:infectious-disease-bed-count",
-      "title": "感染症病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521140"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521140"
-        },
-        "derived": false,
-        "configHash": "40281062d8bccec1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:infectious-disease-bed-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inflow-population-from-other-prefectures",
-      "pageId": "ranking:inflow-population-from-other-prefectures",
-      "title": "流入人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A6106"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A6106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A6106"
-        },
-        "derived": false,
-        "configHash": "d8bf392c4d4479ef"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:inflow-population-from-other-prefectures",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:inflow-population-from-other-prefectures",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inflow-population-ratio",
-      "pageId": "ranking:inflow-population-ratio",
-      "title": "流入人口比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010201",
-          "filters": {
-            "cdCat01": "#A05304"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010201",
-          "cdCat01": "#A05304"
-        },
-        "derived": false,
-        "configHash": "c71f3d719b1d3b7a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:inflow-population-ratio-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:inflow-population-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "inflow-population-within-prefecture",
-      "pageId": "ranking:inflow-population-within-prefecture",
-      "title": "流入人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A6105"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A6105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A6105"
-        },
-        "derived": false,
-        "configHash": "75b78e6f3437b988"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:inflow-population-within-prefecture",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:inflow-population-within-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "information-communication-coefficient",
-      "pageId": "ranking:information-communication-coefficient",
-      "title": "情報通信係数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "calc": {
-            "type": "ratio",
-            "numeratorKey": "information-communication-expenditure",
-            "denominatorKey": "consumption-expenditure-total",
-            "scaleFactor": 100,
-            "decimalPlaces": 1
-          }
-        },
-        "derived": true,
-        "fetcherKey": "calculated",
-        "configHash": "f4a51fff4e8af456"
-      },
-      "dependencies": [
-        "consumption-expenditure-total",
-        "information-communication-expenditure"
-      ],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:engel-coefficient-vs-prefectural-income",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:information-communication-coefficient-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:information-communication-coefficient",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "information-communication-expenditure",
-      "pageId": "ranking:information-communication-expenditure",
-      "title": "情報通信関係費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city",
-          "axisSum": {
-            "axis": "cat01",
-            "codes": [
-              "070300020",
-              "070300030",
-              "090441010",
-              "090441020",
-              "090441030"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "7a97afc94c67cea4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:information-communication-coefficient-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:information-communication-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "information-communication-industry-annual-income",
-      "pageId": "ranking:information-communication-industry-annual-income",
-      "title": "情報通信業で働く人の平均年収",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003426933",
-          "filters": {
-            "cdCat01": "01",
-            "cdCat02": "01",
-            "cdCat03": "01",
-            "cdCat04": "37"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003426933",
-          "cdCat01": "01",
-          "cdCat02": "01",
-          "cdCat03": "01",
-          "cdCat04": "37"
-        },
-        "ops": {
-          "tabCombination": [
-            {
-              "cdTab": "08,40",
-              "factor": 12
-            },
-            {
-              "cdTab": "12,44",
-              "factor": 1
-            }
-          ],
-          "valueScale": 0.1
-        },
-        "derived": true,
-        "configHash": "acd003a65cf5db3d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:information-communication-industry-annual-income",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:information-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "information-industry"
-      ]
     }
   ]
 }

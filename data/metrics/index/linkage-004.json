@@ -2,6 +2,1929 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "child-abuse-consultation-cases-age-7-12",
+      "pageId": "ranking:child-abuse-consultation-cases-age-7-12",
+      "title": "児童相談所における児童虐待相談の対応件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J320903"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J320903"
+        },
+        "derived": false,
+        "configHash": "9ea059d95233b24e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-abuse-consultation-cases-age-7-12",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-care-home-capacity",
+      "pageId": "ranking:child-care-home-capacity",
+      "title": "児童養護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2522"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2522"
+        },
+        "derived": false,
+        "configHash": "246a91cbf1971dc0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-care-home-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-care-home-count",
+      "pageId": "ranking:child-care-home-count",
+      "title": "児童養護施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2521"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2521"
+        },
+        "derived": false,
+        "configHash": "af9586f0126a7543"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-care-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-care-home-residents",
+      "pageId": "ranking:child-care-home-residents",
+      "title": "児童養護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2523"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2523"
+        },
+        "derived": false,
+        "configHash": "3f9d817eb8f251a1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-care-home-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-care-home-staff-count-fulltime",
+      "pageId": "ranking:child-care-home-staff-count-fulltime",
+      "title": "児童養護施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2530"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2530"
+        },
+        "derived": false,
+        "configHash": "7b56084ebd492c8d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-care-home-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-consultation-center-cases",
+      "pageId": "ranking:child-consultation-center-cases",
+      "title": "児童相談所受付件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J3207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J3207"
+        },
+        "derived": false,
+        "configHash": "da14286818e38013"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:child-consultation-center-cases-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:child-consultation-center-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-consultation-center-cases-per-1000",
+      "pageId": null,
+      "title": "児童相談所受付件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J05210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J05210"
+        },
+        "derived": false,
+        "configHash": "bec5a6e04f5387ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-consultation-center-cases-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-rearing-allowance-recipients",
+      "pageId": "ranking:child-rearing-allowance-recipients",
+      "title": "児童扶養手当受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdTab": "00001",
+            "cdCat01": "J1401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J1401",
+          "cdTab": "00001"
+        },
+        "derived": false,
+        "configHash": "4abcea6f475afeec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:child-rearing-allowance-recipients",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:single-parent-households",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-finance",
+        "single-parent-households"
+      ]
+    },
+    {
+      "metricKey": "child-welfare-expenditure-ratio-pref-finance",
+      "pageId": "ranking:child-welfare-expenditure-ratio-pref-finance",
+      "title": "児童福祉費割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D0310601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D0310601"
+        },
+        "derived": false,
+        "configHash": "f9bb4ac6bb458199"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:child-welfare-expenditure-ratio-pref-finance",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-finance"
+      ]
+    },
+    {
+      "metricKey": "child-welfare-expense-municipal",
+      "pageId": "ranking:child-welfare-expense-municipal",
+      "title": "児童福祉費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3203033"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D3203033"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3203033"
+        },
+        "derived": false,
+        "configHash": "e41c94998ff1f550"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:child-welfare-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:child-welfare-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-welfare-expenses-prefecture",
+      "pageId": "ranking:child-welfare-expenses-prefecture",
+      "title": "児童福祉費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3103033"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3103033"
+        },
+        "derived": false,
+        "configHash": "3b60f7acb00594ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "per-capita-child-welfare-expenditure-under17-pref-municipal"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:child-welfare-expenses-prefecture",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-finance"
+      ]
+    },
+    {
+      "metricKey": "child-welfare-facility-count",
+      "pageId": "ranking:child-welfare-facility-count",
+      "title": "児童福祉施設等数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250204"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J250204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250204"
+        },
+        "derived": false,
+        "configHash": "4e296509a6afdc7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:child-welfare-facility-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:childcare-services",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:child-welfare-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-welfare-facility-count-basic-excl-nursery",
+      "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
+      "title": "児童福祉施設等数（基本票）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250102"
+        },
+        "derived": false,
+        "configHash": "2768b69899e87c2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-welfare-facility-count-per-100k",
+      "pageId": "ranking:child-welfare-facility-count-per-100k",
+      "title": "児童福祉施設等数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02501"
+        },
+        "derived": false,
+        "configHash": "7f6770a4573d7cd7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-welfare-facility-count-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-welfare-facility-staff-count-excl-nursery-dedicated",
+      "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
+      "title": "児童福祉施設従事者数（保育所、児童館、児童遊園を除く）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250201"
+        },
+        "derived": false,
+        "configHash": "7502bdb0f1f38123"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-welfare-facility-staff-per-100k",
+      "pageId": "ranking:child-welfare-facility-staff-per-100k",
+      "title": "児童福祉施設等従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J03501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J03501"
+        },
+        "derived": false,
+        "configHash": "ca2c3163d4374c84"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-welfare-facility-staff-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childcare-applicants",
+      "pageId": "ranking:childcare-applicants",
+      "title": "保育所等利用申込者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b0a8057b-34bf-4c20-84fb-ae592708ca9b/1aa96453/20250828_policies_hoiku_torimatome_r7_04.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "38ccf8d065225f23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:childcare-applicants",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:childcare-services",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "childcare-services"
+      ]
+    },
+    {
+      "metricKey": "childcare-employment-rate",
+      "pageId": "ranking:childcare-employment-rate",
+      "title": "育児をしている人の就業率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008577",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008577",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "1"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat04",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "015bef66d78e1801"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:childcare-friendly-prefecture-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dual-income-childcare-dilemma",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:childcare-employment-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:childcare-services",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "childcare-services"
+      ]
+    },
+    {
+      "metricKey": "childcare-fee-consumption-expenditure",
+      "pageId": "ranking:childcare-fee-consumption-expenditure",
+      "title": "保育費用消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "100150090",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "100150090",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "f080a6ce9264fa71"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-fee-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "children-self-reliance-support-facility-count",
+      "pageId": "ranking:children-self-reliance-support-facility-count",
+      "title": "児童自立支援施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2629"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2629"
+        },
+        "derived": false,
+        "configHash": "cae3caffd001b1c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:children-self-reliance-support-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "children-self-reliance-support-facility-residents",
+      "pageId": "ranking:children-self-reliance-support-facility-residents",
+      "title": "児童自立支援施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2631"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2631"
+        },
+        "derived": false,
+        "configHash": "a0c4427ccb76e38f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:children-self-reliance-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "children-self-reliance-support-facility-staff-count-fulltime",
       "pageId": "ranking:children-self-reliance-support-facility-staff-count-fulltime",
       "title": "児童自立支援施設従事者数",
@@ -6239,946 +8162,6 @@
       "consumers": [
         {
           "pageId": "ranking:commission-fees-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "communication-group-consumption-expenditure",
-      "pageId": "ranking:communication-group-consumption-expenditure",
-      "title": "通信消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "070300000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "070300000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "0110f29a8cf54095"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:communication-group-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:communication-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-building-volunteer-participation-rate-10plus",
-      "pageId": "ranking:community-building-volunteer-participation-rate-10plus",
-      "title": "まちづくり活動の年間行動者率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003455937",
-          "filters": {
-            "cdTab": "202110A09B08",
-            "cdCat01": "0",
-            "cdCat02": "99000",
-            "cdCat03": "0",
-            "cdCat04": "06"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003455937",
-          "cdCat01": "0",
-          "cdCat02": "99000",
-          "cdCat03": "0",
-          "cdCat04": "06",
-          "cdTab": "202110A09B08"
-        },
-        "derived": false,
-        "configHash": "9f37bfbd6182cd6a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:community-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:community-building-volunteer-participation-rate-10plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:community-participation",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "community-participation"
-      ]
-    },
-    {
-      "metricKey": "community-center-cultural-event-participants",
-      "pageId": "ranking:community-center-cultural-event-participants",
-      "title": "公民館文化事業実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120503"
-        },
-        "derived": false,
-        "configHash": "b111ec921aaaaa85"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-cultural-event-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-cultural-events-held",
-      "pageId": "ranking:community-center-cultural-events-held",
-      "title": "公民館文化事業実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120403"
-        },
-        "derived": false,
-        "configHash": "e9bc5afffa321df0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-cultural-events-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-lecture-participants",
-      "pageId": "ranking:community-center-lecture-participants",
-      "title": "公民館講習会・講演会・実習会実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120501"
-        },
-        "derived": false,
-        "configHash": "0b5a27c82f827eab"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-lecture-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-lectures-held",
-      "pageId": "ranking:community-center-lectures-held",
-      "title": "公民館講習会・講演会・実習会実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120401"
-        },
-        "derived": false,
-        "configHash": "aac1c2c5a53faa16"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-lectures-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-count",
-      "pageId": "ranking:community-center-like-facility-count",
-      "title": "公民館類似施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1301"
-        },
-        "derived": false,
-        "configHash": "95dd86bccca44687"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-cultural-event-participants",
-      "pageId": "ranking:community-center-like-facility-cultural-event-participants",
-      "title": "公民館類似施設文化事業実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130503"
-        },
-        "derived": false,
-        "configHash": "a6eca907fa3a8398"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-cultural-event-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-cultural-events-held",
-      "pageId": "ranking:community-center-like-facility-cultural-events-held",
-      "title": "公民館類似施設文化事業実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130403"
-        },
-        "derived": false,
-        "configHash": "91d2777adfd79abd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-cultural-events-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-facilities-holding-meetings",
-      "pageId": "ranking:community-center-like-facility-facilities-holding-meetings",
-      "title": "公民館類似施設諸集会実施施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1303"
-        },
-        "derived": false,
-        "configHash": "e6b003669ddcc451"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-facilities-holding-meetings",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-lecture-participants",
-      "pageId": "ranking:community-center-like-facility-lecture-participants",
-      "title": "公民館類似施設講習会・講演会・実習会実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130501"
-        },
-        "derived": false,
-        "configHash": "a435d54d266de13e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-lecture-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-lectures-held",
-      "pageId": "ranking:community-center-like-facility-lectures-held",
-      "title": "公民館類似施設講習会・講演会・実習会実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130401"
-        },
-        "derived": false,
-        "configHash": "b0b6bdd085b1ad03"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-lectures-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-meeting-participants",
-      "pageId": "ranking:community-center-like-facility-meeting-participants",
-      "title": "公民館類似施設諸集会実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1305"
-        },
-        "derived": false,
-        "configHash": "06f4ae784801507b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-meeting-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-meetings-held",
-      "pageId": "ranking:community-center-like-facility-meetings-held",
-      "title": "公民館類似施設諸集会実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1304"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1304"
-        },
-        "derived": false,
-        "configHash": "9ca533dd252ecff6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-meetings-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-sports-event-participants",
-      "pageId": "ranking:community-center-like-facility-sports-event-participants",
-      "title": "公民館類似施設体育事業実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130502"
-        },
-        "derived": false,
-        "configHash": "d218227260067685"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-sports-event-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-sports-events-held",
-      "pageId": "ranking:community-center-like-facility-sports-events-held",
-      "title": "公民館類似施設体育事業実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G130402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G130402"
-        },
-        "derived": false,
-        "configHash": "c785054f3373c300"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-sports-events-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-like-facility-staff-full-time",
-      "pageId": "ranking:community-center-like-facility-staff-full-time",
-      "title": "公民館類似施設職員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1302"
-        },
-        "derived": false,
-        "configHash": "e4710a4b4667881c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-like-facility-staff-full-time",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-meeting-participants",
-      "pageId": "ranking:community-center-meeting-participants",
-      "title": "公民館諸集会実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1205"
-        },
-        "derived": false,
-        "configHash": "e530c675378f0ece"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-meeting-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-meetings-held",
-      "pageId": "ranking:community-center-meetings-held",
-      "title": "公民館諸集会実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G1204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G1204"
-        },
-        "derived": false,
-        "configHash": "0d0dcb307d05b0e3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-meetings-held",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-sports-event-participants",
-      "pageId": "ranking:community-center-sports-event-participants",
-      "title": "公民館体育事業実施参加者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120502"
-        },
-        "derived": false,
-        "configHash": "1bb753a73f964f98"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-sports-event-participants",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "community-center-sports-events-held",
-      "pageId": "ranking:community-center-sports-events-held",
-      "title": "公民館体育事業実施件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G120402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G120402"
-        },
-        "derived": false,
-        "configHash": "7ee71a2a0798748d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:community-center-sports-events-held",
           "kind": "ranking"
         }
       ],

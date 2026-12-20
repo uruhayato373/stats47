@@ -2,6 +2,1416 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "other-personal-items-consumption-expenditure",
+      "pageId": "ranking:other-personal-items-consumption-expenditure",
+      "title": "他の身の回り用品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "100133030",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "100133030",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "05862eed748d47aa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-personal-items-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-pet-service-consumption-expenditure",
+      "pageId": "ranking:other-pet-service-consumption-expenditure",
+      "title": "他のペット関連サービス消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090205020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090205020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "27950c8a80b24cc5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-pet-service-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prefecture-job-placements-general",
+      "pageId": "ranking:other-prefecture-job-placements-general",
+      "title": "他県への就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F310603"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F310603"
+        },
+        "derived": false,
+        "configHash": "1377f746fb8ba2cd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prefecture-job-placements-general",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prepared-food-consumption-expenditure",
+      "pageId": "ranking:other-prepared-food-consumption-expenditure",
+      "title": "他の調理食品のその他消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010920120",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010920120",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b094c46d5ca2e8c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prepared-food-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prepared-foods-group-consumption-expenditure",
+      "pageId": "ranking:other-prepared-foods-group-consumption-expenditure",
+      "title": "他の調理食品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010920000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010920000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "003c1bbc95ddd897"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prepared-foods-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-processed-fish-ext-consumption-expenditure",
+      "pageId": "ranking:other-processed-fish-ext-consumption-expenditure",
+      "title": "他の魚介加工品のその他消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010240050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010240050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "cb5a36ac4ae4c387"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-other",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:other-processed-fish-ext-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-processed-meat-consumption-expenditure",
+      "pageId": "ranking:other-processed-meat-consumption-expenditure",
+      "title": "他の加工肉消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010320040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010320040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "dc96a4e2c7e624ed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:other-processed-meat-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:other-processed-meat-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-processed-seafood-group-consumption-expenditure",
+      "pageId": "ranking:other-processed-seafood-group-consumption-expenditure",
+      "title": "他の魚介加工品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010240000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010240000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "4584b4a136857c4a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-processed-seafood-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-processed-vegetables-group-consumption-expenditure",
+      "pageId": "ranking:other-processed-vegetables-group-consumption-expenditure",
+      "title": "他の野菜・海藻加工品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010540000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010540000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "bec9566e7dbfc8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-processed-vegetables-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-publications-consumption-expenditure",
+      "pageId": "ranking:other-publications-consumption-expenditure",
+      "title": "他の印刷物消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090300040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090300040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b874a78874857d13"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-publications-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-recreational-goods-group-consumption-expenditure",
+      "pageId": "ranking:other-recreational-goods-group-consumption-expenditure",
+      "title": "他の教養娯楽用品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090204000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090204000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b45214f961242a1a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-recreational-goods-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-recreational-services-group-consumption-expenditure",
+      "pageId": "ranking:other-recreational-services-group-consumption-expenditure",
+      "title": "他の教養娯楽サービス消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090440000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090440000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "da71dbd7bfb8cad0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-recreational-services-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-regular-income-worker-households",
+      "pageId": "ranking:other-regular-income-worker-households",
+      "title": "他の経常収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L711103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L711103"
+        },
+        "derived": false,
+        "configHash": "a943933531c447ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-regular-income-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:other-regular-income-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-regular-income-worker-households-kakei",
+      "pageId": "ranking:other-regular-income-worker-households-kakei",
+      "title": "他の経常収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L311103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L311103"
+        },
+        "derived": false,
+        "configHash": "3e1f1e79771b1bbe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-regular-income-worker-households-kakei",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:other-regular-income-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-regular-income-worker-households-national-survey",
+      "pageId": "ranking:other-regular-income-worker-households-national-survey",
+      "title": "他の経常収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L411103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L411103"
+        },
+        "derived": false,
+        "configHash": "78a971809d8422d3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-regular-income-worker-households-national-survey",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:other-regular-income-worker-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-relative-household-members-with-65plus",
+      "pageId": "ranking:other-relative-household-members-with-65plus",
+      "title": "65歳以上の親族のいるその他の親族世帯人員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A811203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A811203"
+        },
+        "derived": false,
+        "configHash": "68e66f16ed8c0211"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-relative-household-members-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-relative-households-with-65plus",
+      "pageId": "ranking:other-relative-households-with-65plus",
+      "title": "65歳以上の親族のいるその他の親族世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A811103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A811103"
+        },
+        "derived": false,
+        "configHash": "74dbb88d1737c022"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-relative-households-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-remittance-consumption-expenditure",
+      "pageId": "ranking:other-remittance-consumption-expenditure",
+      "title": "他の仕送り金消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "100400020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "100400020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "a2ff5e07b868bc10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-remittance-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-rent-land-consumption-expenditure",
+      "pageId": "ranking:other-rent-land-consumption-expenditure",
+      "title": "他の家賃地代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "020100050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "020100050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "20679108319c11e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-rent-land-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-residential-land-holdings-main-households",
+      "pageId": "ranking:other-residential-land-holdings-main-households",
+      "title": "現住居敷地以外の宅地など所有件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3809"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3809"
+        },
+        "derived": false,
+        "configHash": "2b08530f23d3f730"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-residential-land-holdings-main-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-residential-land-holdings-main-households-owner-occupied",
+      "pageId": "ranking:other-residential-land-holdings-main-households-owner-occupied",
+      "title": "現住居敷地以外の宅地など所有件数（主世帯）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380901"
+        },
+        "derived": false,
+        "configHash": "64d7e6da479cb6f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-residential-land-holdings-main-households-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-residential-land-holdings-main-households-rented",
+      "pageId": "ranking:other-residential-land-holdings-main-households-rented",
+      "title": "現住居敷地以外の宅地など所有件数（主世帯）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380902"
+        },
+        "derived": false,
+        "configHash": "9da81581df29d2b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-residential-land-holdings-main-households-rented",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-residential-land-holdings-non-owner-occupied",
+      "pageId": "ranking:other-residential-land-holdings-non-owner-occupied",
+      "title": "現住居敷地以外の宅地など所有件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380302"
+        },
+        "derived": false,
+        "configHash": "671dd717c96bb1b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-residential-land-holdings-non-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-residential-land-holdings-owner-occupied",
+      "pageId": "ranking:other-residential-land-holdings-owner-occupied",
+      "title": "現住居敷地以外の宅地など所有件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380301"
+        },
+        "derived": false,
+        "configHash": "1abd8db49efc0f27"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-residential-land-holdings-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-retail-floor-area",
+      "pageId": "ranking:other-retail-floor-area",
+      "title": "その他の小売業売場面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H620106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H620106"
+        },
+        "derived": false,
+        "configHash": "8b2184d88e337583"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-retail-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-retail-store-count",
+      "pageId": "ranking:other-retail-store-count",
+      "title": "その他の小売店数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H613005"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H613005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H613005"
+        },
+        "derived": false,
+        "configHash": "df306ae48660b8a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-retail-store-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:retail-commerce",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:other-retail-store-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-root-vegetables-consumption-expenditure",
+      "pageId": "ranking:other-root-vegetables-consumption-expenditure",
+      "title": "他の根菜消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010512100",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010512100",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "f83ca09c50492587"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-root-vegetables-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-root-vegetables-consumption-quantity",
+      "pageId": "ranking:other-root-vegetables-consumption-quantity",
+      "title": "他の根菜消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "010512100",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "010512100",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "f156bbfd31a2b7e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-root-vegetables-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-salted-dried-fish-consumption-expenditure",
+      "pageId": "ranking:other-salted-dried-fish-consumption-expenditure",
+      "title": "他の塩干魚介消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010220060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010220060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "9d0240edb2f454ca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-salted-dried-fish-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-salted-dried-fish-consumption-quantity",
+      "pageId": "ranking:other-salted-dried-fish-consumption-quantity",
+      "title": "他の塩干魚介消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "010220060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "010220060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "af18b3ccab6bbfbf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-salted-dried-fish-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-school-stationery-consumption-expenditure",
+      "pageId": "ranking:other-school-stationery-consumption-expenditure",
+      "title": "他の学習用文房具消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090201050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090201050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "fe922861b802fc42"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-school-stationery-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-school-supplies-consumption-expenditure",
+      "pageId": "ranking:other-school-supplies-consumption-expenditure",
+      "title": "他の学習用消耗品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090201040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090201040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "6798a7008037b91b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-school-supplies-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-seasoning-consumption-expenditure",
+      "pageId": "ranking:other-seasoning-consumption-expenditure",
+      "title": "他の調味料消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010720160",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010720160",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "53c7bb1b3bae2a50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-seasoning-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-services-private-employees",
+      "pageId": "ranking:other-services-private-employees",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220852"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220852"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220852"
+        },
+        "derived": false,
+        "configHash": "3f2bf8786275df6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-services-private-employees",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:other-services-private-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-services-private-establishments",
+      "pageId": "ranking:other-services-private-establishments",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210852"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C210852"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210852"
+        },
+        "derived": false,
+        "configHash": "ee5635afdfa653e4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-services-private-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:business-demography",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:other-services-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-services-private-net-value-added",
+      "pageId": "ranking:other-services-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C620122"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C620122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C620122"
+        },
+        "derived": false,
+        "configHash": "ff66b734a9aec7a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-services-private-net-value-added",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:other-services-private-net-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-services-private-sales",
+      "pageId": "ranking:other-services-private-sales",
+      "title": "売上金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C610122"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C610122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C610122"
+        },
+        "derived": false,
+        "configHash": "21e1c427b5f09868"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-services-private-sales",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:other-services-private-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-shellfish-consumption-expenditure",
       "pageId": "ranking:other-shellfish-consumption-expenditure",
       "title": "他の貝消費支出額",
@@ -2535,6 +3945,36 @@
       "themes": []
     },
     {
+      "metricKey": "owned-housing-other-than-current-residence-for-rent",
+      "pageId": null,
+      "title": "現住居以外の所有住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380413"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380413"
+        },
+        "derived": false,
+        "configHash": "14b54ea29b09b0f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [],
+      "themes": []
+    },
+    {
       "metricKey": "owner-and-for-sale-housing-starts",
       "pageId": "ranking:owner-and-for-sale-housing-starts",
       "title": "着工新設持家・分譲住宅数",
@@ -3870,2808 +5310,6 @@
         },
         {
           "pageId": "ranking:paper-diapers-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "park-within-500m-household-ratio",
-      "pageId": null,
-      "title": "公園まで500m未満の世帯の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004025595",
-          "filters": {
-            "cdTab": "13-2023",
-            "cdCat01": "00"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0004025595",
-          "filters": {
-            "cdTab": "13-2023",
-            "cdCat01": "00"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004025595",
-          "cdCat01": "00",
-          "cdTab": "13-2023"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat02",
-            "numeratorCodes": [
-              "1",
-              "2"
-            ],
-            "denominatorCodes": [
-              "0"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "f9de375faa247c16"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:park-within-500m-household-ratio",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:park-within-500m-household-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "part-time-employment-rate-regular",
-      "pageId": "ranking:part-time-employment-rate-regular",
-      "title": "パートタイム就職率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F0320101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0320101"
-        },
-        "derived": false,
-        "configHash": "c368d456ea0c8391"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:part-time-employment-rate-regular",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "part-time-farms-commercial-farms",
-      "pageId": "ranking:part-time-farms-commercial-farms",
-      "title": "兼業農家数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C310212"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C310212"
-        },
-        "derived": false,
-        "configHash": "c965009e4fe93ac5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:part-time-farms-commercial-farms",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:part-time-farms-commercial-farms",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "part-time-workers",
-      "pageId": "ranking:part-time-workers",
-      "title": "雇用者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2411"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F2411"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2411"
-        },
-        "derived": false,
-        "configHash": "0f7f1c3f715f7cec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:part-time-workers",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-wages",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:part-time-workers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-job-placements-regular",
-      "pageId": "ranking:parttime-job-placements-regular",
-      "title": "パートタイム就職件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3221"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3221"
-        },
-        "derived": false,
-        "configHash": "7079809b4622bc9c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-job-placements-regular",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-job-placements-temporary",
-      "pageId": "ranking:parttime-job-placements-temporary",
-      "title": "パートタイム就職件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3222"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3222"
-        },
-        "derived": false,
-        "configHash": "b2c83c84440e1957"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-job-placements-temporary",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-monthly-active-job-seekers-regular-annual-total",
-      "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
-      "title": "パートタイム月間有効求職者数（常用）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3211"
-        },
-        "derived": false,
-        "configHash": "adb9f14e3ebad1b1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-monthly-active-job-seekers-temporary-annual-total",
-      "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
-      "title": "パートタイム月間有効求職者数（臨時）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3212"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3212"
-        },
-        "derived": false,
-        "configHash": "1536a8c95111d8ce"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-new-job-applications-regular",
-      "pageId": "ranking:parttime-new-job-applications-regular",
-      "title": "パートタイム新規求職申込件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3201"
-        },
-        "derived": false,
-        "configHash": "dcad22e516845016"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-new-job-applications-regular",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "parttime-new-job-applications-temporary",
-      "pageId": "ranking:parttime-new-job-applications-temporary",
-      "title": "パートタイム新規求職申込件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3202"
-        },
-        "derived": false,
-        "configHash": "2c192e9a8420e769"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:parttime-new-job-applications-temporary",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "passenger-ship-transport",
-      "pageId": "ranking:passenger-ship-transport",
-      "title": "旅客船輸送人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3707"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3707"
-        },
-        "derived": false,
-        "configHash": "75b1baf03af04c5b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:passenger-ship-transport",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:ports",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "ports"
-      ]
-    },
-    {
-      "metricKey": "passport-issuance-count-per-thousand",
-      "pageId": "ranking:passport-issuance-count-per-thousand",
-      "title": "一般旅券発行件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010207",
-          "filters": {
-            "cdCat01": "#G0430501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010207",
-          "cdCat01": "#G0430501"
-        },
-        "derived": false,
-        "configHash": "5461dcaee18c0e95"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:food-self-sufficiency-rate-calorie-vs-passport-issuance",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:passport-issuance-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:travel-behavior-gender-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:passport-issuance-count-per-thousand",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pasta-consumption-expenditure",
-      "pageId": "ranking:pasta-consumption-expenditure",
-      "title": "パスタ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010130030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010130030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9ae3578cb6edae4f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:ehime-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tokyo-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pasta-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pasta-consumption-quantity",
-      "pageId": "ranking:pasta-consumption-quantity",
-      "title": "パスタ消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010130030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010130030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "c3eb31ad6e073ece"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:ehime-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:other-bread-consumption-quantity",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pasta-consumption-quantity",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pasta-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "patent-application-count",
-      "pageId": "ranking:patent-application-count",
-      "title": "特許出願件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003398336",
-          "filters": {
-            "cdCat01": "100",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003398336",
-          "cdCat01": "100",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "98c9b779d2190922"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:patent-application-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:patent-application-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:innovation-patents",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "innovation-patents"
-      ]
-    },
-    {
-      "metricKey": "patent-inventor-count",
-      "pageId": "ranking:patent-inventor-count",
-      "title": "特許出願の延べ発明者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003398338",
-          "filters": {
-            "cdCat01": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003398338",
-          "cdCat01": "100"
-        },
-        "derived": false,
-        "configHash": "3abd9db92bdab7fa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:patent-inventor-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:innovation-patents",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "innovation-patents"
-      ]
-    },
-    {
-      "metricKey": "patent-registration-count",
-      "pageId": "ranking:patent-registration-count",
-      "title": "特許登録件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003398337",
-          "filters": {
-            "cdCat01": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003398337",
-          "cdCat01": "100"
-        },
-        "derived": false,
-        "configHash": "99c624e87fd8c31b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:patent-registration-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:innovation-patents",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "innovation-patents"
-      ]
-    },
-    {
-      "metricKey": "patient-receiving-rate-by-age",
-      "pageId": null,
-      "title": "受療率（性年齢別総数・入院総数）（患者調査）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004026104",
-          "filters": {
-            "cdCat01": "1",
-            "cdCat02": "1",
-            "cdCat04": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004026104",
-          "cdCat01": "1",
-          "cdCat02": "1",
-          "cdCat04": "1"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat03",
-            "scheme": "seq-pref"
-          }
-        },
-        "derived": true,
-        "configHash": "1779d53ce4fd235f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:patient-receiving-rate-by-age",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "patient-receiving-rate-by-disease",
-      "pageId": null,
-      "title": "受療率（総数・入院総数）（患者調査）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004026105",
-          "filters": {
-            "cdCat01": "1",
-            "cdCat03": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004026105",
-          "cdCat01": "1",
-          "cdCat03": "1"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat02",
-            "scheme": "seq-pref"
-          }
-        },
-        "derived": true,
-        "configHash": "a139010d0c024168"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:patient-receiving-rate-by-disease",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-length-general-prefectural-road",
-      "pageId": "ranking:paved-road-length-general-prefectural-road",
-      "title": "舗装道路実延長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H712103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H712103"
-        },
-        "derived": false,
-        "configHash": "94e39c77542745e4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:paved-road-length-general-prefectural-road",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-length-main-prefectural-road",
-      "pageId": "ranking:paved-road-length-main-prefectural-road",
-      "title": "舗装道路実延長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H712102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H712102"
-        },
-        "derived": false,
-        "configHash": "ce602962e15e44f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:paved-road-length-main-prefectural-road",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-length-national-highway",
-      "pageId": "ranking:paved-road-length-national-highway",
-      "title": "舗装道路実延長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H712101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H712101"
-        },
-        "derived": false,
-        "configHash": "a4921049dcf0d26a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:paved-road-length-national-highway",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-main-length",
-      "pageId": "ranking:paved-road-main-length",
-      "title": "舗装道路実延長（主要道路）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7121"
-        },
-        "derived": false,
-        "configHash": "eae79f0c3250796f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:campsite-public-vs-paved-road-main-length",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:paved-road-main-length",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-municipal-length",
-      "pageId": "ranking:paved-road-municipal-length",
-      "title": "舗装道路実延長（市町村道）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7122"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7122"
-        },
-        "derived": false,
-        "configHash": "965fc94f3d77d364"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:paved-road-municipal-length",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paved-road-total-length",
-      "pageId": "ranking:paved-road-total-length",
-      "title": "舗装道路実延長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7120"
-        },
-        "derived": false,
-        "configHash": "53b3ddc1532b6d1a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:paved-road-total-length",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:paved-road-total-length",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pc-ownership-multi-person-households-per-1000",
-      "pageId": "ranking:pc-ownership-multi-person-households-per-1000",
-      "title": "パソコン所有数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L03613"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L03613"
-        },
-        "derived": false,
-        "configHash": "52f2108dd8313e32"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:communication-access",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:ict-digital-divide-composite-analysis",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pc-ownership-multi-person-households-per-1000-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pc-ownership-multi-person-households-per-1000",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:communication-access",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "communication-access"
-      ]
-    },
-    {
-      "metricKey": "peach-consumption-expenditure",
-      "pageId": "ranking:peach-consumption-expenditure",
-      "title": "桃消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010610090",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010610090",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "6c7f5bc7744e39c0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:fukushima-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:ibaraki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kagawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nagano-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:okayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:peach-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:peach-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:shizuoka-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:wakayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamanashi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:peach-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "peach-consumption-quantity",
-      "pageId": "ranking:peach-consumption-quantity",
-      "title": "桃消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010610090",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010610090",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "dcb90bfa69401ea5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:fukushima-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:ibaraki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kagawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nagano-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:okayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:peach-consumption-quantity-vs-disaster-relief-expenses",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:shizuoka-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:wakayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamanashi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:peach-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pear-consumption-expenditure",
-      "pageId": "ranking:pear-consumption-expenditure",
-      "title": "梨消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010610060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010610060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a8569a785955acc3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:ishikawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kochi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:mie-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:niigata-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pear-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:shimane-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tochigi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tottori-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:toyama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamanashi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pear-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pear-consumption-quantity",
-      "pageId": "ranking:pear-consumption-quantity",
-      "title": "梨消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010610060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010610060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "8d8957098eddf906"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:ishikawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kochi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:mie-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:niigata-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pear-consumption-quantity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:shimane-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tochigi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tottori-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:toyama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pear-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "penal-code-offense-arrestees",
-      "pageId": "ranking:penal-code-offense-arrestees",
-      "title": "刑法犯検挙人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K4203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K4203"
-        },
-        "derived": false,
-        "configHash": "f684fa6f81c3f37c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:penal-code-offense-arrestees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "penal-code-offense-clearance-count",
-      "pageId": "ranking:penal-code-offense-clearance-count",
-      "title": "刑法犯検挙件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K4202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K4202"
-        },
-        "derived": false,
-        "configHash": "feceed1e782745bd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:penal-code-offense-clearance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "penal-code-offenses-recognized-per-1000",
-      "pageId": null,
-      "title": "刑法犯認知件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K06101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K06101"
-        },
-        "derived": false,
-        "configHash": "ed9ae5b81200b973"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:cc-estat-09-radar-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:cc-estat-15-crime-small-multiple",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:police-officer-density-vs-crime-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:penal-code-offenses-recognized-per-1000",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:penal-code-offenses-recognized-per-1000",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "pension-benefit-total",
-      "pageId": "ranking:pension-benefit-total",
-      "title": "厚生年金受給権者年金総額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J5104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J5104"
-        },
-        "derived": false,
-        "configHash": "0a1d2fbae26e3ae1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:pension-benefit-total-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pension-benefit-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-child-welfare-expenditure-under17-pref-municipal",
-      "pageId": null,
-      "title": "児童福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0330503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0330503"
-        },
-        "derived": false,
-        "configHash": "94f64329fddb1e9e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:childcare-friendly-prefecture-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:per-capita-child-welfare-expenditure-under17-pref-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-disaster-recovery-expenditure-pref-municipal",
-      "pageId": null,
-      "title": "災害復旧費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0332103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0332103"
-        },
-        "derived": false,
-        "configHash": "37cb1037e8d04490"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:per-capita-disaster-recovery-expenditure-pref-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-education-expenditure-pref-municipal",
-      "pageId": null,
-      "title": "教育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0331403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0331403"
-        },
-        "derived": false,
-        "configHash": "a617b3cff5122c04"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:per-capita-education-expenditure-pref-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
-      "pageId": null,
-      "title": "老人福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0330403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0330403"
-        },
-        "derived": false,
-        "configHash": "5b211f2ce0e75197"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:elderly-welfare-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
           "kind": "ranking"
         }
       ],

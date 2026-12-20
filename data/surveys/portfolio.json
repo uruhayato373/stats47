@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "linkage": {
-    "auditedAt": "2026-12-18",
+    "auditedAt": "2026-12-20",
     "metrics": 4843,
     "resolved": 4726,
     "unresolved": 0,
@@ -181,11 +181,11 @@
       "name": "放課後児童健全育成事業（放課後児童クラブ）の実施状況",
       "organization": "こども家庭庁",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 3,
       "activeItemCount": 3,
-      "liveItemCount": null,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1414,11 +1414,11 @@
       "name": "配偶者暴力相談支援センターにおける相談件数等",
       "organization": "内閣府男女共同参画局",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2738,7 +2738,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 50
+      "liveItemCount": 51
     },
     {
       "surveyId": "health-insurance-annual-report",
@@ -2954,7 +2954,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 81
+      "liveItemCount": 82
     },
     {
       "surveyId": "housing-finance-user-survey",
@@ -3060,7 +3060,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 270
+      "liveItemCount": 277
     },
     {
       "surveyId": "housing-starts-statistics",
@@ -3648,7 +3648,7 @@
       "editorialStatus": "implemented",
       "itemCount": 4,
       "activeItemCount": 4,
-      "liveItemCount": 3,
+      "liveItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4012,7 +4012,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 11
+      "liveItemCount": 14
     },
     {
       "surveyId": "local-election-results",
@@ -5027,7 +5027,7 @@
       "editorialStatus": "fallback",
       "itemCount": 11,
       "activeItemCount": 11,
-      "liveItemCount": 9,
+      "liveItemCount": 11,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5177,7 +5177,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 125
+      "liveItemCount": 137
     },
     {
       "surveyId": "national-medical-expenditure",
@@ -7230,7 +7230,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 104
+      "liveItemCount": 105
     },
     {
       "surveyId": "social-life-basic-survey",
@@ -7986,7 +7986,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 60
+      "liveItemCount": 62
     },
     {
       "surveyId": "voter-registration-statistics",
@@ -8417,7 +8417,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 15
+      "liveItemCount": 17
     },
     {
       "surveyId": "welfare-admin-report",
