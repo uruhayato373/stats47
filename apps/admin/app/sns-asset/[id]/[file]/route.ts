@@ -3,7 +3,7 @@ import path from "node:path";
 import { Readable } from "node:stream";
 
 import { getById } from "@/lib/server/posts-store";
-import { mimeFor } from "@/lib/server/safe-local-file";
+import { mimeFor, parseRange } from "@/lib/server/safe-local-file";
 import { driveAbsolutePath, resolveDriveRoot } from "@stats47/ops/sns/sns-drive-assets.mjs";
 import { readVerified } from "@stats47/ops/media/storage.mjs";
 
@@ -44,12 +44,20 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
   if (!fs.existsSync(abs)) return Response.json({ error: `Drive に素材がありません: ${asset.drive_path}` }, { status: 404 });
 
   const size = fs.statSync(abs).size;
-  const stream = Readable.toWeb(fs.createReadStream(abs)) as ReadableStream<Uint8Array>;
+  const range = parseRange(_request.headers.get("range"), size);
+  if (range === "unsatisfiable" || (range && range.end < range.start)) {
+    return new Response(null, { status: 416, headers: { "content-range": "bytes */" + size } });
+  }
+  const source = fs.createReadStream(abs, range ?? {});
+  _request.signal.addEventListener("abort", () => source.destroy(), { once: true });
+  const stream = Readable.toWeb(source) as ReadableStream<Uint8Array>;
   return new Response(stream, {
-    status: 200,
+    status: range ? 206 : 200,
     headers: {
+      "accept-ranges": "bytes",
+      ...(range ? { "content-range": `bytes ${range.start}-${range.end}/${size}` } : {}),
       "content-type": asset.mime ?? mimeFor(abs),
-      "content-length": String(size),
+      "content-length": String(range ? range.end - range.start + 1 : size),
       "cache-control": "no-store",
       "x-content-type-options": "nosniff",
     },

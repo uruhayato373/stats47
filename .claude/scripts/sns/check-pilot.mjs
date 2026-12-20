@@ -9,11 +9,13 @@ import { selectDueEntry } from '../../../packages/ops/src/sns/instagram-post-fro
 import { parsePostedLog } from '../../../packages/ops/src/sns/ig-ledger-core.cjs';
 import { loadAll } from '../../../packages/ops/src/sns/sns-posts-store.cjs';
 
-const args = process.argv.slice(2);
+import { approvedShopping, shoppingSlots } from '../../../packages/ops/src/sns/lib/shopping-reels.cjs';
+const food = process.argv.slice(2).includes('--food');
+const args = process.argv.slice(2).filter(a=>a!=='--food');
 if (args.length && (args.length !== 1 || args[0] !== '--prepare'))
   throw Error('指定できる引数は --prepare のみ');
-const trials = JSON.parse(fs.readFileSync(datasetPath('sns.experiments'))).trials;
-const slots = pilotSlots(trials, loadAll());
+const ledger = JSON.parse(fs.readFileSync(datasetPath('sns.experiments')));
+const slots = food ? (args.length ? approvedShopping : shoppingSlots)(ledger,loadAll()) : pilotSlots(ledger.trials, loadAll());
 const posted = new Set(
   parsePostedLog(fs.readFileSync(datasetPath('sns.ig-posted-log'), 'utf8')).map(
     (p) => p.date + '|' + p.content_key
@@ -30,6 +32,7 @@ for (const { post, asset, proposedAt, profileLabel, url, entry, videoPath } of s
     `#${post.id} ${post.status} ${proposedAt} ${bytes ? 'SHA-256一致' : 'X保全台帳のみ・ローカル期限切れ'}`
   );
   console.log(profileLabel ?? '本文リンク', url);
+  if (food && post.approval?.state !== 'approved') continue;
   if (!entry || post.status === 'posted') continue;
   const { next } = selectDueEntry([entry], { today: entry.date, nowTime: entry.time, posted });
   if (!next || post.posted_at || post.external_id || post.post_url)
