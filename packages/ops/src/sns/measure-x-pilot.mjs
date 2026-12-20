@@ -17,7 +17,7 @@ import {
   withXPage,
   readTimeline,
   readDetail,
-} from '../../../../.claude/scripts/sns/verify-x-posted.cjs';
+} from './verify-x-posted.cjs';
 
 process.chdir(fileURLToPath(new URL('../../../../', import.meta.url)));
 // ストアはロード時に作業ディレクトリを固定する。定例を他のディレクトリから呼んでも同じ台帳を使う。

@@ -1,3 +1,4 @@
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@stats47/components';
 import Link from 'next/link';
 import { datasetDir } from '../../../../config/datasets.mjs';
 import { approved, evaluate } from '../../../../packages/ops/src/sns/lib/x-pilot.mjs';
@@ -30,12 +31,13 @@ export function XPilot() {
   const involved = paired.reduce((n, r) => n + r.windows[0].traffic.engaged, 0);
   const views = paired.reduce((n, r) => n + r.windows[0].traffic.views, 0);
   return (
-    <details className="mb-3 min-w-0 rounded-lg border p-3 text-sm leading-relaxed">
-      <summary className="cursor-pointer font-medium">
+    <Collapsible className="mb-3 min-w-0 rounded-lg border p-3 text-sm leading-relaxed">
+      <CollapsibleTrigger className="cursor-pointer text-left font-medium">
         X地図の効果検証　{rows.length}件　公開 {rows.filter((r) => r.posted).length}　反応{' '}
         {rows.filter((r) => r.social).length}　国内7日{' '}
         {rows.filter((r) => r.windows[0].traffic).length}
-      </summary>
+      </CollapsibleTrigger>
+      <CollapsibleContent>
       <p className="mt-2">
         {last ? '最終処理 ' + stamp(last.at) : '初回の照合待ち'}　
         <Link href="/ops/mac-schedule" className="underline">
@@ -94,6 +96,7 @@ export function XPilot() {
           </li>
         ))}
       </ul>
-    </details>
+      </CollapsibleContent>
+    </Collapsible>
   );
 }
