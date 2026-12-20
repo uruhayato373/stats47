@@ -6,6 +6,7 @@ import {
   renderMedia,
   selectComposition,
 } from '@remotion/renderer';
+import { to5DigitPrefCode } from '@stats47/area';
 import { R2_PUBLIC_ORIGIN, statsR2Key } from '@stats47/r2-storage/keys';
 import { datasetPath } from '../../../../config/datasets.mjs';
 import { observations } from '../../src/features/sns-review/inputs';
@@ -73,7 +74,7 @@ async function main() {
         const ordered = Object.entries(values)
           .map(([code, n]) => {
             const name = cities.find(
-              (x) => x.prefectureCode === code + '000'
+              (x) => x.prefectureCode === to5DigitPrefCode(code)
             )?.name;
             if (!name || n === null || !Number.isSafeInteger(n) || n < 0)
               throw Error(key + code);
