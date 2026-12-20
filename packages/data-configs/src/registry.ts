@@ -108,6 +108,26 @@ import { annualCloudyDays } from "../../../data/metrics/annual-cloudy-days";
 import { annualEmergencyDispatchesPer1000 } from "../../../data/metrics/annual-emergency-dispatches-per-1000";
 import { annualIncomeAverageAllHouseholds } from "../../../data/metrics/annual-income-average-all-households";
 import { annualIncomeAverageWorkerHouseholds } from "../../../data/metrics/annual-income-average-worker-households";
+import { annualIncomeDecile12AllHouseholds } from "../../../data/metrics/annual-income-decile-1-2-all-households";
+import { annualIncomeDecile12WorkerHouseholds } from "../../../data/metrics/annual-income-decile-1-2-worker-households";
+import { annualIncomeDecile23AllHouseholds } from "../../../data/metrics/annual-income-decile-2-3-all-households";
+import { annualIncomeDecile23WorkerHouseholds } from "../../../data/metrics/annual-income-decile-2-3-worker-households";
+import { annualIncomeDecile34AllHouseholds } from "../../../data/metrics/annual-income-decile-3-4-all-households";
+import { annualIncomeDecile34WorkerHouseholds } from "../../../data/metrics/annual-income-decile-3-4-worker-households";
+import { annualIncomeDecile45AllHouseholds } from "../../../data/metrics/annual-income-decile-4-5-all-households";
+import { annualIncomeDecile45WorkerHouseholds } from "../../../data/metrics/annual-income-decile-4-5-worker-households";
+import { annualIncomeDecile56AllHouseholds } from "../../../data/metrics/annual-income-decile-5-6-all-households";
+import { annualIncomeDecile56WorkerHouseholds } from "../../../data/metrics/annual-income-decile-5-6-worker-households";
+import { annualIncomeDecile67AllHouseholds } from "../../../data/metrics/annual-income-decile-6-7-all-households";
+import { annualIncomeDecile67WorkerHouseholds } from "../../../data/metrics/annual-income-decile-6-7-worker-households";
+import { annualIncomeDecile78AllHouseholds } from "../../../data/metrics/annual-income-decile-7-8-all-households";
+import { annualIncomeDecile78WorkerHouseholds } from "../../../data/metrics/annual-income-decile-7-8-worker-households";
+import { annualIncomeDecile89AllHouseholds } from "../../../data/metrics/annual-income-decile-8-9-all-households";
+import { annualIncomeDecile89WorkerHouseholds } from "../../../data/metrics/annual-income-decile-8-9-worker-households";
+import { annualIncomeDecile910AllHouseholds } from "../../../data/metrics/annual-income-decile-9-10-all-households";
+import { annualIncomeDecile910WorkerHouseholds } from "../../../data/metrics/annual-income-decile-9-10-worker-households";
+import { annualIncomeGiniCoefficientTwoOrMorePersonHouseholds } from "../../../data/metrics/annual-income-gini-coefficient-two-or-more-person-households";
+import { annualIncomeGiniCoefficientWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/annual-income-gini-coefficient-worker-households-two-or-more-person";
 import { annualIncomePerHousehold } from "../../../data/metrics/annual-income-per-household";
 import { annualIncome } from "../../../data/metrics/annual-income";
 import { annualMinimumRelativeHumidity } from "../../../data/metrics/annual-minimum-relative-humidity";
@@ -299,6 +319,7 @@ import { breadGroupConsumptionQuantity } from "../../../data/metrics/bread-group
 import { breastCancerAsr75MortalityFemale } from "../../../data/metrics/breast-cancer-asr75-mortality-female";
 import { broadbandContractCountExcluding394g } from "../../../data/metrics/broadband-contract-count-excluding-39-4g";
 import { broadbandServiceContractCount } from "../../../data/metrics/broadband-service-contract-count";
+import { broadbandServiceContractsExcludingMobile394g } from "../../../data/metrics/broadband-service-contracts-excluding-mobile-3-9-4g";
 import { broadcastMediaTimeAll } from "../../../data/metrics/broadcast-media-time-all";
 import { broadcastReceptionContracts } from "../../../data/metrics/broadcast-reception-contracts";
 import { broadcastingFeesGroupConsumptionExpenditure } from "../../../data/metrics/broadcasting-fees-group-consumption-expenditure";
@@ -1106,6 +1127,7 @@ import { elementarySchoolFirstGradePupils } from "../../../data/metrics/elementa
 import { elementarySchoolGymnasiumCount } from "../../../data/metrics/elementary-school-gymnasium-count";
 import { elementarySchoolLongAbsenceRatioNonattendanceOver30daysPer1000 } from "../../../data/metrics/elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000";
 import { elementarySchoolLongAbsenceRatioOver30daysPer1000 } from "../../../data/metrics/elementary-school-long-absence-ratio-over-30days-per-1000";
+import { elementarySchoolLongTermAbsenceSchoolRefusal } from "../../../data/metrics/elementary-school-long-term-absence-school-refusal";
 import { elementarySchoolLongTermAbsentPupilsIllness30DaysPlus } from "../../../data/metrics/elementary-school-long-term-absent-pupils-illness-30-days-plus";
 import { elementarySchoolPupilsMultiGradePublic } from "../../../data/metrics/elementary-school-pupils-multi-grade-public";
 import { elementarySchoolPupilsNational } from "../../../data/metrics/elementary-school-pupils-national";
@@ -1393,6 +1415,7 @@ import { financialAssetsBalanceMultiPersonHouseholds } from "../../../data/metri
 import { financialAssetsBalanceSavingsBalanceMultiPersonHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-multi-person-households";
 import { financialAssetsBalanceSavingsBalanceWorkerHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-worker-households";
 import { financialDebtBalance } from "../../../data/metrics/financial-debt-balance";
+import { financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/financial-liabilities-balance-worker-households-two-or-more-person";
 import { financialLiteracyCorrectRate } from "../../../data/metrics/financial-literacy-correct-rate";
 import { fireAffectedHouseholds } from "../../../data/metrics/fire-affected-households";
 import { fireAffectedPersonsCount } from "../../../data/metrics/fire-affected-persons-count";
@@ -1472,6 +1495,7 @@ import { fitTransitionInstalledCapacity } from "../../../data/metrics/fit-transi
 import { fiveYearResidenceOtherPrefecture } from "../../../data/metrics/five-year-residence-other-prefecture";
 import { fiveYearResidenceSameAddress } from "../../../data/metrics/five-year-residence-same-address";
 import { fixedAssetTaxMunicipal } from "../../../data/metrics/fixed-asset-tax-municipal";
+import { fixedAssetTaxPrefectural } from "../../../data/metrics/fixed-asset-tax-prefectural";
 import { flavorSeasoningConsumptionExpenditure } from "../../../data/metrics/flavor-seasoning-consumption-expenditure";
 import { floodAffectedMunicipalities } from "../../../data/metrics/flood-affected-municipalities";
 import { floodAffectedRivers } from "../../../data/metrics/flood-affected-rivers";
@@ -1771,6 +1795,7 @@ import { generalHospitalCountUrology } from "../../../data/metrics/general-hospi
 import { generalHospitalCountVenereology } from "../../../data/metrics/general-hospital-count-venereology";
 import { generalHospitalCount } from "../../../data/metrics/general-hospital-count";
 import { generalHospitalDentistCountFulltime } from "../../../data/metrics/general-hospital-dentist-count-fulltime";
+import { generalHospitalDentistsFullTimeHospitalReport } from "../../../data/metrics/general-hospital-dentists-full-time-hospital-report";
 import { generalHospitalFullTimeDoctorsPer100Beds } from "../../../data/metrics/general-hospital-full-time-doctors-per-100-beds";
 import { generalHospitalInpatientsPerDoctorPerDay } from "../../../data/metrics/general-hospital-inpatients-per-doctor-per-day";
 import { generalHospitalInpatientsPerNursePerDay } from "../../../data/metrics/general-hospital-inpatients-per-nurse-per-day";
@@ -1780,6 +1805,7 @@ import { generalHospitalOutpatientsPerDoctorPerDay } from "../../../data/metrics
 import { generalHospitalPer100k } from "../../../data/metrics/general-hospital-per-100k";
 import { generalHospitalPharmacistCount } from "../../../data/metrics/general-hospital-pharmacist-count";
 import { generalHospitalPhysicianCountFulltime } from "../../../data/metrics/general-hospital-physician-count-fulltime";
+import { generalHospitalPhysiciansFullTimeHospitalReport } from "../../../data/metrics/general-hospital-physicians-full-time-hospital-report";
 import { generalHouseholdMembersInDwellings } from "../../../data/metrics/general-household-members-in-dwellings";
 import { generalHouseholdMembersOutsideDwellings } from "../../../data/metrics/general-household-members-outside-dwellings";
 import { generalHouseholdMembers } from "../../../data/metrics/general-household-members";
@@ -2083,9 +2109,11 @@ import { hospitalCountCity } from "../../../data/metrics/hospital-count-city";
 import { hospitalCountPublicInterestMedicalInstitutions } from "../../../data/metrics/hospital-count-public-interest-medical-institutions";
 import { hospitalCountPublicMedicalInstitutions } from "../../../data/metrics/hospital-count-public-medical-institutions";
 import { hospitalDentistCountFulltime } from "../../../data/metrics/hospital-dentist-count-fulltime";
+import { hospitalDentistsFullTimeHospitalReport } from "../../../data/metrics/hospital-dentists-full-time-hospital-report";
 import { hospitalNurseCount } from "../../../data/metrics/hospital-nurse-count";
 import { hospitalPharmacistCount } from "../../../data/metrics/hospital-pharmacist-count";
 import { hospitalPhysicianCountFulltime } from "../../../data/metrics/hospital-physician-count-fulltime";
+import { hospitalPhysiciansFullTimeHospitalReport } from "../../../data/metrics/hospital-physicians-full-time-hospital-report";
 import { hospitalStaffByOccupation } from "../../../data/metrics/hospital-staff-by-occupation";
 import { hospitalsWithLongTermCareBeds } from "../../../data/metrics/hospitals-with-long-term-care-beds";
 import { householdConsumablesGroupConsumptionExpenditure } from "../../../data/metrics/household-consumables-group-consumption-expenditure";
@@ -2147,6 +2175,7 @@ import { housingExpenditureWorkerHouseholdsNationalSurvey } from "../../../data/
 import { housingExpenseMunicipal } from "../../../data/metrics/housing-expense-municipal";
 import { housingExpensesPrefecture } from "../../../data/metrics/housing-expenses-prefecture";
 import { housingFloorArea } from "../../../data/metrics/housing-floor-area";
+import { housingLandBorrowingWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/housing-land-borrowing-worker-households-two-or-more-person";
 import { housingLandDebtPerHousehold } from "../../../data/metrics/housing-land-debt-per-household";
 import { housingLandLiabilitiesRatioMultiPersonHouseholds } from "../../../data/metrics/housing-land-liabilities-ratio-multi-person-households";
 import { housingMaterialsGroupConsumptionExpenditure } from "../../../data/metrics/housing-materials-group-consumption-expenditure";
@@ -2351,6 +2380,8 @@ import { juniorHighSchoolGraduatesWishingToAdvance } from "../../../data/metrics
 import { juniorHighSchoolGymnasiumCount } from "../../../data/metrics/junior-high-school-gymnasium-count";
 import { juniorHighSchoolLongAbsenceRatioNonattendanceOver30daysPer1000 } from "../../../data/metrics/junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000";
 import { juniorHighSchoolLongAbsenceRatioOver30daysPer1000 } from "../../../data/metrics/junior-high-school-long-absence-ratio-over-30days-per-1000";
+import { juniorHighSchoolLongTermAbsenceSchoolRefusal } from "../../../data/metrics/junior-high-school-long-term-absence-school-refusal";
+import { juniorHighSchoolLongTermAbsence } from "../../../data/metrics/junior-high-school-long-term-absence";
 import { juniorHighSchoolLongTermAbsentStudentsIllness30DaysPlus } from "../../../data/metrics/junior-high-school-long-term-absent-students-illness-30-days-plus";
 import { juniorHighSchoolReturneeStudents } from "../../../data/metrics/junior-high-school-returnee-students";
 import { juniorHighSchoolStudentsCount } from "../../../data/metrics/junior-high-school-students-count";
@@ -2722,8 +2753,10 @@ import { miscellaneousIncomePrefecture } from "../../../data/metrics/miscellaneo
 import { miscellaneousRevenueMunicipal } from "../../../data/metrics/miscellaneous-revenue-municipal";
 import { miscellaneousSchoolCountPer100k } from "../../../data/metrics/miscellaneous-school-count-per-100k";
 import { miscellaneousSchoolCount } from "../../../data/metrics/miscellaneous-school-count";
+import { miscellaneousSchoolStudentsAgriculture } from "../../../data/metrics/miscellaneous-school-students-agriculture";
 import { miscellaneousSchoolStudentsBusinessRelated } from "../../../data/metrics/miscellaneous-school-students-business-related";
 import { miscellaneousSchoolStudentsCultureLiberalArtsRelated } from "../../../data/metrics/miscellaneous-school-students-culture-liberal-arts-related";
+import { miscellaneousSchoolStudentsEducationSocialWelfare } from "../../../data/metrics/miscellaneous-school-students-education-social-welfare";
 import { miscellaneousSchoolStudentsHomeEconomicsRelated } from "../../../data/metrics/miscellaneous-school-students-home-economics-related";
 import { miscellaneousSchoolStudentsHygieneRelated } from "../../../data/metrics/miscellaneous-school-students-hygiene-related";
 import { miscellaneousSchoolStudentsIndustryRelated } from "../../../data/metrics/miscellaneous-school-students-industry-related";
@@ -2812,6 +2845,9 @@ import { nationalHealthInsuranceMedicalExpensePerPerson } from "../../../data/me
 import { nationalHealthInsuranceMedicalTreatmentCostBenefits } from "../../../data/metrics/national-health-insurance-medical-treatment-cost-benefits";
 import { nationalHealthInsuranceTreatmentCostPerInsured } from "../../../data/metrics/national-health-insurance-treatment-cost-per-insured";
 import { nationalHealthInsuranceVisitRatePer1000 } from "../../../data/metrics/national-health-insurance-visit-rate-per-1000";
+import { nationalJuniorCollegeCount } from "../../../data/metrics/national-junior-college-count";
+import { nationalJuniorCollegeStudents } from "../../../data/metrics/national-junior-college-students";
+import { nationalJuniorCollegeTeachers } from "../../../data/metrics/national-junior-college-teachers";
 import { nationalMedicalExpenseInpatient } from "../../../data/metrics/national-medical-expense-inpatient";
 import { nationalMedicalExpensePerPerson } from "../../../data/metrics/national-medical-expense-per-person";
 import { nationalMedicalExpenseTotal } from "../../../data/metrics/national-medical-expense-total";
@@ -2889,6 +2925,7 @@ import { newJobApplicationsGeneral } from "../../../data/metrics/new-job-applica
 import { newOwnerOccupiedHousingRatio } from "../../../data/metrics/new-owner-occupied-housing-ratio";
 import { newOwnerOccupiedStarts } from "../../../data/metrics/new-owner-occupied-starts";
 import { newRentalHousingStartsPublic } from "../../../data/metrics/new-rental-housing-starts-public";
+import { newRentalHousingStartsUrbanRenaissanceAgency } from "../../../data/metrics/new-rental-housing-starts-urban-renaissance-agency";
 import { newRentalStarts } from "../../../data/metrics/new-rental-starts";
 import { newRentedHousingRatio } from "../../../data/metrics/new-rented-housing-ratio";
 import { newWorkers } from "../../../data/metrics/new-workers";
@@ -3251,6 +3288,7 @@ import { overseasTravelAnnualParticipationRate10plus } from "../../../data/metri
 import { overseasTravelAnnualParticipationRate15plus } from "../../../data/metrics/overseas-travel-annual-participation-rate-15plus";
 import { overtimePayAdminPrefecture } from "../../../data/metrics/overtime-pay-admin-prefecture";
 import { ownSourceRevenueMunicipal } from "../../../data/metrics/own-source-revenue-municipal";
+import { ownedHousingOtherThanCurrentResidenceForRent } from "../../../data/metrics/owned-housing-other-than-current-residence-for-rent";
 import { ownerAndForSaleHousingStarts } from "../../../data/metrics/owner-and-for-sale-housing-starts";
 import { ownerHousingFloorAreaStarts } from "../../../data/metrics/owner-housing-floor-area-starts";
 import { ownerOccupiedDwellingsSeismicRetrofitSince2009 } from "../../../data/metrics/owner-occupied-dwellings-seismic-retrofit-since-2009";
@@ -3326,6 +3364,8 @@ import { perChildPublicElementarySchoolExpenditurePrefMunicipal } from "../../..
 import { perChildStudentSpecialSupportSchoolExpenditurePrefMunicipal } from "../../../data/metrics/per-child-student-special-support-school-expenditure-pref-municipal";
 import { perStudentPublicHighSchoolExpenditurePrefMunicipal } from "../../../data/metrics/per-student-public-high-school-expenditure-pref-municipal";
 import { perStudentPublicJuniorHighSchoolExpenditurePrefMunicipal } from "../../../data/metrics/per-student-public-junior-high-school-expenditure-pref-municipal";
+import { perStudentSchoolEducationCostMiscellaneousSchools } from "../../../data/metrics/per-student-school-education-cost-miscellaneous-schools";
+import { perStudentSchoolEducationCostTechnicalColleges } from "../../../data/metrics/per-student-school-education-cost-technical-colleges";
 import { perTaxpayerIncome } from "../../../data/metrics/per-taxpayer-income";
 import { perTaxpayerTaxableIncome } from "../../../data/metrics/per-taxpayer-taxable-income";
 import { perinatalMortalityRatePer1000Births } from "../../../data/metrics/perinatal-mortality-rate-per-1000-births";
@@ -3731,6 +3771,7 @@ import { psychiatricHospitalInpatientsPerNursePerDay } from "../../../data/metri
 import { psychiatricHospitalNurseCount } from "../../../data/metrics/psychiatric-hospital-nurse-count";
 import { psychiatricHospitalOutpatientsPerDoctorPerDay } from "../../../data/metrics/psychiatric-hospital-outpatients-per-doctor-per-day";
 import { psychiatricHospitalPhysicianCountFulltime } from "../../../data/metrics/psychiatric-hospital-physician-count-fulltime";
+import { psychiatricHospitalPhysiciansFullTimeHospitalReport } from "../../../data/metrics/psychiatric-hospital-physicians-full-time-hospital-report";
 import { psychiatricInpatientsPerFulltimePhysicianPerDay } from "../../../data/metrics/psychiatric-inpatients-per-fulltime-physician-per-day";
 import { psychiatricInpatientsPerNursePerDay } from "../../../data/metrics/psychiatric-inpatients-per-nurse-per-day";
 import { psychiatricOutpatientsPerFulltimePhysicianPerDay } from "../../../data/metrics/psychiatric-outpatients-per-fulltime-physician-per-day";
@@ -4337,6 +4378,7 @@ import { specializedSchoolStudents } from "../../../data/metrics/specialized-sch
 import { specialtySupermarkets } from "../../../data/metrics/specialty-supermarkets";
 import { specificHealthCheckupParticipationRate } from "../../../data/metrics/specific-health-checkup-participation-rate";
 import { specificHealthGuidanceCompletionRate } from "../../../data/metrics/specific-health-guidance-completion-rate";
+import { specifiedDustEmittingFacilities } from "../../../data/metrics/specified-dust-emitting-facilities";
 import { specifiedSmallMopedCount } from "../../../data/metrics/specified-small-moped-count";
 import { spinachConsumptionExpenditure } from "../../../data/metrics/spinach-consumption-expenditure";
 import { spinachConsumptionQuantity } from "../../../data/metrics/spinach-consumption-quantity";
@@ -4721,6 +4763,7 @@ import { unemploymentMeasuresProjectExpensesPrefecture } from "../../../data/met
 import { unemploymentRateMan } from "../../../data/metrics/unemployment-rate-man";
 import { unemploymentRateWoman } from "../../../data/metrics/unemployment-rate-woman";
 import { unemploymentRate } from "../../../data/metrics/unemployment-rate";
+import { unemploymentReliefExpenditureMunicipalFinance } from "../../../data/metrics/unemployment-relief-expenditure-municipal-finance";
 import { unionHealthInsuranceAssociationCount } from "../../../data/metrics/union-health-insurance-association-count";
 import { unionHealthInsuranceBenefitAmountDependents } from "../../../data/metrics/union-health-insurance-benefit-amount-dependents";
 import { unionHealthInsuranceBenefitAmountInsured } from "../../../data/metrics/union-health-insurance-benefit-amount-insured";
@@ -5110,6 +5153,26 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "annual-emergency-dispatches-per-1000": annualEmergencyDispatchesPer1000,
   "annual-income-average-all-households": annualIncomeAverageAllHouseholds,
   "annual-income-average-worker-households": annualIncomeAverageWorkerHouseholds,
+  "annual-income-decile-1-2-all-households": annualIncomeDecile12AllHouseholds,
+  "annual-income-decile-1-2-worker-households": annualIncomeDecile12WorkerHouseholds,
+  "annual-income-decile-2-3-all-households": annualIncomeDecile23AllHouseholds,
+  "annual-income-decile-2-3-worker-households": annualIncomeDecile23WorkerHouseholds,
+  "annual-income-decile-3-4-all-households": annualIncomeDecile34AllHouseholds,
+  "annual-income-decile-3-4-worker-households": annualIncomeDecile34WorkerHouseholds,
+  "annual-income-decile-4-5-all-households": annualIncomeDecile45AllHouseholds,
+  "annual-income-decile-4-5-worker-households": annualIncomeDecile45WorkerHouseholds,
+  "annual-income-decile-5-6-all-households": annualIncomeDecile56AllHouseholds,
+  "annual-income-decile-5-6-worker-households": annualIncomeDecile56WorkerHouseholds,
+  "annual-income-decile-6-7-all-households": annualIncomeDecile67AllHouseholds,
+  "annual-income-decile-6-7-worker-households": annualIncomeDecile67WorkerHouseholds,
+  "annual-income-decile-7-8-all-households": annualIncomeDecile78AllHouseholds,
+  "annual-income-decile-7-8-worker-households": annualIncomeDecile78WorkerHouseholds,
+  "annual-income-decile-8-9-all-households": annualIncomeDecile89AllHouseholds,
+  "annual-income-decile-8-9-worker-households": annualIncomeDecile89WorkerHouseholds,
+  "annual-income-decile-9-10-all-households": annualIncomeDecile910AllHouseholds,
+  "annual-income-decile-9-10-worker-households": annualIncomeDecile910WorkerHouseholds,
+  "annual-income-gini-coefficient-two-or-more-person-households": annualIncomeGiniCoefficientTwoOrMorePersonHouseholds,
+  "annual-income-gini-coefficient-worker-households-two-or-more-person": annualIncomeGiniCoefficientWorkerHouseholdsTwoOrMorePerson,
   "annual-income-per-household": annualIncomePerHousehold,
   "annual-income": annualIncome,
   "annual-minimum-relative-humidity": annualMinimumRelativeHumidity,
@@ -5301,6 +5364,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "breast-cancer-asr75-mortality-female": breastCancerAsr75MortalityFemale,
   "broadband-contract-count-excluding-39-4g": broadbandContractCountExcluding394g,
   "broadband-service-contract-count": broadbandServiceContractCount,
+  "broadband-service-contracts-excluding-mobile-3-9-4g": broadbandServiceContractsExcludingMobile394g,
   "broadcast-media-time-all": broadcastMediaTimeAll,
   "broadcast-reception-contracts": broadcastReceptionContracts,
   "broadcasting-fees-group-consumption-expenditure": broadcastingFeesGroupConsumptionExpenditure,
@@ -6108,6 +6172,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "elementary-school-gymnasium-count": elementarySchoolGymnasiumCount,
   "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000": elementarySchoolLongAbsenceRatioNonattendanceOver30daysPer1000,
   "elementary-school-long-absence-ratio-over-30days-per-1000": elementarySchoolLongAbsenceRatioOver30daysPer1000,
+  "elementary-school-long-term-absence-school-refusal": elementarySchoolLongTermAbsenceSchoolRefusal,
   "elementary-school-long-term-absent-pupils-illness-30-days-plus": elementarySchoolLongTermAbsentPupilsIllness30DaysPlus,
   "elementary-school-pupils-multi-grade-public": elementarySchoolPupilsMultiGradePublic,
   "elementary-school-pupils-national": elementarySchoolPupilsNational,
@@ -6395,6 +6460,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "financial-assets-balance-savings-balance-multi-person-households": financialAssetsBalanceSavingsBalanceMultiPersonHouseholds,
   "financial-assets-balance-savings-balance-worker-households": financialAssetsBalanceSavingsBalanceWorkerHouseholds,
   "financial-debt-balance": financialDebtBalance,
+  "financial-liabilities-balance-worker-households-two-or-more-person": financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson,
   "financial-literacy-correct-rate": financialLiteracyCorrectRate,
   "fire-affected-households": fireAffectedHouseholds,
   "fire-affected-persons-count": fireAffectedPersonsCount,
@@ -6474,6 +6540,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "five-year-residence-other-prefecture": fiveYearResidenceOtherPrefecture,
   "five-year-residence-same-address": fiveYearResidenceSameAddress,
   "fixed-asset-tax-municipal": fixedAssetTaxMunicipal,
+  "fixed-asset-tax-prefectural": fixedAssetTaxPrefectural,
   "flavor-seasoning-consumption-expenditure": flavorSeasoningConsumptionExpenditure,
   "flood-affected-municipalities": floodAffectedMunicipalities,
   "flood-affected-rivers": floodAffectedRivers,
@@ -6773,6 +6840,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "general-hospital-count-venereology": generalHospitalCountVenereology,
   "general-hospital-count": generalHospitalCount,
   "general-hospital-dentist-count-fulltime": generalHospitalDentistCountFulltime,
+  "general-hospital-dentists-full-time-hospital-report": generalHospitalDentistsFullTimeHospitalReport,
   "general-hospital-full-time-doctors-per-100-beds": generalHospitalFullTimeDoctorsPer100Beds,
   "general-hospital-inpatients-per-doctor-per-day": generalHospitalInpatientsPerDoctorPerDay,
   "general-hospital-inpatients-per-nurse-per-day": generalHospitalInpatientsPerNursePerDay,
@@ -6782,6 +6850,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "general-hospital-per-100k": generalHospitalPer100k,
   "general-hospital-pharmacist-count": generalHospitalPharmacistCount,
   "general-hospital-physician-count-fulltime": generalHospitalPhysicianCountFulltime,
+  "general-hospital-physicians-full-time-hospital-report": generalHospitalPhysiciansFullTimeHospitalReport,
   "general-household-members-in-dwellings": generalHouseholdMembersInDwellings,
   "general-household-members-outside-dwellings": generalHouseholdMembersOutsideDwellings,
   "general-household-members": generalHouseholdMembers,
@@ -7085,9 +7154,11 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "hospital-count-public-interest-medical-institutions": hospitalCountPublicInterestMedicalInstitutions,
   "hospital-count-public-medical-institutions": hospitalCountPublicMedicalInstitutions,
   "hospital-dentist-count-fulltime": hospitalDentistCountFulltime,
+  "hospital-dentists-full-time-hospital-report": hospitalDentistsFullTimeHospitalReport,
   "hospital-nurse-count": hospitalNurseCount,
   "hospital-pharmacist-count": hospitalPharmacistCount,
   "hospital-physician-count-fulltime": hospitalPhysicianCountFulltime,
+  "hospital-physicians-full-time-hospital-report": hospitalPhysiciansFullTimeHospitalReport,
   "hospital-staff-by-occupation": hospitalStaffByOccupation,
   "hospitals-with-long-term-care-beds": hospitalsWithLongTermCareBeds,
   "household-consumables-group-consumption-expenditure": householdConsumablesGroupConsumptionExpenditure,
@@ -7149,6 +7220,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "housing-expense-municipal": housingExpenseMunicipal,
   "housing-expenses-prefecture": housingExpensesPrefecture,
   "housing-floor-area": housingFloorArea,
+  "housing-land-borrowing-worker-households-two-or-more-person": housingLandBorrowingWorkerHouseholdsTwoOrMorePerson,
   "housing-land-debt-per-household": housingLandDebtPerHousehold,
   "housing-land-liabilities-ratio-multi-person-households": housingLandLiabilitiesRatioMultiPersonHouseholds,
   "housing-materials-group-consumption-expenditure": housingMaterialsGroupConsumptionExpenditure,
@@ -7353,6 +7425,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "junior-high-school-gymnasium-count": juniorHighSchoolGymnasiumCount,
   "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000": juniorHighSchoolLongAbsenceRatioNonattendanceOver30daysPer1000,
   "junior-high-school-long-absence-ratio-over-30days-per-1000": juniorHighSchoolLongAbsenceRatioOver30daysPer1000,
+  "junior-high-school-long-term-absence-school-refusal": juniorHighSchoolLongTermAbsenceSchoolRefusal,
+  "junior-high-school-long-term-absence": juniorHighSchoolLongTermAbsence,
   "junior-high-school-long-term-absent-students-illness-30-days-plus": juniorHighSchoolLongTermAbsentStudentsIllness30DaysPlus,
   "junior-high-school-returnee-students": juniorHighSchoolReturneeStudents,
   "junior-high-school-students-count": juniorHighSchoolStudentsCount,
@@ -7724,8 +7798,10 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "miscellaneous-revenue-municipal": miscellaneousRevenueMunicipal,
   "miscellaneous-school-count-per-100k": miscellaneousSchoolCountPer100k,
   "miscellaneous-school-count": miscellaneousSchoolCount,
+  "miscellaneous-school-students-agriculture": miscellaneousSchoolStudentsAgriculture,
   "miscellaneous-school-students-business-related": miscellaneousSchoolStudentsBusinessRelated,
   "miscellaneous-school-students-culture-liberal-arts-related": miscellaneousSchoolStudentsCultureLiberalArtsRelated,
+  "miscellaneous-school-students-education-social-welfare": miscellaneousSchoolStudentsEducationSocialWelfare,
   "miscellaneous-school-students-home-economics-related": miscellaneousSchoolStudentsHomeEconomicsRelated,
   "miscellaneous-school-students-hygiene-related": miscellaneousSchoolStudentsHygieneRelated,
   "miscellaneous-school-students-industry-related": miscellaneousSchoolStudentsIndustryRelated,
@@ -7814,6 +7890,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "national-health-insurance-medical-treatment-cost-benefits": nationalHealthInsuranceMedicalTreatmentCostBenefits,
   "national-health-insurance-treatment-cost-per-insured": nationalHealthInsuranceTreatmentCostPerInsured,
   "national-health-insurance-visit-rate-per-1000": nationalHealthInsuranceVisitRatePer1000,
+  "national-junior-college-count": nationalJuniorCollegeCount,
+  "national-junior-college-students": nationalJuniorCollegeStudents,
+  "national-junior-college-teachers": nationalJuniorCollegeTeachers,
   "national-medical-expense-inpatient": nationalMedicalExpenseInpatient,
   "national-medical-expense-per-person": nationalMedicalExpensePerPerson,
   "national-medical-expense-total": nationalMedicalExpenseTotal,
@@ -7891,6 +7970,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "new-owner-occupied-housing-ratio": newOwnerOccupiedHousingRatio,
   "new-owner-occupied-starts": newOwnerOccupiedStarts,
   "new-rental-housing-starts-public": newRentalHousingStartsPublic,
+  "new-rental-housing-starts-urban-renaissance-agency": newRentalHousingStartsUrbanRenaissanceAgency,
   "new-rental-starts": newRentalStarts,
   "new-rented-housing-ratio": newRentedHousingRatio,
   "new-workers": newWorkers,
@@ -8253,6 +8333,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "overseas-travel-annual-participation-rate-15plus": overseasTravelAnnualParticipationRate15plus,
   "overtime-pay-admin-prefecture": overtimePayAdminPrefecture,
   "own-source-revenue-municipal": ownSourceRevenueMunicipal,
+  "owned-housing-other-than-current-residence-for-rent": ownedHousingOtherThanCurrentResidenceForRent,
   "owner-and-for-sale-housing-starts": ownerAndForSaleHousingStarts,
   "owner-housing-floor-area-starts": ownerHousingFloorAreaStarts,
   "owner-occupied-dwellings-seismic-retrofit-since-2009": ownerOccupiedDwellingsSeismicRetrofitSince2009,
@@ -8328,6 +8409,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "per-child-student-special-support-school-expenditure-pref-municipal": perChildStudentSpecialSupportSchoolExpenditurePrefMunicipal,
   "per-student-public-high-school-expenditure-pref-municipal": perStudentPublicHighSchoolExpenditurePrefMunicipal,
   "per-student-public-junior-high-school-expenditure-pref-municipal": perStudentPublicJuniorHighSchoolExpenditurePrefMunicipal,
+  "per-student-school-education-cost-miscellaneous-schools": perStudentSchoolEducationCostMiscellaneousSchools,
+  "per-student-school-education-cost-technical-colleges": perStudentSchoolEducationCostTechnicalColleges,
   "per-taxpayer-income": perTaxpayerIncome,
   "per-taxpayer-taxable-income": perTaxpayerTaxableIncome,
   "perinatal-mortality-rate-per-1000-births": perinatalMortalityRatePer1000Births,
@@ -8733,6 +8816,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "psychiatric-hospital-nurse-count": psychiatricHospitalNurseCount,
   "psychiatric-hospital-outpatients-per-doctor-per-day": psychiatricHospitalOutpatientsPerDoctorPerDay,
   "psychiatric-hospital-physician-count-fulltime": psychiatricHospitalPhysicianCountFulltime,
+  "psychiatric-hospital-physicians-full-time-hospital-report": psychiatricHospitalPhysiciansFullTimeHospitalReport,
   "psychiatric-inpatients-per-fulltime-physician-per-day": psychiatricInpatientsPerFulltimePhysicianPerDay,
   "psychiatric-inpatients-per-nurse-per-day": psychiatricInpatientsPerNursePerDay,
   "psychiatric-outpatients-per-fulltime-physician-per-day": psychiatricOutpatientsPerFulltimePhysicianPerDay,
@@ -9339,6 +9423,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "specialty-supermarkets": specialtySupermarkets,
   "specific-health-checkup-participation-rate": specificHealthCheckupParticipationRate,
   "specific-health-guidance-completion-rate": specificHealthGuidanceCompletionRate,
+  "specified-dust-emitting-facilities": specifiedDustEmittingFacilities,
   "specified-small-moped-count": specifiedSmallMopedCount,
   "spinach-consumption-expenditure": spinachConsumptionExpenditure,
   "spinach-consumption-quantity": spinachConsumptionQuantity,
@@ -9723,6 +9808,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "unemployment-rate-man": unemploymentRateMan,
   "unemployment-rate-woman": unemploymentRateWoman,
   "unemployment-rate": unemploymentRate,
+  "unemployment-relief-expenditure-municipal-finance": unemploymentReliefExpenditureMunicipalFinance,
   "union-health-insurance-association-count": unionHealthInsuranceAssociationCount,
   "union-health-insurance-benefit-amount-dependents": unionHealthInsuranceBenefitAmountDependents,
   "union-health-insurance-benefit-amount-insured": unionHealthInsuranceBenefitAmountInsured,
