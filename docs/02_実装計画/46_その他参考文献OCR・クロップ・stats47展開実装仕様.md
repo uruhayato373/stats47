@@ -4,7 +4,7 @@ type: implementation-spec
 date: 2026-08-29
 updated: 2026-12-20
 status: active
-related_backlog: null
+related_backlog: AREA-FOLKTALES-03
 owner: open-data-curator
 tags: [evidence, provenance, ocr, crop, source-vault, content-pipeline]
 ---

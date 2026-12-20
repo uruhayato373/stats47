@@ -222,6 +222,11 @@ const d = (id, path, kind, domain, target, description, opts = {}) => ({ id, pat
  * (読み方がずれると、参照切れの誤検知か照合漏れになる)。
  */
 export const REGISTRIES = {
+  "buzz-map-boundaries": {
+    description: "地図の塗り分け対象。統計のない6村を含む描画用の行政区域コード",
+    files: ["apps/remotion/public/buzz-map/municipalities.topojson"],
+    pattern: '"N03_007":\\s*"([0-9]{5})"',
+  },
   metrics: {
     description: "都道府県の指標 (METRICS_REGISTRY のキー)",
     files: ["packages/data-configs/src/registry.ts"],
@@ -826,7 +831,7 @@ export const DATASETS = [
   d("sns.buzz-map-specs", "data/sns/buzz-map/specs/{name}.json", "ledger", "channel", "data", "地図カード (buzz-map) の制作の仕様 (1 枚 1 ファイル。ファイル名は spec.id。題・出典・凡例・使うデータで、そのまま Remotion の --props に渡す)。書き手は .claude/scripts/sns/build-buzz-map-spec*.ts と merge-buzz-map-specs.ts。見本の sample-*.json は Remotion の specs/ に残す", {
     schema: "config/schema/sns.buzz-map-specs.schema.json",
     refs: [
-      { field: "spec.data.values.$keys", to: "areas.cities", key: "[].cityCode", severity: "warn", why: "北方領土の 6 村 (01695〜01700) は国土数値情報の行政区域 (地図の境界) にあるが、市区町村マスタ areas.cities には無い (統計が無いので載せていない)。地図カードはそのまま塗り分けに入れている" },
+      { field: "spec.data.values.$keys", to: "registry:buzz-map-boundaries" },
     ],
   
   }),

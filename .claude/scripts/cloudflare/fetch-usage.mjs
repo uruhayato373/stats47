@@ -26,7 +26,7 @@ import { fileURLToPath } from "node:url";
 import { datasetDir } from "../../../config/datasets.mjs";
 import { GOOGLEBOT_QUERY, GOOGLEBOT_UA_LIKE, aggregateGooglebot, unavailableGooglebot } from "../../../packages/ops/src/cloudflare/googlebot.mjs";
 import { collectHtml } from "../../../packages/ops/src/cloudflare/html-traffic.mjs";
-import { buildRecord, mapQueries, planQueries } from "../../../packages/ops/src/cloudflare/route-cpu.mjs";
+import { buildRecord, mapQueries, planQueries, legacyRankingQueries, legacyRankingCpu } from "../../../packages/ops/src/cloudflare/route-cpu.mjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..");
 const SNAPSHOTS_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.snapshots"));
@@ -277,11 +277,11 @@ async function fetchRouteCpu(accountTag, since, until) {
     }
     for (const request of planQueries({ from, to })) await query(request);
     // 追加の集計が失敗しても他の経路は残す
-    for (const request of mapQueries({ from, to })) {
-      try { await query(request); } catch { console.warn("地図の経路別集計を取得できませんでした", request.id); }
+    for (const request of [...mapQueries({ from, to }), ...legacyRankingQueries({ from, to })]) {
+      try { await query(request); } catch { console.warn("追加の経路別集計を取得できませんでした", request.id); }
     }
     const record = buildRecord({ responses, from, to, days: 1 });
-    return { status: "ok", ...record };
+    return { status: "ok", ...record, legacyRanking: legacyRankingCpu(responses) };
   } catch (err) {
     return { status: "unavailable", reason: err instanceof Error ? err.message : String(err) };
   }

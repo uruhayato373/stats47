@@ -51,7 +51,22 @@ test("収益の判断から公開ページ・回遊・施策の実測を開け�
   await expect(page.getByRole("heading",{name:"公開ページ別の集客と収益",level:1})).toBeVisible();
   await page.goto("/site/page-audit?tab=impact");
   await expect(page.getByText("関連記事カードの表示とクリック",{exact:true})).toBeVisible();
-  await page.goto("/strategy/effects?id=ADSENSE-PLACEMENT-01");
+  await page.goto("/strategy/effects?id=RELATED-ARTICLES-EFFECT-01");
   await expect(page.getByRole("heading",{name:/^選んだ施策の判定記録/})).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+});
+
+test("作業と施策判定を分け、期限超過の原票を全件参照できる", async ({ page }) => {
+  await page.goto("/plan/status");
+  await expect(page.getByText("効果判定の期限超過", { exact: true })).toBeVisible();
+  await expect(page.getByText("作業の期限超過", { exact: true })).toBeVisible();
+  for (const label of ["期限を過ぎたバックログ", "確認日を過ぎた年間計画"]) {
+    const button = page.getByRole("button", { name: new RegExp(label) });
+    if (!(await button.count())) continue;
+    const count = Number((await button.innerText()).match(/（(\d+)件）/)?.[1]);
+    await button.click();
+    const target = await button.getAttribute("aria-controls");
+    expect(target).toBeTruthy();
+    await expect(page.locator(`[id="${target}"] tbody tr`)).toHaveCount(count);
+  }
 });

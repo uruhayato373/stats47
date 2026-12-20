@@ -36,6 +36,11 @@ export async function Portfolio({
         </Link>
       </>
     );
+  const { views, totalViews, yen, totalYen } = data.coverage;
+  const share = (part: number | null, total: number | null) =>
+    part == null || total == null || total <= 0
+      ? '—'
+      : ((100 * part) / total).toFixed(2) + '%';
   const q = String(params.q ?? '')
     .trim()
     .toLowerCase();
@@ -84,6 +89,21 @@ export async function Portfolio({
           {span(data.days)}、広告はGA4連携・全世界 {span(data.period)}
           。単価の分母は全世界PVです。
         </p>
+        {data.missing.length > 0 && (
+          <p className="text-warning">
+            {data.missing.join('・')}
+            の記録が不足しているか、期間・件数が一致しません。該当列を「—」で表示します。
+          </p>
+        )}
+        {data.hasRevenue && (
+          <p className="text-sm">
+            公開ページとの照合率（絞り込み前）　広告収益 {share(yen, totalYen)}
+            （{value(yen)}円 / {value(totalYen)}円）、 閲覧{' '}
+            {share(views, totalViews)}（{value(views)} / {value(totalViews)}{' '}
+            PV）。
+            全体の収益は掲載面ごとに小数第2位まで丸めた概算です。未照合分は配分していません。
+          </p>
+        )}
         {!data.hasRevenue && (
           <p className="text-warning">
             {data.unavailable
