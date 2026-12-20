@@ -9,17 +9,17 @@
  * 判定は packages/ops/src/sns/sns-posted-core.cjs (テスト付き)。
  *
  * X はログインしないとプロフィールが 403 になる (2026-09-23 実測) ため CI では動かせない。
- * Mac の launchd (scripts/scheduled/x-verify-posted.sh) が毎晩 --record で動かし、確認できた URL を
- * .local/x-posted.jsonl (git 管理外) に残す。無人の実行は git も R2 も触らない (R2 state の書き手は CI だけ)。
+ * 旧 --record 経路は停止中。12月の14件は measure-x-pilot.mjs から読み取り部分だけ使う。--record は
+ * .local/x-posted.jsonl (git 管理外) に残す。--record は git も R2 も触らない。
  * 台帳への反映はコミットするときに --apply で行う (記録ファイル + その時点のタイムラインの両方を使う)。
  *
  * usage:
  *   node .claude/scripts/sns/verify-x-posted.cjs --dry-run   (照合結果を表示するだけ)
- *   node .claude/scripts/sns/verify-x-posted.cjs --record    (記録ファイルへ追記。launchd)
+ *   node .claude/scripts/sns/verify-x-posted.cjs --record    (記録ファイルへ追記)
  *   node .claude/scripts/sns/verify-x-posted.cjs --apply     (記録ファイル + タイムラインで posts.json を更新)
  *
  * 終了コード: 0 = 確認できた / 1 = 未ログイン・別アカウント・取得失敗 /
- * 3 = 予約時刻から 24 時間以上たっても公開を確認できない行がある (launchd が通知する)
+ * 3 = 予約時刻から 24 時間以上たっても公開を確認できない行がある
  */
 
 const path = require("node:path");
@@ -40,9 +40,9 @@ function readLog() {
   return fs.readFileSync(LOG_PATH, "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l));
 }
 
-async function scrapeTimeline() {
+async function withXPage(read, headless = false) {
   const context = await chromium.launchPersistentContext(PROFILE_DIR, {
-    headless: false,
+    headless,
     viewport: { width: 1280, height: 900 },
     locale: "ja-JP",
     timezoneId: "Asia/Tokyo",
@@ -56,33 +56,65 @@ async function scrapeTimeline() {
     if (!loggedIn || loggedIn.replace(/^\//, "").toLowerCase() !== ACCOUNT.toLowerCase()) {
       throw new Error(`@${ACCOUNT} でログインしていません (プロフィールリンク: ${loggedIn || "なし"})`);
     }
-    const seen = new Map();
-    for (let i = 0; i <= SCROLLS; i++) {
-      const batch = await page.evaluate((acct) => {
-        const out = [];
-        for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
-          const link = [...art.querySelectorAll('a[href*="/status/"]')].find((a) =>
-            new RegExp(`^/${acct}/status/\\d+$`, "i").test(a.getAttribute("href") || ""),
-          );
-          if (!link) continue;
-          const text = art.querySelector('[data-testid="tweetText"]');
-          const time = link.querySelector("time") || art.querySelector("time");
-          out.push({
-            href: link.getAttribute("href"),
-            text: text ? text.innerText : "",
-            publishedAt: time ? time.getAttribute("datetime") : null,
-          });
-        }
-        return out;
-      }, ACCOUNT);
-      for (const b of batch) if (!seen.has(b.href)) seen.set(b.href, b);
-      await page.mouse.wheel(0, 2500);
-      await page.waitForTimeout(1500);
-    }
-    return [...seen.values()];
+    return await read(page);
   } finally {
     await context.close();
   }
+}
+
+async function readTimeline(page) {
+  const seen = new Map();
+  for (let i = 0; i <= SCROLLS; i++) {
+    const batch = await page.evaluate((acct) => {
+      const out = [];
+      for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
+        const link = [...art.querySelectorAll('a[href*="/status/"]')].find((a) =>
+          a.querySelector("time[datetime]") && new RegExp(`^/${acct}/status/\\d+$`, "i").test(a.getAttribute("href") || ""),
+        );
+        if (!link) continue;
+        const text = art.querySelector('[data-testid="tweetText"]');
+        const time = link.querySelector("time");
+        out.push({
+          href: link.getAttribute("href"),
+          text: text ? text.innerText : "",
+          publishedAt: time ? time.getAttribute("datetime") : null,
+        });
+      }
+      return out;
+    }, ACCOUNT);
+    for (const b of batch) if (!seen.has(b.href)) seen.set(b.href, b);
+    await page.mouse.wheel(0, 2500);
+    await page.waitForTimeout(1500);
+  }
+  return [...seen.values()];
+}
+
+async function scrapeTimeline() {
+  return withXPage(readTimeline);
+}
+
+// 自分の公開ポスト詳細を読むだけ。リンク先サイトや投稿フォームには遷移しない。
+async function readDetail(page, url) {
+  if (!/^https:\/\/x\.com\/stats47jp373\/status\/\d+$/.test(url)) throw Error("対象外のURL");
+  const path = new URL(url).pathname;
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 25000 });
+  const article = page.locator('article[data-testid="tweet"]').filter({
+    has: page.locator(`a[href="${path}"] time[datetime]`),
+  });
+  await article.locator(`a[href="${path}/analytics"]`).waitFor({timeout: 10000});
+  if (page.url().split(/[?#]/)[0] !== url || await page.locator('[data-testid="AppTabBar_Profile_Link"]').getAttribute('href') !== "/" + ACCOUNT)
+    throw Error("アカウントかURLが異なります");
+  return article.evaluate((art, path) => {
+    const label = (...ids) => art.querySelector(ids.map(id => `[data-testid="${id}"]`).join(","))?.getAttribute("aria-label");
+    return {
+      url: location.origin + path, at: new Date().toISOString(),
+      publishedAt: art.querySelector(`a[href="${path}"] time`).getAttribute("datetime"),
+      text: art.querySelector('[data-testid="tweetText"]')?.innerText || "",
+      views: art.querySelector(`a[href="${path}/analytics"]`).innerText,
+      reposts: label("retweet", "unretweet"), likes: label("like", "unlike"),
+      replies: label("reply"), bookmarks: label("bookmark", "removeBookmark"),
+    };
+  }, path);
 }
 
 async function main() {
@@ -146,4 +178,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { scrapeTimeline };
+module.exports = { scrapeTimeline, withXPage, readTimeline, readDetail };

@@ -389,3 +389,11 @@ test('段のスクリプトは osascript を直接呼ばず、notify_mac は日�
     rmSync(home, { recursive: true, force: true });
   }
 });
+
+test('Xは限定期間の朝に計測だけを1回追加し、終了後に外す', () => {
+  for(const [date,on] of [['2026-12-19',false],['2026-12-21',true],['2027-01-01',true],['2027-01-13',true],['2027-01-14',false]]) {
+    const steps=SLOTS[0].steps(new Date(date+'T09:00:00+09:00'));
+    assert.equal(steps.filter(id=>id==='x-pilot').length,on?1:0);
+  }
+  assert.match(buildSteps(REPO)['x-pilot'].argv.join(' '),/measure-x-pilot\.mjs --daily$/);
+});

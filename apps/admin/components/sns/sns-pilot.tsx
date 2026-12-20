@@ -6,8 +6,8 @@ import {
 import Link from 'next/link';
 import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
-import { isDecemberMap, reelGate } from '../../../../packages/ops/src/sns/lib/pilot.cjs';
-import { query } from '@/lib/server/posts-store';
+import { reelGate } from '../../../../packages/ops/src/sns/lib/pilot.cjs';
+import { XPilot } from './x-pilot';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
 import type { snsExperiments } from '@/lib/server/sns-experiments';
@@ -35,7 +35,6 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     )
     .sort((a, b) => a.plan.proposedAt.localeCompare(b.plan.proposedAt));
   if (!plans.length) return null;
-  const maps = query(isDecemberMap).sort((a, b) => a.id - b.id);
   const context = snsContext();
   const instagram = hasError(context)
     ? null
@@ -66,28 +65,9 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     >
       <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
       <p className="my-2 text-sm leading-relaxed">
-        日時は日本時間です。第一候補と、12月のX追加候補を分けて表示します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
+        日時は日本時間です。Xの14件には第一候補の2件を含みます。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
       </p>
-      {maps.length > 0 && (
-        <details className="mb-3 rounded-lg border p-3 text-sm">
-          <summary className="cursor-pointer">
-            Xの追加地図　{maps.length}案　予約済み {maps.filter((p) => p.status === 'scheduled').length}件　公開済み {maps.filter((p) => p.status === 'posted').length}件
-          </summary>
-          <ul className="mt-2 divide-y">
-            {maps.map((p) => (
-              <li key={p.id} className="py-2">
-                {p.scheduled_at && date.format(new Date(p.scheduled_at))}　
-                {p.status === 'posted' ? '公開済み' : p.status === 'scheduled' ? '予約済み' :
-                  p.approval?.state === 'approved' ? '承認済み・未予約' :
-                  p.approval?.state === 'rejected' ? '見送り' : '承認待ち'}　
-                <Link href={'/channel/' + p.id} className="underline">
-                  #{p.id} {p.caption?.split('\n')[0]}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </details>
-      )}
+      <XPilot />
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
         Instagramの投稿別の最終保存　{instagram?.date ?? '未確認'}　
@@ -175,7 +155,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                 累積値の確認　{date.format(p.checkAt)} から{' '}
                 {date.format(p.checkAt + 86400000)} 未満
                 <br />
-                {x ? 'Xの表示・リポストを手動確認' : '金曜朝の自動取得を照合'}
+                {x ? 'Xの詳細画面から自動取得' : '金曜朝の自動取得を照合'}
               </p>
               {posted && (
                 <p>
@@ -223,7 +203,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
         })}
       </div>
       <p className="mt-3 text-sm leading-relaxed">
-        公開７日後の累積を使います。共有率・保存率の分母はXの表示数、Instagramの再生数です。Xの自動取得はありません。未取得は「—」です。
+        公開７日後の累積を使います。共有率・保存率の分母はXの表示数、Instagramの再生数です。未取得は「—」です。
         <br />
         国内28日は公開前を含み、期間同士が重なるため合算しません。共用リンクはリール別に配分せず、リンク経由で関与のある訪問があれば再検証します。４本で増量は決めません。
       </p>

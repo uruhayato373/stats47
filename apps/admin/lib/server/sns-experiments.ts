@@ -4,13 +4,9 @@ import { sha } from '@stats47/ops/media/workspace.mjs';
 import type { Assessment } from '../sns-assessment';
 import { recordedSnsMetrics } from './post-trace';
 import { experimentResults } from '@stats47/ops/sns/lib/experiments.mjs';
-import { datasetPath } from '../../../../config/datasets.mjs';
-import {
-  addDays,
-  jstDateOf,
-  isoWeekOf,
-  isoWeekRange,
-} from '@stats47/ops/metrics/periods.mjs';
+import { datasetDir, datasetPath } from '../../../../config/datasets.mjs';
+import { inPilot, periods, sampleFor } from '../../../../packages/ops/src/sns/lib/x-pilot.mjs';
+import { history } from '../../../../packages/ops/src/sns/lib/x-pilot-history.mjs';
 import { loadAll, type Post } from './posts-store';
 import { SITE } from './project-root';
 import { buildUtmForDomain } from '@stats47/ops/sns/sns-utm.cjs';
@@ -247,8 +243,8 @@ export function pilotPlan(
     matched && p.status === 'draft' && p.approval?.state === 'approved';
   const postedAt = valid ? p?.posted_at : null;
   const start = Date.parse(postedAt || pilot.proposedAt);
-  const day = jstDateOf(start);
-  const periodEnd = addDays(isoWeekRange(isoWeekOf(day)).sunday, 6);
+  const [, window] = periods(start);
+  const { periodEnd } = window;
   const base = {
     ...pilot,
     scheduled,
@@ -257,8 +253,8 @@ export function pilotPlan(
     url: link.url,
     checkAt: start + 7 * 86400000,
     periodEnd,
-    periodStart: addDays(periodEnd, -27),
-    reviewDay: addDays(periodEnd, 7),
+    periodStart: window.periodStart,
+    reviewDay: window.due,
   };
   if (!postedAt)
     return {
@@ -276,9 +272,13 @@ export function pilotPlan(
             : '未配信・予約なし',
     };
   const social = results.find((r) => r.id === id)?.day7 ?? null;
-  const rows = taggedAt(periodEnd);
+  // 14件は限定実験で保存した同一期間の値を優先し、週次表と加算しない。
+  const measured = x && p && inPilot(p)
+    ? sampleFor(p, history(statePath(datasetDir('sns.metric-snapshots'))).records, window)
+    : null;
+  const rows = measured ? [] : taggedAt(periodEnd);
   const query = new URL(link.url).searchParams;
-  const traffic = Array.isArray(rows)
+  const traffic = measured ? measured.traffic : Array.isArray(rows)
     ? (rows.find(
         (row) =>
           row.source === trial.channel &&

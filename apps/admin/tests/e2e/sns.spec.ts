@@ -222,9 +222,12 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
   await expect(pilot).not.toContainText('{{url}}');
   await expect(pilot.locator('article a[href^="/channel/"]')).toHaveCount(4);
-  const additional = pilot.locator('details').filter({hasText:'Xの追加地図'});
+  const additional = pilot.locator('details').filter({hasText:'X地図の効果検証'});
   await additional.locator('summary').click();
-  await expect(additional.getByRole('link')).toHaveCount(12);
+  await expect(additional.locator('a[href^="/channel/"]')).toHaveCount(14);
+  await expect(additional.locator('a[href="/channel/1197"]')).toContainText('千代田区');
+  await expect(additional).toContainText('国内7日');
+  await expect(additional).toContainText('国内28日');
   await expect(additional.locator('a[href="/channel/1201"]')).toContainText('人口密度');
   await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
   await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));

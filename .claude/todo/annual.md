@@ -470,7 +470,7 @@ updated: 2026-11-25
 ### [SNS-REFERRAL-MEASURE-01] X・Instagram・Threads からサイトへの送客を流入元別に毎月測り、SNS 領域の構えを判断する材料にする
 タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-10-07] [領域:チャネル] [待ち:観測] [期日:2026-12-19]
 
-- **Xの限定配信（12月20〜26日）** 1197・1199と追加候補1201〜1212のうち実際に公開した行だけを対象にする。公開後に verify-x-posted.cjs --dry-run で実URL・時刻を照合し、一致分を --apply。実公開から168〜192時間未満の表示・リポストを record-pilot-x.mjs で確認する（初日は12月27日昼・夜以降）。[SNS設計](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md)の国内28日をUTMごとに集計し、未取得とゼロを区別する。
+- **Xの限定配信（12月20〜26日）** 1197・1199と1201〜1212の14件は[公開と送客の確認](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#14件の公開と送客の確認)に従い朝の定例で記録する。12月28日〜1月3日の反応・国内初週と、1月9日以降の国内28日を管理画面 `/channel/image-templates/review#pilot` で検証する。観測漏れはゼロに含めず、追加配信は別判断。
 - **前提 (実測)**: GA4 の Organic Social は 28 日 (09-06〜10-03) で 98 セッション・248 PV (サイト全体の 0.6%)。
 - **済 (2026-10-19)**: ① 週次の GA4 取得 (`fetch-ga4-snapshot.mjs` の `MEASUREMENT_REPORTS`) に `referral-sources` を足し、日本の Organic Social と Referral を流入元・メディア・チャネル別に `data/ga4/snapshots/<週>/referral-sources.csv` (rolling28d) へ保存する。自分の商品 (Kindle・note 本文) からの流入は `PRODUCT-REFERRAL-MEASURE-01` が `product-inbound.csv` で別に取る。
 - **次**: ② 月次レビューで、媒体ごとの送客セッションと投稿数を並べる ③ 2 か月分がそろったら、SNS 領域を「維持」のままにするか、送客の多い媒体だけ投稿を増やすかを決める。
