@@ -70,6 +70,36 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [AREA-FOLKTALES-03] 残り 44 県の昔話と伝説を書く
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [待ち:判断]
+
+- **前提**: AREA-FOLKTALES-02 のオーナー判定 (書き方・件数・字数を直すかどうか) を受けてから着手する。
+- **やること**: 残り 44 県の `folktales` を、02 で決めた書き方・出典・gate のまま地方ごとに 4 回程度に分けて書く (1 回 = 1 PR)。県ごとのカードは作らない。
+- **完了条件**: 47 県すべての editorial に `folktales` があり、`npm run validate:area-databook --workspace=@stats47/data-configs` と写し取り検査 (13 字以上の一致 0 件) が通る。本番反映の後、28 日後に GSC で「<県> 昔話/伝説/民話」の表示を読む行を improvement-triage 経由で `improvements.md` に渡した。
+
+### [AREA-FOLKTALES-02] 県ページに「昔話と伝説」の節を作り、先行 3 県を公開する
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [待ち:承認]
+
+- **前提**: AREA-FOLKTALES-01 の索引が先。
+- **出し方**: テンプレ `data/areas/databook/template.json` の「特産品」の直後に節「昔話と伝説」(`sectionKey: folktales`、ブロック `folktale-list`)。データは既存の `AreaEditorial` (`data/areas/editorial/<code>.json`) に `folktales` を足す (`kind` = mukashibanashi | legend・title・place・summary・sources[label,url,accessedAt]・bookRef.page)。新しい URL・台帳は作らない。editorial の無い県は既存の仕組みで節が隠れる。節の末尾に本を参考文献として 1 回だけ出す。
+- **件数と文**: 県ごとに昔話 1〜3・伝説 1〜3。あらすじは 120〜260 字の独自文 (筋と土地に残るもの)。材料は ① パブリックドメイン (青空文庫・国立国会図書館デジタルの保護期間満了資料) ② 本が挙げる出典の原資料 ③ 自治体・教育委員会・観光協会の公式ページ。どれでも確かめられない話は載せない。各話に URL + 確認日の出典を 1 件以上。
+- **gate**: validator (`validate-area-databook.ts`) に件数・字数・出典・kind・slug 一意を足す。OCR 全文と各あらすじを比べて 13 字以上の一致で止めるローカル検査 (OCR はリポに入れないので CI では走らせない)。差別的な話・アイヌや琉球の伝承を作り替えた話は載せないか由来を明記。残酷な描写は書かない。`<title>`・description・構造化データは変えない。
+- **先行 3 県**: 索引で公開出典の多い県から地方の違う 3 県 (候補: 岩手 = 『遠野物語』が青空文庫にある)。読み手目線のレビュー 1 回とオーナーの目視で判定する。
+- **触るファイル**: `config/schema/areas.editorial.schema.json`・`packages/data-configs/src/area-databook/types.ts`・`AreaDatabookSection.tsx`・新部品 `FolktaleList`・`validate-area-databook.ts`・`.claude/rules/area-databook-standards.md` §5。
+- **完了条件**: `npm run validate:area-databook --workspace=@stats47/data-configs` と `npm run check-datasets` が通り、写し取り検査 0 件、localhost で 3 県の節と出典リンクが表示され、editorial の無い県で節が出ないことを確かめ、オーナーが判定した。本番反映はオーナーの指示で行う。
+
+### [AREA-FOLKTALES-01] 民話百科を参考文献として保全し、47 県の昔話・伝説の索引を作る
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
+
+- **背景 (2026-12-20 オーナー指示)** 紙の本『47都道府県・民話百科』(花部英雄・小堀光夫 編、丸善出版) のスキャン PDF・ページ画像 314 枚・OCR 全文が private Drive の `マイドライブ/参考資料/書籍等/` にある。県ページに各県の昔話と伝説を載せる (世間話は使わない)。本は索引 (題名・伝承地・本が挙げる出典資料名・ページ) としてだけ使い、本文は書かない・言い換えない。
+- **段 0 保全と仕様**: `reference-source-standards.md` §2 の固定階層 `stats47/参考文献/47都道府県・民話百科/<版>/` へ PDF・ページ画像・OCR を移す (`config/source-vault.json` に profile、Git manifest。版と刊行年は奥付で確認)。利用実装仕様書は新しく作らず `docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md` に資料の行と権利の条件 (本文・要約・言い換えの公開禁止) を足す。
+- **段 1 索引**: OCR は題名を拾えていない (題名は段落頭の太字見出しで、画像 030 の題名は `E-E-630630919…` に化ける)。① OCR の `<!-- pNNN -->` とページ下の柱 (画像番号 = 本のページ + 5) で県ごとのページ範囲を出し、崩れた見出し (「普話」「音話」「おもちな民話」) を許す正規表現で昔話・伝説・世間話の始まりを決める。見出しが OCR に無い県 (昔話 8・伝説 4) は範囲候補に目視フラグを立てる。② 範囲内のページ画像 (約 120 枚) から太字の題名・伝承地・出典資料名・ページだけを読む。③ 本が由来に注意を書いている話 (例: 北海道「血に咲く鈴蘭」は和人の創作とある) は `caution` を付ける。
+- **置き場**: `data/source-inventory/folktales-encyclopedia/<版>/index.json` + JSON Schema、`config/datasets.mjs` に登録。OCR 全文とあらすじはリポに入れない。
+- **完了条件**: Drive 保全と manifest の sha256 一致 (`npm run source-vault:check`)、仕様書 46 への追記、索引が Schema を通り 47 県すべてに昔話・伝説が各 1 件以上ある、見出し欠落の 12 県と地方ごと 1 県をオーナーがページ画像と照合済み。
+- **禁止**: 本の本文・要約・言い換えをリポや公開物に入れない。
+- **次**: AREA-FOLKTALES-02。
+- **起票元** vault セッションからの依頼 (2026-12-20)
+
 ### [MUSE-DRAFTS-INTAKE-01] Muse の照合済み原稿 4 本を contents/blog へ取り込み、照合・critic・公開前の検査を通して公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
 
