@@ -82,5 +82,35 @@
       "sourceUrl": "https://ishikawafood.com/foods/233/",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "haimaki-jii",
+      "kind": "mukashibanashi",
+      "title": "灰まき爺",
+      "place": "白山市(旧尾口村)",
+      "summary": "婆が川で拾った桃をしまっておくと、それは小さな犬に変わっていた。爺と婆がこの犬を引いて歩くと大判小判がこぼれ出て、二人は豊かになる。うらやんだ隣の爺と婆が犬を借りたが、出てくるのはがらくたばかりで、腹を立てた隣の爺は犬を死なせてしまった。残った灰を爺が殿様の前でまくと枯れ木に花が咲いて褒美をもらうが、まねをした隣の爺は灰を殿様の目に入れて怒りを買ったという。花咲爺によく似た白山麓の話である。",
+      "sources": [
+        {
+          "label": "石川県白山自然保護センター『白山の自然誌43 白山麓に残る伝説・民話・昔話』(PDF)",
+          "url": "https://www.pref.ishikawa.lg.jp/hakusan/publish/sizen/documents/shizenshi43web.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "imohori-togoro",
+      "kind": "legend",
+      "title": "芋掘り藤五郎",
+      "place": "金沢市",
+      "summary": "加賀国石川郡の山科に住む藤五郎が山芋を掘ると、その芋には砂金がついていた。砂金を洗った沢が金洗いの沢と呼ばれ、これが金沢という地名の起こりになったと伝えられる。兼六園の南の隅、金沢神社のそばにある金城霊澤が、その砂金を洗い流した湧き水だと言われ、江戸時代には前田家が整え、霊澤碑も建てられた。山科町の周辺にも、藤五郎が休んだ松の根元に金があるといった言い伝えが広がった。",
+      "sources": [
+        {
+          "label": "石川県立歴史博物館「芋掘り藤五郎伝説と金城霊澤」",
+          "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121401",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

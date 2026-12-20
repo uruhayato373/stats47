@@ -82,5 +82,59 @@
       "sourceUrl": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1002255/1040933/1011259.html",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "hagoromo",
+      "kind": "mukashibanashi",
+      "title": "羽衣",
+      "place": "静岡市清水区三保",
+      "summary": "昔、天から降りてきた天女が、三保の浜の松の枝に羽衣を掛けて休んでいた。通りかかった漁師がそれを拾い、返そうとしなかったので、天女は帰ることができず、しばらく漁師の妻として苦労して暮らした。やがて羽衣を取り戻した天女は、それをまとって空へ帰っていったという。三保松原には今も羽衣の松があり、近くの御穂神社はこの松を神の宿る木としている。毎年秋には羽衣まつりが開かれる。",
+      "sources": [
+        {
+          "label": "立命館大学アート・リサーチセンター「三保の浦羽衣松の由来」",
+          "url": "https://www.arc.ritsumei.ac.jp/artwiki/index.php/012-0501",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "静岡県観光協会「三保松原 羽衣伝説の地」",
+          "url": "https://www.visit-shizuoka.com/feature/detail_31.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kaguya-hime",
+      "kind": "legend",
+      "title": "かぐや姫",
+      "place": "富士市比奈",
+      "summary": "富士市の比奈には、竹取物語のかぐや姫にまつわる地名や言い伝えが多く残る。竹採塚のあたりは古くは姫名郷と呼ばれ、竹取の翁が籠を作った所は籠畑、姫が育ての親との別れを惜しんで何度も振り返った所は見返し坂と呼ばれてきた。姫はふもとから富士山の頂へ続く小道を通って山へ登ったとも伝えられる。江戸時代の白隠禅師も、竹やぶの中の竹採姫の塚について書き残している。",
+      "sources": [
+        {
+          "label": "富士市 広報ふじ「竹採塚とかぐや姫」",
+          "url": "https://www.city.fuji.shizuoka.jp/archive/kouhou/kiji/100621020_0467_02.htm",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "富士山かぐや姫ミュージアム「かぐや姫」",
+          "url": "https://museum.city.fuji.shizuoka.jp/princess-kaguya",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "sakuragaike-ryujin",
+      "kind": "legend",
+      "title": "遠州七不思議 桜ヶ池の龍神",
+      "place": "御前崎市佐倉",
+      "summary": "平安時代の終わり、比叡山の高僧の皇円阿闍梨は、人々を救う教えを、はるか未来に現れる弥勒菩薩から直接授かりたいと願った。人の寿命ではその時まで待てないため、龍に姿を変えて桜ヶ池に入ったと伝えられる。この龍神伝説は、遠州地方に語り継がれる遠州七不思議の筆頭とされ、ほかにも海鳴りで天気を知らせる波小僧や、年に三度実る栗の話などが数えられる。池のほとりには池宮神社がある。",
+      "sources": [
+        {
+          "label": "御前崎市「桜ヶ池」",
+          "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shokokanko/kankospot/sakuragaike.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }
