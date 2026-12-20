@@ -290,6 +290,7 @@ export function SnsImpact({
       <div className="space-y-1 text-sm">
         <p className="font-medium">
           {period === 7 ? '次に試す題材' : '公開前を含む28日間の参考値'}
+          <Link href="/channel#next-week" className="ml-3 text-xs underline">次の7日間を確認・承認</Link>
         </p>
         {period === 28 ? (
           <p>

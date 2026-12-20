@@ -9,6 +9,8 @@ primary_agent: strategy-advisor
 
 # /sns-weekly-plan — SNS の週次判断
 
+12月の21本に続く１回の[次週案の制作と承認](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#次週案の制作と承認)は朝の定例が担当する。週次では `/channel#next-week` と定例の結果を確認し、個別承認・欠測・期限切れを上書きしない。
+
 ## 1. 最初に公開可否を確認する
 
 [実行規約 §0](../../../rules/sns-content-standards.md) と `data/business/domain-stances.json` の channel を読む。停止中、方針不明、指示が食い違う場合は次の読み取りだけで終了する。投稿ゼロを理由に枠を補充しない。

@@ -1,3 +1,5 @@
+import { NextWeek } from "@/components/sns/next-week";
+import { nextWeek } from "@/lib/server/next-week";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { SnsReferrals } from "@/components/sns/sns-referrals";
 import { SnsImpact } from "@/components/sns/sns-impact";
@@ -15,8 +17,9 @@ export default function SnsPage() {
   const impact = snsImpact();
   return (
     <>
-      <PageHeading title="SNS 投稿台帳" source={datasetPath("sns.posts")} accessLabel="下書き本文の編集のみ" />
+      <PageHeading title="SNS 投稿台帳" source={datasetPath("sns.posts")} accessLabel="下書き編集・次週案の個別承認と予約" />
       {hasError(impact) ? <ErrorNote error={impact.error} /> : <SnsImpact {...impact} />}
+      {!hasError(impact) && <NextWeek {...nextWeek(impact.rows)} />}
       <SnsReferrals />
       <SnsSummary />
       <SnsView />
