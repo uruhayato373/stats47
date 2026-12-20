@@ -1,5 +1,12 @@
-import { addDays, jstDateOf } from '../../metrics/periods.mjs';
-import { collectTraffic, natural, periods, tag } from './pilot-traffic.mjs';
+import { jstDateOf } from '../../metrics/periods.mjs';
+import {
+  collectTraffic,
+  checkedAds,
+  needsTraffic,
+  natural,
+  periods,
+  tag,
+} from './pilot-traffic.mjs';
 import { foodUrl } from './shopping-reels.cjs';
 import { isReelUrl } from './ig-pilot.cjs';
 const DAY = 86400000;
@@ -105,15 +112,13 @@ export function inspectReel(slot, observations, records, now) {
     )
       throw Error('Instagram国内集計が不正');
     const today = jstDateOf(now);
-    const collect =
-      !!proof &&
-      today >= w.due &&
-      !traffic &&
-      (!r || (today > jstDateOf(r.at) && today <= addDays(w.due, 3)));
+    const collect = !!proof && needsTraffic(r, today, w.due);
     return {
       ...w,
       collect,
       traffic,
+      ads: checkedAds(r?.ads),
+      adsFailed: !!r?.adsFailed,
       at: r?.at,
       verdict: verdict(social, traffic),
       state: traffic
@@ -197,7 +202,12 @@ export async function reviewReels({
       if (!groups.has(key)) groups.set(key, { w, targets: [], pagePath });
       groups
         .get(key)
-        .targets.push({ ...slots[index].post, ...r.proof, utm_url: r.url });
+        .targets.push({
+          ...slots[index].post,
+          ...r.proof,
+          utm_url: r.url,
+          priorTraffic: w.traffic,
+        });
     }
   }
   const result = await collectTraffic(groups, report, clock);

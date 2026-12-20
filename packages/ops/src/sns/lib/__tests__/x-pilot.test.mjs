@@ -1,3 +1,4 @@
+import { adFixture } from './ad-fixture.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
@@ -146,8 +147,11 @@ test('朝の定例を全日再現。14件の公開・初週の反応・国内7�
           calls++;
           const expr = request.dimensionFilter.andGroup.expressions;
           assert.equal(expr[0].filter.stringFilter.value, 'Japan');
-          const tags = expr.at(-1).filter.inListFilter.values;
-          return report(posts.filter((p) => tags.includes('buzz-map-' + p.content_key)));
+          const tags = expr.find(
+            (e) => e.filter.fieldName === 'sessionCampaignName' && e.filter.inListFilter
+          ).filter.inListFilter.values;
+          const data = report(posts.filter((p) => tags.includes('buzz-map-' + p.content_key)));
+          return request.currencyCode ? adFixture(data) : data;
         },
       });
       assert.deepEqual(result.errors, []);
@@ -157,7 +161,8 @@ test('朝の定例を全日再現。14件の公開・初週の反応・国内7�
     }
   }
   assert.equal(pages, 14);
-  assert.equal(calls, 9);
+  assert.equal(calls, 18);
+  assert.ok(records.every((r) => r.ads?.yen === 0.01234));
   assert.equal(metrics.length, 14);
   assert.equal(records.length, 28);
   for (const p of posts) {
