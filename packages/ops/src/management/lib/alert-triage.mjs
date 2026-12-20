@@ -46,12 +46,17 @@ export function triageAlerts(issues, { now = new Date(), staleDays, marker, ids 
     .sort((a, b) => b.ageDays - a.ageDays);
 }
 
-export function formatTriage(rows, { staleDays, marker }) {
+/**
+ * @param {{staleDays: number, marker: string, heading?: string, noun?: string}} opts
+ *   heading / noun は Muse の週次提案 (label muse-weekly) の取り込み漏れにも同じ判定を使うため。
+ *   提案は取り込んだら閉じる運用なので、開いたまま staleDays を過ぎて振り分けの無いものが取り込み漏れになる。
+ */
+export function formatTriage(rows, { staleDays, marker, heading = "自動アラートの回収", noun = "自動アラート" }) {
   const errors = rows.filter((r) => r.status === "unrouted" || r.status === "bad-route");
   const lines = [
-    `## 自動アラートの回収`,
+    `## ${heading}`,
     ``,
-    `開いている自動アラート ${rows.length} 件 / 振り分け済み ${rows.filter((r) => r.status === "routed").length} / ` +
+    `開いている${noun} ${rows.length} 件 / 振り分け済み ${rows.filter((r) => r.status === "routed").length} / ` +
       `未振り分け (${staleDays} 日超) ${rows.filter((r) => r.status === "unrouted").length} / 行き先の誤り ${rows.filter((r) => r.status === "bad-route").length}`,
     ``,
   ];

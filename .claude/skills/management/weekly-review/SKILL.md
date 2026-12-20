@@ -263,6 +263,10 @@ gh issue list --label muse-weekly --state open --json number,title,body
    書式でカードを起票する (迷えば 🟡。本文に `#<Issue>`・次・完了条件)。KPI と目標値を持つ施策なら `improvement-triage` で improvements へ渡す。
 2. Muse の数字は証拠として扱わない。`data/adsense/LATEST.md` などの記録と照らし、食い違えばカード本文にその差を書く。
 3. `gh issue comment <番号> --body "→ 振り分け: <カード ID / 見送り (理由)>"` を付けて閉じる (採ったものは `--reason completed`、見送りは `"not planned"`)。
+4. 振り分けの行には行き先の語 (カード ID・EXP-NNN・#Issue・定常・見送り (理由)) だけを書く。「直した。…」のような経過の文は別の行に書く
+   (2026-12-14〜19 に経過の文を振り分けの行に書いた 10 件が、行き先の誤りのまま開いて残った)。
+5. 最後に `node .claude/scripts/management/check-alert-triage.mjs` を実行し、「Muse の週次提案の取り込み」の行き先の誤りと未振り分けが 0 であることを確かめる。
+   取り込まずに 7 日 (`review-wiring.json` の `museIntake.staleDays`) を過ぎた提案は、毎朝の `review-cadence-guard.yml` が Issue で知らせる。
 
 ## Phase 4: 次週計画
 
@@ -271,6 +275,7 @@ gh issue list --label muse-weekly --state open --json number,title,body
 
 ## Gate
 
+- `node .claude/scripts/management/check-alert-triage.mjs` が exit 0 (自動アラートと Muse の週次提案の両方)。無人の実行でも省かない。実行できなかったら完了と書かず、理由を書く。
 - review fileのweek、snapshot期間、参照pathが一致する。
 - KPIはfinalized7d、候補はrolling28dという用途が明記されている。
 - 重点レーンのKPIすべてに判定か判定不能の理由があり、rolling28dを隣接週と比べていない。
