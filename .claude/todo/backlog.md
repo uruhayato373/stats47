@@ -24,6 +24,13 @@ updated: 2026-12-15
 
 段内の掲載順は週次計画の参照順。上限10件。今月の重点は monthly.md、日々の着手は `npm run backlog:next` で全体から選ぶ。
 
+### [SNS-NEXT-WEEK-01] 初週の実績を使う次週案の予約処理を GitHub の develop と照合する
+タグ: [SNS・マーケ] [種類:改善] [実行:対話] [検証:npm run sns:test] [起票:2026-12-20] [期日:2027-01-02] [領域:チャネル]
+
+- **担当工程** [S] `devops-runner`。12月20日、Mac の develop に次週案の制作・個別承認・予約表同期を統合。公開 PR #1455 が開いているため GitHub への反映は保留。Instagram の予約は配信コードが一致するまで停止する。
+- **順序・停止条件** `npm run release:status` で main 向け PR があれば待つ。解消後に `git fetch origin develop`。未反映なら並行作業の差分を含めず SNS 分（7bda6e2f1、be3f59537）を検査して develop に同期。競合時は自動解決しない。main への公開や SNS の承認・送信は対象外。
+- **完了条件** `git merge-base --is-ancestor be3f59537 origin/develop` と `git merge-base --is-ancestor origin/develop develop` が成功し、`npm run sns:test` が通り、[次週案](http://127.0.0.1:4747/channel#next-week) が初週の確認数を表示する。1月3〜13日の朝に1回だけ制作。予約は本人が各案を承認した場合のみ。
+
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
 
