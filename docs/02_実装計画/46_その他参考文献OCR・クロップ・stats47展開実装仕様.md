@@ -2,7 +2,7 @@
 title: その他参考文献OCR・クロップ・stats47展開実装仕様
 type: implementation-spec
 date: 2026-08-29
-updated: 2026-10-26
+updated: 2026-12-20
 status: active
 related_backlog: null
 owner: open-data-curator
@@ -50,6 +50,7 @@ git push、PR、deploy、SNS・note公開は別途オーナー承認を要する
 | `visual-japan-data` / `visual-japan-data` | にゃんこそば 著・宮路秀作 監修『ビジュアルでわかる日本 データに隠された真実』SBクリエイティブ、2023-12-19刊 (ISBN 978-4-8156-1520-8、2026-10-28書誌確認済み)。Kindle 画面スキャン 330p (800×1030px)、p324-330 は Kindle の読了画面で本文なし | `参考文献/ビジュアルでわかる日本 データに隠された真実/2023年版` / `data/source-inventory/visual-japan-data/2023/source-bundle-manifest.json` | `open-data-curator`。地理・人口・気候などを地図で可視化した事例集。ranking / theme / area / 記事・SNS の題材と可視化手法の参照。数値は一次資料で再取得 |
 | `color-japan-map` / `color-japan-map` | 重永瞬『統計から読み解く色分け日本地図』彩図社、2022-02-21刊 (ISBN 978-4-8013-0583-0、2026-10-28書誌確認済み)。Kindle 画面スキャン 90p (800×1030px)、p83-90 は Kindle の読了画面で本文なし | `参考文献/統計から読み解く色分け日本地図/2022年版` / `data/source-inventory/color-japan-map/2022/source-bundle-manifest.json` | `open-data-curator`。市町村単位の統計を色分けした地図の事例集。ranking / theme / area / 記事・SNS の題材と市町村コロプレスの参照。数値は一次資料で再取得 |
 | `tokyo-kakusa-data` / `tokyo-kakusa-data` | にゃんこそば『データでわかる東京格差 数値の「可視化」で真実をあぶりだす』SBクリエイティブ、2025-10-15刊 (ISBN 978-4-8156-3123-9、2026-10-28書誌確認済み)。Kindle 画面スキャン 300p (800×1030px)、p300 は Kindle の読了画面で本文なし | `参考文献/データでわかる東京格差/2025年版` / `data/source-inventory/tokyo-kakusa-data/2025/source-bundle-manifest.json` | `open-data-curator`。`visual-japan-data` と同著者。東京の区・沿線・年収・子育て・不動産の格差をオープンデータで地図化。area (東京の区市町村) / theme / 記事・SNS の題材と可視化手法の参照。数値は一次資料で再取得 |
+| `folktales-encyclopedia` / `folktales-encyclopedia` | 花部英雄・小堀光夫 編『47都道府県・民話百科』丸善出版、2019-11刊 (ISBN 978-4-621-30418-1、340p、2026-12-20 国立国会図書館で書誌確認)。紙の本の見開きスキャンを 1 ページずつに分けた PDF 314p と同数のページ画像、オーナーが作った OCR 全文 (`ocr-raw/`)。スキャンは本の p307 (参考文献) までで奥付は無い。画像番号 = 本のページ + 5 | `参考文献/47都道府県・民話百科/2019年版` / `data/source-inventory/folktales-encyclopedia/2019/source-bundle-manifest.json` | `area-curator`。県ページの節「昔話と伝説」の題材選定に使う索引だけ (題名・伝承地・本が挙げる出典資料名・本のページ)。世間話は使わない。backlog `AREA-FOLKTALES-01〜03` |
 
 2026-08-29の全ページ処理・台帳生成結果は次のとおり。全資料で内部照合用cropを1件ずつ実見し、原本、OCR本文、
 ページ画像、crop画像をGit・R2・公開assetへ保存していない。
@@ -204,6 +205,16 @@ OCRとクロップは、掲載テーマ、統計名、調査主体、調査年�
 
 全資料で、一次資料URL、取得日、利用条件URL、対象年度、単位、地域粒度、変換式、検証コマンドを
 `.claude/rules/data-provenance-standards.md`の既存contractへ接続する。新しい公開taxonomyや保存層は作らない。
+
+### 4.5 47都道府県・民話百科（花部英雄・小堀光夫 編・丸善出版 2019）
+
+本書の再話・要約・解説 (話型の説明・採話者の評価) は著作物で、stats47 は広告付きの公開サイトなので、本文・要約・言い換えを公開物へ出さない。本から取ってよいのは事実だけ (都道府県ごとの話の題名・伝わる地名・本が挙げる出典資料名・本のページ) で、索引 `data/source-inventory/folktales-encyclopedia/2019/index.json` にだけ置く。OCR 全文はリポに入れない。
+
+- 県ページのあらすじは、パブリックドメインの原資料 (青空文庫・国立国会図書館デジタルコレクションの保護期間満了資料)、本が挙げる出典の原資料、自治体・教育委員会・観光協会の公開ページだけを材料に独自の文で書き、各話に URL と確認日を付ける。どれでも確かめられない話は `primary-source-unavailable` として載せない。
+- 本は各話ではなく節の末尾で参考文献として 1 回だけ示す。
+- 公開前に、各あらすじと OCR 全文 (一時領域へ復元したもの) を比べ、13 字以上の一致があれば止める。原資料の本文とも同じ検査をする。
+- 本が由来に注意を書いている話 (和人がアイヌの伝説風に創作した話など) は索引で `caution` を付け、載せるなら由来を明記する。差別的な内容の話は載せない。
+- 題名は OCR が太字の見出しを拾えない (本文に溶けるか化ける) ため、ページ画像から読む。見出し (おもな民話(昔話)/(伝説)) が OCR に無い県はページ画像と照合する。
 
 ## 5. 実行順と停止・承認境界
 
