@@ -75,5 +75,35 @@
       "sourceUrl": "https://www.pref.yamagata.jp/020026/kensei/shoukai/yamagatamonogatari/sangyou/sakuranbo.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "urikohime",
+      "kind": "mukashibanashi",
+      "title": "瓜子姫",
+      "place": "高畠町",
+      "summary": "爺さまと婆さまにかわいがられて育った瓜子姫は、二人が仕事に出るとき、誰が来ても決して戸を開けてはいけないと言いつけられた。留守のあいだ姫が機を織っていると、戸を叩いて開けてほしいと頼む声が何度も続く。姫は断り続けたが、ほんの少しでよいからとしつこく頼まれ、とうとう少しだけ戸を開けてしまった。帰ってきた二人が家の中を探しても姫は見つからず、家の裏の柿の木に縛られているのを見つけたという。",
+      "sources": [
+        {
+          "label": "東北文教大学 図書館「置賜のむかし 瓜子姫」",
+          "url": "https://www.t-bunkyo.ac.jp/library/minwa/archives/okitama/text/12.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "yozo-numa",
+      "kind": "legend",
+      "title": "与蔵沼",
+      "place": "鮭川村",
+      "summary": "鮭川村と庄内との境の峠で炭を焼いていた若者の与蔵は、ある秋の日、小川でとった魚を焼いて食べたあと、ひどいのどの渇きに襲われた。沢の水をいくら飲んでも渇きはおさまらず、谷をせき止めてできた沼の水を飲み続けるうちに、白い大蛇の姿になってしまった。心配した母と村人が峠に登って名を呼ぶと、沼の中から一度だけ姿を見せ、それきり現れなくなったという。以来、沼は与蔵沼、峠は与蔵峠と呼ばれている。",
+      "sources": [
+        {
+          "label": "鮭川村「村の伝説」",
+          "url": "https://www.vill.sakegawa.yamagata.jp/sakegawa/history/54",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

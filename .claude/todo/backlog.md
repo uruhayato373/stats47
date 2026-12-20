@@ -50,26 +50,14 @@ updated: 2026-12-15
 ## 🟡 中 — 2〜3ヶ月以内
 
 ### [AREA-FOLKTALES-03] 残り 44 県の昔話と伝説を書く
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [待ち:判断]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [進行中]
 
 - **前提**: AREA-FOLKTALES-02 のオーナー判定 (書き方・件数・字数を直すかどうか) を受けてから着手する。
 - **やること**: 残り 44 県の `folktales` を、02 で決めた書き方・出典・gate のまま地方ごとに 4 回程度に分けて書く (1 回 = 1 PR)。県ごとのカードは作らない。
 - **完了条件**: 47 県すべての editorial に `folktales` があり、`npm run validate:area-databook --workspace=@stats47/data-configs` と写し取り検査 (13 字以上の一致 0 件) が通る。本番反映の後、28 日後に GSC で「<県> 昔話/伝説/民話」の表示を読む行を improvement-triage 経由で `improvements.md` に渡した。
 - **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): 44 県も 02 と同じ振り分け (原資料探し = NotebookLM、下書き = headless claude -p か Codex、合否 = 決定的検査、Claude 本体は地方ごとの意味レビュー 1 回)。Agent tool で 1 県ずつ書かせない (CLAUDE.md と rules を毎回読み 1 件の費用が大きい)
-
-### [AREA-FOLKTALES-02] 県ページに「昔話と伝説」の節を作り、先行 3 県を公開する
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [待ち:承認] [進行中]
-
-- **前提**: AREA-FOLKTALES-01 の索引が先。
-- **出し方**: テンプレ `data/areas/databook/template.json` の「特産品」の直後に節「昔話と伝説」(`sectionKey: folktales`、ブロック `folktale-list`)。データは既存の `AreaEditorial` (`data/areas/editorial/<code>.json`) に `folktales` を足す (`kind` = mukashibanashi | legend・title・place・summary・sources[label,url,accessedAt]・bookRef.page)。新しい URL・台帳は作らない。editorial の無い県は既存の仕組みで節が隠れる。節の末尾に本を参考文献として 1 回だけ出す。
-- **件数と文**: 県ごとに昔話 1〜3・伝説 1〜3。あらすじは 120〜260 字の独自文 (筋と土地に残るもの)。材料は ① パブリックドメイン (青空文庫・国立国会図書館デジタルの保護期間満了資料) ② 本が挙げる出典の原資料 ③ 自治体・教育委員会・観光協会の公式ページ。どれでも確かめられない話は載せない。各話に URL + 確認日の出典を 1 件以上。
-- **gate**: validator (`validate-area-databook.ts`) に件数・字数・出典・kind・slug 一意を足す。OCR 全文と各あらすじを比べて 13 字以上の一致で止めるローカル検査 (OCR はリポに入れないので CI では走らせない)。差別的な話・アイヌや琉球の伝承を作り替えた話は載せないか由来を明記。残酷な描写は書かない。`<title>`・description・構造化データは変えない。
-- **先行 3 県**: 索引で公開出典の多い県から地方の違う 3 県 (候補: 岩手 = 『遠野物語』が青空文庫にある)。読み手目線のレビュー 1 回とオーナーの目視で判定する。
-- **触るファイル**: `config/schema/areas.editorial.schema.json`・`packages/data-configs/src/area-databook/types.ts`・`AreaDatabookSection.tsx`・新部品 `FolktaleList`・`validate-area-databook.ts`・`.claude/rules/area-databook-standards.md` §5。
-- **完了条件**: `npm run validate:area-databook --workspace=@stats47/data-configs` と `npm run check-datasets` が通り、写し取り検査 0 件、localhost で 3 県の節と出典リンクが表示され、editorial の無い県で節が出ないことを確かめ、オーナーが判定した。本番反映はオーナーの指示で行う。
-- **観測 (2026-12-20)** 決定 (2026-12-20 オーナー提案): トークン節約の振り分け。① 原資料探しは Claude の Web 検索でなく NotebookLM (地方ごとのノートブックに索引の題名を投げ、引用付きで公開資料を集める。この Mac は ~/.notebooklm-venv が無いので notebooklm-research スキルの手順で入れ直し、ログインはオーナー)。出典 URL は curl で 200 と題名の文字列を確かめる決定的検査を通ったものだけ使う ② あらすじの下書きは headless claude -p (sonnet・repo 外 cwd・tools 無し。generate-parallel.ts と同じ形で 1 件約 7K トークン) か Codex に、集めた原資料の本文だけを渡して書かせる。本の OCR は書き手に渡さない ③ 写し取り検査は本の OCR だけでなく原資料の本文とも比べる ④ Claude 本体は 3 県分の意味レビュー 1 回だけ
-- **変更 (2026-12-20)** 2026-12-20 オーナー指示で着手
-- **観測 (2026-12-20)** 実装と先行 3 県の下書きを develop に入れた (未 push)。岩手 2 話 (遠野物語 52・2、青空文庫)・長野 3 話 (県キッズ民話・千曲市・Go! NAGANO)・岡山 2 話 (岡山観光WEB・岡山県神社庁)。岡山の伝説は猿神退治の筋を書いた公開資料が見つからず、索引の「後醍醐天皇」(院庄の児島高徳) に替えた。写し取り検査 (check-folktale-copy.ts) は本の OCR と読んだ出典 9 件に対し一致 0 (1 回目は出典と 14 字一致 1 件で言い換え)。振り分けからの逸脱: 7 話と少ないため出典探しは Web 検索、下書きは本体が書いた。目次は書いた県にだけ「昔話と伝説」を出すよう page.tsx を直した。残りはオーナーの判定
+- **変更 (2026-12-20)** 2026-12-20 オーナーが 02 を判定 (この形で進める)。北海道・東北から着手
+- **観測 (2026-12-20)** 2026-12-20 北海道・東北6県を記入 (13話、出典はhttpsの公的・大学・観光協会ページ。写し取り検査0・validate error 0)。宮城の昔話は登米市「竜宮童子」、鶴女房(南陽市)はhttpsの出典なしで見送り。索引の書いた話19件をwrittenに
 
 ### [MUSE-DRAFTS-INTAKE-01] Muse の照合済み原稿 4 本を contents/blog へ取り込み、照合・critic・公開前の検査を通して公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]
