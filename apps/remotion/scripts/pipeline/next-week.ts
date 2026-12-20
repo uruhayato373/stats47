@@ -1,6 +1,7 @@
 // 当日取得した観測値を固定して使う。本文と描画で別の年・地域を参照しない。
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { bundle } from '@remotion/bundler';
 import {
@@ -55,19 +56,42 @@ const ffprobe = path.resolve(
     '/ffprobe'
 );
 type Topic = { parent: number; pageId: string; label: string };
+// data/metrics/<key>.ts の指標の定義のうち、ここで読む項目だけ (MetricConfig の source は種類ごとに形が違う)
+type MetricDefinition = {
+  key: string;
+  title: string;
+  unit: string;
+  isActive?: boolean;
+  yearFormat?: string;
+  source: {
+    kind?: string;
+    url?: string;
+    statsDataId?: string;
+    displayName?: string;
+  };
+};
 export async function prepare(topic: Topic) {
   const key = topic.pageId.slice(8),
     ig = topic.parent >= 1213;
   if (!/^[-a-z0-9]+$/.test(key) || !pages.has(topic.pageId))
     throw Error('公開ページなし');
   const config = Object.values(
-    await import('../../../../data/metrics/' + key + '.ts')
+    (await import(
+      pathToFileURL(
+        path.resolve(datasetDir('metrics.definitions'), key + '.ts')
+      ).href
+    )) as Record<string, unknown>
   )
-    .flatMap((v: any) => (v?.key ? [v] : Object.values(v ?? {})))
-    .find((m: any) => m.key === key) as any;
+    .flatMap((v) =>
+      (v as MetricDefinition | null)?.key
+        ? [v as MetricDefinition]
+        : (Object.values(v ?? {}) as MetricDefinition[])
+    )
+    .find((m) => m?.key === key);
   const sourceUrl =
     config?.source?.url ??
-    (config?.source.kind === 'estat' && /^\d+$/.test(config.source.statsDataId)
+    (config?.source.kind === 'estat' &&
+    /^\d+$/.test(config.source.statsDataId ?? '')
       ? 'https://www.e-stat.go.jp/dbview?sid=' + config.source.statsDataId
       : undefined);
   if (
