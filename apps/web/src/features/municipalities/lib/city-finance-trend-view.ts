@@ -1,6 +1,6 @@
-import type { CityFinanceTrendSeries, CityFinanceTrendSnapshot } from '@stats47/ranking';
-
 import type { ChartPoint, TrendReferenceSeries } from '@/components/charts/TrendChart';
+
+import type { CityFinanceTrendSeries, CityFinanceTrendSnapshot } from '@stats47/ranking';
 
 /** 全国の中央値の線の名前 */
 export const CITY_FINANCE_NATIONAL_LABEL = '全国の中央値';
