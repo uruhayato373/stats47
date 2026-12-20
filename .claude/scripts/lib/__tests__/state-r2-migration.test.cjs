@@ -61,6 +61,9 @@ test('cloudflare-usage-daily は日次に git へ commit-back せず、R2 へ出
   assert.match(runOf(steps[pull]), /\|\| echo "::warning::/, 'R2 が空の初回で pull が落ちて job が止まる');
   assert.match(runOf(steps[publish]), /diff-push-r2\.ts --prefix "state\/cloudflare\/snapshots\/"/);
   assert.match(runOf(steps[publish]), /state-publish\.mjs verify cloudflare\/snapshots/);
+  // pull が latest.json も置くので、出す 1 件は日付名から選ぶ (*.json だと latest.json を選んで prepare が拒否する・2026-12-19 の run)
+  assert.match(runOf(steps[publish]), /FILES=\(data\/cloudflare\/live\/snapshots\/\[0-9\]/);
+  assert.doesNotMatch(runOf(steps[publish]), /snapshots\/\*\.json/);
   assert.ok(steps.some((s) => /published != 'true'/.test(String(s.if || '')) && /exit 1/.test(runOf(s))), '出せなかった回を赤にする step が無い');
   // 閾値アラートは publish の成否に依らず起票できる (publish は warning で進み、起票 step は publish の後ろでも if だけで動く)
   const alert = steps.find((s) => /Open issue on threshold/.test(s.name || ''));

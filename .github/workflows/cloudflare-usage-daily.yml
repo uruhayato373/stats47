@@ -79,7 +79,8 @@ jobs:
           set -uo pipefail
           shopt -s nullglob
           # 今回取った 1 日分 (名前が最新の 1 件) だけを出す。過去分は R2 にあり、index.json へ足される
-          FILES=(data/cloudflare/live/snapshots/*.json)
+          # 日付名だけを並べる。pull が R2 の latest.json も置くので、*.json だと末尾の latest.json を選び publish が拒否する
+          FILES=(data/cloudflare/live/snapshots/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json)
           NEWEST=""
           if [ "${#FILES[@]}" -gt 0 ]; then NEWEST="${FILES[${#FILES[@]}-1]}"; fi
           if [ -n "$NEWEST" ] \
