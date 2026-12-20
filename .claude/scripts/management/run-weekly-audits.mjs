@@ -26,6 +26,7 @@ const SCRIPTS = ".claude/scripts/management/weekly-audits";
 // リンク 4,782 件が CI は 4 分、Mac は 20 分で 1,600 件。東京の edge にキャッシュが無く 1 件 4〜6 秒の SSR になる) ので広げた。
 // consistency は文書の最終状態を見るので最後に置く
 const AUDITS = [
+  { id: "revenue-decisions", label: "収益・回遊と掲載面の週次照合、判定期限の確認", timeout: 5 },
   { id: "ci-health", label: "CI の健全性 (連続失敗の cron・配信データの鮮度)", timeout: 15 },
   { id: "internal-links", label: "サイト内リンク", timeout: 90 },
   { id: "provenance", label: "出典・再現性・出典ページの変化", timeout: 30 },

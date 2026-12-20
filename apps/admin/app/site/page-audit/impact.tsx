@@ -77,6 +77,7 @@ export function Impact({ release = "", platform = "", group = "", followUp = fal
   const title = release ? (followUp ? "公開前4週間と公開後5〜8週目" : "公開前後の28日間") : "直近28日間とその前の28日間";
   const first = release ? "公開前" : "前期";
   const second = release ? (followUp ? "公開後5〜8週" : "公開後1〜4週") : "直近";
+  const cards=[...new Set([...(before.cards??[]),...(after.cards??[])].map(r=>r.key))].sort();
   const columns = ["指標", first, second, "差"];
   const actions = new Map<string, number[]>();
   [before, after].forEach((period, index) => {
@@ -196,6 +197,16 @@ export function Impact({ release = "", platform = "", group = "", followUp = fal
             <Compare key={key} label={labels[key] ?? key} a={pair[0]} b={pair[1]} />
           ))}
         </DataTable>
+      </Section>
+      <Section id="cards" title="関連記事カードの表示とクリック" note="国内GA4。画面の絞り込みを適用し、掲載位置・型・端末が同じ行を比較します。率はクリック回数÷表示回数。行の欠測や表示0件では率を出しません。">
+        {cards.length ? <DataTable columns={["掲載位置 / 型 / 端末",first+" 表示",first+" クリック",first+" 率",second+" 表示",second+" クリック",second+" 率","差（ポイント）"]}>
+          {cards.map(key=>{
+            const a=before.cards?.find(r=>r.key===key), b=after.cards?.find(r=>r.key===key);
+            const rate=(v:Metric)=>v==null?"—":v.toFixed(2)+"%";
+            return <Row key={key}><Cell>{key}</Cell><Cell>{format(a?.shown)}</Cell><Cell>{format(a?.clicks)}</Cell><Cell>{rate(a?.rate)}</Cell><Cell>{format(b?.shown)}</Cell><Cell>{format(b?.clicks)}</Cell><Cell>{rate(b?.rate)}</Cell><Cell>{a?.rate!=null && b?.rate!=null?(b.rate-a.rate).toFixed(2):"—"}</Cell></Row>
+          })}
+        </DataTable> : <p>比較対象のカードの計測記録がありません。</p>}
+        <Link className="text-sm underline" href="/strategy/effects?id=RELATED-ARTICLES-EFFECT-01">改善の判定条件を見る</Link>
       </Section>
       <Section title="週ごとの広告実績">
         <DataTable columns={["区分", "集計期間", "推定収益（円）", "PV", "ページRPM（円）"]}>

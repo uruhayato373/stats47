@@ -1,3 +1,4 @@
+import { kpiPeriod } from "@/lib/kpi-period";
 import Link from "next/link";
 
 import { Cell, DataTable, Row, StatusBadge, type Tone } from "@/components/admin-ui";
@@ -45,11 +46,11 @@ export function KpiTree() {
               </Cell>
               <Cell>
                 {n.focus ? "★ " : ""}
-                {n.label}
+                {n.label}<div className="text-xs text-muted-foreground">{kpiPeriod(n.id,n.unit,summary.week)}</div>
               </Cell>
               <Cell nowrap>{n.value ?? <Unmeasured />}</Cell>
               <Cell nowrap muted>
-                {n.previous ?? <Unmeasured />}
+                {n.previous ?? <Unmeasured />}{n.previous && n.compareWeek && <div className="text-xs">{n.compareWeek}</div>}
               </Cell>
               <Cell nowrap title={n.target?.basis}>
                 {n.target ? `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` : <Unmeasured />}

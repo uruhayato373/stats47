@@ -83,27 +83,48 @@ function adMetrics(rows: CsvRow[]) {
   return validCount(pv) && typeof yen === "number" && Number.isFinite(yen) ? { pv, yen } : null;
 }
 
+// 端末・表示形式・掲載位置が一致するものだけで率を作る。行が無い場合はゼロにしない。
+export function relatedCards(rows:CsvRow[],start:string,end:string,group:string) {
+  const pairs=new Map<string,{shown:number|null;clicks:number|null}>();
+  const from=start.replaceAll("-",""), to=end.replaceAll("-","");
+  for(const r of rows){
+    const day=String(r.date);
+    if (!/^\d{8}$/.test(day) || day<from || day>to || !validCount(r.eventCount) ||
+        !r.nav_surface || !r.deviceCategory || !String(r.card_variant).startsWith("related-articles-") ||
+        !["nav_impression","nav_click"].includes(String(r.eventName)) || typeof r.pagePath!=="string") return null;
+    if(group && resolvePageContext(r.pagePath).content_group!==group) continue;
+    const key=[r.nav_surface,r.card_variant,r.deviceCategory].join(" / ");
+    const totals=pairs.get(key)??{shown:null,clicks:null};
+    const field=r.eventName==="nav_click"?"clicks":"shown";
+    totals[field]=(totals[field]??0)+r.eventCount;
+    pairs.set(key,totals);
+  }
+  return [...pairs].map(([key,r])=>({key,...r,rate:r.shown && r.clicks!=null?100*r.clicks/r.shown:null}));
+}
+
+type Operation = "theme-navigation" | "interactions" | "internal-transitions" | "content-group";
+function operationRows(name: Operation | "related-articles", start:string,end:string){
+  const base = `${ga4}/${isoWeekOf(end)}/${name}`;
+  return optional(() => {
+    const meta = readJson<Report>(`${base}.meta.json`);
+    if (meta.source !== "ga4" || meta.countryFilter !== "Japan" || meta.status !== "ok" ||
+      meta.periodStart !== start || meta.periodEnd !== end || meta.windowDays !== 28) return null;
+    const rows = readCsv(`${base}.csv`);
+    return rows.length && rows.length===meta.rowCount ? rows : null;
+  });
+}
+
 function interactionReport(
-  name: "theme-navigation" | "interactions" | "internal-transitions" | "content-group",
+  name: Operation,
   start: string,
   end: string,
   group = ""
 ) {
-  const base = `${ga4}/${isoWeekOf(end)}/${name}`;
   return optional(() => {
-    const meta = readJson<Report>(`${base}.meta.json`);
-    if (
-      meta.source !== "ga4" ||
-      meta.countryFilter !== "Japan" ||
-      meta.status !== "ok" ||
-      meta.periodStart !== start ||
-      meta.periodEnd !== end ||
-      meta.windowDays !== 28
-    )
-      return null;
-    const rows = readCsv(`${base}.csv`);
+    const rows=operationRows(name,start,end);
+    if(!rows) return null;
     const key = name === "interactions" || name === "theme-navigation" ? "eventCount" : name === "internal-transitions" ? "pageViews" : "screenPageViews";
-    if (!rows.length || rows.length !== meta.rowCount || !rows.every((r) => validCount(r[key]))) return null;
+    if (!rows.every((r) => validCount(r[key]))) return null;
     if (name === "theme-navigation") {
       const switches = rows.filter((row) => row.nav_surface === "theme_kpi_switcher" && typeof row.pagePath === "string"
         && (!group || resolvePageContext(row.pagePath).content_group === group));
@@ -165,6 +186,7 @@ export function auditImpact(release: string, platform: string, group = "", follo
       });
       const measured = weekly.flatMap((w) => (w.values ? [w.values] : []));
       const totals = measured.length === 4 ? measured.reduce((s, m) => ({ pv: s.pv + m.pv, yen: s.yen + m.yen })) : null;
+      const related=operationRows("related-articles",start,end);
       const interactions = interactionReport("interactions", start, end, group);
       const navigation = group ? null : interactionReport("internal-transitions", start, end);
       const detailRows = interactions?.rows.filter((row) => row.ui_action === "detail_open");
@@ -180,6 +202,7 @@ export function auditImpact(release: string, platform: string, group = "", follo
         actions: interactions?.count,
         transitions: navigation?.count,
         actionsPer1000: pv && interactions ? (1000 * interactions.count) / pv : null,
+        cards: related ? relatedCards(related,start,end,group):null,
         actionRows: interactions?.rows ?? [],
         metricSwitches,
         switchesPer1000: pv && metricSwitches != null ? (1000 * metricSwitches) / pv : null,

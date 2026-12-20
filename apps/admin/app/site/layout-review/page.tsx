@@ -42,9 +42,9 @@ export default async function LayoutReviewPage({ searchParams }: { searchParams:
     return (
       <>
         <PageHeading title="レイアウト確認" source={LAYOUT_REVIEW_ROOT} />
-        <PanelCard title="まだ撮影していません">
+        <PanelCard title="配置案はまだ撮影していません">
           <p className="m-0 text-sm">
-            広告の在庫を代わりの広告で満たした開発サーバーを起動し (npm run dev:web:ad-preview)、撮影します (npm run layout:review)。
+            <Link className="underline" href="/ads/layout">現行の広告配置と枠別実績を見る</Link>。配置案の比較には、広告の在庫を代わりの広告で満たした開発サーバーを起動し (npm run dev:web:ad-preview)、撮影します (npm run layout:review)。
           </p>
         </PanelCard>
       </>

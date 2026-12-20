@@ -53,12 +53,21 @@ hit していれば `effect/pending` に留まり、確定ラベルは付かな�
 - **構造**: 全国版 `app/municipalities/ranking/[rankingKey]/page.tsx` が force-dynamic で `searchParams` (q・pref・page) を読み、`pageHref()` と `<form method="get">` がクエリ付きの URL を出していた。HTML キャッシュ (Workers Cache) のキーはクエリを含む。171 指標 × 47 県 × ページ送りの URL がクローラーから辿れた。
 - **競合する説明と絞った理由**: (a) R2 の読み取り増 — 請求が $0 なので課金の原因ではない。(b) リクエスト総数の増加 — 3.26M で込み分 10M の内側。(c) 人間の閲覧増 — UA 別でクローラーが上位を占める。ただし 1 描画が 1.5 秒かかること自体 (R2 JSON の展開と parse、1 描画内の重複読み) は別の要因として残っており、今回は触っていない。
 - **対応**: 原則「サーバーが描き分ける違いはパス。`?` はサイト内検索だけ。ページ送りと自治体名検索は URL に載せない」(2026-11-13 オーナー決定)。全国版から searchParams を外して 1 指標 1 URL にし、旧 `?pref=` `?page=` `?q=` は middleware で 301。送客のない MJ12bot・SemrushBot・DotBot・AhrefsBot・YandexBot を robots.txt で止める。
-- **デプロイ日**: 未デプロイ (develop→main はオーナーの指示待ち)
+- **デプロイ日** 2026-11-14 19:51:45 JST。6a24a11e6 を含む #1272 (be1f64727) の [Deploy 43586103817](https://github.com/uruhayato373/stats47/actions/runs/43586103817) が成功。
 - **想定効果**: [target: -3,800,000 ms/日] 根拠: `page=` 付き 3,804 秒/日が描画なしの 301 に変わる分。`pref=` 付き 15,697 秒/日の削減は、県別パスへ移った後の拠点ごとのキャッシュの効き方で決まるので想定値を置かない。
 - **検証コマンド**: 内部ブラウザで dash.cloudflare.com を開いた状態で、Workers → stats47 → Observability のクエリを `$workers.scriptName = stats47`、`$workers.event.request.url includes "pref="` (同様に `page=`)、計算 `sum($workers.cpuTimeMs)`、期間 24 時間で実行する。日次の合計は `node -e "const s=require('./data/cloudflare/snapshots/<日付>.json');console.log(s.workers.totalCpuTimeUs/1000)"`。
-- **判定**: effect/pending。**[仮説]** クエリ URL が消えれば `pref=`・`page=` 付きの CPU は 301 の分 (1 件あたり数 ms) まで下がる。**検証期日**: 本番反映の 3 日後。**期日後の判定**: `page=` 付きが 400 秒/日未満なら仮説支持。1,900 秒/日以上残るなら、robots と 301 を守らない UA を UA 別集計で特定し、Cloudflare の WAF カスタムルールを次の手にする。
+- **当初の判定条件** **[仮説]** クエリ URL が消えれば `pref=`・`page=` 付きの CPU は 301 の分 (1 件あたり数 ms) まで下がる。**検証期日**: 本番反映の 3 日後。**期日後の判定**: `page=` 付きが 400 秒/日未満なら仮説支持。1,900 秒/日以上残るなら、robots と 301 を守らない UA を UA 別集計で特定し、Cloudflare の WAF カスタムルールを次の手にする。
 - **再発防止**: 日次の閾値検査に `workers_cpu_ms` (warning 4,500 万 ms/日・critical 8,000 万 ms/日) と請求サイクルの累計ペース検査を追加。R2 容量の 2 ルールは請求 $0 の実態に合わせて info に下げた。Cloudflare 側の予算アラートは $3.00 の 1 件だけ (今サイクル 1000%) で、段階化はオーナーの許可待ち。
 - **引き継ぎ (2026-11-22 棚卸し・backlog `CF-CPU-SURGE-01` を閉じた)**: 先読み (`_rsc`) の割合は 11-20 に 3.4% まで下がり、先読み停止は効いた。OCN 回線 (ASN 4713) から約 3 秒に 1 回アクセスする 1 端末 (10-16 の CPU の約 33%) が消えたかは未確認。この節の観測で Observability を読むときに、同じ ASN・UA の件数と CPU も取り直す。消えていなければ、レート制限の案をオーナーの承認に回す (人の閲覧の可能性を否定できないまま遮断しない)。
+
+#### 2026-12-20　反映を確認。CPUの効果測定は CF-CPU-FOLLOWUP-01 で継続
+
+公開中の `/municipalities/ranking/total-population` について `?page=2`・`?pref=13`・`?q=Tokyo` がすべてクエリなしへの301。robots.txt の対象5種も確認した。反映待ちの原票は終了し、計測は既存の追跡に統合。Workersの直近の対象別CPUを取得できておらず、301や全体CPUから削減量は判定しない。取得可能になったら上記の照会で同じ24時間の `page=`・`pref=` を分離し、11-13の内訳と比べる。
+
+```sh
+for query in page=2 pref=13 q=Tokyo; do curl -sSI "https://stats47.jp/municipalities/ranking/total-population?$query" | grep -Ei '^HTTP/|^location:'; done
+curl -fsS https://stats47.jp/robots.txt
+```
 
 ### [CF-CPU-ISR-01] R2 を読む動的 route を実行時 ISR にし、同じ URL の描き直しをやめる
 

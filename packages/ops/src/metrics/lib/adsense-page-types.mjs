@@ -251,3 +251,25 @@ export function markdownPageTypeSection(historyRows, week) {
   lines.push("");
   return lines;
 }
+
+// 生のURLやパラメータは残さない。公開索引に完全一致したIDのみ、同じ週次取得から派生する。
+
+export function publishedRevenue(pages, rows, week) {
+  const ids = new Map();
+  for (const p of pages) {
+    if (!p.published || !p.href?.startsWith("/") || /[?#]/.test(p.href)) continue;
+    if (ids.has(p.href)) throw Error("公開パス重複 " + p.id);
+    ids.set(p.href,p.id);
+  }
+  const result = new Map();
+  for(const r of rows) {
+    const id = ids.get(r.pagePath);
+    if(!id) continue;
+    const values=[r.screenPageViews,r.publisherAdImpressions,r.totalAdRevenue];
+    if(values.some(x=>x==null || !String(x).trim() || !Number.isFinite(Number(x)) || Number(x)<0) ||
+       !values.slice(0,2).every(x=>Number.isSafeInteger(Number(x))) || result.has(id))
+      throw Error("掲載ページの重複または数値欠測 " + id);
+    result.set(id,{week,page_id:id,page_views:Number(values[0]),ad_impressions:Number(values[1]),revenue_yen:round(Number(values[2]),4)});
+  }
+  return [...result.values()].sort((a,b)=>a.page_id.localeCompare(b.page_id));
+}

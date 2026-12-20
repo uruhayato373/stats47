@@ -113,6 +113,27 @@ export function mapQueries({ from, to }) {
   ];
 }
 
+// 旧URLの先頭パラメータ別の内数。値・自治体名は記録しない。
+const LEGACY_PARAMS = ["page", "pref", "q"];
+export function legacyRankingQueries({ from, to }) {
+  return LEGACY_PARAMS.map((key) => ({
+    id: "legacy-" + key,
+    body: buildQuery({ queryId: `legacy-${key}-${to}`, from, to,
+      filters: [includes("stats47.jp/municipalities/ranking/"), includes(`?${key}=`)], calculations: TOTALS }),
+  }));
+}
+
+export function legacyRankingCpu(responses) {
+  return Object.fromEntries(LEGACY_PARAMS.map(key => {
+    const row = responses["legacy-" + key]?.result?.calculations;
+    const get = (name) => row?.find(c => c.calculation === name)?.aggregates?.[0]?.value;
+    const cpu = get(`sum(${CPU_KEY})`);
+    const requests = get("count");
+    return [key, Number.isFinite(cpu) && cpu >= 0 && Number.isSafeInteger(requests) && requests >= 0
+      ? { cpuMs: Math.round(cpu), requests } : null];
+  }));
+}
+
 export function mapCpu(responses, total) {
   const all = readTotals(responses.map);
   const top = readGroups(responses.mapUa)[0];

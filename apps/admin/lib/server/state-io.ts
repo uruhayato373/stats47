@@ -3,6 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { parseCsv } from "@stats47/ops/metrics/lib/measurement-cycle.mjs";
 import { projectRoot } from "./project-root";
 
 /**
@@ -42,17 +43,11 @@ export function readJson<T = unknown>(rel: string): T {
 
 /** ヘッダ行付き csv → オブジェクト配列 (数値セルは Number 化)。 */
 export function readCsv(rel: string): Array<Record<string, string | number>> {
-  const lines = readText(rel).trim().split(/\r?\n/);
-  const header = lines[0].split(",");
-  return lines.slice(1).map((line) => {
-    const cells = line.split(",");
-    const row: Record<string, string | number> = {};
-    header.forEach((h, i) => {
-      const v = cells[i] ?? "";
-      row[h] = v !== "" && !Number.isNaN(Number(v)) ? Number(v) : v;
-    });
-    return row;
-  });
+  return parseCsv(readText(rel).trim()).map((cells: Record<string,string>) =>
+    Object.fromEntries(Object.entries(cells).map(([key, value]) =>
+      [key, value.trim() !== "" && Number.isFinite(Number(value)) ? Number(value) : value]
+    ))
+  );
 }
 
 /** markdown の見出し regex 以降で最初に現れる pipe テーブルを行配列で返す。 */

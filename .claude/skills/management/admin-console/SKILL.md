@@ -26,6 +26,8 @@ PORT=5000 npm run admin    # ポート変更
 
 メニューの正本は `data/business/domains.json`。画面の一覧はホーム (`/`) と領域ごとの `/domains/<id>` で見る。ここに複製しない。
 
+ホームの週次判断は `/growth-levers` と同じ入力・計算を使う。収益の比較期間、未取得の扱い、非公開の明細は `apps/admin/README.md` を参照。計測の失敗は原因と対象期間を出し、判定や承認を代行しない。
+
 ## API
 
 | メソッド + パス | 機能 |

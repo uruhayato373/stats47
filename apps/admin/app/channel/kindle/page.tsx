@@ -192,7 +192,8 @@ export default async function KindleContentPage({
             cells: [
               <div key="book">
                 <div className="font-mono text-xs text-muted-foreground">{book.id} · {book.seriesLabel}</div>
-                <Link href={`/channel/kindle/${book.id}`} className="font-medium text-primary underline">{book.title}</Link>
+                {book.hasEpub ? <Link href={`/channel/kindle/${book.id}`} className="font-medium text-primary underline">{book.title}</Link> :
+                  <span>{book.title}<span className="block text-xs text-muted-foreground">この端末に入稿版の本文なし</span></span>}
                 {book.subtitle ? <div className="text-xs text-muted-foreground">{book.subtitle}</div> : null}
               </div>,
               <StageBadge key="stage" stage={book.stage} />,

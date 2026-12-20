@@ -1135,8 +1135,31 @@ clicks 930 は期間最高。週次計画の「CTR -0.42pp」はこのピーク�
 - **期日**: 2026-12-20 (公開後 28 日 2026-11-22〜12-19 がそろう日の翌日)。
 - **期日に動かなかった場合の次の手**: click が増えず imp だけ増えるなら題名と説明文を見直す。imp も増えなければ [仮説] 2025 年値が再クロールされていない。検証期日 2026-12-20、検証は URL Inspection API で対象 20 URL の lastCrawlTime を取り、2026-11-22 より前なら再クロール待ちとして次の窓 (2027-01-16) へ延ばす。
 - **KPI**: `search-clicks`。
-- **実測**: 未取得 (2026-11-22 時点)。
+- **初回記録** 2026-11-22 時点では未取得。
 - **登録時の注意**: active が上限 5 を超えた状態 (DG080 の warning 対象) で、呼び元の指示により追加した。
+
+### 2026-12-20　家計調査の暫定観測
+
+12-19 が GSC の日別応答に無いため判定保留。W43 の過去メモでは580 URL。現行 `data/surveys/kakei-coverage.json` の850件と当時の `data/gsc/snapshots/2026-W43/pages.csv` を完全一致で結ぶと563件、2,781クリック、51,301表示。履歴の2,817クリック・51,790表示を再現できないため、増減率には使わない。今後は今回の850キー（Git a48c8b897）に前後とも固定する。
+
+| 対象 | 10-25〜11-21 検索クリック / 表示 | 11-22〜12-18 までの暫定クリック / 表示 | 10-25〜11-21 国内入口の訪問 / PV | 11-22〜12-19 国内入口の訪問 / PV |
+|---|---:|---:|---:|---:|
+| ランキング850件の一致行 | 3,190 / 50,026（753件） | 1,890 / 37,828（749件） | 4,668 / 10,558 | 3,193 / 6,736 |
+| /survey/kakei-chousa | 5 / 120 | 2 / 74 | 13 / 39 | 13 / 29 |
+| /themes/real-income | 1 / 10 | 2 / 15 | 6 / 12 | 19 / 35 |
+| 洗濯用洗剤の記事 | 行なし | 8 / 82 | 行なし | 4 / 12 |
+| その他のきのこの数量の記事 | 行なし | 4 / 112 | 行なし | 5 / 15 |
+| 家賃地代の記事 | 行なし | 0 / 5 | 行なし | 行なし |
+
+国内のランキング入口のPV/訪問は2.26→2.11。GA4 の landing-context と平均値から、同一訪問で2ページ目に到達した人数や率は求められない。12-19 の速報には短時間の広告試験が重なる可能性もある。12-23 に GSC の28日分と GA4 集計の確定状況を再確認し、検索結果が動かなければ上記の20 URLのクロール日照合に進む。訪問単位で確認できない場合は到達率を判定不能として明記する。
+
+再現は下の期間と `--start 2026-10-25 --end 2026-11-21` で比較。GSC は `https://stats47.jp/ranking/<key>`、GA4 は `/ranking/<key>` を完全一致で集計。記事は `/blog/` と `-prefecture-gap` の間が laundry-detergent-consumption-expenditure、other-mushroom-consumption-quantity、rent-group-consumption-expenditure の3件。
+
+```sh
+node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-18 --end 2026-12-19 --dims date
+node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-22 --end 2026-12-19 --dims page --limit 25000
+node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-22 --end 2026-12-19 --dims landingPage --metrics sessions,screenPageViews --japan --limit 25000
+```
 
 ## [BLOG-SEO-TYPES-01] 記事型のポートフォリオ (A・B・D2・F・G) の検索の表示とクリックの型別比較 (2026-11-23)
 
@@ -1160,3 +1183,37 @@ clicks 930 は期間最高。週次計画の「CTR -0.42pp」はこのピーク�
 
 - **決定**: 商品スニペットは現状を維持し、項目は足さない。販売者リスティングの警告を 0 にすることは目的にしない。
 - **根拠**: 2026-10-16 の監査で商品スニペットは有効 24・無効 0。商品は外部の販売先へ案内するページで、本文に無い情報 (レビュー・送料・在庫) は構造化データへ足せない。
+
+## [OPENDATA-RANKING-EFFECT-01] 2026-12-20　2回の公開分の検索観測を終了
+
+GSC の日別記録が12-18まであることを確認。公開翌日から28日間、各URLの完全一致だけを集計した。公開前は未公開。表の数は表示 / クリックの順。行なしはゼロに補わない。11-18 に構造化データの小数表示を修正（09a007ebc）。記事・指標の同時公開もあるため単独の施策効果は確定しない。
+
+| 公開 | 集計窓 | 対象 | 表示 / クリック |
+|---|---|---|---|
+| 11-17 | 11-18〜12-15 | 学力の小学校算数・中学校数学・中学校自己肯定感 | 35 / 1、43 / 3、行なし |
+| 同 | 同 | 熱中症・75歳以上の事故・学力と生活習慣の記事 | 行なし、2 / 0、66 / 3 |
+| 11-18（#1285） | 11-19〜12-16 | 国語（小・中）、小学校自己肯定感 | 2 / 0、行なし、5 / 1 |
+| 同 | 同 | 将来目標（小・中）、学校の楽しさ（小・中）、友人関係（小・中） | 1 / 0、17 / 0、31 / 1、5 / 0、18 / 1、29 / 3 |
+| 同 | 同 | 混雑、大型車混入率、ピーク時旅行速度、降雪事故 | 88 / 5、100 / 5、83 / 4、103 / 7 |
+
+第1回は4/6件の行で146表示・7クリック、第2回は12/13件で482表示・27クリック。既存学力記事 `/blog/academic-achievement-test-prefecture-ranking` は同じ窓で順に1,464 / 39、1,406 / 36。新規19件のうちクリックのあった11件を追加調査の候補に限定する。表示のみの5件は検索語・題名の点検候補。行の無い3件は追加投資を保留。
+
+```sh
+node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-18 --end 2026-12-15 --dims page --filter 'page~=(/ranking/(national-assessment-|heatstroke-emergency-transports-per-100k|traffic-accidents-party-a-age-75-plus-per-100k)|/blog/academic-achievement-lifestyle-habits)'
+node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-19 --end 2026-12-16 --dims page --filter 'page~=/ranking/(national-assessment-|road-|snow-weather-)'
+```
+
+両期間で比較用に `--filter 'page==https://stats47.jp/blog/academic-achievement-test-prefecture-ranking'` も照会。行なしの3件は第1回を `--filter 'page~=/ranking/(national-assessment-junior-high-self-esteem-rate|heatstroke-emergency-transports-per-100k)$'`、第2回を `--filter 'page==https://stats47.jp/ranking/national-assessment-junior-high-japanese-correct-rate'` で再確認。対象キーの完全な一覧は Git a48c8b897 の改善原票を参照。
+
+## [OPENDATA-NDB-EFFECT-01] 2026-12-20　特定健診10件の検索観測を終了
+
+11-17 公開。上記と同じ11-18の修正を含む。11-18〜12-15 の検索で10件すべてに行あり、336表示・12クリック。既存の朝食欠食率は同じ期間で126表示・9クリックで、集計に加えていない。
+
+- 追加調査候補（表示 / クリック）　歩行速度 165 / 4、毎日飲酒 61 / 3、早食い 15 / 3、毎日間食 9 / 1、運動習慣 3 / 1。
+- 表示のみで題名・説明文と検索語を点検する候補　喫煙44、降圧薬23、睡眠7、身体活動6、体重増加3。小標本のため検索需要や施策の因果効果は確定しない。
+
+```sh
+node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-18 --end 2026-12-15 --dims page --filter 'page*=/ranking/health-checkup-'
+```
+
+対象の接尾辞は `{blood-pressure-medication,daily-activity,daily-drinking,daily-snacking,exercise-habit,fast-eating,fast-walking,smoking,sufficient-sleep,weight-gain-10kg}-rate`。比較は breakfast-skipping-rate。

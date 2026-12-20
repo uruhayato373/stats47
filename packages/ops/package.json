@@ -10,6 +10,7 @@
     "./note/pop-cover-render": "./src/note/pop-cover-render.ts",
     "./page-quality/lib/git-diff": "./src/page-quality/lib/git-diff.ts",
     "./page-quality/templates": "./src/page-quality/templates.ts",
+    "./metrics/revenue-catalog": "./src/metrics/revenue-catalog.ts",
     "./*": "./src/*"
   },
   "scripts": {
@@ -21,6 +22,7 @@
     "@axe-core/playwright": "^4.12.1",
     "@stats47/area": "*",
     "@stats47/data-configs": "*",
+    "@stats47/gis": "*",
     "@stats47/r2-storage": "*",
     "ajv": "^6.15.0",
     "cheerio": "^1.2.0",

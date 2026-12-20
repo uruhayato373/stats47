@@ -10,7 +10,7 @@
       "manages": "方針と KPI ツリー・収益・打った施策の効果判定・領域の構え・事業計画・4 つの型の展開状況",
       "nav": [
         { "label": "経営状況", "href": "/strategy/status", "kind": "actions" },
-        { "label": "売上", "href": "/strategy/revenue", "kind": "results" },
+        { "label": "AdSense・売上", "href": "/strategy/revenue", "kind": "results" },
         { "label": "効果の判定待ち", "href": "/strategy/effects", "kind": "results" },
         { "label": "領域と構え", "href": "/strategy/lanes", "kind": "actions" },
         { "label": "実験と pilot", "href": "/strategy/pilots", "kind": "results" },
@@ -41,7 +41,7 @@
       "manages": "AdSense（収益の主）の配置と収益・アフィリエイトの掲載先・成果・提携と案件",
       "nav": [
         { "label": "広告の配置", "href": "/ads/layout", "kind": "inventory" },
-        { "label": "成果", "href": "/ads/results", "kind": "results" },
+        { "label": "アフィリエイト成果", "href": "/ads/results", "kind": "results" },
         { "label": "掲載先", "href": "/ads/placements", "kind": "inventory" },
         { "label": "提携・案件", "href": "/ads/programs", "kind": "actions" }
       ]
@@ -85,8 +85,8 @@
           "children": [
             { "label": "検索インデックス", "href": "/site/index-coverage" },
             { "label": "是正キュー", "href": "/site/queues" },
-            { "label": "ページ品質", "href": "/site/page-audit" },
-            { "label": "レイアウト確認", "href": "/site/layout-review" },
+            { "label": "ページ品質・回遊", "href": "/site/page-audit" },
+            { "label": "配置案の比較", "href": "/site/layout-review" },
             { "label": "参考サイト", "href": "/site/design-references" }
           ]
         }

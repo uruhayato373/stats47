@@ -21,10 +21,10 @@ primary_agent: growth-orchestrator
 | 4. 判定 | 公開・数値の可否は決定的な検査だけで決める | 検査のスクリプト | 0 |
 | 5. 記録 | 着手したものはカードへ、効果を見るものは `improvements.md` へ (書き手の分担は下) | Claude | 少し |
 
-表の計算 (`packages/ops/src/metrics/growth-levers.mjs`) は、施策ごとに対象のページ種別の直近の週を、その前の 3 週の平均と比べる。
+表の計算 (`packages/ops/src/metrics/growth-levers.mjs`) は、施策ごとに対象の掲載面の直近の週を、その前の連続 3 週の平均と比べる。
 並べ順は「PV が 10% 増えたら週に何円増えるか」(直近の週の収益 × 0.1) の大きい順で、結んだカードが待ちの施策は下に回る。
-SEO と家計調査は特定のページ種別に結べないので、並べ替えの外に出る。入力は週次の CI が書く
-`data/adsense/history-page-types.csv` と `.claude/todo/{backlog,annual}.md` のカードだけ。
+SEO と家計調査は特定のページ種別に結べないので、並べ替えの外に出る。管理画面のホームと `npm run weekly:audits -- --only revenue-decisions` も同じ計算を使う。
+掲載面と親分類の週次履歴、AdSense の確定窓、国内 GA4、計測サイクルの照合は `packages/ops/src/metrics/decision-report.mjs` に集約。作業の待ちは backlog と annual、判定日は improvements、効果は同じ施策IDの週次判定と再評価から読む。旧週の再計算 `--week` は掲載面の比較専用。現在の採否に流用しない。
 
 ## 選び方
 
@@ -40,9 +40,9 @@ SEO と家計調査は特定のページ種別に結べないので、並べ替�
 |---|---|---|---|
 | ランキングの追加 | `/ranking/*` | `.claude/skills/management/expand-rankings/SKILL.md` | ranking-expander |
 | ブログ記事 | `/blog/*` | `.claude/skills/blog/plan-article-queue/SKILL.md` → `draft-from-trend` | article-writer |
-| 市区町村 | `/municipalities/ranking/*` (分類は「その他」) | `MUNI-PREF-RANKING-WAVES-01` の経路 (`generate-municipality-ranking.ts`) | ranking-content-author |
+| 市区町村 | `/municipalities/ranking/*` (全国版と県内版だけ) | `MUNI-PREF-RANKING-WAVES-01` の経路 (`generate-municipality-ranking.ts`) | ranking-content-author |
 | テーマページの説明 | `/themes/*` | `.claude/skills/theme/optimize-themes/SKILL.md` | theme-designer |
-| 都道府県のページ | `/areas/*` | `.claude/skills/area/databook-editorial/SKILL.md` | area-curator |
+| 都道府県のページ | `area-pref` (県ページのみ) | `.claude/skills/area/databook-editorial/SKILL.md` | area-curator |
 | SEO 改善 (横断) | 全ページ | `.claude/skills/analytics/search-growth/SKILL.md` | gsc-analyst |
 | 家計調査 (横断) | ランキング・ブログの題材 | `.claude/skills/blog/plan-article-queue/SKILL.md` (切り口台帳 `data/surveys/lenses/kakei-chousa.json`) | article-writer |
 
@@ -69,7 +69,7 @@ SEO と家計調査は特定のページ種別に結べないので、並べ替�
 
 ## 停止条件
 
-- `history-page-types.csv` に対象の週が無い (週次の CI の失敗) → 表を作らずに止め、`fetch-metrics-weekly.yml` の AdSense の段の失敗として報告する。
+- 掲載面・親分類の週や合計が不一致、確定窓が不正、または終了から14日超 → 選定を保留し、週次監査のエラーに示された出所を確認する。
 - 公開・本番反映・R2 の正本の上書き・外部サービスの設定変更は、このループから行わない (承認の線引きは `todo-standards.md` §7)。
 - 選んだ施策のカードが待ちに変わったら、その週は着手しない。
 

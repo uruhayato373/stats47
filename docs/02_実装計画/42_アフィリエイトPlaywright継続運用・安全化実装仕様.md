@@ -4,7 +4,7 @@ type: implementation-spec
 date: 2026-07-28
 updated: 2026-12-04
 status: in-progress
-related_backlog: null
+related_backlog: MEDIA-AFFILIATE-RELEASE-01
 tags: [affiliate, Playwright, automation, operations, safety, measurement]
 ---
 

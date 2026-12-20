@@ -1,3 +1,8 @@
+import Link from "next/link";
+import { Portfolio } from "./portfolio";
+import { DecisionNav } from "@/components/home/decisions";
+import { measuredNumber as num } from "@stats47/ops/metrics/decision-report.mjs";
+import { kpiPeriod } from "@/lib/kpi-period";
 import { AdReview } from "./ad-review";
 import { ChartColumnIcon, EyeIcon, GaugeIcon, MousePointerClickIcon, ScaleIcon, TrendingUpIcon, WalletIcon } from "lucide-react";
 
@@ -14,7 +19,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "収益 — stats47 admin" };
 
 const YEN = new Intl.NumberFormat("ja-JP");
-const num = (v: unknown) => (v === "" || v === null || v === undefined || Number.isNaN(Number(v)) ? null : Number(v));
+
 
 /** 前週比の Badge。比べる値が無いときは出さない */
 function weekTrend(a: number | null, b: number | null): StatTrend | undefined {
@@ -24,11 +29,17 @@ function weekTrend(a: number | null, b: number | null): StatTrend | undefined {
 }
 
 /** 収益 (型 A: 概況)。指標カード → 推移チャート → 表の順 (公式 dashboard-01 の並べ方)。 */
-export default function RevenuePage() {
+export default async function RevenuePage({searchParams}:{searchParams:Promise<Record<string,string>>}) {
+  const params=await searchParams;
   const d = revenueSummary();
   const adsense = hasError(d.adsense) ? null : d.adsense;
   const weeks = adsense?.weeks ?? [];
   const latest = weeks[0];
+  if (params?.tab === "pages" && latest) {
+    const options = weeks.map((w) => w.week).filter((w) => /^\d{4}-W\d{2}$/.test(w));
+    const week = options.includes(params.week) ? params.week : latest.week;
+    return <Portfolio week={week} weeks={options} params={params}/>;
+  }
   const prev = weeks[1];
   const productSales = hasError(d.productSales) ? null : d.productSales;
   // ホームの KGI と同じ週・同じ計算 (KPI ツリーの週)
@@ -53,6 +64,8 @@ export default function RevenuePage() {
         source={`${datasetDir("revenue.authenticated")}/revenue-history.json + ${datasetPath("sales.ledger")} + ${datasetDir("adsense.reports")}/`}
       />
 
+      <DecisionNav />
+      <Link className="underline" href="/strategy/revenue?tab=pages">公開ページ別に検索・閲覧・広告収益を比較</Link>
       {hasError(d.adsense) ? (
         <ErrorNote error={d.adsense.error} />
       ) : (
@@ -61,22 +74,22 @@ export default function RevenuePage() {
             <StatCard
               label="AdSense 収益"
               icon={<WalletIcon />}
-              value={latest ? `¥${YEN.format(Number(latest.earnings))}` : <Unmeasured />}
+              value={latest && num(latest.earnings) != null ? `¥${YEN.format(Number(latest.earnings))}` : <Unmeasured />}
               trend={weekTrend(num(latest?.earnings), num(prev?.earnings))}
-              sub={`${latest?.week ?? "—"} の週・前週比`}
+              sub={latest ? kpiPeriod("weekly-revenue","円/週",String(latest.week))+"（推定）" : "未取得"}
             />
-            <StatCard label="RPM" icon={<GaugeIcon />} value={latest ? `¥${latest.rpm}` : <Unmeasured />} trend={weekTrend(num(latest?.rpm), num(prev?.rpm))} />
+            <StatCard label="RPM" icon={<GaugeIcon />} value={latest && num(latest.rpm) != null ? `¥${latest.rpm}` : <Unmeasured />} trend={weekTrend(num(latest?.rpm), num(prev?.rpm))} />
             <StatCard
               label="PV"
               icon={<EyeIcon />}
-              value={latest ? YEN.format(Number(latest.page_views)) : <Unmeasured />}
+              value={latest && num(latest.page_views) != null ? YEN.format(Number(latest.page_views)) : <Unmeasured />}
               trend={weekTrend(num(latest?.page_views), num(prev?.page_views))}
             />
             <StatCard
               label="CTR"
               icon={<MousePointerClickIcon />}
-              value={latest ? `${(Number(latest.ctr) * 100).toFixed(2)}%` : <Unmeasured />}
-              sub={latest ? `クリック ${YEN.format(Number(latest.clicks))}` : undefined}
+              value={latest && num(latest.ctr) != null ? `${(Number(latest.ctr) * 100).toFixed(2)}%` : <Unmeasured />}
+              sub={latest && num(latest.clicks) != null ? `クリック ${YEN.format(Number(latest.clicks))}` : undefined}
             />
           </Grid>
           <Grid min="lg">
@@ -134,7 +147,7 @@ export default function RevenuePage() {
 
       <Section
         title={hasError(summary) ? "週次収益" : `週次収益 ${summary.week}`}
-        note="合計に入るチャネルは、その週の 7 日が日別の明細に入っていれば明細から出す (週次 Issue・ホームと同じ計算)。Kindle はロイヤリティ見積りなので合計に入れない。欠測は 0 円ではなく判定不能。"
+        note="AdSense は日〜土の推定値、販売・提携は月〜日の実績です。Kindle のロイヤリティ見積りは集計外。欠測は判定不能とします。"
       >
         {hasError(weekly) ? (
           <ErrorNote error={weekly.error} />
@@ -142,7 +155,7 @@ export default function RevenuePage() {
           <>
             <Grid min="sm">
               <StatCard
-                label={`合計 ${weekly.weekStart}〜${weekly.weekEnd}`}
+                label={`合計 ${weekly.week}`}
                 value={weekly.status === "ok" ? `¥${YEN.format(weekly.totalYen ?? 0)}` : <Unmeasured />}
                 sub={weekly.status === "ok" ? "合計に入るチャネルはすべて判定済み" : `判定できた分 ¥${YEN.format(weekly.measuredYen)}`}
               />
@@ -226,7 +239,7 @@ export default function RevenuePage() {
         </Section>
       ) : null}
 
-      <Section title="掲載面別 (直近 4 週の合算)">
+      <Section id="surfaces" title="掲載面別 (直近 4 週の合算)">
         {hasError(d.pageSurfaces) ? (
           <ErrorNote error={d.pageSurfaces.error} />
         ) : d.pageSurfaces === null ? (

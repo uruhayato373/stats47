@@ -24,7 +24,7 @@ const { assessmentForSubject } = require('../metrics/adsense-measurement-contrac
 const { DOMAINS } = require('../../../../config/paths.mjs');
 const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 // 「効果判定エンジン対象外: <理由>」の記法は計測サイクルと同じ判定を使う (別に正規表現を書くと片方だけ変わる)
-const { OUT_OF_SCOPE_MARKER } = require("./improvement-markers.mjs");
+const { parseKpiMarker, parseImprovementRows } = require("./improvement-markers.mjs");
 
 const LANES_LEDGER = datasetPath("business.domain-stances");
 // 作業カードの台帳の置き場は、置き場の台帳 (config/datasets.mjs) から引く
@@ -66,13 +66,7 @@ const OWNER_EXECUTOR = 'ユーザー';
 /** 分割して 1 週で届く大きさにした持ち越し Must に付ける目印 */
 const SPLIT_MARKER = '[分割]';
 const REVIEWS_DIR = datasetDir("business.weekly-reviews");
-const KPI_MARKER = /\[kpi:\s*([^\]]+)\]/;
-const TARGET_MARKER = /\[target:\s*[^\]]+\]/;
 const PLAN_SECTIONS = ['Must', 'Should', 'Could'];
-
-function cellsOf(line) {
-  return line.split('|').slice(1, -1).map((c) => c.trim());
-}
 
 /**
  * 台帳 business.domain-stances の中身から領域の並びを作る。形の破損は errors に積み、例外にしない。
@@ -151,7 +145,10 @@ function displayTextProblems(text, maxChars) {
 }
 
 /** improvements.md の Metric 値から領域を引く。`ga4/note` は対応のある最後の語で決める。 */
-function resolveImprovementLane(metric, lanes) {
+function resolveImprovementLane(metric, lanes, kpis = []) {
+  // 測定元 (GA4 など) は複数領域で共用。施策の KPI から担当が一意の時だけ優先する。
+  const owners = lanes.filter((lane) => kpis.some((id) => lane.kpis?.includes(id)));
+  if (owners.length === 1) return owners[0].name;
   const tokens = String(metric ?? '').split('/').map((t) => t.trim()).filter(Boolean);
   for (let i = tokens.length - 1; i >= 0; i -= 1) {
     const lane = lanes.find((l) => l.improvementMetrics.includes(tokens[i]));
@@ -240,36 +237,6 @@ function auditPlanDiscipline({ cards, weeklyText, reviews, today, files }) {
     issues.push({ level: 'warning', code: 'DG083', file: files.weekly, message: `今週の Must が 🔴 の上位 ${topHigh.length} 枚 (${topHigh.join(', ')}) をどれも参照していない。🔴 は並び順が着手順なので、上から Must に入れる` });
   }
   return { issues, highCount: high.length, staleHigh, review, repeated, topHigh, coveredTop, ownerHigh };
-}
-
-/** improvements.md のタイトルにある `[kpi: a, b]` の id 列。目印が無ければ null。 */
-function parseKpiMarker(title) {
-  const m = String(title ?? '').match(KPI_MARKER);
-  return m ? m[1].split(',').map((id) => id.trim()).filter(Boolean) : null;
-}
-
-/** improvements.md の 6 列表から ID・タイトル・Status・Metric を取る。 */
-function parseImprovementRows(text) {
-  const out = [];
-  let inTier = false;
-  String(text ?? '').replace(/\r\n/g, '\n').split('\n').forEach((ln, i) => {
-    if (/^## /.test(ln)) inTier = /^## Tier /.test(ln);
-    if (!inTier || !ln.startsWith('|')) return;
-    const cells = cellsOf(ln);
-    if (cells.length !== 6 || cells[0] === 'ID' || /^[-:\s]+$/.test(cells[0])) return;
-    out.push({
-      id: cells[0],
-      title: cells[1],
-      status: cells[2],
-      due: cells[3],
-      metric: cells[5],
-      kpis: parseKpiMarker(cells[1]),
-      hasTarget: TARGET_MARKER.test(cells[1]),
-      outOfScope: OUT_OF_SCOPE_MARKER.test(cells[1]),
-      line: i + 1,
-    });
-  });
-  return out;
 }
 
 /** monthly.md の frontmatter `focus_domains`。無ければ null (未設定と空配列を区別する)。 */
@@ -409,7 +376,7 @@ function auditLaneAlignment({ stances, domains = null, backlogText, annualText =
   issues.push(...discipline.issues);
   for (const row of improvementRows) {
     if (!idIndex.has(row.id)) {
-      idIndex.set(row.id, { lane: resolveImprovementLane(row.metric, lanes), kind: null, source: 'improvements', title: row.id });
+      idIndex.set(row.id, { lane: resolveImprovementLane(row.metric, lanes, row.kpis), kind: null, source: 'improvements', title: row.id });
     }
   }
 

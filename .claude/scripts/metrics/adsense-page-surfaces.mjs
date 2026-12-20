@@ -9,7 +9,9 @@ import { join } from "node:path";
 
 import { datasetDir } from "../../../config/datasets.mjs";
 import { PROJECT_ROOT } from "../../../packages/ops/src/metrics/lib/auth.mjs";
-import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE, summarizePageSurfaceWindow } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
+import { readSurfaceWindow } from "../../../packages/ops/src/metrics/decision-report.mjs";
+import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
+import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
 
 const args = process.argv.slice(2);
 const weekCount = Number(args[args.indexOf("--weeks") + 1]) > 0 && args.includes("--weeks") ? Number(args[args.indexOf("--weeks") + 1]) : 4;
@@ -18,19 +20,11 @@ if (!existsSync(path)) {
   console.error(`[adsense:surfaces] 履歴が無い (${path})。未取得で、0 円ではない`);
   process.exit(1);
 }
-const [head, ...lines] = readFileSync(path, "utf8").trim().split("\n");
-const cols = head.split(",");
-const history = lines.filter(Boolean).map((l) => Object.fromEntries(l.split(",").map((v, i) => [cols[i], v])));
-const base = summarizePageSurfaceWindow(history, weekCount);
+const base = readSurfaceWindow(file => readFileSync(join(PROJECT_ROOT,file),"utf8"), weekCount);
 if (!base) {
   console.error("[adsense:surfaces] 履歴に行が無い (未取得)");
   process.exit(1);
 }
-const parseCsv = (text) => {
-  const [h, ...ls] = text.trim().split("\n");
-  const c = h.split(",");
-  return ls.filter(Boolean).map((l) => Object.fromEntries(l.split(",").map((v, i) => [c[i], v])));
-};
 const pagesByWeek = {};
 for (const w of base.weeks) {
   const p = join(PROJECT_ROOT, datasetDir("gsc.snapshots"), w, "pages-finalized7d.csv");

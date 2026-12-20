@@ -8,7 +8,7 @@
       "cadence": "weekly",
       "source": "data/",
       "measurementStatus": "partially-measured",
-      "unit": "円/月換算",
+      "unit": "円/週",
       "note": "現行の収益化NSM。M3・M6・M12 の目標値は戦略に根拠が無いため 2026-11-25 のオーナー決定で消した。「届いた」の線は事業戦略 §4.4 の月の確定売上 ¥1,846。"
     },
     {
@@ -49,7 +49,7 @@
       "cadence": "weekly",
       "source": "note / product ledger",
       "measurementStatus": "partially-measured",
-      "unit": "件/累計",
+      "unit": "件/週",
       "note": "有料noteとデータ商品の実購入。"
     },
     {
@@ -138,14 +138,14 @@
     },
     {
       "id": "site-circulation-rate",
-      "label": "サイト内回遊率",
+      "label": "ブログからランキングへの遷移率",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",
       "source": "GA4 internal-transitions.csv (referrer 集計)",
       "measurementStatus": "measured",
       "unit": "%",
-      "note": "目標値は未設定: 同じ定義の週次履歴が 2 週 (W38-W39) しかなく根拠にならない。8 週そろう 2026-W45 に置く。流入を広告・商品のある面へ運ぶ率。週次の代表値は分母=ブログPV、分子=blog→ranking の page_view (referrer 集計)。ranking 末尾 CTA 等の他の導線施策もこの KPI にぶら下げる。"
+      "note": "国内28日間のブログ起点のランキング閲覧数をブログPVで割る。週次の変化は直前の週の28日集計と21日分が重なる。逆方向の関連記事カードはカードごとの表示・クリックで検証する。"
     },
     {
       "id": "work-context-sessions",

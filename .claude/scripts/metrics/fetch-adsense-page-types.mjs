@@ -8,6 +8,7 @@
  *
  * Usage:
  *   node .claude/scripts/metrics/fetch-adsense-page-types.mjs [YYYY-Www] [--dry-run]
+ *   --private-only: 既存の掲載面CSVに一致した週だけ、非公開明細の補完と照合を行う
  *   --dry-run: GA4 を呼ばず、期間と出力先だけを表示する
  *   --surfaces-only: 掲載面 (page-surfaces.csv) だけを書き、掲載面の履歴へ入れる。過去の週の取り直し用で、
  *     記録済みのページ種別 (page-types.csv・history-page-types.csv) は書き換えない。親ごとの合計が記録済みの
@@ -23,6 +24,7 @@ import { PROJECT_ROOT, parseWeekArg, toCsv } from "../../../packages/ops/src/met
 import { resolvePeriods } from "../../../packages/ops/src/metrics/periods.mjs";
 import {
   GA4_PAGE_TYPE_METRICS,
+  publishedRevenue,
   PAGE_TYPE_FIELDS,
   PAGE_TYPES_SNAPSHOT_FILE,
   PAGE_TYPES_HISTORY_FILE,
@@ -34,6 +36,9 @@ import {
   buildPageSurfaceRows,
   upsertPageSurfaceHistory,
 } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
+import { savePageRevenue, readPageRevenue } from "../../../packages/ops/src/metrics/private-page-revenue.mjs";
+// Node 22 でも通常の workspace exports を解決する。索引は明細取得時だけ読み込む。
+import "tsx";
 import { GA4_PROPERTY_ID } from "../../../packages/types/mirror/site-config.cjs";
 import { createGa4DataClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
@@ -47,6 +52,8 @@ async function fetchPageRows(analyticsdata, property, periodStart, periodEnd) {
     const res = await analyticsdata.properties.runReport({
       property,
       requestBody: {
+        currencyCode: "JPY",
+        orderBys: [{ dimension: { dimensionName: "pagePath" } }],
         dateRanges: [{ startDate: periodStart, endDate: periodEnd }],
         dimensions: [{ name: "pagePath" }],
         metrics: GA4_PAGE_TYPE_METRICS.map((name) => ({ name })),
@@ -54,20 +61,42 @@ async function fetchPageRows(analyticsdata, property, periodStart, periodEnd) {
         offset,
       },
     });
+    if (res.data.metadata?.currencyCode && res.data.metadata.currencyCode !== "JPY") throw Error("GA4の通貨不一致");
     const batch = res.data.rows ?? [];
     for (const r of batch) {
       const row = { pagePath: r.dimensionValues?.[0]?.value ?? "" };
       GA4_PAGE_TYPE_METRICS.forEach((name, i) => {
-        row[name] = r.metricValues?.[i]?.value ?? "0";
+        const value = r.metricValues?.[i]?.value;
+        if (value == null || !String(value).trim() || !Number.isFinite(Number(value))) throw Error("GA4の数値欠測 " + name);
+        row[name] = value;
       });
       rows.push(row);
     }
-    if (batch.length < PAGE_SIZE) break;
+    if (batch.length < PAGE_SIZE) {
+      if (res.data.rowCount != null && rows.length !== Number(res.data.rowCount)) throw Error("GA4の取得件数が不一致");
+      break;
+    }
   }
   return rows;
 }
 
+async function storeDetails(ga4Rows,week,snapshot) {
+    const { revenueCatalog } = await import("../../../packages/ops/src/metrics/revenue-catalog.ts");
+    const published = publishedRevenue(revenueCatalog(PROJECT_ROOT), ga4Rows, week);
+    if(process.argv.includes("--private-only")) {
+      const existing=await readPageRevenue(week,snapshot);
+      if(existing.length) {
+        if(existing.length!==published.length || existing.some((r,i)=>r.page_id!==published[i].page_id || r.page_views!==published[i].page_views || r.ad_impressions!==published[i].ad_impressions || Math.abs(r.revenue_yen-published[i].revenue_yen)>0.00011))throw Error("既存明細と不一致。上書きせず中止");
+        console.log("既存の非公開明細を照合済み");
+        return;
+      }
+    }
+    await savePageRevenue(week, snapshot, published);
+    console.log("公開ページ別の記録を非公開R2で照合済み");
+}
+
 async function main() {
+  if(process.argv.includes("--private-only") && process.argv.includes("--surfaces-only"))throw Error("取得モードの重複");
   const week = parseWeekArg();
   // AdSense の確定 7 日と同じ窓にする (AdSense の合計と照らせるように)
   const { periodStart, periodEnd } = resolvePeriods({ source: "adsense", week }).finalized7d;
@@ -85,13 +114,27 @@ async function main() {
   }
   const rows = buildPageTypeRows(ga4Rows);
   const surfaceRows = buildPageSurfaceRows(ga4Rows);
+  const snapshot = toCsv(surfaceRows, [...PAGE_SURFACE_FIELDS]);
+  // 検証・補完では確定済みの公開集計を一切更新しない。取得後の改訂があれば結合も止める。
+  if (process.argv.includes("--private-only")) {
+    const archived = readFileSync(join(outDir,PAGE_SURFACES_SNAPSHOT_FILE),"utf8").replaceAll("\r\n","\n");
+    if (archived !== snapshot) throw Error("掲載面の既存集計と不一致。補完を中止");
+    await storeDetails(ga4Rows,week,snapshot);
+    return;
+  }
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, PAGE_SURFACES_SNAPSHOT_FILE), toCsv(surfaceRows, [...PAGE_SURFACE_FIELDS]));
+  writeFileSync(join(outDir, PAGE_SURFACES_SNAPSHOT_FILE), snapshot);
   if (process.argv.includes("--surfaces-only")) {
     backfillSurfaceHistory(week, rows, surfaceRows);
     return;
   }
   writeFileSync(outPath, toCsv(rows, [...PAGE_TYPE_FIELDS]));
+  // 明細が欠測でも既存の種別・掲載面の記録を止めない。
+  try {
+    await storeDetails(ga4Rows,week,snapshot);
+  } catch {
+    console.warn("::warning title=Private page revenue::公開ページ索引・GA4明細・非公開R2の保存権限を確認してください");
+  }
   const total = rows.reduce((s, r) => s + Number(r.revenue_yen), 0);
   console.log(`[adsense-page-types] ${ga4Rows.length} ページ → ページ種別 ${rows.length} 行 (収益の合計 ¥${total.toFixed(0)})`);
 }
