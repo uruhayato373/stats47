@@ -420,3 +420,42 @@ test('７日連続の公開・翌朝と７日後・国内２期間を再現。�
     assert.ok(row.windows.every((w) => w.traffic?.sessions === 5));
   }
 });
+
+import { eveningCheck } from '../ig-pilot.cjs';
+test('当日夜に定期実行が来ない場合のみ起動可。開始済み、失敗、受付済み、前日分、下書きは再送しない', () => {
+  const s = slots[0],
+    day = s.entry.date;
+  const early = {
+    createdAt: day + 'T12:03:00+09:00',
+    startedAt: day + 'T12:05:00+09:00',
+    status: 'completed',
+    conclusion: 'success',
+  };
+  const check = (opts = {}) =>
+    eveningCheck({
+      day,
+      now: Date.parse(day + 'T20:15:00+09:00'),
+      slots: [s],
+      entries: [s.entry],
+      posted: false,
+      runs: [early],
+      ...opts,
+    });
+  assert.equal(check(), '未起動');
+  assert.match(
+    check({
+      runs: [{ ...early, startedAt: s.proposedAt, conclusion: 'failure' }],
+    }),
+    /起動済み/
+  );
+  assert.match(check({ runs: [{ ...early, status: 'queued' }] }), /実行中/);
+  assert.match(check({ runs: [] }), /履歴不明/);
+  assert.match(check({ posted: true }), /配信記録あり/);
+  assert.equal(check({ now: start(s) + 86400000 }), '確認時間外');
+  assert.equal(check({ slots: [], entries: [] }), '予約なし');
+  assert.throws(() => check({ entries: [s.entry, s.entry] }), /不一致/);
+  assert.throws(
+    () => check({ slots: [{ ...s, post: { ...s.post, status: 'draft' } }] }),
+    /未予約/
+  );
+});
