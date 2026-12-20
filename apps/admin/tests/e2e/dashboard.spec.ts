@@ -51,7 +51,7 @@ test("収益の判断から公開ページ・回遊・施策の実測を開け�
   await expect(page.getByRole("heading",{name:"公開ページ別の集客と収益",level:1})).toBeVisible();
   await page.goto("/site/page-audit?tab=impact");
   await expect(page.getByText("関連記事カードの表示とクリック",{exact:true})).toBeVisible();
-  await page.goto("/strategy/effects?id=ADSENSE-PLACEMENT-01");
+  await page.goto("/strategy/effects?id=RELATED-ARTICLES-EFFECT-01");
   await expect(page.getByRole("heading",{name:/^選んだ施策の判定記録/})).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
 });

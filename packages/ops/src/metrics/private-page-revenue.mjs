@@ -22,11 +22,11 @@ function identity(week, snapshot) {
     hash,
     currency: 'JPY',
     source: 'ga4',
-    version: 1,
+    version: 2,
   };
 }
 const key = ({ week, hash }) =>
-  'metrics/page-revenue/' + week + '/' + hash + '.json';
+  'metrics/page-revenue/v2/' + week + '/' + hash + '.json';
 function storage() {
   if (
     !process.env.R2_ACCESS_KEY_ID ||

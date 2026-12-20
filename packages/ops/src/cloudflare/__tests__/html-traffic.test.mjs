@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { collectHtml, trafficLines } from "../html-traffic.mjs";
-import { mapQueries, mapCpu } from "../route-cpu.mjs";
+import { mapQueries, mapCpu, legacyRankingQueries, legacyRankingCpu } from "../route-cpu.mjs";
 
 test("地図だけの CPU は trigger で識別し、UA や URL は保存しない", () => {
   const queries = mapQueries({ from: 0, to: 86400000 });
@@ -45,4 +45,16 @@ test("権限不足、空応答、上限到達はゼロと報告しない", async
     assert.doesNotMatch(JSON.stringify(html), /private/);
     assert.match(trafficLines({ html }).join("\n"), /国別 HTML は取得不能/);
   }
+});
+
+test("市区町村の旧URLの実測ゼロと未取得を区別する", () => {
+  const queries = legacyRankingQueries({ from: 0, to: 86400000 });
+  assert.deepEqual(queries.map(q => q.body.parameters.filters.slice(1).map(f => f.value)),
+    ["?page=", "?pref=", "?q="].map(part => ["stats47.jp/municipalities/ranking/", part]));
+  const count = { calculation: "count", aggregates: [{value: 0}] };
+  const cpu = { calculation: "sum($workers.cpuTimeMs)", aggregates: [{value: 0}] };
+  assert.deepEqual(legacyRankingCpu({
+    "legacy-page": { result: { calculations: [count, cpu] } },
+    "legacy-q": { result: { calculations: [count] } },
+  }), {page: {requests: 0, cpuMs: 0}, pref: null, q: null});
 });

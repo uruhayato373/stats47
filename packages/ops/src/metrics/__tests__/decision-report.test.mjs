@@ -97,3 +97,15 @@ test('索引に一致する公開パスだけをIDに変換。公開URLや任意
   await assert.rejects(readPageRevenue(week, 'source\n', store));
   await assert.rejects(savePageRevenue(week, 'source', [], store));
 });
+
+test('収益の照合対象に公開済みの県内ランキングと地図を含み、IDは重複しない', async () => {
+  const { tsImport } = await import('tsx/esm/api');
+  const { revenueCatalog } = await tsImport('../revenue-catalog.ts', import.meta.url);
+  const { fileURLToPath } = await import('node:url');
+  const pages = revenueCatalog(fileURLToPath(new URL('../../../../../', import.meta.url))).filter(p => p.published);
+  const extra = pages.filter(p => p.kind === 'route');
+  assert.ok(extra.some(p => p.href.startsWith('/municipalities/ranking/')));
+  assert.ok(extra.some(p => p.href.startsWith('/geo/')));
+  assert.ok(extra.every(p => !/[?#]/.test(p.href)));
+  assert.equal(new Set(pages.map(p => p.id)).size, pages.length);
+});
