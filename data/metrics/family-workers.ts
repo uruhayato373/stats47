@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const familyWorkers: MetricConfig = {
   "key": "family-workers",
   "title": "家族従業者数",
+  "subtitle": "国勢調査結果",
   "unit": "人",
   "category": "laborwage",
   "source": {

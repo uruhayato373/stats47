@@ -98,12 +98,36 @@
       "published": true
     },
     {
+      "id": "ranking:family-case-count-mediation",
+      "kind": "ranking",
+      "key": "family-case-count-mediation",
+      "title": "家事事件件数",
+      "href": "/ranking/family-case-count-mediation",
+      "published": false
+    },
+    {
+      "id": "ranking:family-case-count-total",
+      "kind": "ranking",
+      "key": "family-case-count-total",
+      "title": "家事事件件数",
+      "href": "/ranking/family-case-count-total",
+      "published": false
+    },
+    {
       "id": "ranking:family-workers",
       "kind": "ranking",
       "key": "family-workers",
       "title": "家族従業者数",
       "href": "/ranking/family-workers",
       "published": true
+    },
+    {
+      "id": "ranking:family-workers-employment-status-survey",
+      "kind": "ranking",
+      "key": "family-workers-employment-status-survey",
+      "title": "家族従業者数",
+      "href": "/ranking/family-workers-employment-status-survey",
+      "published": false
     },
     {
       "id": "ranking:farm-expenditure-avg-propensity-to-consume",
@@ -538,12 +562,44 @@
       "published": true
     },
     {
+      "id": "ranking:fire-dispatch-count-fire",
+      "kind": "ranking",
+      "key": "fire-dispatch-count-fire",
+      "title": "消防機関出動回数",
+      "href": "/ranking/fire-dispatch-count-fire",
+      "published": false
+    },
+    {
+      "id": "ranking:fire-dispatch-count-total",
+      "kind": "ranking",
+      "key": "fire-dispatch-count-total",
+      "title": "消防機関出動回数",
+      "href": "/ranking/fire-dispatch-count-total",
+      "published": false
+    },
+    {
       "id": "ranking:fire-dispatch-for-building-fire-count-per-100k",
       "kind": "ranking",
       "key": "fire-dispatch-for-building-fire-count-per-100k",
       "title": "火災のための消防機関出動回数",
       "href": "/ranking/fire-dispatch-for-building-fire-count-per-100k",
       "published": true
+    },
+    {
+      "id": "ranking:fire-dispatch-personnel-fire",
+      "kind": "ranking",
+      "key": "fire-dispatch-personnel-fire",
+      "title": "消防機関出動延人員",
+      "href": "/ranking/fire-dispatch-personnel-fire",
+      "published": false
+    },
+    {
+      "id": "ranking:fire-dispatch-personnel-total",
+      "kind": "ranking",
+      "key": "fire-dispatch-personnel-total",
+      "title": "消防機関出動延人員",
+      "href": "/ranking/fire-dispatch-personnel-total",
+      "published": false
     },
     {
       "id": "ranking:fire-earthquake-insurance-consumption-expenditure",
@@ -586,12 +642,28 @@
       "published": true
     },
     {
+      "id": "ranking:fire-insurance-claims-paid-amount-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-claims-paid-amount-1-year",
+      "title": "火災保険保険金支払金額",
+      "href": "/ranking/fire-insurance-claims-paid-amount-1-year",
+      "published": false
+    },
+    {
       "id": "ranking:fire-insurance-claims-paid-count",
       "kind": "ranking",
       "key": "fire-insurance-claims-paid-count",
       "title": "火災保険保険金支払件数",
       "href": "/ranking/fire-insurance-claims-paid-count",
       "published": true
+    },
+    {
+      "id": "ranking:fire-insurance-claims-paid-count-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-claims-paid-count-1-year",
+      "title": "火災保険保険金支払件数",
+      "href": "/ranking/fire-insurance-claims-paid-count-1-year",
+      "published": false
     },
     {
       "id": "ranking:fire-insurance-claims-received-per-1000-households",
@@ -618,12 +690,28 @@
       "published": true
     },
     {
+      "id": "ranking:fire-insurance-housing-general-claims-paid-amount-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-housing-general-claims-paid-amount-1-year",
+      "title": "火災保険住宅物件・一般物件保険金支払金額",
+      "href": "/ranking/fire-insurance-housing-general-claims-paid-amount-1-year",
+      "published": false
+    },
+    {
       "id": "ranking:fire-insurance-housing-general-claims-paid-count",
       "kind": "ranking",
       "key": "fire-insurance-housing-general-claims-paid-count",
       "title": "火災保険住宅物件・一般物件保険金支払件数",
       "href": "/ranking/fire-insurance-housing-general-claims-paid-count",
       "published": true
+    },
+    {
+      "id": "ranking:fire-insurance-housing-general-claims-paid-count-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-housing-general-claims-paid-count-1-year",
+      "title": "火災保険住宅物件・一般物件保険金支払件数",
+      "href": "/ranking/fire-insurance-housing-general-claims-paid-count-1-year",
+      "published": false
     },
     {
       "id": "ranking:fire-insurance-housing-general-new-contract-count",
@@ -650,6 +738,14 @@
       "published": true
     },
     {
+      "id": "ranking:fire-insurance-housing-general-new-contract-insured-amount-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-housing-general-new-contract-insured-amount-1-year",
+      "title": "火災保険住宅物件・一般物件新契約保険金額",
+      "href": "/ranking/fire-insurance-housing-general-new-contract-insured-amount-1-year",
+      "published": false
+    },
+    {
       "id": "ranking:fire-insurance-new-contract-count-1-year",
       "kind": "ranking",
       "key": "fire-insurance-new-contract-count-1-year",
@@ -664,6 +760,14 @@
       "title": "火災保険新契約保険金額",
       "href": "/ranking/fire-insurance-new-contract-insured-amount",
       "published": true
+    },
+    {
+      "id": "ranking:fire-insurance-new-contract-insured-amount-1-year",
+      "kind": "ranking",
+      "key": "fire-insurance-new-contract-insured-amount-1-year",
+      "title": "火災保険新契約保険金額",
+      "href": "/ranking/fire-insurance-new-contract-insured-amount-1-year",
+      "published": false
     },
     {
       "id": "ranking:fire-insurance-new-contracts",
@@ -1482,6 +1586,14 @@
       "published": true
     },
     {
+      "id": "ranking:food-poisoning-patients-annual",
+      "kind": "ranking",
+      "key": "food-poisoning-patients-annual",
+      "title": "食中毒患者数",
+      "href": "/ranking/food-poisoning-patients-annual",
+      "published": false
+    },
+    {
       "id": "ranking:food-retail-floor-area",
       "kind": "ranking",
       "key": "food-retail-floor-area",
@@ -1712,6 +1824,30 @@
       "title": "住民基本台帳人口（外国人）",
       "href": "/ranking/foreign-resident-population",
       "published": true
+    },
+    {
+      "id": "ranking:foreign-suspect-cases-disposed-count",
+      "kind": "ranking",
+      "key": "foreign-suspect-cases-disposed-count",
+      "title": "外国人被疑事件既済人員",
+      "href": "/ranking/foreign-suspect-cases-disposed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-suspect-cases-pending-count",
+      "kind": "ranking",
+      "key": "foreign-suspect-cases-pending-count",
+      "title": "外国人被疑事件未済人員",
+      "href": "/ranking/foreign-suspect-cases-pending-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-suspect-cases-received-count",
+      "kind": "ranking",
+      "key": "foreign-suspect-cases-received-count",
+      "title": "外国人被疑事件受理人員",
+      "href": "/ranking/foreign-suspect-cases-received-count",
+      "published": false
     },
     {
       "id": "ranking:foreign-worker-count",
@@ -2914,6 +3050,14 @@
       "published": true
     },
     {
+      "id": "ranking:general-hospital-assistant-nurses-hospital-report",
+      "kind": "ranking",
+      "key": "general-hospital-assistant-nurses-hospital-report",
+      "title": "一般病院准看護師数",
+      "href": "/ranking/general-hospital-assistant-nurses-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:general-hospital-avg-length-of-stay",
       "kind": "ranking",
       "key": "general-hospital-avg-length-of-stay",
@@ -3474,6 +3618,14 @@
       "published": true
     },
     {
+      "id": "ranking:general-hospital-nurses-hospital-report",
+      "kind": "ranking",
+      "key": "general-hospital-nurses-hospital-report",
+      "title": "一般病院看護師数",
+      "href": "/ranking/general-hospital-nurses-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:general-hospital-nurses-per-100-beds",
       "kind": "ranking",
       "key": "general-hospital-nurses-per-100-beds",
@@ -3584,6 +3736,14 @@
       "title": "各種商品小売店数",
       "href": "/ranking/general-merchandise-store-count",
       "published": true
+    },
+    {
+      "id": "ranking:general-passport-issuance-count",
+      "kind": "ranking",
+      "key": "general-passport-issuance-count",
+      "title": "一般旅券発行件数",
+      "href": "/ranking/general-passport-issuance-count",
+      "published": false
     },
     {
       "id": "ranking:general-perinatal-center-count",
@@ -3890,11 +4050,35 @@
       "published": true
     },
     {
+      "id": "ranking:goods-services-net-exports-imports-nominal-h23",
+      "kind": "ranking",
+      "key": "goods-services-net-exports-imports-nominal-h23",
+      "title": "財貨・サービスの移出入（純）",
+      "href": "/ranking/goods-services-net-exports-imports-nominal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:goods-services-net-exports-imports-nominal-h27",
       "kind": "ranking",
       "key": "goods-services-net-exports-imports-nominal-h27",
       "title": "財貨・サービスの移出入（純）",
       "href": "/ranking/goods-services-net-exports-imports-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:government-final-consumption-expenditure-nominal-h23",
+      "kind": "ranking",
+      "key": "government-final-consumption-expenditure-nominal-h23",
+      "title": "政府最終消費支出",
+      "href": "/ranking/government-final-consumption-expenditure-nominal-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:government-final-consumption-expenditure-real-h23",
+      "kind": "ranking",
+      "key": "government-final-consumption-expenditure-real-h23",
+      "title": "政府最終消費支出",
+      "href": "/ranking/government-final-consumption-expenditure-real-h23",
       "published": false
     },
     {
@@ -4050,6 +4234,14 @@
       "published": true
     },
     {
+      "id": "ranking:greenhouse-gas-calculated-emissions",
+      "kind": "ranking",
+      "key": "greenhouse-gas-calculated-emissions",
+      "title": "温室効果ガス算定排出量",
+      "href": "/ranking/greenhouse-gas-calculated-emissions",
+      "published": false
+    },
+    {
       "id": "ranking:greenway-area",
       "kind": "ranking",
       "key": "greenway-area",
@@ -4066,11 +4258,27 @@
       "published": true
     },
     {
+      "id": "ranking:gross-capital-formation-nominal-h23",
+      "kind": "ranking",
+      "key": "gross-capital-formation-nominal-h23",
+      "title": "県内総資本形成",
+      "href": "/ranking/gross-capital-formation-nominal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-capital-formation-nominal-h27",
       "kind": "ranking",
       "key": "gross-capital-formation-nominal-h27",
       "title": "県内総資本形成",
       "href": "/ranking/gross-capital-formation-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-capital-formation-real-h23",
+      "kind": "ranking",
+      "key": "gross-capital-formation-real-h23",
+      "title": "県内総資本形成",
+      "href": "/ranking/gross-capital-formation-real-h23",
       "published": false
     },
     {
@@ -4082,6 +4290,14 @@
       "published": false
     },
     {
+      "id": "ranking:gross-fixed-capital-formation-nominal-h23",
+      "kind": "ranking",
+      "key": "gross-fixed-capital-formation-nominal-h23",
+      "title": "総固定資本形成",
+      "href": "/ranking/gross-fixed-capital-formation-nominal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-fixed-capital-formation-nominal-h27",
       "kind": "ranking",
       "key": "gross-fixed-capital-formation-nominal-h27",
@@ -4090,11 +4306,43 @@
       "published": false
     },
     {
+      "id": "ranking:gross-fixed-capital-formation-real-h23",
+      "kind": "ranking",
+      "key": "gross-fixed-capital-formation-real-h23",
+      "title": "総固定資本形成",
+      "href": "/ranking/gross-fixed-capital-formation-real-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-fixed-capital-formation-real-h27",
       "kind": "ranking",
       "key": "gross-fixed-capital-formation-real-h27",
       "title": "総固定資本形成",
       "href": "/ranking/gross-fixed-capital-formation-real-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-expenditure-nominal-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-expenditure-nominal-h23",
+      "title": "県内総生産（支出側）",
+      "href": "/ranking/gross-prefectural-expenditure-nominal-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-expenditure-real-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-expenditure-real-h23",
+      "title": "県内総生産（支出側）",
+      "href": "/ranking/gross-prefectural-expenditure-real-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-expenditure-real-h27",
+      "kind": "ranking",
+      "key": "gross-prefectural-expenditure-real-h27",
+      "title": "県内総生産（支出側）",
+      "href": "/ranking/gross-prefectural-expenditure-real-h27",
       "published": false
     },
     {
@@ -4130,11 +4378,27 @@
       "published": true
     },
     {
+      "id": "ranking:gross-prefectural-income-nominal-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-income-nominal-h23",
+      "title": "県民総所得",
+      "href": "/ranking/gross-prefectural-income-nominal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-income-nominal-h27",
       "kind": "ranking",
       "key": "gross-prefectural-income-nominal-h27",
       "title": "県民総所得",
       "href": "/ranking/gross-prefectural-income-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-accommodation-food-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-accommodation-food-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-accommodation-food-h23",
       "published": false
     },
     {
@@ -4146,6 +4410,14 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-agriculture-forestry-fisheries-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-agriculture-forestry-fisheries-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-agriculture-forestry-fisheries-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-agriculture-forestry-fisheries-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-agriculture-forestry-fisheries-h27",
@@ -4154,11 +4426,27 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-agriculture-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-agriculture-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-agriculture-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-agriculture-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-agriculture-h27",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-agriculture-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-construction-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-construction-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-construction-h23",
       "published": false
     },
     {
@@ -4202,6 +4490,14 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-finance-insurance-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-finance-insurance-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-finance-insurance-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-finance-insurance-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-finance-insurance-h27",
@@ -4210,11 +4506,27 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-fisheries-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-fisheries-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-fisheries-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-fisheries-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-fisheries-h27",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-fisheries-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-forestry-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-forestry-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-forestry-h23",
       "published": false
     },
     {
@@ -4258,6 +4570,14 @@
       "published": true
     },
     {
+      "id": "ranking:gross-prefectural-product-health-social-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-health-social-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-health-social-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-health-social-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-health-social-h27",
@@ -4274,12 +4594,28 @@
       "published": true
     },
     {
+      "id": "ranking:gross-prefectural-product-information-communication-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-information-communication-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-information-communication-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-information-communication-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-information-communication-h27",
       "title": "情報通信業の県内総生産額",
       "href": "/ranking/gross-prefectural-product-information-communication-h27",
       "published": true
+    },
+    {
+      "id": "ranking:gross-prefectural-product-manufacturing-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-manufacturing-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-manufacturing-h23",
+      "published": false
     },
     {
       "id": "ranking:gross-prefectural-product-manufacturing-h27",
@@ -4290,11 +4626,43 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-mining-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-mining-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-mining-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-mining-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-mining-h27",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-mining-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-other-services-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-other-services-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-other-services-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-other-services-h27",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-other-services-h27",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-other-services-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-primary-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-primary-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-primary-h23",
       "published": false
     },
     {
@@ -4338,11 +4706,27 @@
       "published": false
     },
     {
+      "id": "ranking:gross-prefectural-product-real-estate-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-real-estate-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-real-estate-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-real-estate-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-real-estate-h27",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-real-estate-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-secondary-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-secondary-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-secondary-h23",
       "published": false
     },
     {
@@ -4362,6 +4746,14 @@
       "published": true
     },
     {
+      "id": "ranking:gross-prefectural-product-tertiary-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-tertiary-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-tertiary-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-tertiary-industry-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-tertiary-industry-h27",
@@ -4378,11 +4770,35 @@
       "published": true
     },
     {
+      "id": "ranking:gross-prefectural-product-transport-postal-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-transport-postal-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-transport-postal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:gross-prefectural-product-transport-postal-h27",
       "kind": "ranking",
       "key": "gross-prefectural-product-transport-postal-h27",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-transport-postal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-utilities-waste-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-utilities-waste-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-utilities-waste-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:gross-prefectural-product-wholesale-retail-h23",
+      "kind": "ranking",
+      "key": "gross-prefectural-product-wholesale-retail-h23",
+      "title": "県内総生産額",
+      "href": "/ranking/gross-prefectural-product-wholesale-retail-h23",
       "published": false
     },
     {
@@ -5842,6 +6258,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-assistant-nurses-hospital-report",
+      "kind": "ranking",
+      "key": "hospital-assistant-nurses-hospital-report",
+      "title": "病院准看護師数",
+      "href": "/ranking/hospital-assistant-nurses-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-bed-count",
       "kind": "ranking",
       "key": "hospital-bed-count",
@@ -5962,6 +6386,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-nurses-hospital-report",
+      "kind": "ranking",
+      "key": "hospital-nurses-hospital-report",
+      "title": "病院看護師数",
+      "href": "/ranking/hospital-nurses-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-pharmacist-count",
       "kind": "ranking",
       "key": "hospital-pharmacist-count",
@@ -6048,6 +6480,14 @@
       "title": "世帯主収入",
       "href": "/ranking/household-head-income-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:household-head-income-worker-households-national-household-survey",
+      "kind": "ranking",
+      "key": "household-head-income-worker-households-national-household-survey",
+      "title": "世帯主収入",
+      "href": "/ranking/household-head-income-worker-households-national-household-survey",
+      "published": false
     },
     {
       "id": "ranking:household-head-income-worker-households-per-month",
@@ -6402,6 +6842,14 @@
       "published": true
     },
     {
+      "id": "ranking:housing-demolition-count",
+      "kind": "ranking",
+      "key": "housing-demolition-count",
+      "title": "除却住宅戸数",
+      "href": "/ranking/housing-demolition-count",
+      "published": false
+    },
+    {
       "id": "ranking:housing-expenditure-multi-person-households-kakei",
       "kind": "ranking",
       "key": "housing-expenditure-multi-person-households-kakei",
@@ -6496,6 +6944,30 @@
       "title": "住宅・土地のための負債割合",
       "href": "/ranking/housing-land-liabilities-ratio-multi-person-households",
       "published": true
+    },
+    {
+      "id": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "kind": "ranking",
+      "key": "housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "title": "住宅・土地のための負債",
+      "href": "/ranking/housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:housing-land-liabilities-worker-households-national-household-survey",
+      "kind": "ranking",
+      "key": "housing-land-liabilities-worker-households-national-household-survey",
+      "title": "住宅・土地のための負債",
+      "href": "/ranking/housing-land-liabilities-worker-households-national-household-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:housing-loss-count",
+      "kind": "ranking",
+      "key": "housing-loss-count",
+      "title": "滅失住宅戸数",
+      "href": "/ranking/housing-loss-count",
+      "published": false
     },
     {
       "id": "ranking:housing-materials-group-consumption-expenditure",
@@ -6664,6 +7136,14 @@
       "title": "訪日外国人の都道府県別訪問者数",
       "href": "/ranking/inbound-visitors-by-destination",
       "published": true
+    },
+    {
+      "id": "ranking:income-from-outside-prefecture-nominal-h23",
+      "kind": "ranking",
+      "key": "income-from-outside-prefecture-nominal-h23",
+      "title": "県外からの所得",
+      "href": "/ranking/income-from-outside-prefecture-nominal-h23",
+      "published": false
     },
     {
       "id": "ranking:income-from-outside-prefecture-real",
@@ -7362,11 +7842,35 @@
       "published": true
     },
     {
+      "id": "ranking:inventory-change-nominal-h23",
+      "kind": "ranking",
+      "key": "inventory-change-nominal-h23",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-nominal-h23",
+      "published": false
+    },
+    {
       "id": "ranking:inventory-change-nominal-h27",
       "kind": "ranking",
       "key": "inventory-change-nominal-h27",
       "title": "在庫変動",
       "href": "/ranking/inventory-change-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:inventory-change-real-h23",
+      "kind": "ranking",
+      "key": "inventory-change-real-h23",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-real-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:inventory-change-real-h27",
+      "kind": "ranking",
+      "key": "inventory-change-real-h27",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-real-h27",
       "published": false
     },
     {
@@ -7442,12 +7946,100 @@
       "published": true
     },
     {
+      "id": "ranking:japan-health-insurance-society-benefit-amount",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-dependents-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-dependents-count",
+      "title": "全国健康保険協会管掌健康保険被扶養者数",
+      "href": "/ranking/japan-health-insurance-society-dependents-count",
+      "published": false
+    },
+    {
       "id": "ranking:japan-health-insurance-society-enrollees-per-1000",
       "kind": "ranking",
       "key": "japan-health-insurance-society-enrollees-per-1000",
       "title": "全国保険協会管掌健康保険加入者数",
       "href": "/ranking/japan-health-insurance-society-enrollees-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-establishment-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-establishment-count",
+      "title": "全国健康保険協会管掌健康保険事業所数",
+      "href": "/ranking/japan-health-insurance-society-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-insured-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-insured-count",
+      "title": "全国健康保険協会管掌健康保険被保険者数",
+      "href": "/ranking/japan-health-insurance-society-insured-count",
+      "published": false
     },
     {
       "id": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
@@ -7464,6 +8056,14 @@
       "title": "全国保険協会管掌健康保険医療費",
       "href": "/ranking/japan-health-insurance-society-medical-expense-insured-per-person",
       "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-medical-expense-per-person-total",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-medical-expense-per-person-total",
+      "title": "全国健康保険協会管掌健康保険1人当たり医療費",
+      "href": "/ranking/japan-health-insurance-society-medical-expense-per-person-total",
+      "published": false
     },
     {
       "id": "ranking:japan-health-insurance-society-visit-rate-dependents-per-1000",
@@ -8258,6 +8858,14 @@
       "published": true
     },
     {
+      "id": "ranking:juvenile-protection-case-new-received-count",
+      "kind": "ranking",
+      "key": "juvenile-protection-case-new-received-count",
+      "title": "少年保護事件新受入人員",
+      "href": "/ranking/juvenile-protection-case-new-received-count",
+      "published": false
+    },
+    {
       "id": "ranking:juvenile-serious-crime-arrestees",
       "kind": "ranking",
       "key": "juvenile-serious-crime-arrestees",
@@ -8664,6 +9272,22 @@
       "title": "労政費",
       "href": "/ranking/labor-administration-expenses-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:labor-dispute-lost-working-days",
+      "kind": "ranking",
+      "key": "labor-dispute-lost-working-days",
+      "title": "労働損失日数",
+      "href": "/ranking/labor-dispute-lost-working-days",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-dispute-participants-count",
+      "kind": "ranking",
+      "key": "labor-dispute-participants-count",
+      "title": "争議行為参加人員",
+      "href": "/ranking/labor-dispute-participants-count",
+      "published": false
     },
     {
       "id": "ranking:labor-expenditure-ratio-pref-finance",
@@ -9192,6 +9816,22 @@
       "title": "平均余命",
       "href": "/ranking/life-expectancy-at-birth-male",
       "published": true
+    },
+    {
+      "id": "ranking:life-insurance-two-or-more-person-households-national-household-survey",
+      "kind": "ranking",
+      "key": "life-insurance-two-or-more-person-households-national-household-survey",
+      "title": "生命保険など",
+      "href": "/ranking/life-insurance-two-or-more-person-households-national-household-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:life-insurance-worker-households-national-household-survey",
+      "kind": "ranking",
+      "key": "life-insurance-worker-households-national-household-survey",
+      "title": "生命保険など",
+      "href": "/ranking/life-insurance-worker-households-national-household-survey",
+      "published": false
     },
     {
       "id": "ranking:lifelong-learning-corporation-count",
@@ -10850,6 +11490,14 @@
       "published": true
     },
     {
+      "id": "ranking:mental-health-consultation-persons-count",
+      "kind": "ranking",
+      "key": "mental-health-consultation-persons-count",
+      "title": "精神保健福祉相談、デイ・ケア、訪問指導実人員",
+      "href": "/ranking/mental-health-consultation-persons-count",
+      "published": false
+    },
+    {
       "id": "ranking:mental-health-expenses-prefecture",
       "kind": "ranking",
       "key": "mental-health-expenses-prefecture",
@@ -11226,6 +11874,14 @@
       "published": true
     },
     {
+      "id": "ranking:mobile-phone-phs-contract-count",
+      "kind": "ranking",
+      "key": "mobile-phone-phs-contract-count",
+      "title": "携帯電話・PHS契約数",
+      "href": "/ranking/mobile-phone-phs-contract-count",
+      "published": false
+    },
+    {
       "id": "ranking:mochi-consumption-expenditure",
       "kind": "ranking",
       "key": "mochi-consumption-expenditure",
@@ -11296,6 +11952,14 @@
       "title": "年極・月極駐車場借料消費支出額",
       "href": "/ranking/monthly-parking-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:monthly-working-days",
+      "kind": "ranking",
+      "key": "monthly-working-days",
+      "title": "労働日数",
+      "href": "/ranking/monthly-working-days",
+      "published": false
     },
     {
       "id": "ranking:moped-count",
@@ -12232,6 +12896,22 @@
       "title": "土地家屋借金純減率",
       "href": "/ranking/net-decrease-rate-land-house-loans-worker-households",
       "published": true
+    },
+    {
+      "id": "ranking:net-exports-imports-discrepancy-real-h23",
+      "kind": "ranking",
+      "key": "net-exports-imports-discrepancy-real-h23",
+      "title": "財貨・サービスの移出入（純）・統計上の不突合・開差",
+      "href": "/ranking/net-exports-imports-discrepancy-real-h23",
+      "published": false
+    },
+    {
+      "id": "ranking:net-exports-imports-discrepancy-real-h27",
+      "kind": "ranking",
+      "key": "net-exports-imports-discrepancy-real-h27",
+      "title": "財貨・サービスの移出入（純）・統計上の不突合・開差",
+      "href": "/ranking/net-exports-imports-discrepancy-real-h27",
+      "published": false
     },
     {
       "id": "ranking:net-increase-rate-deposits-worker-households",
@@ -13384,6 +14064,14 @@
       "title": "介護老人福祉施設数",
       "href": "/ranking/nursing-welfare-facility-count-per-100k-65plus",
       "published": true
+    },
+    {
+      "id": "ranking:nutrition-guidance-persons-count",
+      "kind": "ranking",
+      "key": "nutrition-guidance-persons-count",
+      "title": "健康増進（栄養指導）被指導延人員",
+      "href": "/ranking/nutrition-guidance-persons-count",
+      "published": false
     }
   ]
 }

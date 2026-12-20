@@ -5,6 +5,7 @@ export const generalHospitalNurseCount: MetricConfig = {
   "isActive": true,
   "key": "general-hospital-nurse-count",
   "title": "一般病院看護師数",
+  "subtitle": "医療施設調査",
   "unit": "人",
   "category": "socialsecurity",
   "source": {

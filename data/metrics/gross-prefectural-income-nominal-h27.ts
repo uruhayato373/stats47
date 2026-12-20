@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const grossPrefecturalIncomeNominalH27: MetricConfig = {
   "key": "gross-prefectural-income-nominal-h27",
   "title": "県民総所得",
+  "subtitle": "名目・平成27年基準",
   "unit": "百万円",
   "category": "economy",
   "source": {

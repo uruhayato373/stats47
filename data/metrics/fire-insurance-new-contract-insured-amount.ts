@@ -5,6 +5,7 @@ export const fireInsuranceNewContractInsuredAmount: MetricConfig = {
   "isActive": true,
   "key": "fire-insurance-new-contract-insured-amount",
   "title": "火災保険新契約保険金額",
+  "subtitle": "すべての保険期間",
   "unit": "百万円",
   "category": "safetyenvironment",
   "source": {

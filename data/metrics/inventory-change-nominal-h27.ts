@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const inventoryChangeNominalH27: MetricConfig = {
   "key": "inventory-change-nominal-h27",
   "title": "在庫変動",
+  "subtitle": "名目・平成27年基準",
   "unit": "百万円",
   "category": "economy",
   "source": {

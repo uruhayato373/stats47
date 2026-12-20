@@ -1,41 +1,58 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T03:29:27.631Z",
-  "masterSurveyCount": 166,
+  "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 4886,
-    "activeMetrics": 4741,
-    "applicableMetrics": 4769,
-    "activeApplicableMetrics": 4626,
-    "notApplicable": 117,
-    "activeNotApplicable": 115,
-    "resolved": 4769,
+    "metrics": 5035,
+    "activeMetrics": 4890,
+    "applicableMetrics": 4882,
+    "activeApplicableMetrics": 4739,
+    "notApplicable": 153,
+    "activeNotApplicable": 151,
+    "resolved": 4882,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4626,
+    "activeResolved": 4739,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
+      "administrative-case-count",
       "business-closure-establishments",
       "business-closure-rate",
       "business-opening-base-establishments",
       "business-opening-establishments",
       "business-opening-rate",
+      "cable-television-subscribing-households",
+      "certified-child-center-count-integrated",
+      "certified-child-center-count-kindergarten-type",
+      "certified-child-center-count-local-discretion-type",
+      "certified-child-center-count-nursery-type",
+      "certified-child-center-count-total",
       "certified-childcare-center-count-per-100k-0-5",
       "church-count",
+      "civil-case-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
       "domestic-violence-consultations",
+      "family-case-count-mediation",
+      "family-case-count-total",
       "fire-department-dispatch-count-per-100-thousand-people",
       "fire-department-member-count-per-100-thousand-people",
       "fire-department-pump-car-count-per-100-thousand-people",
       "fire-department-water-count-per-100-thousand-people",
+      "fire-dispatch-count-fire",
+      "fire-dispatch-count-total",
       "fire-dispatch-for-building-fire-count-per-100k",
+      "fire-dispatch-personnel-fire",
+      "fire-dispatch-personnel-total",
       "fishing-port-count-ksj",
       "fit-fip-installed-capacity",
       "fit-fip-new-approved-installed-capacity",
       "fit-transition-installed-capacity",
       "foreign-employing-establishment-count",
+      "foreign-suspect-cases-disposed-count",
+      "foreign-suspect-cases-pending-count",
+      "foreign-suspect-cases-received-count",
       "foreign-worker-count",
       "furusato-donation-amount-prefecture",
       "furusato-donation-count-prefecture",
@@ -44,7 +61,9 @@
       "furusato-return-gift-shipping-cost-prefecture",
       "furusato-tax-deduction-municipal-prefecture",
       "furusato-tax-deduction-prefectural-prefecture",
+      "general-passport-issuance-count",
       "general-perinatal-center-count",
+      "greenhouse-gas-calculated-emissions",
       "health-checkup-blood-pressure-medication-rate",
       "health-checkup-breakfast-skipping-rate",
       "health-checkup-daily-activity-rate",
@@ -66,7 +85,20 @@
       "individual-evacuation-plan-coverage-rate",
       "individual-evacuation-plan-covered-persons",
       "individual-evacuation-plan-listed-persons",
+      "japan-health-insurance-society-benefit-amount",
+      "japan-health-insurance-society-benefit-amount-medical-fee",
+      "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "japan-health-insurance-society-benefit-count",
+      "japan-health-insurance-society-benefit-count-medical-fee",
+      "japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "japan-health-insurance-society-dependents-count",
       "japan-health-insurance-society-enrollees-per-1000",
+      "japan-health-insurance-society-establishment-count",
+      "japan-health-insurance-society-insured-count",
+      "japan-health-insurance-society-medical-expense-per-person-total",
+      "juvenile-protection-case-new-received-count",
       "landslide-special-warning-zone-count",
       "landslide-warning-zone-count",
       "landslip-special-warning-zone-count",
@@ -74,6 +106,7 @@
       "low-elevation-population-ratio-5m",
       "metabolic-syndrome-prevalence-among-checkup-recipients",
       "mobile-phone-contract-count-per-1000",
+      "mobile-phone-phs-contract-count",
       "municipality-count",
       "national-treasure-count",
       "natural-disaster-deaths",
@@ -93,6 +126,9 @@
       "pm25-general-station-compliance-rate",
       "pm25-general-station-count",
       "pm25-valid-general-station-count",
+      "pollution-complaint-handled-count",
+      "pollution-complaint-received-typical-7-count",
+      "pollution-complaint-resolved-count",
       "pollution-complaints-received-per-100k",
       "prefectural-auto-environment-tax-application-count",
       "prefectural-auto-environment-tax-online-application-count",
@@ -145,6 +181,7 @@
       "air-pollution-control-law-status": 3,
       "area-survey": 6,
       "boj-statistics": 6,
+      "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 42,
       "census": 430,
@@ -165,7 +202,7 @@
       "electricity-business-statistics": 3,
       "emergency-rescue-status": 11,
       "employment-insurance-annual-report": 14,
-      "employment-structure-survey": 45,
+      "employment-structure-survey": 46,
       "employment-trends-survey": 1,
       "establishment-enterprise-census": 42,
       "factory-location-survey": 3,
@@ -176,6 +213,7 @@
       "fishery-census": 10,
       "fixed-asset-tax-land-statistics": 12,
       "flood-statistics": 9,
+      "food-poisoning-statistics": 1,
       "foreign-residents-statistics": 23,
       "forestry-output-statistics": 3,
       "forestry-statistics-handbook": 2,
@@ -184,18 +222,19 @@
       "health-admin-report": 57,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
-      "hospital-report": 10,
-      "household-survey": 83,
+      "hospital-report": 16,
+      "household-survey": 85,
       "housing-finance-user-survey": 1,
       "housing-land-survey": 278,
-      "housing-starts-statistics": 25,
+      "housing-starts-statistics": 26,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
-      "insurance-rate-org-statistics": 33,
+      "insurance-rate-org-statistics": 39,
       "japan-post-statistics": 10,
       "job-placement-statistics": 19,
       "junior-high-athletics-membership-survey": 10,
       "kakei-chousa": 853,
+      "labor-dispute-statistics": 2,
       "labor-market-annual": 26,
       "late-elderly-medical-annual-report": 4,
       "life-insurance-business-statistics": 9,
@@ -217,14 +256,16 @@
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
       "mlit-ksj": 4,
+      "monthly-labour-survey": 1,
       "motor-vehicle-transport-statistics": 4,
+      "motor-vehicle-transport-survey": 2,
       "municipal-settlement-survey": 98,
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
       "national-health-insurance-annual-report": 11,
       "national-health-nutrition-survey": 9,
-      "national-household-survey": 158,
+      "national-household-survey": 167,
       "national-medical-expenditure": 7,
       "natural-conservation-area-data": 1,
       "natural-park-area": 6,
@@ -232,7 +273,7 @@
       "nta-annual-statistics": 10,
       "passenger-regional-flow-survey": 4,
       "patent-administration-annual-report": 7,
-      "patient-survey": 28,
+      "patient-survey": 56,
       "pension-insurance-annual-report": 14,
       "petroleum-sales-statistics": 1,
       "physician-survey": 20,
@@ -242,14 +283,16 @@
       "population-research": 2,
       "port-statistics": 9,
       "poverty-self-reliance-support-status-survey": 1,
-      "prefectural-accounts": 30,
+      "prefectural-accounts": 71,
       "prefectural-energy-consumption-statistics": 6,
       "prefectural-food-self-sufficiency": 1,
       "prefectural-land-price-survey": 7,
       "prefectural-settlement-survey": 127,
       "public-assistance-survey": 40,
       "public-facilities-status-survey": 6,
-      "regional-health-promotion-report": 49,
+      "regional-child-welfare-business-survey": 2,
+      "regional-health-promotion-report": 51,
+      "religious-yearbook": 6,
       "resident-registry-migration-report": 12,
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
@@ -2527,7 +2570,7 @@
     },
     {
       "surveyId": "building-demolition-statistics",
-      "rankingCount": 0,
+      "rankingCount": 3,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -2940,7 +2983,7 @@
     },
     {
       "surveyId": "employment-structure-survey",
-      "rankingCount": 45,
+      "rankingCount": 46,
       "themeKeys": [
         "childcare-services",
         "daily-time-use",
@@ -3070,7 +3113,7 @@
     },
     {
       "surveyId": "food-poisoning-statistics",
-      "rankingCount": 0,
+      "rankingCount": 1,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -3157,7 +3200,7 @@
     },
     {
       "surveyId": "hospital-report",
-      "rankingCount": 10,
+      "rankingCount": 16,
       "themeKeys": [],
       "blogSlugs": [
         "average-length-of-stay-prefecture-gap",
@@ -3166,7 +3209,7 @@
     },
     {
       "surveyId": "household-survey",
-      "rankingCount": 83,
+      "rankingCount": 85,
       "themeKeys": [
         "education-culture",
         "household-assets-debt",
@@ -3242,7 +3285,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 25,
+      "rankingCount": 26,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -3280,7 +3323,7 @@
     },
     {
       "surveyId": "insurance-rate-org-statistics",
-      "rankingCount": 33,
+      "rankingCount": 39,
       "themeKeys": [],
       "blogSlugs": [
         "safe-driving-5-features",
@@ -3745,6 +3788,12 @@
       ]
     },
     {
+      "surveyId": "labor-dispute-statistics",
+      "rankingCount": 2,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "labor-market-annual",
       "rankingCount": 26,
       "themeKeys": [
@@ -4071,12 +4120,24 @@
       ]
     },
     {
+      "surveyId": "monthly-labour-survey",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "motor-vehicle-transport-statistics",
       "rankingCount": 4,
       "themeKeys": [
         "geographic-access",
         "regional-transport"
       ],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "motor-vehicle-transport-survey",
+      "rankingCount": 2,
+      "themeKeys": [],
       "blogSlugs": []
     },
     {
@@ -4143,7 +4204,7 @@
     },
     {
       "surveyId": "national-household-survey",
-      "rankingCount": 158,
+      "rankingCount": 167,
       "themeKeys": [
         "communication-access",
         "consumer-prices",
@@ -4262,7 +4323,7 @@
     },
     {
       "surveyId": "patient-survey",
-      "rankingCount": 28,
+      "rankingCount": 56,
       "themeKeys": [
         "disability-support",
         "healthcare"
@@ -4438,7 +4499,7 @@
     },
     {
       "surveyId": "prefectural-accounts",
-      "rankingCount": 30,
+      "rankingCount": 71,
       "themeKeys": [
         "information-industry",
         "local-economy",
@@ -4576,13 +4637,13 @@
     },
     {
       "surveyId": "regional-child-welfare-business-survey",
-      "rankingCount": 0,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": []
     },
     {
       "surveyId": "regional-health-promotion-report",
-      "rankingCount": 49,
+      "rankingCount": 51,
       "themeKeys": [
         "health-checkups",
         "healthcare"
@@ -4594,7 +4655,7 @@
     },
     {
       "surveyId": "religious-yearbook",
-      "rankingCount": 0,
+      "rankingCount": 6,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -4731,6 +4792,12 @@
     },
     {
       "surveyId": "school-ict-environment-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "service-industry-dynamics-survey",
       "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []

@@ -5,6 +5,7 @@ export const psychiatricHospitalAssistantNurseCount: MetricConfig = {
   "isActive": true,
   "key": "psychiatric-hospital-assistant-nurse-count",
   "title": "精神科病院准看護師数",
+  "subtitle": "医療施設調査",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
