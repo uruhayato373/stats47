@@ -7,8 +7,8 @@ export interface ChartLegendItem {
   key?: string;
   label: string;
   color: string;
-  /** 色見本の形 (既定は四角。線の地図は line、廃止した線などの点線は dashed-line) */
-  marker?: "square" | "line" | "dashed-line";
+  /** 色見本の形 (既定は四角。線の地図は line、基準の破線などは dashed-line、2 本目の基準の点線は dotted-line) */
+  marker?: "square" | "line" | "dashed-line" | "dotted-line";
   /** 色見本の濃さ (図の線・面を薄く描くときに合わせる) */
   opacity?: number;
   /** 右端に出す値 (layout="list" のときだけ) */
@@ -63,10 +63,10 @@ const MARKER_CLASS = {
 } as const;
 
 function Marker({ item, layout }: { item: ChartLegendItem; layout: ChartLegendLayout }) {
-  if (item.marker === "dashed-line") {
+  if (item.marker === "dashed-line" || item.marker === "dotted-line") {
     return (
       <span
-        className="inline-block w-4 shrink-0 border-t-2 border-dashed"
+        className={cn("inline-block w-4 shrink-0 border-t-2", item.marker === "dotted-line" ? "border-dotted" : "border-dashed")}
         style={{ borderColor: item.color, opacity: item.opacity }}
         aria-hidden="true"
       />

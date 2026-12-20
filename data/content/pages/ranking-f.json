@@ -394,6 +394,14 @@
       "published": true
     },
     {
+      "id": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
+      "kind": "ranking",
+      "key": "financial-liabilities-balance-worker-households-two-or-more-person",
+      "title": "金融負債残高",
+      "href": "/ranking/financial-liabilities-balance-worker-households-two-or-more-person",
+      "published": false
+    },
+    {
       "id": "ranking:financial-literacy-correct-rate",
       "kind": "ranking",
       "key": "financial-literacy-correct-rate",
@@ -1024,6 +1032,14 @@
       "title": "固定資産税",
       "href": "/ranking/fixed-asset-tax-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:fixed-asset-tax-prefectural",
+      "kind": "ranking",
+      "key": "fixed-asset-tax-prefectural",
+      "title": "固定資産税",
+      "href": "/ranking/fixed-asset-tax-prefectural",
+      "published": false
     },
     {
       "id": "ranking:flavor-seasoning-consumption-expenditure",
@@ -3418,6 +3434,14 @@
       "published": true
     },
     {
+      "id": "ranking:general-hospital-dentists-full-time-hospital-report",
+      "kind": "ranking",
+      "key": "general-hospital-dentists-full-time-hospital-report",
+      "title": "一般病院歯科医師数",
+      "href": "/ranking/general-hospital-dentists-full-time-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:general-hospital-full-time-doctors-per-100-beds",
       "kind": "ranking",
       "key": "general-hospital-full-time-doctors-per-100-beds",
@@ -3488,6 +3512,14 @@
       "title": "一般病院医師数",
       "href": "/ranking/general-hospital-physician-count-fulltime",
       "published": true
+    },
+    {
+      "id": "ranking:general-hospital-physicians-full-time-hospital-report",
+      "kind": "ranking",
+      "key": "general-hospital-physicians-full-time-hospital-report",
+      "title": "一般病院医師数",
+      "href": "/ranking/general-hospital-physicians-full-time-hospital-report",
+      "published": false
     },
     {
       "id": "ranking:general-household-members",
@@ -5914,6 +5946,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-dentists-full-time-hospital-report",
+      "kind": "ranking",
+      "key": "hospital-dentists-full-time-hospital-report",
+      "title": "病院歯科医師数",
+      "href": "/ranking/hospital-dentists-full-time-hospital-report",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-nurse-count",
       "kind": "ranking",
       "key": "hospital-nurse-count",
@@ -5936,6 +5976,14 @@
       "title": "病院医師数",
       "href": "/ranking/hospital-physician-count-fulltime",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-physicians-full-time-hospital-report",
+      "kind": "ranking",
+      "key": "hospital-physicians-full-time-hospital-report",
+      "title": "病院医師数",
+      "href": "/ranking/hospital-physicians-full-time-hospital-report",
+      "published": false
     },
     {
       "id": "ranking:hospital-staff-by-occupation",
@@ -6423,6 +6471,14 @@
       "key": "housing-floor-area",
       "title": "1住宅当たり延べ面積",
       "href": "/ranking/housing-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
+      "kind": "ranking",
+      "key": "housing-land-borrowing-worker-households-two-or-more-person",
+      "title": "土地家屋借入金",
+      "href": "/ranking/housing-land-borrowing-worker-households-two-or-more-person",
       "published": false
     },
     {
@@ -8056,6 +8112,22 @@
       "title": "中学校長期欠席生徒比率",
       "href": "/ranking/junior-high-school-long-absence-ratio-over-30days-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-long-term-absence",
+      "kind": "ranking",
+      "key": "junior-high-school-long-term-absence",
+      "title": "中学校長期欠席生徒数",
+      "href": "/ranking/junior-high-school-long-term-absence",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-long-term-absence-school-refusal",
+      "kind": "ranking",
+      "key": "junior-high-school-long-term-absence-school-refusal",
+      "title": "中学校長期欠席生徒数（不登校）",
+      "href": "/ranking/junior-high-school-long-term-absence-school-refusal",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-long-term-absent-students-illness-30-days-plus",
@@ -11034,6 +11106,14 @@
       "published": true
     },
     {
+      "id": "ranking:miscellaneous-school-students-agriculture",
+      "kind": "ranking",
+      "key": "miscellaneous-school-students-agriculture",
+      "title": "各種学校生徒数",
+      "href": "/ranking/miscellaneous-school-students-agriculture",
+      "published": false
+    },
+    {
       "id": "ranking:miscellaneous-school-students-business-related",
       "kind": "ranking",
       "key": "miscellaneous-school-students-business-related",
@@ -11048,6 +11128,14 @@
       "title": "各種学校生徒数",
       "href": "/ranking/miscellaneous-school-students-culture-liberal-arts-related",
       "published": true
+    },
+    {
+      "id": "ranking:miscellaneous-school-students-education-social-welfare",
+      "kind": "ranking",
+      "key": "miscellaneous-school-students-education-social-welfare",
+      "title": "各種学校生徒数",
+      "href": "/ranking/miscellaneous-school-students-education-social-welfare",
+      "published": false
     },
     {
       "id": "ranking:miscellaneous-school-students-home-economics-related",
@@ -11746,6 +11834,30 @@
       "published": true
     },
     {
+      "id": "ranking:national-junior-college-count",
+      "kind": "ranking",
+      "key": "national-junior-college-count",
+      "title": "短期大学数",
+      "href": "/ranking/national-junior-college-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-junior-college-students",
+      "kind": "ranking",
+      "key": "national-junior-college-students",
+      "title": "短期大学学生数",
+      "href": "/ranking/national-junior-college-students",
+      "published": false
+    },
+    {
+      "id": "ranking:national-junior-college-teachers",
+      "kind": "ranking",
+      "key": "national-junior-college-teachers",
+      "title": "短期大学教員数",
+      "href": "/ranking/national-junior-college-teachers",
+      "published": false
+    },
+    {
       "id": "ranking:national-medical-expense-inpatient",
       "kind": "ranking",
       "key": "national-medical-expense-inpatient",
@@ -12360,6 +12472,14 @@
       "title": "着工新設貸家数",
       "href": "/ranking/new-rental-housing-starts-public",
       "published": true
+    },
+    {
+      "id": "ranking:new-rental-housing-starts-urban-renaissance-agency",
+      "kind": "ranking",
+      "key": "new-rental-housing-starts-urban-renaissance-agency",
+      "title": "着工新設貸家数",
+      "href": "/ranking/new-rental-housing-starts-urban-renaissance-agency",
+      "published": false
     },
     {
       "id": "ranking:new-rental-starts",

@@ -1994,6 +1994,14 @@
       "published": true
     },
     {
+      "id": "ranking:owned-housing-other-than-current-residence-for-rent",
+      "kind": "ranking",
+      "key": "owned-housing-other-than-current-residence-for-rent",
+      "title": "現住居以外の所有住宅数",
+      "href": "/ranking/owned-housing-other-than-current-residence-for-rent",
+      "published": false
+    },
+    {
       "id": "ranking:owner-and-for-sale-housing-starts",
       "kind": "ranking",
       "key": "owner-and-for-sale-housing-starts",
@@ -2592,6 +2600,22 @@
       "title": "公立中学校費",
       "href": "/ranking/per-student-public-junior-high-school-expenditure-pref-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:per-student-school-education-cost-miscellaneous-schools",
+      "kind": "ranking",
+      "key": "per-student-school-education-cost-miscellaneous-schools",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/per-student-school-education-cost-miscellaneous-schools",
+      "published": false
+    },
+    {
+      "id": "ranking:per-student-school-education-cost-technical-colleges",
+      "kind": "ranking",
+      "key": "per-student-school-education-cost-technical-colleges",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/per-student-school-education-cost-technical-colleges",
+      "published": false
     },
     {
       "id": "ranking:per-taxpayer-income",
@@ -5832,6 +5856,14 @@
       "title": "精神科病院医師数",
       "href": "/ranking/psychiatric-hospital-physician-count-fulltime",
       "published": true
+    },
+    {
+      "id": "ranking:psychiatric-hospital-physicians-full-time-hospital-report",
+      "kind": "ranking",
+      "key": "psychiatric-hospital-physicians-full-time-hospital-report",
+      "title": "精神科病院医師数",
+      "href": "/ranking/psychiatric-hospital-physicians-full-time-hospital-report",
+      "published": false
     },
     {
       "id": "ranking:psychiatric-inpatients-per-fulltime-physician-per-day",
@@ -10682,6 +10714,14 @@
       "published": true
     },
     {
+      "id": "ranking:specified-dust-emitting-facilities",
+      "kind": "ranking",
+      "key": "specified-dust-emitting-facilities",
+      "title": "特定粉じん発生施設数",
+      "href": "/ranking/specified-dust-emitting-facilities",
+      "published": false
+    },
+    {
       "id": "ranking:specified-small-moped-count",
       "kind": "ranking",
       "key": "specified-small-moped-count",
@@ -13751,6 +13791,14 @@
       "key": "unemployment-rate-woman",
       "title": "完全失業率",
       "href": "/ranking/unemployment-rate-woman",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-relief-expenditure-municipal-finance",
+      "kind": "ranking",
+      "key": "unemployment-relief-expenditure-municipal-finance",
+      "title": "失業対策事業費",
+      "href": "/ranking/unemployment-relief-expenditure-municipal-finance",
       "published": false
     },
     {

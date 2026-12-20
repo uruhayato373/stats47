@@ -28,14 +28,44 @@ if (!args.includes("--media") || !mediaFile) {
 }
 
 const media = JSON.parse(fs.readFileSync(mediaFile, "utf8"));
-const { patches, mediaToId, conflicts, unmatchedRows } = matchIgMediaToLedger(store.loadAll(), media);
+const { datasetPath } = require("../../../config/datasets.mjs");
+const { pilotSlots } = require("../../../packages/ops/src/sns/lib/pilot.cjs");
+const { weeklyProof, pilotDay } = require("../../../packages/ops/src/sns/lib/ig-pilot.cjs");
+const posts = store.loadAll();
+// 投稿と計測は別の実行。CIは金曜JSTの朝（CSVのフォルダは前日UTC）。
+const day = new Date().toISOString().slice(0,10);
+const dir = path.join(metricsStore.BASE_DIR,day);
+const accountFile = path.join(dir,"account.json");
+const active = pilotDay(new Date(Date.now()+9*3600000).toISOString().slice(0,10));
+const slots = active ? pilotSlots(JSON.parse(fs.readFileSync(datasetPath("sns.experiments"),"utf8")).trials,posts).filter(s=>s.entry) : [];
+const reserved = new Set(slots.map(s=>s.post.id));
+// 予約した2本は、既存のURLだけ・本文だけによる汎用の紐付けから外す。
+const { patches, mediaToId, conflicts, unmatchedRows } = matchIgMediaToLedger(posts.filter(p=>!reserved.has(p.id)), media);
+let proof;
+if (active && fs.existsSync(accountFile)) {
+  const account = JSON.parse(fs.readFileSync(accountFile,"utf8"));
+  proof = weeklyProof(slots,posts,media,account,metricsStore.readByDate(day));
+  for (const r of proof.proofs) {
+    if (mediaToId.has(r.external_id)) throw Error("Instagram 公開IDが重複 #"+r.id);
+    mediaToId.set(r.external_id,r.id);
+  }
+  patches.push(...proof.patches);
+  for(const error of proof.errors) console.warn("::warning::"+error);
+}
 
 console.log(`media ${media.length} 件 / 台帳と結び付いた media ${mediaToId.size} 件 / 台帳の更新 ${patches.length} 行`);
 if (conflicts.length) console.log(`⚠ external_id が食い違う行 (上書きしない): ${conflicts.map((c) => c.id).join(", ")}`);
 if (unmatchedRows.length) console.log(`⚠ URL も本文の一意一致も無く結び付けられない posted 行: ${unmatchedRows.length} 件`);
 if (dryRun) process.exit(0);
 
-if (patches.length) store.updateMany(patches);
+// 投稿CIのコミットに含まれない派生のpost-log.mdも同期する。
+if (patches.length || proof?.proofs.length) store.updateMany(patches);
+if (proof) {
+  const file = path.join(dir,"ig-reels.json");
+  const earlier = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file,"utf8")).proofs : [];
+  const proofs = [...earlier.filter(r=>!proof.proofs.some(p=>r.id===p.id && r.checkedAt===p.checkedAt)),...proof.proofs];
+  fs.writeFileSync(file, JSON.stringify({proofs,errors:proof.errors},null,2)+"\n");
+}
 const { relinked, skippedDuplicate } = metricsStore.relinkPostIds((row) =>
   row.platform === "instagram" && !row.sns_post_id ? mediaToId.get(row.content_key) ?? null : null,
 );

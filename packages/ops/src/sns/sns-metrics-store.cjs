@@ -89,7 +89,11 @@ function csvPathFor(fetchedAt) {
 
 function readCsv(file) {
   if (!fs.existsSync(file)) return [];
-  const content = fs.readFileSync(file, "utf-8").trim();
+  return parseMetricsCsv(fs.readFileSync(file, "utf-8"));
+}
+
+function parseMetricsCsv(text) {
+  const content = text.trim();
   if (!content) return [];
   const lines = content.split("\n");
   return lines
@@ -232,6 +236,7 @@ function maxFetchedAt() {
 
 module.exports = {
   BASE_DIR,
+  parseMetricsCsv,
   COLUMNS,
   upsertMetric,
   readByDate,

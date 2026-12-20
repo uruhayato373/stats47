@@ -1,12 +1,8 @@
 {
-  "hash": "6e21e8a7dc9fa718b19147e035180e152fb537bb0b94ef1a031474173d08cbf6",
-  "audited_at": "2026-12-19T03:02:31",
+  "hash": "f141a33f486270c5f10887cf9ab086b80d0f1da82a5c1a2e7141c1b3e51a3c96",
+  "audited_at": "2026-12-20T00:54:41",
   "files": [
-    ".claude/rules/data-storage.md",
-    ".claude/rules/docs-vs-issues.md",
-    ".claude/scripts/blog/data/broken-link-remap.json",
-    ".claude/skills/management/growth-levers/SKILL.md",
-    ".claude/skills/management/maintain-docs/SKILL.md",
-    "CLAUDE.md"
+    ".claude/scripts/management/check-alert-triage.mjs",
+    ".claude/skills/management/weekly-review/SKILL.md"
   ]
 }

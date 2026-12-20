@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:09:27.128Z",
+  "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 166,
   "ranking": {
-    "metrics": 4843,
-    "activeMetrics": 4698,
-    "applicableMetrics": 4726,
-    "activeApplicableMetrics": 4583,
+    "metrics": 4886,
+    "activeMetrics": 4741,
+    "applicableMetrics": 4769,
+    "activeApplicableMetrics": 4626,
     "notApplicable": 117,
     "activeNotApplicable": 115,
-    "resolved": 4726,
+    "resolved": 4769,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4583,
+    "activeResolved": 4626,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -142,7 +142,7 @@
       "agricultural-income-statistics": 3,
       "agriculture-forestry-census": 29,
       "agriculture-management-survey": 10,
-      "air-pollution-control-law-status": 2,
+      "air-pollution-control-law-status": 3,
       "area-survey": 6,
       "boj-statistics": 6,
       "buried-cultural-property-statistics": 1,
@@ -184,11 +184,11 @@
       "health-admin-report": 57,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
-      "hospital-report": 5,
-      "household-survey": 82,
+      "hospital-report": 10,
+      "household-survey": 83,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 277,
-      "housing-starts-statistics": 24,
+      "housing-land-survey": 278,
+      "housing-starts-statistics": 25,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 33,
@@ -203,10 +203,10 @@
       "livestock-statistics": 5,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
-      "local-education-expense-survey": 14,
+      "local-education-expense-survey": 16,
       "local-election-results": 4,
       "local-election-statistics": 2,
-      "local-finance": 205,
+      "local-finance": 207,
       "local-gov-staffing-survey": 8,
       "local-government-gender-equality-policy-status": 2,
       "local-public-employee-salary": 10,
@@ -218,13 +218,13 @@
       "minimum-wage": 1,
       "mlit-ksj": 4,
       "motor-vehicle-transport-statistics": 4,
-      "municipal-settlement-survey": 97,
+      "municipal-settlement-survey": 98,
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
       "national-health-insurance-annual-report": 11,
       "national-health-nutrition-survey": 9,
-      "national-household-survey": 137,
+      "national-household-survey": 158,
       "national-medical-expenditure": 7,
       "natural-conservation-area-data": 1,
       "natural-park-area": 6,
@@ -246,7 +246,7 @@
       "prefectural-energy-consumption-statistics": 6,
       "prefectural-food-self-sufficiency": 1,
       "prefectural-land-price-survey": 7,
-      "prefectural-settlement-survey": 126,
+      "prefectural-settlement-survey": 127,
       "public-assistance-survey": 40,
       "public-facilities-status-survey": 6,
       "regional-health-promotion-report": 49,
@@ -254,7 +254,7 @@
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
       "road-statistics": 26,
-      "school-basic-survey": 227,
+      "school-basic-survey": 232,
       "school-health-survey": 12,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 4,
@@ -264,8 +264,8 @@
       "sole-proprietor-survey": 3,
       "special-forest-products-statistics": 2,
       "sports-facilities-survey": 3,
-      "student-guidance-issues-survey": 12,
-      "telecommunications-contract-share-quarterly": 2,
+      "student-guidance-issues-survey": 15,
+      "telecommunications-contract-share-quarterly": 3,
       "telecommunications-service-contract-report": 6,
       "traffic-accident-statistics": 16,
       "travel-tourism-consumption-survey": 1,
@@ -797,13 +797,13 @@
     }
   },
   "blog": {
-    "articles": 979,
-    "charts": 2533,
+    "articles": 981,
+    "charts": 2536,
     "applicableCharts": 2348,
     "byStatus": {
       "resolved": 2348,
       "unresolved": 0,
-      "not-applicable": 185,
+      "not-applicable": 188,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -1719,6 +1719,7 @@
         "firefighting-capacity-gap",
         "fiscal-health-50years-trend",
         "fiscal-self-reliance-gap",
+        "fiscal-strength-vs-current-balance-municipal",
         "future-burden-ratio-extreme-gap",
         "future-population-disappearing-prefectures",
         "ishikawa-municipal-finance",
@@ -1750,6 +1751,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "settlement-card-five-numbers-municipal",
         "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
@@ -2022,6 +2024,7 @@
         "firefighting-capacity-gap",
         "fiscal-health-50years-trend",
         "fiscal-self-reliance-gap",
+        "fiscal-strength-vs-current-balance-municipal",
         "future-burden-ratio-extreme-gap",
         "future-population-disappearing-prefectures",
         "kochi-municipal-finance",
@@ -2047,6 +2050,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "settlement-card-five-numbers-municipal",
         "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
@@ -2484,7 +2488,7 @@
     },
     {
       "surveyId": "air-pollution-control-law-status",
-      "rankingCount": 2,
+      "rankingCount": 3,
       "themeKeys": [],
       "blogSlugs": [
         "pollution-complaints-regional-map",
@@ -3153,7 +3157,7 @@
     },
     {
       "surveyId": "hospital-report",
-      "rankingCount": 5,
+      "rankingCount": 10,
       "themeKeys": [],
       "blogSlugs": [
         "average-length-of-stay-prefecture-gap",
@@ -3162,7 +3166,7 @@
     },
     {
       "surveyId": "household-survey",
-      "rankingCount": 82,
+      "rankingCount": 83,
       "themeKeys": [
         "education-culture",
         "household-assets-debt",
@@ -3201,7 +3205,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 277,
+      "rankingCount": 278,
       "themeKeys": [
         "earthquake-exposure",
         "living-housing",
@@ -3238,7 +3242,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 24,
+      "rankingCount": 25,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -3825,7 +3829,7 @@
     },
     {
       "surveyId": "local-education-expense-survey",
-      "rankingCount": 14,
+      "rankingCount": 16,
       "themeKeys": [
         "education-culture"
       ],
@@ -3855,7 +3859,7 @@
     },
     {
       "surveyId": "local-finance",
-      "rankingCount": 205,
+      "rankingCount": 207,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -3876,6 +3880,7 @@
         "firefighting-capacity-gap",
         "fiscal-health-50years-trend",
         "fiscal-self-reliance-gap",
+        "fiscal-strength-vs-current-balance-municipal",
         "future-burden-ratio-extreme-gap",
         "future-population-disappearing-prefectures",
         "ishikawa-municipal-finance",
@@ -3907,6 +3912,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "settlement-card-five-numbers-municipal",
         "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
@@ -4075,7 +4081,7 @@
     },
     {
       "surveyId": "municipal-settlement-survey",
-      "rankingCount": 97,
+      "rankingCount": 98,
       "themeKeys": [
         "land-property-market",
         "local-finance"
@@ -4137,7 +4143,7 @@
     },
     {
       "surveyId": "national-household-survey",
-      "rankingCount": 137,
+      "rankingCount": 158,
       "themeKeys": [
         "communication-access",
         "consumer-prices",
@@ -4490,7 +4496,7 @@
     },
     {
       "surveyId": "prefectural-settlement-survey",
-      "rankingCount": 126,
+      "rankingCount": 127,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -4511,6 +4517,7 @@
         "firefighting-capacity-gap",
         "fiscal-health-50years-trend",
         "fiscal-self-reliance-gap",
+        "fiscal-strength-vs-current-balance-municipal",
         "future-burden-ratio-extreme-gap",
         "future-population-disappearing-prefectures",
         "kochi-municipal-finance",
@@ -4536,6 +4543,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "settlement-card-five-numbers-municipal",
         "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
@@ -4675,7 +4683,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 227,
+      "rankingCount": 232,
       "themeKeys": [
         "education-culture",
         "population-dynamics",
@@ -4870,7 +4878,7 @@
     },
     {
       "surveyId": "student-guidance-issues-survey",
-      "rankingCount": 12,
+      "rankingCount": 15,
       "themeKeys": [
         "education-culture"
       ],
@@ -4881,7 +4889,7 @@
     },
     {
       "surveyId": "telecommunications-contract-share-quarterly",
-      "rankingCount": 2,
+      "rankingCount": 3,
       "themeKeys": [
         "communication-access"
       ],

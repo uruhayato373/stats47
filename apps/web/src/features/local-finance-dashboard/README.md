@@ -13,6 +13,7 @@
 - **使途**: 選択県の財政フロー `finance-flow`（R2）。決算カードとフローの年度は独立し、それぞれの実年度を表示する。異なる県の初期フローは流用しない。
 - 未選択は規模と収支、財政指標それぞれの章に47都道府県の決算比較表を表示する。フローの章は地域選択へ案内する。全指標索引から定義・ランキングへ到達できる。
 - 市区町村セレクタと市区町村データのfetchをこのテーマに混在させない。
+- 市区町村の財政の推移の図 (`/areas/<県>/cities/<市区町村>/local-finance`) は、この feature の写し (`public/finance-cards/cities`) を読まない。照合済みの `app/stats/<key>/cities.json` から作る派生 `app/areas/<県>/cities/local-finance-trend.json` を読む (`packages/ranking` の `generate-city-finance-trend.ts`。LOCAL-FINANCE-CITY-TREND-01)。写しから取るのは市町村類型の名前だけ。
 
 ## データ（完全DBレス: Reference = 総務省 Excel から再生成可能）
 

@@ -8,6 +8,7 @@ name: 🧹 Purge CDN Cache
 #   gh workflow run purge-cdn.yml                        # 全パージ (purge_everything)
 #   gh workflow run purge-cdn.yml -f prefix=app/ranking  # prefix 配下のみ
 #   gh workflow run purge-cdn.yml -f urls="https://stats47.jp/blog/foo" -f delay_minutes=31  # ページだけを、待ってから
+#   gh workflow run purge-cdn.yml -f isr_routes="/ranking/foo" -f urls="https://stats47.jp/ranking/foo"  # ISR の保存版も
 #
 # delay_minutes は記事の公開 (blog-auto-publish / publish-blog) が「2 回目の消去」に使う。1 回目の消去の直後は、
 # 各データセンターの手元の控え (open-next.config.ts の regional cache。最大 30 分) が旧版を返し、それを Workers Cache が
@@ -31,6 +32,10 @@ on:
         description: "消す前に待つ分数 (0〜45)"
         required: false
         default: "0"
+      isr_routes:
+        description: "ISR の保存版も消すページのパス (空白区切り。例: /ranking/foo)。R2 の incremental-cache を消す"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -78,6 +83,16 @@ jobs:
 
       - name: 📦 Install dependencies
         run: npm ci
+
+      # 値を作り直しても、作り直しの前に描画したページの ISR の保存版は revalidate (最大 1 日) まで残る
+      # (2026-12-19 財政 9 指標の取り込みで 2 ページが旧年度のまま。LOCAL-FINANCE-METRICS-01)。CDN より先に消す
+      - name: 🧹 Purge ISR entries
+        if: ${{ github.event.inputs.isr_routes != '' }}
+        env:
+          ISR_ROUTES: ${{ github.event.inputs.isr_routes }}
+        run: |
+          read -r -a ROUTES <<< "$ISR_ROUTES"
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
 
       - name: 🧹 Purge CDN cache
         env:

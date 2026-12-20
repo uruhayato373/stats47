@@ -9,11 +9,8 @@
  * 毎回、対象外の予約の件数が減っていないことを確かめる。「すべて選択」は使わない (残すべき予約まで消える)。
  */
 import { chromium, type Page } from "playwright";
-import * as path from "path";
-import { fileURLToPath } from "url";
 
-const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../../..");
-const PROFILE_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-profile");
+import PROFILE_DIR from "../../../../packages/ops/src/sns/lib/x-profile.cjs";
 const SCHEDULED_URL = "https://x.com/compose/post/unsent/scheduled";
 const EXPECT_ACCOUNT = "stats47jp373";
 const MAX_ROUNDS = 6;

@@ -46,8 +46,7 @@ import budget from "../../../../packages/ops/src/sns/check-x-post-budget.cjs";
 const PROJECT_ROOT = path.resolve(__dirname, "../../../..");
 // ログインプロファイルはメインチェックアウト固定で共有する（worktree から実行しても再ログイン
 // 不要にするため。debug/drafts は worktree ローカルのまま）。docs/01_技術設計/07_Playwright認証プロファイル.md
-const PROFILE_ROOT = "/Users/minamidaisuke/stats47";
-const PROFILE_DIR = path.join(PROFILE_ROOT, ".local/playwright-x-profile");
+import PROFILE_DIR from "../../../../packages/ops/src/sns/lib/x-profile.cjs";
 const DEBUG_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-debug");
 
 let IS_DRY_RUN = false;

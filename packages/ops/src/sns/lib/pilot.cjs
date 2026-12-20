@@ -173,6 +173,13 @@ function reelBookings({ slots, gate, existing, now }) {
   return reels.map((s) => s.entry);
 }
 
+// 第一候補４本の承認判定とは分けて、12月の追加地図を表示・計測する。
+function isDecemberMap(p) {
+  return Number.isInteger(p.id) && p.id >= 1201 && p.id <= 1212 &&
+    p.platform === 'x' && p.domain === 'buzz-map' && p.post_type === 'original' &&
+    p.content_key?.startsWith('dec26-') && !p.deleted_at && p.status !== 'deleted';
+}
+
 // 公開画面で確認した累積値だけを扱い、予約時刻や欠測から値を補わない。
 function xDay7Metric(slots, { id, url, at, impressions, shares }, now) {
   const p = slots.find((s) => s.post.id === Number(id) && s.post.platform === 'x')?.post;
@@ -208,4 +215,4 @@ function xDay7Metric(slots, { id, url, at, impressions, shares }, now) {
     shares: count(shares),
   };
 }
-module.exports = { pilotSlots, matchReel, scheduledReel, verifyBytes, xDay7Metric, reelGate, reelBookings };
+module.exports = { isDecemberMap, pilotSlots, matchReel, scheduledReel, verifyBytes, xDay7Metric, reelGate, reelBookings };

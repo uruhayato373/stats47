@@ -58,7 +58,7 @@ async function main() {
   const mediaOutIdx = process.argv.indexOf("--media-out");
   if (mediaOutIdx >= 0) {
     const out = process.argv[mediaOutIdx + 1];
-    const list = media.map(({ id, permalink, caption, timestamp }) => ({ id, permalink, caption, timestamp }));
+    const list = media.map(({ id, permalink, caption, timestamp, media_product_type }) => ({ id, permalink, caption, timestamp, media_product_type }));
     fs.writeFileSync(out, JSON.stringify(list));
     console.log(`media 一覧を書き出し: ${out}`);
   }

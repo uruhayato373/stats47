@@ -6,7 +6,8 @@ import {
 import Link from 'next/link';
 import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
-import { reelGate } from '@stats47/ops/sns/lib/pilot.cjs';
+import { reelGate } from '../../../../packages/ops/src/sns/lib/pilot.cjs';
+import { XPilot } from './x-pilot';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
 import type { snsExperiments } from '@/lib/server/sns-experiments';
@@ -38,6 +39,15 @@ export function SnsPilot({ trials }: { trials: Trials }) {
   const instagram = hasError(context)
     ? null
     : context.measurements.find((row) => row.name === 'Instagram');
+  const lastMeasurement = [
+    instagram?.date,
+    ...plans.map(({ plan }) =>
+      plan.reel?.proof ? jstDateOf(plan.reel.proof.checkedAt) : null
+    ),
+  ]
+    .filter(Boolean)
+    .sort()
+    .at(-1);
   const link = plans[0].t.links[0];
   // 予約の条件は予約の命令 (npm run sns:pilot:reels) と同じ判定で出す。画面からは何も変えない
   const now = Date.now();
@@ -64,19 +74,21 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     >
       <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
       <p className="my-2 text-sm leading-relaxed">
-        日時は日本時間です。配信はこの４本に限定します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
+        日時は日本時間です。Xの14件には第一候補の2件を含みます。Instagramの訪問は共用プロフィールのリンク別に表示します。
       </p>
+      <XPilot />
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
-        Instagramの投稿別の最終保存　{instagram?.date ?? '未確認'}　
+        Instagramの投稿別の最終保存　
+        {lastMeasurement ?? '未確認'}　
         <Link href="/channel#referrals" className="underline">
           計測状況を見る
         </Link>
       </p>
       <div className="mb-3 rounded-lg border p-3 text-sm leading-relaxed">
         <p className="font-medium">
-          Instagramの予約の条件　
-          {gate.ok ? '揃っています' : '揃っていません（予約と投稿はできません）'}
+          Instagramの新規予約の条件　
+          {gate.ok ? '揃っています' : '未確認の項目があります'}
         </p>
         <ul>
           {gate.items.map((i) => (
@@ -96,7 +108,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
       <div className="grid min-w-0 grid-cols-1 gap-3 md:grid-cols-2">
         {plans.map(({ t, v, plan: p }) => {
           const x = t.channel === 'x';
-          const { social: s, traffic: m } = p;
+          const { social: s, traffic: m, reel } = p;
           const posted = 'postedAt' in p && p.postedAt;
           const views = (x ? s?.impressions : s?.views) ?? null;
           return (
@@ -106,7 +118,13 @@ export function SnsPilot({ trials }: { trials: Trials }) {
             >
               <p className="font-medium">
                 {x ? 'X 地図' : 'Instagram リール'}　
-                {posted ? '公開' : p.scheduled ? '予約' : '候補'}{' '}
+                {posted
+                  ? '公開'
+                  : p.scheduled
+                    ? '予約'
+                    : reel
+                      ? '照合中'
+                      : '候補'}{' '}
                 {date.format(new Date(posted || p.proposedAt))}
               </p>
               <a
@@ -122,7 +140,18 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                   </Link>
                 )}
                 　{p.status}
+                {reel?.proof && (
+                  <a
+                    className="underline"
+                    target="_blank"
+                    rel="noreferrer"
+                    href={reel.proof.post_url}
+                  >
+                    　公開リールを見る
+                  </a>
+                )}
                 {!posted &&
+                  !reel &&
                   !p.scheduled &&
                   Date.parse(p.proposedAt) <= Date.now() &&
                   '　候補日を再選定'}
@@ -153,7 +182,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                 累積値の確認　{date.format(p.checkAt)} から{' '}
                 {date.format(p.checkAt + 86400000)} 未満
                 <br />
-                {x ? 'Xの表示・リポストを手動確認' : '金曜朝の自動取得を照合'}
+                {x ? 'Xの詳細画面から自動取得' : '金曜朝の自動取得を照合'}
               </p>
               {posted && (
                 <p>
@@ -177,11 +206,55 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                   )}
                 </p>
               )}
-              <p>
-                判定日目安　{p.reviewDay}
-                <br />
-                国内28日　{p.periodStart} 〜 {p.periodEnd}
-              </p>
+              {reel ? (
+                <div className="grid gap-1 leading-relaxed">
+                  {reel.social && (
+                    <p>
+                      リーチ {reel.social.reach ?? '—'}　いいね{' '}
+                      {reel.social.likes ?? '—'}　コメント{' '}
+                      {reel.social.comments ?? '—'}
+                      <br />
+                      平均視聴{' '}
+                      {reel.social.avgWatchMs == null
+                        ? '—'
+                        : (reel.social.avgWatchMs / 1000).toFixed(1) + '秒'}
+                      　スキップ率（API値） {reel.social.skipRate ?? '—'}
+                    </p>
+                  )}
+                  <p className="font-medium">共用プロフィール経由の国内流入</p>
+                  {reel.windows.map((w) => (
+                    <p key={w.days}>
+                      国内{w.days}日　{w.periodStart} 〜 {w.periodEnd}
+                      <br />
+                      {w.traffic
+                        ? `訪問 ${w.traffic.sessions}　関与あり ${w.traffic.engaged}　PV ${w.traffic.views}`
+                        : w.state}
+                      　{w.at ? '取得 ' + jstDateOf(w.at) : '取得予定 ' + w.due}
+                      　{w.verdict}
+                    </p>
+                  ))}
+                  {reel.errors.map((msg) => (
+                    <p key={msg} role="alert">
+                      {msg}
+                    </p>
+                  ))}
+                  <p>
+                    {reel.last
+                      ? '記録更新 ' + date.format(new Date(reel.last))
+                      : '初回の照合待ち'}
+                    　
+                    <Link className="underline" href="/ops/mac-schedule">
+                      実行履歴
+                    </Link>
+                  </p>
+                </div>
+              ) : (
+                <p>
+                  判定日目安　{p.reviewDay}
+                  <br />
+                  国内28日　{p.periodStart} 〜 {p.periodEnd}
+                </p>
+              )}
               {m && (
                 <p>
                   {x ? '案別' : '共用'}リンク　訪問 {m.sessions}　関与あり{' '}
@@ -201,7 +274,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
         })}
       </div>
       <p className="mt-3 text-sm leading-relaxed">
-        公開７日後の累積を使います。共有率・保存率の分母はXの表示数、Instagramの再生数です。Xの自動取得はありません。未取得は「—」です。
+        公開７日後の累積を使います。共有率・保存率の分母はXの表示数、Instagramの再生数です。未取得は「—」です。
         <br />
         国内28日は公開前を含み、期間同士が重なるため合算しません。共用リンクはリール別に配分せず、リンク経由で関与のある訪問があれば再検証します。４本で増量は決めません。
       </p>

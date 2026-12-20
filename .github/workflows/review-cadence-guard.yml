@@ -48,7 +48,8 @@ jobs:
           cat /tmp/review-cadence.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: 🚨 Check alert triage
-        # 14 日を過ぎて「→ 振り分け:」のコメントが無い自動アラート Issue を数える (判定: lib/alert-triage.mjs)
+        # 14 日を過ぎて「→ 振り分け:」のコメントが無い自動アラート Issue と、7 日を過ぎて取り込まれていない
+        # Muse の週次提案 (label muse-weekly) を数える (判定: lib/alert-triage.mjs・期限: review-wiring.json)
         id: triage
         env:
           GH_TOKEN: ${{ github.token }}

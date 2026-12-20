@@ -33,6 +33,11 @@ export async function GET(
     return new Response('Data unavailable', { status: 404, headers: NO_STORE_CACHE_HEADERS });
   }
   return new Response(new Uint8Array(body), {
-    headers: { 'content-type': 'application/json; charset=utf-8', ...PUBLIC_DATA_CACHE_HEADERS },
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      // 描画データは robots.txt で取得を許可したまま、検索結果には出さない (sitemap にも載せない)。
+      'X-Robots-Tag': 'noindex',
+      ...PUBLIC_DATA_CACHE_HEADERS,
+    },
   });
 }

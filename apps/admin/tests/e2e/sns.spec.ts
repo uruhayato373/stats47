@@ -217,11 +217,22 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
   const pilot = panel.locator('#pilot');
   await expect(pilot.locator('article')).toHaveCount(4);
+  const reels = pilot.locator('article').filter({hasText:'共用プロフィール経由の国内流入'});
+  await expect(reels).toHaveCount(2);
+  await expect(reels.first()).toContainText('国内7日');
+  await expect(reels.last()).toContainText('国内28日');
   for(const detail of await pilot.getByRole('button',{name:'本文と計測リンク'}).all())await detail.click();
   await expect(pilot.locator('article').filter({hasText:'utm_source=x'})).toHaveCount(2);
   await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
   await expect(pilot).not.toContainText('{{url}}');
-  await expect(pilot.locator('a[href^="/channel/"]')).toHaveCount(4);
+  await expect(pilot.locator('article a[href^="/channel/"]')).toHaveCount(4);
+  const additional = pilot.locator('details').filter({hasText:'X地図の効果検証'});
+  await additional.locator('summary').click();
+  await expect(additional.locator('a[href^="/channel/"]')).toHaveCount(14);
+  await expect(additional.locator('a[href="/channel/1197"]')).toContainText('千代田区');
+  await expect(additional).toContainText('国内7日');
+  await expect(additional).toContainText('国内28日');
+  await expect(additional.locator('a[href="/channel/1201"]')).toContainText('人口密度');
   await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
   await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));
   for(const label of ['銭湯の数','簡易宿所の数']){

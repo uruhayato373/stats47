@@ -2,6 +2,946 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "communication-group-consumption-expenditure",
+      "pageId": "ranking:communication-group-consumption-expenditure",
+      "title": "通信消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "070300000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "070300000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "0110f29a8cf54095"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:communication-group-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:communication-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-building-volunteer-participation-rate-10plus",
+      "pageId": "ranking:community-building-volunteer-participation-rate-10plus",
+      "title": "まちづくり活動の年間行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003455937",
+          "filters": {
+            "cdTab": "202110A09B08",
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "0",
+            "cdCat04": "06"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003455937",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "0",
+          "cdCat04": "06",
+          "cdTab": "202110A09B08"
+        },
+        "derived": false,
+        "configHash": "9f37bfbd6182cd6a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:community-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:community-building-volunteer-participation-rate-10plus",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:community-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "community-participation"
+      ]
+    },
+    {
+      "metricKey": "community-center-cultural-event-participants",
+      "pageId": "ranking:community-center-cultural-event-participants",
+      "title": "公民館文化事業実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120503"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120503"
+        },
+        "derived": false,
+        "configHash": "b111ec921aaaaa85"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-cultural-event-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-cultural-events-held",
+      "pageId": "ranking:community-center-cultural-events-held",
+      "title": "公民館文化事業実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120403"
+        },
+        "derived": false,
+        "configHash": "e9bc5afffa321df0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-cultural-events-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-lecture-participants",
+      "pageId": "ranking:community-center-lecture-participants",
+      "title": "公民館講習会・講演会・実習会実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120501"
+        },
+        "derived": false,
+        "configHash": "0b5a27c82f827eab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-lecture-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-lectures-held",
+      "pageId": "ranking:community-center-lectures-held",
+      "title": "公民館講習会・講演会・実習会実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120401"
+        },
+        "derived": false,
+        "configHash": "aac1c2c5a53faa16"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-lectures-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-count",
+      "pageId": "ranking:community-center-like-facility-count",
+      "title": "公民館類似施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1301"
+        },
+        "derived": false,
+        "configHash": "95dd86bccca44687"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-cultural-event-participants",
+      "pageId": "ranking:community-center-like-facility-cultural-event-participants",
+      "title": "公民館類似施設文化事業実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130503"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130503"
+        },
+        "derived": false,
+        "configHash": "a6eca907fa3a8398"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-cultural-event-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-cultural-events-held",
+      "pageId": "ranking:community-center-like-facility-cultural-events-held",
+      "title": "公民館類似施設文化事業実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130403"
+        },
+        "derived": false,
+        "configHash": "91d2777adfd79abd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-cultural-events-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-facilities-holding-meetings",
+      "pageId": "ranking:community-center-like-facility-facilities-holding-meetings",
+      "title": "公民館類似施設諸集会実施施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1303"
+        },
+        "derived": false,
+        "configHash": "e6b003669ddcc451"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-facilities-holding-meetings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-lecture-participants",
+      "pageId": "ranking:community-center-like-facility-lecture-participants",
+      "title": "公民館類似施設講習会・講演会・実習会実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130501"
+        },
+        "derived": false,
+        "configHash": "a435d54d266de13e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-lecture-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-lectures-held",
+      "pageId": "ranking:community-center-like-facility-lectures-held",
+      "title": "公民館類似施設講習会・講演会・実習会実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130401"
+        },
+        "derived": false,
+        "configHash": "b0b6bdd085b1ad03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-lectures-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-meeting-participants",
+      "pageId": "ranking:community-center-like-facility-meeting-participants",
+      "title": "公民館類似施設諸集会実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1305"
+        },
+        "derived": false,
+        "configHash": "06f4ae784801507b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-meeting-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-meetings-held",
+      "pageId": "ranking:community-center-like-facility-meetings-held",
+      "title": "公民館類似施設諸集会実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1304"
+        },
+        "derived": false,
+        "configHash": "9ca533dd252ecff6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-meetings-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-sports-event-participants",
+      "pageId": "ranking:community-center-like-facility-sports-event-participants",
+      "title": "公民館類似施設体育事業実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130502"
+        },
+        "derived": false,
+        "configHash": "d218227260067685"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-sports-event-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-sports-events-held",
+      "pageId": "ranking:community-center-like-facility-sports-events-held",
+      "title": "公民館類似施設体育事業実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G130402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G130402"
+        },
+        "derived": false,
+        "configHash": "c785054f3373c300"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-sports-events-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-like-facility-staff-full-time",
+      "pageId": "ranking:community-center-like-facility-staff-full-time",
+      "title": "公民館類似施設職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1302"
+        },
+        "derived": false,
+        "configHash": "e4710a4b4667881c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-like-facility-staff-full-time",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-meeting-participants",
+      "pageId": "ranking:community-center-meeting-participants",
+      "title": "公民館諸集会実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1205"
+        },
+        "derived": false,
+        "configHash": "e530c675378f0ece"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-meeting-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-meetings-held",
+      "pageId": "ranking:community-center-meetings-held",
+      "title": "公民館諸集会実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G1204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G1204"
+        },
+        "derived": false,
+        "configHash": "0d0dcb307d05b0e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-meetings-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-sports-event-participants",
+      "pageId": "ranking:community-center-sports-event-participants",
+      "title": "公民館体育事業実施参加者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120502"
+        },
+        "derived": false,
+        "configHash": "1bb753a73f964f98"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-sports-event-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-center-sports-events-held",
+      "pageId": "ranking:community-center-sports-events-held",
+      "title": "公民館体育事業実施件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G120402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G120402"
+        },
+        "derived": false,
+        "configHash": "7ee71a2a0798748d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:community-center-sports-events-held",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-center-staff",
       "pageId": "ranking:community-center-staff",
       "title": "公民館職員数",
@@ -5038,2625 +5978,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "construction-contract-disaster-recovery",
-      "pageId": null,
-      "title": "災害復旧工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "100",
-            "cdCat02": "140"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "100",
-          "cdCat02": "140"
-        },
-        "derived": false,
-        "configHash": "576c51d06095a75b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-disaster-recovery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-housing",
-      "pageId": null,
-      "title": "住宅・宿舎工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "260",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "260",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "a9c9ba018aefb1fa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-housing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-port-airport",
-      "pageId": null,
-      "title": "港湾・空港工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "390",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "390",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "e7c752693304bed2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-port-airport",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-river",
-      "pageId": null,
-      "title": "河川工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "110",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "110",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "521a378b47836250"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-river",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-road",
-      "pageId": null,
-      "title": "道路工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "190",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "190",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "84655e9390127f48"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-road",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-sewerage",
-      "pageId": null,
-      "title": "下水道工事請負契約額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "220",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "220",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "8360d34d843b46fe"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-sewerage",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-contract-total",
-      "pageId": null,
-      "title": "建設工事請負契約額（合計）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "100",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "100",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "9dd12e3c769d3c27"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-contract-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-employed-age30to54",
-      "pageId": "ranking:construction-employed-age30to54",
-      "title": "建設業の30〜54歳就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450610",
-          "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "0",
-            "cdCat03": "D",
-            "cdCat04": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450610",
-          "cdCat01": "0",
-          "cdCat03": "D",
-          "cdCat04": "0",
-          "cdTab": "2020_05"
-        },
-        "ops": {
-          "axisSum": {
-            "axis": "cat02",
-            "codes": [
-              "04",
-              "05",
-              "06",
-              "07",
-              "08"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "5c77583f9ea7cfee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:construction-employed-age30to54",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-employed-age55plus",
-      "pageId": "ranking:construction-employed-age55plus",
-      "title": "建設業の55歳以上就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450610",
-          "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "0",
-            "cdCat03": "D",
-            "cdCat04": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450610",
-          "cdCat01": "0",
-          "cdCat03": "D",
-          "cdCat04": "0",
-          "cdTab": "2020_05"
-        },
-        "ops": {
-          "axisSum": {
-            "axis": "cat02",
-            "codes": [
-              "09",
-              "10",
-              "11",
-              "12",
-              "13",
-              "14",
-              "15",
-              "16",
-              "17",
-              "18"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "b136b64dc75e5516"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:construction-employed-age55plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-employed-female",
-      "pageId": "ranking:construction-employed-female",
-      "title": "建設業の女性就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450610",
-          "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "2",
-            "cdCat02": "00",
-            "cdCat03": "D",
-            "cdCat04": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450610",
-          "cdCat01": "2",
-          "cdCat02": "00",
-          "cdCat03": "D",
-          "cdCat04": "0",
-          "cdTab": "2020_05"
-        },
-        "derived": false,
-        "configHash": "fe25bc047d822667"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:construction-employed-female",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-employed-residents",
-      "pageId": "ranking:construction-employed-residents",
-      "title": "建設業就業者数（常住地）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450610",
-          "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "0",
-            "cdCat02": "00",
-            "cdCat03": "D",
-            "cdCat04": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450610",
-          "cdCat01": "0",
-          "cdCat02": "00",
-          "cdCat03": "D",
-          "cdCat04": "0",
-          "cdTab": "2020_05"
-        },
-        "derived": false,
-        "configHash": "1ff311fa6d5d444d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:construction-employed-residents-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:construction-employed-residents",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-employed-under30",
-      "pageId": "ranking:construction-employed-under30",
-      "title": "建設業の30歳未満就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450610",
-          "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "0",
-            "cdCat03": "D",
-            "cdCat04": "0"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450610",
-          "cdCat01": "0",
-          "cdCat03": "D",
-          "cdCat04": "0",
-          "cdTab": "2020_05"
-        },
-        "ops": {
-          "axisSum": {
-            "axis": "cat02",
-            "codes": [
-              "01",
-              "02",
-              "03"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "a15be6a781793d5e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:construction-employed-under30",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-industry-count",
-      "pageId": "ranking:construction-industry-count",
-      "title": "建設業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3306"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3306"
-        },
-        "derived": false,
-        "configHash": "479b2d492449e3b6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:construction-industry-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-mining-workers-from2010",
-      "pageId": "ranking:construction-mining-workers-from2010",
-      "title": "建設・採掘従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2622"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2622"
-        },
-        "derived": false,
-        "configHash": "e2d4617355e7037c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-mining-workers-from2010",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-private-employees",
-      "pageId": "ranking:construction-private-employees",
-      "title": "建設業従業者数（民営）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220836"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220836"
-        },
-        "derived": false,
-        "configHash": "d2ebf4962a07f381"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "municipality-ranking:construction-private-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:construction-private-employees",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry"
-      ]
-    },
-    {
-      "metricKey": "construction-private-establishments",
-      "pageId": "ranking:construction-private-establishments",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210836"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C210836"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210836"
-        },
-        "derived": false,
-        "configHash": "5bec600de6d064c6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:construction-private-establishments",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:business-demography",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:construction-private-establishments",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-private-net-value-added",
-      "pageId": "ranking:construction-private-net-value-added",
-      "title": "業種別の純付加価値額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C620106"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C620106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C620106"
-        },
-        "derived": false,
-        "configHash": "ae4f39a6c2efc7e5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:construction-private-net-value-added",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:construction-private-net-value-added",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-private-sales",
-      "pageId": "ranking:construction-private-sales",
-      "title": "売上金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C610106"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C610106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C610106"
-        },
-        "derived": false,
-        "configHash": "4b3b1191dd91869a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:construction-private-sales",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:construction-private-sales",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "construction-projects-total",
-      "pageId": null,
-      "title": "建設工事件数（合計）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003458635",
-          "filters": {
-            "cdCat01": "100",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003458635",
-          "cdCat01": "100",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "9dd12e3c769d3c27"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:construction-projects-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "consumer-consultation-accepted-cases",
-      "pageId": "ranking:consumer-consultation-accepted-cases",
-      "title": "消費生活相談受付件数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/status_investigation/2025/assets/local_cooperation_cms203_250225_01.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "0ac44a2466e01507"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:consumer-consultation-accepted-cases",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "consumer-price-difference-index-clothing-footwear",
-      "pageId": "ranking:consumer-price-difference-index-clothing-footwear",
-      "title": "消費者物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04420"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003441258",
-          "filters": {
-            "cdTab": "40",
-            "cdCat01": "00060"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04420"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0003441258",
-                "cdCat01": "00060",
-                "cdTab": "40"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "d9e017aadf31b365"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:consumer-prices",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:consumer-price-regional-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:consumer-price-difference-index-clothing-footwear",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:consumer-prices",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "consumer-prices"
-      ]
     }
   ]
 }

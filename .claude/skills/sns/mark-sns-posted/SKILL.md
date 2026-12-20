@@ -25,6 +25,8 @@ co_agents: [instagram-strategist, x-strategist]
 
 ## X 予約キューの posted 昇格 (post-x-batch 連携)
 
+2026年12月の地図14件は[限定実験の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#14件の公開と送客の確認)に従う。朝の定例で実時刻を照合するため、以下の予約日時による昇格は使わない。
+
 `/post-x-batch` → `publish-x --from-queue` で予約した X 投稿は `status=scheduled` になる
 (X 側が予約時刻に自動投稿する)。**予約時刻を過ぎた scheduled を posted へ昇格**するには:
 

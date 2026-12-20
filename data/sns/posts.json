@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1015,
-    "nextId": 1201
+    "count": 1027,
+    "nextId": 1213
   },
   "posts": [
     {
@@ -42919,7 +42919,7 @@
     },
     {
       "id": 1197,
-      "status": "scheduled",
+      "status": "posted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -42928,7 +42928,7 @@
         "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
       },
       "created_at": "2026-12-15T11:27:23.737Z",
-      "updated_at": "2026-12-15T11:30:09.121Z",
+      "updated_at": "2026-12-20T03:15:51.704Z",
       "platform": "x",
       "post_type": "original",
       "domain": "buzz-map",
@@ -42936,7 +42936,7 @@
       "template": "shock",
       "media_path": ".local/r2/sns/pilot-2027-01/pilot-map-3356bc3afa18-edit-a.png",
       "caption": "千代田区の昼の人口は、夜の約13.55倍。\n通勤・通学で、あなたの街は増える？ 減る？\n「自治体名」で地元を検索。昼夜間人口比率が100%を超えると昼のほうが多い街です。\nhttps://stats47.jp/municipalities/ranking/day-time-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-daytime-population-hub-muni&utm_content=edit-a-3356bc3afa18\n2020年「社会・人口統計体系」より\n#千代田区 #地図 #昼間人口",
-      "scheduled_at": "2027-01-13T23:10:00.000Z",
+      "scheduled_at": "2026-12-20T03:15:00.000Z",
       "has_link": 1,
       "metric_keys": [
         "day-time-population-ratio"
@@ -42961,7 +42961,9 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "post_url": "https://x.com/stats47jp373/status/2134487704582996153",
+      "posted_at": "2026-12-20T03:15:00.000Z"
     },
     {
       "id": 1198,
@@ -43013,7 +43015,7 @@
         "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
       },
       "created_at": "2026-12-15T11:27:23.750Z",
-      "updated_at": "2026-12-15T11:30:09.715Z",
+      "updated_at": "2026-12-20T02:17:05.375Z",
       "platform": "x",
       "post_type": "original",
       "domain": "buzz-map",
@@ -43021,7 +43023,7 @@
       "template": "shock",
       "media_path": ".local/r2/sns/pilot-2027-01/pilot-map-68cdac537ef6-edit-a.png",
       "caption": "15歳未満の割合が15%以上の市町村は、全国で55。そのうち23が沖縄県に。\n「全都道府県」で沖縄県を選ぶと、どの街か探せます。\nhttps://stats47.jp/municipalities/ranking/young-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-high-child-share-cities&utm_content=edit-a-68cdac537ef6\n2025年国勢調査、年齢不詳を除く\n#沖縄 #地図 #国勢調査",
-      "scheduled_at": "2027-01-20T23:10:00.000Z",
+      "scheduled_at": "2026-12-20T11:00:00.000Z",
       "has_link": 1,
       "metric_keys": [
         "young-population-ratio"
@@ -43084,6 +43086,582 @@
           "bytes": 464040,
           "mime": "video/mp4",
           "source": ".local/r2/sns/pilot-2027-01/pilot-race-f01412afecd7-edit-b.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1201,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.357Z",
+      "updated_at": "2026-12-20T02:49:54.908Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-population-density-per-km2-total-area",
+      "caption": "東京の人口密度は北海道の約100倍。\n1km²当たり東京は6,444.7人、北海道は64.3人。1,000人以上の7都府県のうち、関東以外は大阪・愛知・福岡です。\n地元の人口密度を調べる\nhttps://stats47.jp/ranking/population-density-per-km2-total-area?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-population-density-per-km2-total-area&utm_content=shock\n2024年 社会・人口統計体系\n#人口密度 #東京 #北海道",
+      "utm_url": "https://stats47.jp/ranking/population-density-per-km2-total-area?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-population-density-per-km2-total-area&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-population-density-per-km2-total-area/x/stills/dec26-population-density-per-km2-total-area-45.png",
+      "scheduled_at": "2026-12-21T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "population-density-per-km2-total-area"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1201/image-1/8f7ea7fc77add9014eac4f7f0efd6f024c4c3103866df6cd7e990e34bb5886eb.png"
+          },
+          "sha256": "8f7ea7fc77add9014eac4f7f0efd6f024c4c3103866df6cd7e990e34bb5886eb",
+          "bytes": 210989,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-population-density-per-km2-total-area/x/stills/dec26-population-density-per-km2-total-area-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1202,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.370Z",
+      "updated_at": "2026-12-20T02:49:55.259Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-floor-area-per-dwelling-rented",
+      "caption": "借家の広さ、1位と2位はわずか0.1㎡差。\n1戸当たりの平均は佐賀県53.7㎡、奈良県53.6㎡。東京は39.8㎡でした。\nあなたの県は50㎡を超える？\nhttps://stats47.jp/ranking/floor-area-per-dwelling-rented?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-floor-area-per-dwelling-rented&utm_content=shock\n2023年 社会・人口統計体系\n#賃貸 #佐賀県 #奈良県",
+      "utm_url": "https://stats47.jp/ranking/floor-area-per-dwelling-rented?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-floor-area-per-dwelling-rented&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-floor-area-per-dwelling-rented/x/stills/dec26-floor-area-per-dwelling-rented-45.png",
+      "scheduled_at": "2026-12-21T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "floor-area-per-dwelling-rented"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1202/image-1/4c91277116f8a5f31c63e50c22d9dd6779cbab856f0f64d0ec08fdb321b4611f.png"
+          },
+          "sha256": "4c91277116f8a5f31c63e50c22d9dd6779cbab856f0f64d0ec08fdb321b4611f",
+          "bytes": 216255,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-floor-area-per-dwelling-rented/x/stills/dec26-floor-area-per-dwelling-rented-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1203,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.376Z",
+      "updated_at": "2026-12-20T02:49:55.609Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-detached-house-ratio",
+      "caption": "住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。\n秋田79.4%、山形76.1%、青森75.3%。4位の福井は74.7%でした。\n地元の一戸建ての割合は？\nhttps://stats47.jp/ranking/detached-house-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-detached-house-ratio&utm_content=shock\n2023年 社会・人口統計体系\n#一戸建て #東北 #住宅",
+      "utm_url": "https://stats47.jp/ranking/detached-house-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-detached-house-ratio&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-detached-house-ratio/x/stills/dec26-detached-house-ratio-45.png",
+      "scheduled_at": "2026-12-22T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "detached-house-ratio"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1203/image-1/e915cccbd12f4e36ef524ce6b1045b153d095a3ae39e6d3fccaab60953c9e754.png"
+          },
+          "sha256": "e915cccbd12f4e36ef524ce6b1045b153d095a3ae39e6d3fccaab60953c9e754",
+          "bytes": 208635,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-detached-house-ratio/x/stills/dec26-detached-house-ratio-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1204,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.381Z",
+      "updated_at": "2026-12-20T02:49:55.936Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-onsen-source-count",
+      "caption": "大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。\n未利用分も含めて1,000か所以上あるのは6道県。地元の源泉数は？\nhttps://stats47.jp/ranking/onsen-source-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-onsen-source-count&utm_content=shock\n2024年度 環境省「温泉利用状況」\n#温泉 #大分県 #源泉",
+      "utm_url": "https://stats47.jp/ranking/onsen-source-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-onsen-source-count&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-onsen-source-count/x/stills/dec26-onsen-source-count-45.png",
+      "scheduled_at": "2026-12-22T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "onsen-source-count"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.env.go.jp/nature/onsen/data/index.html\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1204/image-1/6b5d15d6b86bfcaad9cbabce5b6f5a77e609fb998e96a8793976b7721856456a.png"
+          },
+          "sha256": "6b5d15d6b86bfcaad9cbabce5b6f5a77e609fb998e96a8793976b7721856456a",
+          "bytes": 228358,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-onsen-source-count/x/stills/dec26-onsen-source-count-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1205,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.386Z",
+      "updated_at": "2026-12-20T02:49:56.221Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-traditional-building-preservation-district-count",
+      "caption": "古い町並みを歩くなら、どの県へ？\n重要伝統的建造物群保存地区が最も多いのは石川と長野。両県とも8地区で、京都は7地区です。\n旅先の候補を都道府県別に比べる\nhttps://stats47.jp/ranking/traditional-building-preservation-district-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-traditional-building-preservation-district-count&utm_content=shock\n2026年 文化庁\n#町並み #石川県 #長野県",
+      "utm_url": "https://stats47.jp/ranking/traditional-building-preservation-district-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-traditional-building-preservation-district-count&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-traditional-building-preservation-district-count/x/stills/dec26-traditional-building-preservation-district-count-45.png",
+      "scheduled_at": "2026-12-23T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "traditional-building-preservation-district-count"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1205/image-1/a684a0dbe89ec27072f4409995ef14fc76739df2cbfaf88e295eb3444af5e085.png"
+          },
+          "sha256": "a684a0dbe89ec27072f4409995ef14fc76739df2cbfaf88e295eb3444af5e085",
+          "bytes": 216248,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-traditional-building-preservation-district-count/x/stills/dec26-traditional-building-preservation-district-count-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1206,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.392Z",
+      "updated_at": "2026-12-20T02:49:56.578Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-national-treasure-count",
+      "caption": "国宝の指定件数、東京293件、京都242件、奈良208件。\nでは、4位はどこでしょう？ 大阪の63件です。\n美術工芸品と建造物を合わせた地元の件数を見る\nhttps://stats47.jp/ranking/national-treasure-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-national-treasure-count&utm_content=shock\n2026年 文化庁\n#国宝 #文化財 #大阪",
+      "utm_url": "https://stats47.jp/ranking/national-treasure-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-national-treasure-count&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-national-treasure-count/x/stills/dec26-national-treasure-count-45.png",
+      "scheduled_at": "2026-12-23T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "national-treasure-count"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1206/image-1/a26b378b4ed79eba35ae1e68c14c578b177953addf3fc06852bc72b90dba55f0.png"
+          },
+          "sha256": "a26b378b4ed79eba35ae1e68c14c578b177953addf3fc06852bc72b90dba55f0",
+          "bytes": 205318,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-national-treasure-count/x/stills/dec26-national-treasure-count-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1207,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.397Z",
+      "updated_at": "2026-12-20T02:49:56.941Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-raw-milk-production",
+      "caption": "北海道の生乳生産量は約432万t。ほかの46都府県を合わせた約310万tを上回ります。\n2位は栃木、3位は熊本。地元では年間どのくらい生産している？\nhttps://stats47.jp/ranking/raw-milk-production?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-raw-milk-production&utm_content=shock\n2025年 農水省「牛乳乳製品統計」\n#生乳 #北海道 #酪農",
+      "utm_url": "https://stats47.jp/ranking/raw-milk-production?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-raw-milk-production&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-raw-milk-production/x/stills/dec26-raw-milk-production-45.png",
+      "scheduled_at": "2026-12-24T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "raw-milk-production"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040477606&fileKind=0\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1207/image-1/0d7b1aa9a0f64369e364e1091d8cc1cda548f8e0792f2374ba9a3d864e1a19b7.png"
+          },
+          "sha256": "0d7b1aa9a0f64369e364e1091d8cc1cda548f8e0792f2374ba9a3d864e1a19b7",
+          "bytes": 214588,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-raw-milk-production/x/stills/dec26-raw-milk-production-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1208,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.402Z",
+      "updated_at": "2026-12-20T02:49:57.248Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-inn-hotel-rooms",
+      "caption": "大阪と北海道、旅館・ホテルの客室が多いのは？\n大阪は123,056室、北海道は121,688室。ともに12万室を超え、その差は1,368室でした。\n旅行先の客室数も比べられます。\nhttps://stats47.jp/ranking/inn-hotel-rooms?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-inn-hotel-rooms&utm_content=shock\n2023年度 社会・人口統計体系\n#旅館 #ホテル #旅行",
+      "utm_url": "https://stats47.jp/ranking/inn-hotel-rooms?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-inn-hotel-rooms&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-inn-hotel-rooms/x/stills/dec26-inn-hotel-rooms-45.png",
+      "scheduled_at": "2026-12-24T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "inn-hotel-rooms"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1208/image-1/9d17edea8dac6d3623ebc32d47cb643a003738526aa6a83ef0af49fe3f4a6d5b.png"
+          },
+          "sha256": "9d17edea8dac6d3623ebc32d47cb643a003738526aa6a83ef0af49fe3f4a6d5b",
+          "bytes": 228583,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-inn-hotel-rooms/x/stills/dec26-inn-hotel-rooms-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1209,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.407Z",
+      "updated_at": "2026-12-20T02:49:57.560Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-forest-area-ratio",
+      "caption": "県の面積の8割以上が森林だったのは、高知県だけ。\n2019年の森林面積割合は高知83.3%、岐阜79%、島根78%。4分の3以上の県は全部で9つです。\n地元の割合を見る\nhttps://stats47.jp/ranking/forest-area-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-forest-area-ratio&utm_content=shock\n2019年 社会・人口統計体系\n#森林 #高知県 #地図",
+      "utm_url": "https://stats47.jp/ranking/forest-area-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-forest-area-ratio&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-forest-area-ratio/x/stills/dec26-forest-area-ratio-45.png",
+      "scheduled_at": "2026-12-25T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "forest-area-ratio"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1209/image-1/8d6370539e276cb67109f76f41f953679ded997d7c8eacee25ea38c38f9e48ca.png"
+          },
+          "sha256": "8d6370539e276cb67109f76f41f953679ded997d7c8eacee25ea38c38f9e48ca",
+          "bytes": 217390,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-forest-area-ratio/x/stills/dec26-forest-area-ratio-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1210,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.412Z",
+      "updated_at": "2026-12-20T02:49:57.866Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-sports-participation-rate-skiing",
+      "caption": "スキーやスノーボードをした人の割合は、北海道8.3%、長野7.8%。\n2021年調査で5%以上だったのは5道県。ゲレンデの所在地ではなく、住んでいる地域別の数字です。\n地元の割合は？\nhttps://stats47.jp/ranking/sports-participation-rate-skiing?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-sports-participation-rate-skiing&utm_content=shock\n2021年 社会生活基本調査\n#スキー #スノーボード #雪山",
+      "utm_url": "https://stats47.jp/ranking/sports-participation-rate-skiing?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-sports-participation-rate-skiing&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-sports-participation-rate-skiing/x/stills/dec26-sports-participation-rate-skiing-45.png",
+      "scheduled_at": "2026-12-25T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "sports-participation-rate-skiing"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.e-stat.go.jp/dbview?sid=0003456409\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1210/image-1/67cbc9f850fb9c973bbb7d79e698d0e5bec992dad2c0e3fd8d4f9d086d9365a8.png"
+          },
+          "sha256": "67cbc9f850fb9c973bbb7d79e698d0e5bec992dad2c0e3fd8d4f9d086d9365a8",
+          "bytes": 213979,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-sports-participation-rate-skiing/x/stills/dec26-sports-participation-rate-skiing-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1211,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.417Z",
+      "updated_at": "2026-12-20T02:49:58.258Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-temple-count",
+      "caption": "お寺の数が最も多いのは愛知県の4,480か所。\n宗教法人の寺院が3,000か所以上あるのは愛知、大阪、兵庫、滋賀の4府県。京都は2,999か所でした。\nあなたの県には何か所？\nhttps://stats47.jp/ranking/temple-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-temple-count&utm_content=shock\n2024年 文化庁「宗教年鑑」\n#寺院 #愛知県 #京都府",
+      "utm_url": "https://stats47.jp/ranking/temple-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-temple-count&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-temple-count/x/stills/dec26-temple-count-45.png",
+      "scheduled_at": "2026-12-26T03:15:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "temple-count"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1211/image-1/45d6664ff6bcede64c34dd5427e320044dbfe912790575a673ec84fdb5962da1.png"
+          },
+          "sha256": "45d6664ff6bcede64c34dd5427e320044dbfe912790575a673ec84fdb5962da1",
+          "bytes": 221556,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-temple-count/x/stills/dec26-temple-count-45.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1212,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-20T02:44:07.010Z",
+        "via": "approve-posts",
+        "note": "2026-12-20 オーナーが審査一覧の追加12本すべてを承認。Xへ12/21〜26の昼と夜に各1本予約。"
+      },
+      "created_at": "2026-12-20T02:20:16.422Z",
+      "updated_at": "2026-12-20T02:49:58.588Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "dec26-shrine-count",
+      "caption": "初詣を前に、神社の数を地図にしました。\n宗教法人の神社が4,000社を超えるのは新潟県だけ。4,656社で、2位の兵庫県とは803社の差です。\n地元の神社は何社？\nhttps://stats47.jp/ranking/shrine-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-shrine-count&utm_content=shock\n2024年 文化庁「宗教年鑑」\n#初詣 #神社 #新潟県",
+      "utm_url": "https://stats47.jp/ranking/shrine-count?utm_source=x&utm_medium=social&utm_campaign=buzz-map-dec26-shrine-count&utm_content=shock",
+      "has_link": 1,
+      "media_path": ".local/r2/sns/buzz-map/dec26-shrine-count/x/stills/dec26-shrine-count-45.png",
+      "scheduled_at": "2026-12-26T11:00:00.000Z",
+      "template": "shock",
+      "metric_keys": [
+        "shrine-count"
+      ],
+      "geo_role": null,
+      "analysis_ids": null,
+      "claim_metric_key": null,
+      "provenance_urls": "[\"https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2023.html\"]",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1212/image-1/77a531e201ab094e4d6764cb41f82dff1de29dbf61ca36544a3aa8987e6d2671.png"
+          },
+          "sha256": "77a531e201ab094e4d6764cb41f82dff1de29dbf61ca36544a3aa8987e6d2671",
+          "bytes": 213623,
+          "mime": "image/png",
+          "source": ".local/r2/sns/buzz-map/dec26-shrine-count/x/stills/dec26-shrine-count-45.png",
+          "width": 1080,
+          "height": 1350
         }
       ]
     }

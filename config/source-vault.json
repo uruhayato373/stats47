@@ -631,6 +631,41 @@
           "contentCrop": "2400x3010+0+80"
         }
       }
+    },
+    "folktales-encyclopedia": {
+      "sourceKey": "folktales-encyclopedia",
+      "edition": "2019",
+      "revision": 1,
+      "sourceRootName": "47都道府県・民話百科",
+      "driveSourceFolderName": "47都道府県・民話百科",
+      "driveEditionFolderName": "2019年版",
+      "manifestPath": "data/source-inventory/folktales-encyclopedia/2019/source-bundle-manifest.json",
+      "bibliography": {
+        "title": "47都道府県・民話百科",
+        "author": "花部英雄・小堀光夫 編",
+        "publisher": "丸善出版",
+        "published": "2019-11",
+        "isbn": "978-4-621-30418-1",
+        "verifiedAt": "https://ndlsearch.ndl.go.jp/books/R100000002-I030085258"
+      },
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "area-curator",
+        "ocrLanguages": [
+          "jpn"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "area"
+        ]
+      }
     }
   }
 }

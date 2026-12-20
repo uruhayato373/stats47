@@ -20,7 +20,8 @@ const run = (queueFile, ...args) => execFileSync('node', [CLI, ...args], {
 function tempQueue() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'expansion-withdrawn-'));
   const file = path.join(dir, 'queue.json');
-  fs.copyFileSync(REAL_QUEUE, file);
+  // 実キューの取り下げ済みは空とは限らない (2026-12-20 に 57 件)。台帳の動きだけを見るため空から始める。
+  fs.writeFileSync(file, JSON.stringify({ ...REAL, withdrawn: [] }, null, 2));
   return { dir, file, read: () => JSON.parse(fs.readFileSync(file, 'utf8')) };
 }
 
@@ -103,6 +104,6 @@ test('--mark-generated の既存の動き (generated・key・gsc 初期化・tra
     assert.equal(e.gsc, null);
     assert.equal('trackedSince' in e, false);
     // 台帳に withdrawn の欄があるか (作り直すと空の配列で入る) には依らず、取り下げが増えないことだけを見る
-    assert.deepEqual(t.read().withdrawn ?? [], REAL.withdrawn ?? []);
+    assert.deepEqual(t.read().withdrawn ?? [], []);
   } finally { fs.rmSync(t.dir, { recursive: true, force: true }); }
 });

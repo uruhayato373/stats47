@@ -275,5 +275,10 @@
     "_comment": "自動アラート Issue の回収 (2026-10-10)。staleDays を過ぎた auto-generated Issue はコメントに handoffRouting.marker の振り分けが要る。検査 = check-alert-triage.mjs (review-cadence-guard.yml 毎朝・週次/月次レビュー)。本文は各 workflow が書き換えるのでコメントだけを数える",
     "label": "auto-generated",
     "staleDays": 14
+  },
+  "museIntake": {
+    "_comment": "Muse の週次提案 Issue (label muse-weekly) の取り込み (2026-12-20 オーナー指示「取り込むルートの配線をしっかり」)。提案は backlog のカードへ取り込み、「→ 振り分け:」のコメントを付けて閉じる。開いたまま staleDays を過ぎたものは取り込み漏れ。検査 = check-alert-triage.mjs (review-cadence-guard.yml 毎朝・週次レビュー)。Muse は月曜に起票し週次レビューは土曜なので 7 日",
+    "label": "muse-weekly",
+    "staleDays": 7
   }
 }

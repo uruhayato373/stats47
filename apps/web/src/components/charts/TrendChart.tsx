@@ -26,6 +26,13 @@ export type TrendChartAxis = 'full' | 'years' | 'none';
 
 /** 基準の線 (referenceSeries) の色。主の線より目立たせない */
 const REFERENCE_COLOR = 'hsl(var(--muted-foreground))';
+/** 基準の線の種類。1 本目は破線、2 本目は点線 (凡例の dashed-line・dotted-line と同じ) */
+const REFERENCE_DASHES = ['4 3', '1.5 3'] as const;
+
+export interface TrendReferenceSeries {
+  label: string;
+  points: ChartPoint[];
+}
 
 /** 実幅を測る前 (SSR・初回描画) に使う幅。測ったあとは実幅に置き換える。 */
 const FALLBACK_WIDTH = 400;
@@ -102,8 +109,8 @@ export function TrendChart({
   axis?: TrendChartAxis;
   /** domainPolicy がある面は独立した縦軸を使う。欠測は NaN にして線をつながない。 */
   areaSeries?: { label: string; points: ChartPoint[]; color: string; domainPolicy?: NumericDomainPolicy };
-  /** 比べる基準の線 (全国の中央値・同じ類型の平均など)。同じ縦軸に破線で描き、ツールチップに並べる */
-  referenceSeries?: { label: string; points: ChartPoint[] };
+  /** 比べる基準の線 (全国の中央値・同じ類型の平均など)。同じ縦軸に描き、ツールチップに並べる。2 本まで (1 本目は破線・2 本目は点線) */
+  referenceSeries?: TrendReferenceSeries | readonly TrendReferenceSeries[];
   lineColor?: string;
   formatYear?: (year: number) => string;
   tooltipItems?: (point: ChartPoint) => TooltipSeriesItem[];
@@ -124,9 +131,14 @@ export function TrendChart({
     .sort((a, b) => a.year - b.year);
   const areaValues = new Map(areaSeries?.points.map((point) => [point.year, point.value]));
   const hasIndependentArea = areaSeries?.domainPolicy !== undefined;
-  const referenceValues = new Map(referenceSeries?.points.filter((point) => Number.isFinite(point.value)).map((point) => [point.year, point.value]));
+  const references = (Array.isArray(referenceSeries) ? referenceSeries : referenceSeries ? [referenceSeries] : [])
+    .slice(0, REFERENCE_DASHES.length)
+    .map((series: TrendReferenceSeries) => ({
+      label: series.label,
+      values: new Map(series.points.filter((point) => Number.isFinite(point.value)).map((point) => [point.year, point.value])),
+    }));
   const domain = resolveNumericDomain(
-    [...data.map((point) => point.value), ...referenceValues.values(), ...(areaSeries && !hasIndependentArea ? [...areaValues.values(), 0] : [])],
+    [...data.map((point) => point.value), ...references.flatMap((reference) => [...reference.values.values()]), ...(areaSeries && !hasIndependentArea ? [...areaValues.values(), 0] : [])],
     policy
   );
   if (isBare && !domain) {
@@ -195,13 +207,13 @@ export function TrendChart({
     .x(xAt)
     .y0(areaY(0))
     .y1((point) => areaY(areaValues.get(point.year)!));
-  const referencePath = referenceSeries
-    ? line<ChartPoint>()
-        .defined((point) => referenceValues.has(point.year))
-        .x(xAt)
-        .y((point) => y(referenceValues.get(point.year)!))
-        .curve(curve)(data)
-    : null;
+  const referencePaths = references.map((reference) =>
+    line<ChartPoint>()
+      .defined((point) => reference.values.has(point.year))
+      .x(xAt)
+      .y((point) => y(reference.values.get(point.year)!))
+      .curve(curve)(data)
+  );
   const areaPath = areaGenerator(data);
   const areaOutlinePath = areaGenerator.lineY1()(data);
   const selected = data.find((point) => point.year === selectedYear && typeof point.value === "number" && Number.isFinite(point.value));
@@ -221,9 +233,9 @@ export function TrendChart({
       ? [{ name: areaSeries.label, value: areaValues.get(point.year)!, color: areaSeries.color }]
       : []),
     { name: label, value: point.value, color: lineColor },
-    ...(referenceSeries && referenceValues.has(point.year)
-      ? [{ name: referenceSeries.label, value: referenceValues.get(point.year)!, color: REFERENCE_COLOR }]
-      : []),
+    ...references.flatMap((reference) =>
+      reference.values.has(point.year) ? [{ name: reference.label, value: reference.values.get(point.year)!, color: REFERENCE_COLOR }] : []
+    ),
   ];
   const showPoint = (point: ChartPoint, event: MouseEvent) => {
     setHoveredYear(point.year);
@@ -258,7 +270,7 @@ export function TrendChart({
     className: isBare ? 'h-21 w-full cursor-crosshair' : fillHeight ? 'min-h-32 w-full flex-1' : 'h-32 w-full',
     // 中に操作できる slider を持つので img にしない (img の子は読み上げられず、axe の nested-interactive になる。UI-FOLLOWUP-02)
     role: 'group',
-    'aria-label': `${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}${unit ? `。単位: ${unit}` : ''}${referenceSeries ? `。破線は${referenceSeries.label}` : ''}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`,
+    'aria-label': `${label}の推移。${formatYear(data[0].year)}から${formatYear(data[data.length - 1].year)}${unit ? `。単位: ${unit}` : ''}${references.length ? `。${references.map((reference, index) => `${index === 0 ? '破線' : '点線'}は${reference.label}`).join('、')}` : ''}${hasIndependentArea ? `。${areaSeries?.label}と${label}は別の縦軸スケール` : ''}${outside.length ? `。表示範囲外: ${outside.length}点` : ''}`,
   };
   // 置き場の端まで描く図は、サーバーの HTML に仮の幅の線を入れず、ブラウザーで幅を測ってから描く
   if (isBare && !isMounted) return <svg {...frame} />;
@@ -316,8 +328,10 @@ export function TrendChart({
         <path d={areaOutlinePath ?? undefined} fill="none" stroke={areaSeries.color}
           strokeWidth="1.5" strokeDasharray="2 3" data-series="total-outline" />
       </g>}
-      {referencePath && <path d={referencePath} fill="none" stroke={REFERENCE_COLOR} strokeWidth="1.5"
-        strokeDasharray="4 3" clipPath={`url(#${clipId})`} data-series="reference" />}
+      {referencePaths.map((referencePath, index) => referencePath && (
+        <path key={index} d={referencePath} fill="none" stroke={REFERENCE_COLOR} strokeWidth="1.5"
+          strokeDasharray={REFERENCE_DASHES[index]} clipPath={`url(#${clipId})`} data-series="reference" />
+      ))}
       {softFillPath && data.length > 1 && <path d={softFillPath} fill={`url(#${fillId})`} data-series="line-fill" />}
       <path
         d={path ?? undefined}

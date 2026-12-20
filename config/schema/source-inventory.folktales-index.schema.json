@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "47都道府県・民話百科の昔話・伝説の索引",
+  "description": "data/source-inventory/folktales-encyclopedia/2019/index.json の形状契約。県ページの節「昔話と伝説」の題材選定に使う事実だけ (話の題名・伝わる地名・本が挙げる出典資料名・本のページ) を持つ。本の本文・要約・言い換えは持たない。世間話は対象外。規約は docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md §4.5、作業は backlog AREA-FOLKTALES-01〜03。",
+  "type": "object",
+  "required": ["sourceKey", "edition", "pageMapping", "prefectures"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "sourceKey": { "const": "folktales-encyclopedia" },
+    "edition": { "const": "2019" },
+    "pageMapping": {
+      "description": "Drive の版 folder の pages/pNNNN.jpg と本のページの対応。本 p203 までは画像 = 本 + 5、本 p204 からは画像 = 本 + 7 (画像 209・210 は本 p202-203 の撮り直し)。",
+      "type": "object",
+      "required": ["rule", "duplicateImages"],
+      "additionalProperties": false,
+      "properties": {
+        "rule": { "type": "string", "minLength": 1 },
+        "duplicateImages": { "type": "array", "items": { "type": "integer", "minimum": 1 } }
+      }
+    },
+    "prefectures": {
+      "type": "array",
+      "minItems": 47,
+      "maxItems": 47,
+      "items": { "$ref": "#/definitions/prefecture" }
+    }
+  },
+  "definitions": {
+    "prefecture": {
+      "type": "object",
+      "required": ["areaCode", "name", "bookPages", "imagePages", "headingsInOcr", "visualCheck", "stories"],
+      "additionalProperties": false,
+      "properties": {
+        "areaCode": { "type": "string", "pattern": "^(0[1-9]|[1-3][0-9]|4[0-7])000$" },
+        "name": { "type": "string", "minLength": 2 },
+        "bookPages": { "$ref": "#/definitions/pageRange", "description": "目次から決めた県の範囲 (本のページ)" },
+        "imagePages": { "$ref": "#/definitions/pageRange", "description": "上の範囲の画像番号" },
+        "headingsInOcr": {
+          "description": "OCR に見出し「おもな民話(昔話)」「(伝説)」が残っていたか。false の県は visualCheck が必須",
+          "type": "object",
+          "required": ["mukashibanashi", "legend"],
+          "additionalProperties": false,
+          "properties": {
+            "mukashibanashi": { "type": "boolean" },
+            "legend": { "type": "boolean" }
+          }
+        },
+        "visualCheck": {
+          "description": "オーナーがページ画像と照合したか",
+          "type": "object",
+          "required": ["required", "checkedAt"],
+          "additionalProperties": false,
+          "properties": {
+            "required": { "type": "boolean" },
+            "checkedAt": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+          }
+        },
+        "stories": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/definitions/story" },
+          "allOf": [
+            { "contains": { "properties": { "kind": { "const": "mukashibanashi" } }, "required": ["kind"] } },
+            { "contains": { "properties": { "kind": { "const": "legend" } }, "required": ["kind"] } }
+          ]
+        }
+      }
+    },
+    "story": {
+      "type": "object",
+      "required": ["kind", "title", "place", "bookSources", "bookPage", "caution", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["mukashibanashi", "legend"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 60, "description": "本の太字の題名 (表記のまま)" },
+        "place": { "type": ["string", "null"], "maxLength": 60, "description": "伝わる地名 (市町村・旧村など)" },
+        "bookSources": { "type": "array", "items": { "type": "string", "minLength": 1, "maxLength": 80 }, "description": "本がその話の出典として挙げる資料名" },
+        "bookPage": { "type": ["integer", "null"], "minimum": 1 },
+        "caution": { "type": "boolean", "description": "本が由来に注意を書いている (創作・史実でない等)。載せるなら由来を明記する" },
+        "status": {
+          "description": "candidate = 抽出しただけ / primary-source-unavailable = 公開資料で確かめられない / excluded = 載せない (差別的内容など) / written = 県の editorial に書いた",
+          "enum": ["candidate", "primary-source-unavailable", "excluded", "written"]
+        }
+      }
+    },
+    "pageRange": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "integer", "minimum": 1 }
+    }
+  }
+}

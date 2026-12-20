@@ -7,6 +7,8 @@ argument-hint: "<rankingKey> [<rankingKey> ...] [--domain ranking|compare|correl
 primary_agent: instagram-strategist
 ---
 
+承認済みの1198・1200は[限定リールの公開と送客の確認](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#instagramの限定リールの公開と送客の確認)に従う。`npm run sns:pilot:instagram` は外部通信や書き込みをせず、記録を確認する。再送は行わない。
+
 限定実験の対象は [第一候補４件の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#第一候補４件の小規模配信実験) を使う。`npm run sns:pilot:check` から開始し、通常の一括生成・即時投稿・過去投稿への推定紐付けは行わない。
 
 実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。

@@ -61,6 +61,8 @@ declare -a TASKS=(
   # ★city-databook は municipality-ranking の直後。.local/r2 にこの run で作った市区町村ランキングがあれば
   #   それを、無ければ配信中の版を束ねる (どちらも反映後の R2 と同じ値になる)。
   "city-databook|packages/ranking/src/scripts/generate-city-databooks.ts"
+  # ★city-finance-trend は市区町村の財政 5 指標の観測値 (R2 の公開 URL の cities.json) から県ごとの推移を作る
+  "city-finance-trend|packages/ranking/src/scripts/generate-city-finance-trend.ts"
   "ranking-normalized-values|packages/ranking/src/scripts/generate-ranking-normalized-values.ts"
   "item-seo-refresh|packages/ranking/src/scripts/refresh-item-seo.ts --apply"
   "area-profile|packages/area-profile/src/scripts/export-snapshot.ts"
@@ -208,7 +210,7 @@ if [ "$DRY_RUN" = "0" ]; then
     # municipality ranking は専用 URL namespace のため prefix を安全に限定できる。
     if [ "$ONLY" = "municipality-ranking" ]; then
       PUSH_ARGS+=(--prefix app/municipalities)
-    elif [ "$ONLY" = "city-databook" ]; then
+    elif [ "$ONLY" = "city-databook" ] || [ "$ONLY" = "city-finance-trend" ]; then
       PUSH_ARGS+=(--prefix app/areas)
     elif [ "$ONLY" = "blog" ]; then
       PUSH_ARGS+=(--prefix app/blog)

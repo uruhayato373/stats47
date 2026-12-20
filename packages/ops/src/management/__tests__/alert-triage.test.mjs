@@ -44,3 +44,21 @@ test("振り分けの無い本文 (workflow が書き換える) は数えず、e
   assert.match(body, /#9/);
   assert.match(body, /コメントに書く/);
 });
+
+test("Muse の週次提案にも同じ判定を使い、見出しと名前だけを差し替える (取り込み漏れを毎朝止めるため)", () => {
+  // 提案は取り込んだら閉じる。開いたまま 7 日を過ぎて振り分けの無いものは取り込み漏れ、自由文の振り分けは行き先の誤り
+  const rows = triageAlerts(
+    [
+      issue(1, "2026-10-01T00:00:00Z"),
+      issue(2, "2026-10-08T00:00:00Z"),
+      issue(3, "2026-10-01T00:00:00Z", [{ body: "→ 振り分け: 直した。地図の下に凡例を出す", createdAt: "2026-10-09T00:00:00Z" }]),
+    ],
+    { now, staleDays: 7, marker, ids },
+  );
+  assert.deepEqual(rows.map((r) => [r.number, r.status]), [[1, "unrouted"], [3, "bad-route"], [2, "fresh"]]);
+  const { body, errors } = formatTriage(rows, { staleDays: 7, marker, heading: "Muse の週次提案の取り込み", noun: " Muse の提案" });
+  assert.equal(errors, 2);
+  assert.match(body, /^## Muse の週次提案の取り込み/);
+  assert.match(body, /開いている Muse の提案 3 件/);
+  assert.match(body, /未振り分け \(7 日超\) 1/);
+});
