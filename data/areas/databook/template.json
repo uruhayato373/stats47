@@ -26,6 +26,19 @@
       ]
     },
     {
+      "sectionKey": "folktales",
+      "kind": "folktales",
+      "title": "昔話と伝説",
+      "description": "県に伝わる昔話と、土地にまつわる伝説",
+      "sortOrder": 165,
+      "blocks": [
+        {
+          "blockType": "folktale-list",
+          "blockKey": "folktales-list"
+        }
+      ]
+    },
+    {
       "sectionKey": "agriculture",
       "kind": "agriculture",
       "title": "農業生産",

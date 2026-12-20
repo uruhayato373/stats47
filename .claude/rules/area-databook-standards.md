@@ -139,6 +139,7 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
 | 農業産出額 上位品目 | `agri-top10` | databook.json の agriTop10 |
 | 特産品 | `specialty-list` | `SpecialtyList` (editorial 直 import + R2 イラスト) |
 | 県シンボル (木/花/鳥) | `symbol-card` | `PrefSymbolCard` (editorial) |
+| 昔話と伝説 | `folktale-list` | `FolktaleList` (editorial の folktales。無い県は節ごと隠れる) |
 | 時系列推移 | `chart` (`line-chart`/`mixed-chart`/`stacked-area`) | estatParams |
 | 構成比 (産出額内訳・世帯構成・穀類/肉類) | `chart` (`composition-chart`/`sunburst`) | estatParams |
 | 費目バランス | `chart` (`radar-chart`) | estatParams |
@@ -155,7 +156,7 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
 
 ## 4. セクション構成 (書籍の章立てに対応)
 
-`DatabookSectionKind` (15 種): `symbols` / `specialties` / `agriculture` / `food` / `civic-population` /
+`DatabookSectionKind` (16 種): `symbols` / `specialties` / `folktales` / `agriculture` / `food` / `civic-population` /
 `civic-living` / `civic-economy` / `civic-industry` / `household` / `climate` / `gender` / `land-price` /
 `tourism` / `education-facility` / `consumption`。
 
@@ -176,6 +177,9 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
 | `accessedAt` | ISO date (YYYY-MM-DD) |
 | `slug` | kebab-case・県内一意 (R2 イラスト asset キー) |
 | `symbols.sourceUrl` / `accessedAt` | 県公式ページで裏取り・出典必須 |
+| `folktales` (任意) | 昔話・伝説それぞれ 1〜3 話。題名・伝わる土地は事実。`summary` は 120〜260 字の独自のあらすじで、『47都道府県・民話百科』(題材の索引 `data/source-inventory/folktales-encyclopedia/2019/index.json`) の文言・要約・言い換えを使わない |
+| `folktales[].sources` | 1 件以上の https と `accessedAt`。優先順は パブリックドメインの原資料 (青空文庫・NDL の保護期間満了資料) → 本が挙げる原資料 → 自治体・教育委員会・観光協会。本は節の末尾に参考文献として 1 回だけ出す |
+| 写し取り検査 (ローカル) | `npx tsx packages/data-configs/scripts/check-folktale-copy.ts --codes <県> <OCR 全文> <読んだ出典の本文>...` で 13 字以上の一致 0 件。比べる文章をリポに入れないので CI では走らない |
 
 **特産品イラスト**は品目 slug 確定後に **Codex セッション (OpenAI 画像 API)** で生成する
 (2026-07-18 に Gemini から変更)。★これはオーナーが Codex 側で画像を作る手作業で、

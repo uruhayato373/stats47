@@ -35,15 +35,18 @@ describe("台帳 areas.editorial (県の本文)", () => {
   });
 
   it("出典の注記 sourceNote は記録だけが持ち、export には出さない", () => {
-    for (const e of listAreaEditorials()) expect(Object.keys(e)).toEqual(["areaCode", "symbols", "specialties"]);
+    for (const e of listAreaEditorials()) {
+      // folktales (昔話と伝説) は書いた県だけが持つ任意の項目
+      expect(Object.keys(e).filter((k) => k !== "folktales")).toEqual(["areaCode", "symbols", "specialties"]);
+    }
     const record = JSON.parse(readFileSync(resolve(EDITORIAL_DIR, "01000.json"), "utf8"));
     expect(typeof record.sourceNote).toBe("string");
   });
 });
 
 describe("台帳 areas.databook-template (県データブックのテンプレート)", () => {
-  it("17 セクション・chart 6 つ・指標のキー 102 件で、chart の生成物が commit 済みの県ページの部品と一致する", () => {
-    expect(AREA_DATABOOK_TEMPLATE.sections).toHaveLength(17);
+  it("18 セクション・chart 6 つ・指標のキー 102 件で、chart の生成物が commit 済みの県ページの部品と一致する", () => {
+    expect(AREA_DATABOOK_TEMPLATE.sections).toHaveLength(18);
     expect(listTemplateCharts(AREA_DATABOOK_TEMPLATE)).toHaveLength(6);
     expect(collectTemplateMetricKeys(AREA_DATABOOK_TEMPLATE)).toHaveLength(102);
     const committed = readFileSync(resolve(REPO_ROOT, "apps/web/scripts/data/page-components/area/13000.json"), "utf8");

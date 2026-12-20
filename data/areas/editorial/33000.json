@@ -66,5 +66,45 @@
       "sourceUrl": "https://www.town.satosho.okayama.jp/site/makomotake/",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "momotaro",
+      "kind": "mukashibanashi",
+      "title": "桃太郎",
+      "place": "岡山市",
+      "summary": "桃から生まれた桃太郎が、きびだんごを分けて犬・猿・キジを家来にし、鬼を退治する昔話。岡山では、この話の元になったとされる温羅伝説が語られてきた。吉備の国を荒らしたという温羅を吉備津彦命が討つ話で、吉備津彦命は桃太郎の、その家来は犬・猿・キジのモデルとされる。きびだんごの名も旧国名の吉備に結びつけて語られる。温羅が築いたという鬼ノ城や、吉備津彦命を祀る吉備津神社など、ゆかりの地が吉備路に点在している。",
+      "sources": [
+        {
+          "label": "岡山観光WEB「桃太郎ってどんな話？物語の原型となった温羅伝説や岡山との深い関係性」",
+          "url": "https://www.okayama-kanko.jp/feature/momotarou",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "岡山観光WEB「『温羅伝説』をめぐる旅」",
+          "url": "https://www.okayama-kanko.jp/okatabi/72/page",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "godaigo-tenno-insho",
+      "kind": "legend",
+      "title": "後醍醐天皇",
+      "place": "津山市院庄",
+      "summary": "元弘のころ、鎌倉幕府に敗れた後醍醐天皇は隠岐へ流される途中、美作の守護の館があった院庄に泊まった。備前の武士、児島高徳は天皇を助け出そうと道中で待ち構えたがかなわず、館の門の前の桜の幹を削って十文字の漢詩を書き残した。詩は中国の故事を引き、天皇を励ます内容で、見張りの兵には意味が分からず、天皇だけが読み解いたと伝わる。この話は『太平記』に記され、館の跡は国の史跡となり、明治の初めに後醍醐天皇と児島高徳を祀る作楽神社が建てられた。",
+      "sources": [
+        {
+          "label": "岡山県神社庁「作楽神社」",
+          "url": "https://www.okayama-jinjacho.or.jp/search/16904/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "岡山観光WEB「院庄館跡(児島高徳伝説地)」",
+          "url": "https://www.okayama-kanko.jp/spot/10466",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

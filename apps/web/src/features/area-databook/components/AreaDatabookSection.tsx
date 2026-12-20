@@ -13,6 +13,7 @@ import { AreaChartSection } from "@/features/area-profile";
 
 import { getAreaDatabook, type AreaDatabookViewData } from "../server/get-area-databook";
 
+import { FolktaleList } from "./FolktaleList";
 import { GenderPairedKpiGrid } from "./GenderPairedKpiGrid";
 import { PrefSymbolPanel } from "./PrefSymbolPanel";
 import { RankedKpiGrid } from "./RankedKpiGrid";
@@ -31,7 +32,7 @@ interface Props {
   insertBefore?: Readonly<Record<string, ReactNode>>;
 }
 
-/** editorial 依存ブロック (symbol/specialty) しか無く editorial が無いセクションは隠す。 */
+/** editorial 依存ブロック (symbol/specialty/folktale) しか無く editorial が無いセクションは隠す。 */
 function sectionHasContent(
   section: DatabookSectionType,
   data: AreaDatabookViewData,
@@ -42,6 +43,8 @@ function sectionHasContent(
         return data.editorial !== null;
       case "specialty-list":
         return (data.editorial?.specialties.length ?? 0) > 0;
+      case "folktale-list":
+        return (data.editorial?.folktales?.length ?? 0) > 0;
       case "agri-top10":
         return (data.databook?.agriTop10.length ?? 0) > 0;
       default:
@@ -85,6 +88,8 @@ function renderBlock(
       return <SpecialtyList key={block.blockKey} editorial={data.editorial} />;
     case "symbol-card":
       return <PrefSymbolPanel key={block.blockKey} editorial={data.editorial} />;
+    case "folktale-list":
+      return <FolktaleList key={block.blockKey} editorial={data.editorial} />;
     case "agri-top10":
       if (!data.databook || data.databook.agriTop10.length === 0) return null;
       // 順位・品目・産出額を行ごとに読む表なので、共通の静的な表 (ValueTable) で描く (2026-11-03。旧: 2〜3 列の格子)

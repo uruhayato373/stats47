@@ -144,6 +144,8 @@ export {
   type AreaEditorial,
   type PrefSpecialty,
   type PrefSymbols,
+  type PrefFolktale,
+  type FolktaleSource,
 } from "./area-databook";
 export {
   PREFECTURE_STATISTICS_CATALOG,
