@@ -466,7 +466,7 @@
     },
     {
       "metricKey": "passenger-car-transport-persons-commercial",
-      "pageId": null,
+      "pageId": "ranking:passenger-car-transport-persons-commercial",
       "title": "旅客輸送人員",
       "sources": [
         {
@@ -1451,7 +1451,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-cerebrovascular-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-cerebrovascular-disease-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1483,7 +1483,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-cerebrovascular-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-cerebrovascular-disease-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1515,7 +1515,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-diabetes-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-diabetes-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1547,7 +1547,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-diabetes-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-diabetes-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1579,7 +1579,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-heart-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-heart-disease-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1611,7 +1611,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-heart-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-heart-disease-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1643,7 +1643,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-hypertensive-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-hypertensive-disease-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1675,7 +1675,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-hypertensive-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-hypertensive-disease-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1707,7 +1707,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-lifestyle-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-lifestyle-disease-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1739,7 +1739,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-lifestyle-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-lifestyle-disease-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1771,7 +1771,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-malignant-neoplasm-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-malignant-neoplasm-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1803,7 +1803,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-malignant-neoplasm-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-malignant-neoplasm-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1835,7 +1835,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-total-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-total-facility-location",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1867,7 +1867,7 @@
     },
     {
       "metricKey": "patient-survey-inpatients-total-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-inpatients-total-patient-residence",
       "title": "医療施設推計入院患者数",
       "sources": [
         {
@@ -1899,7 +1899,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-cerebrovascular-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-cerebrovascular-disease-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -1931,7 +1931,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-cerebrovascular-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-cerebrovascular-disease-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -1963,7 +1963,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-diabetes-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-diabetes-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -1995,7 +1995,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-diabetes-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-diabetes-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2027,7 +2027,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-heart-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-heart-disease-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2059,7 +2059,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-heart-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-heart-disease-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2091,7 +2091,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-hypertensive-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-hypertensive-disease-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2123,7 +2123,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-hypertensive-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-hypertensive-disease-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2155,7 +2155,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-lifestyle-disease-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-lifestyle-disease-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2187,7 +2187,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-lifestyle-disease-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-lifestyle-disease-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2219,7 +2219,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-malignant-neoplasm-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-malignant-neoplasm-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2251,7 +2251,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-malignant-neoplasm-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-malignant-neoplasm-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2283,7 +2283,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-total-facility-location",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-total-facility-location",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -2315,7 +2315,7 @@
     },
     {
       "metricKey": "patient-survey-outpatients-total-patient-residence",
-      "pageId": null,
+      "pageId": "ranking:patient-survey-outpatients-total-patient-residence",
       "title": "医療施設推計外来患者数",
       "sources": [
         {
@@ -5732,7 +5732,7 @@
     },
     {
       "metricKey": "per-student-school-education-cost-miscellaneous-schools",
-      "pageId": null,
+      "pageId": "ranking:per-student-school-education-cost-miscellaneous-schools",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {
@@ -5764,7 +5764,7 @@
     },
     {
       "metricKey": "per-student-school-education-cost-technical-colleges",
-      "pageId": null,
+      "pageId": "ranking:per-student-school-education-cost-technical-colleges",
       "title": "在学者1人当たり学校教育費",
       "sources": [
         {

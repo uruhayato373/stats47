@@ -6992,7 +6992,7 @@
     },
     {
       "metricKey": "hospital-assistant-nurses-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:hospital-assistant-nurses-hospital-report",
       "title": "病院准看護師数",
       "sources": [
         {
@@ -7510,7 +7510,7 @@
     },
     {
       "metricKey": "hospital-dentists-full-time-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:hospital-dentists-full-time-hospital-report",
       "title": "病院歯科医師数",
       "sources": [
         {
@@ -7580,7 +7580,7 @@
     },
     {
       "metricKey": "hospital-nurses-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:hospital-nurses-hospital-report",
       "title": "病院看護師数",
       "sources": [
         {
@@ -7685,7 +7685,7 @@
     },
     {
       "metricKey": "hospital-physicians-full-time-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:hospital-physicians-full-time-hospital-report",
       "title": "病院医師数",
       "sources": [
         {
@@ -8217,7 +8217,7 @@
     },
     {
       "metricKey": "household-head-income-worker-households-national-household-survey",
-      "pageId": null,
+      "pageId": "ranking:household-head-income-worker-households-national-household-survey",
       "title": "世帯主収入",
       "sources": [
         {

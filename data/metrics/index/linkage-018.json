@@ -1169,7 +1169,7 @@
     },
     {
       "metricKey": "general-hospital-dentists-full-time-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-dentists-full-time-hospital-report",
       "title": "一般病院歯科医師数",
       "sources": [
         {
@@ -1335,7 +1335,7 @@
     },
     {
       "metricKey": "general-hospital-nurses-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-nurses-hospital-report",
       "title": "一般病院看護師数",
       "sources": [
         {
@@ -1544,7 +1544,7 @@
     },
     {
       "metricKey": "general-hospital-physicians-full-time-hospital-report",
-      "pageId": null,
+      "pageId": "ranking:general-hospital-physicians-full-time-hospital-report",
       "title": "一般病院医師数",
       "sources": [
         {
@@ -2232,7 +2232,7 @@
     },
     {
       "metricKey": "general-passport-issuance-count",
-      "pageId": null,
+      "pageId": "ranking:general-passport-issuance-count",
       "title": "一般旅券発行件数",
       "sources": [
         {
@@ -4812,7 +4812,7 @@
     },
     {
       "metricKey": "goods-services-net-exports-imports-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:goods-services-net-exports-imports-nominal-h23",
       "title": "財貨・サービスの移出入（純）",
       "sources": [
         {
@@ -4876,7 +4876,7 @@
     },
     {
       "metricKey": "government-final-consumption-expenditure-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:government-final-consumption-expenditure-nominal-h23",
       "title": "政府最終消費支出",
       "sources": [
         {
@@ -4910,7 +4910,7 @@
     },
     {
       "metricKey": "government-final-consumption-expenditure-real-h23",
-      "pageId": null,
+      "pageId": "ranking:government-final-consumption-expenditure-real-h23",
       "title": "政府最終消費支出",
       "sources": [
         {

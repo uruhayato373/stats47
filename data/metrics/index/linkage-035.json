@@ -7224,7 +7224,7 @@
     },
     {
       "metricKey": "pollution-complaint-handled-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaint-handled-count",
       "title": "公害苦情取扱件数",
       "sources": [
         {
@@ -7259,7 +7259,7 @@
     },
     {
       "metricKey": "pollution-complaint-received-typical-7-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaint-received-typical-7-count",
       "title": "公害苦情受付件数",
       "sources": [
         {
@@ -7294,7 +7294,7 @@
     },
     {
       "metricKey": "pollution-complaint-resolved-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaint-resolved-count",
       "title": "公害苦情処理件数",
       "sources": [
         {

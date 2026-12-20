@@ -246,6 +246,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "building-demolition-statistics": {
+    "categoryKey": "infrastructure",
+    "representatives": [
+      {
+        "rankingKey": "disaster-housing-loss-count",
+        "title": "災害住宅戸数",
+        "readerLabel": "災害住宅戸数"
+      },
+      {
+        "rankingKey": "housing-demolition-count",
+        "title": "除却住宅戸数",
+        "readerLabel": "除却住宅戸数"
+      },
+      {
+        "rankingKey": "housing-loss-count",
+        "title": "滅失住宅戸数",
+        "readerLabel": "滅失住宅戸数"
+      }
+    ]
+  },
   "buried-cultural-property-statistics": {
     "categoryKey": "educationsports",
     "representatives": [
@@ -872,6 +892,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "food-poisoning-statistics": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "food-poisoning-patients-annual",
+        "title": "食中毒患者数",
+        "readerLabel": "食中毒患者数"
+      }
+    ]
+  },
   "foreign-residents-statistics": {
     "categoryKey": "population",
     "representatives": [
@@ -1261,6 +1291,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "green-tea-consumption-quantity",
         "title": "緑茶消費量",
         "readerLabel": "緑茶消費量"
+      }
+    ]
+  },
+  "labor-dispute-statistics": {
+    "categoryKey": "laborwage",
+    "representatives": [
+      {
+        "rankingKey": "labor-dispute-lost-working-days",
+        "title": "労働損失日数",
+        "readerLabel": "労働損失日数"
+      },
+      {
+        "rankingKey": "labor-dispute-participants-count",
+        "title": "争議行為参加人員",
+        "readerLabel": "争議行為参加人員"
       }
     ]
   },
@@ -1674,6 +1719,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "monthly-labour-survey": {
+    "categoryKey": "laborwage",
+    "representatives": [
+      {
+        "rankingKey": "monthly-working-days",
+        "title": "労働日数",
+        "readerLabel": "労働日数"
+      }
+    ]
+  },
   "motor-vehicle-transport-statistics": {
     "categoryKey": "tourism",
     "representatives": [
@@ -1691,6 +1746,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "general-warehouse-annual-inbound",
         "title": "普通営業倉庫年間入庫量",
         "readerLabel": "普通営業倉庫年間入庫量"
+      }
+    ]
+  },
+  "motor-vehicle-transport-survey": {
+    "categoryKey": "economy",
+    "representatives": [
+      {
+        "rankingKey": "bus-passenger-transport-persons-commercial",
+        "title": "旅客輸送人員",
+        "readerLabel": "旅客輸送人員",
+        "subtitle": "営業用・バス"
+      },
+      {
+        "rankingKey": "passenger-car-transport-persons-commercial",
+        "title": "旅客輸送人員",
+        "readerLabel": "旅客輸送人員",
+        "subtitle": "営業用・乗用車"
       }
     ]
   },
@@ -2313,6 +2385,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "regional-child-welfare-business-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "unlicensed-nursery-children-count",
+        "title": "認可外保育施設利用児童数",
+        "readerLabel": "認可外保育施設利用児童数"
+      },
+      {
+        "rankingKey": "unlicensed-nursery-facility-count",
+        "title": "認可外保育施設数",
+        "readerLabel": "認可外保育施設数"
+      }
+    ]
+  },
   "regional-health-promotion-report": {
     "categoryKey": "socialsecurity",
     "representatives": [
@@ -2339,22 +2426,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "church-count",
-        "title": "教会数",
-        "readerLabel": "教会数",
-        "subtitle": "宗教法人"
+        "rankingKey": "buddhist-believers-count",
+        "title": "仏教系信者数",
+        "readerLabel": "仏教系信者数"
       },
       {
-        "rankingKey": "shrine-count",
-        "title": "神社数",
-        "readerLabel": "神社数",
-        "subtitle": "宗教法人"
+        "rankingKey": "christian-believers-count",
+        "title": "キリスト教系信者数",
+        "readerLabel": "キリスト教系信者数"
       },
       {
-        "rankingKey": "temple-count",
-        "title": "寺院数",
-        "readerLabel": "寺院数",
-        "subtitle": "宗教法人"
+        "rankingKey": "other-religion-believers-count",
+        "title": "諸教信者数",
+        "readerLabel": "諸教信者数"
       }
     ]
   },

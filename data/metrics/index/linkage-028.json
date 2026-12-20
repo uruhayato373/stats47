@@ -789,7 +789,7 @@
     },
     {
       "metricKey": "mental-health-consultation-persons-count",
-      "pageId": null,
+      "pageId": "ranking:mental-health-consultation-persons-count",
       "title": "精神保健福祉相談、デイ・ケア、訪問指導実人員",
       "sources": [
         {
@@ -3820,7 +3820,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-agriculture",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-agriculture",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -3925,7 +3925,7 @@
     },
     {
       "metricKey": "miscellaneous-school-students-education-social-welfare",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-students-education-social-welfare",
       "title": "各種学校生徒数",
       "sources": [
         {
@@ -5385,7 +5385,7 @@
     },
     {
       "metricKey": "mobile-phone-phs-contract-count",
-      "pageId": null,
+      "pageId": "ranking:mobile-phone-phs-contract-count",
       "title": "携帯電話・PHS契約数",
       "sources": [
         {
@@ -6760,7 +6760,7 @@
     },
     {
       "metricKey": "monthly-working-days",
-      "pageId": null,
+      "pageId": "ranking:monthly-working-days",
       "title": "労働日数",
       "sources": [
         {

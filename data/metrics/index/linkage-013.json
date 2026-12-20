@@ -5683,7 +5683,7 @@
     },
     {
       "metricKey": "family-case-count-mediation",
-      "pageId": null,
+      "pageId": "ranking:family-case-count-mediation",
       "title": "家事事件件数",
       "sources": [
         {
@@ -5718,7 +5718,7 @@
     },
     {
       "metricKey": "family-case-count-total",
-      "pageId": null,
+      "pageId": "ranking:family-case-count-total",
       "title": "家事事件件数",
       "sources": [
         {
@@ -5800,7 +5800,7 @@
     },
     {
       "metricKey": "family-workers-employment-status-survey",
-      "pageId": null,
+      "pageId": "ranking:family-workers-employment-status-survey",
       "title": "家族従業者数",
       "sources": [
         {

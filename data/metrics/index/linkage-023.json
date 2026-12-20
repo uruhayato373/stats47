@@ -5500,7 +5500,7 @@
     },
     {
       "metricKey": "inventory-change-nominal-h23",
-      "pageId": null,
+      "pageId": "ranking:inventory-change-nominal-h23",
       "title": "在庫変動",
       "sources": [
         {
@@ -5564,7 +5564,7 @@
     },
     {
       "metricKey": "inventory-change-real-h23",
-      "pageId": null,
+      "pageId": "ranking:inventory-change-real-h23",
       "title": "在庫変動",
       "sources": [
         {
@@ -5596,7 +5596,7 @@
     },
     {
       "metricKey": "inventory-change-real-h27",
-      "pageId": null,
+      "pageId": "ranking:inventory-change-real-h27",
       "title": "在庫変動",
       "sources": [
         {
@@ -6398,7 +6398,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-amount",
       "title": "全国健康保険協会管掌健康保険給付金額",
       "sources": [
         {
@@ -6432,7 +6432,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-amount-medical-fee",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-amount-medical-fee",
       "title": "全国健康保険協会管掌健康保険給付金額",
       "sources": [
         {
@@ -6466,7 +6466,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-dependents",
       "title": "全国健康保険協会管掌健康保険給付金額",
       "sources": [
         {
@@ -6500,7 +6500,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-amount-medical-fee-insured",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-insured",
       "title": "全国健康保険協会管掌健康保険給付金額",
       "sources": [
         {
@@ -6534,7 +6534,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-count",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-count",
       "title": "全国健康保険協会管掌健康保険給付件数",
       "sources": [
         {
@@ -6569,7 +6569,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-count-medical-fee",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-count-medical-fee",
       "title": "全国健康保険協会管掌健康保険給付件数",
       "sources": [
         {
@@ -6604,7 +6604,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-count-medical-fee-dependents",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-count-medical-fee-dependents",
       "title": "全国健康保険協会管掌健康保険給付件数",
       "sources": [
         {
@@ -6639,7 +6639,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-benefit-count-medical-fee-insured",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-benefit-count-medical-fee-insured",
       "title": "全国健康保険協会管掌健康保険給付件数",
       "sources": [
         {
@@ -6674,7 +6674,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-dependents-count",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-dependents-count",
       "title": "全国健康保険協会管掌健康保険被扶養者数",
       "sources": [
         {
@@ -6741,7 +6741,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-establishment-count",
       "title": "全国健康保険協会管掌健康保険事業所数",
       "sources": [
         {
@@ -6776,7 +6776,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-insured-count",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-insured-count",
       "title": "全国健康保険協会管掌健康保険被保険者数",
       "sources": [
         {
@@ -6875,7 +6875,7 @@
     },
     {
       "metricKey": "japan-health-insurance-society-medical-expense-per-person-total",
-      "pageId": null,
+      "pageId": "ranking:japan-health-insurance-society-medical-expense-per-person-total",
       "title": "全国健康保険協会管掌健康保険1人当たり医療費",
       "sources": [
         {
