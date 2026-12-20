@@ -3971,7 +3971,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:owned-housing-other-than-current-residence-for-rent",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

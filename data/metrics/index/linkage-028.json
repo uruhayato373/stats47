@@ -3068,7 +3068,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-junior-college-count",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -3098,7 +3103,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-junior-college-students",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -3128,7 +3138,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-junior-college-teachers",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

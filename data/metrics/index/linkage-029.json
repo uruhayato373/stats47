@@ -1348,7 +1348,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-rental-housing-starts-urban-renaissance-agency",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

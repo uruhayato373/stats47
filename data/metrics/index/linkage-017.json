@@ -4632,7 +4632,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-dentists-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

@@ -7100,7 +7100,16 @@
       "normalizationDependencies": [
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:unemployment-relief-expenditure-municipal-finance",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:unemployment-relief-expenditure-municipal-finance",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

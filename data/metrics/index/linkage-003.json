@@ -1538,7 +1538,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:broadband-service-contracts-excluding-mobile-3-9-4g",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

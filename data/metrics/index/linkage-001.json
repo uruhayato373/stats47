@@ -544,7 +544,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-1-2-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -571,7 +576,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-1-2-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -598,7 +608,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-2-3-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -625,7 +640,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-2-3-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -652,7 +672,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-3-4-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -679,7 +704,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-3-4-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -706,7 +736,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-4-5-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -733,7 +768,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-4-5-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -760,7 +800,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-5-6-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -787,7 +832,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-5-6-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -814,7 +864,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-6-7-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -841,7 +896,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-6-7-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -868,7 +928,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-7-8-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -895,7 +960,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-7-8-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -922,7 +992,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-8-9-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -949,7 +1024,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-8-9-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -976,7 +1056,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-9-10-all-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -1003,7 +1088,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-decile-9-10-worker-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -1030,7 +1120,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-gini-coefficient-two-or-more-person-households",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -1057,7 +1152,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-income-gini-coefficient-worker-households-two-or-more-person",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

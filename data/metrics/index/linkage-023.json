@@ -6177,7 +6177,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-high-school-long-term-absence",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -6207,7 +6212,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-high-school-long-term-absence-school-refusal",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

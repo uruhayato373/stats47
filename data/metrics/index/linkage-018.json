@@ -28,7 +28,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-physicians-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

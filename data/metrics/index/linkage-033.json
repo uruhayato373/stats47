@@ -4753,7 +4753,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:per-student-school-education-cost-miscellaneous-schools",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -4780,7 +4785,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:per-student-school-education-cost-technical-colleges",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

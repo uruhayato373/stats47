@@ -1584,7 +1584,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -11442,7 +11447,12 @@
       "normalizationDependencies": [
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fixed-asset-tax-prefectural",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

@@ -4032,7 +4032,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miscellaneous-school-students-agriculture",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -4132,7 +4137,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miscellaneous-school-students-education-social-welfare",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

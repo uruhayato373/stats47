@@ -3963,7 +3963,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-physicians-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

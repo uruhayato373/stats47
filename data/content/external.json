@@ -5283,6 +5283,17 @@
       ]
     },
     {
+      "id": "sns:1197",
+      "kind": "sns",
+      "key": "1197",
+      "title": "千代田区の昼の人口は、夜の約13.55倍。",
+      "href": "https://x.com/stats47jp373/status/2134487704582996153",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14530,6 +14541,11 @@
     {
       "from": "sns:1186",
       "to": "ranking:households",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1197",
+      "to": "ranking:day-time-population-ratio",
       "relation": "uses"
     },
     {

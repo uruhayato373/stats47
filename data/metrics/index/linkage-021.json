@@ -180,7 +180,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-dentists-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -315,7 +320,12 @@
         "total-area-including-northern-territories-and-takeshima",
         "total-population"
       ],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-physicians-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -8468,7 +8478,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
