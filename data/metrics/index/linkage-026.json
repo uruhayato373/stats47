@@ -2,38 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "life-expectancy-65-male",
-      "pageId": "ranking:life-expectancy-65-male",
-      "title": "平均余命",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0520501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0520501"
-        },
-        "derived": false,
-        "configHash": "fc0fecc84d224ea3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:life-expectancy-65-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "life-expectancy-at-birth-female",
       "pageId": "ranking:life-expectancy-at-birth-female",
       "title": "平均余命",
@@ -5719,6 +5687,53 @@
       "consumers": [
         {
           "pageId": "ranking:maintenance-operators",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "maintenance-repair-expense-municipal",
+      "pageId": "ranking:maintenance-repair-expense-municipal",
+      "title": "維持補修費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D320403"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D320403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D320403"
+        },
+        "derived": false,
+        "configHash": "b33e1ef30ee55e3c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:maintenance-repair-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:maintenance-repair-expense-municipal",
           "kind": "ranking"
         }
       ],

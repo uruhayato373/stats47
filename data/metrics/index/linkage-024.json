@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "job-placement-fulfilled-count-general",
-      "pageId": "ranking:job-placement-fulfilled-count-general",
-      "title": "充足数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3104"
-        },
-        "derived": false,
-        "configHash": "205970afe517fffc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:job-placement-fulfilled-count-general",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "job-placements-general-annual-total",
       "pageId": "ranking:job-placements-general-annual-total",
       "title": "就職件数（一般）",
@@ -8392,6 +8357,45 @@
         },
         {
           "pageId": "ranking:ketchup-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kidney-failure-death-count",
+      "pageId": "ranking:kidney-failure-death-count",
+      "title": "腎不全による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003412078",
+          "filters": {
+            "cdCat01": "00100",
+            "cdCat02": "00100",
+            "cdCat03": "14200"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003412078",
+          "cdCat01": "00100",
+          "cdCat02": "00100",
+          "cdCat03": "14200"
+        },
+        "derived": false,
+        "configHash": "7417282e199d1361"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:kidney-failure-death-count",
           "kind": "ranking"
         }
       ],

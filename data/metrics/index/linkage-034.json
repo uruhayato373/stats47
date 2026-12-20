@@ -2,53 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "paid-nursing-home-count",
-      "pageId": "ranking:paid-nursing-home-count",
-      "title": "有料老人ホーム数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230421"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J230421"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230421"
-        },
-        "derived": false,
-        "configHash": "232d6bf641083629"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:paid-nursing-home-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:paid-nursing-home-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "paid-nursing-home-count-per-100k-65plus",
       "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
       "title": "有料老人ホーム数",
@@ -6504,6 +6457,95 @@
       "consumers": [
         {
           "pageId": "ranking:perm-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "persimmon-consumption-expenditure",
+      "pageId": "ranking:persimmon-consumption-expenditure",
+      "title": "柿消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010610080",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010610080",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "5e711df6cd879c0d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:chiba-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:persimmon-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:persimmon-consumption-expenditure",
           "kind": "ranking"
         }
       ],

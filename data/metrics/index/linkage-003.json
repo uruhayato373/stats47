@@ -1548,41 +1548,6 @@
       ]
     },
     {
-      "metricKey": "broadband-service-contracts-excluding-mobile-3-9-4g",
-      "pageId": null,
-      "title": "ブロードバンドサービス契約数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7704"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7704"
-        },
-        "derived": false,
-        "configHash": "142b8d1d4f6d9592"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:broadband-service-contracts-excluding-mobile-3-9-4g",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "broadcast-media-time-all",
       "pageId": "ranking:broadcast-media-time-all",
       "title": "テレビ・ラジオ・新聞・雑誌の総平均時間",
@@ -10901,6 +10866,43 @@
       "consumers": [
         {
           "pageId": "ranking:chest-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chest-consumption-quantity",
+      "pageId": "ranking:chest-consumption-quantity",
+      "title": "たんす購入数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "040130010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "040130010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "71be1d9656ce5fa9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chest-consumption-quantity",
           "kind": "ranking"
         }
       ],

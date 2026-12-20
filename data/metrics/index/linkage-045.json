@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "special-needs-school-high-school-division-graduates-advancing-to-junior-college",
-      "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-junior-college",
-      "title": "特別支援学校（高等部）卒業者のうち短期大学進学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E5902"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E5902"
-        },
-        "derived": false,
-        "configHash": "913d8295019e22f2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-junior-college",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "special-needs-school-high-school-division-graduates-advancing-to-university",
       "pageId": "ranking:special-needs-school-high-school-division-graduates-advancing-to-university",
       "title": "特別支援学校（高等部）卒業者のうち大学進学者数",
@@ -7833,6 +7798,43 @@
       "consumers": [
         {
           "pageId": "ranking:students-requiring-japanese-instruction",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "study-desk-chair-consumption-expenditure",
+      "pageId": "ranking:study-desk-chair-consumption-expenditure",
+      "title": "書斎・学習用机・椅子消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090100090",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090100090",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "4af1f3d7c9e5bac0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:study-desk-chair-consumption-expenditure",
           "kind": "ranking"
         }
       ],

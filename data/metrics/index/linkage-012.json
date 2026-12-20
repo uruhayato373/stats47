@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "employed-persons-fishery-upto2005",
-      "pageId": "ranking:employed-persons-fishery-upto2005",
-      "title": "就業者数（漁業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2317"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2317"
-        },
-        "derived": false,
-        "configHash": "f0d03d6eae2a201d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-fishery-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "employed-persons-forestry-upto2005",
       "pageId": "ranking:employed-persons-forestry-upto2005",
       "title": "就業者数（林業）",
@@ -4803,6 +4768,42 @@
         },
         {
           "pageId": "ranking:employers-with-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employment-income-annual-income",
+      "pageId": "ranking:employment-income-annual-income",
+      "title": "勤め先収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L7611"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L7611"
+        },
+        "derived": false,
+        "configHash": "38b80c696359408e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employment-income-annual-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:employment-income-annual-income",
           "kind": "ranking"
         }
       ],

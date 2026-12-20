@@ -2,75 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "population-aged-under-15-male",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A130101"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065920",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1",
-            "cdCat03": "R1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A130101"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065920",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdCat03": "R1",
-                "cdTab": "2025_01"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "79ae931e8beec289"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "population-density-habitable",
       "pageId": null,
       "title": "人口密度（可住地面積1km²当たり）",
@@ -9262,6 +9193,38 @@
       "consumers": [
         {
           "pageId": "ranking:private-auto-insurance-penetration-rate-object",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-auto-insurance-penetration-rate-person",
+      "pageId": "ranking:private-auto-insurance-penetration-rate-person",
+      "title": "任意自動車保険普及率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010211",
+          "filters": {
+            "cdCat01": "#K10502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010211",
+          "cdCat01": "#K10502"
+        },
+        "derived": false,
+        "configHash": "5c5d805c9103ea4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-auto-insurance-penetration-rate-person",
           "kind": "ranking"
         }
       ],

@@ -2,53 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "dwellings-tatami-36-48",
-      "pageId": "ranking:dwellings-tatami-36-48",
-      "title": "居住室の畳数別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2107"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2107"
-        },
-        "derived": false,
-        "configHash": "3b8e7e5f90b4e940"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-tatami-36-48",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-tatami-36-48",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "dwellings-tatami-48-plus",
       "pageId": "ranking:dwellings-tatami-48-plus",
       "title": "居住室の畳数別住宅数",
@@ -6433,6 +6386,41 @@
       "consumers": [
         {
           "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-welfare-center-staff-count-fulltime",
+      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
+      "title": "老人福祉センター従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230145"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230145"
+        },
+        "derived": false,
+        "configHash": "4fbb1e418d159d4a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
           "kind": "ranking"
         }
       ],

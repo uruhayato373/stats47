@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "disabled-job-placement-count",
-      "pageId": "ranking:disabled-job-placement-count",
-      "title": "障害者就職件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3502"
-        },
-        "derived": false,
-        "configHash": "9f1231012a3f3d9a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:disabled-job-placement-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "disabled-job-ratio-per-1000",
       "pageId": "ranking:disabled-job-ratio-per-1000",
       "title": "就職者に占める身体障害者の比率",
@@ -7100,6 +7065,53 @@
         },
         {
           "pageId": "ranking:dwellings-tatami-30-36",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-36-48",
+      "pageId": "ranking:dwellings-tatami-36-48",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2107"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2107"
+        },
+        "derived": false,
+        "configHash": "3b8e7e5f90b4e940"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-36-48",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-36-48",
           "kind": "ranking"
         }
       ],

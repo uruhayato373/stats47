@@ -2,40 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "collected-amount",
-      "pageId": "ranking:collected-amount",
-      "title": "収納済額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D4302"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D4302"
-        },
-        "derived": false,
-        "configHash": "079f158eda8b1489"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:collected-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "colorectal-cancer-screening-recipients-workplace",
       "pageId": "ranking:colorectal-cancer-screening-recipients-workplace",
       "title": "大腸がん検診受診者数",
@@ -5834,6 +5800,40 @@
       "consumers": [
         {
           "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "compulsory-auto-insurance-private-car-new-contract-premiums",
+      "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
+      "title": "自動車損害賠償責任保険自家用乗用車新契約保険料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K3404"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K3404"
+        },
+        "derived": false,
+        "configHash": "c7d4d2f79c7d0c40"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:compulsory-auto-insurance-private-car-new-contract-premiums",
           "kind": "ranking"
         }
       ],

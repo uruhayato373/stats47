@@ -2,43 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "mens-socks-consumption-quantity",
-      "pageId": "ranking:mens-socks-consumption-quantity",
-      "title": "男子用靴下購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050600050",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050600050",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "6aae25613afc5eda"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:mens-socks-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "mens-suit-consumption-expenditure",
       "pageId": "ranking:mens-suit-consumption-expenditure",
       "title": "背広服消費支出額",
@@ -9157,6 +9120,52 @@
         }
       ],
       "themes": []
+    },
+    {
+      "metricKey": "municipal-road-paving-rate",
+      "pageId": "ranking:municipal-road-paving-rate",
+      "title": "市町村道舗装率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H06408"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H06408"
+        },
+        "derived": false,
+        "configHash": "bb21f09b972c85a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:beef-consumption-quantity-vs-municipal-road-paving-rate",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:safe-driving-5-features",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:municipal-road-paving-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:roads",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "roads"
+      ]
     }
   ]
 }

@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "general-clinic-bed-count-public-medical-institutions",
-      "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
-      "title": "一般診療所病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521201"
-        },
-        "derived": false,
-        "configHash": "98fdb5d438653207"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "general-clinic-count",
       "pageId": "ranking:general-clinic-count",
       "title": "一般診療所数",
@@ -4596,6 +4561,41 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-orthopedics",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-count-otolaryngology",
+      "pageId": "ranking:general-hospital-count-otolaryngology",
+      "title": "診療科目別一般病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530124"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530124"
+        },
+        "derived": false,
+        "configHash": "2654d0667e0562f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-count-otolaryngology",
           "kind": "ranking"
         }
       ],

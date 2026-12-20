@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5035,
-    "activeMetrics": 4890,
-    "applicableMetrics": 4882,
-    "activeApplicableMetrics": 4739,
+    "metrics": 5034,
+    "activeMetrics": 4889,
+    "applicableMetrics": 4881,
+    "activeApplicableMetrics": 4738,
     "notApplicable": 153,
     "activeNotApplicable": 151,
-    "resolved": 4882,
+    "resolved": 4881,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4739,
+    "activeResolved": 4738,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -308,7 +308,7 @@
       "special-forest-products-statistics": 2,
       "sports-facilities-survey": 3,
       "student-guidance-issues-survey": 15,
-      "telecommunications-contract-share-quarterly": 3,
+      "telecommunications-contract-share-quarterly": 2,
       "telecommunications-service-contract-report": 6,
       "traffic-accident-statistics": 16,
       "travel-tourism-consumption-survey": 1,
@@ -4956,7 +4956,7 @@
     },
     {
       "surveyId": "telecommunications-contract-share-quarterly",
-      "rankingCount": 3,
+      "rankingCount": 2,
       "themeKeys": [
         "communication-access"
       ],

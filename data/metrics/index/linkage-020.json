@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "health-center-environmental-inspection-guidance-count",
-      "pageId": "ranking:health-center-environmental-inspection-guidance-count",
-      "title": "保健所の環境衛生監視員等による調査及び監視指導延施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2501"
-        },
-        "derived": false,
-        "configHash": "c46a353375c18bc4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:health-center-environmental-inspection-guidance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "health-center-expenses-prefecture",
       "pageId": "ranking:health-center-expenses-prefecture",
       "title": "保健所費",
@@ -8105,6 +8070,38 @@
         "cultural-participation",
         "daily-time-use"
       ]
+    },
+    {
+      "metricKey": "hobby-leisure-avg-time-unemployed-female",
+      "pageId": "ranking:hobby-leisure-avg-time-unemployed-female",
+      "title": "趣味・娯楽の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010213",
+          "filters": {
+            "cdCat01": "#M0310202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010213",
+          "cdCat01": "#M0310202"
+        },
+        "derived": false,
+        "configHash": "706ffb2a4a006145"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hobby-leisure-avg-time-unemployed-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

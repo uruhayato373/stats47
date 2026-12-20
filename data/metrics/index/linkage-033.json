@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "other-owned-dwellings-main-households-second-home-villa-vacant",
-      "pageId": "ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
-      "title": "現住居以外の所有住宅数（主世帯）（二次的住宅・別荘用）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H380512"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H380512"
-        },
-        "derived": false,
-        "configHash": "f83a340ef64fd2b9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:other-owned-dwellings-main-households-second-home-villa-vacant",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "other-owned-dwellings-second-home-villa-vacant",
       "pageId": "ranking:other-owned-dwellings-second-home-villa-vacant",
       "title": "現住居以外の所有住宅数（二次的住宅・別荘用）",
@@ -5293,6 +5258,53 @@
       "consumers": [
         {
           "pageId": "ranking:paid-nursing-home-capacity-per-1000-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-count",
+      "pageId": "ranking:paid-nursing-home-count",
+      "title": "有料老人ホーム数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230421"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J230421"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230421"
+        },
+        "derived": false,
+        "configHash": "232d6bf641083629"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:paid-nursing-home-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:paid-nursing-home-count",
           "kind": "ranking"
         }
       ],

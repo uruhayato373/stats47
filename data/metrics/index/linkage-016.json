@@ -2,436 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "foreign-resident-count-per-100k",
-      "pageId": null,
-      "title": "外国人人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010201",
-          "filters": {
-            "cdCat01": "#A01601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010201",
-          "cdCat01": "#A01601"
-        },
-        "derived": false,
-        "configHash": "ec0e45ad9938975e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:foreign-residents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:foreign-population-growth-rate",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:foreign-residents-diversity-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:international-cooperation-volunteer-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:foreign-resident-count-per-100k",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:foreign-resident-count-per-100k",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:foreign-residents",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "foreign-residents"
-      ]
-    },
-    {
       "metricKey": "foreign-resident-count-usa",
       "pageId": "ranking:foreign-resident-count-usa",
       "title": "外国人人口",
@@ -12618,6 +12188,41 @@
       "consumers": [
         {
           "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-bed-count-public-medical-institutions",
+      "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
+      "title": "一般診療所病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521201"
+        },
+        "derived": false,
+        "configHash": "98fdb5d438653207"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
           "kind": "ranking"
         }
       ],

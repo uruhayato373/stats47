@@ -2,45 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "kidney-failure-death-count",
-      "pageId": "ranking:kidney-failure-death-count",
-      "title": "腎不全による死亡者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003412078",
-          "filters": {
-            "cdCat01": "00100",
-            "cdCat02": "00100",
-            "cdCat03": "14200"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003412078",
-          "cdCat01": "00100",
-          "cdCat02": "00100",
-          "cdCat03": "14200"
-        },
-        "derived": false,
-        "configHash": "7417282e199d1361"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:kidney-failure-death-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "kidney-failure-death-rate",
       "pageId": null,
       "title": "腎不全による死亡者数",
@@ -10967,6 +10928,38 @@
       "themes": [
         "healthcare"
       ]
+    },
+    {
+      "metricKey": "life-expectancy-65-male",
+      "pageId": "ranking:life-expectancy-65-male",
+      "title": "平均余命",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I0520501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I0520501"
+        },
+        "derived": false,
+        "configHash": "fc0fecc84d224ea3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:life-expectancy-65-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

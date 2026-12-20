@@ -2,38 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "room-aircon-ownership-multi-person-households-per-1000",
-      "pageId": "ranking:room-aircon-ownership-multi-person-households-per-1000",
-      "title": "ルームエアコン所有数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L03603"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L03603"
-        },
-        "derived": false,
-        "configHash": "632327ee36fb3a69"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:room-aircon-ownership-multi-person-households-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "room-utilization-rate",
       "pageId": "ranking:room-utilization-rate",
       "title": "客室稼働率",
@@ -8977,6 +8945,38 @@
         },
         {
           "pageId": "ranking:secondary-industry-establishment-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-industry-establishment-ratio-census",
+      "pageId": "ranking:secondary-industry-establishment-ratio-census",
+      "title": "第2次産業事業所数構成比",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C02102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C02102"
+        },
+        "derived": false,
+        "configHash": "0d7929147b59a3a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-industry-establishment-ratio-census",
           "kind": "ranking"
         }
       ],

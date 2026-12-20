@@ -2,53 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "inflow-population-within-prefecture",
-      "pageId": "ranking:inflow-population-within-prefecture",
-      "title": "流入人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A6105"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A6105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A6105"
-        },
-        "derived": false,
-        "configHash": "75b78e6f3437b988"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:inflow-population-within-prefecture",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:inflow-population-within-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "information-communication-coefficient",
       "pageId": "ranking:information-communication-coefficient",
       "title": "情報通信係数",
@@ -8036,6 +7989,41 @@
       "consumers": [
         {
           "pageId": "ranking:job-leavers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "job-placement-fulfilled-count-general",
+      "pageId": "ranking:job-placement-fulfilled-count-general",
+      "title": "充足数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3104"
+        },
+        "derived": false,
+        "configHash": "205970afe517fffc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:job-placement-fulfilled-count-general",
           "kind": "ranking"
         }
       ],

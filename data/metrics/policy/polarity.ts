@@ -60,7 +60,6 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "annual-income-decile-9-10-worker-households": { polarity: "neutral", evidence: "十分位の階級値は所得分布の位置を示す量で、高いことの良し悪しは決まらない" },
   "annual-income-gini-coefficient-two-or-more-person-households": { polarity: "neutral", evidence: "年間収入のジニ係数は分布のばらつきを表し、高低のどちらを望ましいとするかは立場で分かれるため、良し悪しを決めない" },
   "annual-income-gini-coefficient-worker-households-two-or-more-person": { polarity: "neutral", evidence: "年間収入のジニ係数は分布のばらつきを表し、高低のどちらを望ましいとするかは立場で分かれるため、良し悪しを決めない" },
-  "broadband-service-contracts-excluding-mobile-3-9-4g": { polarity: "neutral", evidence: "契約数は人口と回線の普及を映す件数で、多いことの良し悪しは決まらない" },
   "elementary-school-long-term-absence-school-refusal": { polarity: "neutral", evidence: "長期欠席・不登校の児童生徒数は在籍者数の大きさでも変わる件数で、増減だけで施策の成果を判定しない" },
   "financial-liabilities-balance-worker-households-two-or-more-person": { polarity: "neutral", evidence: "世帯の負債額は資産や年齢構成と一体で読む量で、多いことの良し悪しは決まらない" },
   "fixed-asset-tax-prefectural": { polarity: "neutral", evidence: "地方財政の金額は自治体の規模と制度で決まる量で、多いことの良し悪しは決まらない" },

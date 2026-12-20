@@ -2,43 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "chest-consumption-quantity",
-      "pageId": "ranking:chest-consumption-quantity",
-      "title": "たんす購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "040130010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "040130010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "71be1d9656ce5fa9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:chest-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "chicken-consumption-expenditure",
       "pageId": "ranking:chicken-consumption-expenditure",
       "title": "鶏肉消費支出額",
@@ -8341,6 +8304,40 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "collected-amount",
+      "pageId": "ranking:collected-amount",
+      "title": "収納済額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D4302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D4302"
+        },
+        "derived": false,
+        "configHash": "079f158eda8b1489"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:collected-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

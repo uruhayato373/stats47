@@ -320,7 +320,6 @@ import { breadGroupConsumptionQuantity } from "../../../data/metrics/bread-group
 import { breastCancerAsr75MortalityFemale } from "../../../data/metrics/breast-cancer-asr75-mortality-female";
 import { broadbandContractCountExcluding394g } from "../../../data/metrics/broadband-contract-count-excluding-39-4g";
 import { broadbandServiceContractCount } from "../../../data/metrics/broadband-service-contract-count";
-import { broadbandServiceContractsExcludingMobile394g } from "../../../data/metrics/broadband-service-contracts-excluding-mobile-3-9-4g";
 import { broadcastMediaTimeAll } from "../../../data/metrics/broadcast-media-time-all";
 import { broadcastReceptionContracts } from "../../../data/metrics/broadcast-reception-contracts";
 import { broadcastingFeesGroupConsumptionExpenditure } from "../../../data/metrics/broadcasting-fees-group-consumption-expenditure";
@@ -5514,7 +5513,6 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "breast-cancer-asr75-mortality-female": breastCancerAsr75MortalityFemale,
   "broadband-contract-count-excluding-39-4g": broadbandContractCountExcluding394g,
   "broadband-service-contract-count": broadbandServiceContractCount,
-  "broadband-service-contracts-excluding-mobile-3-9-4g": broadbandServiceContractsExcludingMobile394g,
   "broadcast-media-time-all": broadcastMediaTimeAll,
   "broadcast-reception-contracts": broadcastReceptionContracts,
   "broadcasting-fees-group-consumption-expenditure": broadcastingFeesGroupConsumptionExpenditure,

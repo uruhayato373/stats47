@@ -2,37 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "traditional-building-preservation-district-count",
-      "pageId": "ranking:traditional-building-preservation-district-count",
-      "title": "重要伝統的建造物群保存地区の数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_02.xlsx"
-        },
-        "fetcherKey": "manual",
-        "configHash": "2793ecdf4a81658e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:traditional-building-preservation-district-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "traffic-accident-case-count",
       "pageId": "ranking:traffic-accident-case-count",
       "title": "交通事故事件件数",
@@ -9872,6 +9841,41 @@
       "consumers": [
         {
           "pageId": "ranking:unemployment-measures-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "unemployment-measures-expenses-prefecture",
+      "pageId": "ranking:unemployment-measures-expenses-prefecture",
+      "title": "失業対策費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3103053"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3103053"
+        },
+        "derived": false,
+        "configHash": "f6114b220559f385"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:unemployment-measures-expenses-prefecture",
           "kind": "ranking"
         }
       ],

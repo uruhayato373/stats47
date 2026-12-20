@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "theft-clearance-count",
-      "pageId": "ranking:theft-clearance-count",
-      "title": "窃盗犯検挙件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K420203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K420203"
-        },
-        "derived": false,
-        "configHash": "a97de31d5b01976e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:theft-clearance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "theft-criminal-arrest-rate",
       "pageId": "ranking:theft-criminal-arrest-rate",
       "title": "窃盗犯検挙率",
@@ -8561,6 +8526,37 @@
       "themes": [
         "innovation-patents"
       ]
+    },
+    {
+      "metricKey": "traditional-building-preservation-district-count",
+      "pageId": "ranking:traditional-building-preservation-district-count",
+      "title": "重要伝統的建造物群保存地区の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_02.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2793ecdf4a81658e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:traditional-building-preservation-district-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

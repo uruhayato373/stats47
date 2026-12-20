@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "elderly-welfare-center-staff-count-fulltime",
-      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
-      "title": "老人福祉センター従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230145"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230145"
-        },
-        "derived": false,
-        "configHash": "4fbb1e418d159d4a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "elderly-welfare-expenditure-ratio-pref-finance",
       "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
       "title": "老人福祉費割合",
@@ -7983,6 +7948,41 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-fishery-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-fishery-upto2005",
+      "pageId": "ranking:employed-persons-fishery-upto2005",
+      "title": "就業者数（漁業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2317"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2317"
+        },
+        "derived": false,
+        "configHash": "f0d03d6eae2a201d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-fishery-upto2005",
           "kind": "ranking"
         }
       ],

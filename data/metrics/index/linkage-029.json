@@ -2,52 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "municipal-road-paving-rate",
-      "pageId": "ranking:municipal-road-paving-rate",
-      "title": "市町村道舗装率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06408"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06408"
-        },
-        "derived": false,
-        "configHash": "bb21f09b972c85a8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:beef-consumption-quantity-vs-municipal-road-paving-rate",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:safe-driving-5-features",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:municipal-road-paving-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:roads",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "roads"
-      ]
-    },
-    {
       "metricKey": "municipal-tax-assessed",
       "pageId": "ranking:municipal-tax-assessed",
       "title": "市町村税徴収決定済額",
@@ -8217,6 +8171,38 @@
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-highschool-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-graduate-scheduled-salary-highschool-male",
+      "pageId": "ranking:new-graduate-scheduled-salary-highschool-male",
+      "title": "新規学卒者所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620307"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620307"
+        },
+        "derived": false,
+        "configHash": "b782d0f5e85f3d26"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-graduate-scheduled-salary-highschool-male",
           "kind": "ranking"
         }
       ],

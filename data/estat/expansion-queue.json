@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:30:06.054Z",
+ "generatedAt": "2026-12-20T04:43:42.591Z",
  "doctrine": "検査 (値・年・単位・重複) を通った候補を出す。計測は公開後の追加投資の判断に使う (2026-12-18 に公開の関門を外した)。",
  "summary": {
   "totalCandidates": 3935,
@@ -11,7 +11,7 @@
   "addablePending": 323,
   "levelGapPending": 95,
   "excludedByTitle": 56,
-  "withdrawn": 75,
+  "withdrawn": 76,
   "categoryTraffic": {}
  },
  "queue": [
@@ -31440,23 +31440,6 @@
    "category": "infrastructure",
    "unit": "契約",
    "key": "mobile-phone-phs-contract-count",
-   "status": "generated",
-   "score": 0,
-   "fine": false,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 0
-  },
-  {
-   "id": "0000010108|H7704",
-   "statsDataId": "0000010108",
-   "cdCat01": "H7704",
-   "title": "ブロードバンドサービス契約数（3．9－4世代携帯電話アクセスサービス契約数を除く）",
-   "subtitleHint": "3．9－4世代携帯電話アクセスサービス契約数を除く",
-   "category": "infrastructure",
-   "unit": "契約",
-   "key": "broadband-service-contracts-excluding-mobile-3-9-4g",
    "status": "generated",
    "score": 0,
    "fine": false,
@@ -69414,6 +69397,12 @@
    "key": "(2019年の同名: L740202)",
    "reason": "2014 年で止まった全国消費実態調査の系列で、同名の 2019 年全国家計構造調査の L740202 と題が衝突する。新しい調査を採る。2026-12-20 に重複として取り下げ",
    "at": "2026-12-20T04:11:27.667Z"
+  },
+  {
+   "id": "0000010108|H7704",
+   "key": "broadband-contract-count-excluding-39-4g",
+   "reason": "既存の broadband-contract-count-excluding-39-4g と同じ項目 (H7704)。2026-12-20 に 24ad57226 で作った重複を外した (本番は 410 のまま)",
+   "at": "2026-12-20T04:43:49.584Z"
   }
  ],
  "excluded": [
@@ -70660,6 +70649,14 @@
    "reason": "取り下げ済み: 既存の housing-land-liabilities-ratio-multi-person-households と同じ量 (同名の割合 (既存は2019年、こちらは2014年))。2026-12-20 に重複として取り下げ",
    "against": null,
    "withdrawnAt": "2026-12-20T03:19:51.084Z"
+  },
+  {
+   "id": "0000010108|H7704",
+   "title": "ブロードバンドサービス契約数（3．9－4世代携帯電話アクセスサービス契約数を除く）",
+   "key": "broadband-contract-count-excluding-39-4g",
+   "reason": "取り下げ済み: 既存の broadband-contract-count-excluding-39-4g と同じ項目 (H7704)。2026-12-20 に 24ad57226 で作った重複を外した (本番は 410 のまま)",
+   "against": null,
+   "withdrawnAt": "2026-12-20T04:43:49.584Z"
   }
  ]
 }

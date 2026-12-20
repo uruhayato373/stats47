@@ -2,45 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "remote-area-nursery-count",
-      "pageId": "ranking:remote-area-nursery-count",
-      "title": "へき地保育所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2641"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2641"
-        },
-        "derived": false,
-        "configHash": "fabd20e995b75cea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:remote-area-nursery-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:remote-area-nursery-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "remote-area-nursery-enrolled-children",
       "pageId": "ranking:remote-area-nursery-enrolled-children",
       "title": "へき地保育所在所児数",
@@ -7502,6 +7463,38 @@
       "consumers": [
         {
           "pageId": "ranking:room-air-conditioner-ownership-two-or-more-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "room-aircon-ownership-multi-person-households-per-1000",
+      "pageId": "ranking:room-aircon-ownership-multi-person-households-per-1000",
+      "title": "ルームエアコン所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L03603"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L03603"
+        },
+        "derived": false,
+        "configHash": "632327ee36fb3a69"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:room-aircon-ownership-multi-person-households-per-1000",
           "kind": "ranking"
         }
       ],

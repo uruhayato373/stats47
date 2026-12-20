@@ -2,38 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "private-auto-insurance-penetration-rate-person",
-      "pageId": "ranking:private-auto-insurance-penetration-rate-person",
-      "title": "任意自動車保険普及率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K10502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K10502"
-        },
-        "derived": false,
-        "configHash": "5c5d805c9103ea4f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:private-auto-insurance-penetration-rate-person",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "private-auto-insurance-penetration-rate-vehicle",
       "pageId": "ranking:private-auto-insurance-penetration-rate-vehicle",
       "title": "任意自動車保険普及率",
@@ -5591,6 +5559,41 @@
       "themes": [
         "healthcare"
       ]
+    },
+    {
+      "metricKey": "psychiatric-hospital-count-public-medical-institutions",
+      "pageId": "ranking:psychiatric-hospital-count-public-medical-institutions",
+      "title": "精神科病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510111"
+        },
+        "derived": false,
+        "configHash": "9fb3db286ec0c963"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

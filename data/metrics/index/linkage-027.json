@@ -2,53 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "maintenance-repair-expense-municipal",
-      "pageId": "ranking:maintenance-repair-expense-municipal",
-      "title": "維持補修費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D320403"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020204",
-          "filters": {
-            "cdCat01": "D320403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D320403"
-        },
-        "derived": false,
-        "configHash": "b33e1ef30ee55e3c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:maintenance-repair-expense-municipal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:maintenance-repair-expense-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "maintenance-repair-expenses-prefecture",
       "pageId": "ranking:maintenance-repair-expenses-prefecture",
       "title": "維持補修費",
@@ -12863,6 +12816,43 @@
       "consumers": [
         {
           "pageId": "ranking:mens-socks-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-socks-consumption-quantity",
+      "pageId": "ranking:mens-socks-consumption-quantity",
+      "title": "男子用靴下購入数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "050600050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "050600050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "6aae25613afc5eda"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-socks-consumption-quantity",
           "kind": "ranking"
         }
       ],

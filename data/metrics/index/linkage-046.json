@@ -2,43 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "study-desk-chair-consumption-expenditure",
-      "pageId": "ranking:study-desk-chair-consumption-expenditure",
-      "title": "書斎・学習用机・椅子消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090100090",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090100090",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "4af1f3d7c9e5bac0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:study-desk-chair-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "study-materials-consumption-expenditure",
       "pageId": "ranking:study-materials-consumption-expenditure",
       "title": "学習参考教材消費支出額",
@@ -8146,6 +8109,41 @@
       "consumers": [
         {
           "pageId": "ranking:theft-arrestees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "theft-clearance-count",
+      "pageId": "ranking:theft-clearance-count",
+      "title": "窃盗犯検挙件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K420203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K420203"
+        },
+        "derived": false,
+        "configHash": "a97de31d5b01976e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:theft-clearance-count",
           "kind": "ranking"
         }
       ],

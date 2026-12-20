@@ -2,38 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "metricKey": "secondary-industry-establishment-ratio-census",
-      "pageId": "ranking:secondary-industry-establishment-ratio-census",
-      "title": "第2次産業事業所数構成比",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02102"
-        },
-        "derived": false,
-        "configHash": "0d7929147b59a3a7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:secondary-industry-establishment-ratio-census",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "secondary-industry-establishments-economic-census-basic",
       "pageId": "ranking:secondary-industry-establishments-economic-census-basic",
       "title": "第2次産業事業所数",
@@ -7574,6 +7542,45 @@
         },
         {
           "pageId": "ranking:single-elderly-65plus-households-mainly-sideline-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-elderly-65plus-households-mainly-wages",
+      "pageId": "ranking:single-elderly-65plus-households-mainly-wages",
+      "title": "65歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6401"
+        },
+        "derived": false,
+        "configHash": "f33888e35bdfc280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-65plus-households-mainly-wages",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-65plus-households-mainly-wages",
           "kind": "ranking"
         }
       ],
