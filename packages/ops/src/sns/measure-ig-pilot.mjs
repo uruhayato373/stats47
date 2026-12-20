@@ -1,4 +1,4 @@
-// 金曜の本人メディアと同時取得したCSVを参照する。共有作業ツリーのpull・投稿・再送は行わない。
+// 日次の本人メディアと同時取得したCSVを参照する。共有作業ツリーのpull・投稿・再送は行わない。
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, readFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -113,7 +113,7 @@ async function run() {
           if (retryAction(pending(), [], Date.now()) === 'none') break;
         }
     } catch {
-      console.warn('金曜の再計測を確認できません。公開PR・GitHubの実行履歴を確認してください');
+      console.warn('Instagramの計測を確認できません。公開PR・GitHubの実行履歴を確認してください');
     }
   }
   const result = await reviewReels({

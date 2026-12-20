@@ -174,7 +174,8 @@ async function findTodayEntry() {
   const yesterday = shiftDate(today, -1);
   const nowTime = getJstTime();
   console.log(`[post-from-schedule] today (JST): ${today} ${nowTime}`);
-  const entries = loadScheduleEntries([yesterday, today]);
+  // 限定配信の前日分は再送せず、当日分を塞がない。
+  const entries = loadScheduleEntries([today]);
   if (!entries.length) return null;
   const { next, upcoming, blocked } = selectDueEntry(entries, {
     today,

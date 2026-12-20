@@ -398,11 +398,11 @@ test('Xは限定期間の朝に計測だけを1回追加し、終了後に外す
   assert.match(buildSteps(REPO)['x-pilot'].argv.join(' '),/measure-x-pilot\.mjs --daily$/);
 });
 
-test('Instagramの限定期間の朝は計測だけを1度起動。Xや投稿を同時に起動しない',()=>{
-  for(const [date,on] of [['2027-01-14',false],['2027-01-15',true],['2027-02-10',true],['2027-02-11',false]]) {
+test('Instagramの限定期間の朝は計測だけを1度起動。Xの計測と並行し投稿は起動しない',()=>{
+  for(const [date,on] of [['2026-12-20',false],['2026-12-21',true],['2027-01-13',true],['2027-01-14',false]]) {
     const steps=SLOTS[0].steps(new Date(date+'T09:00:00+09:00'));
     assert.equal(steps.filter(id=>id==='ig-pilot').length,on?1:0);
-    assert.ok(!steps.includes('x-pilot'));
+    if (on) assert.equal(steps.filter(id=>id==='x-pilot').length,1);
   }
   assert.match(buildSteps(REPO)['ig-pilot'].argv.join(' '),/measure-ig-pilot\.mjs --daily$/);
 });

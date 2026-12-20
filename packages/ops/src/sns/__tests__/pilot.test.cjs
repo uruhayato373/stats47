@@ -146,15 +146,15 @@ test('Xは実URL・実測時刻を検証し、未取得と明示の0を区別す
 // 意図: 認証・権限・計測・リンクの実機確認が 1 つでも欠けたら予約できず、古い記録や過ぎた日時を合格にしない。
 const { reelGate, reelBookings } = require('../lib/pilot.cjs');
 test('予約の関門は、認証・権限・国内集計・リンクの実機確認がすべて揃ったときだけ開く', () => {
-  const now = Date.parse('2027-01-10T00:00:00Z');
-  const account = { fetched_at: '2027-01-08T20:30:00.000Z', permissions: { publish: 'ok', insights: 'ok' } };
-  const checked = slots.map((s) => ({ ...s, profileCheckedAt: s.entry ? '2027-01-09T10:00:00+09:00' : null }));
-  const gate = (over = {}) => reelGate({ slots: checked, account, inboundEnd: '2027-01-02', now, ...over });
+  const now = Date.parse('2026-12-20T00:00:00Z');
+  const account = { fetched_at: '2026-12-18T20:30:00.000Z', permissions: { publish: 'ok', insights: 'ok' } };
+  const checked = slots.map((s) => ({ ...s, profileCheckedAt: s.entry ? '2026-12-19T10:00:00+09:00' : null }));
+  const gate = (over = {}) => reelGate({ slots: checked, account, inboundEnd: '2026-12-12', now, ...over });
   assert.equal(gate().ok, true);
   assert.equal(gate().items.length, 6, '認証・権限 2 つ・国内集計・リンク 2 本');
   const closed = [
     { account: null },
-    { account: { ...account, fetched_at: '2026-12-29T00:00:00Z' } }, // 11 日より前の記録は認証の証拠にしない
+    { account: { ...account, fetched_at: '2026-12-09T00:00:00Z' } }, // 11 日より前の記録は認証の証拠にしない
     { account: { ...account, permissions: { publish: 'denied', insights: 'ok' } } },
     { account: { ...account, permissions: { publish: 'ok', insights: 'error' } } },
     { inboundEnd: null },
@@ -172,7 +172,7 @@ test('予約の関門は、認証・権限・国内集計・リンクの実機�
   assert.throws(() => book({ gate: gate({ account: null }) }), /条件が揃っていません: 認証/);
   assert.throws(() => book({ now: Date.parse('2027-01-14T10:03:00Z') }), /自動繰り越し不可 #1198/);
   assert.throws(() => book({ existing: [{ post_id: 1198 }] }), /既に予約表にあります #1198/);
-  assert.throws(() => book({ existing: [{ date: '2027-01-21', content_key: 'number-of-simple-lodging-facilities' }] }), /既に予約表にあります #1200/);
+  assert.throws(() => book({ existing: [{ date: '2026-12-21', content_key: 'number-of-simple-lodging-facilities' }] }), /既に予約表にあります #1200/);
   assert.throws(() => book({ slots: draft.map((s) => (s.post.id === 1198 ? { ...s, post: { ...s.post, status: 'scheduled' } } : s)) }), /下書き以外/);
 });
 

@@ -134,7 +134,7 @@ test('媒体IDだけの行を公開と誤認せず、実測168時間以上192時
   assert.equal(verdict(r.social, { sessions: 0, engaged: 0 }), 'プロフィールの案内を点検');
   assert.equal(verdict(r.social, { sessions: 2, engaged: 0 }), '着地先を点検');
 });
-test('金曜朝の欠測時のみ計測を1度再実行。投稿APIは再実行しない', () => {
+test('翌朝の欠測時のみ計測を1度再実行。投稿APIは再実行しない', () => {
   const t = start(a) + 7 * day + 10 * 3600000;
   const rows = [inspectReel(a, [observation(a, t - 7 * day)], [], t)];
   assert.equal(retryAction(rows, [], t), 'measure');
@@ -150,13 +150,13 @@ test('金曜朝の欠測時のみ計測を1度再実行。投稿APIは再実行�
   assert.equal(retryAction([inspectReel(a, [observation(a, t)], [], t)], [], t), 'none');
   assert.equal(retryAction([inspectReel(a, [], [], t + day)], [], t + day), 'none');
 });
-test('2本の公開、各金曜の実測、国内初週と28日の共用リンク、再実行の冪等性', async () => {
+test('2本の公開、各翌朝の実測、国内初週と28日の共用リンク、再実行の冪等性', async () => {
   let records = [],
     calls = 0;
   const observations = [];
-  for (const date of ['2027-01-15', '2027-01-22', '2027-01-29', '2027-01-30', '2027-02-06']) {
+  for (const date of ['2026-12-21', '2026-12-22', '2026-12-28', '2026-12-29', '2027-01-02', '2027-01-09']) {
     const now = Date.parse(date + 'T09:05:00+09:00');
-    if (new Date(now).getUTCDay() === 5)
+    if (date.startsWith('2026-12'))
       for (const s of slots)
         if (start(s) < now) observations.push(observation(s, now - 3 * 3600000));
     const run = () =>
@@ -187,7 +187,7 @@ test('2本の公開、各金曜の実測、国内初週と28日の共用リン�
     const r = inspectReel(s, observations, records, Date.parse('2027-02-07'));
     assert.deepEqual(
       r.windows.map((w) => w.due),
-      s === a ? ['2027-01-22', '2027-01-30'] : ['2027-01-29', '2027-02-06']
+      s === a ? ['2026-12-28', '2027-01-02'] : ['2026-12-29', '2027-01-09']
     );
     assert.ok(r.windows.every((w) => w.verdict === '関与あり・同じ導線で再検証'));
     assert.equal(r.social.views, 83);

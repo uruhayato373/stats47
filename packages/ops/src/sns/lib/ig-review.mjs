@@ -120,7 +120,7 @@ export function inspectReel(slot, observations, records, now) {
   return { id: post.id, proposedAt, url, proof, social, windows, check, status };
 }
 
-// 取り直すのは計測のみ。金曜の定期実行が遅れたときはその終了を待つ。
+// 取り直すのは計測のみ。金曜などの定期実行が遅れたときはその終了を待つ。
 export function retryAction(rows, runs, now) {
   if (
     !rows.some(

@@ -2,7 +2,7 @@
 const { IG_USERNAME } = require('./instagram-api.cjs');
 const { shortcodeOf } = require('../ig-ledger-core.cjs');
 
-const pilotDay = (day) => day >= '2027-01-15' && day <= '2027-02-10';
+const pilotDay = (day) => day >= '2026-12-21' && day <= '2027-01-13';
 const caption = (s) =>
   String(s || '')
     .normalize('NFC')
