@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5034,
-    "activeMetrics": 4889,
-    "applicableMetrics": 4881,
-    "activeApplicableMetrics": 4738,
+    "metrics": 5031,
+    "activeMetrics": 4886,
+    "applicableMetrics": 4878,
+    "activeApplicableMetrics": 4735,
     "notApplicable": 153,
     "activeNotApplicable": 151,
-    "resolved": 4881,
+    "resolved": 4878,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4738,
+    "activeResolved": 4735,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -178,7 +178,7 @@
       "agricultural-income-statistics": 3,
       "agriculture-forestry-census": 29,
       "agriculture-management-survey": 10,
-      "air-pollution-control-law-status": 3,
+      "air-pollution-control-law-status": 2,
       "area-survey": 6,
       "boj-statistics": 6,
       "building-demolition-statistics": 3,
@@ -226,7 +226,7 @@
       "household-survey": 85,
       "housing-finance-user-survey": 1,
       "housing-land-survey": 278,
-      "housing-starts-statistics": 26,
+      "housing-starts-statistics": 25,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 39,
@@ -297,7 +297,7 @@
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
       "road-statistics": 26,
-      "school-basic-survey": 232,
+      "school-basic-survey": 231,
       "school-health-survey": 12,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 4,
@@ -2531,7 +2531,7 @@
     },
     {
       "surveyId": "air-pollution-control-law-status",
-      "rankingCount": 3,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": [
         "pollution-complaints-regional-map",
@@ -3285,7 +3285,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 26,
+      "rankingCount": 25,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -4744,7 +4744,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 232,
+      "rankingCount": 231,
       "themeKeys": [
         "education-culture",
         "population-dynamics",

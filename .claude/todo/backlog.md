@@ -49,6 +49,21 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [SNS-NEXT-WEEK-DATA-PATH-01] 次週案の制作スクリプトが data/metrics をパスの直書きで読み check-datasets を落とす
+タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run check-datasets] [起票:2026-12-20] [領域:チャネル]
+
+`npm run check-datasets` が error 1 で落ちる (2026-12-20 観測)。
+
+```
+✗ data/ の直書き: apps/remotion/scripts/pipeline/next-week.ts:64 (台帳の datasetPath(id) / datasetDir(id) で引く。置き場は .claude/rules/data-storage.md)
+```
+
+原因: commit 7bda6e2f1 (SNS の次週案の自動制作) が `import('../../../../data/metrics/' + key + '.ts')` で指標定義をパスの直書きで読んでいる。
+
+再現: `npm run check-datasets`
+
+完了条件: next-week.ts が指標定義を台帳経由 (`datasetPath` / `datasetDir`、または `@stats47/data-configs/registry`) で引き、`npm run check-datasets` が error 0 になる。
+
 ### [AREA-FOLKTALES-03] 残り 44 県の昔話と伝説を書く
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run validate:area-databook --workspace=@stats47/data-configs] [起票:2026-12-20] [領域:サイト] [進行中]
 
@@ -59,6 +74,10 @@ updated: 2026-12-15
 - **変更 (2026-12-20)** 2026-12-20 オーナーが 02 を判定 (この形で進める)。北海道・東北から着手
 - **観測 (2026-12-20)** 2026-12-20 北海道・東北6県を記入 (13話、出典はhttpsの公的・大学・観光協会ページ。写し取り検査0・validate error 0)。宮城の昔話は登米市「竜宮童子」、鶴女房(南陽市)はhttpsの出典なしで見送り。索引の書いた話19件をwrittenに
 - **観測 (2026-12-20)** 2026-12-20 関東7県を記入 (17話、出典は茨城県民話アーカイブ・各市町の公式ページ・岩殿観音など。写し取り検査0・validate error 0)。千葉の真間の手児奈は入水の結末のため見送り。索引13件をwritten
+- **観測 (2026-12-20)** 2026-12-20 中部8県を記入 (19話、出典は各市町村・県・観光協会・博物館の公式ページなど。写し取り検査0・validate error 0)。愛知の犬頭の白糸は犬の首を切る筋のため、岐阜のうそこき与太郎は人を川へ投げ込む筋のため見送り。索引13件をwritten。残りは近畿・中国・四国・九州沖縄
+- **観測 (2026-12-20)** 2026-12-20 近畿 7 県 15 話を追加 (三重 3・他各 2)。索引の一致 5 件を written。写し取り 0・validate error 0・localhost 7 県で表示確認。check-datasets の error 1 は他変更の next-week.ts 由来 (SNS-NEXT-WEEK-DATA-PATH-01)
+- **観測 (2026-12-20)** 2026-12-20 中国 4 県 9 話を追加 (鳥取 3・島根/広島/山口 各 2)。索引の一致 9 件を written。写し取り 0・validate error 0・localhost 4 県で表示確認。般若姫物語・耳なし芳一は筋に死や暴力が要るため見送り
+- **観測 (2026-12-20)** 2026-12-20 四国 4 県 (徳島・香川・愛媛・高知) に 8 話を追加。写し取り検査 0 件・validate error 0・localhost 4 県で節を確認。金長物語 (阿波狸合戦) は戦いと死で終わるため外した。残りは九州・沖縄 8 県
 
 ### [MUSE-DRAFTS-INTAKE-01] Muse の照合済み原稿 4 本を contents/blog へ取り込み、照合・critic・公開前の検査を通して公開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-20] [領域:サイト]

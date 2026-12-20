@@ -66,5 +66,40 @@
       "sourceUrl": "https://www.pref.hiroshima.lg.jp/site/setouchi-jizakana-biyori/sakana.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "urashima-mitsunari",
+      "kind": "mukashibanashi",
+      "title": "浦島太郎",
+      "place": "尾道市美ノ郷町三成（浦島神社）",
+      "summary": "尾道の三成地区には浦島太郎を祀る浦島神社があり、その由来書にこの地の浦島の話が残る。備後の浦島の領主の子、成延は釣りの最中に、家来が殺そうとした古い亀を助けた。のちに美しい娘に招かれて竜宮でもてなされ、年月を忘れて過ごしたが、故郷を思い出して弁財天の像と玉手箱を手に帰った。けれども知る人は誰もおらず家もなかったので、像を村人に託して姿を消したという。その後、祠が建てられて浦島大明神として祀られた。",
+      "sources": [
+        {
+          "label": "尾道市立大学地域総合センター叢書11 (PDF)",
+          "url": "https://www.onomichi-u.ac.jp/_files/00075046/sousho11.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kiyomori-himaneki",
+      "kind": "legend",
+      "title": "清盛の日招き",
+      "place": "呉市音戸町（音戸の瀬戸）",
+      "summary": "平清盛は、瀬戸内海の航路のために音戸と警固屋の間の浅い海峡を切り開いたと伝えられる。工事の最後の日、引き潮のうちに堰を取り払わなければならないのに、日は西に傾いてしまった。清盛が岩の上に立ち、沈みかけた夕日に金の扇をかざして招くと、日が戻ってきたように見え、人々は奮い立って工事を成し遂げたという。清盛は人柱を嫌い、経文を書いた石を海に沈めたとされ、そのゆかりの清盛塚が今も残る。",
+      "sources": [
+        {
+          "label": "音戸の瀬戸 平清盛 日招き伝説の地「平清盛と日招き伝説」",
+          "url": "https://kiyomori-ondonoseto.com/kiyomori-himanekidensetsu",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "呉市「伝清盛塚」",
+          "url": "https://www.city.kure.lg.jp/site/bunkazai/kensiseki-6.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

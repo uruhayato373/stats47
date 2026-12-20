@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   Composition,
+  cancelRender,
   getInputProps,
   interpolate,
   registerRoot,
@@ -9,6 +10,7 @@ import {
 import { BUZZ_MAP_THEMES } from '../buzz-map/tokens';
 import { useBuzzMapFonts } from '../buzz-map/useBuzzMapFonts';
 
+import { labelDefects } from './legibility';
 type Row = { name: string; value: number };
 export type ShoppingProps = {
   food: string;
@@ -74,7 +76,7 @@ function FoodMark({ food }: { food: string }) {
             strokeWidth={9}
           />
         </>
-      ) : food === 'ぶり' ? (
+      ) : ['ぶり', 'さけ', 'さば', 'いわし'].includes(food) ? (
         <>
           <path
             d="M-84 0Q-34-74 46-11L84-43L76 0L84 43L46 11Q-31 74-84 0Z"
@@ -88,6 +90,17 @@ function FoodMark({ food }: { food: string }) {
           />
           <circle cx="-43" cy="-9" r="7" />
           <path fill={white} d="M-6 0L17 24L20 3Z" />
+        </>
+      ) : food !== 'もち' ? (
+        <>
+          <path d="M-75-40H75L52 65H-52Z" fill={gold} />
+          <path
+            d="M-42-30Q0-132 42-30"
+            stroke={white}
+            fill="none"
+            strokeWidth={14}
+          />
+          <path d="M-25 0V35M0 0V35M25 0V35" stroke={ink} strokeWidth={10} />
         </>
       ) : (
         <>
@@ -103,7 +116,14 @@ function FoodMark({ food }: { food: string }) {
 }
 function ShoppingRace({ food, unit, hook, answer, history }: ShoppingProps) {
   const frame = useCurrentFrame();
-  if (!useBuzzMapFonts()) return null;
+  const ready = useBuzzMapFonts();
+  const svg = React.useRef<SVGSVGElement>(null);
+  React.useLayoutEffect(() => {
+    if (!ready || !svg.current) return;
+    const issues = labelDefects(svg.current);
+    if (issues.length) cancelRender(new Error(issues.join(' ')));
+  }, [frame, ready]);
+  if (!ready) return null;
   const i = Math.min(3, Math.floor(frame / 69)),
     local = frame - i * 69;
   const { year, top } = history[i];
@@ -118,6 +138,7 @@ function ShoppingRace({ food, unit, hook, answer, history }: ShoppingProps) {
     });
   return (
     <svg
+      ref={svg}
       viewBox="0 0 1080 1920"
       width={1080}
       height={1920}
@@ -128,7 +149,11 @@ function ShoppingRace({ food, unit, hook, answer, history }: ShoppingProps) {
       <text x={66} y={215} fontSize={38} fill={c.ink2}>
         家計調査　／　47都市の買い物
       </text>
-      <text x={60} y={345} fontSize={91}>
+      <text
+        x={60}
+        y={345}
+        fontSize={Math.min(91, Math.floor(713 / (food.length + 4)))}
+      >
         {food}の{unit === '円' ? '支出額' : '購入量'}
       </text>
       <g

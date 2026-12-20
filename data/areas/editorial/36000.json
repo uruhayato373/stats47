@@ -82,5 +82,40 @@
       "sourceUrl": "https://www.pref.tokushima.lg.jp/japanese/specialty/Introduction/gourmet/meet_fish/",
       "accessedAt": "2026-08-29"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "tanokyu",
+      "kind": "mukashibanashi",
+      "title": "たのきゅう",
+      "place": "小松島市田野町",
+      "summary": "田野村に、女形の芝居で四国に名を知られた親孝行な旅役者の九兵衛がいた。讃岐で父の危篤を聞き、夜の峠道を急いでいると、大蛇に呼び止められる。名を「たのきゅう」と答えると、大蛇は狸と聞き違えて化けくらべを挑んだ。九兵衛が女に扮して見せると大蛇は感心し、互いに恐ろしいものを教え合う。大蛇の苦手が煙草のやにと柿の渋だと知った九兵衛は村人に伝え、怒った大蛇が九兵衛の家に恐ろしい物として小判を降らせたので、九兵衛は長者になった。",
+      "sources": [
+        {
+          "label": "小松島市「たぬきの民話・伝説」",
+          "url": "https://www.city.komatsushima.lg.jp/docs/2120.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "saba-daishi",
+      "kind": "legend",
+      "title": "鯖大師",
+      "place": "海部郡海陽町浅川（八坂寺）",
+      "summary": "弘法大師が四国を巡っていた頃、八坂八浜で塩鯖を運ぶ馬子に一匹を求めたが、馬子は口汚く断った。ところが坂まで来ると馬が急に苦しみ出し、先ほどの僧が大師だったが大師だったと知った馬子は、鯖を手に戻って許しを請うた。大師が加持した水を与えると馬は元気を取り戻し、大師が浜の島で塩鯖を加持すると、鯖は生き返って泳いでいったという。心を改めた馬子が庵を建てたのが寺の始まりとされ、鯖を三年断って祈ると願いがかなうと伝わる。",
+      "sources": [
+        {
+          "label": "四国別格二十霊場会「第四番 鯖大師本坊」",
+          "url": "https://www.bekkaku.com/?page_id=20",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "徳島県観光協会「鯖大師（四国別格4番）」",
+          "url": "https://www.awanavi.jp/archives/spot/2765",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

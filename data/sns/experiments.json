@@ -665,5 +665,187 @@
       "pageId": "ranking:mochi-consumption-expenditure",
       "question": "もちの購入量と支出額で、首位の交代は同じ年？"
     }
+  ],
+  "nextTopics": [
+    {
+      "parent": 1197,
+      "pageId": "ranking:densely-inhabited-district-population-density",
+      "label": "人口集中地区の人口密度"
+    },
+    {
+      "parent": 1199,
+      "pageId": "ranking:library-books",
+      "label": "図書館の蔵書数"
+    },
+    {
+      "parent": 1201,
+      "pageId": "ranking:population-density-per-km2-inhabitable-area",
+      "label": "可住地の人口密度"
+    },
+    {
+      "parent": 1202,
+      "pageId": "ranking:floor-area-per-dwelling-owner",
+      "label": "持ち家の延べ面積"
+    },
+    {
+      "parent": 1203,
+      "pageId": "ranking:apartment-ratio",
+      "label": "共同住宅の割合"
+    },
+    {
+      "parent": 1204,
+      "pageId": "ranking:onsen-flow-rate",
+      "label": "温泉の湧出量"
+    },
+    {
+      "parent": 1204,
+      "pageId": "ranking:onsen-spring-area-count",
+      "label": "温泉地の数"
+    },
+    {
+      "parent": 1205,
+      "pageId": "ranking:art-museum-count",
+      "label": "美術博物館の数"
+    },
+    {
+      "parent": 1206,
+      "pageId": "ranking:history-museum-count",
+      "label": "歴史博物館の数"
+    },
+    {
+      "parent": 1207,
+      "pageId": "ranking:dairy-cattle-count",
+      "label": "乳用牛の飼養頭数"
+    },
+    {
+      "parent": 1207,
+      "pageId": "ranking:dairy-cattle-holdings",
+      "label": "乳用牛の飼養戸数"
+    },
+    {
+      "parent": 1208,
+      "pageId": "ranking:onsen-annual-overnight-guest-count",
+      "label": "温泉地の延べ宿泊者数"
+    },
+    {
+      "parent": 1209,
+      "pageId": "ranking:woodland-area",
+      "label": "森林面積"
+    },
+    {
+      "parent": 1210,
+      "pageId": "ranking:sports-participation-rate-baseball",
+      "label": "野球の行動者率"
+    },
+    {
+      "parent": 1211,
+      "pageId": "ranking:church-count",
+      "label": "教会の数"
+    },
+    {
+      "parent": 1213,
+      "pageId": "ranking:squid-consumption-expenditure",
+      "label": "いか"
+    },
+    {
+      "parent": 1213,
+      "pageId": "ranking:sardine-consumption-quantity",
+      "label": "いわし"
+    },
+    {
+      "parent": 1214,
+      "pageId": "ranking:chicken-consumption-quantity",
+      "label": "鶏肉"
+    },
+    {
+      "parent": 1214,
+      "pageId": "ranking:pork-consumption-expenditure",
+      "label": "豚肉"
+    },
+    {
+      "parent": 1214,
+      "pageId": "ranking:beef-consumption-quantity",
+      "label": "牛肉"
+    },
+    {
+      "parent": 1215,
+      "pageId": "ranking:chocolate-consumption-expenditure",
+      "label": "チョコレート"
+    },
+    {
+      "parent": 1216,
+      "pageId": "ranking:salmon-consumption-quantity",
+      "label": "さけ"
+    },
+    {
+      "parent": 1216,
+      "pageId": "ranking:mackerel-consumption-expenditure",
+      "label": "さば"
+    },
+    {
+      "parent": 1216,
+      "pageId": "ranking:mackerel-consumption-quantity",
+      "label": "さば"
+    },
+    {
+      "parent": 1217,
+      "pageId": "ranking:mochi-consumption-expenditure",
+      "label": "もち"
+    },
+    {
+      "parent": 1217,
+      "pageId": "ranking:bread-consumption-expenditure",
+      "label": "パン"
+    },
+    {
+      "parent": 1217,
+      "pageId": "ranking:bread-consumption-quantity",
+      "label": "パン"
+    },
+    {
+      "parent": 1217,
+      "pageId": "ranking:rice-consumption-expenditure",
+      "label": "米"
+    },
+    {
+      "parent": 1215,
+      "pageId": "ranking:strawberry-consumption-expenditure",
+      "label": "いちご"
+    },
+    {
+      "parent": 1215,
+      "pageId": "ranking:strawberry-consumption-quantity",
+      "label": "いちご"
+    },
+    {
+      "parent": 1199,
+      "pageId": "ranking:crude-birth-rate",
+      "label": "出生率（人口千対）"
+    },
+    {
+      "parent": 1208,
+      "pageId": "ranking:actual-overnight-guests",
+      "label": "実宿泊者数"
+    },
+    {
+      "parent": 1206,
+      "pageId": "ranking:library-lending-books",
+      "label": "図書館の館外貸出冊数"
+    },
+    {
+      "parent": 1210,
+      "pageId": "ranking:sports-participation-rate-soccer",
+      "label": "サッカーの行動者率"
+    },
+    {
+      "parent": 1209,
+      "pageId": "ranking:natural-environment-conservation-area",
+      "label": "自然環境保全地域の面積"
+    },
+    {
+      "parent": 1197,
+      "pageId": "ranking:day-time-population",
+      "label": "昼間人口"
+    }
   ]
 }

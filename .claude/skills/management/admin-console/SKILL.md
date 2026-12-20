@@ -31,6 +31,7 @@ PORT=5000 npm run admin    # ポート変更
 | メソッド + パス | 機能 |
 |---|---|
 | `GET /api/posts` `/api/inventory` `/api/limits` `/api/ig-consistency` | SNS 台帳・在庫・残枠・IG 整合 |
+| `POST /api/sns-next-week` | 限定実験の次週案。本人が `/channel#next-week` で内容を確認した１件のみ承認予約または見送り |
 | `GET /api/assets/summary` | ホームの件数サマリ |
 | `GET /api/research/dashboard-catalog` | 公式ダッシュボード研究カタログ + 基本監査結果 (読み取り専用・TTL 60 秒) |
 | `GET /api/dashboard/summary` | プロジェクト現況の集約 JSON (state/md ライブ読み・TTL 60 秒、collector は `dashboard-data.mjs`) |

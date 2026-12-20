@@ -61,6 +61,7 @@ export const SLOTS = [
     steps: (day) => [day.getDay() === AUTH_CHECK_DAY ? 'auth-check' : 'session-relogin', 'session-preflight',
       ...(activeDay(jstDateOf(day)) ? ['x-pilot'] : []),
       ...(pilotDay(jstDateOf(day)) ? ['ig-pilot'] : []),
+      ...(jstDateOf(day)>='2027-01-03' && jstDateOf(day)<='2027-01-13' ? ['sns-next-week'] : []),
       'local-resources', 'morning-summary'] },
 ];
 
@@ -73,6 +74,7 @@ export function buildSteps(root) {
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'auth-check': { label: '土曜の取得に要るログインの事前確認 (金曜)', argv: node('packages/ops/src/measurement/auth-cli.mjs', 'check') },
     'ig-pilot': { label: 'Instagram限定リールの公開・7日後の反応・国内流入', argv: node('packages/ops/src/sns/measure-ig-pilot.mjs', '--daily') },
+    'sns-next-week': { label: 'SNS初週の結果から次の７日分を制作・審査（予約なし）', argv: [process.execPath,'--env-file-if-exists=.env.local','--import','tsx',join(root,'packages/ops/src/sns/prepare-next-week.mjs'),'--daily'] },
     'x-pilot': { label: 'X地図14件の公開・7日後の反応・国内流入', argv: node('packages/ops/src/sns/measure-x-pilot.mjs', '--daily') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },

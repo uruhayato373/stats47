@@ -74,5 +74,45 @@
       "sourceUrl": "https://www.buchiuma-y.net/know/brand/n_yume.html",
       "accessedAt": "2026-07-18"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "sannen-netaro",
+      "kind": "mukashibanashi",
+      "title": "三年寝太郎",
+      "place": "山陽小野田市厚狭",
+      "summary": "厚狭の里に、寝てばかりいる若者の寝太郎がいた。三年三か月も寝たまま村の役に立つ手立てを思案した寝太郎は、ある日ふいに佐渡の金山へ出かけた。新品の草鞋を差し出して、坑夫たちが使い古した草鞋と交換して回り、里へ戻ってそれを洗うと砂金が取れた。その金で厚狭川に堰を築いて水路を通し、荒れ地を豊かな田に変えた。人々は寝太郎を寝太郎権現として崇め、今も寝太郎荒神社や寝太郎堰が残る。",
+      "sources": [
+        {
+          "label": "鈴木商店記念館「寝太郎像」",
+          "url": "https://www.suzukishoten-museum.com/footstep/area/asa/post-444.php",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "さんようおのだ観光ナビ「寝太郎荒神社」",
+          "url": "https://sanyoonoda-kanko.com/spot/netaroara_shrine",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "byakko-no-yu",
+      "kind": "legend",
+      "title": "白狐の湯",
+      "place": "山口市湯田温泉",
+      "summary": "室町時代の湯田で、寺の小さな池に、傷を負った一匹の白狐が夜ごと現れ、痛む足を水にひたしていた。不思議に思った和尚が池の水をすくうと、ほんのりと温かい。掘らせてみると湯がわき出し、土の中から薬師如来の金の像も現れた。和尚は堂を建てて像を温泉の守り仏とし、この像を拝んで湯に入ると病が治ると評判になって、湯田は温泉の町として栄えたという。この伝説から、湯田の湯は「白狐の湯」と呼ばれた。",
+      "sources": [
+        {
+          "label": "湯田温泉旅館協同組合「湯田温泉の歴史」",
+          "url": "https://yudaonsen.com/yudaonsen/history/",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "山口観光コンベンション協会「湯田温泉」",
+          "url": "https://yamaguchi-city.jp/details/af_yuda.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

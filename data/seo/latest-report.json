@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "period": {
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-16",
+    "periodStart": "2026-12-11",
+    "periodEnd": "2026-12-17",
     "windowDays": 7
   },
-  "inputHash": "56afcdc69f89db39aee4db8c46cd5b6bafbd44eae6661360d36c92f318fd162c",
+  "inputHash": "43cf0e4d15e8b8d0389bf007d2a3797fd4be3cfeff838765f9322e6164241480",
   "movements": [
     {
       "keyword": "千葉県市町村人口",
@@ -36,22 +36,13 @@
       "change": 76.5
     },
     {
-      "keyword": "空き家数",
+      "keyword": "空き家率",
       "targetPath": "/themes/living-housing",
-      "before": 76,
-      "after": 4,
-      "beforeImpressions": 1,
+      "before": 22.272727272727273,
+      "after": 98,
+      "beforeImpressions": 11,
       "impressions": 1,
-      "change": 72
-    },
-    {
-      "keyword": "フリーランス人口",
-      "targetPath": "/ranking/freelance-count",
-      "before": 79,
-      "after": 12,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 67
+      "change": -75.72727272727272
     },
     {
       "keyword": "京都 人口",
@@ -97,14 +88,23 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": 60
+    },
+    {
+      "keyword": "日本のコンビニの店舗数",
+      "targetPath": "/ranking/convenience-store-count-commercial",
+      "before": 70,
+      "after": 11,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 59
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "地方交付税を最も受け取っている都道府県は？",
     "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
-    "rank": 4.440531800215595,
-    "impressions": 2783,
+    "rank": 4.441451149425287,
+    "impressions": 2784,
     "clicks": 10,
     "group": 5,
     "previousMethod": null,

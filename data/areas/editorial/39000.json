@@ -59,5 +59,40 @@
       "sourceUrl": "https://www.chisanchisho.pref.kochi.lg.jp/life/dtl.php?hdnKey=1053",
       "accessedAt": "2026-09-14"
     }
+  ],
+  "folktales": [
+    {
+      "slug": "taisaku-banashi",
+      "kind": "mukashibanashi",
+      "title": "泰作話",
+      "place": "四万十市中村",
+      "summary": "泰作話は、四万十市中村の町に実在したと伝わる行商人、中平泰作を主人公にした一連のとんち話である。泰作は中屋の屋号で古物を商い、機転をきかせて人をだましたり、ひやかしたりした。お上や金持ちを庶民の側からやりこめる話が多く、いたずらが過ぎても嫌われず、「泰作さん」の愛称で親しまれてきた。幡多地方では大力の女おかねの話などとともに語り継がれ、中村には泰作の墓が残り、その名を付けた菓子もある。",
+      "sources": [
+        {
+          "label": "四万十市観光協会「中平泰作の墓」",
+          "url": "https://www.shimanto-kankou.com/kunekune/archives/spot/193",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "label": "四万十市 広報 (PDF)",
+          "url": "https://www.city.shimanto.lg.jp/uploaded/attachment/1613.pdf",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "komeizan",
+      "kind": "legend",
+      "title": "鼓鳴山",
+      "place": "高知市春野町西畑",
+      "summary": "春野町西畑の谷の東にある鼓鳴山では、夜更けになると山の上から鼓を打つ音が響くと伝わる。山頂近くには不入権現と呼ばれる小さな社があり、昔は女性が入ると大雨になるといわれた。明治の中ごろ、日照りが続いたので村の若者たちが社の前で雨乞いをしたが、一人がふざけたとたん、皆が下の平地へ放り出されたという。それ以来、人々はこの山にいっそう近づかなくなったと伝わる。",
+      "sources": [
+        {
+          "label": "高知市春野郷土資料館「はるの昔ばなし 鼓鳴山」",
+          "url": "https://www.city.kochi.kochi.jp/deeps/20/2019/muse/hanashi/hanashi24.html",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   ]
 }

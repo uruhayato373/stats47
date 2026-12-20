@@ -67,6 +67,7 @@ const targets = [];
 for (const id of ids) {
   const p = byId.get(id);
   if (!p) console.log(`⚠ id=${id} は台帳にありません`);
+  else if (p.next_week) console.log("次週案は管理画面で個別に承認してください #" + id);
   else if (p.status !== "draft") console.log(`⚠ id=${id} は ${p.status} なので承認できません (承認は下書きにだけ記録する)`);
   else targets.push(p);
 }
