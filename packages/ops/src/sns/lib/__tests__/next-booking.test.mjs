@@ -86,12 +86,15 @@ test(
           content_key,
           key,
           utm_url,
-          scheduled_at: '2027-01-04T' + (ig ? '10:03' : '03:15') + ':00.000Z',
+          scheduled_at:
+            (id === 1403 ? '2027-01-05T' : '2027-01-04T') +
+            (ig ? '10:03' : '03:15') +
+            ':00.000Z',
           input: sha,
           title: '試験',
           reason: '試験用',
           parent: ig ? 1213 : 1201,
-          caption: ig ? '「食費」' : utm_url,
+          caption: ig ? '「食費」' + id : utm_url,
         },
         id,
         asset,
@@ -100,7 +103,8 @@ test(
       );
     };
     const x = make(false, 1401),
-      ig = make(true, 1402);
+      ig = make(true, 1402),
+      second = make(true, 1403);
     write('data/sns/experiments.json', {
       shopping: { profileCheckedAt: new Date(now).toISOString() },
     });
@@ -166,7 +170,7 @@ test(
     git('add', '--', 'packages', 'data', 'config');
     git('commit', '-m', 'base');
     git('push', 'origin', 'develop');
-    write('data/sns/posts.json', { posts: [x, ig] });
+    write('data/sns/posts.json', { posts: [x, ig, second] });
     git('commit', '-m', 'local drafts', '--', 'data/sns/posts.json');
     fs.symlinkSync(
       path.join(root, 'node_modules'),
@@ -188,7 +192,7 @@ test(
     const local = JSON.parse(git('show', 'HEAD:data/sns/posts.json')).posts;
     assert.deepEqual(
       local.map((p) => p.status),
-      ['scheduled', 'scheduled']
+      ['scheduled', 'scheduled', 'draft']
     );
     assert.deepEqual(
       JSON.parse(git('show', 'origin/develop:data/sns/posts.json')).posts.map(
@@ -199,7 +203,30 @@ test(
     const slot = JSON.parse(
       git('show', 'origin/develop:data/sns/instagram-w01-schedule.json')
     );
+    git('merge-base', '--is-ancestor', 'origin/develop', 'HEAD');
+    assert.deepEqual(
+      JSON.parse(git('show', 'HEAD:data/sns/instagram-w01-schedule.json')),
+      slot
+    );
     assert.equal(slot.length, 1);
     assert.equal(slot[0].post_id, ig.id);
+    // 続けて承認した２本目も、前の予約・ローカルだけのXを失わない。
+    book(second);
+    git('merge-base', '--is-ancestor', 'origin/develop', 'HEAD');
+    for (const ref of ['HEAD', 'origin/develop']) {
+      const rows = JSON.parse(
+        git('show', ref + ':data/sns/instagram-w01-schedule.json')
+      );
+      assert.deepEqual(
+        rows.map((e) => e.post_id),
+        [ig.id, second.id]
+      );
+      const posts = JSON.parse(git('show', ref + ':data/sns/posts.json')).posts;
+      assert.deepEqual(
+        posts.map((p) => p.id),
+        ref === 'HEAD' ? [x.id, ig.id, second.id] : [ig.id, second.id]
+      );
+      assert.ok(posts.every((p) => p.status === 'scheduled'));
+    }
   }
 );

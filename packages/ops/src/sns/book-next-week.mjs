@@ -118,6 +118,13 @@ async function scheduleReel(p) {
   noPullRequest();
   git('fetch', '--no-tags', 'origin', 'develop');
   const remote = git('rev-parse', 'origin/develop');
+  // 予約表はGitHub版から引き継ぐ。手元に未反映の予約や別編集があれば送らない。
+  git('merge-base', '--is-ancestor', remote, 'HEAD');
+  if (
+    git('diff', '--name-only', remote, '--', file) ||
+    git('status', '--porcelain', '--', file)
+  )
+    throw Error('予約表に差分');
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'stats47-book-'));
   const wt = path.join(tmp, 'repo');
   try {
@@ -222,22 +229,65 @@ async function scheduleReel(p) {
       !paths.includes(file)
     )
       throw Error('予約の差分を確認');
+    const booking = cmd('rev-parse', 'HEAD');
+    const booked = remoteStore.getById(id);
+    checked(booked);
+    if (booked.status !== 'scheduled' || booked.approval.note !== revision)
+      throw Error('予約内容が不一致');
     noPullRequest();
     claim(p);
-    cmd('push', 'origin', 'HEAD:refs/heads/develop');
+    // 未承認の別案を送らず、手元には同じ予約表と選択行を戻す。
+    // 一時ツリーの中で統合を先に検査。解決する差分はこの投稿の状態だけ。
+    const local = git('rev-parse', 'HEAD');
+    cmd('restore', '--', files[1]);
+    cmd('switch', '--detach', local);
+    try {
+      cmd('merge', '--no-ff', '--no-commit', booking);
+    } catch (error) {
+      if (cmd('diff', '--name-only', '--diff-filter=U') !== postFile)
+        throw error;
+    }
+    cmd('restore', '--source=HEAD', '--staged', '--worktree', '--', postFile);
+    const current = remoteStore.getById(id);
+    checked(current);
+    if (current.status !== 'draft' || current.approval.note !== revision)
+      throw Error('承認変更');
+    remoteStore.updateById(id, {
+      status: 'scheduled',
+      updated_at: booked.updated_at,
+    });
+    cmd('add', '--', ...files);
+    cmd(
+      'commit',
+      '-m',
+      'merge(sns): Instagramの配信予約表と承認行を照合 #' + id
+    );
+    const merged = cmd('rev-parse', 'HEAD');
     if (
-      cmd('ls-remote', 'origin', 'refs/heads/develop').split(/\s/)[0] !==
-      cmd('rev-parse', 'HEAD')
+      cmd('diff', '--name-only', local, merged)
+        .split('\n')
+        .some((path) => ![...files, file].includes(path)) ||
+      cmd('diff', '--name-only', booking, merged, '--', file)
     )
-      throw Error('予約表の反映を確認');
+      throw Error('予約表の統合差分を確認');
+    cmd('switch', '--detach', booking);
+    noPullRequest();
     withFileLock(store.STORE_PATH, () => {
       checkLocal();
-      const current = store.getById(id);
-      checked(current);
-      if (current.approval.note !== revision || current.status !== 'draft')
-        throw Error('承認変更');
-      store.updateById(id, { status: 'scheduled' });
-      commit('Instagramの配信予約表への反映を確認');
+      if (
+        git('rev-parse', 'HEAD') !== local ||
+        git('status', '--porcelain', '--', file)
+      )
+        throw Error('並行作業中');
+      cmd('push', 'origin', 'HEAD:refs/heads/develop');
+      if (
+        cmd('ls-remote', 'origin', 'refs/heads/develop').split(/\s/)[0] !==
+        booking
+      )
+        throw Error('予約表の反映を確認');
+      checkLocal();
+      if (git('rev-parse', 'HEAD') !== local) throw Error('並行作業中');
+      git('merge', '--ff-only', merged);
     });
   } finally {
     if (fs.existsSync(path.join(wt, '.git'))) {
