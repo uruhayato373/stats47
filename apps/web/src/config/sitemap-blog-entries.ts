@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-19
- * 件数: blog 981 / tag 74 / survey 156
+ * 最終生成日: 2026-12-20
+ * 件数: blog 981 / tag 74 / survey 162
  */
 
 export interface SitemapBlogEntry {
@@ -1101,6 +1101,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "air-pollution-control-law-status",
   "area-survey",
   "boj-statistics",
+  "building-demolition-statistics",
   "buried-cultural-property-statistics",
   "care-service-facility-survey",
   "census",
@@ -1133,6 +1134,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "fishery-census",
   "fixed-asset-tax-land-statistics",
   "flood-statistics",
+  "food-poisoning-statistics",
   "foreign-residents-statistics",
   "forestry-output-statistics",
   "forestry-statistics-handbook",
@@ -1153,6 +1155,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "job-placement-statistics",
   "junior-high-athletics-membership-survey",
   "kakei-chousa",
+  "labor-dispute-statistics",
   "labor-market-annual",
   "late-elderly-medical-annual-report",
   "life-insurance-business-statistics",
@@ -1175,7 +1178,9 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "milk-dairy-statistics",
   "minimum-wage",
   "mlit-ksj",
+  "monthly-labour-survey",
   "motor-vehicle-transport-statistics",
+  "motor-vehicle-transport-survey",
   "municipal-settlement-survey",
   "national-cancer-registry",
   "national-child-fitness-survey",
@@ -1208,6 +1213,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "prefectural-settlement-survey",
   "public-assistance-survey",
   "public-facilities-status-survey",
+  "regional-child-welfare-business-survey",
   "regional-health-promotion-report",
   "religious-yearbook",
   "resident-registry-migration-report",
