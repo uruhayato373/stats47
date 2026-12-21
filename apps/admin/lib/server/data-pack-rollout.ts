@@ -19,6 +19,7 @@ export type RolloutRow = {
   priceYen: number | null;
   sales: { salesYen: number | null; pageViews: number | null };
   breakEven: { fixedYen: number; marginYen: number; units: number | null } | null;
+  profit: { listPriceYen: number | null; netPerSaleYen: number | null; units: number | null; refunds: number | null; netRevenueYen: number | null; supportCostYen: number | null; fixedCostYen: number | null; contributionYen: number | null; verdict: string };
   priority: number | null;
   nextAction: string;
   phases: Record<string, RolloutCell>;

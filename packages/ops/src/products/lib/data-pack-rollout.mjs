@@ -200,6 +200,26 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
     const net = row.priceYen && fee ? Math.floor(row.priceYen * (1 - fee.cardProcessingRate) * (1 - fee.platformRate)) : null;
     const req = design ? requiredSales({ costHours: design.improvement?.costHours, netPerSaleYen: net, hourlyYen }) : null;
     phases.P9 = cell("done", "商品の台帳に工程・実売・採算を表示");
+    // 採算は売上・返金・手取り・費用を分けて持つ。販売数が欠測なら判定しない (0 として扱わない)
+    const units = m?.units ?? null;
+    const refunds = m?.refunds ?? null;
+    const support = design?.improvement?.costHours?.supportPerSale;
+    const kept = units === null ? null : units - (refunds ?? 0);
+    const profit = {
+      listPriceYen: row.priceYen ?? null,
+      netPerSaleYen: net,
+      units,
+      refunds,
+      netRevenueYen: kept === null || net === null ? null : kept * net,
+      supportCostYen: units === null || support === undefined ? null : Math.round(units * support * hourlyYen),
+      fixedCostYen: req?.fixedYen ?? null,
+      contributionYen: null,
+      verdict: "販売数が欠測のため採算を判定しない",
+    };
+    if (profit.netRevenueYen !== null && profit.supportCostYen !== null && profit.fixedCostYen !== null) {
+      profit.contributionYen = profit.netRevenueYen - profit.supportCostYen - profit.fixedCostYen;
+      profit.verdict = profit.contributionYen >= 0 ? "固定費を回収" : `固定費まで ${-profit.contributionYen} 円`;
+    }
     const settled = PHASES.every((ph) => SETTLED.has(phases[ph.id].status));
     return {
       productId: id,
@@ -209,6 +229,7 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       priceYen: row.priceYen,
       sales: { salesYen: row.salesYen, pageViews: row.pageViews },
       breakEven: req,
+      profit,
       priority: design?.improvement?.priority ?? null,
       nextAction: nextAction(phases),
       phases,

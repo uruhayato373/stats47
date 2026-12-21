@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:23:23.918Z",
+  "generatedAt": "2026-12-21T05:27:03.302Z",
   "prototypes": [
     {
       "subjectId": "P-03",
@@ -673,5 +673,90 @@
       }
     }
   ],
-  "guidance": []
+  "guidance": [
+    {
+      "productId": "MUNI-MANUFACTURING",
+      "passed": true,
+      "routes": 3,
+      "failures": []
+    },
+    {
+      "productId": "P-01",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-02",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-03",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-04",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-05",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-06",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-07",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-08",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-09",
+      "passed": true,
+      "routes": 7,
+      "failures": []
+    },
+    {
+      "productId": "P-10",
+      "passed": true,
+      "routes": 3,
+      "failures": []
+    },
+    {
+      "productId": "P-11",
+      "passed": true,
+      "routes": 1,
+      "failures": []
+    },
+    {
+      "productId": "P-12",
+      "passed": true,
+      "routes": 1,
+      "failures": []
+    },
+    {
+      "productId": "P-14",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    }
+  ]
 }

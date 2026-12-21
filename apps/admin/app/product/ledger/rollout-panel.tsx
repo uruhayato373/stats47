@@ -66,8 +66,8 @@ export function RolloutPanel() {
         </DataTable>
       </PanelCard>
       <PanelCard title="商品別の実売・採算・次の作業"
-        description="実売は商品台帳の note 期間の値 (試作の評価とは別)。必要販売数は工数の仮定 × 時間単価2,000円 (仮定) ÷ (手取り − 対応費)。I・C・O は GA4 の同じ28日窓で、送客から実売を推定しない。">
-        <DataTable columns={["商品", "商品群", "価格", "note閲覧", "note売上", "I 入口表示", "C 内部クリック", "C/I", "B 購入案内", "O note遷移", "O/B", "必要販売数", "優先", "次の作業"]}>
+        description="実売は商品台帳の note 期間の値 (試作の評価とは別)。必要販売数は工数の仮定 × 時間単価2,000円 (仮定) ÷ (手取り − 対応費)。手取りは価格から決済手数料と note の手数料を引いた額。販売数が欠測の商品は採算を判定しない (0 として扱わない)。I・C・O は GA4 の同じ28日窓で、送客から実売を推定しない。">
+        <DataTable columns={["商品", "商品群", "価格", "note閲覧", "note売上", "I 入口表示", "C 内部クリック", "C/I", "B 購入案内", "O note遷移", "O/B", "手取り/件", "販売数 (返金)", "必要販売数", "採算", "優先", "次の作業"]}>
           {r.matrix.map((row) => {
             const m = row.productId ? measure.get(row.productId) : undefined;
             return (
@@ -83,7 +83,10 @@ export function RolloutPanel() {
                 <Cell nowrap>{num(m?.B ?? null)}</Cell>
                 <Cell nowrap>{num(m?.O ?? null)}</Cell>
                 <Cell nowrap>{pct(m?.OB ?? null)}</Cell>
+                <Cell nowrap>{row.profit.netPerSaleYen === null ? "—" : `¥${row.profit.netPerSaleYen.toLocaleString()}`}</Cell>
+                <Cell nowrap>{row.profit.units === null ? "欠測" : `${row.profit.units} (${row.profit.refunds ?? 0})`}</Cell>
                 <Cell nowrap>{row.breakEven?.units ?? "—"}</Cell>
+                <Cell>{row.profit.verdict}</Cell>
                 <Cell nowrap>{row.priority ?? "—"}</Cell>
                 <Cell>{row.nextAction}</Cell>
               </Row>

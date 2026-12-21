@@ -158,3 +158,28 @@ test('現物: 実行中に追加した候補 (台帳に登録しない仮の DC-
   // 既存の 8 候補はすべて採否と理由があり、保留・見送り以外は合格した試作がある
   for (const c of r.candidateRows.filter((x) => x.id !== 'DC-99')) assert.notEqual(c.status.status, 'incomplete', `${c.id} ${c.status.basis}`);
 });
+
+test('問いかけのリンクは商品カードの I・C と分けて数え、試行前のデータは変わらない', () => {
+  const rows = [{ productId: 'MUNI-MANUFACTURING', noteId: 'nmuni', articleKey: 'muni' }];
+  const referralsCsv = ['eventName,product_destination,product_id,link_position,cta_id,eventCount',
+    'product_impression,note,nmuni,municipality_ranking_product,(not set),400',
+    'product_impression,note,nmuni,municipality_ranking_guidance,(not set),380'].join('\n');
+  const navCsv = ['nav_surface,nav_label,eventCount',
+    'ranking_product,MUNI-MANUFACTURING:製造品出荷額等,5',
+    'ranking_product,MUNI-MANUFACTURING:example-industry-composition,9'].join('\n');
+  const [p] = measureProducts({ rows, week: 'T', referralsCsv, navCsv, salesLedger: null }).products;
+  assert.equal(p.I, 400);
+  assert.equal(p.C, 5);
+  assert.deepEqual(p.guidance, { I: 380, C: 9, CI: 9 / 380 });
+});
+
+test('現物: 採算は手取り・返金・費用を分け、販売数が欠測なら判定しない', () => {
+  const r = buildRollout(loadRolloutInputs(ROOT));
+  for (const row of r.matrix.filter((x) => x.productId)) {
+    assert.equal(row.profit.units, null, row.productId);
+    assert.equal(row.profit.contributionYen, null);
+    assert.match(row.profit.verdict, /欠測/);
+    assert.ok(row.profit.netPerSaleYen > 0 && row.profit.netPerSaleYen < row.profit.listPriceYen, row.productId);
+    assert.ok(row.profit.fixedCostYen > 0);
+  }
+});

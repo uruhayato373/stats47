@@ -15,6 +15,8 @@ export const ENTRY_PLACEMENTS = {
   "MUNI-MANUFACTURING": ["municipality_ranking_product", "municipality_ranking_pref_product"],
 };
 const DEFAULT_ENTRY = ["ranking_data_card"];
+/** 作成例への問いかけ (ranking-guidance.json の先行試作)。商品カードの I・C と混ぜずに別に数える */
+export const GUIDANCE_PLACEMENT = "municipality_ranking_guidance";
 export const DETAIL_CTAS = ["product_detail_top", "product_detail_bottom"];
 
 /** 引用符つきのカンマも読める最小の CSV 読み取り */
@@ -57,7 +59,10 @@ export function measureProducts({ rows, week, referralsCsv, navCsv, salesLedger 
     const entry = ENTRY_PLACEMENTS[row.productId] ?? DEFAULT_ENTRY;
     const mine = refs ? refs.filter((r) => r.product_id === row.noteId) : null;
     const I = mine ? sumWhere(mine, (r) => r.eventName === "product_impression" && entry.includes(r.link_position) && r.cta_id === "(not set)") : null;
-    const C = nav ? sumWhere(nav, (r) => r.nav_surface === "ranking_product" && r.nav_label.startsWith(`${row.productId}:`)) : null;
+    const isGuidance = (r) => r.nav_label.startsWith(`${row.productId}:example-`);
+    const C = nav ? sumWhere(nav, (r) => r.nav_surface === "ranking_product" && r.nav_label.startsWith(`${row.productId}:`) && !isGuidance(r)) : null;
+    const GI = mine ? sumWhere(mine, (r) => r.eventName === "product_impression" && r.link_position === GUIDANCE_PLACEMENT && r.cta_id === "(not set)") : null;
+    const GC = nav ? sumWhere(nav, (r) => r.nav_surface === "ranking_product" && isGuidance(r)) : null;
     const byCta = Object.fromEntries(DETAIL_CTAS.map((cta) => {
       const B = mine ? sumWhere(mine, (r) => r.eventName === "product_impression" && r.cta_id === cta) : null;
       const O = mine ? sumWhere(mine, (r) => r.eventName === "product_click" && r.cta_id === cta) : null;
@@ -69,7 +74,10 @@ export function measureProducts({ rows, week, referralsCsv, navCsv, salesLedger 
     const units = covered
       ? (salesLedger.observations ?? []).filter((o) => o.channel === "note" && [row.articleKey, row.productId].includes(o.productId)).reduce((t, o) => t + o.units, 0)
       : null;
-    return { productId: row.productId, noteId: row.noteId, entryPlacements: entry, I, C, CI: ratio(C, I), B, O, OB: ratio(O, B), byCta, units, salesCoverage: covered ? "covered" : "missing" };
+    const refunds = covered
+      ? (salesLedger.observations ?? []).filter((o) => o.channel === "note" && [row.articleKey, row.productId].includes(o.productId)).reduce((t, o) => t + (o.refunds ?? 0), 0)
+      : null;
+    return { productId: row.productId, noteId: row.noteId, entryPlacements: entry, I, C, CI: ratio(C, I), guidance: { I: GI, C: GC, CI: ratio(GC, GI) }, B, O, OB: ratio(O, B), byCta, units, refunds, salesCoverage: covered ? "covered" : "missing" };
   });
   return { week, products };
 }
