@@ -531,6 +531,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開。理由: 11-22 オーナー決定「13 本も差し替える」
 - **観測 (2026-12-22)** 2026-12-22 改訂候補 candidate-20261221T0704Z の P 系 13 件は、販売中の ZIP にひな形を足したもので、地図は境界を替える前の版のまま。この候補を差し替えに使わない (delivery-device-checks の exclusions に記録)。次: 12/30 の価格実験の判定で継続なら、_boundary を build-prefecture-boundary.mts で作り直し (30 日の掃除で消えている)、新しい境界の版にひな形を足して候補を作り直す → 実機確認 → 差し替え。停止なら作り直さずこのカードを閉じる
 - **観測 (2026-12-22)** 2026-12-22 オーナー決定: 12/30 の判定をやめたので、上の「判定で継続なら」の条件は外す。地図の境界の差し替えは売れ行きを待たずに進める。ひな形の追加 (改訂版) は見直しまで足さず、販売中の中身の地図だけを替える。残り: _boundary の作り直し → 13 件の地図の再生成 → 中身の照合 → PowerPoint・Excel の実機確認 → note の添付の差し替え (1 日 10 回まで)
+- **観測 (2026-12-22)** 2026-12-22 地図の作り直し済み: 販売中の 13 件の ZIP から地図の図形だけを e-Stat の国勢調査の境界へ替えた v5-20261222-boundary を作った (.claude/scripts/products/rebuild-sold-pack-maps.ts。2 回作って同じ SHA)。変わったのは PowerPoint の地図スライド・地図の PNG と SVG・SOURCES.csv と LICENSE-ja.txt の境界の 1 行だけで、data.csv・Excel・PDF はバイト単位で同じ (別のスクリプトで 13 件とも照合)。国勢調査の境界は北方領土を含まないので、地図の出典と SOURCES.csv・LICENSE に明記した。置き場は .local/data-packs/_candidates/v5-20261222-boundary と Drive の stats47/データ商品/納品候補/v5-20261222-boundary。残り: ① PowerPoint の実機確認 (P-03・P-12。同じフォルダの 確認手順.md) ② オーナー承認後に note の添付を差し替え (13 件・1 日 10 回まで) ③ 同じ差分で note-pack-deliveries.json の版と SHA・無料部分と商品ページの見本画像の地図を直す
 
 ### [PRODUCT-REFERRAL-MEASURE-01] note の本文リンクに計測用の UTM を付け、商品への送客を販売まで測れるようにする
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run products:sales --workspace=@stats47/product-factory -- validate] [起票:2026-11-03] [領域:商品] [待ち:ログイン]

@@ -40,8 +40,14 @@ export const PREFECTURE_BOUNDARY_SOURCE = {
 
 export const PREFECTURE_BOUNDARY_NOTICE = `${PREFECTURE_BOUNDARY_SOURCE.provider}「${PREFECTURE_BOUNDARY_SOURCE.surveyName}」(${PREFECTURE_BOUNDARY_SOURCE.referenceDate} 時点) を加工して作成`;
 
+/**
+ * 元データに無い範囲の断り書き。2026-12-22 に北海道の shapefile (r2ka01) の範囲が東経 145.82 度 (根室) までで、
+ * 北方領土の図形を含まないことを確かめた。黙って欠けると誤解を招くので、地図と出典に必ず書く。
+ */
+export const PREFECTURE_BOUNDARY_COVERAGE_NOTE = "元の境界データに含まれないため、地図に北方領土は描いていません。";
+
 /** 図の下部に書く短い境界の出典。 */
-export const PREFECTURE_BOUNDARY_SHORT = `境界：e-Stat「${PREFECTURE_BOUNDARY_SOURCE.surveyName}」を加工`;
+export const PREFECTURE_BOUNDARY_SHORT = `境界：e-Stat「${PREFECTURE_BOUNDARY_SOURCE.surveyName}」を加工（北方領土は収録なし）`;
 
 export type PrefectureBoundaryFeature = Feature<Polygon | MultiPolygon, { code: string; name: string }>;
 export type PrefectureBoundary = FeatureCollection<Polygon | MultiPolygon, { code: string; name: string }>;
@@ -70,7 +76,7 @@ export function prefectureBoundarySourceRow(): SourceRow {
     retrievedAt,
     unit: "-",
     transform: PREFECTURE_BOUNDARY_SOURCE.transform,
-    notes: `地図（塗り分け地図の PowerPoint・SVG）の図形にだけ使った境界で、指標の値ではありません。${PREFECTURE_BOUNDARY_SOURCE.provider}の作成物を stats47 が加工しました。国・府省・自治体や e-Stat の公認・推奨を示すものではありません。`,
+    notes: `地図（塗り分け地図の PowerPoint・SVG）の図形にだけ使った境界で、指標の値ではありません。${PREFECTURE_BOUNDARY_COVERAGE_NOTE}${PREFECTURE_BOUNDARY_SOURCE.provider}の作成物を stats47 が加工しました。国・府省・自治体や e-Stat の公認・推奨を示すものではありません。`,
     origin: "estat",
   };
 }

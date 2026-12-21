@@ -1,0 +1,279 @@
+{
+  "version": "v5-20261222-boundary",
+  "packs": [
+    {
+      "id": "P-01",
+      "baseSha256": "d660e1a968a82d4b9073d1e681038ba9ab772f2eda97f1e0b133e2e01935e933",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-01/p-01-v5-20261222-boundary.zip",
+      "sha256": "03f5a1219bc1dbf6df9897941f49ed51d7897b7fa5b9fd79255aacbf29dfb1a6",
+      "bytes": 5107615,
+      "soldBytes": 10208853,
+      "mapSlides": 30,
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "product.xlsx",
+        "data.csv",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-02",
+      "baseSha256": "c67013355f3e07aca14f5989e947ea63f574bae97eea4916b36d687b10467974",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-02/p-02-v5-20261222-boundary.zip",
+      "sha256": "e91b315d9cfff56a9f3c0c536a3ba0c361bc7c53fa0dc3ff050ea119d0a1ab43",
+      "bytes": 4948717,
+      "soldBytes": 10072977,
+      "mapSlides": 30,
+      "primary": "有効求人倍率（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-03",
+      "baseSha256": "4b799e3f4922e079853dab2e4c02fca6e9cf830d19b66b89408559ef07b31ac1",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-03/p-03-v5-20261222-boundary.zip",
+      "sha256": "f4690de6e5ec6afdd66bc5de1b83cba858e1571dffeb3c4bf218861a9dd1de0a",
+      "bytes": 4660487,
+      "soldBytes": 9769834,
+      "mapSlides": 30,
+      "primary": "延べ宿泊者数（2024）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-04",
+      "baseSha256": "d9b9b654d9506084e1170782dd5f99dc7e5655a676a914b9bcca286828d60fc3",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-04/p-04-v5-20261222-boundary.zip",
+      "sha256": "7c84519bc4184c055b8dd9a7b74e9919e8a0ca2eaf70ea248b983e8c62714200",
+      "bytes": 5090210,
+      "soldBytes": 10192410,
+      "mapSlides": 30,
+      "primary": "財政力指数（都道府県財政）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-05",
+      "baseSha256": "530abeb1677f3b768d8067d4428f4d28111b7dd2c16ab4cbf116ba08aa34afd0",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-05/p-05-v5-20261222-boundary.zip",
+      "sha256": "0cb9826d1e3c85a8ee11ff1e93bb2c8e484e50c642c1d4b397fb87679c5ace3f",
+      "bytes": 5631776,
+      "soldBytes": 10734585,
+      "mapSlides": 30,
+      "primary": "医療施設に従事する医師数（人口10万人当たり）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-06",
+      "baseSha256": "fec123fa91cc886e7fc03607b11cca31d78f96dae8dceb499a5476e116630114",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-06/p-06-v5-20261222-boundary.zip",
+      "sha256": "cae8f91aacb7b0bdbcb41763c76e0549852ed948d1a47e06e543fd7cb2537bf5",
+      "bytes": 5611988,
+      "soldBytes": 10729980,
+      "mapSlides": 30,
+      "primary": "高等学校卒業者の進学率（2023）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-07",
+      "baseSha256": "f3d64146d4b59041844b1e1951af36076136cc052a983046991c084307fe40ab",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-07/p-07-v5-20261222-boundary.zip",
+      "sha256": "c929af7a934f9c91b2758ca2e0898bc5cc8ecb2d3ec85ed4d6ad15746617e599",
+      "bytes": 4821471,
+      "soldBytes": 9932503,
+      "mapSlides": 30,
+      "primary": "消費者物価地域差指数（総合）（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-08",
+      "baseSha256": "c8b621732235b120e4985adaa784ad75495eb08dac842aa5e21acd83f6010ccb",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-08/p-08-v5-20261222-boundary.zip",
+      "sha256": "83103b396a3eaf6866add5620f0ebc7c302afa560a89dfa340c3bbeea52dec6e",
+      "bytes": 4798126,
+      "soldBytes": 9903237,
+      "mapSlides": 30,
+      "primary": "商業年間商品販売額（卸売業＋小売業）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-09",
+      "baseSha256": "4077bc2a3098b05f2c3be8469444518cb6b7b1deb5df2978e8578e6e501509a1",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-09/p-09-v5-20261222-boundary.zip",
+      "sha256": "d1fd24c82e8461f4964d74068170873f72ebb61f31eb712965160ee25bf17152",
+      "bytes": 5133534,
+      "soldBytes": 10229618,
+      "mapSlides": 30,
+      "primary": "製造品出荷額等（2023）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-10",
+      "baseSha256": "5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-10/p-10-v5-20261222-boundary.zip",
+      "sha256": "a6addb290d854248d25beb84d409b0b4dbb0819d1c4576df717e52b49eeaad69",
+      "bytes": 5611212,
+      "soldBytes": 10713676,
+      "mapSlides": 30,
+      "primary": "下水道普及率（2012－）（2021）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-11",
+      "baseSha256": "137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-11/p-11-v5-20261222-boundary.zip",
+      "sha256": "46ed88ca65f053bcfbb9282b71e38931d74abcb0533b5927f38a40e921d89e96",
+      "bytes": 4508342,
+      "soldBytes": 9510267,
+      "mapSlides": 28,
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "assets/choropleth-map.svg",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-12",
+      "baseSha256": "833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-12/p-12-v5-20261222-boundary.zip",
+      "sha256": "cd62a5287b69a1a542d0e2cec6bfda2288f0db2f305d9ea2961f09ead0f52b0e",
+      "bytes": 15112860,
+      "soldBytes": 20454473,
+      "mapSlides": 30,
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "assets/choropleth-map.svg",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-14",
+      "baseSha256": "404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary/P-14/p-14-v5-20261222-boundary.zip",
+      "sha256": "647b4608b41a844439bc8f1c88f19f19832b48115f632cffca10b0599c87cd8c",
+      "bytes": 8829051,
+      "soldBytes": 13928692,
+      "mapSlides": 30,
+      "primary": "牛肉消費支出額（都道府県庁所在市の二人以上世帯の年間牛肉消費支出額）（2025）",
+      "changed": [
+        "P-14/product.pptx",
+        "P-14/assets/choropleth-map.png",
+        "P-14/SOURCES.csv",
+        "P-14/LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "P-14/product.xlsx",
+        "P-14/data.csv",
+        "P-14/databook.pdf"
+      ]
+    }
+  ]
+}
