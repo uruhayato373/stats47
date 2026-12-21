@@ -10,6 +10,7 @@
  * exceljs はグラフを書けないので、生成後に DrawingML のグラフ部品 (xl/charts・xl/drawings) を ZIP に足す。
  * グラフの参照範囲は「比較」シートのグラフ用の列で、固定画像ではない。
  */
+import { isPrefectureAreaCode } from "@stats47/area";
 import ExcelJS from "exceljs";
 import JSZip from "jszip";
 
@@ -78,7 +79,7 @@ export function validateSpec(spec: ComparisonSpec): void {
   for (const a of spec.areas) {
     if (typeof a.code !== "string" || !/^\d{5}$/.test(a.code)) throw new Error(`地域コードは5桁の文字列: ${String(a.code)}`);
     if (codes.has(a.code)) throw new Error(`地域コードの重複: ${a.code}`);
-    const isPref = a.code.endsWith("000");
+    const isPref = isPrefectureAreaCode(a.code);
     if (spec.areaUnit === "prefecture" && !isPref) throw new Error(`都道府県の比較に市区町村コード: ${a.code}`);
     if (spec.areaUnit === "municipality" && isPref) throw new Error(`市区町村の比較に都道府県コード: ${a.code}`);
     codes.add(a.code);

@@ -13,6 +13,8 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { parseArgs } from "node:util";
+import { PREFECTURE_COUNT } from "@stats47/area";
+import { codeOf as n03AreaCodeOf } from "@stats47/gis/ward-mode-topology";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectures";
 import { buildComparisonWorkbook, type CellValue, type CompareMetric, type ComparisonSpec } from "../../../packages/product-factory/src/generators/comparison-workbook";
@@ -179,7 +181,7 @@ function figureGuide(): IndexEntry {
   const failures: string[] = [];
   let checks = 0;
   const ids = [...saved.matchAll(/<g id="pref-(\d{5})" data-value="([^"]*)"><rect [^>]*fill="([^"]+)"/g)];
-  checks++; if (ids.length !== 47 || new Set(ids.map((m) => m[1])).size !== 47) failures.push(`県の要素が 47 件で一意でない (${ids.length})`);
+  checks++; if (ids.length !== PREFECTURE_COUNT || new Set(ids.map((m) => m[1])).size !== PREFECTURE_COUNT) failures.push(`県の要素が ${PREFECTURE_COUNT} 件で一意でない (${ids.length})`);
   for (const [, code, val, fill] of ids) {
     checks++;
     const v = byCode.get(code);
@@ -278,7 +280,7 @@ function gisJoin(): IndexEntry {
   const wardsByCity = new Map<string, Set<string>>();
   for (const g of geoms) {
     const p = g.properties;
-    const code = p.N03_007;
+    const code = n03AreaCodeOf(g);
     if (!code) continue;
     const city = p.N03_003 ?? "";
     const ward = p.N03_004 ?? "";

@@ -4,6 +4,8 @@
  * 直せるもの (列名の表記ゆれ・桁区切り・先頭ゼロの欠落) は直して記録し、直せないもの (地域コードの重複・
  * 一覧に無いコード・数値でない値) は変換を止めて行番号つきで返す。欠測と秘匿は 0 にしない。
  */
+import { to2DigitPrefCode, to5DigitPrefCode } from "@stats47/area";
+
 import type { CellValue, CompareArea, CompareMetric } from "./comparison-workbook";
 
 const CODE_HEADERS = ["地域コード", "団体コード", "都道府県コード", "code", "areacode", "area_code"];
@@ -41,9 +43,11 @@ const norm = (h: string) => h.replace(/^\uFEFF/, "").replace(/[\s　]/g, "").toL
 function normalizeCode(raw: string, areaUnit: "prefecture" | "municipality"): string | null {
   const s = raw.replace(/[^\d]/g, "");
   if (!s) return null;
-  if (areaUnit === "prefecture" && s.length <= 2) return `${s.padStart(2, "0")}000`;
+  if (s.length === 5) return s;
   if (s.length === 6) return s.slice(0, 5);
-  if (s.length <= 5) return s.padStart(5, "0");
+  // 先頭ゼロの欠落: 県は 1〜2 桁 (1) と 4 桁 (1000)、市区町村は 4 桁 (1100)。県の部分は共通の変換に任せる
+  if (areaUnit === "prefecture" && (s.length <= 2 || s.length === 4)) return to5DigitPrefCode(s);
+  if (areaUnit === "municipality" && s.length === 4) return `${to2DigitPrefCode(s)}${s.slice(-3)}`;
   return null;
 }
 
