@@ -1,4 +1,4 @@
-import { hasBrokenLine } from '@stats47/gis/mlit-ksj/geometry';
+import { hasBrokenArea, hasBrokenLine } from '@stats47/gis/mlit-ksj/geometry';
 
 import { formatGeoSourceProperty, visibleGeoSourceFields } from './geo-source-properties';
 
@@ -21,10 +21,23 @@ function coordinate([x, y]: Position) {
   return x + ',' + y;
 }
 
-/** 台帳で確認した形と違う地物、異なる2点のない線は書かない。 */
+const ring = (r: Position[]) => `<LinearRing><coordinates>${r.map(coordinate).join(' ')}</coordinates></LinearRing>`;
+const polygon = ([outer, ...holes]: Position[][]) =>
+  `<Polygon><outerBoundaryIs>${ring(outer)}</outerBoundaryIs>${holes.map(h => `<innerBoundaryIs>${ring(h)}</innerBoundaryIs>`).join('')}</Polygon>`;
+const shapeOf = (g: Geometry) => g.type === 'Point' ? 'point' : g.type === 'LineString' || g.type === 'MultiLineString' ? 'line' :
+  g.type === 'Polygon' || g.type === 'MultiPolygon' ? 'area' : undefined;
+
+/** 台帳で確認した形と違う地物、異なる2点のない線、面積のない面は書かない。混在は点と面を地物ごとの形で書く。 */
 function placemarkShape(shape: PointExport['shape'], geometry: Geometry) {
-  if (shape === 'point' && geometry.type === 'Point') return `<Point><coordinates>${coordinate(geometry.coordinates)}</coordinates></Point>`;
-  if (shape === 'line' && (geometry.type === 'LineString' || geometry.type === 'MultiLineString')) {
+  const actual = shapeOf(geometry);
+  if (!actual || (shape !== actual && !(shape === 'mixed' && actual !== 'line'))) throw Error('地物の形を確認できません。');
+  if (geometry.type === 'Point') return `<Point><coordinates>${coordinate(geometry.coordinates)}</coordinates></Point>`;
+  if (geometry.type === 'Polygon' || geometry.type === 'MultiPolygon') {
+    if (hasBrokenArea(geometry)) throw Error('形状を確認できない面を含みます。');
+    const parts = (geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates).map(polygon);
+    return parts.length === 1 ? parts[0] : `<MultiGeometry>${parts.join('')}</MultiGeometry>`;
+  }
+  if (geometry.type === 'LineString' || geometry.type === 'MultiLineString') {
     if (hasBrokenLine(geometry)) throw Error('形状を確認できない線を含みます。');
     const lines = geometry.type === 'LineString' ? [geometry.coordinates] : geometry.coordinates;
     const parts = lines.map(line => `<LineString><tessellate>1</tessellate><coordinates>${line.map(coordinate).join(' ')}</coordinates></LineString>`);
@@ -37,7 +50,9 @@ function placemarkShape(shape: PointExport['shape'], geometry: Geometry) {
 export function buildPointKml(config: PointExport, fields: GeoSourceField[], points: Feature[], matched: number, received: number, excluded = 0) {
   const issue = pointExportIssue(matched, received, points.length);
   if (issue) throw Error(issue);
-  const credit = `国土交通省「国土数値情報（${config.name}）」${config.period} ${config.source} CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ stats47が表示範囲・属性を抽出しKMLに変換。${excluded ? `この区画で形状を確認できない${excluded}件は含みません。` : ''}`;
+  const terms = config.terms === 'cc-by-4.0' ? 'CC BY 4.0 https://creativecommons.org/licenses/by/4.0/' :
+    '国土数値情報利用約款（商用可） https://nlftp.mlit.go.jp/ksj/other/agreement_02.html';
+  const credit = `国土交通省「国土数値情報（${config.name}）」${config.period} ${config.source} ${terms} stats47が表示範囲・属性を抽出しKMLに変換。形は画面表示用のデータから書き出したもので、原典の精度を保証しません。${excluded ? `この区画で形状を確認できない${excluded}件は含みません。` : ''}`;
   const placemarks = points.map(({ geometry, properties }) => {
     if (!geometry || !properties) throw Error('地物の属性を確認できません。');
     const shape = placemarkShape(config.shape, geometry);

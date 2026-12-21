@@ -32,10 +32,23 @@ export function approvedAssets(item:GeoSourceItem,meta:GisDatasetMeta,page?:GeoS
   return {...item,assets:selected,sourceCount:assets.length};
 }
 
+export type KmlShape = 'point' | 'line' | 'area' | 'mixed';
+
+/** 台帳で確認した形と原典の形が一致するときだけ、KML に書く形を決める。repair は原典照合済みの区画だけを配信する。 */
+function kmlShape(checked: string, type: GisDatasetMeta['geometryType']): KmlShape | undefined {
+  if (checked === 'point' && type === 'point') return 'point';
+  if (checked === 'line' && type === 'line') return 'line';
+  if ((checked === 'area' || checked === 'repair') && (type === 'polygon' || type === 'mesh')) return 'area';
+  if (checked === 'mixed' && type === 'mixed') return 'mixed';
+  return undefined;
+}
+
 export interface PointExport {
   id: string;
   /** 保存する地物の形。台帳の形の確認と原典の形が一致したものだけ */
-  shape: 'point' | 'line';
+  shape: KmlShape;
+  /** 出典欄の利用条件。CC BY 4.0 か商用可の旧約款 */
+  terms: 'cc-by-4.0' | 'commercial-ok';
   version: string;
   name: string;
   period: string;
@@ -50,12 +63,11 @@ export function pointExportFor(meta: GisDatasetMeta, content?: GeoSourcePageCont
   if (!content || !plan || !permitsSourceMap(meta,content) || plan.delivery==='web-only' || meta.dataId !== content.dataId ||
       meta.latestVersion !== content.version || plan.reviewedVersion !== content.version ||
       !plan.reviewedAt || !plan.nameField || !content.fields.some(f => f.key === plan.nameField) ||
-      plan.kml !== 'viewport' || plan.rights !== 'verified-cc' ||
-      !((plan.geometry === 'point' && meta.geometryType === 'point') || (plan.geometry === 'line' && meta.geometryType === 'line')) ||
-      meta.license !== 'cc-by-4.0' ||
+      plan.kml !== 'viewport' || !kmlShape(plan.geometry, meta.geometryType) ||
+      !((plan.rights === 'verified-cc' && meta.license === 'cc-by-4.0') || (plan.rights === 'verified-legacy' && meta.license === 'commercial-ok')) ||
       policy.sourcePublication !== 'public-r2-eligible' || !policy.publicStructuredOutputAllowed ||
       !meta.sourcePageUrl?.startsWith('https://nlftp.mlit.go.jp/ksj/')) return;
-  return { id: meta.dataId, shape: plan.geometry === 'line' ? 'line' : 'point', name: meta.name, version: content.version, period: content.period,
+  return { id: meta.dataId, shape: kmlShape(plan.geometry, meta.geometryType)!, terms: meta.license === 'cc-by-4.0' ? 'cc-by-4.0' : 'commercial-ok', name: meta.name, version: content.version, period: content.period,
     source: meta.sourcePageUrl, nameField: plan.nameField, cityField: plan.cityField };
 }
 

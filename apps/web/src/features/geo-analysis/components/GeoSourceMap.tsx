@@ -372,7 +372,7 @@ export function GeoSourceMap({
           <Button type="button" variant="outline" className="min-h-11" disabled={Boolean(issue)} onClick={save}>
             {issue ? '表示範囲のKMLを保存' : `表示範囲の${points.length.toLocaleString('ja-JP')}件をKMLで保存`}
           </Button>
-          <p role="status" className="text-sm">{saveError || issue || `選択した区画で、画面内の${pointExport.shape === 'line' ? '線' : '地点'}と属性を保存します。${view.excluded ? '形状を確認できない地物は含みません。' : ''}パソコンのGoogleマイマップで「インポート」を選び、保存したファイルを開いてください。`}</p>
+          <p role="status" className="text-sm">{saveError || issue || `選択した区画で、画面内の${({ point: '地点', line: '線', area: '区域', mixed: '地点・区域' } as const)[pointExport.shape]}と属性を保存します。${view.excluded ? '形状を確認できない地物は含みません。' : ''}パソコンのGoogleマイマップで「インポート」を選び、保存したファイルを開いてください。`}</p>
         </div>
       )}
       <p className="text-xs leading-relaxed text-muted-foreground">
