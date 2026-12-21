@@ -52,7 +52,8 @@ describe("事業戦略 §5 のゲート表", () => {
     expect(by["B2B基盤"].state).toBe("no-source");
     // 現物の表と記録を読めて、画面の外の判定関数の結果が出る (値は週で変わるので状態は固定しない)
     expect(by["トラフィック拡大"].note).toMatch(/^\d{4}-W\d{2}: /);
-    expect(by["商品横展開"].note).toMatch(/^pilot \d+ 件/);
+    // pilot が全件取りやめになった週は判定元なし (judgeProductExpansionGate の正規の出力)
+    expect(by["商品横展開"].note).toMatch(/^pilot \d+ 件|^実験の台帳に pilot が無い$/);
   });
 
   it("トラフィック拡大と商品横展開は、画面の外の判定関数の状態と理由をそのまま写す", () => {
