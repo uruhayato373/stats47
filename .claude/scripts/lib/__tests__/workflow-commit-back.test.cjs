@@ -260,49 +260,196 @@ for (const workflow of BLOG_WRITEBACK_WORKFLOWS) {
   });
 }
 
-test('sync-snapshots: ページの索引を作り直した後に指標の逆引きも作り直し、逆引きだけの差分も develop へ書き戻す', () => {
-  const doc = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, 'sync-snapshots.yml'), 'utf8'));
-  const steps = doc.jobs['sync-ranking-keys'].steps;
-  const regenerate = steps.find((s) => String(s.name).includes('Regenerate known')).run;
+// ── 公開の一覧の作り直し (sync-ranking-keys.yml) ─────────────────────────────────────────
+// 工程は呼び出し専用の sync-ranking-keys.yml だけに置き、sync-snapshots.yml (手動の同期) と data-refresh.yml
+// (定義のリリース後の自動の取り込み) が呼ぶ。2026-12-20 は data-refresh の後に呼ぶ経路が無く、新しい指標 188 件が
+// 410 のまま残ったのでセッションが手で回した (9f4e6a775)。
+const RANKING_KEYS_WORKFLOW = 'sync-ranking-keys.yml';
+const RANKING_KEY_FILES = [
+  'packages/ranking/src/config/known-ranking-keys.ts',
+  'apps/web/src/config/sitemap-ranking-keys.ts',
+  'apps/web/src/config/sitemap-ranking-lastmod.ts',
+  TAG_KEYS,
+  UNPUBLISHED_SLUGS,
+  SITEMAP_BLOG,
+];
+const EXPANSION_QUEUE = 'data/estat/expansion-queue.json';
+const SURVEY_PROMINENCE = 'packages/data-configs/src/prominence/survey-prominence.generated.ts';
+const RANKING_KEYS_FIXTURE_FILES = [
+  ...RANKING_KEY_FILES,
+  BLOG_LEDGER,
+  ...CONTENT_INDEX,
+  'packages/data-configs/src/prominence/ranking-prominence.generated.ts',
+  SURVEY_PROMINENCE,
+  EXPANSION_QUEUE,
+  METRIC_INDEX,
+];
+const DEFER_BRANCH = 'chore/ranking-keys-deferred';
+
+function rankingKeysSteps() {
+  const doc = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, RANKING_KEYS_WORKFLOW), 'utf8'));
+  return doc.jobs['sync-ranking-keys'].steps;
+}
+
+// gh は呼び出しを記録するだけにする。release PR (develop→main) の一覧だけ RELEASE_PRS_STUB を返し、
+// 件数の問い合わせ (--jq length) には 0 を返す。
+const GH_STUB = `
+gh() {
+  printf 'gh %s\\n' "$*" >> "$CALL_LOG"
+  case "$1 $2" in
+    'pr list')
+      case "$*" in
+        *'--head develop'*) printf '%s' "\${RELEASE_PRS_STUB:-}" ;;
+        *'--jq length'*) echo 0 ;;
+      esac
+      ;;
+    'pr create'|'pr close') ;;
+    *) return 98 ;;
+  esac
+}
+`;
+
+function runRankingKeysRecord(edit, extraEnv = {}) {
+  const fixture = makeWritebackFixture(RANKING_KEYS_FIXTURE_FILES);
+  edit(fixture.work);
+  fs.writeFileSync(path.join(fixture.dir, 'summary'), '');
+  fs.writeFileSync(path.join(fixture.dir, 'calls'), '');
+  const record = rankingKeysSteps().find((s) => String(s.name).includes('Record keys on develop'));
+  const before = fixture.originHead();
+  const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', GH_STUB + record.run], {
+    cwd: fixture.work,
+    encoding: 'utf8',
+    env: isolatedGitEnv({
+      GITHUB_STEP_SUMMARY: path.join(fixture.dir, 'summary'),
+      CALL_LOG: path.join(fixture.dir, 'calls'),
+      ...extraEnv,
+    }),
+  });
+  const originGit = (...args) =>
+    spawnSync('git', args, { cwd: path.join(fixture.dir, 'origin.git'), encoding: 'utf8', env: isolatedGitEnv() });
+  return {
+    fixture,
+    before,
+    output: result.stdout + result.stderr,
+    status: result.status,
+    calls: fs.readFileSync(path.join(fixture.dir, 'calls'), 'utf8'),
+    summary: fs.readFileSync(path.join(fixture.dir, 'summary'), 'utf8'),
+    branchFiles: (branch) => {
+      const r = originGit('show', '--name-only', '--format=', branch);
+      return r.status === 0 ? r.stdout.split('\n').filter(Boolean).sort() : null;
+    },
+  };
+}
+
+test('sync-ranking-keys: ページの索引を作り直した後に指標の逆引きも作り直し、展開のキューは KNOWN の後で作る', () => {
+  const regenerate = rankingKeysSteps().find((s) => String(s.name).includes('Regenerate known')).run;
   const contentSyncAt = regenerate.indexOf('npm run content:sync -- --from-r2');
   assert.ok(contentSyncAt >= 0, 'content:sync が無い');
   assert.ok(
     regenerate.indexOf('npm run metrics:build-index') > contentSyncAt,
     'ページの索引を作り直した後に metrics:build-index を呼んでいない (記事の指標が変わった回の後で metrics:check が落ちる)'
   );
+  const knownAt = regenerate.indexOf('scripts/generate-known-ranking-keys.ts');
+  const queueAt = regenerate.indexOf('node .claude/scripts/estat/build-expansion-queue.mjs');
+  assert.ok(knownAt >= 0, 'generate-known-ranking-keys が無い');
+  assert.ok(queueAt > knownAt, '展開のキューは KNOWN を読むので、KNOWN を作り直した後に作る (前だと公開済みにならない)');
+  assert.ok(
+    regenerate.indexOf('scripts/generate-ranking-prominence.ts') > knownAt,
+    '掲載の重みは KNOWN の件数から数えるので KNOWN の後に作る'
+  );
+});
 
-  const keyFiles = [
-    'packages/ranking/src/config/known-ranking-keys.ts',
-    'apps/web/src/config/sitemap-ranking-keys.ts',
-    'apps/web/src/config/sitemap-ranking-lastmod.ts',
-    TAG_KEYS,
-    UNPUBLISHED_SLUGS,
-    SITEMAP_BLOG,
-  ];
-  const fixture = makeWritebackFixture([
-    ...keyFiles,
-    BLOG_LEDGER,
-    ...CONTENT_INDEX,
-    'packages/data-configs/src/prominence/ranking-prominence.generated.ts',
-    METRIC_INDEX,
-  ]);
+test('sync-ranking-keys: キーでない派生 (逆引き・掲載の重み (survey)・展開のキュー) だけの差分も develop へ書き戻す。キューの generatedAt だけなら書かない', () => {
+  const run = runRankingKeysRecord((work) => {
+    fs.appendFileSync(path.join(work, METRIC_INDEX), '逆引きを作り直した\n');
+    fs.appendFileSync(path.join(work, SURVEY_PROMINENCE), '調査の重みを作り直した\n');
+    fs.appendFileSync(path.join(work, EXPANSION_QUEUE), '"status": "published"\n');
+  });
+  const onlyDate = runRankingKeysRecord((work) =>
+    fs.appendFileSync(path.join(work, EXPANSION_QUEUE), ' "generatedAt": "2026-12-21T00:00:00.000Z",\n')
+  );
   try {
-    const before = fixture.originHead();
-    fs.appendFileSync(path.join(fixture.work, METRIC_INDEX), '逆引きを作り直した\n');
-    fs.writeFileSync(path.join(fixture.dir, 'summary'), '');
-    const record = steps.find((s) => String(s.name).includes('Record keys on develop'));
-    const result = spawnSync('bash', ['-e', '-c', record.run], {
-      cwd: fixture.work,
-      encoding: 'utf8',
-      env: isolatedGitEnv({ GITHUB_STEP_SUMMARY: path.join(fixture.dir, 'summary') }),
-    });
-    const output = result.stdout + result.stderr;
-    assert.equal(result.status, 0, output);
-    assert.notEqual(fixture.originHead(), before, `逆引きだけの差分が書き戻されていない\n${output}`);
-    assert.deepEqual(fixture.pushedFiles(), [METRIC_INDEX], output);
+    assert.equal(run.status, 0, run.output);
+    assert.notEqual(run.fixture.originHead(), run.before, `派生だけの差分が書き戻されていない\n${run.output}`);
+    assert.deepEqual(run.fixture.pushedFiles(), [EXPANSION_QUEUE, METRIC_INDEX, SURVEY_PROMINENCE].sort(), run.output);
+    assert.match(run.calls, /gh pr list --base main --head develop --state open/, '書く前に release PR の有無を見ていない');
+    assert.doesNotMatch(run.calls, /gh pr create/, run.calls);
+    assert.equal(onlyDate.status, 0, onlyDate.output);
+    assert.equal(onlyDate.fixture.originHead(), onlyDate.before, `generatedAt だけの差分で記録した\n${onlyDate.output}`);
   } finally {
-    fs.rmSync(fixture.dir, { recursive: true, force: true });
+    fs.rmSync(run.fixture.dir, { recursive: true, force: true });
+    fs.rmSync(onlyDate.fixture.dir, { recursive: true, force: true });
   }
+});
+
+test('sync-ranking-keys: release PR が開いていれば develop の先頭を奪わず、develop 宛ての PR へ退避する', () => {
+  const run = runRankingKeysRecord(
+    (work) => fs.appendFileSync(path.join(work, RANKING_KEY_FILES[0]), '  "new-metric",\n'),
+    { RELEASE_PRS_STUB: '#1468' }
+  );
+  try {
+    assert.equal(run.status, 0, run.output);
+    assert.equal(run.fixture.originHead(), run.before, `release PR が開いているのに develop へ push した\n${run.output}`);
+    assert.deepEqual(run.branchFiles(DEFER_BRANCH), [RANKING_KEY_FILES[0]], run.output);
+    assert.match(run.calls, new RegExp(`gh pr create --base develop --head ${DEFER_BRANCH}`), run.calls);
+    assert.doesNotMatch(run.calls, /gh pr create --base main/, '退避は本番宛ての PR にしない');
+    assert.match(run.summary, /#1468/, '退避した理由を Step Summary に出す');
+  } finally {
+    fs.rmSync(run.fixture.dir, { recursive: true, force: true });
+  }
+});
+
+test('sync-ranking-keys: 工程は 1 か所だけに置き、sync-snapshots と data-refresh が同じ定義を呼ぶ', () => {
+  const reusable = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, RANKING_KEYS_WORKFLOW), 'utf8'));
+  assert.deepEqual(Object.keys(reusable.on), ['workflow_call'], '呼び出し専用にする (単独で走らせると r2-write の排他の外で R2 に書く)');
+  assert.equal(reusable.concurrency, undefined, '呼び元の r2-write と競合するので concurrency を書かない');
+  for (const job of Object.values(reusable.jobs)) assert.equal(job.concurrency, undefined);
+  // 呼び元の job が渡す権限と同じ (呼ばれた側は広げられない)。Issue は誰も見ていない機械の起動の失敗だけに立てる
+  assert.deepEqual(reusable.permissions, { contents: 'write', 'pull-requests': 'write', issues: 'write' });
+  const alert = reusable.jobs['sync-ranking-keys'].steps.at(-1);
+  assert.match(alert.if, /^failure\(\) && \(github\.event_name != 'workflow_dispatch' \|\| github\.actor == 'github-actions\[bot\]'\)$/);
+  assert.match(alert.run, /--label "data-refresh-alert,auto-generated"/);
+
+  // 生成器を直接呼ぶ workflow はこの 1 本だけ (写しを作ると片方だけ直す)
+  const generators = /generate-known-ranking-keys\.ts|build-sitemap-ranking-keys\.cjs|build-expansion-queue\.mjs/;
+  const copies = loadWorkflows()
+    .filter(({ file }) => file !== RANKING_KEYS_WORKFLOW)
+    .filter(({ file }) => {
+      const text = fs.readFileSync(path.join(WORKFLOW_DIR, file), 'utf8');
+      return text.split('\n').some((line) => !line.trim().startsWith('#') && generators.test(line) && !/fetch-metrics-weekly/.test(file));
+    })
+    .map(({ file }) => file);
+  assert.deepEqual(copies, [], '公開の一覧の生成を sync-ranking-keys.yml 以外に写している');
+
+  const callers = {
+    'sync-snapshots.yml': { needs: 'sync' },
+    'data-refresh.yml': { needs: 'refresh' },
+  };
+  for (const [file, { needs }] of Object.entries(callers)) {
+    const doc = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, file), 'utf8'));
+    const job = doc.jobs['sync-ranking-keys'];
+    assert.ok(job, `${file} に sync-ranking-keys の呼び出しが無い`);
+    assert.equal(job.uses, `./.github/workflows/${RANKING_KEYS_WORKFLOW}`, file);
+    assert.equal(job.needs, needs, `${file}: R2 へ item.json を書いた job の後に呼ぶ`);
+    assert.deepEqual(job.permissions, { contents: 'write', 'pull-requests': 'write', issues: 'write' }, file);
+    assert.match(job.with.cloudflare_account_id, /vars\.CLOUDFLARE_ACCOUNT_ID/, file);
+    assert.deepEqual(Object.keys(job.secrets).sort(), ['CLOUDFLARE_R2_ACCESS_KEY_ID', 'CLOUDFLARE_R2_SECRET_ACCESS_KEY'], file);
+    assert.equal(doc.concurrency.group, 'r2-write', `${file}: 呼ばれた job の R2 の書き込みは呼び元の r2-write の中で走る`);
+  }
+});
+
+test('data-refresh: item.json を書いた run (scope all / ranking・dry_run でない・skip でない) の後だけ公開の一覧を作り直す', () => {
+  const doc = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, 'data-refresh.yml'), 'utf8'));
+  const outputs = doc.jobs.refresh.outputs;
+  assert.equal(outputs.skip, '${{ steps.resolve.outputs.skip }}');
+  assert.equal(outputs.dry_run, '${{ steps.resolve.outputs.dry_run }}');
+  assert.equal(outputs.snapshot_scope, '${{ steps.scope.outputs.snapshot_scope }}');
+  const cond = doc.jobs['sync-ranking-keys'].if;
+  assert.match(cond, /needs\.refresh\.outputs\.skip != 'true'/);
+  assert.match(cond, /needs\.refresh\.outputs\.dry_run != 'true'/);
+  assert.match(cond, /snapshot_scope == 'all'/);
+  assert.match(cond, /snapshot_scope == 'ranking'/);
+  assert.doesNotMatch(cond, /municipality|always\(\)|failure\(\)/, '都道府県の item.json を書かない run や、取り込みが赤の run では作り直さない');
 });
 
 function loadWorkflows() {

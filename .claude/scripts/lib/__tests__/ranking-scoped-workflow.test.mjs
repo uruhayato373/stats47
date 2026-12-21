@@ -18,7 +18,9 @@ const generation = step(sync, "sync", "Regenerate snapshots").run;
 const imageGeneration = step(images, "generate", "Generate images").run;
 const imageScopeStep = step(sync, "sync", "Validate explicit ranking image scope");
 const imageScopeValidation = imageScopeStep?.run ?? "";
-const syncImageStep = step(sync, "sync-ranking-keys", "Generate changed ranking OGP");
+// 公開の一覧の作り直しは呼び出し専用の sync-ranking-keys.yml にある。sync-snapshots は画像の対象キーを with で渡す
+const rankingKeys = readWorkflow("sync-ranking-keys");
+const syncImageStep = step(rankingKeys, "sync-ranking-keys", "Generate changed ranking OGP");
 
 function run(script, overrides = {}, fixture = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "ranking-scope-test-"));
@@ -164,6 +166,7 @@ test("image-only scope is distinct and validated before staging or any snapshot 
   assert.equal(imageScopeStep.env.RANKING_KEYS, "${{ inputs.ranking_image_keys }}");
   assert.equal(imageScopeStep.env.SNAPSHOT_TASK, "${{ inputs.only }}");
   assert.equal(syncImageStep.env.RANKING_KEYS, "${{ inputs.ranking_image_keys }}");
+  assert.equal(sync.jobs["sync-ranking-keys"].with.ranking_image_keys, "${{ inputs.ranking_image_keys }}");
   assert.equal(step(sync, "sync", "Regenerate snapshots").env.RANKING_KEYS, "${{ inputs.ranking_keys }}");
   const steps = sync.jobs.sync.steps;
   assert.ok(steps.indexOf(imageScopeStep) < steps.indexOf(step(sync, "sync", "Stage area specialty")));
