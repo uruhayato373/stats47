@@ -1643,7 +1643,7 @@
       "version": "24",
       "rollout": {
         "wave": 5,
-        "rights": "conditions",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -1952,8 +1952,8 @@
         "repairVersion": "24",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "24",
-        "delivery": "hold",
-        "basis": "2024年度はCC BY 4.0に加えて各都道府県の条件が適用されます。地域別の確認が終わるまで地図の再配信は保留しています。"
+        "delivery": "web-only",
+        "basis": "2024年度版の個別ページでCC BY 4.0を確認し、北海道（01_10）だけを表示します。2026-12-21時点で北海道向けの個別条件は掲載されていません。浸水の想定を示す参考表示で、個別の土地の安全性を示しません。"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "河川ごとの洪水浸水想定区域を、河川名・想定の種類と併せて確認できます。",
