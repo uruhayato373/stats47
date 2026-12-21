@@ -49,6 +49,7 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** メンバー特典マガジン「公務員AIノート｜メンバー特典マガジン」(https://note.com/stats47/m/mfe0fab2606eb) を作り、有料記事5本 (n1e72ba0b4a43・nc5a1358141a5・n347f923606f1・n527e817995e9・n20299fc77b17) を入れて掲示板プランに紐付けた (オーナー保存済み)。マガジン数の上限のため、記事0本・購入者0人だった D3.js 配色の有料マガジンを作り替えた (新規購入は停止・D3.js 配色の販売はやめた)。台帳のキー product-d3-colors は note のマガジン ID とリンクカードの台帳に結ぶため据え置き、名前と説明を直した。data/ogp/link-card-rollout.json の magazine:product-d3-colors は旧 D3 のカード画像のままで、リンクカードの設計 (link-card-design.ts) も D3 の文面。このマガジンへのリンクカードを使うときに作り直す。旧公務員マガジン2つの販売継続は未決
 - **観測 (2026-12-21)** 旧公務員マガジン2つ (m512ad7023815・m1b836e4c8dce) は購入者0のまま 2026-12-21 に note 上で削除 (記事は単品で残る)。magazines.json の noteUrl とリンクカード台帳の pageUrl を null・not-published にした (キーは記事台帳の系列として据え置き)。旧マガジンを案内する本文は20本、差し替え文は .local/note-membership/koumuin-ai/old-magazine-link-replacements.md (Drive にも写し)。note の本文編集は本人
 - **観測 (2026-12-21)** 旧マガジン案内の差し替え (記事20本) はメンバーシップの公開後に回す (本人判断: 未公開のメンバーシップを埋め込むとカードが note の汎用画像・説明になり、リンク先も読者に見えないため)。公開後の手順: 旧マガジン案内の差し替え一覧.md に沿って20本を書き換えて更新する。カードは note エディタの「＋ → 埋め込み」で https://note.com/stats47/membership を入れる (URL を打って Enter ではカードにならない)。n455ec72c5d62 (Claude Code とは何か) は note 上に未公開の下書きの変更が残っている: 末尾の A の文は差し替え済みで、カードの代わりにメンバーシップの URL がリンクの段落で入っている。公開後はこのリンクの段落をカードに替えてから更新する
+- **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi・空白抜き約3,000字) を台帳に draft で登録し private R2 へ保存。【本人が書き足す】1か所あり。カバーは紺×緑・ロボットなしの新カテゴリ方針 NCP-009 (membership) で生成し、候補 (NCI-00520) を private R2 に登録 (採用は管理画面 /channel/note/covers で本人)。写しは Drive の note-membership/公務員AIノート/限定記事_第1回/
 
 ## 🟡 中 — 2〜3ヶ月以内
 

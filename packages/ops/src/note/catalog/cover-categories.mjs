@@ -9,6 +9,7 @@ export const NOTE_COVER_CATEGORIES = [
   { key: 'dataset-geo', label: 'データセット・Geo' },
   { key: 'practitioner', label: '自治体実務' },
   { key: 'palette', label: '配色・可視化' },
+  { key: 'membership', label: '公務員AIノート' },
 ];
 
 
@@ -43,6 +44,8 @@ export function noteCoverCategory(article) {
   if (PALETTE_KEYS.has(article.key)) return 'palette';
   // 操作手順の連載 (H シリーズ・2026-10-17): KML 記事と同じく、本文に即した資料・作業道具を描く
   if (article.vertical.startsWith('koumuin') || PRACTITIONER_KEYS.has(article.key) || article.key.startsWith('h-howto-')) return 'practitioner';
+  // 公務員AIノートの限定記事は紺×緑のシリーズの方針 (NCP-009)。上の個別指定 (PRACTITIONER_KEYS) が先に効く
+  if (article.vertical === 'membership') return 'membership';
   if (/[？?]\s*1位は/.test(article.title)) return 'ranking-question';
   if (/ランキング|格差|1位|トップ|最下位|ワースト|全国|救急車を最も呼ぶ|教育費、和歌山は/.test(article.title))
     return 'ranking-story';
