@@ -1,5 +1,6 @@
 /** 版・許諾・実装と巡回結果をその都度突合する。公開済みの自己申告欄は持たない。 */
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
+import { R2_PUBLIC_ORIGIN } from '@stats47/r2-storage/keys';
 
 import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
 import { datasetJson, pointExportFor } from '../src/features/geo-analysis/lib/geo-source-publication';
@@ -102,7 +103,7 @@ async function main(browser?: Browser) {
 async function verifyR2() {
   const { createHash } = await import('node:crypto');
   const { gunzipSync } = await import('node:zlib');
-  const origin = process.env.R2_PUBLIC_FETCH_URL ?? 'https://storage.stats47.jp';
+  const origin = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_ORIGIN;
   const jobs = pages.filter(p => (!only || p.dataId === only) && p.rollout.repairs?.length).flatMap(p =>
     p.rollout.repairs!.flatMap(a => a.files.map(f => ({ id: p.dataId, held: p.rollout.delivery === 'hold', ...f }))));
   const rows = new Map<string, { held: boolean; ok: number; missing: number; mismatch: number; sample: string[] }>();
