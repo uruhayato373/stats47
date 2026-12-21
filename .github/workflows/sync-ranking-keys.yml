@@ -274,6 +274,8 @@ jobs:
           CALLER: ${{ github.workflow }}
         run: |
           TITLE="[Data Refresh Alert] 公開の一覧 (KNOWN / sitemap) の作り直しが失敗した"
+          # 本文のバッククォートは Markdown のコード表記で、展開させない
+          # shellcheck disable=SC2016
           BODY=$(printf '## 公開の一覧の作り直しが失敗した (%s)\n\n- run: %s\n- 呼び元: %s\n\nR2 の値と item.json は入っているが、既知キー・sitemap が古いままなので、新しい指標は本番で 410 のまま残る。\n\n### 再実行\n\n原因を直したあと `gh workflow run sync-snapshots.yml -f only=ranking-items` で同じ工程を走らせる。\n\n正典: .claude/rules/metric-config-standards.md「取り込みの確かめと反映」\n' "$(date -u +%Y-%m-%d)" "$RUN_URL" "$CALLER")
           gh label create data-refresh-alert --description "e-Stat → R2 更新の失敗" --color "b60205" --force 2>/dev/null || true
           EXISTING=$(gh issue list --state open --label data-refresh-alert --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
