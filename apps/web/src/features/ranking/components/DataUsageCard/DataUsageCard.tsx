@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 import { Button, buttonVariants } from "@stats47/components/atoms/ui/button";
+import { CAPITAL_CITY_SCOPE, PREFECTURE_SCOPE, type RankingAreaScope } from "@stats47/ranking";
 import { Download } from "lucide-react";
 
 import { SurfaceCard } from "@/components/surface";
@@ -47,6 +48,11 @@ interface DataUsageCardProps {
   hasAllBases?: boolean;
   /** 17 分類。「業務の資料」と答えた人に、その分野のデータ集を案内するために使う */
   categoryKey?: string | null;
+  /**
+   * 47 行が県の値か県庁所在市の値か。表・地図と同じ定義から案内の文を決める。
+   * 家計調査の CSV は県庁所在市の値なのに「47都道府県」と書いていた (2026-12-21 KAKEI-AREA-LABEL-01)
+   */
+  areaScope?: RankingAreaScope;
 }
 
 export function DataUsageCard({
@@ -55,7 +61,9 @@ export function DataUsageCard({
   normalizationType,
   hasAllBases,
   categoryKey,
+  areaScope = PREFECTURE_SCOPE,
 }: DataUsageCardProps) {
+  const isCapitalCity = areaScope.name === CAPITAL_CITY_SCOPE.name;
   const workProduct = findDataProductForRanking(rankingKey, categoryKey);
   const [survey, setSurvey] = useState<SurveyState>("hidden");
   const [answer, setAnswer] = useState<CsvDownloadPurpose | null>(null);
@@ -81,7 +89,7 @@ export function DataUsageCard({
         <div className="min-w-0 flex-1">
           <h2 className="text-sm font-semibold text-primary">このデータを使う</h2>
           <p className="mt-0.5 text-sm text-muted-foreground">
-            47都道府県{yearText ? ` × ${yearText}` : "の"}データをCSVでダウンロード。クレジット表記すれば無料で商用利用できます。
+            {isCapitalCity ? "47県庁所在市（東京都は区部）" : "47都道府県"}{yearText ? ` × ${yearText}` : "の"}データをCSVでダウンロード。クレジット表記すれば無料で商用利用できます。
           </p>
         </div>
         <a href={href} onClick={() => {
@@ -93,7 +101,7 @@ export function DataUsageCard({
           </a>
       </div>
       <p className="mt-2 text-xs text-muted-foreground">
-        地図用（最新年・都道府県の塗り分け）:{" "}
+        {isCapitalCity ? "地図用（最新年・県庁所在市の値で都道府県を塗り分け）" : "地図用（最新年・都道府県の塗り分け）"}:{" "}
         {MAP_FORMATS.map((m, i) => (
           <span key={m.format}>
             {i > 0 && " / "}

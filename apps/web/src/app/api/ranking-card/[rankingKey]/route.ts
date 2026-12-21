@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 import { isCapitalCityValueMetric } from "@stats47/data-configs/provenance";
 import { METRICS_REGISTRY } from "@stats47/data-configs/registry";
-import { buildFeaturedTopRows } from "@stats47/ranking";
+import { buildFeaturedTopRows, CAPITAL_CITY_SCOPE } from "@stats47/ranking";
 import { readRankingItemFromR2, readRankingValuesFromR2 } from "@stats47/ranking/server";
 import { isOk } from "@stats47/types";
 import { generateRankingThumbnailMapSvg } from "@stats47/visualization/server";
@@ -42,9 +42,8 @@ export async function GET(
     const values = isOk(valuesResult) ? valuesResult.data : [];
     // 上位の行はランキングのページの表と同じ単位・桁で書く (注目のランキングのカードと同じ関数)。地図の色は元の値で決める
     const metric = METRICS_REGISTRY[rankingKey];
-    const top = buildFeaturedTopRows(item, values, {
-      capitalCities: metric ? isCapitalCityValueMetric(metric, METRICS_REGISTRY) : false,
-    });
+    const capitalCities = metric ? isCapitalCityValueMetric(metric, METRICS_REGISTRY) : false;
+    const top = buildFeaturedTopRows(item, values, { capitalCities });
     if (!top) {
       return NextResponse.json(null, { headers: NO_STORE_CACHE_HEADERS });
     }
@@ -65,6 +64,8 @@ export async function GET(
       yearName: item.latestYear?.yearName ?? `${yearCode}年`,
       top: top.rows,
       mapSvg,
+      // 行の名前が県庁所在市なら「上位3市」と数える (行の名前と見出しを同じ判定から出す)
+      topAreaNoun: capitalCities ? CAPITAL_CITY_SCOPE.countNoun : "県",
     };
     return NextResponse.json(body, { headers: PUBLIC_DATA_CACHE_HEADERS });
   } catch {

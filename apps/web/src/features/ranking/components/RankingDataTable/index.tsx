@@ -9,7 +9,7 @@ import { isPrefectureAreaCode } from "@stats47/area/area-code";
 import { DataTable, cn, ChartPanel } from "@stats47/components";
 import { hrefFor } from "@stats47/data-configs/content/href";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
-import { PREFECTURE_SCOPE, type RankingAreaScope, type RankingItem, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
+import { CAPITAL_CITY_SCOPE, PREFECTURE_SCOPE, type RankingAreaScope, type RankingItem, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
 import { ColumnDef } from "@tanstack/react-table";
 import { Table as TableIcon } from "lucide-react";
 
@@ -101,6 +101,7 @@ export function RankingDataTable({
     [processedData],
   );
   const precision = valueDisplay?.precision ?? dataPrecision;
+  const isCapitalCityScope = areaScope.name === CAPITAL_CITY_SCOPE.name;
 
   const columns = useMemo<ColumnDef<RankingDataRow>[]>(
     () => [
@@ -134,6 +135,24 @@ export function RankingDataTable({
         meta: { width: `${RANKING_TABLE_COLUMN_WIDTHS.areaName}px` },
         cell: ({ row }) => {
           const { areaCode, areaName } = row.original;
+          // 県庁所在市の値の行は名前が「福島市」で、県のページへ飛ばすと名前と行き先が食い違う。
+          // 名前は順位と同じく詳細パネルを開き、県全体へはパネルの「〇〇県のデータブック」から行く (KAKEI-AREA-LABEL-01)
+          if (isCapitalCityScope && isPrefectureAreaCode(areaCode)) {
+            if (!onSelectArea) return <div className="font-medium">{areaName}</div>;
+            return (
+              <button
+                type="button"
+                className="min-h-9 text-left font-medium underline decoration-dotted underline-offset-4 hover:text-primary"
+                aria-label={`${areaName}の詳細を開く`}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  onSelectArea(areaCode);
+                }}
+              >
+                {areaName}
+              </button>
+            );
+          }
           if (isPrefectureAreaCode(areaCode)) {
             return (
               <Link
@@ -181,7 +200,7 @@ export function RankingDataTable({
         },
       },
     ],
-    [rankingItem, processedData, precision, onSelectArea, valueDisplay, areaScope.name]
+    [rankingItem, processedData, precision, onSelectArea, valueDisplay, areaScope.name, isCapitalCityScope]
   );
 
   if (!rankingValues || processedData.length === 0) {

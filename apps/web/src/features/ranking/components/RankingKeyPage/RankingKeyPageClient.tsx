@@ -254,6 +254,7 @@ export function RankingKeyPageClient({
                         normalizationType={normalizationType}
                         dataNote={dataNote}
                         definitionDetail={definitionDetail}
+                        areaScope={areaScope}
                         sections={sections}
                     />
                 </PanelGrid>
