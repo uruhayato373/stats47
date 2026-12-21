@@ -8,7 +8,7 @@
     "schemaVersion": { "const": 1 },
     "description": { "type": "string" },
     "exclusions": {
-      "description": "販売添付の差し替え・新規登録をしないと運営者が決めた候補。実機確認の対象から外す",
+      "description": "公開に使わない候補 (運営者が差し替え・登録をしないと決めた、または候補に不備がある)。実機確認の対象から外す。作り直した候補を確認するときは行を消す",
       "type": "array",
       "items": {
         "type": "object",
