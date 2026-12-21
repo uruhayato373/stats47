@@ -662,6 +662,7 @@ export const DATASETS = [
     refs: [
       { field: "packs.*.licenseId", to: "products.licenses", key: "licenses.$keys" },
       { field: "packs.*.datasets[]", to: "products.pack-datasets", key: "key" },
+      { field: "packs.*.components[].productId", to: "products.landings", key: "productId" },
     ],
   }),
   d("products.pack-datasets", "data/products/packs/datasets/{name}.json", "evidence", "product", "data", "商品に焼く基準年固定の実データ (1 指標 1 ファイル。ファイル名と key は R2 の app/ranking/<key>/values.json の指標キー。47 県の値と手で書いた出典の行。正規化の前の入力)。読み込みは packages/product-factory/src/data/datasets/<key>.ts (正規化と export の組み立て)", {
@@ -743,6 +744,18 @@ export const DATASETS = [
   d("products.landing-evidence", "data/products/landing-evidence/{name}.json", "evidence", "product", "data", "固定納品由来の作成例・共通画像型・画像SHA・収録形式。観測値は保存しない", {
     schema: "config/schema/products.landing-evidence.schema.json",
     refs: [{ field: "sourceArticle.articleKey", to: "note.articles", key: "articles[].key" }],
+  }),
+  d("products.pack-designs", "data/products/pack-designs.json", "ledger", "product", "data", "販売中のデータ商品の商品設計 (用途・販売版で未確認の記載・不足機能・形式の適否・工数の仮定・優先順位・共通Excelの適用)。収録物は products.landing-evidence から読み、写さない。DATA-PACK-ROLLOUT-01 PHASE 2。読む画面は管理画面 /product/ledger#rollout", {
+    schema: "config/schema/products.pack-designs.schema.json",
+    refs: [{ field: "designs[].productId", to: "products.landings", key: "productId" }],
+  }),
+  d("products.rollout-evidence", "data/products/rollout-evidence.json", "evidence", "product", "data", "データ商品の非公開試作・原稿・導線の検査記録 (検査スクリプト .claude/scripts/products/verify-data-pack-rollout.mjs が作る派生の証跡。生成物の置き場・SHA・検算件数・未確認の項目。生成物の実体は git 外の .local/)。手で書かない", {
+    schema: "config/schema/products.rollout-evidence.schema.json",
+  }),
+  d("products.ranking-guidance", "data/products/ranking-guidance.json", "ledger", "product", "data", "ランキングの既存の商品案内を、問いと作成例への案内に差し替える試作 (先行は最大1商品。enabled=false の間は既定表示を変えない。公開は承認の記録が要る)。読み込みは apps/web/src/features/products/lib/ranking-guidance.ts。DATA-PACK-SALES-PLAN-01", {
+    schema: "config/schema/products.ranking-guidance.schema.json",
+    refs: [{ field: "pilots[].productId", to: "products.landings", key: "productId" },
+      { field: "pilots[].exampleId", to: "products.landings", key: "examples[].id" }],
   }),
   d("products.standalone-note", "data/products/standalone-note-products.json", "master", "product", "data", "商品ファクトリー外の商品IDとnote記事の対応。説明は共通LP台帳、公開状態・正式名・価格は記事台帳", {
     schema: "config/schema/products.standalone-note.schema.json",

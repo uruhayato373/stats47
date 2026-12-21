@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "pilots": [
+    {
+      "productId": "MUNI-MANUFACTURING",
+      "exampleId": "industry-composition",
+      "enabled": false,
+      "scope": "municipality-ranking",
+      "rankingKeys": ["manufacturing-shipment-amount"],
+      "question": "豊田市・倉敷市・市原市。出荷額上位の3市で、主力の業種はどう違う？",
+      "lead": "2023年の構成を一枚の図で比較できます。自分の地域で集計したい方向けに、業種別CSVも販売しています。",
+      "linkLabel": "3市の業種構成を無料で見る",
+      "approval": null,
+      "restore": "enabled を false に戻すと、既存の案内 (商品名・用途・価格) に戻る。変更はこの1ファイルだけ",
+      "decidedBy": "DATA-PACK-SALES-PLAN-01。公開は EXP-007 の6週判定と 2027-01-05 の価格判断の後、運営者が対象別に承認したときだけ"
+    }
+  ]
+}

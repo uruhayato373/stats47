@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T05:27:03.302Z",
+  "prototypes": [
+    {
+      "subjectId": "P-03",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "客室稼働率 は架空の値で検算 (販売版の値での検算は未実施)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
+        "sha256": "4ea1c8d256c3d6bc6ad5c056072b56993140586eefb1b22fab5889e19d5e3ce5"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03"
+    },
+    {
+      "subjectId": "MUNI-MANUFACTURING",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 1836,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "業種構成は架空の値 (24 業種の実データは手元に無い)",
+        "2022 年との比較は試作に含めていない"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
+        "sha256": "017ab168253c810cb38741e31f5bbfbb6175b029c694221209a2dfa672867acc"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING"
+    },
+    {
+      "subjectId": "P-09",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-09/P-09-comparison.xlsx",
+        "sha256": "9a2e31192e5ead280d85f096fa10d9c1da9f27d31efe92bbb13d481a08baca6a"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-09"
+    },
+    {
+      "subjectId": "P-01",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "65歳以上人口割合 は架空の値で検算 (販売版の値での検算は未実施)",
+        "設計の図題「総人口の県別比較(2025年・人)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-01/P-01-comparison.xlsx",
+        "sha256": "d08bfe39cf89be2788e7beb8278363ae94e138c2b33d83235c8891143cc015fa"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-01"
+    },
+    {
+      "subjectId": "P-08",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-08/P-08-comparison.xlsx",
+        "sha256": "82e3b0ae762725a306a2940376634373399042c7ff853cffb79991b700936139"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-08"
+    },
+    {
+      "subjectId": "P-05",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-05/P-05-comparison.xlsx",
+        "sha256": "0383a455f23a20955add1ad9b93d0e66e0460c5843519833b37f0535362ee450"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-05"
+    },
+    {
+      "subjectId": "P-04",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-04/P-04-comparison.xlsx",
+        "sha256": "81af6eab009a958dc05ebe221683a47c7c77fc47122baf04da9818905f605e7c"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-04"
+    },
+    {
+      "subjectId": "P-02",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "所定内給与額(男) は架空の値で検算 (販売版の値での検算は未実施)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-02/P-02-comparison.xlsx",
+        "sha256": "f76b5b5c5372c81114a0c3ea9b4b2bd92cefefedd70377370e984c2f0d6b2a8b"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-02"
+    },
+    {
+      "subjectId": "P-06",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-06/P-06-comparison.xlsx",
+        "sha256": "d66972290e63b4dc564bf295def3d6b6e16f85ec0fa52f6849d963e8a6c9f57b"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-06"
+    },
+    {
+      "subjectId": "P-14",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "牛肉消費量 は架空の値で検算 (販売版の値での検算は未実施)",
+        "設計の図題「牛肉消費支出額の県庁所在市別比較(2025年・円・二人以上世帯)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-14/P-14-comparison.xlsx",
+        "sha256": "5d8b52b5f76d68a805f16da72690b50815c0b46b06d54e56cb176b5e59b98a1f"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-14"
+    },
+    {
+      "subjectId": "P-07",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "設計の図題「物価地域差指数・総合の県別比較(2025年・全国=100)」と git の値の年 (2024) が違う。試作は値の年で表示",
+        "設計の図題「物価地域差指数・住居の県別比較(2025年・全国=100)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-07/P-07-comparison.xlsx",
+        "sha256": "665c7a4cbe04bc3029d731eeb2a196e308e4946f00f7ca3d2e22bffb0f14d796"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-07"
+    },
+    {
+      "subjectId": "P-10",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-10/P-10-comparison.xlsx",
+        "sha256": "f97fc89241d10d45ae93d3c7c088623854f27a89a955bb35c532934eda8eba24"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-10"
+    },
+    {
+      "subjectId": "P-12",
+      "kind": "comparison-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "設計の図題「総人口の県別比較(2025年・人)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-12/P-12-comparison.xlsx",
+        "sha256": "c60cbb9461900821b54cd6586ab22a63b5b794f2acf357bd3204d61fae50b3c7"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-12"
+    },
+    {
+      "subjectId": "P-11",
+      "kind": "alternative-figure",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 51,
+      "failures": [],
+      "unverified": [
+        "PowerPoint 365 で SVG を図形に変換したときの県ごとの分割",
+        "編集手順を 2 人目が再現できるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-11/pref-tile-sample.svg",
+        "sha256": "b731edcfc9df530658b2d471b2eef78e1b649f277113b489d75b005fd85a3234"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-11"
+    },
+    {
+      "subjectId": "DC-01",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 1836,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "業種構成は架空の値 (24 業種の実データは手元に無い)",
+        "2022 年との比較は試作に含めていない",
+        "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は架空の値"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
+        "sha256": "017ab168253c810cb38741e31f5bbfbb6175b029c694221209a2dfa672867acc"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING (DC-01 は MUNI-MANUFACTURING の試作を使う)"
+    },
+    {
+      "subjectId": "DC-02",
+      "kind": "comparison-xlsx",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "客室稼働率 は架空の値で検算 (販売版の値での検算は未実施)",
+        "同梱案は P-03 の試作と同じ。客室稼働率は架空の値"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
+        "sha256": "4ea1c8d256c3d6bc6ad5c056072b56993140586eefb1b22fab5889e19d5e3ce5"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03 (DC-02 は P-03 の試作を使う)"
+    },
+    {
+      "subjectId": "DC-03",
+      "kind": "cross-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 122,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "横断パックとしての価格・ライセンス・販売ページは未設計 (data-pack-cross の行は 2027-01-05 まで hold)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-03/DC-03-comparison.xlsx",
+        "sha256": "8355d523d0c7001ff437900654fedb212dbee31718ef8549535fe152bf01da47"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-03",
+      "lineage": [
+        {
+          "column": "総人口",
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "total-population",
+          "year": "2024",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 基礎データ（人口・世帯）総人口 A1101"
+        },
+        {
+          "column": "商業年間商品販売額",
+          "productId": "P-08",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "annual-sales-amount",
+          "year": "2022",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 商業年間商品販売額"
+        }
+      ]
+    },
+    {
+      "subjectId": "DC-04",
+      "kind": "cross-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 122,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "横断パックとしての価格・ライセンス・販売ページは未設計 (data-pack-cross の行は 2027-01-05 まで hold)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-04/DC-04-comparison.xlsx",
+        "sha256": "34a4970699b3d86306b8e35a38bd72d9154bb4a78d38f137a64724b349072f3f"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-04",
+      "lineage": [
+        {
+          "column": "製造業従業者数",
+          "productId": "P-09",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "manufacturing-employees",
+          "year": "2024",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 製造業従業者数"
+        },
+        {
+          "column": "有効求人倍率",
+          "productId": "P-02",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "active-job-opening-ratio",
+          "year": "2022",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 有効求人倍率"
+        }
+      ]
+    },
+    {
+      "subjectId": "DC-06",
+      "kind": "cross-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 122,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "横断パックとしての価格・ライセンス・販売ページは未設計 (data-pack-cross の行は 2027-01-05 まで hold)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-06/DC-06-comparison.xlsx",
+        "sha256": "63ab571097bc7dc4b6647f7f93e3b0643955cece634e12227a21de13c381fb9a"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-06",
+      "lineage": [
+        {
+          "column": "総人口",
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "total-population",
+          "year": "2024",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 基礎データ（人口・世帯）総人口 A1101"
+        },
+        {
+          "column": "財政力指数",
+          "productId": "P-04",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "fiscal-strength-index-prefecture",
+          "year": "2022",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 財政力指数"
+        }
+      ]
+    },
+    {
+      "subjectId": "DC-07",
+      "kind": "comparison-xlsx",
+      "dataMode": "fictitious",
+      "passed": true,
+      "checks": 123,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "購入者の実際の CSV (Shift_JIS・結合セル・合計行) での取り込みは未確認",
+        "単品としての需要は未確認"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-07/DC-07-comparison.xlsx",
+        "sha256": "6d7355c76558bcc77a093213ac934491a62c48a6b2cf1df15c6de5fbdda881ce"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-07"
+    },
+    {
+      "subjectId": "DC-08",
+      "kind": "gis-join",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 7,
+      "failures": [],
+      "unverified": [
+        "QGIS 実機でのディゾルブと結合の操作",
+        "境界 (210101) と値 (2023年) の基準日の違いによる結合漏れ 0 件の原因確認",
+        "結合後の地図の見た目と凡例"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-08/join-table.csv",
+        "sha256": "d0e5bda3a10b136a4d937bc7fc5225f10e1e887b3240087c31c39723755e7a44"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-08"
+    }
+  ],
+  "drafts": [
+    {
+      "productId": "P-01",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-01/lp.md",
+        "sha256": "15fe7aed077b3e1bbbc1dba38d397eb922927d28df718e6d430ee99587d18a2a",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-01/promo.md",
+        "sha256": "3f2134098e4aaf203466acd1118b74d75834b89eded96f4634e7bb2275ad8c37",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-02",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-02/lp.md",
+        "sha256": "83690aa121c90e45ec969cfecd0ea8dbbe6b2d0376dbe91145a2728e5c22e665",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-02/promo.md",
+        "sha256": "7c684021197426a7c1b479681eab883932a95fc11eb5caa079b0ec37f5697aee",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-03",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-03/lp.md",
+        "sha256": "0ddbe5f3774d484dbaafc3c0b6e7abb2ff62703484effdd913e67d2ce3218032",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-03/promo.md",
+        "sha256": "bdcf79e379b1fd1e80fde9bc8aa0e310e4bfe7cc7addb1a98a9a5ffed8cd0f25",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-04",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-04/lp.md",
+        "sha256": "f82652222260282d7f181f10732044f24f17c5e4a848ac8e5273cea6b8d1bd60",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-04/promo.md",
+        "sha256": "41aead088aa75789c1149820648abbe8388990f2c862268a6cec368e8b9ab1e1",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-05",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-05/lp.md",
+        "sha256": "fe7a92768d60828cc882d624aa7ce6a942ca5c16ca37efdf7404e0224e02095e",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-05/promo.md",
+        "sha256": "90ac69d5b78db2db5d7a189ca07bd144a1781506eaea7e14efc6253d428d5627",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-06",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-06/lp.md",
+        "sha256": "1891d891213b4c8312f05c6ac5833c0b66fe9ae80db6e22b1a2cadaebc23142e",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-06/promo.md",
+        "sha256": "67d69f99131fff392b9015a0a1f440e668e9c8bf3e667df4be9fe20d4d790d76",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-07",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-07/lp.md",
+        "sha256": "cbecdf24ad94f066911e4d1acd2e04e671a6611e6634df878e37f8304ce2bbb4",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-07/promo.md",
+        "sha256": "941c52862aa884438c8728c640525a89b4121e36a3427bf4d97a6b09544a17b7",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-08",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-08/lp.md",
+        "sha256": "c7ec023b6a9a3c80664e4b1794b370c5ddfb5a4b4af8b7516d0598adc4f12dbd",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-08/promo.md",
+        "sha256": "110d7e21f5460e6166669575358d09dcd158d8064917f61311c7a3bfcdd74c90",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-09",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-09/lp.md",
+        "sha256": "f94f9db395a8784815b29d43399f0279a463c340cda2cd950c32f33d4981e2e8",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-09/promo.md",
+        "sha256": "83535df6f609c2c596a37696e346604015765a4eddc97a658d1fa4c1fbcef27b",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-10",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-10/lp.md",
+        "sha256": "afb209b5d374ae9a71e4cf537df82c267909c78fcd81848e9639505c07a0b653",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-10/promo.md",
+        "sha256": "6220a2e68ab7826b5499288102bdf571acd0539a8b5114d8b4eecefaf7423e0f",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-11",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-11/lp.md",
+        "sha256": "f0851037c5e4917c7ca6f6fad6b4b2503843190ce7d6a8147936794e4f50327b",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-11/promo.md",
+        "sha256": "6ae13e44acabe1b0dc737aea1d9e0b6259b098a6da2cb24bf3859c9df912c6d7",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-12",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-12/lp.md",
+        "sha256": "03e63fd8df5d51843afeee09587da65930e82ea5ab7abc3e2901bd42d6051e9e",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-12/promo.md",
+        "sha256": "66888c6b85d61a8f31e987a48e4f6e386009fe830439c2aa29a892bc0b1a5d19",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "P-14",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/P-14/lp.md",
+        "sha256": "e6f974afba8113ab155b6ecb7df40b15937dc7059f47c396c0482213f11355a0",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/P-14/promo.md",
+        "sha256": "4eccda0fd8fe7365d07a6c21eb391d61fffde302d5867408536e02b1a42a5967",
+        "sections": 8,
+        "failures": []
+      }
+    },
+    {
+      "productId": "MUNI-MANUFACTURING",
+      "lpNote": {
+        "path": ".local/product-portfolio/drafts/MUNI-MANUFACTURING/lp.md",
+        "sha256": "e21b7b7ba887e5a5be406a9d968b663e7286ce517eadfed76029b48a866b7d5f",
+        "sections": 17,
+        "failures": []
+      },
+      "promo": {
+        "path": ".local/product-portfolio/drafts/MUNI-MANUFACTURING/promo.md",
+        "sha256": "3f672deda5a49bc0e1a6dd5c603178438cd3ecbde773ef3fb0d7e2f9e9c68c79",
+        "sections": 8,
+        "failures": []
+      }
+    }
+  ],
+  "guidance": [
+    {
+      "productId": "MUNI-MANUFACTURING",
+      "passed": true,
+      "routes": 3,
+      "failures": []
+    },
+    {
+      "productId": "P-01",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-02",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-03",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-04",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-05",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-06",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-07",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-08",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    },
+    {
+      "productId": "P-09",
+      "passed": true,
+      "routes": 7,
+      "failures": []
+    },
+    {
+      "productId": "P-10",
+      "passed": true,
+      "routes": 3,
+      "failures": []
+    },
+    {
+      "productId": "P-11",
+      "passed": true,
+      "routes": 1,
+      "failures": []
+    },
+    {
+      "productId": "P-12",
+      "passed": true,
+      "routes": 1,
+      "failures": []
+    },
+    {
+      "productId": "P-14",
+      "passed": true,
+      "routes": 2,
+      "failures": []
+    }
+  ]
+}

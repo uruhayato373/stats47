@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "データ商品の非公開試作・原稿・導線の検査記録",
+  "description": "data/products/rollout-evidence.json の形状契約。検査スクリプトが生成物を読み直して書く派生の証跡で、手で書かない。prototypes は商品ID (または開発候補ID DC-NN) ごとの Excel・代替見本、drafts は LP・note・販促原稿の照合、guidance はランキングからの導線の自動検査。dataMode が fictitious の合格は実データ検証に数えない",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "prototypes", "drafts", "guidance"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generatedAt": { "type": "string" },
+    "prototypes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subjectId", "kind", "dataMode", "passed", "checks", "failures", "unverified", "output", "command"],
+        "properties": {
+          "subjectId": { "type": "string", "pattern": "^(MUNI-[A-Z-]+|P-\\d{2}|DC-\\d{2}|TEST-[A-Z0-9-]+)$" },
+          "kind": { "enum": ["comparison-xlsx", "cross-xlsx", "alternative-figure", "gis-join"] },
+          "dataMode": { "enum": ["real", "mixed", "fictitious"] },
+          "passed": { "type": "boolean" },
+          "checks": { "type": "integer", "minimum": 0 },
+          "failures": { "type": "array", "items": { "type": "string" } },
+          "unverified": { "type": "array", "items": { "type": "string" } },
+          "output": { "type": "object", "required": ["path", "sha256"], "additionalProperties": false, "properties": { "path": { "type": "string" }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } } },
+          "command": { "type": "string" },
+          "lineage": { "type": "array", "items": { "type": "object" } }
+        }
+      }
+    },
+    "drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["productId"],
+        "properties": {
+          "productId": { "type": "string" },
+          "lpNote": { "$ref": "#/definitions/draft" },
+          "promo": { "$ref": "#/definitions/draft" }
+        }
+      }
+    },
+    "guidance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["productId", "passed", "routes", "failures"],
+        "properties": {
+          "productId": { "type": "string" },
+          "passed": { "type": "boolean" },
+          "routes": { "type": "integer", "minimum": 0 },
+          "failures": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "draft": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "sections", "failures"],
+      "properties": {
+        "path": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "sections": { "type": "integer", "minimum": 0 },
+        "failures": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

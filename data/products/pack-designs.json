@@ -1,0 +1,1081 @@
+{
+ "schemaVersion": 1,
+ "designs": [
+  {
+   "productId": "P-03",
+   "use": {
+    "buyer": "観光協会・自治体の観光担当、宿泊事業の調査担当",
+    "meeting": "近隣県との違いを説明する観光計画の現状整理や協議会の資料",
+    "decision": "重点的に調べる地域と、需要の規模と客室の利用状況のどちらを軸に説明するか",
+    "freeQuestion": "延べ宿泊者数の多い県は、客室稼働率も高いか",
+    "finishedFigure": "「宿泊者数の多い県は、客室稼働率も高いか」に答える一枚。左に延べ宿泊者数(2024年・人泊)、右に客室稼働率(2024年・％)を別の軸で置き、実人数と人泊を混同しない注記を付ける",
+    "savedSteps": [
+     "44指標から宿泊者数・稼働率の列を探す操作",
+     "近隣県だけを抜き出して並べる操作",
+     "人泊と％を別軸にする設計",
+     "対象施設(従業者数10人以上)の注記"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "packs の datasets に room-utilization-rate が含まれない(作成例の指標とパック定義の不一致。販売版の selectedMetrics を正とした)",
+     "外国人延べ宿泊者数の割合や2019〜2024年の推移(改訂案 analysis-20261113 の内容で、現行販売版には含まれない)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "宿泊者数(人泊)と客室稼働率(％)を別軸で並べるExcelがない",
+     "県を選んで近隣県と比べる入力枠がない",
+     "人泊と実人数を取り違えない注記が図に自動で入らない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "2指標を県別に並べて元表と照合する作業は表計算向き。単位が人泊と％で別軸になる"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフ2枚で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "外国人延べ宿泊者数の地図の見本がすでにある。Excel内の地図機能は前提にしない"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「宿泊需要の比較」(P-03の overnight-demand・room-utilization を出典とする included 案)と同一内容",
+     "P-12(延べ宿泊者数を作成例に含む)",
+     "改訂案 analysis-20261113(推移と外国人割合。現行品には含まれない)"
+    ],
+    "costHours": {
+     "make": 1.0,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.15
+    },
+    "costBasis": "仮定: 横断方針が先行モデルに指定した商品で、2指標の別軸グラフが中心のため作成1.0時間。実測ではない",
+    "priority": 1,
+    "priorityReason": "宿泊需要の比較を先行モデルにしており、人泊と％の混同という具体的な誤読を防ぐ価値が明確なため",
+    "startCondition": "12/30の価格台帳8週判定の結果を待つ。5件以上で継続、1〜4件は変更1回、ゼロ確定で単体販売停止。停止の場合は教材のみ"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "total-overnight-guests",
+     "room-utilization-rate"
+    ],
+    "chartTitles": [
+     "延べ宿泊者数の県別比較(2024年・人泊)",
+     "客室稼働率の県別比較(2024年・％)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "MUNI-MANUFACTURING",
+   "use": {
+    "buyer": "自治体の産業振興担当、または所属法人の中で産業振興計画の現状分析を作る調査担当",
+    "meeting": "産業振興計画の打合せで使う、自市と比較先2市の製造業の現状整理資料",
+    "decision": "比較先として掘り下げる市と、説明で強調する業種をどれにするか",
+    "freeQuestion": "製造品出荷額等の市区町村別の順位はどうなっているか(ランキングと地図)",
+    "finishedFigure": "「出荷額上位の3市は、同じ業種に支えられているか」に答える一枚。左に出荷総額、右に業種構成、下に対象年・単位・資料名・加工方法・注意事項を置く。見本は2023年の豊田市・倉敷市・市原市",
+    "savedSteps": [
+     "1,719自治体の時系列CSVから対象の3市の行を取り出す操作",
+     "業種別CSV(24業種)を市ごとに結合して構成比にする操作",
+     "自治体コードを文字列のまま保持して結合する作業",
+     "元表との検算と注記の整理"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "サイトの調査対象の説明と、改訂案の「従業者4人以上」の扱いの差(原表・販売版の年別注記との突合が未了)",
+     "ランキング表示対象1,684市区町村・販売版1,719自治体・改訂案1,741自治体の数え方の差",
+     "動作環境の公式記載(standalone台帳に compatibility の項目がない)",
+     "1980年からの長期の増減率・全期間同条件の訴求(境域・調査対象の変更との突合が未了)"
+    ],
+    "conditions": "動作環境の公式記載は台帳にない。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "自治体を選ぶだけで総額と業種構成を並べるExcelが収録物にない(CSVとGeoJSONのみ)",
+     "秘匿を含む市で構成比を出さず理由を示す仕組みがない(操作手順のみ)",
+     "比較先3市を差し替えたときの図の更新手順がない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "総額CSVと業種別CSVを自治体コードで結合し、3市を選んで構成比の棒を作る作業は表計算向き。ただし秘匿値の扱いを式で守る必要がある"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "業種構成の積み上げ棒と総額の並びは図として成立し、見本の主図がすでにある"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "境界GeoJSONが収録され、地図の見本(愛知県など)もある。地図はGISソフトまたは図版で扱い、Excelの地図機能は前提にしない"
+     },
+     "pptx": {
+      "fit": "partial",
+      "reason": "PowerPointは収録物にない。図を貼る資料は購入者が作る"
+     }
+    },
+    "overlaps": [
+     "開発候補「製造業の3市比較」(MUNI の industry-composition・long-term-change を出典とする included 案)と同一内容",
+     "開発候補「自治体の統計地図」(MUNI の regional-comparison を出典とする GIS 操作例)",
+     "P-09(県単位。市区町村と県の集計範囲が異なる)",
+     "開発候補「工場立地の下調べ」とは用途が近いが入力はP-09とP-02"
+    ],
+    "costHours": {
+     "make": 2.0,
+     "verify": 0.75,
+     "updatePerYear": 1.0,
+     "supportPerSale": 0.25
+    },
+    "costBasis": "仮定: 横断方針の試算(初回2.5時間・時間単価2,000円・固定費5,000円)を土台に、秘匿値の扱いと3市差し替えの検算を含むため作成を2.0時間とした。実測ではない",
+    "priority": 2,
+    "priorityReason": "先行例として見本と問いがすでに固定され、Excel化の対象が最も明確なため。ただし販売の継続は1/5の価格判断に従う",
+    "startCondition": "EXP-007の6週判定と1/5の製造品出荷額の価格判断を先に確定する。停止が決まった場合は教材と無料記事に限り、販売導線は動かさない"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "municipality",
+    "metricKeys": [
+     "manufacturing-shipment-amount"
+    ],
+    "chartTitles": [
+     "出荷総額の比較(自治体を選択・2023年)",
+     "業種構成の比較(同じ3市・2023年・秘匿は図に出さず理由を表示)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-09",
+   "use": {
+    "buyer": "産業調査を担当する営業企画担当、自治体の産業振興担当",
+    "meeting": "次に調べる県を選ぶ営業企画会議や、地域経済のレポートの冒頭",
+    "decision": "詳しく調べる県を、製造業の金額の大きさと働き手の多さの両面からどう絞るか",
+    "freeQuestion": "出荷額の大きい県と、製造業で働く人の多い県は同じか",
+    "finishedFigure": "「地域の製造業を金額と雇用の2枚で説明する」一枚。左に製造品出荷額等(2023年)の県別比較、右に製造業従業者数(2024年)の地図を置き、図ごとに調査年を記す",
+    "savedSteps": [
+     "132指標から出荷額と従業者数の列を探す操作",
+     "47県から比較する県だけを抜き出す操作",
+     "年の違い(2023年と2024年)と単位を図ごとに注記にまとめる作業"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例の2指標(出荷額2023年・従業者数2024年)以外の指標ごとの年・欠測"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "出荷額と従業者数を県で並べる入力枠つきExcelがない",
+     "年の違いを図ごとに自動で注記する仕組みがない",
+     "PowerPoint 30指標のうち産業の図の収録指標が未確認"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "県を選び金額と雇用を別図で並べる作業は表計算向き。割り算は禁止なので計算式は不要で単純"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "金額の棒と従業者数の地図という2図で成立"
+     },
+     "map": {
+      "fit": "partial",
+      "reason": "従業者数の地図は図版またはPowerPointが向き、Excelの地図機能は前提にしない"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "MUNI-MANUFACTURING(市区町村別。県と市区町村の集計範囲が異なる)",
+     "開発候補「工場立地の下調べ」(P-09とP-02の同梱案)",
+     "P-12(製造品出荷額等を作成例に含む)"
+    ],
+    "costHours": {
+     "make": 1.0,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.15
+    },
+    "costBasis": "仮定: 作成例が2指標の素直な構成で、MUNIの共通部品を再利用できるため作成1.0時間。実測ではない",
+    "priority": 3,
+    "priorityReason": "市から県へ広げても同じ型が通じるかを比べる先行2商品の一つで、横断方針が最初の試行先に挙げているため",
+    "startCondition": "12/30の価格台帳8週判定でテーマ別が継続した場合、またはMUNIが1/5に停止となり、かつテーマ別が継続した場合にP-09から着手する"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "manufacturing-shipment-amount",
+     "manufacturing-employees"
+    ],
+    "chartTitles": [
+     "製造品出荷額等の県別比較(2023年・百万円)",
+     "製造業従業者数の県別比較(2024年・人)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-01",
+   "use": {
+    "buyer": "自治体の企画担当、営業エリアを検討する企画・営業担当",
+    "meeting": "地域計画の策定会議や営業エリアの打合せで、冒頭に置く地域の概況",
+    "decision": "比較対象とする近隣県と、人数の多さと割合の高さのどちらで説明するか",
+    "freeQuestion": "総人口と65歳以上人口割合の順位はどうなっているか",
+    "finishedFigure": "「自県の人口規模は近隣県のどの位置か、高齢化が進んでいるのはどこか」を示す一枚。総人口(2025年)の棒グラフと65歳以上人口割合(2025年)の地図を並べる",
+    "savedSteps": [
+     "134指標から人口・高齢化・世帯の列を探す操作",
+     "近隣県だけを抜き出して並べる操作",
+     "人口と世帯数で基準年が異なる点の注記整理"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "packs の datasets に ratio-65-plus が含まれない(販売版の selectedMetrics を正とした)",
+     "人口(2025年)と一般世帯数(2020年)以外の指標ごとの年・欠測",
+     "基準年が2050年の指標の中身(推計値かどうかは実物で未確認)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "人口と高齢化率を県で並べる入力枠つきExcelがない",
+     "人口と世帯の基準年が違う点を自動で注記する仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "県別の総人口と65歳以上割合を並べる作業は表計算向き"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図の2図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "65歳以上人口割合の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「出店候補県の比較」(P-01とP-08)",
+     "開発候補「高齢者施設の地域比較」(P-01とP-05)",
+     "開発候補「県勢の現況比較」(P-01とP-04)",
+     "P-11(総人口・一般世帯数の図版が同じ指標)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.0,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.15
+    },
+    "costBasis": "仮定: P-03と同型の2指標構成を再利用するため作成1.0時間。3つの開発候補の入力にも使われるため検算を丁寧に行う前提。実測ではない",
+    "priority": 4,
+    "priorityReason": "3つの同梱候補の入力になっており、先に型を固めると横断パックの評価にも使えるため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "total-population",
+     "ratio-65-plus"
+    ],
+    "chartTitles": [
+     "総人口の県別比較(2025年・人)",
+     "65歳以上人口割合の県別比較(2025年・％)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-08",
+   "use": {
+    "buyer": "出店調査を担当する小売・飲食事業者の事業企画担当、営業資料を作る営業担当",
+    "meeting": "出店候補県を絞る一次調査の会議や、地域別の営業提案",
+    "decision": "現地調査に進める候補県を、商業の規模と事業所当たりの規模のどちらで絞るか",
+    "freeQuestion": "卸売業と小売業を合わせた年間商品販売額が大きい県はどこか",
+    "finishedFigure": "「商業の規模が大きい県は、事業所当たりでも大きいか」を示す一枚。年間商品販売額(2022年)の県別比較と、事業所当たり販売額(2022年)の地図を並べる",
+    "savedSteps": [
+     "69指標から販売額と事業所当たり販売額の列を探す操作",
+     "候補県だけを抜き出して並べる操作",
+     "総額と1事業所当たりを区別する注記"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例以外の指標ごとの年・欠測",
+     "コンビニエンスストア数が2014年の値であること以外の最新性(実物の年別注記を未確認)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "総額と事業所当たりを並べて候補県を絞るExcelがない",
+     "人口の図を併記する仕組みがない(P-01が別商品)"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "候補県の販売額を総額と事業所当たりで並べる作業は表計算向き"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "事業所当たり販売額の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「出店候補県の比較」(P-01の population-scale と P-08 の commercial-sales)",
+     "P-01(人口の図)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.0,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.15
+    },
+    "costBasis": "仮定: 同型の2指標構成の再利用で作成1.0時間。実測ではない",
+    "priority": 5,
+    "priorityReason": "横断方針の評価で出店候補県の比較を先行する候補としており、その入力の片側であるため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "annual-sales-amount",
+     "annual-sales-amount-per-establishment"
+    ],
+    "chartTitles": [
+     "年間商品販売額の県別比較(2022年・百万円)",
+     "事業所当たり年間商品販売額の県別比較(2022年・百万円)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-05",
+   "use": {
+    "buyer": "医療・介護法人の企画担当、自治体の医療・福祉担当",
+    "meeting": "地域の医療・介護資源を説明する法人企画会議や、庁内の現状共有",
+    "decision": "資源量を比較する県と、医療と介護のどちらから説明を始めるか",
+    "freeQuestion": "人口10万人当たりの医師数が多い県はどこか",
+    "finishedFigure": "「人口当たりで見ると、医療と介護の資源はどう違うか」を示す一枚。医師数(2022年・人口10万人当たり)の県別比較と、一般病院病床数(2023年・人口10万人当たり)の地図を並べる",
+    "savedSteps": [
+     "237指標から医師・病床・介護施設の列を探す操作",
+     "分母(人口10万人・65歳以上人口10万人)を確認して分ける作業",
+     "比較する県だけを抜き出す操作"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例以外の指標ごとの年・分母・欠測"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "医療と介護の分母の違いを注記つきで並べるExcelがない",
+     "複数の県を選ぶ入力枠がない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "人口10万人当たりの値を県別に並べる作業は表計算向き。分母が違う指標を別の表にする必要がある"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "一般病院病床数の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「高齢者施設の地域比較」(P-01の aging-distribution と P-05の nursing-facilities-per-elderly)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.25,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 分母が異なる指標の確認に時間がかかるため作成1.25時間。実測ではない",
+    "priority": 6,
+    "priorityReason": "高齢者施設の比較という同梱候補の入力で、分母の確認という具体的な価値があるため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "physicians-in-medical-facilities-per-100k",
+     "general-hospital-bed-count-per-100k"
+    ],
+    "chartTitles": [
+     "医師数の県別比較(2022年・人口10万人当たり)",
+     "一般病院病床数の県別比較(2023年・人口10万人当たり)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-04",
+   "use": {
+    "buyer": "自治体の政策・財政担当、財政を研究する研究者",
+    "meeting": "予算・決算の説明資料、近隣県との財政比較、財政を学ぶ研修",
+    "decision": "財政の特徴を、財政力・借入返済の負担・歳入規模のどれで説明するか",
+    "freeQuestion": "財政力指数と実質公債費比率の順位はどうなっているか",
+    "finishedFigure": "「財政力が高い県は、借入返済の負担も軽いか」を示す一枚。財政力指数(2022年度)の県別比較と、実質公債費比率(2022年度)の地図を別の図として並べる",
+    "savedSteps": [
+     "119指標から財政指標の列を探す操作",
+     "県だけ・市町村だけに分けて読む作業",
+     "指標ごとの意味の違いの注記"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "市区町村の財政が収録されているか(作成例は都道府県。販売版の範囲を実物で未確認)",
+     "作成例以外の指標ごとの年・欠測"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "財政力指数と公債費比率を別図で並べるExcelがない",
+     "県と市区町村を混ぜない注記の仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "県別の2指標を並べる作業は表計算向き"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "実質公債費比率の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「県勢の現況比較」(P-01の population-scale と P-04の fiscal-strength-comparison)",
+     "改訂案 analysis-20261112(県・市町村の財政の推移と内訳。現行品には含まれない)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.25,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 決算年度と指標定義の確認に時間がかかるため作成1.25時間。実測ではない",
+    "priority": 7,
+    "priorityReason": "県勢の現況比較の入力で、財政の誤読を防ぐ価値が明確なため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "fiscal-strength-index-prefecture",
+     "real-public-debt-service-ratio"
+    ],
+    "chartTitles": [
+     "財政力指数の県別比較(2022年度)",
+     "実質公債費比率の県別比較(2022年度・％)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-02",
+   "use": {
+    "buyer": "人事・採用を担当する事業企画担当、採用支援を行う担当者",
+    "meeting": "募集地域や給与条件を話し合う採用会議",
+    "decision": "募集する地域をどこにするか、給与条件をどの水準で話し合うか",
+    "freeQuestion": "有効求人倍率が高い県はどこか",
+    "finishedFigure": "「求人が多い県は、給与水準も高いか」を示す一枚。有効求人倍率(2022年度)の県別比較と、男性の所定内給与額(2024年)の地図を別の図として並べる",
+    "savedSteps": [
+     "107指標から求人と給与の列を探す操作",
+     "候補地域だけを抜き出して並べる操作",
+     "給与の定義(男性・所定内・月額)を確認する作業"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例以外の指標ごとの年・欠測",
+     "給与の男女区分の収録範囲(作成例は男性のみ。女性の収録は実物で未確認)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "求人倍率と給与を並べるExcelがない",
+     "男女区分と調査年度を図に自動で記す仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "求人と給与の2指標を県別に並べる作業は表計算向き"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "所定内給与額の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "開発候補「工場立地の下調べ」(P-09の manufacturing-employment と P-02の job-opening-comparison)",
+     "改訂案(市区町村の他地域への通勤。現行品には含まれない)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.25,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 給与の定義(男性・所定内・月額)の確認に時間がかかるため作成1.25時間。実測ではない",
+    "priority": 8,
+    "priorityReason": "工場立地の下調べ候補の入力で、採用地域の検討という用途が明確なため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "active-job-opening-ratio",
+     "scheduled-salary-male"
+    ],
+    "chartTitles": [
+     "有効求人倍率の県別比較(2022年度・倍)",
+     "所定内給与額(男)の県別比較(2024年・千円)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-06",
+   "use": {
+    "buyer": "教育委員会・自治体の教育担当、移住支援の担当者、教育を学ぶ授業の講師",
+    "meeting": "教育計画の基礎資料づくりや、子育て環境を説明する移住相談・授業の資料",
+    "decision": "学校教育・保育・進学のどの切り口で自県の状況を説明するか",
+    "freeQuestion": "小学校の教員1人当たり児童数が多い県はどこか",
+    "finishedFigure": "「学校の規模・保育施設・進学の違いを、指標ごとの図で説明する」一枚。教員1人当たり児童数(2024年度)の県別比較と、0〜5歳人口10万人当たり認定こども園数(2024年)の地図を並べる",
+    "savedSteps": [
+     "244指標から学校・保育・進学の列を探す操作",
+     "対象年齢・対象校種(小学校・卒業者など)の確認作業",
+     "比較する県だけを抜き出す操作"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例以外の指標ごとの年・対象年齢・欠測"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "学校・保育・進学を並べるExcelがない",
+     "分母と対象年齢を自動で注記する仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "県別に2指標を並べる作業は表計算向き"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "認定こども園数の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-07(移住の別の観点)",
+     "P-12",
+     "改訂案 analysis-20261112(市区町村の小学校規模。現行品には含まれない)"
+    ],
+    "costHours": {
+     "make": 1.25,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 分母と対象年齢の確認に時間がかかるため作成1.25時間。実測ではない",
+    "priority": 9,
+    "priorityReason": "指標ごとの定義の誤読(教員1人当たり児童数と1学級の人数)を防ぐ価値はあるが、同梱候補の入力ではないため中位",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "elementary-school-students-per-teacher",
+     "high-school-advancement-rate"
+    ],
+    "chartTitles": [
+     "小学校の教員1人当たり児童数の県別比較(2024年度・人)",
+     "高等学校卒業者の進学率の県別比較(2023年度・％)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-14",
+   "use": {
+    "buyer": "食品・飲料などの企画担当、暮らしの記事を書く編集者・ライター、消費を研究する研究者",
+    "meeting": "食品企画の会議資料や、地域の食を紹介する記事・消費の比較レポート",
+    "decision": "どの品目で、金額と量のどちらの違いを説明するか",
+    "freeQuestion": "牛肉の年間支出額が多い県庁所在市はどこか",
+    "finishedFigure": "「牛肉にお金を多く使う都市は、量も多く買っているか」を示す一枚。牛肉消費支出額(2025年・円)と牛肉消費量(2025年・g)を別々の図で並べる。対象は県庁所在市の二人以上世帯で、県全体の値ではないことを図に書く",
+    "savedSteps": [
+     "832指標から品目を探す操作",
+     "支出額と購入量を同じ都市でそろえる作業",
+     "対象(県庁所在市・二人以上世帯)の確認作業"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "packs の status が cataloged(出品可能化は人間工程後)で、台帳上の商品完成の状態は未確認",
+     "packs の datasets に beef-consumption-quantity・coffee-consumption-expenditure が含まれない(販売版の selectedMetrics を正とした)",
+     "対象が県庁所在市・二人以上世帯であることの商品名・案内での表示(横断方針が案内修正後に検討と記載)",
+     "納品CSVの行キーが県コード・県名であることが利用者に誤解を与えないか(実物で未確認)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "品目を選んで支出額と購入量を並べるExcelがない",
+     "対象(県庁所在市・二人以上世帯)を図に自動で記す仕組みがない",
+     "832指標から品目を探す索引がない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "fit",
+      "reason": "品目を選び都市別に支出額と購入量を並べる作業は表計算向き。832指標の検索は特に表計算の強み"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフ3枚の作成例が成立"
+     },
+     "map": {
+      "fit": "unfit",
+      "reason": "県庁所在市の値で県全体ではないため、県を色分けする地図は誤読を生みやすい。図版は棒グラフにする"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-09(産業・農業・家計)とは対象が異なる(県別と県庁所在市)",
+     "開発候補「持ち込みCSVの比較表」(列選択型のExcelという点が近い)"
+    ],
+    "costHours": {
+     "make": 1.5,
+     "verify": 0.75,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.25
+    },
+    "costBasis": "仮定: 品目の選択肢が多く、県と市の注記の確認が必要なため作成1.5時間。実測ではない",
+    "priority": 10,
+    "priorityReason": "対象範囲の誤読の恐れが大きく、案内の修正が先に必要なため後順位",
+    "startCondition": "商品名・案内で県庁所在市・二人以上世帯の値であることを修正した後に検討する。それまでは原稿のみ"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "beef-consumption-expenditure",
+     "beef-consumption-quantity"
+    ],
+    "chartTitles": [
+     "牛肉消費支出額の県庁所在市別比較(2025年・円・二人以上世帯)",
+     "牛肉消費量の県庁所在市別比較(2025年・g・二人以上世帯)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-07",
+   "use": {
+    "buyer": "移住支援の担当者、転勤や移住を検討する個人、自治体の移住相談の担当",
+    "meeting": "移住相談の説明や、候補地を絞る下調べの資料",
+    "decision": "詳しく調べる移住候補の県を、物価・住居・気候のどれで絞るか",
+    "freeQuestion": "全国平均に対する物価水準(総合)が高い県はどこか",
+    "finishedFigure": "「総合の物価が高い県は、住居の物価も高いか」を示す一枚。消費者物価地域差指数の総合(2025年)の県別比較と、住居(2025年)の地図を並べ、気温の図は別枠で添える",
+    "savedSteps": [
+     "76指標から物価・住居・気候の列を探す操作",
+     "候補県だけを抜き出す操作",
+     "指数(全国=100)と家賃の金額を取り違えない注記"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "packs の datasets に average-temperature が含まれない(販売版の selectedMetrics を正とした)",
+     "住居費目の指数と家賃の実額の収録の差(private-rental-housing-rent-per-3-3m2 は packs 側の記載のみで販売版では未確認)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "物価・住居・気温を並べるExcelがない",
+     "指数(全国=100)と実額を取り違えない注記がない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "partial",
+      "reason": "物価・住居・気温は年(2025年と2024年)も単位も異なり、1つの表にまとめると並べ方の誤読を生みやすい。別シートの運用なら成立"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "住居の物価指数の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-06(移住・子育ての別の観点)",
+     "P-12"
+    ],
+    "costHours": {
+     "make": 1.5,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 指数と気温で別シートが必要になるため作成1.5時間。実測ではない",
+    "priority": 11,
+    "priorityReason": "移住という用途は明確だが、並べる指標の年と単位が異なり、先に型を固める商品ではないため",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "consumer-price-difference-index-overall",
+     "consumer-price-difference-index-housing"
+    ],
+    "chartTitles": [
+     "物価地域差指数・総合の県別比較(2025年・全国=100)",
+     "物価地域差指数・住居の県別比較(2025年・全国=100)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-10",
+   "use": {
+    "buyer": "自治体の防災・インフラ担当、地域調査を担当する事業企画担当",
+    "meeting": "インフラ整備状況を説明する会議や、地域調査の項目整理",
+    "decision": "詳しく確認する項目を、整備状況と過去の被害実績のどちらから選ぶか",
+    "freeQuestion": "下水道普及率が高い県はどこか",
+    "finishedFigure": "「インフラの整備状況と、過去の災害被害の実績を別々に示す」一枚。下水道普及率(2021年度)の地図と、人口1人当たり災害被害額(2023年)の県別比較を並べる。因果は書かない",
+    "savedSteps": [
+     "230指標から整備状況と被害額の列を探す操作",
+     "人口1人当たりに換算された値を選ぶ作業",
+     "年が異なる図の注記整理"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "作成例以外の指標ごとの年・欠測"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "整備状況と被害額を並べるExcelがない",
+     "年が異なる図の注記を自動で入れる仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "partial",
+      "reason": "2指標を県別に並べる作業は可能だが、年が異なり(2021年度と2023年)、同じ表に置くと関係があるように読まれやすい"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "地図と棒グラフで成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "下水道普及率の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-12",
+     "改訂案(市区町村のごみ計画収集人口。現行品には含まれない)"
+    ],
+    "costHours": {
+     "make": 1.25,
+     "verify": 0.5,
+     "updatePerYear": 0.5,
+     "supportPerSale": 0.2
+    },
+    "costBasis": "仮定: 因果を読ませない注記の設計が必要なため作成1.25時間。実測ではない",
+    "priority": 12,
+    "priorityReason": "同梱候補の入力ではなく、図の誤読(因果)への配慮も要るため後順位",
+    "startCondition": "12/30の価格台帳8週判定(テーマ別・総合集)でテーマ別が継続と判定され、先行する商品の結果が出てから1件ずつ着手する。販売停止の判断が出た商品は教材としてだけ使う"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "sewerage-penetration-rate-2012on",
+     "disaster-damage-amount-per-person"
+    ],
+    "chartTitles": [
+     "下水道普及率の県別比較(2021年度・％)",
+     "人口1人当たり災害被害額の県別比較(2023年・円)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-12",
+   "use": {
+    "buyer": "複数の分野を扱う調査担当、県勢紹介を作る企画・営業担当、編集者・ライター",
+    "meeting": "県勢概要を紹介するスライドや、分野をまたぐ調査資料の打合せ",
+    "decision": "案件ごとにどの分野の指標を選び、どの順で県を紹介するか",
+    "freeQuestion": "人口・宿泊・製造業の順位はそれぞれどうなっているか",
+    "finishedFigure": "「人口、宿泊、製造業の3枚で、県の規模と特徴を紹介する」一枚。総人口(2025年)の県別比較、延べ宿泊者数(2024年)の地図、製造品出荷額等(2023年)の県別比較を、図ごとに年と出典を書いて並べる",
+    "savedSteps": [
+     "分野別に複数の資料から指標を集める作業",
+     "2,073指標から案件に合う列を探す操作",
+     "図ごとに異なる年・単位・対象範囲を注記する作業"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "packs の status が cataloged(出品可能化は人間工程後)で、台帳上の商品完成の状態は未確認",
+     "2,073指標のうち作成例の3指標以外の年・欠測・単位",
+     "packs の dataMode が sample である点と、販売版が実データであることの関係(販売版の selectedMetrics を正とした)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、Excel 365 (Windows / Mac)、UTF-8 (BOM) 対応表計算ソフト、PDF 閲覧環境。ライセンス(single-corporate): 1 法人ライセンス(購入した範囲: 購入した 1 法人内での業務利用可。クライアントワーク不可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "分野を選んで並べるExcelがない",
+     "2,073指標から案件に合う列を探す索引がない",
+     "分野ごとに異なる年・対象範囲を自動で注記する仕組みがない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "partial",
+      "reason": "2,073指標から選ぶ操作は表計算向きだが、分野ごとに年・対象が違い、重複する単品の作成例と中身が同じになる"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "棒グラフと地図で成立"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "延べ宿泊者数の地図の見本がすでにある"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "30指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-01・P-03・P-09ほか分野別の単品と指標が重なる",
+     "開発候補の同梱3案・横断4案と用途が近い",
+     "P-11(編集用の地図SVGを含む点が共通)"
+    ],
+    "costHours": {
+     "make": 2.0,
+     "verify": 1.0,
+     "updatePerYear": 1.0,
+     "supportPerSale": 0.3
+    },
+    "costBasis": "仮定: 分野横断の注記設計と、重複する単品との差の説明が必要なため作成2.0時間。実測ではない",
+    "priority": 13,
+    "priorityReason": "単品と重なり、1分野だけなら単品で足りるため後順位。Excel化より先に重複の明記が必要",
+    "startCondition": "単品(P-01・P-03・P-09)の結果が出て、単品との重複と差を購入前に示せることを確認してから着手する"
+   },
+   "template": {
+    "applicable": true,
+    "selection": "prefecture",
+    "metricKeys": [
+     "total-population",
+     "manufacturing-shipment-amount"
+    ],
+    "chartTitles": [
+     "総人口の県別比較(2025年・人)",
+     "製造品出荷額等の県別比較(2023年・百万円)"
+    ],
+    "reasonIfNot": ""
+   }
+  },
+  {
+   "productId": "P-11",
+   "use": {
+    "buyer": "資料や記事の図版を準備する編集者・ライター、クリエイター、企画・営業担当",
+    "meeting": "プレゼンの導入スライドや、記事・報告書の比較図の準備",
+    "decision": "どの図を何に貼るか、図版として加工してよい範囲はどこまでか",
+    "freeQuestion": "総人口と一般世帯数の順位はどうなっているか",
+    "finishedFigure": "「人口の地図で全国の中の位置を伝えてから、世帯数のランキング図で県ごとの規模の違いを示す」導入スライド。総人口(2025年)の地図と一般世帯数(2020年)のランキング図を並べる",
+    "savedSteps": [
+     "地図やランキング図を一から作る作業",
+     "地図SVGで県ごとの色を編集する作業",
+     "図ごとの年・単位・出典の注記作業"
+    ]
+   },
+   "contents": {
+    "unverified": [
+     "PowerPoint・Excel 365(Windows/Mac)での表示・編集追従は実機で未確認(人間工程)",
+     "同梱 LICENSE-ja.txt と SOURCES.csv の本文は未読(台帳の licenseId と固定版の included 記載からの要約)",
+     "購入後の値の更新・追加配布の有無(固定版であること以外は販売版で確認できない)",
+     "独立画像の枚数と図ごとの再利用条件(横断方針が購入前に照合すると記載)",
+     "SVGの編集手順と対応ソフトの動作",
+     "packs の dataMode が sample である点(販売版が実データである根拠は selectedMetrics と showcaseNote)"
+    ],
+    "conditions": "動作環境(台帳): PowerPoint 365 (Windows / Mac)、SVG 対応ベクター編集ソフト、PNG 閲覧環境、PDF 閲覧環境。ライセンス(client-work): クライアントワーク可ライセンス(購入した範囲: クライアント納品物 (記事・資料・動画) への組み込み可。クライアントワーク可、再販売不可)"
+   },
+   "improvement": {
+    "gaps": [
+     "Excelが収録されず、図の数値を自分の資料向けに並べ替える手段がない",
+     "使い方の説明(図版の貼り方・県の色の編集)が購入前に見えない"
+    ],
+    "formatFit": {
+     "excel": {
+      "fit": "unfit",
+      "reason": "収録物にExcelがなく、商品の価値は図版そのもの。Excelテンプレートは商品の目的に合わない"
+     },
+     "figure": {
+      "fit": "fit",
+      "reason": "PNG・SVGの図版が中心"
+     },
+     "map": {
+      "fit": "fit",
+      "reason": "人口の地図PNGと編集用の地図SVGが収録済み"
+     },
+     "pptx": {
+      "fit": "fit",
+      "reason": "28指標のPowerPoint図表が収録済み"
+     }
+    },
+    "overlaps": [
+     "P-01(総人口・一般世帯数が同じ指標)",
+     "P-12(編集用の地図SVGを含む)"
+    ],
+    "costHours": {
+     "make": 0.5,
+     "verify": 0.25,
+     "updatePerYear": 0.25,
+     "supportPerSale": 0.1
+    },
+    "costBasis": "仮定: Excelテンプレートは作らず、図版の使い方1枚の原稿のみを想定するため作成0.5時間。実測ではない",
+    "priority": 14,
+    "priorityReason": "Excel化に不向きで、図版の再利用条件の照合が先に必要なため最後",
+    "startCondition": "独立画像の枚数と再利用条件を販売版の同梱物で照合してから、図版の使い方ガイドの要否を判断する"
+   },
+   "template": {
+    "applicable": false,
+    "selection": "prefecture",
+    "metricKeys": [],
+    "chartTitles": [],
+    "reasonIfNot": "収録物にExcelがなく、商品の価値は図版(地図PNG・編集用SVG・PowerPoint)にある。代替として、図版の貼り方・SVGの県の色の編集手順・図ごとの基準年と出典の書き方を1枚のスライド手順書にまとめる案を検討する。地図は編集用SVGとPNG、スライドはPowerPoint図表が代わりになる"
+   }
+  }
+ ]
+}

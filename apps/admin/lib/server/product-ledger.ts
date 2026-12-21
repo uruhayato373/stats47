@@ -31,15 +31,18 @@ export type ProductLedger = {
   experiments: { id: string; status: string; reviewOn: string; due: boolean }[];
   products: LedgerItem[];
   unassigned: string[];
+  unassignedReasons?: Record<string, string>;
 };
 
 export type DevelopmentCandidate = {
+  id: string;
   name: string;
   form: "included" | "bundle" | "standalone";
   audience: string;
   output: string;
   check: string;
   sources: { productId: string; exampleId: string }[];
+  evaluation?: { verdict: "included" | "bundle" | "standalone" | "hold" | "rejected"; reason: string; reopen?: string };
 };
 
 export type ProductStrategy = {
@@ -55,12 +58,18 @@ export function readProductLedger() {
   };
 }
 
+/** データ商品として販売管理に載せる主分類 (無料見本・手順教材・書籍は含めない) */
+export const DATA_PRODUCT_CLASSES = ["municipality", "theme", "all-in-one", "cross"] as const;
+export type ProductClass = (typeof DATA_PRODUCT_CLASSES)[number] | "free-sample";
+
 type LedgerItem = {
   channel: string;
   status: string;
   key: string;
   title: string;
   line: string;
+  productId?: string | null;
+  productClass?: ProductClass | null;
   pageViews: number | null;
   salesYen: number | null;
 };
@@ -84,7 +93,7 @@ function records<T>(id: string) {
 /** 掲載中の商品を起点にする。見本の欠落や重複があっても商品を一覧から落とさない。 */
 export function salesExamples(products: LedgerItem[], landings: Landing[], evidence: Evidence[]) {
   return products
-    .filter((p) => p.channel === "note" && p.status === "published" && ["muni-data", "data-pack-theme", "data-pack-all"].includes(p.line))
+    .filter((p) => p.channel === "note" && p.status === "published" && (DATA_PRODUCT_CLASSES as readonly string[]).includes(p.productClass ?? ""))
     .map((product) => {
       const matches = landings.filter((item) => item.articleKey === product.key);
       const item = matches.length === 1 ? matches[0] : undefined;

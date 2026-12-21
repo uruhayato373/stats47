@@ -90,11 +90,25 @@ export interface ProductVariantOption {
 }
 
 /** 1 パックの型付き定義。P-01〜P-14 を全登録する。 */
+export type ProductClass = "municipality" | "theme" | "all-in-one" | "cross" | "free-sample";
+
+export interface ProductComponent {
+  readonly productId: string;
+  readonly version: string;
+  readonly metricKeys: readonly string[];
+  readonly year: string;
+  readonly areaUnit: "prefecture" | "municipality";
+}
+
 export interface ProductDefinition {
   /** 一意 ID。`^P-\d{2}$`。 */
   readonly id: string;
   /** パックのテーマ (= id と 1:1)。 */
   readonly theme: PackTheme;
+  /** 主分類 (商品群を決める正本。価格で決めない)。 */
+  readonly productClass: ProductClass;
+  /** 横断パックの構成元 (productClass が cross のときだけ)。売上は構成元に足さない。 */
+  readonly components?: readonly ProductComponent[];
   /** 商品名 (出品タイトルの上流)。 */
   readonly name: string;
   /** 主な購入者。 */

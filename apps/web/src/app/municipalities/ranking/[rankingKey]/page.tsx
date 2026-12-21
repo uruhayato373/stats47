@@ -409,7 +409,7 @@ export default async function MunicipalityRankingPage({
       )}
 
       {dataProduct && (
-        <RankingDataProduct product={dataProduct} placement="municipality_ranking_product" />
+        <RankingDataProduct product={dataProduct} placement="municipality_ranking_product" rankingKey={item.rankingKey} />
       )}
 
       {stripScale && stripGroups.length > 0 && (
