@@ -34,6 +34,8 @@ export function approvedAssets(item:GeoSourceItem,meta:GisDatasetMeta,page?:GeoS
 
 export interface PointExport {
   id: string;
+  /** 保存する地物の形。台帳の形の確認と原典の形が一致したものだけ */
+  shape: 'point' | 'line';
   version: string;
   name: string;
   period: string;
@@ -48,11 +50,12 @@ export function pointExportFor(meta: GisDatasetMeta, content?: GeoSourcePageCont
   if (!content || !plan || !permitsSourceMap(meta,content) || plan.delivery==='web-only' || meta.dataId !== content.dataId ||
       meta.latestVersion !== content.version || plan.reviewedVersion !== content.version ||
       !plan.reviewedAt || !plan.nameField || !content.fields.some(f => f.key === plan.nameField) ||
-      plan.kml !== 'viewport' || plan.geometry !== 'point' || plan.rights !== 'verified-cc' ||
-      meta.geometryType !== 'point' || meta.license !== 'cc-by-4.0' ||
+      plan.kml !== 'viewport' || plan.rights !== 'verified-cc' ||
+      !((plan.geometry === 'point' && meta.geometryType === 'point') || (plan.geometry === 'line' && meta.geometryType === 'line')) ||
+      meta.license !== 'cc-by-4.0' ||
       policy.sourcePublication !== 'public-r2-eligible' || !policy.publicStructuredOutputAllowed ||
       !meta.sourcePageUrl?.startsWith('https://nlftp.mlit.go.jp/ksj/')) return;
-  return { id: meta.dataId, name: meta.name, version: content.version, period: content.period,
+  return { id: meta.dataId, shape: plan.geometry === 'line' ? 'line' : 'point', name: meta.name, version: content.version, period: content.period,
     source: meta.sourcePageUrl, nameField: plan.nameField, cityField: plan.cityField };
 }
 

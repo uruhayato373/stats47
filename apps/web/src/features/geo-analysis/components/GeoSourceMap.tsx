@@ -279,9 +279,9 @@ export function GeoSourceMap({
   }) : [];
   const issue = view && pointExportIssue(view.matched, view.displayed, points.length);
   const save = () => {
-    if (!pointExport || !view || issue || view.excluded) return;
+    if (!pointExport || !view || issue) return;
     try {
-      const kml = buildPointKml(pointExport, fields, points, view.matched, view.displayed);
+      const kml = buildPointKml(pointExport, fields, points, view.matched, view.displayed, view.excluded);
       const link = document.createElement('a');
       const url = URL.createObjectURL(new Blob([kml], { type: 'application/vnd.google-earth.kml+xml' }));
       link.href = url;
@@ -367,12 +367,12 @@ export function GeoSourceMap({
       {view && view.excluded > 0 && (
         <p role="alert" className="text-sm">元の{(view.total + view.excluded).toLocaleString('ja-JP')}件のうち、形状を確認できない{view.excluded.toLocaleString('ja-JP')}件を除いています。表示のない場所も原典で確認してください。</p>
       )}
-      {pointExport && view && !view.excluded && (
+      {pointExport && view && (
         <div className="space-y-2">
           <Button type="button" variant="outline" className="min-h-11" disabled={Boolean(issue)} onClick={save}>
             {issue ? '表示範囲のKMLを保存' : `表示範囲の${points.length.toLocaleString('ja-JP')}件をKMLで保存`}
           </Button>
-          <p role="status" className="text-sm">{saveError || issue || '選択した区画で、画面内の地点と属性を保存します。パソコンのGoogleマイマップで「インポート」を選び、保存したファイルを開いてください。'}</p>
+          <p role="status" className="text-sm">{saveError || issue || `選択した区画で、画面内の${pointExport.shape === 'line' ? '線' : '地点'}と属性を保存します。${view.excluded ? '形状を確認できない地物は含みません。' : ''}パソコンのGoogleマイマップで「インポート」を選び、保存したファイルを開いてください。`}</p>
         </div>
       )}
       <p className="text-xs leading-relaxed text-muted-foreground">

@@ -29,3 +29,22 @@ export function hasBrokenArea(geometry: Geometry): boolean {
       return false;
   }
 }
+
+/** 線は異なる2点以上が要る。同じ位置だけの線は経路を表さないため、推定で補わずに表示から外す。 */
+function isLine(line: Position[]): boolean {
+  if (line.some(([x, y]) => !Number.isFinite(x) || !Number.isFinite(y))) return false;
+  return line.some(([x, y]) => x !== line[0][0] || y !== line[0][1]);
+}
+
+export function hasBrokenLine(geometry: Geometry): boolean {
+  switch (geometry.type) {
+    case 'LineString':
+      return !isLine(geometry.coordinates);
+    case 'MultiLineString':
+      return !geometry.coordinates.length || geometry.coordinates.some(line => !isLine(line));
+    case 'GeometryCollection':
+      return geometry.geometries.some(hasBrokenLine);
+    default:
+      return false;
+  }
+}

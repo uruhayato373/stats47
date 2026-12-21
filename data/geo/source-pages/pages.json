@@ -3135,12 +3135,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "planned",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "25",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "lineName"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "旅客鉄道の路線と駅を、路線名・運営会社とともに確認できます。",
@@ -3188,12 +3189,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "planned",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "22",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "boc"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "路線バス・コミュニティバスが通る経路と、運行事業者を確認できます。",
@@ -3219,12 +3221,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "planned",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "25",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "stationName"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "駅ごとの乗降客数と、データの有無・記載場所を確認できます。",

@@ -58,6 +58,35 @@ describe('GIS原典ページとKMLの配布条件', () => {
   });
 });
 
+describe('線のKML', () => {
+  const railway = GEO_SOURCE_PAGES.find(page => page.dataId === 'N02')!;
+  const railMeta = GIS_DATASETS.find(entry => entry.dataId === 'N02')!;
+  const line = pointExportFor(railMeta, railway)!;
+  const section: Feature = {type:'Feature',geometry:{type:'LineString',coordinates:[[139.3,35.6],[139.31,35.61]]},
+    properties:{lineName:'中央線',operatorName:'東日本旅客鉄道'}};
+  it('台帳で線と確認した地図だけを線として保存させる', () => {
+    expect(line.shape).toBe('line');
+    expect(settings.shape).toBe('point');
+    expect(pointExportFor({...railMeta,geometryType:'polygon'},railway)).toBeUndefined();
+    expect(pointExportFor(railMeta,{...railway,rollout:{...railway.rollout,geometry:'check'}})).toBeUndefined();
+  });
+  it('線と複線を座標の順に書き、除外した件数を出典に添える', () => {
+    const multi: Feature = {...section,geometry:{type:'MultiLineString',coordinates:[[[139,35],[139.1,35]],[[140,36],[140.1,36.1]]]}};
+    const kml = buildPointKml(line,railway.fields,[section,multi],2,2,3);
+    expect(kml).toContain('<name>中央線</name>');
+    expect(kml).toContain('<LineString><tessellate>1</tessellate><coordinates>139.3,35.6 139.31,35.61</coordinates></LineString>');
+    expect(kml).toContain('<MultiGeometry><LineString><tessellate>1</tessellate><coordinates>139,35 139.1,35</coordinates></LineString>');
+    expect(kml).toContain('形状を確認できない3件は含みません');
+    expect(buildPointKml(line,railway.fields,[section],1,1)).not.toContain('含みません');
+  });
+  it('異なる2点のない線、形の違う地物、不正な座標を書かない', () => {
+    expect(() => buildPointKml(line,railway.fields,[{...section,geometry:{type:'LineString',coordinates:[[139,35],[139,35]]}}],1,1)).toThrow('形状');
+    expect(() => buildPointKml(line,railway.fields,[point],1,1)).toThrow('形');
+    expect(() => buildPointKml(settings,school.fields,[section],1,1)).toThrow('形');
+    expect(() => buildPointKml(line,railway.fields,[{...section,geometry:{type:'LineString',coordinates:[[139,35],[200,35]]}}],1,1)).toThrow('座標');
+  });
+});
+
 describe('原典照合を済ませた配信ファイルの選別', () => {
   const page = GEO_SOURCE_PAGES.find(p=>p.dataId==='A52')!;
   const entry = GIS_DATASETS.find(m=>m.dataId===page.dataId)!;

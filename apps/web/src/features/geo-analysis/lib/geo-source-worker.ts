@@ -1,4 +1,4 @@
-import { hasBrokenArea } from '@stats47/gis/mlit-ksj/geometry';
+import { hasBrokenArea, hasBrokenLine } from '@stats47/gis/mlit-ksj/geometry';
 import { feature } from 'topojson-client';
 
 import { sampleGeoSourceFeatures } from './geo-source-sampling';
@@ -87,7 +87,7 @@ scope.onmessage = async ({ data }) => {
         ? features.filter(f => String(f.properties?.[data.cityField]) === '13201')
         : features;
       records = subset
-        .filter((f) => f.geometry && !hasBrokenArea(f.geometry))
+        .filter((f) => f.geometry && !hasBrokenArea(f.geometry) && !hasBrokenLine(f.geometry))
         .map((f) => ({ feature: f, bounds: geometryBounds(f.geometry) }))
         .filter((r) => r.bounds.every(Number.isFinite));
       excluded = subset.length - records.length;
