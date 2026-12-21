@@ -150,7 +150,7 @@ export function useRankingPageState({
     const rawYear = params.get('year');
     const knownYears = rankingItem.availableYears;
     const urlYear =
-      rawYear && knownYears && !knownYears.some((y) => y.yearCode === rawYear) ? null : rawYear;
+      rawYear && knownYears?.length && !knownYears.some((y) => y.yearCode === rawYear) ? null : rawYear;
     const isUnknownYear = Boolean(rawYear) && !urlYear;
     if (isUnknownYear) params.delete('year');
     const urlNorm = supportedRankingNormalization(

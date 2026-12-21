@@ -151,4 +151,13 @@ describe('ranking display transitions', () => {
     expect(window.location.search).toBe('?year=2023');
     expect(result.current.currentYear).toBe('2023');
   });
+  it('keeps the URL year when the item has an empty year list (nothing to check against)', async () => {
+    vi.mocked(fetchRankingValuesAction).mockResolvedValue(ok(values));
+    window.history.replaceState(null, '', '/ranking/population?year=2023');
+    renderHook(() =>
+      useRankingPageState({ rankingKey: 'population', rankingItem: { ...item, availableYears: [] } as RankingItem, initialRankingValues: values, initialNationalAverageSeries: series, areaType: 'prefecture', selectedYear: '2024' })
+    );
+    await act(async () => {});
+    expect(window.location.search).toBe('?year=2023');
+  });
 });
