@@ -101,6 +101,12 @@ function verifyPrototypes() {
 }
 
 function verifyGuidance() {
+  // 入口の検査 (apps/web/scripts/check-ranking-guidance.ts) をその場で流し、書かれた結果を読む。失敗しても結果は書かれるので止めない
+  try {
+    execFileSync("npx", ["tsx", "scripts/check-ranking-guidance.ts"], { cwd: join(ROOT, "apps/web"), stdio: "inherit" });
+  } catch {
+    console.error("[rollout-evidence] 入口の検査に不合格の商品があります (結果は guidance に記録)");
+  }
   const path = join(LOCAL_ROOT, ".local/data-packs/_prototypes/guidance-check.json");
   return existsSync(path) ? JSON.parse(readFileSync(path, "utf8")).products : prev.guidance;
 }
