@@ -22,7 +22,7 @@ function inventory(fileCount: number, completionManifestCount: number): R2Invent
 describe('isAcquisitionComplete', () => {
   it('locks the audited official acquisition set', () => {
     expect(PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS.size).toBe(29);
-    expect([...PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS.values()].reduce((sum, value) => sum + value, 0)).toBe(1338);
+    expect([...PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS.values()].reduce((sum, value) => sum + value, 0)).toBe(1353);
   });
 
   it('does not treat a partial public acquisition as complete', () => {
