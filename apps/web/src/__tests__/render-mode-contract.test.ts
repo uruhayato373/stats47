@@ -49,6 +49,7 @@ const FORCE_DYNAMIC_PAGES: readonly string[] = [
   "geo/history/[network]/page.tsx",
   "geo/ic-manufacturing/page.tsx",
   "geo/ic-population/page.tsx",
+  "geo/layers/page.tsx", // 2026-12-21 追加: ビルド時に R2 を読めず失敗表示が焼き込まれていた (GEO-LAYERS-CATALOG-01。geo/page.tsx と同じ理由)
   "geo/map/page.tsx",
   "geo/page.tsx",
   "geo/shinkansen-population/page.tsx",

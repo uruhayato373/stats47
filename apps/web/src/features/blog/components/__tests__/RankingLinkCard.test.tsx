@@ -60,6 +60,27 @@ describe('RankingLinkCard', () => {
     expect(fetch).toHaveBeenCalledWith('/api/ranking-card/happoshu-consumption-expenditure');
   });
 
+  it('県庁所在市の値の指標は「上位3市」と数え、行の市名と見出しをそろえる (KAKEI-AREA-LABEL-01)', async () => {
+    mockFetch({
+      ...DATA,
+      top: [{ rank: 1, areaName: '福島市', value: '75.3' }],
+      topAreaNoun: '市',
+    });
+    renderCard();
+
+    await screen.findByText('福島市');
+    expect(screen.getByText('2024年 上位3市')).toBeInTheDocument();
+    expect(screen.queryByText(/上位3県/)).toBeNull();
+  });
+
+  it('地域の数え方を持たない古い応答は「上位3県」と読む', async () => {
+    mockFetch(DATA);
+    renderCard();
+
+    await screen.findByText('高知県');
+    expect(screen.getByText('2024年 上位3県')).toBeInTheDocument();
+  });
+
   it('地図の枠の比率はサムネイル SVG の viewBox (40:21) と一致する', async () => {
     mockFetch(DATA);
     const { container } = renderCard();

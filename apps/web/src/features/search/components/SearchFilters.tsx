@@ -41,7 +41,7 @@ interface SearchFiltersProps {
 /**
  * コンテンツタイプの表示名
  */
-const contentTypeLabels: Record<ContentType | "all", string> = {
+export const contentTypeLabels: Record<ContentType | "all", string> = {
     all: "すべて",
     blog: "ブログ記事",
     ranking: "ランキング",
@@ -84,8 +84,9 @@ export function SearchFilters({
                     {(Object.entries(contentTypeLabels) as [ContentType | "all", string][]).map(
                         ([value, label]) => (
                             <div key={value} className="flex items-center space-x-2">
-                                <RadioGroupItem value={value} id={`type-${value}`} />
-                                <Label htmlFor={`type-${value}`} className="cursor-pointer">
+                                {/* Base UI は id を隠れた input に渡し、見えている radio に名前が付かない。名前は aria-labelledby で付ける (axe: aria-toggle-field-name) */}
+                                <RadioGroupItem value={value} id={`type-${value}`} aria-labelledby={`type-${value}-label`} />
+                                <Label id={`type-${value}-label`} htmlFor={`type-${value}`} className="cursor-pointer">
                                     {label}
                                 </Label>
                             </div>
@@ -114,14 +115,15 @@ export function SearchFilters({
                         <div>
                             <h3 className="text-sm font-semibold mb-3">タグ</h3>
                             <div className="max-h-64 space-y-2 overflow-y-auto">
-                                {blogTags.map(({ tag, count }) => (
+                                {blogTags.map(({ tag, count }, index) => (
                                     <div key={tag} className="flex items-center space-x-2">
                                         <Checkbox
                                             id={`tag-${tag}`}
+                                            aria-labelledby={`tag-label-${index}`}
                                             checked={selectedTags.includes(tag)}
                                             onCheckedChange={() => onTagToggle(tag)}
                                         />
-                                        <Label htmlFor={`tag-${tag}`} className="cursor-pointer">
+                                        <Label id={`tag-label-${index}`} htmlFor={`tag-${tag}`} className="cursor-pointer">
                                             {tag}
                                         </Label>
                                         <Badge variant="secondary" className="ml-auto">

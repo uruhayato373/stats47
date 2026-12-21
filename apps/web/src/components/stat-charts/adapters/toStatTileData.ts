@@ -32,7 +32,8 @@ export function toStatTileData(rawData: StatsSchema[]): StatTileData {
     if (prevTarget && prevTarget.value !== null && prevTarget.value !== 0 && target.value !== null) {
       const rate = ((target.value - prevTarget.value) / Math.abs(prevTarget.value)) * 100;
       changeRate = Math.round(rate * 10) / 10;
-      changeDirection = rate > 0 ? "increase" : rate < 0 ? "decrease" : "neutral";
+      // 向きは表示する丸めた値で決める。丸める前の値で決めると「0%」が増加の色と矢印で出る (2026-12-21)
+      changeDirection = changeRate > 0 ? "increase" : changeRate < 0 ? "decrease" : "neutral";
     }
   }
 

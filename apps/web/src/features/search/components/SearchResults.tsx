@@ -82,9 +82,9 @@ export function SearchResults({ results, query }: SearchResultsProps) {
     // 線の格子のセルとして返す (件数の文章が 1 セル、各結果が 1 セル)。並べる格子は SearchPageClient が持つ
     return (
         <>
-            <p className="text-sm text-muted-foreground">
-                「{query}」の検索結果: {results.length}件
-            </p>
+            {/* 件数は見出しの説明が持つ (ここで 2 度目を出さない)。空白で区切った 2 語以上の検索で一部の語だけに一致した結果があるときだけ、
+                全部の語を含む結果と分けて数を出す (SITE-SEARCH-PRECISION-01・2026-12-21) */}
+            <MatchBreakdown results={results} query={query} />
 
             {results.map((result, index) => {
                 const rowIndex = SEARCH_AD_ROW_AFTER.indexOf(index + 1 as (typeof SEARCH_AD_ROW_AFTER)[number]);
@@ -99,9 +99,9 @@ export function SearchResults({ results, query }: SearchResultsProps) {
                             }
                         >
                             {result.type !== "blog" ? (
-                                <RankingResultCard result={result} />
+                                <RankingResultCard result={result} query={query} />
                             ) : (
-                                <BlogResultCard result={result} />
+                                <BlogResultCard result={result} query={query} />
                             )}
                         </div>
                         {adRow && adRow.length > 0 && (
@@ -121,7 +121,7 @@ export function SearchResults({ results, query }: SearchResultsProps) {
  * ランキング検索結果カード
  * タイトル・サブタイトル・年度・属性・基準を表示
  */
-function RankingResultCard({ result }: { result: SearchResult }) {
+function RankingResultCard({ result, query }: { result: SearchResult; query: string }) {
     return (
         <SurfaceLinkCard href={result.url} className="block p-0 group hover:bg-muted/50">
                 <div className="pb-2 pt-4 px-4">
@@ -158,6 +158,7 @@ function RankingResultCard({ result }: { result: SearchResult }) {
                                 {result.category}
                             </span>
                         )}
+                        <PartialMatchLabel result={result} query={query} />
                     </div>
                 </div>
         </SurfaceLinkCard>
@@ -167,7 +168,7 @@ function RankingResultCard({ result }: { result: SearchResult }) {
 /**
  * ブログ検索結果カード
  */
-function BlogResultCard({ result }: { result: SearchResult }) {
+function BlogResultCard({ result, query }: { result: SearchResult; query: string }) {
     return (
         <SurfaceLinkCard href={result.url} className="block p-0 group hover:bg-muted/50">
                 <div className="pb-2 pt-4 px-4">
@@ -205,12 +206,50 @@ function BlogResultCard({ result }: { result: SearchResult }) {
                             ))}
                         </div>
                     )}
-                    {result.publishedAt && (
-                        <p className="text-xs text-muted-foreground mt-1 ml-6">
-                            {result.publishedAt.slice(0, 10)}
+                    {(result.publishedAt || (isMultiWordQuery(query) && result.matchesAllTerms === false)) && (
+                        <p className="flex flex-wrap gap-x-3 text-xs text-muted-foreground mt-1 ml-6">
+                            {result.publishedAt && <span>{result.publishedAt.slice(0, 10)}</span>}
+                            <PartialMatchLabel result={result} query={query} />
                         </p>
                     )}
                 </div>
         </SurfaceLinkCard>
+    );
+}
+
+/** 空白で区切った 2 語以上の検索か (語の一部一致を結果ごとに示すのはこのときだけ) */
+function isMultiWordQuery(query: string): boolean {
+    return query.trim().split(/\s+/).length >= 2;
+}
+
+/** 一部の語だけに一致した結果の印。2 語以上の検索で、全部の語を含まない結果にだけ出す */
+function PartialMatchLabel({ result, query }: { result: SearchResult; query: string }) {
+    if (!isMultiWordQuery(query) || result.matchesAllTerms !== false) return null;
+    return <span className="text-muted-foreground">一部の語だけに一致</span>;
+}
+
+/**
+ * 全部の語を含む結果と、一部だけに一致した結果の数。
+ * - 2 語以上の検索: 一部一致があるときに内訳を出す
+ * - 1 語の検索: 検索語をそのまま含む結果が 1 件も無いときだけ、一部一致であることを出す (「総人口」の「人口」だけの結果に毎回の注記は出さない)
+ */
+function MatchBreakdown({ results, query }: { results: SearchResult[]; query: string }) {
+    const partial = results.filter((r) => r.matchesAllTerms === false).length;
+    if (partial === 0) return null;
+    const full = results.filter((r) => r.matchesAllTerms === true).length;
+    if (!isMultiWordQuery(query)) {
+        if (full > 0) return null;
+        return (
+            <p data-search-match-breakdown className="text-sm text-muted-foreground">
+                「{query}」をそのまま含む結果はありません。一部に一致する結果 {partial}件を表示しています
+            </p>
+        );
+    }
+    return (
+        <p data-search-match-breakdown className="text-sm text-muted-foreground">
+            {full > 0
+                ? `すべての語を含む結果 ${full}件・一部の語だけに一致する結果 ${partial}件`
+                : `すべての語を含む結果はありません。一部の語だけに一致する結果 ${partial}件を表示しています`}
+        </p>
     );
 }

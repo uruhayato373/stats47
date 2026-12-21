@@ -220,6 +220,41 @@
       "survey": "患者調査",
       "yearFormat": "calendar",
       "evidence": "2026-12-20 に e-Stat の統計表一覧 API getStatsList (searchWord=患者調査) の表題で確認した。調査名は「平成26年患者調査」「平成23年患者調査」のように暦年で呼ばれ、調査期間 (SURVEY_DATE) は 201401-201412 (暦年)。期間は 10月 (推計患者数は 10月中旬の 3 日間のうち医療施設ごとに定めた 1 日)"
+    },
+    {
+      "survey": "全国物価統計調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-21 に総務省統計局のページで表題「平成19年全国物価統計調査」(年で呼ぶ。平成19年11月21日現在の調査で、この調査の最後の回) を確認 (https://www.stat.go.jp/data/zenbutu/2007/index.html)。期間は 11月21日"
+    },
+    {
+      "survey": "学校における教育の情報化の実態等に関する調査",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-21 に文部科学省のページで表題「令和5年度学校における教育の情報化の実態等に関する調査結果」「令和6年度…」(年度で呼ぶ。基準日は翌年の 3月1日) を確認 (https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00062.html)。期間は 3月1日"
+    },
+    {
+      "survey": "公共施設状況調",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-21 に総務省のページで「公共施設状況調経年比較表」の一覧が「平成18年度〜令和5年度」(年度) で並ぶことを確認 (https://www.soumu.go.jp/iken/shisetsu/index.html)。期間は 5月1日"
+    },
+    {
+      "survey": "労働組合基礎調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-21 に厚生労働省の概況資料で表題「令和6年労働組合基礎調査」(年で呼ぶ。6月30日現在を同年7月に調査) を確認 (https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/24/dl/gaikyou.pdf)。期間は 6月30日"
+    },
+    {
+      "survey": "労働争議統計調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-21 に厚生労働省のページで表題「令和6年労働争議統計調査の概況」「令和5年労働争議統計調査の概況」(年で呼び、集計は 1〜12 月) を確認 (https://www.mhlw.go.jp/toukei/list/14-r06.html)。期間は 年間"
+    },
+    {
+      "survey": "運転免許統計",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-21 に警察庁のページで「令和6年版 運転免許統計」(年で呼ぶ。年末の保有者数) を確認 (https://www.npa.go.jp/publications/statistics/koutsuu/menkyo.html)。期間は 年末"
+    },
+    {
+      "survey": "商業統計調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-21 に経済産業省の概況資料で表題「平成19年商業統計調査」(年で呼ぶ) を確認 (https://www.meti.go.jp/statistics/tyo/syougyo/result-2/h19/pdf/gaikyo2.pdf)。期間は 調査日"
     }
   ],
   "itemOverrides": [
@@ -277,6 +312,11 @@
       "code": "B4112",
       "yearFormat": "calendar",
       "reason": "気象庁「気象観測統計指針」2.2.8 (https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf、2026-12-17 取得) が、年の統計は「当該年の1月から12月までの1年間」と定める。期間「年間」の気象の値なので暦年として扱う"
+    },
+    {
+      "code": "F420211",
+      "yearFormat": "calendar",
+      "reason": "定義ページ F (https://www.e-stat.go.jp/koumoku/koumoku_teigi/F、2026-12-21 取得) に F420211 の行が無い (指標 #F04105 転職者比率の基礎項目としてだけ現れる)。同じ節「1年前との就業状態の異動」の F4201〜F4205 は期間「10月1日」・就業構造基本調査で、同調査は総務省統計局が「令和4年就業構造基本調査」と年で呼ぶ (https://www.stat.go.jp/data/shugyou/2022/index.html、2026-12-21 取得)。調査時点の比率なので暦年として扱う"
     }
   ],
   "cityIndicators": [

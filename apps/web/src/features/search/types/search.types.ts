@@ -40,6 +40,8 @@ export interface SearchResult {
   subtitle?: string;
   latestYear?: string;
   score?: number;
+  /** 検索語のトークンを全部含むか (false = 一部だけに一致)。トークンが 1 つの検索では付けない */
+  matchesAllTerms?: boolean;
   publishedAt?: string;
   updatedAt?: string;
 }

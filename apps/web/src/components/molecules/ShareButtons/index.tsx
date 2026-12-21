@@ -14,7 +14,6 @@ import { Check, Facebook, Link as LinkIcon, Share2 } from "lucide-react";
 import { trackShare } from "@/lib/analytics/events";
 
 import { useClipboard } from "./hooks/use-clipboard";
-import { useShareUrl } from "./hooks/use-share-url";
 import { generateShareLinks } from "./utils/generate-share-links";
 
 interface ShareButtonsProps {
@@ -87,21 +86,33 @@ export function ShareButtons({
   shareText,
   platforms,
 }: ShareButtonsProps) {
-  const shareUrl = useShareUrl(url);
-  const { copied, copy } = useClipboard(shareUrl);
+  // URL を渡さないページは、押したときの URL (年・計算方法・開いた県の ?year= / ?norm= / ?pref= を含む) を共有する。
+  // 開いたときの URL を覚えておくと、その後に条件を変えても古い条件のリンクになっていた (2026-12-21)
+  const resolveShareUrl = () => url || window.location.href;
+  const { copied, copy: copyToClipboard } = useClipboard(resolveShareUrl);
+  // コピーも共有の 1 つとして数える (共有先のボタンと同じ share イベント。URL・検索語は送らない)。
+  // 条件のリンクのコピーだけ計測が無く、条件からの再開を数えられなかった (2026-12-21)
+  const copy = () => {
+    trackShare({ method: "リンクをコピー", contentType: "page" });
+    void copyToClipboard();
+  };
   const isProminent = variant === "prominent";
 
-  const allLinks = generateShareLinks(title, shareUrl, shareText);
+  // 並べる共有先の一覧 (名前と色)。リンク先の URL は押したときに作り直す
+  const allLinks = generateShareLinks(title, url ?? "", shareText);
   const shareLinks = platforms
     ? allLinks.filter((l) => platforms.includes(l.name))
     : allLinks;
 
-  if (!shareUrl) return null;
+  // URL が決まる前 (サーバー描画と最初の描画) もボタンを描く。URL は押したときにしか使わず、
+  // 空のときに描かないと、ハイドレーション後に高さ 36px のボタンが現れて下の地図と表を押し下げる
+  // (2026-12-21 実測: ランキングのスマホで CLS 0.034・都道府県のランキング・市区町村の全国ページ・ブログ記事で共通)。
 
   const size = isProminent ? "icon-lg" : "icon";
   const share = (link: (typeof shareLinks)[number]) => {
     trackShare({ method: link.name, contentType: "page" });
-    window.open(link.href, "_blank", "width=600,height=400");
+    const href = generateShareLinks(title, resolveShareUrl(), shareText).find((l) => l.name === link.name)!.href;
+    window.open(href, "_blank", "width=600,height=400");
   };
 
   if (variant === "menu") {

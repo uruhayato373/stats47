@@ -10,7 +10,7 @@ import { DataUsageCard } from "../DataUsageCard";
 import { RankingDefinitionCard } from "../RankingDefinitionCard";
 
 
-import type { RankingItem } from "@stats47/ranking";
+import type { RankingAreaScope, RankingItem } from "@stats47/ranking";
 
 export interface RankingPageSections {
     correlation?: ReactNode;
@@ -50,6 +50,8 @@ interface RankingPageContentSectionsProps {
     dataNote?: string | null;
     /** 集計条件 (指標の補足・属性。「2025年・全目的・一般客」など) */
     definitionDetail?: string | null;
+    /** 47 行が県の値か県庁所在市の値か (CSV の案内の呼び方)。省略時は都道府県 */
+    areaScope?: RankingAreaScope;
     sections: RankingPageSections;
 }
 
@@ -62,6 +64,7 @@ export function RankingPageContentSections({
     normalizationType,
     dataNote,
     definitionDetail,
+    areaScope,
     sections,
 }: RankingPageContentSectionsProps) {
     return (
@@ -74,6 +77,7 @@ export function RankingPageContentSections({
                 normalizationType={normalizationType}
                 hasAllBases={(rankingItem.calculation?.normalizationOptions?.length ?? 0) > 0}
                 categoryKey={rankingItem.categoryKey}
+                areaScope={areaScope}
             />
 
             {sections.insights}

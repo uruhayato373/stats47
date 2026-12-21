@@ -16,7 +16,14 @@ export interface RankingLinkCardData {
     yearName: string;
     top: Array<{ rank: number; areaName: string; value: string }>;
     mapSvg: string;
+    /**
+     * 上位の行の地域の数え方 (「上位3県」「上位3市」)。家計調査のように値が県庁所在市の指標は行に市の名前が
+     * 入るので「市」になる (KAKEI-AREA-LABEL-01)。古い応答には無いので、無いときは「県」と読む
+     */
+    topAreaNoun?: string;
 }
+
+const DEFAULT_TOP_AREA_NOUN = "県";
 
 const RANKING_HREF_RE = /^\/ranking\/([^/?#]+)/;
 /** 市区町村ランキング (`/municipalities/ranking/<key>` と県別の `/<key>/<県コード>`)。BLOG-MUNI-SOURCE-LINK-01 */
@@ -79,7 +86,9 @@ export function RankingLinkCard({ href, children }: RankingLinkCardProps) {
                     {/* 値を県名から離しすぎない (広い画面で右端へ飛ばすと1行として読めない) */}
                     <span className="min-w-0 flex-1 sm:max-w-xs">
                         <span className="block text-xs leading-5 text-muted-foreground">
-                            {data ? `${data.yearName} 上位3県` : "上位3県"}
+                            {data
+                                ? `${data.yearName} 上位3${data.topAreaNoun ?? DEFAULT_TOP_AREA_NOUN}`
+                                : "上位3位"}
                         </span>
                         <span className="mt-1 block space-y-1">
                             {data

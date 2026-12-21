@@ -113,4 +113,51 @@ describe('ranking display transitions', () => {
     expect(result.current.currentYear).toBe('2023');
     expect(result.current.rankingValues).toEqual(normalized);
   });
+  it('ignores a year in the URL that has no data, keeps a valid basis, and removes only the unknown year', async () => {
+    // 共有された古いリンク・手で書き換えた URL (?year=1900) で値の空の年を選ばない (2026-12-21)
+    const withYears = {
+      ...item,
+      availableYears: [
+        { yearCode: '2024', yearName: '2024年' },
+        { yearCode: '2023', yearName: '2023年' },
+      ],
+    } as RankingItem;
+    vi.mocked(fetchRankingValuesAction).mockResolvedValue(ok(normalized));
+    window.history.replaceState(null, '', '/ranking/population?year=1900&norm=per_area');
+    const { result } = renderHook(() =>
+      useRankingPageState({
+        rankingKey: 'population',
+        rankingItem: withYears,
+        initialRankingValues: values,
+        initialNationalAverageSeries: series,
+        areaType: 'prefecture',
+        selectedYear: '2024',
+      })
+    );
+    await act(async () => {});
+    expect(window.location.search).toBe('?norm=per_area');
+    expect(vi.mocked(fetchRankingValuesAction)).toHaveBeenCalledWith('population', 'prefecture', '2024', 'per_area');
+    expect(result.current.currentYear).toBe('2024');
+    expect(result.current.normalizationType).toBe('per_area');
+  });
+  it('reads a year in the URL that has data', async () => {
+    const withYears = { ...item, availableYears: [{ yearCode: '2024', yearName: '2024年' }, { yearCode: '2023', yearName: '2023年' }] } as RankingItem;
+    vi.mocked(fetchRankingValuesAction).mockResolvedValue(ok(values));
+    window.history.replaceState(null, '', '/ranking/population?year=2023');
+    const { result } = renderHook(() =>
+      useRankingPageState({ rankingKey: 'population', rankingItem: withYears, initialRankingValues: values, initialNationalAverageSeries: series, areaType: 'prefecture', selectedYear: '2024' })
+    );
+    await act(async () => {});
+    expect(window.location.search).toBe('?year=2023');
+    expect(result.current.currentYear).toBe('2023');
+  });
+  it('keeps the URL year when the item has an empty year list (nothing to check against)', async () => {
+    vi.mocked(fetchRankingValuesAction).mockResolvedValue(ok(values));
+    window.history.replaceState(null, '', '/ranking/population?year=2023');
+    renderHook(() =>
+      useRankingPageState({ rankingKey: 'population', rankingItem: { ...item, availableYears: [] } as RankingItem, initialRankingValues: values, initialNationalAverageSeries: series, areaType: 'prefecture', selectedYear: '2024' })
+    );
+    await act(async () => {});
+    expect(window.location.search).toBe('?year=2023');
+  });
 });

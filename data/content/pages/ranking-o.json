@@ -3642,6 +3642,22 @@
       "published": true
     },
     {
+      "id": "ranking:pollution-complaint-handling-other-staff-count",
+      "kind": "ranking",
+      "key": "pollution-complaint-handling-other-staff-count",
+      "title": "その他の公害苦情処理担当職員数",
+      "href": "/ranking/pollution-complaint-handling-other-staff-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaint-handling-staff-count",
+      "kind": "ranking",
+      "key": "pollution-complaint-handling-staff-count",
+      "title": "公害苦情処理担当職員数",
+      "href": "/ranking/pollution-complaint-handling-staff-count",
+      "published": false
+    },
+    {
       "id": "ranking:pollution-complaint-received-typical-7-count",
       "kind": "ranking",
       "key": "pollution-complaint-received-typical-7-count",
@@ -3656,6 +3672,94 @@
       "title": "公害苦情処理件数",
       "href": "/ranking/pollution-complaint-resolved-count",
       "published": true
+    },
+    {
+      "id": "ranking:pollution-complaints-carried-forward-handling-count",
+      "kind": "ranking",
+      "key": "pollution-complaints-carried-forward-handling-count",
+      "title": "公害苦情翌年度繰越処理件数",
+      "href": "/ranking/pollution-complaints-carried-forward-handling-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-carried-over-received-count",
+      "kind": "ranking",
+      "key": "pollution-complaints-carried-over-received-count",
+      "title": "公害苦情前年度繰越受付件数",
+      "href": "/ranking/pollution-complaints-carried-over-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-air",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-air",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-air",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-ground-subsidence",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-ground-subsidence",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-ground-subsidence",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-noise",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-noise",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-noise",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-odor",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-odor",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-odor",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-soil",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-soil",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-soil",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-vibration",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-vibration",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-vibration",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-count-water",
+      "kind": "ranking",
+      "key": "pollution-complaints-count-water",
+      "title": "公害苦情件数",
+      "href": "/ranking/pollution-complaints-count-water",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-directly-handled-count",
+      "kind": "ranking",
+      "key": "pollution-complaints-directly-handled-count",
+      "title": "公害苦情直接処理件数",
+      "href": "/ranking/pollution-complaints-directly-handled-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pollution-complaints-new-received-count",
+      "kind": "ranking",
+      "key": "pollution-complaints-new-received-count",
+      "title": "公害苦情新規受付件数",
+      "href": "/ranking/pollution-complaints-new-received-count",
+      "published": false
     },
     {
       "id": "ranking:pollution-complaints-received-per-100k",
@@ -4818,6 +4922,22 @@
       "published": false
     },
     {
+      "id": "ranking:postnatal-health-guidance-count-health-center",
+      "kind": "ranking",
+      "key": "postnatal-health-guidance-count-health-center",
+      "title": "産婦保健指導数",
+      "href": "/ranking/postnatal-health-guidance-count-health-center",
+      "published": false
+    },
+    {
+      "id": "ranking:postnatal-health-guidance-count-municipality",
+      "kind": "ranking",
+      "key": "postnatal-health-guidance-count-municipality",
+      "title": "産婦保健指導数",
+      "href": "/ranking/postnatal-health-guidance-count-municipality",
+      "published": false
+    },
+    {
       "id": "ranking:potato-consumption-expenditure",
       "kind": "ranking",
       "key": "potato-consumption-expenditure",
@@ -5098,12 +5218,28 @@
       "published": true
     },
     {
+      "id": "ranking:prenatal-health-guidance-count-municipality",
+      "kind": "ranking",
+      "key": "prenatal-health-guidance-count-municipality",
+      "title": "妊婦保健指導数",
+      "href": "/ranking/prenatal-health-guidance-count-municipality",
+      "published": false
+    },
+    {
       "id": "ranking:prenatal-postnatal-health-guidance-count",
       "kind": "ranking",
       "key": "prenatal-postnatal-health-guidance-count",
       "title": "妊産婦保健指導数",
       "href": "/ranking/prenatal-postnatal-health-guidance-count",
       "published": true
+    },
+    {
+      "id": "ranking:prenatal-postnatal-health-guidance-count-health-center",
+      "kind": "ranking",
+      "key": "prenatal-postnatal-health-guidance-count-health-center",
+      "title": "妊産婦保健指導数",
+      "href": "/ranking/prenatal-postnatal-health-guidance-count-health-center",
+      "published": false
     },
     {
       "id": "ranking:prenatal-postnatal-health-guidance-count-municipality",
@@ -5120,6 +5256,14 @@
       "title": "妊産婦訪問指導数",
       "href": "/ranking/prenatal-postnatal-home-visit-count",
       "published": true
+    },
+    {
+      "id": "ranking:prenatal-postnatal-home-visit-count-health-center",
+      "kind": "ranking",
+      "key": "prenatal-postnatal-home-visit-count-health-center",
+      "title": "妊産婦訪問指導数",
+      "href": "/ranking/prenatal-postnatal-home-visit-count-health-center",
+      "published": false
     },
     {
       "id": "ranking:prenatal-postnatal-home-visit-count-municipality",
@@ -5506,6 +5650,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-final-consumption-expenditure-nominal-h17",
+      "kind": "ranking",
+      "key": "private-final-consumption-expenditure-nominal-h17",
+      "title": "民間最終消費支出",
+      "href": "/ranking/private-final-consumption-expenditure-nominal-h17",
+      "published": false
+    },
+    {
       "id": "ranking:private-final-consumption-expenditure-nominal-h23",
       "kind": "ranking",
       "key": "private-final-consumption-expenditure-nominal-h23",
@@ -5519,6 +5671,14 @@
       "key": "private-final-consumption-expenditure-nominal-h27",
       "title": "民間最終消費支出",
       "href": "/ranking/private-final-consumption-expenditure-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:private-final-consumption-expenditure-real-h17",
+      "kind": "ranking",
+      "key": "private-final-consumption-expenditure-real-h17",
+      "title": "民間最終消費支出",
+      "href": "/ranking/private-final-consumption-expenditure-real-h17",
       "published": false
     },
     {
@@ -6554,6 +6714,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-elementary-school-building-floor-area",
+      "kind": "ranking",
+      "key": "public-elementary-school-building-floor-area",
+      "title": "小学校校舎面積",
+      "href": "/ranking/public-elementary-school-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:public-elementary-school-consumption-expenditure",
       "kind": "ranking",
       "key": "public-elementary-school-consumption-expenditure",
@@ -6570,12 +6738,44 @@
       "published": true
     },
     {
+      "id": "ranking:public-elementary-school-gymnasium-count",
+      "kind": "ranking",
+      "key": "public-elementary-school-gymnasium-count",
+      "title": "小学校屋内運動場保有校数",
+      "href": "/ranking/public-elementary-school-gymnasium-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-elementary-school-gymnasium-floor-area",
+      "kind": "ranking",
+      "key": "public-elementary-school-gymnasium-floor-area",
+      "title": "小学校屋内運動場面積",
+      "href": "/ranking/public-elementary-school-gymnasium-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:public-elementary-school-pool-count",
+      "kind": "ranking",
+      "key": "public-elementary-school-pool-count",
+      "title": "小学校プール保有校数",
+      "href": "/ranking/public-elementary-school-pool-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-elementary-school-pool-installation-rate",
       "kind": "ranking",
       "key": "public-elementary-school-pool-installation-rate",
       "title": "公立小学校プール設置率",
       "href": "/ranking/public-elementary-school-pool-installation-rate",
       "published": true
+    },
+    {
+      "id": "ranking:public-elementary-school-wooden-building-floor-area",
+      "kind": "ranking",
+      "key": "public-elementary-school-wooden-building-floor-area",
+      "title": "小学校木造校舎面積",
+      "href": "/ranking/public-elementary-school-wooden-building-floor-area",
+      "published": false
     },
     {
       "id": "ranking:public-enterprise-accounting-staff",
@@ -6682,12 +6882,28 @@
       "published": false
     },
     {
+      "id": "ranking:public-high-school-building-floor-area",
+      "kind": "ranking",
+      "key": "public-high-school-building-floor-area",
+      "title": "高等学校校舎面積",
+      "href": "/ranking/public-high-school-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:public-high-school-consumption-expenditure",
       "kind": "ranking",
       "key": "public-high-school-consumption-expenditure",
       "title": "国公立高校消費支出額",
       "href": "/ranking/public-high-school-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:public-high-school-pool-count",
+      "kind": "ranking",
+      "key": "public-high-school-pool-count",
+      "title": "高等学校プール保有校数",
+      "href": "/ranking/public-high-school-pool-count",
+      "published": false
     },
     {
       "id": "ranking:public-high-school-pool-installation-rate",
@@ -6714,6 +6930,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-junior-high-school-building-floor-area",
+      "kind": "ranking",
+      "key": "public-junior-high-school-building-floor-area",
+      "title": "中学校校舎面積",
+      "href": "/ranking/public-junior-high-school-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:public-junior-high-school-consumption-expenditure",
       "kind": "ranking",
       "key": "public-junior-high-school-consumption-expenditure",
@@ -6730,12 +6954,44 @@
       "published": true
     },
     {
+      "id": "ranking:public-junior-high-school-gymnasium-count",
+      "kind": "ranking",
+      "key": "public-junior-high-school-gymnasium-count",
+      "title": "中学校屋内運動場保有校数",
+      "href": "/ranking/public-junior-high-school-gymnasium-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-junior-high-school-gymnasium-floor-area",
+      "kind": "ranking",
+      "key": "public-junior-high-school-gymnasium-floor-area",
+      "title": "中学校屋内運動場面積",
+      "href": "/ranking/public-junior-high-school-gymnasium-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:public-junior-high-school-pool-count",
+      "kind": "ranking",
+      "key": "public-junior-high-school-pool-count",
+      "title": "中学校プール保有校数",
+      "href": "/ranking/public-junior-high-school-pool-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-junior-high-school-pool-installation-rate",
       "kind": "ranking",
       "key": "public-junior-high-school-pool-installation-rate",
       "title": "公立中学校プール設置率",
       "href": "/ranking/public-junior-high-school-pool-installation-rate",
       "published": true
+    },
+    {
+      "id": "ranking:public-junior-high-school-wooden-building-floor-area",
+      "kind": "ranking",
+      "key": "public-junior-high-school-wooden-building-floor-area",
+      "title": "中学校木造校舎面積",
+      "href": "/ranking/public-junior-high-school-wooden-building-floor-area",
+      "published": false
     },
     {
       "id": "ranking:public-kindergarten-ratio",
@@ -7826,6 +8082,14 @@
       "published": true
     },
     {
+      "id": "ranking:rent-per-tatami-ur-public-corporation-rented",
+      "kind": "ranking",
+      "key": "rent-per-tatami-ur-public-corporation-rented",
+      "title": "専用住宅の1畳当たり家賃",
+      "href": "/ranking/rent-per-tatami-ur-public-corporation-rented",
+      "published": false
+    },
+    {
       "id": "ranking:rental-car-consumption-expenditure",
       "kind": "ranking",
       "key": "rental-car-consumption-expenditure",
@@ -8034,6 +8298,46 @@
       "published": true
     },
     {
+      "id": "ranking:residential-building-starts-concrete-block",
+      "kind": "ranking",
+      "key": "residential-building-starts-concrete-block",
+      "title": "コンクリートブロック造の着工居住用建築物数",
+      "href": "/ranking/residential-building-starts-concrete-block",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-building-starts-rc",
+      "kind": "ranking",
+      "key": "residential-building-starts-rc",
+      "title": "鉄筋コンクリート造の着工居住用建築物数",
+      "href": "/ranking/residential-building-starts-rc",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-building-starts-src",
+      "kind": "ranking",
+      "key": "residential-building-starts-src",
+      "title": "鉄骨鉄筋コンクリート造の着工居住用建築物数",
+      "href": "/ranking/residential-building-starts-src",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-building-starts-steel",
+      "kind": "ranking",
+      "key": "residential-building-starts-steel",
+      "title": "鉄骨造の着工居住用建築物数",
+      "href": "/ranking/residential-building-starts-steel",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-building-starts-wooden",
+      "kind": "ranking",
+      "key": "residential-building-starts-wooden",
+      "title": "木造の着工居住用建築物数",
+      "href": "/ranking/residential-building-starts-wooden",
+      "published": false
+    },
+    {
       "id": "ranking:residential-district-area",
       "kind": "ranking",
       "key": "residential-district-area",
@@ -8048,6 +8352,46 @@
       "title": "着工居住用建築物床面積",
       "href": "/ranking/residential-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:residential-floor-area-starts-concrete-block",
+      "kind": "ranking",
+      "key": "residential-floor-area-starts-concrete-block",
+      "title": "コンクリートブロック造の着工居住用建築物床面積",
+      "href": "/ranking/residential-floor-area-starts-concrete-block",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-floor-area-starts-rc",
+      "kind": "ranking",
+      "key": "residential-floor-area-starts-rc",
+      "title": "鉄筋コンクリート造の着工居住用建築物床面積",
+      "href": "/ranking/residential-floor-area-starts-rc",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-floor-area-starts-src",
+      "kind": "ranking",
+      "key": "residential-floor-area-starts-src",
+      "title": "鉄骨鉄筋コンクリート造の着工居住用建築物床面積",
+      "href": "/ranking/residential-floor-area-starts-src",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-floor-area-starts-steel",
+      "kind": "ranking",
+      "key": "residential-floor-area-starts-steel",
+      "title": "鉄骨造の着工居住用建築物床面積",
+      "href": "/ranking/residential-floor-area-starts-steel",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-floor-area-starts-wooden",
+      "kind": "ranking",
+      "key": "residential-floor-area-starts-wooden",
+      "title": "木造の着工居住用建築物床面積",
+      "href": "/ranking/residential-floor-area-starts-wooden",
+      "published": false
     },
     {
       "id": "ranking:residential-land-price-change-rate",
@@ -9154,6 +9498,158 @@
       "published": true
     },
     {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount-dependents",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount-dependents",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount-insured",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount-insured",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount-treatment",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount-treatment",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount-treatment",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount-treatment-dependents",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount-treatment-dependents",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount-treatment-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-amount-treatment-insured",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-amount-treatment-insured",
+      "title": "船員保険給付金額",
+      "href": "/ranking/seamen-insurance-sickness-benefit-amount-treatment-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count-dependents",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count-dependents",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count-insured",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count-insured",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count-treatment",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count-treatment",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count-treatment",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count-treatment-dependents",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count-treatment-dependents",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count-treatment-dependents",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-benefit-case-count-treatment-insured",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-benefit-case-count-treatment-insured",
+      "title": "船員保険給付件数",
+      "href": "/ranking/seamen-insurance-sickness-benefit-case-count-treatment-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-dependents-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-dependents-count",
+      "title": "船員保険被扶養者数",
+      "href": "/ranking/seamen-insurance-sickness-dependents-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-insured-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-insured-count",
+      "title": "船員保険被保険者数",
+      "href": "/ranking/seamen-insurance-sickness-insured-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-sickness-shipowner-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-sickness-shipowner-count",
+      "title": "船員保険船舶所有者数",
+      "href": "/ranking/seamen-insurance-sickness-shipowner-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-unemployment-benefit-amount",
+      "kind": "ranking",
+      "key": "seamen-insurance-unemployment-benefit-amount",
+      "title": "船員保険失業保険金給付金額",
+      "href": "/ranking/seamen-insurance-unemployment-benefit-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-unemployment-benefit-case-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-unemployment-benefit-case-count",
+      "title": "船員保険失業保険金給付件数",
+      "href": "/ranking/seamen-insurance-unemployment-benefit-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-unemployment-insured-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-unemployment-insured-count",
+      "title": "船員保険被保険者数",
+      "href": "/ranking/seamen-insurance-unemployment-insured-count",
+      "published": false
+    },
+    {
+      "id": "ranking:seamen-insurance-unemployment-shipowner-count",
+      "kind": "ranking",
+      "key": "seamen-insurance-unemployment-shipowner-count",
+      "title": "船員保険船舶所有者数",
+      "href": "/ranking/seamen-insurance-unemployment-shipowner-count",
+      "published": false
+    },
+    {
       "id": "ranking:seasonings-group-consumption-expenditure",
       "kind": "ranking",
       "key": "seasonings-group-consumption-expenditure",
@@ -9568,6 +10064,78 @@
       "title": "凶悪犯認知件数",
       "href": "/ranking/serious-crime-per-100k",
       "published": true
+    },
+    {
+      "id": "ranking:service-industry-sales-accommodation-food",
+      "kind": "ranking",
+      "key": "service-industry-sales-accommodation-food",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-education-learning-support",
+      "kind": "ranking",
+      "key": "service-industry-sales-education-learning-support",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-education-learning-support",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-living-related-entertainment",
+      "kind": "ranking",
+      "key": "service-industry-sales-living-related-entertainment",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-living-related-entertainment",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-medical-welfare",
+      "kind": "ranking",
+      "key": "service-industry-sales-medical-welfare",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-other-services",
+      "kind": "ranking",
+      "key": "service-industry-sales-other-services",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-other-services",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-professional-scientific-technical",
+      "kind": "ranking",
+      "key": "service-industry-sales-professional-scientific-technical",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-professional-scientific-technical",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-real-estate-leasing",
+      "kind": "ranking",
+      "key": "service-industry-sales-real-estate-leasing",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-real-estate-leasing",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-total",
+      "kind": "ranking",
+      "key": "service-industry-sales-total",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-total",
+      "published": false
+    },
+    {
+      "id": "ranking:service-industry-sales-transport-postal",
+      "kind": "ranking",
+      "key": "service-industry-sales-transport-postal",
+      "title": "サービス産業の売上高",
+      "href": "/ranking/service-industry-sales-transport-postal",
+      "published": false
     },
     {
       "id": "ranking:service-workers-from2010",
@@ -11696,6 +12264,30 @@
       "title": "いちご消費量",
       "href": "/ranking/strawberry-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:students-per-educational-computer-elementary",
+      "kind": "ranking",
+      "key": "students-per-educational-computer-elementary",
+      "title": "教育用コンピュータ1台当たりの児童数",
+      "href": "/ranking/students-per-educational-computer-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:students-per-educational-computer-high-school",
+      "kind": "ranking",
+      "key": "students-per-educational-computer-high-school",
+      "title": "教育用コンピュータ1台当たりの生徒数",
+      "href": "/ranking/students-per-educational-computer-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:students-per-educational-computer-junior-high",
+      "kind": "ranking",
+      "key": "students-per-educational-computer-junior-high",
+      "title": "教育用コンピュータ1台当たりの生徒数",
+      "href": "/ranking/students-per-educational-computer-junior-high",
+      "published": false
     },
     {
       "id": "ranking:students-requiring-japanese-instruction",
@@ -15442,6 +16034,14 @@
       "published": true
     },
     {
+      "id": "ranking:waste-related-test-count",
+      "kind": "ranking",
+      "key": "waste-related-test-count",
+      "title": "廃棄物関係検査件数",
+      "href": "/ranking/waste-related-test-count",
+      "published": false
+    },
+    {
       "id": "ranking:waste-treated-total",
       "kind": "ranking",
       "key": "waste-treated-total",
@@ -15656,6 +16256,22 @@
       "title": "福祉事務所生活保護申請件数",
       "href": "/ranking/welfare-office-public-assistance-applications-per-1000-households",
       "published": true
+    },
+    {
+      "id": "ranking:welfare-pension-payment-annual-amount",
+      "kind": "ranking",
+      "key": "welfare-pension-payment-annual-amount",
+      "title": "福祉年金支給年額",
+      "href": "/ranking/welfare-pension-payment-annual-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-pension-recipient-count",
+      "kind": "ranking",
+      "key": "welfare-pension-recipient-count",
+      "title": "福祉年金受給者数",
+      "href": "/ranking/welfare-pension-recipient-count",
+      "published": false
     },
     {
       "id": "ranking:western-clothing-group-consumption-expenditure",

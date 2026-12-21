@@ -145,13 +145,21 @@ export function useRankingPageState({
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const urlYear = params.get('year');
+    // 値の無い年 (?year=1900・古いリンクの消えた年) は読まず、最新の年のまま URL から外す。
+    // 読むと値が空の年が選ばれ、年の選択が「年度を選択」・答えの 1 行と地図・表が空になっていた (2026-12-21)
+    const rawYear = params.get('year');
+    const knownYears = rankingItem.availableYears;
+    const urlYear =
+      rawYear && knownYears?.length && !knownYears.some((y) => y.yearCode === rawYear) ? null : rawYear;
+    const isUnknownYear = Boolean(rawYear) && !urlYear;
+    if (isUnknownYear) params.delete('year');
     const urlNorm = supportedRankingNormalization(
       rankingItem,
       params.get('norm') ?? undefined
     );
-    if (params.has('norm') && !urlNorm) {
-      params.delete('norm');
+    const isUnknownNorm = params.has('norm') && !urlNorm;
+    if (isUnknownNorm) params.delete('norm');
+    if (isUnknownYear || isUnknownNorm) {
       const qs = params.toString();
       window.history.replaceState(
         null,

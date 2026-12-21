@@ -95,4 +95,15 @@ describe('RankingHeaderPanel', () => {
     expect(note.textContent).toBe('最新 直近');
     expect(note.getAttribute('data-stale')).toBeNull();
   });
+
+  it('同じ名前の指標を区別する補足を、題を変えずに最新年の行の先頭に出す (補足が無ければ何も足さない)', () => {
+    // 6 つの「平均身長ランキング」を学年と性別で見分けられるように (2026-12-21)
+    const { container, rerender } = render(<RankingHeaderPanel metricTitle="平均身長" qualifier="高校2年・男子" nowYear={2026} />);
+    expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('平均身長ランキング');
+    expect(container.querySelector('[data-metric-qualifier]')?.textContent).toBe('高校2年・男子');
+    // 説明の行 (description) を足さず、最新年と同じ行に置く
+    expect(container.querySelector('[data-metric-qualifier]')?.closest('p')?.textContent).toBe('高校2年・男子');
+    rerender(<RankingHeaderPanel metricTitle="総人口" qualifier={null} nowYear={2026} />);
+    expect(container.querySelector('[data-metric-qualifier]')).toBeNull();
+  });
 });
