@@ -15,7 +15,10 @@
       "propertyNames": { "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*$" },
       "additionalProperties": {
         "type": "object",
-        "required": ["license", "decision"],
+        "required": ["decision"],
+        "if": { "properties": { "decision": { "const": "acquire" } } },
+        "then": { "not": { "required": ["license"] } },
+        "else": { "required": ["license"] },
         "additionalProperties": false,
         "properties": {
           "license": { "enum": ["cc-by-4.0", "cc-by-4.0-partial", "commercial-ok", "non-commercial"] },

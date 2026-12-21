@@ -16,10 +16,11 @@ export async function GET(
   const item = await loadGeoSourceItem(dataId);
   const asset = item?.assets[Number(assetIndex)];
   if (!asset || new URL(_request.url).searchParams.get('file') !== asset.key) return new Response('Not found', { status: 404, headers: NO_STORE_CACHE_HEADERS });
+  const key=asset.displayHash ? `app/geo/datasets/${dataId}/areas/${asset.displayHash}.bin` : asset.key;
   if (process.env.CLOUDFLARE_WORKERS === 'true') {
     try {
       const bucket = await getR2Client();
-      const object = await bucket.get(asset.key);
+      const object = await bucket.get(key);
       if (!object) return new Response('Data unavailable', { status: 502, headers: NO_STORE_CACHE_HEADERS });
       // Send stored bytes without HTTP decompression. The browser worker already
       // decodes gzip; nationwide GIS must not expand inside the application Worker.
@@ -41,7 +42,7 @@ export async function GET(
     R2_PUBLIC_BASE_URL;
   let response: Response;
   try {
-    response = await fetch(`${base.replace(/\/$/, '')}/${asset.key}`, {
+    response = await fetch(`${base.replace(/\/$/, '')}/${key}`, {
       signal: _request.signal,
     });
   } catch {

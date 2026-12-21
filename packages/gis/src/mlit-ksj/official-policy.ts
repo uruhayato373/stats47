@@ -1,4 +1,5 @@
 import data from '../../../../data/geo/ksj/official-policy.json';
+import { GIS_DATASETS_BY_ID } from './datasets';
 import type { KsjLicense } from './types';
 
 export type KsjOfficialPolicy = {
@@ -24,9 +25,11 @@ function makePolicy(
 
 /** 記録の正本は台帳 `geo.ksj-official-policy` (data/geo/ksj/official-policy.json)。ここは導出して export するだけ */
 export const UNREGISTERED_KSJ_OFFICIAL_POLICY = new Map<string, KsjOfficialPolicy>(
-  Object.entries(data.policies as Record<string, Pick<KsjOfficialPolicy, 'license' | 'decision'>>).map(
-    ([dataId, p]) => [dataId, makePolicy(p.license, p.decision)] as const
-  )
+  Object.entries(data.policies).map(([dataId, p]) => {
+    const license = 'license' in p ? p.license : GIS_DATASETS_BY_ID.get(dataId)?.license;
+    if (!license) throw Error('取得対象の利用条件が未登録です ' + dataId);
+    return [dataId, makePolicy(license as KsjLicense, p.decision as KsjOfficialPolicy['decision'])] as const;
+  })
 );
 
 export const EXPECTED_UNREGISTERED_POLICY_COUNT = 85;

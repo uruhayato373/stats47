@@ -12,6 +12,8 @@ import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';
 import { SurfaceCard } from '@/components/surface';
 
 import {
+  datasetJson,
+  pointExportFor,
   GeoSourceExplorer,
   GeoSourceNavigation,
   GeoSourceReading,
@@ -19,6 +21,8 @@ import {
   loadGeoSourceItem,
 } from '@/features/geo-analysis';
 import { infraHistoryPath, infraNetworkNoun } from '@/features/infra-history';
+
+import { SITE_ORIGIN } from '@/config/site';
 
 import type { Metadata } from 'next';
 type Props = { params: Promise<{ dataId: string }> };
@@ -30,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: meta ? `${meta.name}のGIS地図` : 'GISが見つかりません',
     description: content?.summary,
-    alternates: { canonical: `/geo/datasets/${dataId}` },
+    alternates: { canonical: `${SITE_ORIGIN}/geo/datasets/${dataId}` },
   };
 }
 export default async function GeoDatasetPage({ params }: Props) {
@@ -46,7 +50,13 @@ export default async function GeoDatasetPage({ params }: Props) {
     loadGeoSourceItem(dataId),
   ]);
   const content = findGeoSourcePage(dataId, meta.latestVersion);
-  const sourcePageHref = item?.sourceUrl || meta.sourcePageUrl;
+  const sourcePageHref = meta.sourcePageUrl || item?.sourceUrl;
+  const structured = item && content && item.version === content.version ? datasetJson(meta, content, SITE_ORIGIN) : null;
+  const held = content?.rollout.delivery==='hold';
+  const partial = item?.sourceCount && item.assets.length < item.sourceCount;
+  const terms = !content || ['review', 'conditions'].includes(content.rollout.rights)
+    ? '原典の年度・地域ごとの利用条件を確認してください'
+    : meta.license === 'cc-by-4.0' ? 'CC BY 4.0' : '商用利用可能（個別条件あり）';
   // 同じものの変遷ページ (交通網の変遷)。現況の単体ページから時系列へ移れるようにする
   const historyNetworks = findInfraNetworksForDataset(dataId);
   return (
@@ -56,6 +66,7 @@ export default async function GeoDatasetPage({ params }: Props) {
         <GeoSourceNavigation catalog={catalog} currentDataId={dataId} />
       }
     >
+      {structured && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structured }} />}
       <Breadcrumbs
         className="mb-2"
         items={[
@@ -75,11 +86,24 @@ export default async function GeoDatasetPage({ params }: Props) {
         meta={`${dataId}・原典版 ${meta.latestVersion}${item ? `・${item.assets.length}配布ファイル` : ''}`}
       />
       <GeoSourceNavigation catalog={catalog} currentDataId={dataId} mobile />
-      {item ? (
+      {partial && item && (
+        <p className="mb-3 text-sm leading-relaxed">
+          全{item.sourceCount}ファイルのうち、原典と照合した{item.assets.length}ファイルを表示します。未掲載地域は
+          {sourcePageHref ? <ExternalAnchor href={sourcePageHref} className="text-primary underline">国土交通省の原典</ExternalAnchor> : '国土交通省の原典'}
+          でご確認ください。
+        </p>
+      )}
+      {held ? (
+        <SurfaceCard>
+          <p data-geo-held={dataId}>{content.rollout.basis}</p>
+          {sourcePageHref && <ExternalAnchor href={sourcePageHref} className="text-primary underline">国土交通省で対象地域の情報を確認する</ExternalAnchor>}
+        </SurfaceCard>
+      ) : item ? (
         <GeoSourceExplorer
           key={`${item.dataId}/${item.version}`}
           item={item}
           fields={content?.fields}
+          pointExport={pointExportFor(meta, content)}
           classification={findKsjClassification(dataId)}
         />
       ) : catalog &&
@@ -120,7 +144,7 @@ export default async function GeoDatasetPage({ params }: Props) {
       )}
       <ContentDisclosure
         title="出典・利用条件"
-        description={`国土交通省「国土数値情報」・${meta.license === 'cc-by-4.0' ? 'CC BY 4.0' : '商用利用可能（個別条件あり）'}`}
+        description={`国土交通省「国土数値情報」・${terms}`}
         className="mt-3"
         contentClassName="space-y-2"
       >
@@ -129,11 +153,13 @@ export default async function GeoDatasetPage({ params }: Props) {
           。stats47が表示用に座標・形状・属性を変換しています。変換・簡略化後の地物を表示し、原典の全精度を保証するものではありません。
         </p>
         <p className="text-sm">
-          {meta.license === 'cc-by-4.0'
-            ? 'CC BY 4.0'
-            : '商用利用可能（原典の個別条件を確認）'}
-          。初回取得日時はこの一覧では確認できません。原典版と一覧の検証日を区別して掲載しています。
+          {terms}。{content?.rollout.reviewedAt && `利用条件の確認日 ${content.rollout.reviewedAt}。`}
+          {!held && content?.rollout.basis}
+          {meta.license==='commercial-ok' && ' 位置や時点に誤差があります。再利用時には出典・加工者と適用限界、権利の所在を次の利用者に伝えてください。'}
         </p>
+        <ExternalAnchor href={meta.license==='commercial-ok'?'https://nlftp.mlit.go.jp/ksj/other/agreement_02.html':'https://nlftp.mlit.go.jp/ksj/other/agreement.html'} className="mr-3 text-sm text-primary underline">
+          国土数値情報の利用規約
+        </ExternalAnchor>
         {sourcePageHref && (
           <ExternalAnchor
             href={sourcePageHref}

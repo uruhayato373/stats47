@@ -10,6 +10,7 @@ export {
   loadGeoSourceCatalog,
   loadGeoSourceItem,
 } from './lib/load-geo-source-catalog';
+export { datasetJson, pointExportFor } from './lib/geo-source-publication';
 export { GeoSourceExplorer } from './components/GeoSourceExplorer';
 export { GeoSourceDirectory } from './components/GeoSourceDirectory';
 export { GeoSourceNavigation } from './components/GeoSourceNavigation';

@@ -1,4 +1,5 @@
 import 'server-only';
+import { findGeoSourcePage } from '@stats47/data-configs/geo';
 import { GIS_DATASETS_BY_ID, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
@@ -8,6 +9,7 @@ import {
   parseGeoSourceItem,
 } from './geo-source-catalog';
 import { withReadableGeoSourceLabels } from './geo-source-label';
+import { approvedAssets, permitsSourceMap } from './geo-source-publication';
 
 export async function loadGeoSourceCatalog() {
   try {
@@ -17,14 +19,12 @@ export async function loadGeoSourceCatalog() {
     if (!catalog) return null;
     return {
       ...catalog,
-      items: catalog.items.filter((item) => {
+      items: catalog.items.flatMap((item) => {
         const meta = GIS_DATASETS_BY_ID.get(item.dataId);
-        return (
-          meta &&
-          meta.latestVersion === item.version &&
-          getKsjLicensePolicy(meta.license).sourcePublication ===
-            'public-r2-eligible'
-        );
+        const page=findGeoSourcePage(item.dataId,item.version);
+        if (!meta || !page || !permitsSourceMap(meta,page)) return [];
+        const files=page.rollout.repairs?.flatMap(a=>a.files);
+        return [{...item,assetCount:files?.length??item.assetCount}];
       }),
     };
   } catch {
@@ -44,7 +44,7 @@ export async function loadGeoSourceItem(dataId: string) {
       await fetchFromR2AsJson<unknown>(`app/geo/datasets/${dataId}/item.json`)
     );
     return item?.dataId === dataId && item.version === meta.latestVersion
-      ? withReadableGeoSourceLabels(item)
+      ? approvedAssets(withReadableGeoSourceLabels(item), meta, findGeoSourcePage(dataId,item.version))
       : null;
   } catch {
     return null;
