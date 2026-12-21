@@ -74,7 +74,8 @@
     --content-radius: 6px; /* rounded-content */
 
     /* データの状態色 (上位・良い値 / 下位・悪い値 / 注意 / 補足)。text-positive, bg-positive-soft 等 */
-    --positive: 161 94% 30%;
+    /* 161 94% 30% (#059467) は白地で 3.86 対 1 で、小さい増加表示が読めなかった。#047857 で 5.48 対 1 (2026-12-21 REGION-COMPARE-CONTRAST-01) */
+    --positive: 163 94% 24%;
     --positive-soft: 152 81% 96%;
     --negative: 0 72% 51%;
     --negative-soft: 0 86% 97%;

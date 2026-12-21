@@ -55,6 +55,19 @@ describe("toStatTileData", () => {
     expect(result.changeDirection).toBe("decrease");
   });
 
+  it("丸めて 0% になる小さな増加は増減なし (neutral) として返す", () => {
+    // 0.04% の増加は「0%」と表示されるので、増加の色と矢印を付けない
+    const rawData: StatsSchema[] = [
+      { ...baseRow, yearCode: "2020", yearName: "2020年", value: 100000 },
+      { ...baseRow, yearCode: "2021", yearName: "2021年", value: 100040 },
+    ];
+
+    const result = toStatTileData(rawData);
+
+    expect(result.changeRate).toBe(0);
+    expect(result.changeDirection).toBe("neutral");
+  });
+
   it("1年分のみの場合は前年比が null", () => {
     const rawData: StatsSchema[] = [
       { ...baseRow, yearCode: "2021", yearName: "2021年", value: 500 },

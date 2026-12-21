@@ -33,18 +33,27 @@ interface PrefectureSelectProps {
   excludeCode: string;
   /** ドット表示色 */
   color: string;
+  /** 地域の識別記号。枠線の色だけに頼らず文字でも A・B を区別する */
+  slot: "A" | "B";
 }
 
 /**
  * 都道府県選択ドロップダウン（地域A・B共通サブコンポーネント）
  */
-function PrefectureSelect({ value, onChange, excludeCode, color }: PrefectureSelectProps) {
+function PrefectureSelect({ value, onChange, excludeCode, color, slot }: PrefectureSelectProps) {
   const allPrefectures = fetchPrefectures();
   const available = allPrefectures.filter((p) => p.prefCode !== excludeCode);
   const selected = allPrefectures.find((p) => p.prefCode === value);
 
   return (
-    <div>
+    <div className="flex items-center gap-2">
+      <span
+        aria-hidden="true"
+        className="flex size-9 shrink-0 items-center justify-center border-2 text-sm font-bold text-foreground"
+        style={{ borderColor: color }}
+      >
+        {slot}
+      </span>
       <Select
         value={value || ""}
         onValueChange={(code) => {
@@ -105,11 +114,13 @@ export function RegionSelector({ selectedAreaCodes, categoryKey, startTransition
           onChange={handleSelectA}
           excludeCode={codeB}
           color={REGION_A_COLOR}
+          slot="A"
         />
 
         {/* VS バッジ */}
         <div className="flex h-9 items-center justify-center">
-          <span className="text-sm font-bold text-muted-foreground/50">VS</span>
+          {/* 半透明にすると白地で 2.0 対 1・暗色で 2.65 対 1 になり読めなかった (2026-12-21 REGION-COMPARE-CONTRAST-01) */}
+          <span className="text-sm font-bold text-muted-foreground">VS</span>
         </div>
 
         {/* 地域B */}
@@ -118,6 +129,7 @@ export function RegionSelector({ selectedAreaCodes, categoryKey, startTransition
           onChange={handleSelectB}
           excludeCode={codeA}
           color={REGION_B_COLOR}
+          slot="B"
         />
       </div>
 
