@@ -55,4 +55,14 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearchNoResults).not.toHaveBeenCalled();
     expect((screen.getByRole("textbox") as HTMLInputElement).value).toBe("病院");
   });
+
+  it("DOM の順は検索欄 → 絞り込み → 結果で、見た目の順と Tab の順がそろう (SITE-SEARCH-PRECISION-01)", () => {
+    render(page("人口", [result]));
+    const input = screen.getByRole("textbox");
+    const filter = screen.getByRole("radio", { name: "ブログ記事" });
+    const firstResult = screen.getByRole("link", { name: /総人口/ });
+    const follows = (a: Element, b: Element) => Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(follows(input, filter)).toBe(true);
+    expect(follows(filter, firstResult)).toBe(true);
+  });
 });

@@ -62,37 +62,24 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [query]);
 
-  // 本文の線の格子の中に、結果の列と絞り込みの列を 2 列の格子で置く。結果の列は検索欄・件数・各結果・広告を
-  // それぞれ 1 セルにする (パネルと文章を 1 つのセルに混ぜると文章が線に接する)
+  // 本文の線の格子の中に、結果の列と絞り込みの列を 2 列の格子で置く。結果の列は件数・各結果・広告を
+  // それぞれ 1 セルにする (パネルと文章を 1 つのセルに混ぜると文章が線に接する)。
+  // DOM は「検索欄 → 絞り込み → 結果」の順 (見た目の順と Tab の順をそろえる。SITE-SEARCH-PRECISION-01)。
+  // スマホは 1 列でこの順に積み、md 以上は絞り込みを右の列に置いて検索欄と結果を左の列に縦に並べる
   return (
     <PanelGrid className="md:grid-cols-[1fr_240px]">
-      {/* メインコンテンツ: 検索と結果 */}
-      <PanelGrid className="min-h-[400px] content-start">
-        <div>
-          {/* key: 戻る・進むで検索語が替わったとき、入力欄も URL の検索語に戻す */}
-          <SearchInput
-            key={query}
-            onSearch={handleSearch}
-            placeholder="ランキング・ブログ記事を検索..."
-            defaultValue={query}
-          />
-        </div>
+      <div className="md:col-start-1 md:row-start-1">
+        {/* key: 戻る・進むで検索語が替わったとき、入力欄も URL の検索語に戻す */}
+        <SearchInput
+          key={query}
+          onSearch={handleSearch}
+          placeholder="ランキング・ブログ記事を検索..."
+          defaultValue={query}
+        />
+      </div>
 
-        {isSearching ? (
-          <div className="flex flex-col gap-4">
-            <Skeleton className="h-24 w-full" />
-            <Skeleton className="h-24 w-full" />
-            <Skeleton className="h-24 w-full" />
-          </div>
-        ) : (
-          <SearchResults results={results} query={query} />
-        )}
-
-        {!isSearching && results.length > 0 && <FooterAdSlot />}
-      </PanelGrid>
-
-      {/* 右サイドバー: フィルター */}
-      <div className="md:order-last order-first">
+      {/* 絞り込み */}
+      <div className="md:col-start-2 md:row-span-2 md:row-start-1">
         <SearchFilters
           selectedType={filters.type}
           selectedCategory={filters.category}
@@ -110,6 +97,21 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
           blogYears={filterMeta.blogYears}
         />
       </div>
+
+      {/* 検索結果 */}
+      <PanelGrid className="min-h-[400px] content-start md:col-start-1 md:row-start-2">
+        {isSearching ? (
+          <div className="flex flex-col gap-4">
+            <Skeleton className="h-24 w-full" />
+            <Skeleton className="h-24 w-full" />
+            <Skeleton className="h-24 w-full" />
+          </div>
+        ) : (
+          <SearchResults results={results} query={query} />
+        )}
+
+        {!isSearching && results.length > 0 && <FooterAdSlot />}
+      </PanelGrid>
     </PanelGrid>
   );
 }
