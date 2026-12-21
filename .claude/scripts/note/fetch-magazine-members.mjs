@@ -17,10 +17,9 @@ const OUT = join(ROOT, ".local/note-operator-debug");
 mkdirSync(OUT, { recursive: true });
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
 
-// note.com 実在マガジン (fetch-note-magazines の結果)
+// note.com 実在マガジン (fetch-note-magazines の結果)。
+// 旧公務員マガジン 2 つ (m512ad7023815・m1b836e4c8dce) は note 上で削除済みなので外した。
 const MAGS = [
-  { catalogKey: "koumuin-claude-code", noteKey: "m512ad7023815" },
-  { catalogKey: "koumuin-estat-claude-code", noteKey: "m1b836e4c8dce" },
   { catalogKey: "product-d3-colors", noteKey: "mfe0fab2606eb" },
 ];
 

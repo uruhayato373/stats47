@@ -47,6 +47,7 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 限定記事のカバーに紺×緑の型を使うときは、note-cover の経路 (data/note/cover-policies.json) に公務員AIノートのカテゴリ方針を1つ足してから作る。型の文面は Drive の stats47/note-membership/公務員AIノート/series-template.md
 - **観測 (2026-12-21)** メンバーシップ一本にした (オーナー決定)。キットの単品販売は公開前に取りやめ (販売0・EXP-015 abandoned・knowhow-kit stop・KNOWHOW-PRODUCT-PILOT-01 は見送り)。キットの中身は限定記事の連載 (全8回・月2本・第1回は公開と同時・ZIP は第3回) に小分けにする。買い切りは掲示板で需要が見えた型から改めて作る。note 上は掲示板プラン月500円・加入から1か月無料・特典4行・紺×緑の画像を保存済み (未公開)。特典マガジンに入れる有料記事は5本 (各300円・12/21に note の API で確認)。連載計画・開始の記事の下書き・入力シートは Drive の stats47/note-membership/公務員AIノート/。残り (オーナー): 職場の了解、プランの公開、開始の記事と第1回の公開、特典マガジンの作成、旧マガジン2つの販売を続けるか、第3回の前に ZIP を Windows で通す
 - **観測 (2026-12-21)** メンバー特典マガジン「公務員AIノート｜メンバー特典マガジン」(https://note.com/stats47/m/mfe0fab2606eb) を作り、有料記事5本 (n1e72ba0b4a43・nc5a1358141a5・n347f923606f1・n527e817995e9・n20299fc77b17) を入れて掲示板プランに紐付けた (オーナー保存済み)。マガジン数の上限のため、記事0本・購入者0人だった D3.js 配色の有料マガジンを作り替えた (新規購入は停止・D3.js 配色の販売はやめた)。台帳のキー product-d3-colors は note のマガジン ID とリンクカードの台帳に結ぶため据え置き、名前と説明を直した。data/ogp/link-card-rollout.json の magazine:product-d3-colors は旧 D3 のカード画像のままで、リンクカードの設計 (link-card-design.ts) も D3 の文面。このマガジンへのリンクカードを使うときに作り直す。旧公務員マガジン2つの販売継続は未決
+- **観測 (2026-12-21)** 旧公務員マガジン2つ (m512ad7023815・m1b836e4c8dce) は購入者0のまま 2026-12-21 に note 上で削除 (記事は単品で残る)。magazines.json の noteUrl とリンクカード台帳の pageUrl を null・not-published にした (キーは記事台帳の系列として据え置き)。旧マガジンを案内する本文は20本、差し替え文は .local/note-membership/koumuin-ai/old-magazine-link-replacements.md (Drive にも写し)。note の本文編集は本人
 
 ## 🟡 中 — 2〜3ヶ月以内
 
