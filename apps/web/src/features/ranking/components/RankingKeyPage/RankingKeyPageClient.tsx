@@ -24,6 +24,7 @@ import { RANKING_PAGE_TABLE_SIDE } from "@/lib/google-adsense";
 import { classifyRankingSubtitle } from "../../utils/classify-subtitle";
 import { resolveRankingPresentation } from '../../utils/resolve-ranking-presentation';
 import {
+    RankingAnswerLine,
     RankingHeaderPanel,
     RankingHeaderControls,
     RankingHeaderStats,
@@ -189,6 +190,15 @@ export function RankingKeyPageClient({
                 nowYear={nowYear}
                 shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} variant="menu" />}
             />
+            {/* 最初の画面で答え (年・1 位・最下位・値と単位) を読めるようにする。市区町村は表を先に見せる形のまま */}
+            {currentAreaType === "prefecture" && (
+                <RankingAnswerLine
+                    rankingItem={presentedItem}
+                    rankingValues={rankingValues}
+                    areaScope={areaScope}
+                    yearName={latestYearName}
+                />
+            )}
             <RankingHeaderControls
                 normalizationOptions={rankingItem.calculation?.normalizationOptions}
                 normalizationValue={normalizationType ?? "original"}
