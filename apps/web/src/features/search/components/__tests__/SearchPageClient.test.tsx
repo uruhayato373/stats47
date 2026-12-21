@@ -65,4 +65,44 @@ describe("SearchPageClient の操作と計測", () => {
     expect(follows(input, filter)).toBe(true);
     expect(follows(filter, firstResult)).toBe(true);
   });
+
+  it("スマホの絞り込みは今の条件の要約とボタンで開閉し、閉じている間も md 以上では見える (SITE-SEARCH-PRECISION-01)", () => {
+    render(
+      <SearchPageClient
+        query="人口"
+        results={[result]}
+        filters={{ ...EMPTY_SEARCH_FILTERS, type: "ranking", category: "population" }}
+        filterMeta={{ categories: [{ categoryKey: "population", categoryName: "人口・世帯" }], blogTags: [], blogYears: [] }}
+      />,
+    );
+    expect(screen.getByText("ランキング・人口・世帯")).toBeTruthy();
+    const toggle = screen.getByRole("button", { name: "条件を変える" });
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    const panel = document.getElementById(toggle.getAttribute("aria-controls") ?? "");
+    expect(panel?.className).toContain("hidden md:block");
+    fireEvent.click(toggle);
+    expect(screen.getByRole("button", { name: "閉じる" }).getAttribute("aria-expanded")).toBe("true");
+    expect(panel?.className).not.toContain("hidden");
+  });
+
+  it("件数を 2 度出さず、2 語以上で一部の語だけに一致した結果があるときだけ内訳と印を出す", () => {
+    const { container, rerender } = render(page("人口 ランキング", [
+      { ...result, matchesAllTerms: true },
+      { id: "2", title: "人口の記事", description: "", type: "blog", url: "/blog/a", matchesAllTerms: false },
+    ]));
+    expect(container.textContent).not.toContain("の検索結果:");
+    expect(container.querySelector("[data-search-match-breakdown]")?.textContent).toBe("すべての語を含む結果 1件・一部の語だけに一致する結果 1件");
+    expect(screen.getAllByText("一部の語だけに一致")).toHaveLength(1);
+    rerender(page("人口 ランキング", [{ ...result, matchesAllTerms: false }]));
+    expect(container.querySelector("[data-search-match-breakdown]")?.textContent).toBe("すべての語を含む結果はありません。一部の語だけに一致する結果 1件を表示しています");
+    rerender(page("人口", [result]));
+    expect(container.querySelector("[data-search-match-breakdown]")).toBeNull();
+    expect(screen.queryByText("一部の語だけに一致")).toBeNull();
+    // 1 語の検索: そのまま含む結果があれば何も出さず、1 件も無いときだけ一部一致と書く (結果ごとの印は出さない)
+    rerender(page("総人口", [{ ...result, matchesAllTerms: true }, { ...result, id: "3", matchesAllTerms: false }]));
+    expect(container.querySelector("[data-search-match-breakdown]")).toBeNull();
+    rerender(page("ぴよぴよ該当なし", [{ ...result, matchesAllTerms: false }]));
+    expect(container.querySelector("[data-search-match-breakdown]")?.textContent).toBe("「ぴよぴよ該当なし」をそのまま含む結果はありません。一部に一致する結果 1件を表示しています");
+    expect(screen.queryByText("一部の語だけに一致")).toBeNull();
+  });
 });

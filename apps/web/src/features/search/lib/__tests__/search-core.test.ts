@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 
-import { buildSearchResponse, filterLowRelevance, RELEVANCE_FLOOR_RATIO } from "../search-core";
+import { buildSearchResponse, filterLowRelevance, matchesAllQueryTerms, RELEVANCE_FLOOR_RATIO } from "../search-core";
 
 /**
  * MiniSearch の rawResults 相当のモックデータ
@@ -173,5 +173,21 @@ describe("filterLowRelevance (SITE-SEARCH-PRECISION-01)", () => {
     expect(buildSearchResponse(results, "人口 ランキング").total).toBe(1);
     // 種別で絞ると、その種別の中の最上位が基準になり、ブログの結果は残る
     expect(buildSearchResponse(results, "人口 ランキング", { type: "blog" }).total).toBe(1);
+  });
+
+  it("検索語のトークンを全部含むかを結果に付ける (2 語以上の検索ではどの語も丸ごと含むかと同じ)", () => {
+    // 「市区町村」は「市区」「町村」に割れる。両方に当たって初めて「市区町村」を含むとみなす
+    expect(matchesAllQueryTerms(["製造", "品", "出荷", "額", "市区", "町村"], "製造品出荷額 市区町村")).toBe(true);
+    expect(matchesAllQueryTerms(["製造", "品", "出荷", "額", "町村"], "製造品出荷額 市区町村")).toBe(false);
+    expect(matchesAllQueryTerms(["gdp", "県民"], "GDP 県民")).toBe(true);
+    // トークンが 1 つの検索は一部一致が無いので付けない。1 語でもトークンが 2 つ以上なら付ける (画面で出すかは SearchResults が決める)
+    expect(matchesAllQueryTerms(["人口"], "人口")).toBeUndefined();
+    expect(matchesAllQueryTerms(["人口"], "総人口")).toBe(false);
+    const res = buildSearchResponse([
+      { ...rawResults[0], score: 100, queryTerms: ["人口", "ランキング"] },
+      { ...rawResults[2], score: 90, queryTerms: ["人口"] },
+    ], "人口 ランキング");
+    expect(res.results.map((r) => r.matchesAllTerms)).toEqual([true, false]);
+    expect(buildSearchResponse([{ ...rawResults[0], score: 1, queryTerms: ["人口"] }], "人口").results[0]?.matchesAllTerms).toBeUndefined();
   });
 });

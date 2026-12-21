@@ -66,7 +66,7 @@ export function filterLowRelevance<T extends { score?: number; queryTerms?: stri
   const tokens = uniqueTokens(query);
   if (tokens.length < 2 || results.length === 0) return [...results];
 
-  const words = query.split(/\s+/).filter(Boolean).map(uniqueTokens).filter((w) => w.length > 0);
+  const words = queryWords(query);
   const topScore = Math.max(...results.map((r) => r.score ?? 0));
   const floor = topScore * RELEVANCE_FLOOR_RATIO;
 
@@ -76,6 +76,23 @@ export function filterLowRelevance<T extends { score?: number; queryTerms?: stri
     if ((r.score ?? 0) < floor) return false;
     return words.length < 2 || words.some((word) => word.every((t) => matched.has(t)));
   });
+}
+
+/** 空白で区切った語ごとのトークン (トークンの無い語は除く) */
+function queryWords(query: string): string[][] {
+  return query.split(/\s+/).filter(Boolean).map(uniqueTokens).filter((w) => w.length > 0);
+}
+
+/**
+ * 結果が検索語のトークンを全部含むか。トークンが 1 つの検索は undefined (一部一致が無い)。
+ * 空白で区切った語のトークンの和は全体のトークンと同じなので、2 語以上の検索では「どの語も丸ごと含むか」と同じになる。
+ * 「製造品出荷額 市区町村」で「製造品出荷額」だけに当たった結果を、画面で一部一致と示すのに使う
+ */
+export function matchesAllQueryTerms(queryTerms: readonly string[] | undefined, query: string): boolean | undefined {
+  const tokens = uniqueTokens(query);
+  if (tokens.length < 2) return undefined;
+  const matched = new Set(queryTerms ?? []);
+  return tokens.every((t) => matched.has(t));
 }
 
 /**
@@ -133,6 +150,7 @@ export function buildSearchResponse(
     subtitle: r.subtitle,
     latestYear: r.latestYear,
     score: r.score,
+    matchesAllTerms: matchesAllQueryTerms(r.queryTerms, query),
     publishedAt: r.publishedAt,
     updatedAt: r.updatedAt,
   }));

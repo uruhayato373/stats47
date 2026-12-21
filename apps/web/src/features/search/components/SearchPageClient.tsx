@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useOptimistic, useRef, useTransition } from "react";
+import { useEffect, useId, useOptimistic, useRef, useState, useTransition } from "react";
 
 import { useRouter } from "next/navigation";
 
+import { Button } from "@stats47/components/atoms/ui/button";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 
 import { PanelGrid } from "@/components/layout";
@@ -14,7 +15,7 @@ import { trackSearch, trackSearchNoResults } from "@/lib/analytics/events";
 
 import { buildSearchUrl, toggleSearchTag, withSearchType, type SearchFilterState } from "../lib/search-url";
 
-import { SearchFilters } from "./SearchFilters";
+import { contentTypeLabels, SearchFilters } from "./SearchFilters";
 import { SearchInput } from "./SearchInput";
 import { SearchResults } from "./SearchResults";
 
@@ -38,6 +39,10 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
   // 遷移が終わるまでの間も、選んだ項目をすぐ選択済みに見せる
   const [filters, setOptimisticFilters] = useOptimistic(urlFilters);
   const submittedQuery = useRef<string | null>(null);
+  // スマホは絞り込みを要約の 1 行にたたみ、押したときだけ開く (結果の 1 件目を上げる。md 以上は常に開いた列)
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const filtersId = useId();
+  const filterSummary = summarizeFilters(filters, filterMeta);
 
   const navigate = (nextQuery: string, nextFilters: SearchFilterState) => {
     startTransition(() => {
@@ -78,24 +83,42 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
         />
       </div>
 
-      {/* 絞り込み */}
+      {/* 絞り込み。スマホは今の条件の要約と開閉のボタン、md 以上はボタンを出さず常に開く */}
       <div className="md:col-start-2 md:row-span-2 md:row-start-1">
-        <SearchFilters
-          selectedType={filters.type}
-          selectedCategory={filters.category}
-          selectedTags={filters.tags}
-          selectedYear={filters.year}
-          selectedMonth={filters.month}
-          onTypeChange={(type) => applyFilters(withSearchType(filters, type))}
-          onCategoryChange={(category) => applyFilters({ ...filters, category })}
-          onTagToggle={(tag) => applyFilters(toggleSearchTag(filters, tag))}
-          onYearChange={(year) => applyFilters({ ...filters, year, month: year ? filters.month : undefined })}
-          onMonthChange={(month) => applyFilters({ ...filters, month })}
-          onClearBlogFilters={() => applyFilters({ type: "blog", tags: [] })}
-          categories={filterMeta.categories}
-          blogTags={filterMeta.blogTags}
-          blogYears={filterMeta.blogYears}
-        />
+        <div className="flex items-center justify-between gap-3 md:hidden">
+          <p className="min-w-0 text-sm">
+            <span className="text-muted-foreground">絞り込み: </span>
+            {filterSummary}
+          </p>
+          <Button
+            variant="outline"
+            size="sm"
+            aria-expanded={filtersOpen}
+            aria-controls={filtersId}
+            onClick={() => setFiltersOpen((open) => !open)}
+            className="shrink-0"
+          >
+            {filtersOpen ? "閉じる" : "条件を変える"}
+          </Button>
+        </div>
+        <div id={filtersId} className={filtersOpen ? "mt-4 md:mt-0" : "hidden md:block"}>
+          <SearchFilters
+            selectedType={filters.type}
+            selectedCategory={filters.category}
+            selectedTags={filters.tags}
+            selectedYear={filters.year}
+            selectedMonth={filters.month}
+            onTypeChange={(type) => applyFilters(withSearchType(filters, type))}
+            onCategoryChange={(category) => applyFilters({ ...filters, category })}
+            onTagToggle={(tag) => applyFilters(toggleSearchTag(filters, tag))}
+            onYearChange={(year) => applyFilters({ ...filters, year, month: year ? filters.month : undefined })}
+            onMonthChange={(month) => applyFilters({ ...filters, month })}
+            onClearBlogFilters={() => applyFilters({ type: "blog", tags: [] })}
+            categories={filterMeta.categories}
+            blogTags={filterMeta.blogTags}
+            blogYears={filterMeta.blogYears}
+          />
+        </div>
       </div>
 
       {/* 検索結果 */}
@@ -114,4 +137,15 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
       </PanelGrid>
     </PanelGrid>
   );
+}
+
+/** 今の絞り込みの要約 (種類・カテゴリ・タグ・期間)。何も選んでいない項目は「すべて」とだけ書く */
+function summarizeFilters(filters: SearchFilterState, meta: SearchIndexMeta): string {
+  const parts: string[] = [contentTypeLabels[filters.type]];
+  if (filters.category) {
+    parts.push(meta.categories.find((c) => c.categoryKey === filters.category)?.categoryName ?? filters.category);
+  }
+  if (filters.tags.length > 0) parts.push(`タグ ${filters.tags.join("・")}`);
+  if (filters.year) parts.push(filters.month ? `${filters.year}年${filters.month}月` : `${filters.year}年`);
+  return parts.join("・");
 }

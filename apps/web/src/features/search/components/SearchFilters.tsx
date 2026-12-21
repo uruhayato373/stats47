@@ -41,7 +41,7 @@ interface SearchFiltersProps {
 /**
  * コンテンツタイプの表示名
  */
-const contentTypeLabels: Record<ContentType | "all", string> = {
+export const contentTypeLabels: Record<ContentType | "all", string> = {
     all: "すべて",
     blog: "ブログ記事",
     ranking: "ランキング",
