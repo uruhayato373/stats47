@@ -154,7 +154,11 @@ export async function extractGeoJson(
     // Only an explicitly verified DBF encoding authorizes this fallback. Never mix
     // partially extracted GeoJSON with a second representation of the same data.
     try {
-      new TextDecoder("utf-8", { fatal: true }).decode(content);
+      // 1GB 級の原典 (A45 北海道) は 1 本の文字列にできないため、分けて検査する。
+      const decoder = new TextDecoder("utf-8", { fatal: true });
+      for (let at = 0; at < content.length; at += 64 * 1024 * 1024)
+        decoder.decode(content.subarray(at, at + 64 * 1024 * 1024), { stream: true });
+      decoder.decode();
     } catch (error) {
       if (!encodingOverride) throw error;
       const files = await extractAndConvertShapefile(zipPath, extractDir, encodingOverride);
