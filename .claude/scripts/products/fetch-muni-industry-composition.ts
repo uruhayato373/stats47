@@ -19,7 +19,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { parseArgs } from "node:util";
-import { getAppId } from "../../../packages/ops/src/estat/catalog-api.mjs";
+import { fetchMetaInfo, fetchStatsData } from "../../../packages/ops/src/estat/catalog-api.mjs";
 import { to2DigitPrefCode } from "@stats47/area";
 
 const STATS_DATA_ID = "0004035178";
@@ -34,20 +34,12 @@ export const INDUSTRY_INPUT_REL = ".local/data-packs/MUNI-MANUFACTURING/inputs/i
 type Raw = string; // 数字の文字列か "X"
 interface Cell { area: string; areaName: string; ind: string; indName: string; raw: Raw }
 
-async function estat(endpoint: string, params: Record<string, string>) {
-  const u = new URL(`https://api.e-stat.go.jp/rest/3.0/app/json/${endpoint}`);
-  u.search = new URLSearchParams({ appId: getAppId(), ...params }).toString();
-  const res = await fetch(u);
-  if (!res.ok) throw new Error(`e-Stat ${endpoint} HTTP ${res.status}`);
-  return res.json();
-}
-
 async function main() {
-  const meta = (await estat("getMetaInfo", { statsDataId: STATS_DATA_ID })).GET_META_INFO.METADATA_INF;
+  const meta = (await fetchMetaInfo(STATS_DATA_ID)).GET_META_INFO.METADATA_INF;
   const classes = (id: string) => [].concat(meta.CLASS_INF.CLASS_OBJ.find((o: { "@id": string }) => o["@id"] === id).CLASS) as { "@code": string; "@name": string }[];
   if (!classes("cat01").some((c) => c["@code"] === SHIPMENT && c["@name"].includes("製造品出荷額等【万円】"))) throw new Error("表章項目の製造品出荷額等【万円】が無い");
   const cat02 = new Map(classes("cat02").map((c) => [c["@code"], c["@name"]]));
-  const data = (await estat("getStatsData", { statsDataId: STATS_DATA_ID, cdCat01: SHIPMENT, limit: "100000" })).GET_STATS_DATA.STATISTICAL_DATA;
+  const data = (await fetchStatsData({ statsDataId: STATS_DATA_ID, cdCat01: SHIPMENT, limit: "100000" })).GET_STATS_DATA.STATISTICAL_DATA;
   const cells: Cell[] = ([].concat(data.DATA_INF.VALUE) as { "@cat02": string; $: string }[]).map((v) => {
     const parts = cat02.get(v["@cat02"])!.split("_"); // 2023000000_2023_<地域コード>_<地域名>_<産業コード>_<産業名>
     if (parts[1] !== "2023") throw new Error(`2023 年以外の行: ${parts.join("_")}`);
