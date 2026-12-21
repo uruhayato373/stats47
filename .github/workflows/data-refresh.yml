@@ -118,6 +118,11 @@ jobs:
     # 2026-07-05 の月次は 42 分で correlation OOM 死しており、その先の所要は未計測。
     # GitHub hosted の上限 360 分の範囲で余裕を取る (metric 指定の部分更新は従来どおり数分で終わる)。
     timeout-minutes: 180
+    # 後続の sync-ranking-keys が「R2 へ item.json を書いた run か」を判定するために出す
+    outputs:
+      skip: ${{ steps.resolve.outputs.skip }}
+      dry_run: ${{ steps.resolve.outputs.dry_run }}
+      snapshot_scope: ${{ steps.scope.outputs.snapshot_scope }}
     steps:
       # push トリガーは develop (request file がそこにある)。
       # dispatch / schedule は従来どおり main (本番と同じ config で走らせる)。
@@ -644,3 +649,27 @@ jobs:
               gh issue close "$NUMBER" --reason completed \
                 --comment "e-StatからR2への更新が正常完了したため自動Closeします。"
             done
+
+  # 値と item.json を R2 に入れたあと、公開の一覧 (known / sitemap / prominence / 展開のキュー / 索引) を作り直して
+  # develop に記録する。これが無いと、定義のリリース後に自動で取り込んだ新しい指標が 410 のまま残る
+  # (2026-12-20 の 188 件はセッションが手で回した。9f4e6a775)。工程は sync-ranking-keys.yml にだけ置き、sync-snapshots.yml と共有する。
+  # item.json を書くのは snapshot_scope が all (run.sh の ranking-items) と ranking (generate-ranking-items --only) のときだけ。
+  # municipality は都道府県の item.json を書かないので呼ばない。refresh が赤 (取り込みゲート・公開データ契約の失敗) なら呼ばない。
+  # ★workflow_run で data-refresh の完了を受ける形にしない。機械の起動 (GITHUB_TOKEN の dispatch) の完了は後続の workflow_run を
+  #   起こさない実測がある (.claude/rules/branch-workflow.md・RELEASE-SQUASH-SKIP-TOKEN-01)。同じ run の job にすれば r2-write の排他にも入る。
+  sync-ranking-keys:
+    needs: refresh
+    if: >-
+      needs.refresh.outputs.skip != 'true' &&
+      needs.refresh.outputs.dry_run != 'true' &&
+      (needs.refresh.outputs.snapshot_scope == 'all' || needs.refresh.outputs.snapshot_scope == 'ranking')
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    uses: ./.github/workflows/sync-ranking-keys.yml
+    with:
+      cloudflare_account_id: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+    secrets:
+      CLOUDFLARE_R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+      CLOUDFLARE_R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}

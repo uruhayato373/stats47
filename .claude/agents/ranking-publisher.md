@@ -46,8 +46,10 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
 1. 派生の作り直しを CI で確かめる    → 値の取り込み (data-refresh.yml) のあと、同じ workflow が
                                        .claude/scripts/sync-snapshots/run.sh で派生 snapshot (ranking-items・
                                        calculated-stats・ranking-values 等) を自動で作り直す。
-                                       sync-snapshots.yml の sync-ranking-keys job が公開の一覧
-                                       (KNOWN / SITEMAP / INDEXABLE) を作り直す。まず `gh run list` で結果を確かめる
+                                       同じ run の job sync-ranking-keys (sync-ranking-keys.yml。sync-snapshots.yml も
+                                       同じものを呼ぶ) が公開の一覧 (KNOWN / SITEMAP とその lastmod / 掲載の重み /
+                                       展開のキュー / ページの索引 / 指標の逆引き) を作り直して develop に記録する。
+                                       まず `gh run list --workflow data-refresh.yml` で両 job の結果を確かめる
                                        ※ R2 書き込みは CI / S3 creds 必須 (assertR2WriteAllowed)
 1.1 CI が落ちたときの手動の再実行     → 順序は固定 (逆順だと計算型が旧値のまま配信される):
                                        generate-ranking-items.ts (config + R2 app/stats → app/ranking/<key>/item.json + all.json)
@@ -57,18 +59,23 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
                                        `gh workflow run sync-snapshots.yml -f only=ranking-items|calculated-stats|ranking-values`)
                                        2026-07-27 に ranking-values の writer が 2 ヶ月不在化した事故の恒久対策
                                        (.claude/rules/metric-config-standards.md)
-                                       ★2026-12-18 の実例: 派生の作り直しが途中で落ちると sync-ranking-keys が走らず、
-                                       公開の一覧が古いまま残る。そのときは generate-known-ranking-keys.ts・
-                                       generate-ranking-prominence.ts・build-sitemap-ranking-keys.cjs (R2_PUBLIC_FETCH_URL を付ける)・
-                                       `npm run content:sync`・`npm run metrics:build-index` を手元で回して develop に入れる
+                                       ★data-refresh が赤 (取り込みゲート・公開データ契約) だと sync-ranking-keys は走らず、
+                                       公開の一覧が古いまま残る (2026-12-18 の実例)。直したあと data-refresh を起動し直すか、
+                                       `gh workflow run sync-snapshots.yml -f only=ranking-items` で同じ job を走らせる。
+                                       手元で回すのは CI が使えないときだけ (generate-known-ranking-keys.ts →
+                                       generate-ranking-prominence.ts → build-expansion-queue.mjs → build-sitemap-ranking-keys.cjs
+                                       (R2_PUBLIC_FETCH_URL を付ける) → `npm run content:sync -- --from-r2` → `npm run metrics:build-index`)
+                                       ★release PR (develop→main) が開いていると、記録は develop 宛ての PR
+                                       (chore/ranking-keys-deferred) に退避される。release のマージ後にそれをマージする
 3. KNOWN_RANKING_KEYS 確認          → CI (sync-ranking-keys) が apps/web/scripts/generate-known-ranking-keys.ts を実行する
                                        (isActive + R2 item.json 200 を KNOWN に。手動時は要 R2_PUBLIC_FETCH_URL)
                                        出力: packages/ranking/src/config/known-ranking-keys.ts → 要 git commit
 3.5 AI 解説を作る                    → bash .claude/scripts/ai-content/run-claude-batch.sh --keys <公開した key>
                                        (解説の無い key は missing で作り直し待ちになる。毎朝の自動生成は
                                        2026-12-07 に外したので、公開のときに作らないと解説の無いまま残る)
-4. SITEMAP / INDEXABLE 確認          → apps/web/src/config/{sitemap,indexable}-ranking-keys.ts が CI の再生成で整合しているか確かめる
-                                       (落ちていれば上の手動手順)
+4. SITEMAP 確認                     → apps/web/src/config/sitemap-ranking-keys.ts が CI の再生成で整合しているか確かめる
+                                       (落ちていれば上の手動手順)。indexable-ranking-keys.ts は生成器が無く CI も作らない
+                                       (ファイル冒頭の注記)。新しいキーは KNOWN 経由で sitemap に載るので、INDEXABLE を足す必要は無い
 5. GONE から除外                    → data/site/url-history/gone-ranking-keys.json から該当キーを削除
                                        (復帰時。GONE に残ると 410 のまま)
 6. commit → deploy                  → オーナーの指示で devops-runner / /deploy に委譲 (develop→main PR→CI→Cloudflare)

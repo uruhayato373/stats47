@@ -45,15 +45,30 @@ test("承認待ちで完了した品質チェックを workflow_run で受ける
 
 // 先頭が skip 指定の記録コミットのときは pull_request の run が作られず、承認待ちの workflow_run も出ない
 // (CI-SKIPCI-HEAD-BLOCKS-PR-01)。記録コミットを書く workflow の完了を受けて、同じ head で品質チェックを起動し直す。
+// 呼び出し専用の workflow (on が workflow_call だけ) は自分の run を持たず、呼び元の run の job として完了する。
+// workflow_run は呼び元の名前で届くので、記録コミットを書く呼び出し専用の workflow は呼び元の名前を数える
+// (sync-ranking-keys.yml を sync-snapshots.yml と data-refresh.yml が呼ぶ。2026-12-21)。
 function recordingWorkflowNames() {
   const dir = path.join(ROOT, ".github/workflows");
+  const files = fs.readdirSync(dir).filter((file) => file.endsWith(".yml") && file !== "pr-skip-ci-head-guard.yml").sort();
+  const texts = new Map(files.map((file) => [file, fs.readFileSync(path.join(dir, file), "utf8")]));
+  const isRecording = (text) => /\[skip ci\]/.test(text) && /git push/.test(text);
+  const isCallOnly = (text) => {
+    const on = yaml.load(text).on;
+    return on && typeof on === "object" && !Array.isArray(on) && Object.keys(on).join() === "workflow_call";
+  };
   const names = [];
-  for (const file of fs.readdirSync(dir).sort()) {
-    if (!file.endsWith(".yml") || file === "pr-skip-ci-head-guard.yml") continue;
-    const text = fs.readFileSync(path.join(dir, file), "utf8");
-    if (/\[skip ci\]/.test(text) && /git push/.test(text)) names.push(yaml.load(text).name);
+  for (const [file, text] of texts) {
+    if (!isRecording(text)) continue;
+    if (!isCallOnly(text)) {
+      names.push(yaml.load(text).name);
+      continue;
+    }
+    const callers = [...texts].filter(([, t]) => t.includes(`uses: ./.github/workflows/${file}`)).map(([, t]) => yaml.load(t).name);
+    assert.ok(callers.length > 0, `${file} は呼び出し専用だが、呼び元が無い`);
+    names.push(...callers);
   }
-  return names;
+  return [...new Set(names)];
 }
 
 test("skip 指定の記録コミットを push する workflow は、すべて見張り役の workflow_run の対象に入っている", () => {

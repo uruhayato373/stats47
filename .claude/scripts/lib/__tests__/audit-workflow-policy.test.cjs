@@ -155,6 +155,41 @@ ${lockedJob === 'ogp' ? '    concurrency: { group: r2-write, cancel-in-progress:
   assert.ok(elsewhere.output.details.some((finding) => finding.code === 'IMAGE_WRITE_NO_SHARED_CONCURRENCY'));
 });
 
+// 呼び出し専用の workflow (on が workflow_call だけ) の画像の書き込みは、呼び元の run の r2-write の中で走る。
+// 呼び元を数え、呼ぶ job には timeout-minutes を書けないので求めない (sync-ranking-keys.yml・2026-12-21)。
+test('呼び出し専用の workflow の画像の書き込みは、呼び元がすべて r2-write の中で呼ぶときだけ受理する', () => {
+  const callee = `
+name: callee
+on: { workflow_call: {} }
+permissions: { contents: read }
+jobs:
+  ogp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: generate
+        run: npx tsx apps/web/scripts/generate-ogp-images.ts --type ranking
+      - name: publish
+        run: npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan .local/image-generation-publish-plan-ranking.json
+`;
+  const caller = (group) => `
+name: caller
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+${group ? `concurrency: { group: ${group}, cancel-in-progress: false }\n` : ''}jobs:
+  keys:
+    permissions: { contents: read }
+    uses: ./.github/workflows/test.yml
+`;
+  const codes = (result) => result.output.details.map((finding) => `${finding.file} ${finding.code}`);
+  const locked = run(callee, [], { '.github/workflows/caller.yml': caller('r2-write') });
+  assert.deepEqual(codes(locked), [], '呼び元が r2-write を持ち、呼ぶ job に timeout が無くても違反にしない');
+  const unlocked = run(callee, [], { '.github/workflows/caller.yml': caller('other') });
+  assert.deepEqual(codes(unlocked), ['.github/workflows/test.yml IMAGE_WRITE_NO_SHARED_CONCURRENCY']);
+  const orphan = run(callee);
+  assert.deepEqual(codes(orphan), ['.github/workflows/test.yml IMAGE_WRITE_NO_SHARED_CONCURRENCY'], '呼び元が無ければ排他を確かめられない');
+});
+
 /**
  * SCRIPT_RUN_WITHOUT_INSTALL 用。auditor は実ファイルを走査して「依存を持つスクリプト」を
  * 求めるので、workflow だけでなくスクリプト実体も一時 repo に置く必要がある。

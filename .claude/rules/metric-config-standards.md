@@ -246,16 +246,18 @@ npm run sync:estat-years --workspace=@stats47/data-configs
 
 ### 取り込みの確かめと反映 (2026-11-23 オーナー判断)
 
-指標の定義 (`data/metrics/<key>.ts`) を変えたら、次の 3 段で本番の値まで届ける。人が CI を起動する工程は無い。
+指標の定義 (`data/metrics/<key>.ts`) を変えたら、次の 4 段で本番の値と公開の一覧まで届ける。人が CI を起動する工程は無い。
 
 | 段 | いつ | コマンド・仕組み | 何を確かめるか |
 |---|---|---|---|
 | 1. 生成物 | commit の前 | `npm run metrics:regen-derived` → `npm run preflight:pr` | 指標から作る生成物 (schema・索引・出典の辞書・調査の分類・掲載価値など) の作り直しと古さ |
 | 2. 取り込み | push の前 | `npm run data:check` (`-- --metric a,b` で指定) | e-Stat から実際に取り、0 件・重複・打ち切り・県の欠け・公開中の値からの後退を見る。R2 には書かない |
 | 3. 反映 | main に入ったあと | `deploy-workers.yml` の job `ingest-changed-metrics` | その差分で変えた指標のうち、R2 の値の記録 (`meta.recipe.configHash`) が今の設定と違うものだけを `data-refresh.yml` に渡す |
+| 4. 公開の一覧 | 3 の data-refresh が成功したあと | `data-refresh.yml` の job `sync-ranking-keys` (`sync-ranking-keys.yml`) | R2 の item.json から既知キー・sitemap とその lastmod・掲載の重み・展開のキュー・ページの索引・指標の逆引きを作り直し、develop に記録する。次のリリースで新しい指標が 410 から 200 になる |
 
 - 2 は R2 の書き込みの鍵を使わず、R2 は公開の URL から読む (app id は page-data-batch の既定どおり手元の設定ファイルから読む)。手元から R2 には書けない (書き込みの鍵は CI だけにあり、`_assert-ci-write` が止める)。
-- 3 の失敗は data-refresh が Issue (`data-refresh-alert`) を立てる。人が手で起動した data-refresh では立てない。
+- 3 の失敗は data-refresh が Issue (`data-refresh-alert`) を立てる。人が手で起動した data-refresh では立てない。4 の失敗も機械が起動した run なら同じラベルで Issue を立てる (`sync-ranking-keys.yml` の最後の段)。
+- 4 は snapshot の範囲が `all` か `ranking` のときだけ走る (`municipality` は都道府県の item.json を書かない)。工程の定義は `sync-ranking-keys.yml` だけにあり、`sync-snapshots.yml` も同じものを呼ぶ。キーが減ったときは develop に書かず main 宛ての PR にし、develop→main の release PR が開いているときは先頭を奪わないよう develop 宛ての PR (`chore/ranking-keys-deferred`) に退避する。退避の PR は後の実行が develop へ直接記録したときに自動で閉じるが、それまでは人がマージする。
 - 3 は表の更新だけの指標と、記録が今の設定と同じ指標を取り込まない。全範囲の定期の更新は 2026-11-05 から止めている (カード DATA-REFRESH-SCHEDULE-RESUME-01)。
 - 対象の決め方は `packages/ops/src/ci/plan-metric-ingest.mjs` (直下の 1 ファイルを 1 指標として扱い、`policy/` などの下の階層と消したファイルは外す)。
 - 背景: 手で起動する data-refresh は main のコードで走るので、設定を変えた指標はリリースの後に人が起動する必要があった。2026-11-23 に医療施設の 6 指標へ補助の出典を足したときも、取り込みはリリースの後の手作業として残った。出典の辞書の作り直し忘れは 11-12・11-23 の 2 回、PR の CI で初めて分かった。
