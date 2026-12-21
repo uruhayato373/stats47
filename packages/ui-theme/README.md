@@ -39,6 +39,7 @@
 | `tabs.tsx` | 呼び出し 0 件の `TabsList variant="line"` と縦向き (`orientation="vertical"`) の見た目を外した |
 | `toggle-group.tsx` | 呼び出し 0 件の縦向き (`orientation="vertical"`) の見た目を外した |
 | `button.tsx` | 呼び出し 0 件の `variant="destructive"` を外した |
+| `slider.tsx` | 1. 値が数値 1 つのときはつまみを 1 つだけ描く (テンプレートは配列でない値を `[min, max]` とみなし、名前のない入力が 2 つできていた)。2. `aria-label` を Root ではなくつまみの入力に渡し、つまみ 2 つのときは「（下限）」「（上限）」を足す (2026-12-21 GEO-YEAR-INPUT-01) |
 | 使われる atom 全部 (`badge`・`breadcrumb`・`button`・`card`・`checkbox`・`dropdown-menu`・`empty`・`input`・`label`・`select`・`sheet`・`skeleton`・`slider`・`table`・`tabs`・`toggle`・`toggle-group`・`tooltip`) | 同じ要素の `cn-*` 規則 (`style-lyra.css` の `@apply`) が同じ性質を別の値で決めている base-nova の素のクラス (例: `rounded-xl`・`rounded-4xl`・`rounded-[min(var(--radius-md),10px)]`・`text-sm`・`focus-visible:ring-3`・`bg-card`) を消し (2026-10-28 3 巡目・96 件)、続けて `cn-*` 規則の `@apply` の中身を部品の className へ書き込んだ (2026-10-28 CSS-3。下の「lyra の書き込み方」)。`cn-*` の名前は目印として残す。取り直したときは写した後に `npm run ui-theme:lyra` を実行する |
 
 ## 変えるとき
