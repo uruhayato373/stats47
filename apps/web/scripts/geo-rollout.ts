@@ -1,6 +1,7 @@
 /** 版・許諾・実装と巡回結果をその都度突合する。公開済みの自己申告欄は持たない。 */
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { R2_PUBLIC_ORIGIN } from '@stats47/r2-storage/keys';
+import { SITE } from '@stats47/types';
 
 import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
 import { datasetJson, pointExportFor } from '../src/features/geo-analysis/lib/geo-source-publication';
@@ -8,8 +9,8 @@ import { datasetJson, pointExportFor } from '../src/features/geo-analysis/lib/ge
 import type { Browser } from 'playwright';
 
 const args = process.argv.slice(2);
-const base = args.includes('--production') ? 'https://stats47.jp' : args.find(v => v.startsWith('--local='))?.slice(8);
-if (base && !/^https:\/\/stats47\.jp$|^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(base)) throw Error('ローカルのURLを指定してください');
+const base = args.includes('--production') ? SITE.origin : args.find(v => v.startsWith('--local='))?.slice(8);
+if (base && base !== SITE.origin && !/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(base)) throw Error('ローカルのURLを指定してください');
 const wave = Number(args.find(v => v.startsWith('--wave='))?.slice(7) ?? '0');
 const only = args.find(v => v.startsWith('--id='))?.slice(5);
 const eligible = GIS_DATASETS.filter(m => getKsjLicensePolicy(m.license).sourcePublication === 'public-r2-eligible');
@@ -48,7 +49,7 @@ async function main(browser?: Browser) {
     const id = page.dataId, plan = page.rollout;
     const meta = eligible.find(m => m.dataId === id);
     const held=plan.delivery==='hold';
-    if (!meta || Boolean(datasetJson(meta, page, 'https://stats47.jp'))===held) throw Error(id + ' 版・公開条件・原典URLを確認');
+    if (!meta || Boolean(datasetJson(meta, page, SITE.origin))===held) throw Error(id + ' 版・公開条件・原典URLを確認');
     const config = pointExportFor(meta, page);
     if (plan.kml === 'viewport' && !config) throw Error(id + ' KML配布条件が未確認');
     if ((wave && plan.wave !== wave) || (only && id !== only)) continue;
@@ -64,13 +65,13 @@ async function main(browser?: Browser) {
         const html = await res.text();
         const schema = Array.from(html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g),
           m => JSON.parse(m[1])).find(data => data['@type'] === 'Dataset');
-        const actual = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+        const actual = withoutScripts(html);
         const issues = [
           !res.ok && String(res.status),
-          !actual.includes('rel="canonical" href="https://stats47.jp'+path+'"') && 'canonical',
+          !actual.includes(`rel="canonical" href="${SITE.origin}${path}"`) && 'canonical',
           (/<meta name="robots"[^>]*noindex/i.test(actual) || /noindex/i.test(res.headers.get('x-robots-tag') ?? '')) && 'noindex',
           held && (schema || !actual.includes('data-geo-held="'+id+'"') || actual.includes('data-geo-asset=')) && '保留違反',
-          !held && (!schema || schema.identifier !== id+'-'+page.version || schema.url !== 'https://stats47.jp'+path) && 'Dataset',
+          !held && (!schema || schema.identifier !== id+'-'+page.version || schema.url !== SITE.origin+path) && 'Dataset',
           !held && (!actual.includes('data-geo-reading="'+id+'"') || !actual.includes('data-geo-asset=') ||
             /地図ファイルを確認できませんでした/.test(actual)) && '表示入力',
         ].filter(Boolean);
@@ -142,3 +143,20 @@ async function run() {
   try { await main(browser); } finally { await browser?.close(); }
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});
+
+/** 照合用に、自サイトの HTML から <script>…</script> を取り除いた本文を返す (表示の検査用。サニタイズではない) */
+function withoutScripts(html: string): string {
+  const lower = html.toLowerCase();
+  let out = '';
+  let i = 0;
+  for (;;) {
+    const start = lower.indexOf('<script', i);
+    if (start < 0) return out + html.slice(i);
+    out += html.slice(i, start);
+    const end = lower.indexOf('</script', start);
+    if (end < 0) return out;
+    const close = lower.indexOf('>', end);
+    if (close < 0) return out;
+    i = close + 1;
+  }
+}
