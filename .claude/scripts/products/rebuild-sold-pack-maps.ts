@@ -2,10 +2,13 @@
  * 販売中のデータ集 (P-01〜P-12・P-14) の ZIP から、地図の図形だけを e-Stat の国勢調査の境界へ替えた差し替え候補を作る
  * (DATA-PACK-BUNDLE-01・2026-11-22 オーナー決定)。販売中の添付・note・R2 は変更しない。
  *
- *   npx tsx .claude/scripts/products/rebuild-sold-pack-maps.ts --version v5-YYYYMMDD-boundary [--only P-03,P-11]
+ *   npx tsx .claude/scripts/products/rebuild-sold-pack-maps.ts --version v5-YYYYMMDD-boundary[-rN] [--only P-03,P-11]
  *
- * 替えるもの: PowerPoint の地図スライドの県の図形と出典の行・地図の PNG / SVG・SOURCES.csv (境界の 1 行)・LICENSE-ja.txt (境界の 1 行)。
- * それ以外 (data.csv・Excel・PDF・PowerPoint のほかのスライド・グラフ) は販売中の版とバイト単位で同じまま収録する。
+ * 替えるもの: PowerPoint の地図スライドの県の図形と出典の行・地図の PNG / SVG・SOURCES.csv・LICENSE-ja.txt。
+ * SOURCES.csv は、今の収録データと値が全県一致した指標だけ、出典の書き方 (調査名・表名・URL・加工式・注意事項) を今の台帳へそろえる。
+ * 取得日は販売中の値を取った日のまま残す。今の収録データに無い指標の行は変えない。LICENSE-ja.txt は今の商品台帳の許諾範囲で作り直す。
+ * 許諾範囲が販売中と違う商品は、PDF の出典と許諾のページも作り直す (先に販売中の PDF を描き直して一致を確かめる)。
+ * それ以外 (data.csv・Excel・ほかの商品の PDF・PowerPoint のほかのスライド・グラフ) は販売中の版とバイト単位で同じまま収録する。
  *
  * 県の取り違えを防ぐため、書き換える前に旧境界 (国土数値情報) から同じ図形を作り、販売中の図形と完全一致することを確かめる。
  * 塗り色も data.csv の値から計算し直して一致を確かめる。どれか 1 つでも外れたら、その商品の ZIP は書かない。
@@ -16,22 +19,30 @@
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import type { Geometry } from "geojson";
 import JSZip from "jszip";
+import { decodePDFRawStream, PDFArray, PDFDocument, PDFRawStream } from "pdf-lib";
 import sharp from "sharp";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import { datasetPath } from "../../../config/datasets.mjs";
 import { prefCodeFromTopoProperties } from "../../../packages/area/src";
 import { SITE } from "../../../packages/data-configs/src";
+import type { ProductDefinition } from "../../../packages/product-factory/src/catalog/types";
 import { classifyChoropleth } from "../../../packages/product-factory/src/charts/chart-spec";
+import { LICENSE_REGISTRY } from "../../../packages/product-factory/src/catalog/licenses";
+import { ALL_PRODUCTS } from "../../../packages/product-factory/src/catalog/products";
 import { normalizeDataset, type Dataset } from "../../../packages/product-factory/src/data/dataset";
+import { loadPackSnapshotDatasets } from "../../../packages/product-factory/src/data/pack-snapshot";
 import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectures";
 import { serializeSourcesCsv, type SourceRow } from "../../../packages/product-factory/src/data/sources";
+import { buildDatabookPdf } from "../../../packages/product-factory/src/generators/databook-pdf";
 import { buildMapPoints, hex, type PptxPoint } from "../../../packages/product-factory/src/generators/pptx";
 import { renderChoroplethSvg } from "../../../packages/product-factory/src/generators/svg-map";
+import { renderLicenseText } from "../../../packages/product-factory/src/licenses/license-text";
 import {
   PREFECTURE_BOUNDARY_COVERAGE_NOTE, PREFECTURE_BOUNDARY_NOTICE, PREFECTURE_BOUNDARY_SHORT, prefectureBoundarySourceRow, type PrefectureBoundary,
 } from "../../../packages/product-factory/src/maps/prefecture-boundary";
@@ -40,7 +51,7 @@ import { JAPAN_CLIP, loadPrefectureGeometry } from "../../../packages/product-fa
 const ROOT = path.resolve(__dirname, "../../..");
 const { values: args } = parseArgs({ options: { version: { type: "string" }, only: { type: "string" } } });
 const version = args.version ?? "";
-if (!/^v\d+-\d{8}-boundary$/.test(version)) throw new Error("--version v5-YYYYMMDD-boundary が要る");
+if (!/^v\d+-\d{8}-boundary(-r\d+)?$/.test(version)) throw new Error("--version v5-YYYYMMDD-boundary[-rN] が要る");
 const BASE = path.dirname(execFileSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], { cwd: ROOT, encoding: "utf8" }).trim());
 const PACKS = path.join(BASE, ".local/data-packs");
 const OUT = path.join(PACKS, "_candidates", version);
@@ -94,12 +105,28 @@ function readDatasets(dataCsv: string, sourcesCsv: string): Dataset[] {
   return columns.map((head, i) => {
     const m = head.match(/^(.*)（([^（）]*(?:（[^（）]*）[^（）]*)*)・(\d{4})）$/);
     if (!m) throw new Error(`data.csv の見出しを読めない: ${head}`);
-    const source = { surveyName: sources[i][0] } as SourceRow;
+    const [surveyName, tableName, statsDataId, url, year, retrievedAt, unit, transform, notes] = sources[i];
+    const source: SourceRow = { surveyName, tableName, statsDataId, url, year, retrievedAt, unit, transform, notes };
     return normalizeDataset({
       indicator: m[1], unit: m[2], year: m[3], source,
       values: rows.slice(1).map((r) => ({ code: r[0], value: r[i + 2] === "" ? null : Number(r[i + 2]) })),
     });
   });
+}
+
+/** 今の収録データと指標・単位・年・全県の値が一致した行だけ、出典の書き方を今の台帳へそろえる。取得日は販売中のまま。 */
+function refreshSources(id: string, sold: readonly Dataset[]): { rows: SourceRow[]; refreshed: number; kept: number } {
+  const current = new Map((loadPackSnapshotDatasets(id)?.datasets ?? []).map((d) => [`${d.indicator}|${d.unit}|${d.year}`, d]));
+  let refreshed = 0;
+  let kept = 0;
+  const rows = sold.map((d) => {
+    const now = current.get(`${d.indicator}|${d.unit}|${d.year}`);
+    if (!now) { kept += 1; return d.source; }
+    if (now.values.some((v, i) => v.value !== d.values[i].value)) throw new Error(`今の収録データと値が違う: ${d.indicator}`);
+    refreshed += 1;
+    return { ...now.source, retrievedAt: d.source.retrievedAt };
+  });
+  return { rows, refreshed, kept };
 }
 
 const colorsOf = (ds: Dataset): Map<string, string> =>
@@ -185,6 +212,40 @@ function svgFor(d: Dataset, geo: typeof newGeo, withBoundary: boolean): string {
   });
 }
 
+/** PDF の各ページの描画命令 (日付などの付帯情報を除いた中身)。 */
+async function pdfPages(bytes: Buffer): Promise<{ title: string; pages: string[] }> {
+  const doc = await PDFDocument.load(bytes, { updateMetadata: false });
+  const pages = doc.getPages().map((page) => {
+    const contents = page.node.Contents();
+    const streams = contents instanceof PDFArray ? contents.asArray().map((ref) => doc.context.lookup(ref)) : [contents];
+    return streams.map((st) => {
+      if (!(st instanceof PDFRawStream)) throw new Error("PDF のページの中身を読めない");
+      return Buffer.from(decodePDFRawStream(st).decode()).toString("latin1").replace(/\/NotoSansJP[^ ]*/g, "/F");
+    }).join("");
+  });
+  return { title: doc.getTitle() ?? "", pages };
+}
+
+/** 販売中の PDF を同じ入力で描き直して全ページ一致を確かめてから、出典と許諾だけを今の台帳にした PDF を作る。 */
+async function rebuildPdf(sold: Buffer, soldProduct: ProductDefinition, product: ProductDefinition, datasets: readonly Dataset[], rows: readonly SourceRow[]): Promise<Buffer> {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "sold-pdf-"));
+  try {
+    const file = path.join(dir, "databook.pdf");
+    const before = await pdfPages(sold);
+    await buildDatabookPdf(soldProduct, before.title, datasets, file);
+    const redraw = await pdfPages(fs.readFileSync(file));
+    const diff = before.pages.findIndex((x, i) => x !== redraw.pages[i]);
+    if (diff >= 0 || before.pages.length !== redraw.pages.length) throw new Error(`PDF の描き直しが販売中と一致しない (${diff + 1} ページ目・${before.pages.length} / ${redraw.pages.length} ページ)`);
+    await buildDatabookPdf(product, before.title, datasets.map((d, i) => ({ ...d, source: rows[i] })), file);
+    const doc = await PDFDocument.load(fs.readFileSync(file), { updateMetadata: false });
+    doc.setCreationDate(ZIP_DATE);
+    doc.setModificationDate(ZIP_DATE);
+    return Buffer.from(await doc.save());
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 async function rebuild(id: string, soldSha: string) {
   const sold = fs.readFileSync(path.join(PACKS, "_sold-archives", id, `${soldSha}.zip`));
   if (sha(sold) !== soldSha) throw new Error("販売中の版の ZIP の SHA が台帳と違う");
@@ -219,14 +280,22 @@ async function rebuild(id: string, soldSha: string) {
     changed.set(svgN, Buffer.from(svg));
   }
 
-  const [head, row] = serializeSourcesCsv([prefectureBoundarySourceRow()]).split(/\r?\n/);
-  if (sourcesCsv.split(/\r?\n/)[0] !== head) throw new Error("SOURCES.csv の見出しが今の書式と違う");
-  const eol = sourcesCsv.includes("\r\n") ? "\r\n" : "\n";
-  changed.set(srcN, Buffer.from(`${sourcesCsv.replace(/(\r?\n)*$/, "")}${eol}${row}${eol}`));
-  const license = await text(licN);
-  const mark = "\n\n## 免責";
-  if (license.split(mark).length !== 2) throw new Error("LICENSE-ja.txt の形が違う");
-  changed.set(licN, Buffer.from(license.replace(mark, `\n- 地図の境界: ${PREFECTURE_BOUNDARY_NOTICE}。${PREFECTURE_BOUNDARY_COVERAGE_NOTE}${mark}`)));
+  if (serializeSourcesCsv(datasets.map((d) => d.source)) !== sourcesCsv) throw new Error("SOURCES.csv を読み書きして元に戻らない");
+  const sources = refreshSources(id, datasets);
+  changed.set(srcN, Buffer.from(serializeSourcesCsv([...sources.rows, prefectureBoundarySourceRow()])));
+  const product = ALL_PRODUCTS.find((p) => p.id === id);
+  if (!product) throw new Error("商品台帳に無い");
+  const soldLicense = await text(licN);
+  const license = renderLicenseText(product.licenseId, sources.rows, [`地図の境界: ${PREFECTURE_BOUNDARY_NOTICE}。${PREFECTURE_BOUNDARY_COVERAGE_NOTE}`]);
+  changed.set(licN, Buffer.from(license));
+  const [soldScope, scope] = [soldLicense, license].map((t) => t.match(/^- 利用範囲: (.*)$/m)?.[1] ?? "");
+  if (soldScope !== scope) {
+    // PDF の末尾にも利用範囲が書いてあるので、許諾が変わった商品だけ PDF も作り直す
+    const soldLicenseId = Object.entries(LICENSE_REGISTRY).find(([, l]) => l.scope === soldScope)?.[0];
+    const pdfN = find("databook.pdf");
+    if (!soldLicenseId || !pdfN) throw new Error(`販売中の許諾範囲を台帳から引けない: ${soldScope}`);
+    changed.set(pdfN, await rebuildPdf(await zip.file(pdfN)!.async("nodebuffer"), { ...product, licenseId: soldLicenseId }, product, datasets, sources.rows));
+  }
 
   const out = new JSZip();
   for (const n of names) out.file(n, changed.get(n) ?? (await zip.file(n)!.async("nodebuffer")), { date: ZIP_DATE, createFolders: false });
@@ -235,7 +304,7 @@ async function rebuild(id: string, soldSha: string) {
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, `${id.toLowerCase()}-${version}.zip`);
   fs.writeFileSync(file, bytes);
-  return { id, baseSha256: soldSha, zip: path.relative(BASE, file), sha256: sha(bytes), bytes: bytes.length, soldBytes: sold.length, mapSlides: slides, primary: `${primary.indicator}（${primary.year}）`, changed: [...changed.keys()], unchanged: names.filter((n) => !changed.has(n)) };
+  return { id, baseSha256: soldSha, zip: path.relative(BASE, file), sha256: sha(bytes), bytes: bytes.length, soldBytes: sold.length, mapSlides: slides, sourcesRefreshed: sources.refreshed, sourcesKept: sources.kept, soldScope, scope, primary: `${primary.indicator}（${primary.year}）`, changed: [...changed.keys()], unchanged: names.filter((n) => !changed.has(n)) };
 }
 
 async function main(): Promise<void> {
@@ -252,8 +321,8 @@ async function main(): Promise<void> {
       failures.push(`${id}: ${e instanceof Error ? e.message : String(e)}`);
     }
   }
-  if (!only) fs.writeFileSync(path.join(OUT, "report.json"), `${JSON.stringify({ version, packs: report }, null, 2)}\n`);
   if (failures.length) { console.error(`作れなかった商品:\n- ${failures.join("\n- ")}`); process.exit(1); }
+  if (!only) fs.writeFileSync(path.join(OUT, "report.json"), `${JSON.stringify({ version, packs: report }, null, 2)}\n`);
 }
 
 main().catch((e: unknown) => { console.error(e); process.exit(1); });

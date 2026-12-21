@@ -28,6 +28,12 @@ const spec: ComparisonSpec = {
 };
 
 describe("地域比較の分析テンプレート", () => {
+  it("同じ入力から同じバイトを作る (検収の記録の SHA と実体を照合できるように)", async () => {
+    const first = (await buildComparisonWorkbook(spec)).buffer;
+    await new Promise((r) => setTimeout(r, 2100)); // ZIP の日時は 2 秒刻み
+    expect((await buildComparisonWorkbook(spec)).buffer.equals(first)).toBe(true);
+  });
+
   it("既定と2通りの選択で、表とグラフ用の列が元の入力と一致する (欠測・秘匿・重複は #N/A、実測ゼロは 0)", async () => {
     const { buffer } = await buildComparisonWorkbook(spec);
     const r = await verifyComparisonWorkbook(buffer, spec, [["東の県", "西の県", "北の県"], ["南の県", "南の県", "都の県"]]);

@@ -155,7 +155,11 @@ async function packRevision(id: string): Promise<{ candidate: DeliveryCandidate;
     if (!boundaryEntry) throw new Error("MUNI: 同梱の境界が無い");
     const features = (JSON.parse(await boundaryEntry.async("string")) as { features: { properties: { code: string; pref: string; name: string } }[] }).features;
     const rows = fs.readFileSync(path.join(dir, "join-table.csv"), "utf8").replace(/^\uFEFF/, "").trim().split("\n").slice(1).map((l) => l.split(","));
-    const val = new Map(rows.map((r) => [r[0], r[2] === "" ? null : Number(r[2])]));
+    // 値の無い行は「秘匿」「欠測」と書かれている。数に変換せず、理由として結合表へ渡す
+    const NO_VALUE = ["秘匿", "欠測"];
+    const val = new Map(rows.map((r) => [r[0], NO_VALUE.includes(r[2]) ? null : Number(r[2])]));
+    if ([...val.values()].some((v) => v !== null && !Number.isFinite(v))) throw new Error("MUNI: 結合表に数でも秘匿・欠測でもない値がある");
+    const reason = new Map(rows.map((r) => [r[0], r[2]]));
     const wards = rows.filter((r) => /^131(0[1-9]|1\d|2[0-3])$/.test(r[0]));
     if (wards.length !== 23) throw new Error(`MUNI: 特別区が ${wards.length} 件 (期待 23)`);
     const featureCodes = new Set(features.map((f) => f.properties.code));
@@ -169,9 +173,9 @@ async function packRevision(id: string): Promise<{ candidate: DeliveryCandidate;
         out.push([code, `${pref} ${name}`, ok ? String((vs as number[]).reduce((a, b) => a + b, 0)) : "", ok ? "結合" : "値なし", ok ? "特別区 23 区の合計 (境界が特別区部で 1 つのため)" : "特別区に欠測があり合計しない"]);
         merged++;
       } else if (val.get(code) != null) { out.push([code, `${pref} ${name}`, String(val.get(code)), "結合", "地域コードが一致"]); direct++; }
-      else { out.push([code, `${pref} ${name}`, "", "値なし", "2023 年の値が無い (工場が無い・非公表)"]); none++; }
+      else { out.push([code, `${pref} ${name}`, "", "値なし", reason.get(code) === "秘匿" ? "数値が秘匿されている (元データの記号 X)" : "2023 年の値が無い"]); none++; }
     }
-    const unused = rows.filter((r) => !featureCodes.has(r[0]) && !wards.includes(r) && r[2] !== "");
+    const unused = rows.filter((r) => !featureCodes.has(r[0]) && !wards.includes(r) && !NO_VALUE.includes(r[2]));
     if (unused.length) throw new Error(`MUNI: 境界に無い値の行 ${unused.length} 件: ${unused.slice(0, 3).map((r) => r[0]).join(",")}`);
     added.push({ path: `${pre}gis/join-table.csv`, bytes: Buffer.from(csv(out)) });
     added.push({ path: `${pre}gis/join-guide.md`, bytes: readme([
@@ -182,8 +186,8 @@ async function packRevision(id: string): Promise<{ candidate: DeliveryCandidate;
       "2. join-table.csv を「区切りテキスト」で読み込み、地域コードの列の型を文字列にする。",
       "3. レイヤのプロパティ → 結合 で、境界の code と CSV の地域コードを結ぶ。政令指定都市は境界が市で 1 つなので、そのまま結合できる (値は区の合計)。",
       "4. 東京都特別区部は境界が 1 つ (13100) なので、表の 13100 の行に 23 区の合計を入れてある。区ごとに塗るには区の境界が別に要る。",
-      "5. 「値なし」の自治体は塗らずに斜線などで区別し、0 として塗らない。", "",
-      `結合の集計: コード一致 ${direct}・特別区部のまとめ ${merged}・値なし ${none} (境界 ${features.length} 件)`,
+      "5. 「値なし」の自治体は値の欄が空になっている。塗らずに斜線などで区別し、0 として塗らない。", "",
+      `結合の集計: コード一致 ${direct}・特別区部のまとめ ${merged}・値なし (秘匿など) ${none} (境界 ${features.length} 件)`,
     ]) });
     includes.push(`gis/join-table.csv と gis/join-guide.md (同梱の境界に 2023 年の値を結合するための表と手順。境界 ${features.length} 件のうち値あり ${direct + merged})`);
     console.log(`  MUNI 結合: 一致 ${direct}・特別区部 ${merged}・値なし ${none}`);
@@ -274,7 +278,7 @@ function writeDeviceChecklist() {
   const targets = ledger.candidates.filter((c) => !excludedIds.has(c.subjectId));
   const lines = [
     `# 実機確認の手順 (${ledger.revision})`, "",
-    "販売添付を差し替える前に、候補の ZIP を各環境で開いて確かめる。Mac (この環境) には Excel・PowerPoint・QGIS が無いので、確認できる PC で行う。",
+    "販売添付を差し替える前に、候補の ZIP を各環境で開いて確かめる。Mac (この環境) には Excel・PowerPoint が無いので、確認できる PC で行う (QGIS は Mac にある)。",
     "",
     "## 進め方", "",
     "1. 下の表の ZIP を、確認する PC にコピーして展開する (ファイルは非公開。共有ドライブや公開の場所に置かない)。",

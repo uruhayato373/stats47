@@ -1,18 +1,18 @@
 {
   "description": "販売用の納品候補 ZIP の検査記録。build-data-pack-deliveries.ts が ZIP を展開して読み直して書く。実体は .local/data-packs/_candidates/<revision>/ (非公開)。手で書かない",
   "schemaVersion": 1,
-  "revision": "candidate-20261221T0704Z",
-  "generatedAt": "2026-12-21T07:05:24.453Z",
-  "prototypesGeneratedAt": "2026-12-21T06:52:13.160Z",
+  "revision": "candidate-20261221T2222Z",
+  "generatedAt": "2026-12-21T22:23:02.298Z",
+  "prototypesGeneratedAt": "2026-12-21T22:22:07.696Z",
   "candidates": [
     {
       "subjectId": "MUNI-MANUFACTURING",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v3",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/MUNI-MANUFACTURING/muni-manufacturing-candidate-20261221T0704Z.zip",
-        "sha256": "dcec19886a1aef9cecad1d4d839b76fa7abe659ced9bdc7c5097a19d4b5c83ff",
-        "bytes": 9117034
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/MUNI-MANUFACTURING/muni-manufacturing-candidate-20261221T2222Z.zip",
+        "sha256": "eba40bcabde21308758f871cfbaec53af5439f73d66b0129fa3ab3dd5d3f7841",
+        "bytes": 9117155
       },
       "files": [
         {
@@ -89,38 +89,38 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 309547,
-          "sha256": "e3221666db79cb579002f264a111a6b5fa76f73ce635327ec69a8f41e6960c45",
+          "bytes": 309546,
+          "sha256": "fb3da0877018832e954c99e5ebb4da675beb5bc92fa60c48f4bbeffe725d439a",
           "origin": "added"
         },
         {
           "path": "gis/join-table.csv",
-          "bytes": 111857,
-          "sha256": "0c93afb732d5950269c8df927f127bfcfc2df0fe3ae1b4c7ce68128251ece663",
+          "bytes": 113681,
+          "sha256": "2723052ef8f779aee76df5437de4f2eb8a4871caadac9d6d5f921d50f20599cb",
           "origin": "added"
         },
         {
           "path": "gis/join-guide.md",
-          "bytes": 1261,
-          "sha256": "f617b05a2605e2c121ddc3034b619f37cb733f0c0595288e88f89943ad6d77f7",
+          "bytes": 1313,
+          "sha256": "762525be8e6ffbe6bc8cd68ef74ddf3af065bfba60626fbeacb86b6218c4d130",
           "origin": "added"
         },
         {
           "path": "templates/README-ja.md",
           "bytes": 1696,
-          "sha256": "1dda82558654c037faae2b98212d4a59d7bd0407842790d025d60e553b68d1bc",
+          "sha256": "262bfac1cbd78fe30872f69618110c373a03a13d3cf2e08d7794210c1c66ecba",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 774,
-          "sha256": "82c1ae8c222b0476c9f1f80964f6a531773f134ea45d45b9c791ed3e707ae886",
+          "sha256": "bee9dafebc03ba49aec52ab48d54f4378d5abc813350c76bbe70b574e5679674",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 2680,
-          "sha256": "0c2720fa3dead2cf39fca101cd41b9d97b5f68314d51de104b9f4e16e563871f",
+          "sha256": "a14164a5eb982e5ddde2c3e898972934032cb96b409848ddc11447e2e6578b2c",
           "origin": "added"
         }
       ],
@@ -152,12 +152,12 @@
     },
     {
       "subjectId": "P-01",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-01/p-01-candidate-20261221T0704Z.zip",
-        "sha256": "7e8edba37e2d60e36ba1a89f64d1a438a0a7fa5882bf489244ae6c9e1a1d5285",
-        "bytes": 10035243
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-01/p-01-candidate-20261221T2222Z.zip",
+        "sha256": "5d45f330158911f54b78e25be4026ab547dd41d5b4ef846097775755f311df6a",
+        "bytes": 10035232
       },
       "files": [
         {
@@ -204,26 +204,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16682,
-          "sha256": "8f9d4fe2884a6201b354143b3dfe35e8218df1c8b9afa9b8531b4440734cfce2",
+          "bytes": 16680,
+          "sha256": "e7b8ed1493df283b417a58cbe9fa6c9daabb2263b9992ccce0d2b20fa6d15a11",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1224,
-          "sha256": "3174b3ae117487de1e87c42838452db3425415bc418b278240f17bb69ab50046",
+          "sha256": "eff9c32704a998028aa951936b24636ea842ea75cacb367e788b6a22986c3880",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1614,
-          "sha256": "ceb39b9ae7f3c6bf42dc908086fa5397f70f99af35f0fd0e4bd77c134d220a1d",
+          "sha256": "813027eaa3af683a847ae61e3fbfcc27b38ca53613c6b1cc0e69b4c59816789c",
           "origin": "added"
         }
       ],
@@ -254,12 +254,12 @@
     },
     {
       "subjectId": "P-02",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-02/p-02-candidate-20261221T0704Z.zip",
-        "sha256": "b7fca898f4b0c0cfd7cc2d1c78202d550225cd6e8233634dca7d19f8d2437494",
-        "bytes": 9898995
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-02/p-02-candidate-20261221T2222Z.zip",
+        "sha256": "9c5a7bd9f1b635bb4aa442c922a2562ae6a7a0d7e19a4c08c7f0ff4fc44ec34e",
+        "bytes": 9898985
       },
       "files": [
         {
@@ -306,26 +306,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16391,
-          "sha256": "0b6869704a4633b2b7fe4049c499a1dc23e31fbbe148e6e28b9b4292bc4e1944",
+          "bytes": 16388,
+          "sha256": "fd97dc0962931aa976a6a643a8926989cf0ec7345fac62a633c3d287a38e3458",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1236,
-          "sha256": "150da410628a2ba209701c2c97d83d6b2f0cfb56edbc0358ffbde6304a43dcd9",
+          "sha256": "f5603b61122cb0ce770cbcca28c35c1ebfe3f957488fd823097d43c22969449f",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1614,
-          "sha256": "cf5c1f30a4bd10060ae399c5da422288546a8f7de5b2f11dc52c37970c6f6c1f",
+          "sha256": "554286817874f62b488eded8b348603fd36e11cca3ca83e871d67965b99d30a8",
           "origin": "added"
         }
       ],
@@ -356,12 +356,12 @@
     },
     {
       "subjectId": "P-03",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-03/p-03-candidate-20261221T0704Z.zip",
-        "sha256": "27347a5dea7d489a913b50a26e1fae10924faf649c0333e596da1abeef704b37",
-        "bytes": 9596396
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-03/p-03-candidate-20261221T2222Z.zip",
+        "sha256": "a3aa9840945621cee0e2154976ce0c168e045253fade15b98b640a6d37b11067",
+        "bytes": 9596384
       },
       "files": [
         {
@@ -408,26 +408,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16457,
-          "sha256": "ac8a8687cb690eb8fa9590b88d7a7bbaa08b65e65358e1d76818988fb4bb7aa4",
+          "bytes": 16455,
+          "sha256": "8738201bc2031735c1b8950c4ffee03d3094a58e905af527315351e815e078e5",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1233,
-          "sha256": "2217eafc98623353fa92136a48078b67888ebb980b0f2899a040f14f08e29cd0",
+          "sha256": "b1fd42edc00157db22a57449735b87ea5638ca37d281027cd10b14b5e3b80109",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1613,
-          "sha256": "95dcbc49d66e8b1317a3a809266c42ec65be1de02e8768a09a912e6c98c89512",
+          "sha256": "c733bef0f39104f9e2ab161f936a601ecd4a94b65eeebbf850edd9888e4b895f",
           "origin": "added"
         }
       ],
@@ -460,12 +460,12 @@
     },
     {
       "subjectId": "P-04",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-04/p-04-candidate-20261221T0704Z.zip",
-        "sha256": "73e70e8c568301881132c39ce77007ad77fa32c4e3978ccb15023f1924786758",
-        "bytes": 10018430
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-04/p-04-candidate-20261221T2222Z.zip",
+        "sha256": "e7278d69c69919f494c4d1188a411f60e1371e075a631eabe5ef6eefcd5a88ef",
+        "bytes": 10018420
       },
       "files": [
         {
@@ -512,26 +512,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16294,
-          "sha256": "2476049a058fa61d9e54e4fbd1fe4eb32c291f68381cdbefb6005f65dafd1ba2",
+          "bytes": 16291,
+          "sha256": "bd5f039802ecd0981bb367d377c66cb57211a46486df3ac77060c55f35c664fb",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1239,
-          "sha256": "50922a314032fab999c22df78f0524fb0995465241b53428011d33d1ca8a6beb",
+          "sha256": "e6c8a8d2d1bcc47e63e88c83437759a78df857ab68ecb6d332c8acca15c02dd1",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1614,
-          "sha256": "a513308fca46efd404ab616cf18bdfca5c31c507febd54396437d23530941b16",
+          "sha256": "e498a977eb760388736a48a8bfcb359b3c120224e9154b3fe4ef80cc4bc0d3e9",
           "origin": "added"
         }
       ],
@@ -562,12 +562,12 @@
     },
     {
       "subjectId": "P-05",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-05/p-05-candidate-20261221T0704Z.zip",
-        "sha256": "2a276e93f3bdeb20e62a16c3353d66d0101022bad6f2ac295191276a335100cf",
-        "bytes": 10560726
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-05/p-05-candidate-20261221T2222Z.zip",
+        "sha256": "05ad5fb6d1a90e6d29a6bf648173304c9a748ba23ad6344b9dd1a136fdcaf816",
+        "bytes": 10560719
       },
       "files": [
         {
@@ -614,26 +614,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16393,
-          "sha256": "15c89a1f072aa0156d4c837d91e31de5cc16dc0197a0b7e6bed45a206c3dfeea",
+          "bytes": 16391,
+          "sha256": "c53ce418bca01104202001552f497d1069514eb34c965ee4ee141cf006850b0c",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1224,
-          "sha256": "298545a3f134149ebecbdfd565acbc45a009e0c4aece017eb119cc5ca47e3603",
+          "sha256": "882ee8c1030763d442cf4be2a9257e21de5d99b4e9187feb99b2b2da987d66b6",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1615,
-          "sha256": "5b85203bb249924653b170cc2fceb745b67ee0b3755780f1c0ba5a3a5ee3627d",
+          "sha256": "284b327775598e969cc67f6bdf89aa967e03d323441870fe278275e418a27197",
           "origin": "added"
         }
       ],
@@ -664,12 +664,12 @@
     },
     {
       "subjectId": "P-06",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-06/p-06-candidate-20261221T0704Z.zip",
-        "sha256": "8d6941d2e92225a915702bd77a0b1945dc5c30a816afc1def3e0825cf26aedc1",
-        "bytes": 10555682
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-06/p-06-candidate-20261221T2222Z.zip",
+        "sha256": "b820d80606693e69cab9c381ca84cb1b04b921a998ec159369d916b35adcce02",
+        "bytes": 10555678
       },
       "files": [
         {
@@ -716,26 +716,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16333,
-          "sha256": "a2dfb4c30a2c2bb196b05373ad7491e5c6eed4d9e515079d9cccf92cdfbb2767",
+          "bytes": 16331,
+          "sha256": "280674d8881c99956fb7acf565c59ac2e7e66d197dfa5c1ce3bc9aeb559f786d",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1239,
-          "sha256": "83e6996877531fd435ce217273908170490280434ee83df8b0b43bc101c5c72a",
+          "sha256": "e2d88e1fe5ba01b3b29f2092d28f1a749ed3bf116660937be6a07520aa4fab17",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1615,
-          "sha256": "21785dcdbcbdbd5aaba6d7607827d0b91c241b32d4dcc1864e5e0f9da8ed7865",
+          "sha256": "20dfabf3142c95a196b1a27a2c4a7f729d65acb93ca86fb1228dae145e8628d2",
           "origin": "added"
         }
       ],
@@ -766,12 +766,12 @@
     },
     {
       "subjectId": "P-07",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-07/p-07-candidate-20261221T0704Z.zip",
-        "sha256": "4dc5217bac7165a4b6e9aad8bedd94685bbfad99587f8e64cf05d528ba73e4ee",
-        "bytes": 9758312
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-07/p-07-candidate-20261221T2222Z.zip",
+        "sha256": "5d26af7a22d35eab1e1b326b8e34bb920a992d193fad8c19d740db631705ddda",
+        "bytes": 9758306
       },
       "files": [
         {
@@ -818,26 +818,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16293,
-          "sha256": "a3d75b48542a87272ae5812d4a421d1b4099749b82606ef76f4e42b99127356b",
+          "bytes": 16290,
+          "sha256": "6b935718e45154a5331fad1abfd1faa7b18d0d3dc4d37ca35a5b0c368d548547",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1236,
-          "sha256": "f7262f0ae1d2c117bc7d58d65dffd7cc9c71735141e162a6e2ecf68a86591693",
+          "sha256": "04b0f328bed03b4476e1564b0795842475ce5d6f28501f659a5cd13246ec3837",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1613,
-          "sha256": "1c1f9c1bb377a71641d1e60fe937e771492a06093b24ae95e28e3529a997f772",
+          "sha256": "086c6d4e1ad82517d7a66bde158fa1c4cca62406ba05ea13b2d5fdb33c0919a2",
           "origin": "added"
         }
       ],
@@ -868,12 +868,12 @@
     },
     {
       "subjectId": "P-08",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-08/p-08-candidate-20261221T0704Z.zip",
-        "sha256": "6a69bd1a0d84fe656e2c8093d649fd7f726dad147cb4ab364e856ebda25fc504",
-        "bytes": 9729273
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-08/p-08-candidate-20261221T2222Z.zip",
+        "sha256": "8a82477c7abbb31564e5f8fdebb42993c5c19a943ff3f4a1ee12f4141ca22bf6",
+        "bytes": 9729262
       },
       "files": [
         {
@@ -920,26 +920,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16496,
-          "sha256": "b2be1154c1d2dd6385058b06080f4bacd46a1548ab570d5f8b73abe4bdc1b4c9",
+          "bytes": 16493,
+          "sha256": "fc5ef90eaf9b146c93b3123d8434ec1fe2aebec4a20b360980a0fd41dd1af4a5",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1224,
-          "sha256": "ef9be0700c575af1beffb976a7128ad064c156561e171fd2ffb8a0b85063d1af",
+          "sha256": "6f758aabac7a2adf4ec84221856e064e8e71f7f57e39e9e816fbc9ce4b730684",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1613,
-          "sha256": "1ed1eb720bef16c83836fdbed1a41d2e45bc4ba954680cc21befb50dabdbeaea",
+          "sha256": "9152f8bd29628d2a8d34a6a2b0a3aa99134959aee14f30d839b761a22fb65730",
           "origin": "added"
         }
       ],
@@ -970,12 +970,12 @@
     },
     {
       "subjectId": "P-09",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-09/p-09-candidate-20261221T0704Z.zip",
-        "sha256": "78d8443a1a1410814ad678777155e3da7a193b1a2ced7d61bd132a6c6630d2e3",
-        "bytes": 10055786
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-09/p-09-candidate-20261221T2222Z.zip",
+        "sha256": "58897cdd90543f3a09079c8884c9bbd49c3908fd746a34b197b89424ff777c16",
+        "bytes": 10055779
       },
       "files": [
         {
@@ -1022,26 +1022,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16513,
-          "sha256": "40d769fe33bc92bf7dedba5fd92d034b2f52fb0c65cec1b4375eb7a6686ec83d",
+          "bytes": 16511,
+          "sha256": "5d2f3abfe5b6cca867c3dc65cedb3199f454b76ab83b30ff32d93ec16a396380",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1224,
-          "sha256": "564fff930a5d695600cc6c63fbf819aaa6945352a315581bd6caef9c6b3aa05a",
+          "sha256": "add88fd4964a97d165bb21889a0ae3aeb55fff50f08902bddde3f3c108694ff1",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1614,
-          "sha256": "b36f5650ef94b711dec7888928056ab7765698a42775c7e32c3f5a378c5b0774",
+          "sha256": "7f0639eb249980ae5dd314a8cb95af9871d67fae7355e8409ef81f20e2e57142",
           "origin": "added"
         }
       ],
@@ -1072,12 +1072,12 @@
     },
     {
       "subjectId": "P-10",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-10/p-10-candidate-20261221T0704Z.zip",
-        "sha256": "849ed7db9e5a28c05c4cd2e65ca5ac3cc5d2c8d3b9f958c1a3440aec3c8ec060",
-        "bytes": 10539240
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-10/p-10-candidate-20261221T2222Z.zip",
+        "sha256": "3878eccfea0e953090e8b9b12844e2235c468a7f63ccf8fa3d7e8970d0a3b5cd",
+        "bytes": 10539228
       },
       "files": [
         {
@@ -1124,26 +1124,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16317,
-          "sha256": "822522ea1b38d194b56500d6cb558d2fba16fefd62fe31866f057f32a65e6dff",
+          "bytes": 16314,
+          "sha256": "642a6d3ba62014331982669a7b4bda763771a4e11f09541b2a797a958a95b1b6",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1239,
-          "sha256": "ee1e2542e8d372c61f0397f53f2f905b4423be5aab454c94378b4d715cdd616c",
+          "sha256": "e137ede18a72f6e54eca9047add7fa1f2edd21f0471320dee53a50ffc97198b0",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1614,
-          "sha256": "d6891c51980ca745415ec8d99cd9a883c615f5f8289049693cf71575b361e594",
+          "sha256": "bfe59a2170db9ba915c28891921f003076c6e62853c7ec5e4050f4fd88a009c5",
           "origin": "added"
         }
       ],
@@ -1174,12 +1174,12 @@
     },
     {
       "subjectId": "P-11",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-11/p-11-candidate-20261221T0704Z.zip",
-        "sha256": "29b604899a5630d706d70b708be36df2f41601d1d56c465d4876896948eaf098",
-        "bytes": 9339168
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-11/p-11-candidate-20261221T2222Z.zip",
+        "sha256": "25bef52d3dcbbd9b262b7f6801ed9d77130f412715cd7eefd2c3dfa287f351e3",
+        "bytes": 9339165
       },
       "files": [
         {
@@ -1239,19 +1239,19 @@
         {
           "path": "README-ja.md",
           "bytes": 1265,
-          "sha256": "8a195c321fbda5bf6723b4915f68487b8a07594b75735f5e00440ffde9f0b9af",
+          "sha256": "031a5f314a78d0c951bf73d255466428aae40f602c7c32f69ad68a3add7894c2",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 676,
-          "sha256": "2ce8f11bfe90748a28f8644e4fdd04d4c5531114113e1d526ffcdff28371c63e",
+          "sha256": "22562154cb8b52247756d0a956adc855f7b44b36b5f4ab022da4cf851327205d",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1730,
-          "sha256": "9b3a321b5f6af42c9d56f8310345bf03a8374a5118dc273b3219a8fbe9362cc6",
+          "sha256": "a3a21e6133ad8bf65e3b96fffef8f70e63547b189590fee277c1b33519129810",
           "origin": "added"
         }
       ],
@@ -1280,12 +1280,12 @@
     },
     {
       "subjectId": "P-12",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v4-20261024-mac-r2",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-12/p-12-candidate-20261221T0704Z.zip",
-        "sha256": "b0049485f2f9ecf37fd4b7cdecf46d0acfdfe947fedfb8689fe28948ba9bae01",
-        "bytes": 20278451
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-12/p-12-candidate-20261221T2222Z.zip",
+        "sha256": "69931fc729381d08692c70d0cc4950a48a462083d6ba9295dfcd8e83a31d35f0",
+        "bytes": 20278442
       },
       "files": [
         {
@@ -1338,26 +1338,26 @@
         },
         {
           "path": "templates/comparison-template.xlsx",
-          "bytes": 16464,
-          "sha256": "a68f517898c022deb6076eae506dd4b237594280c34a6ba6bc6ae36f4f928e02",
+          "bytes": 16462,
+          "sha256": "22dc5e056df133da92b50f7bdd398d420b5655599412c28a1017c35388e77a55",
           "origin": "added"
         },
         {
           "path": "README-ja.md",
           "bytes": 1221,
-          "sha256": "e58769182e84ae1f49840fe27dcbd9cc602c16d3df1e19d7f77773249b7457c6",
+          "sha256": "a1be32df008a079bb6be7c54c7958c44e6e51a559199e8ada50da7f037e0bc12",
           "origin": "added"
         },
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "62f606e5519f1f53961c6acac8b83c97b797715a8b80863f377da872e18f92fa",
+          "sha256": "97b9e204543ea96e506baaca7d17ce045c3d2cd209b4f4f7693ea98811dc0b54",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1761,
-          "sha256": "996cc4b868b40c9179a9bdb205e96dced17efa2f1a75ada1ca3ae3fa52f273a9",
+          "sha256": "e1eea7fadfab5c027e94478c36a07f53500613e4996655aeea2a3d709e661ef2",
           "origin": "added"
         }
       ],
@@ -1388,12 +1388,12 @@
     },
     {
       "subjectId": "P-14",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": "v5-20261104-mac-r1",
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/P-14/p-14-candidate-20261221T0704Z.zip",
-        "sha256": "b9bf2797b2437dd781d3f8ce49e4c847936d6501ad67ef87684376fb73ec74a9",
-        "bytes": 13751998
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/P-14/p-14-candidate-20261221T2222Z.zip",
+        "sha256": "f5eb3421b02c55bad923fbead2cf64177b7b4eaa921a0217b86b00da5974a423",
+        "bytes": 13751989
       },
       "files": [
         {
@@ -1440,26 +1440,26 @@
         },
         {
           "path": "P-14/templates/comparison-template.xlsx",
-          "bytes": 16366,
-          "sha256": "756edc7426a916880e186c1589573c1085ebbaa4f1ba08d6bf316c1c41253241",
+          "bytes": 16363,
+          "sha256": "86675e39368d458d3998847c210be742655a9af1e2df29b6f3386763a76b5e98",
           "origin": "added"
         },
         {
           "path": "P-14/README-ja.md",
           "bytes": 1227,
-          "sha256": "ddfff0b6c13d26d77ceecdf36c865a01415b8065e63d002528c8f374ebf5e00f",
+          "sha256": "42c8d42279bd62da385c0bd26437877fdbe9ab8af1febba27533be70b34de71f",
           "origin": "added"
         },
         {
           "path": "P-14/CHANGELOG-ja.md",
           "bytes": 632,
-          "sha256": "122e039f31ddb5d291ab0902caefbe0dda987300c8ad1c25c45d1c2aa587cbe1",
+          "sha256": "78cca7d0f0ae4897361381048e1ae79f63815fc56c8e8327291650e10c85e46f",
           "origin": "added"
         },
         {
           "path": "P-14/FILES.csv",
           "bytes": 1672,
-          "sha256": "ece5e36ee9b07d00f01bcaaea7101752734c05e456e65703b1f1ebb679d61f18",
+          "sha256": "d8ca6f23abad5d05c4665c2ef20396dfe429b80fa038d90d1ea7055faaee8b5d",
           "origin": "added"
         }
       ],
@@ -1490,18 +1490,18 @@
     },
     {
       "subjectId": "DC-03",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": null,
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/DC-03/dc-03-candidate-20261221T0704Z.zip",
-        "sha256": "62b9cae4e8e5f0e7d492c16de201da6b2d5fcff1518c1f4d964350d54dd226ed",
-        "bytes": 20354
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/DC-03/dc-03-candidate-20261221T2222Z.zip",
+        "sha256": "41bacf5d368460498112803728b89b20a0317c5db240992c45edb87071ab8666",
+        "bytes": 20350
       },
       "files": [
         {
           "path": "comparison-template.xlsx",
-          "bytes": 17407,
-          "sha256": "9289c0fbf651cee6409966cb79200893e82d3b89f679803b28141f8acf52d7f5",
+          "bytes": 17405,
+          "sha256": "602044ed89688178127e48c0427a816c3a4df69182448b4432c9de9c20fd71fb",
           "origin": "added"
         },
         {
@@ -1537,13 +1537,13 @@
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 167,
-          "sha256": "4e94637bef9c51f348060e78196712742b8cbb27207f8ef5404ca01cef552363",
+          "sha256": "424cdf85051571bd16bbaa45eb2b17a3b55758fd0ed85f72648c1cc6d1cd96c8",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1221,
-          "sha256": "143050e5ae125e7a9a87f1a4f15b45a9b0e33ef3d92bdda4476e80b91ef0fbe0",
+          "sha256": "ac79b074b6f477b6f109bc47539d9fcab0054e3ca29777e747755fdfecb9d341",
           "origin": "added"
         }
       ],
@@ -1585,18 +1585,18 @@
     },
     {
       "subjectId": "DC-04",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": null,
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/DC-04/dc-04-candidate-20261221T0704Z.zip",
-        "sha256": "b666d4b07f2499a29f34ff33d524f0e4b90b761299d7f004781402a243abc9ab",
-        "bytes": 20062
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/DC-04/dc-04-candidate-20261221T2222Z.zip",
+        "sha256": "c90384d2ed78d72fc0fedeb3683c7d533f221cb2bbf4dc2728fb623c6cbdfe54",
+        "bytes": 20053
       },
       "files": [
         {
           "path": "comparison-template.xlsx",
-          "bytes": 17316,
-          "sha256": "5a382c1a56b76307834b42eef61dd6dd2a326f85cd7e5428749d6314df647641",
+          "bytes": 17315,
+          "sha256": "321cc6392a1907154f122c0e0194c24b73a4622173bd173995c29d1f0b4de235",
           "origin": "added"
         },
         {
@@ -1632,13 +1632,13 @@
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 167,
-          "sha256": "3a2bd5ff88e844a2a4348ea1763562698d091791c899716ea882a8502ef2dd6f",
+          "sha256": "3f3f83717cac9fd3f040d40547744844237072e82c96b144b016b3c8e9fcb866",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1221,
-          "sha256": "f5f01fa8423c0cbde77a7d1fb7aaaa6e1fd4eda0a35cdb22ddf9a295960b3c82",
+          "sha256": "cf3be1c86e262a1f3ec26b0306ad331652965a1e4237c03dbe79146413102864",
           "origin": "added"
         }
       ],
@@ -1680,18 +1680,18 @@
     },
     {
       "subjectId": "DC-05",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": null,
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/DC-05/dc-05-candidate-20261221T0704Z.zip",
-        "sha256": "68311ec27999d496fc9d87b1a7a57769626244489e5f53534912673b17786c14",
-        "bytes": 20952
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/DC-05/dc-05-candidate-20261221T2222Z.zip",
+        "sha256": "a60faace2e676c6ecdf2f4d090a0addef36cf5898588fcc71f58a46139d047b7",
+        "bytes": 20945
       },
       "files": [
         {
           "path": "comparison-template.xlsx",
-          "bytes": 17635,
-          "sha256": "e1d66f4a473c6a48c1102daa5b292c2ec1715a5fd99531ecb142a931681c3162",
+          "bytes": 17633,
+          "sha256": "1866554493fb52a5a22bfdebc40e4bf063f89cef3e54b412aa5be70a95e02ab7",
           "origin": "added"
         },
         {
@@ -1727,13 +1727,13 @@
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 167,
-          "sha256": "5f4e9c19ecc5ae272e204bea6f2cd110947e773de4559b8766dacaa7ba026a53",
+          "sha256": "ec4bbb8e600147a2851ab4b0634e77b2659ca8d01f957e8941639483e0be5444",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1222,
-          "sha256": "5901eb423101a66fa4a8c05af9277fb3cb14ba9d5c14f43f601d4bb0550f6c3e",
+          "sha256": "e5e624861d2b60cb2720199ca3c2676f69ef6f8ae43a05b43d4603dbc45c0b24",
           "origin": "added"
         }
       ],
@@ -1775,18 +1775,18 @@
     },
     {
       "subjectId": "DC-06",
-      "candidateVersion": "candidate-20261221T0704Z",
+      "candidateVersion": "candidate-20261221T2222Z",
       "baseVersion": null,
       "zip": {
-        "path": ".local/data-packs/_candidates/candidate-20261221T0704Z/DC-06/dc-06-candidate-20261221T0704Z.zip",
-        "sha256": "45d865ac1b53454774f1b79b8af196b8adc1d54726f4e227d45a27e718a0ad44",
-        "bytes": 20181
+        "path": ".local/data-packs/_candidates/candidate-20261221T2222Z/DC-06/dc-06-candidate-20261221T2222Z.zip",
+        "sha256": "348c98a16e619ca8361369c6099e722f6ac15f5a4abc8b7d4791c233c7dfab9b",
+        "bytes": 20178
       },
       "files": [
         {
           "path": "comparison-template.xlsx",
-          "bytes": 17358,
-          "sha256": "3ac0e706297f6fb22861adb94ea0cc3330cf3abd763b8c9874f66352c79a8be8",
+          "bytes": 17356,
+          "sha256": "2e697222f42693bee634da60f0c35968d031de44c2debd81d14c0aa9bf9cf89e",
           "origin": "added"
         },
         {
@@ -1822,13 +1822,13 @@
         {
           "path": "CHANGELOG-ja.md",
           "bytes": 167,
-          "sha256": "54f8310d88b0d39a6be7bb3fd7e26a7a2255b1d9f95f4abed46de2901937ef5f",
+          "sha256": "f11b45d264d9f8bb709fcbbbdec77a2fc700d0df622f21aaa1ca6bb2873d07ef",
           "origin": "added"
         },
         {
           "path": "FILES.csv",
           "bytes": 1221,
-          "sha256": "a8abf7e49da15a5946915c835122663ddbaa379c8f34f1b73b6efcf5cb53310e",
+          "sha256": "c6e7bf6382f3642322e6734825de983a8398664a074d9289a9601fe3c973c670",
           "origin": "added"
         }
       ],

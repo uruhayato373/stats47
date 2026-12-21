@@ -15,6 +15,9 @@ import { isPrefectureAreaCode } from "@stats47/area";
 import ExcelJS from "exceljs";
 import JSZip from "jszip";
 
+/** ファイル内の日時。固定して、同じ入力から同じ SHA を作る (検収の記録と実体を照合するため)。 */
+const FILE_DATE = new Date("2026-12-21T00:00:00Z");
+
 export type CellValue = number | null | "suppressed";
 
 export interface CompareArea {
@@ -158,6 +161,8 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
   validateSpec(spec);
   const wb = new ExcelJS.Workbook();
   wb.creator = "stats47";
+  wb.created = FILE_DATE;
+  wb.modified = FILE_DATE;
   wb.title = spec.title;
   wb.calcProperties = { fullCalcOnLoad: true }; // 地域を選び直す前でも、開いた時点で Excel が数式を計算し直す
   const n = spec.areas.length;
@@ -427,5 +432,6 @@ async function injectCharts(xlsx: Buffer, charts: ChartPart[]): Promise<Buffer> 
     zip.file(sheetPath, sheetXml);
   }
   zip.file("[Content_Types].xml", ct);
+  for (const f of Object.values(zip.files)) f.date = FILE_DATE;
   return Buffer.from(await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
 }
