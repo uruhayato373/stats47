@@ -6,6 +6,8 @@ import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readDataSales, readProductLedger, resolveCandidate } from "@/lib/server/product-ledger";
 import { hasError } from "@/lib/server/state-io";
 
+import { RolloutPanel } from "./rollout-panel";
+
 export const dynamic = "force-dynamic";
 export const metadata = { title: "商品の台帳 — stats47 admin" };
 
@@ -58,9 +60,17 @@ export default function ProductLedgerPage() {
         <p className="text-sm">
           <Link href="#data-sales" className="underline underline-offset-4">販売中のデータ商品</Link>
           {" ・ "}<Link href="#development" className="underline underline-offset-4">商品開発の候補と判断</Link>
+          {" ・ "}<Link href="#rollout" className="underline underline-offset-4">全件検収 (商品×工程)</Link>
         </p>
         {due.length > 0 ? <StatusBadge tone="warn">判定の期日が来た価格実験 {due.map((experiment) => experiment.id).join("・")}</StatusBadge> : null}
-        {ledger.unassigned.length > 0 ? <StatusBadge tone="bad">商品群に入らない商品 {ledger.unassigned.length} 件</StatusBadge> : null}
+        {ledger.unassigned.length > 0 ? (
+          <>
+            <StatusBadge tone="bad">商品群に入らない商品 {ledger.unassigned.length} 件 (価格では割り当てない。要確認)</StatusBadge>
+            <ul className="list-disc pl-5 text-sm">
+              {ledger.unassigned.map((key) => <li key={key}>{key}: {ledger.unassignedReasons?.[key] ?? "理由の記録なし"}</li>)}
+            </ul>
+          </>
+        ) : null}
         <DataTable columns={["商品群", "構え", "本数", "価格", "閲覧", "売上", "次の見直し"]}>
           {ledger.lines.map((line) => (
             <Row key={line.id}>
@@ -121,7 +131,7 @@ export default function ProductLedgerPage() {
               {candidates.map((candidate) => {
                 const { names, issues } = resolveCandidate(candidate, products);
                 return (
-                  <Row key={candidate.name}>
+                  <Row key={candidate.id}>
                     <Cell nowrap><StatusBadge tone="neutral">{FORM[candidate.form]}</StatusBadge></Cell>
                     <Cell><strong>{candidate.name}</strong><div className="text-muted-foreground">{candidate.audience}</div></Cell>
                     <Cell>{candidate.output}</Cell>
@@ -136,6 +146,7 @@ export default function ProductLedgerPage() {
             </DataTable>
           )}
         </PanelCard>
+        <RolloutPanel />
         <PanelCard title="新しい統計を商品にするか">
           {hasError(development) ? <ErrorNote error={development.error} /> : (
             <DataTable columns={development.header}>

@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "データ商品の商品設計",
+  "description": "data/products/pack-designs.json の形状契約。販売中のデータ商品ごとに、用途 (誰がどの会議で何を判断するか・無料で答えられる問い・完成図・省ける操作)、中身 (販売版で未確認の記載・動作環境と利用条件)、改善 (不足機能・形式の適否・重複・工数の仮定・優先順位・着手条件)、共通Excelの適用可否を人が書く。収録物・指標数は固定販売版の照合記録 (products.landing-evidence) から読み、ここに写さない。工数は仮定で実測ではない。DATA-PACK-ROLLOUT-01 PHASE 2",
+  "type": "object",
+  "required": ["schemaVersion", "designs"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "designs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["productId", "use", "contents", "improvement", "template"],
+        "properties": {
+          "productId": { "type": "string", "pattern": "\\S" },
+          "use": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["buyer", "meeting", "decision", "freeQuestion", "finishedFigure", "savedSteps"],
+            "properties": {
+              "buyer": { "type": "string", "pattern": "\\S" },
+              "meeting": { "type": "string", "pattern": "\\S" },
+              "decision": { "type": "string", "pattern": "\\S" },
+              "freeQuestion": { "type": "string", "pattern": "\\S" },
+              "finishedFigure": { "type": "string", "pattern": "\\S" },
+              "savedSteps": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "\\S" } }
+            }
+          },
+          "contents": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["unverified", "conditions"],
+            "properties": {
+              "unverified": { "description": "販売版の実物で確認できない記載 (LP・原稿では触れない)", "type": "array", "items": { "type": "string" } },
+              "conditions": { "type": "string", "pattern": "\\S" }
+            }
+          },
+          "improvement": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["gaps", "formatFit", "overlaps", "costHours", "costBasis", "priority", "priorityReason", "startCondition"],
+            "properties": {
+              "gaps": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+              "formatFit": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["excel", "figure", "map", "pptx"],
+                "patternProperties": { "^(excel|figure|map|pptx)$": { "type": "object", "additionalProperties": false, "required": ["fit", "reason"], "properties": { "fit": { "enum": ["fit", "partial", "unfit"] }, "reason": { "type": "string", "pattern": "\\S" } } } }
+              },
+              "overlaps": { "type": "array", "items": { "type": "string" } },
+              "costHours": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["make", "verify", "updatePerYear", "supportPerSale"],
+                "properties": { "make": { "type": "number", "minimum": 0 }, "verify": { "type": "number", "minimum": 0 }, "updatePerYear": { "type": "number", "minimum": 0 }, "supportPerSale": { "type": "number", "minimum": 0 } }
+              },
+              "costBasis": { "type": "string", "pattern": "仮定" },
+              "priority": { "type": "integer", "minimum": 1 },
+              "priorityReason": { "type": "string", "pattern": "\\S" },
+              "startCondition": { "type": "string", "pattern": "\\S" }
+            }
+          },
+          "template": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["applicable", "selection", "metricKeys", "chartTitles", "reasonIfNot"],
+            "properties": {
+              "applicable": { "type": "boolean" },
+              "selection": { "enum": ["prefecture", "municipality"] },
+              "metricKeys": { "type": "array", "items": { "type": "string" } },
+              "chartTitles": { "type": "array", "items": { "type": "string" } },
+              "reasonIfNot": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

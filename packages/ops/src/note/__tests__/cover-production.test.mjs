@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { emptyCoverArticle, coverSha, coverAssetKey, coverInputKey, addCoverRevision, reviewCoverRevision, validateCoverLedger } from '../cover-assets.mjs';
+import { NOTE_COVER_CATEGORIES } from '../catalog/cover-categories.mjs';
 import { readCoverPolicies, validateCoverPolicies, latestCoverPolicy, seedCoverProduction, buildCoverPlan, coverProductionView, assertCoverPlan, assertCurrentCoverCandidate } from '../cover-production.mjs';
 
 const articles = [{ key: 'pinned-intro', title: '統計サイトの紹介', category: 'intro', noteUrl: 'https://note.com/stats47/n/n123' }];
@@ -21,10 +22,11 @@ function candidate(f) {
     provenance: { renderer: plan.renderer, sourceUrl: null, sourceSha256: null,
       production: assertCoverPlan(f.row, f.article, f.policies, plan), input: { sha256: inputSha, bytes: 10, storage: { ...storage, key: coverInputKey(f.article.key, inputSha) } } } };
 }
-test('8カテゴリの方針は一意なIDと版で管理し、欠落・重複・別口座を拒否する', () => {
+test('表紙のカテゴリ全部の方針を一意なIDと版で管理し、欠落・重複・別口座を拒否する', () => {
   const policies = readCoverPolicies();
   const categories = [...new Set(policies.policies.map(p => p.category))].map(key => ({ key }));
-  assert.equal(categories.length, 8);
+  // 方針のカテゴリはカテゴリの正本 (NOTE_COVER_CATEGORIES) と過不足なく一致する。数を直書きしない (NCP-009 で 9 になった)
+  assert.deepEqual(categories.map(c => c.key).sort(), NOTE_COVER_CATEGORIES.map(c => c.key).sort());
   assert.throws(() => validateCoverPolicies({ ...policies, account: 'doboku-note' }));
   assert.throws(() => validateCoverPolicies({ ...policies, policies: policies.policies.filter(p => p.id !== 'NCP-001') }, categories), /coverage/);
   assert.throws(() => validateCoverPolicies({ ...policies, policies: [...policies.policies, policies.policies[0]] }), /duplicate/);

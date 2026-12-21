@@ -71,6 +71,7 @@
               "status": { "type": "array", "minItems": 1, "items": { "type": "string" } },
               "keys": { "type": "array", "minItems": 1, "items": { "type": "string" }, "description": "この商品だけを指すときの商品のキー (記事台帳の key・KDP の id)" },
               "vertical": { "type": "string" },
+              "productClass": { "description": "主分類で指す商品群 (商品IDの定義の productClass)。販売記事 (product-sales) は productClass か keys の商品群にだけ入り、価格の範囲では割り当てない", "enum": ["municipality", "theme", "all-in-one", "cross", "free-sample"] },
               "minYen": { "type": "integer" },
               "maxYen": { "type": "integer" }
             }
@@ -84,13 +85,26 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["name", "form", "audience", "output", "check", "sources"],
+        "required": ["id", "name", "form", "audience", "output", "check", "sources"],
         "properties": {
+          "id": { "type": "string", "pattern": "^DC-[0-9]{2}$", "description": "候補の識別子 (全件検収の突合に使う。採否が決まっても番号を使い回さない)" },
           "name": { "type": "string", "pattern": "\\S" },
           "form": { "enum": ["included", "bundle", "standalone"] },
           "audience": { "type": "string", "pattern": "\\S" },
           "output": { "type": "string", "pattern": "\\S" },
           "check": { "type": "string", "pattern": "\\S" },
+          "evaluation": {
+            "description": "採否 (全件検収 P4)。included=既存商品へ同梱 / bundle=横断パック / standalone=単品 / hold=保留 / rejected=見送り。試作の検査記録は rollout-evidence が持つ",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["verdict", "reason", "reopen", "decidedOn"],
+            "properties": {
+              "verdict": { "enum": ["included", "bundle", "standalone", "hold", "rejected"] },
+              "reason": { "type": "string", "pattern": "\\S" },
+              "reopen": { "type": "string", "pattern": "\\S", "description": "公開・登録へ進める条件か、保留を解く条件" },
+              "decidedOn": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            }
+          },
           "sources": {
             "type": "array",
             "uniqueItems": true,

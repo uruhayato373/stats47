@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "articleKey": "membership-estat-01-sokuhouchi",
+  "production": {
+    "id": "NCI-00520",
+    "policyId": "NCP-009",
+    "policyVersion": 1,
+    "brief": {
+      "headline": "AIの統計の答えは\n別の正しい数字で間違える",
+      "subline": "速報値を選んだ試運転と、確かめ方",
+      "subject": "右側に、紺と緑の書類・フォルダの束を大きく描く。束の上の1枚に緑の付箋とチェックの印、虫眼鏡を1つ添え、出どころを照らし合わせて確かめる作業を表す。紙・付箋の表面は無文字。数字・表・グラフ・地図・実在UI・製品ロゴは描かない。人物・顔・手・動物・ロボット・マスコットは描かない。",
+      "evidence": "docs/31_note記事原稿/membership/membership-estat-01-sokuhouchi/draft.md 本文確認2026-12-21。連載「数字を作らせない e-Stat × Claude Code」第1回。試運転で Claude が国勢調査の速報集計の表を選び、触れずに答えた件 (キットの guide.md §7-3) と、人が確かめる3点・頼み方2つ。"
+    }
+  },
+  "revisions": [
+    {
+      "sha256": "7ca5b2b7c1ea1cada2498b246157cbd9fec1491b7283843fde6452f50d20ee60",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/membership-estat-01-sokuhouchi/revisions/7ca5b2b7c1ea1cada2498b246157cbd9fec1491b7283843fde6452f50d20ee60.png"
+      },
+      "bytes": 1809616,
+      "id": "7ca5b2b7c1ea1cada2498b246157cbd9fec1491b7283843fde6452f50d20ee60",
+      "kind": "candidate",
+      "version": "pop-NCP-009-v1-544c7a1e1d42",
+      "createdAt": "2026-12-21T05:52:57.722Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "1e5a457e6cbb9f7c75106cc7a33e345c8be3b9ae0646bcb00d2436933cec1534"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "2026-12-21 本人がチャットで承認 (「このカバーでいい」)。紺×緑・ロボットなし、原寸と幅320pxで5行の文言・誤字・文字切れなしを確認済み",
+        "reviewedAt": "2026-12-21T06:04:36.272Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "1e5a457e6cbb9f7c75106cc7a33e345c8be3b9ae0646bcb00d2436933cec1534",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/membership-estat-01-sokuhouchi/inputs/1e5a457e6cbb9f7c75106cc7a33e345c8be3b9ae0646bcb00d2436933cec1534.json"
+          },
+          "bytes": 14223
+        },
+        "production": {
+          "id": "NCI-00520",
+          "policyId": "NCP-009",
+          "policyVersion": 1,
+          "planSha256": "544c7a1e1d42bb27d2593414f3b34c0d2cd24e950fb3103c1f9f56cbd0613c92"
+        }
+      }
+    }
+  ]
+}

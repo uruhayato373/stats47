@@ -9,7 +9,8 @@ const DESIGNATED_CITY_NAME_PROPERTY = "N03_003";
 /** 市区町村の名前。R2 の分割版は N03_003 を持たず、行政区の行のここに市の名前 (「横浜市」) が入っている */
 const NAME_PROPERTY = "N03_004";
 
-function codeOf(geometry: TopoJSONGeometry): string {
+/** 国土数値情報 N03 の地物の 5 桁の行政区域コード (無ければ空文字)。N03 の属性名を書く場所をここ 1 つにする */
+export function codeOf(geometry: Pick<TopoJSONGeometry, "properties">): string {
   return String(geometry.properties?.[CODE_PROPERTY] ?? "");
 }
 
