@@ -71,7 +71,7 @@ const SELECTION: Record<string, string[]> = {
 };
 const ALT = [["鳥取県", "島根県", "岡山県"], ["沖縄県", "沖縄県", "存在しない県"]];
 
-interface IndexEntry { subjectId: string; kind: string; dataMode: "real" | "mixed" | "fictitious"; passed: boolean; checks: number; failures: string[]; unverified: string[]; output: string; sha256: string; command: string; lineage?: unknown }
+interface IndexEntry { subjectId: string; kind: string; dataMode: "real" | "mixed" | "fictitious"; passed: boolean; checks: number; failures: string[]; unverified: string[]; output: string; sha256: string; command: string; charts?: number; lineage?: unknown }
 const COMMAND = "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts";
 
 /**
@@ -175,10 +175,11 @@ async function writeWorkbook(spec: ComparisonSpec, alts: string[][], dataMode: I
   const allAlts = [...alts, ...edgeSelections(spec)];
   const r = await verifyComparisonWorkbook(saved, spec, allAlts);
   // 値以外の検査 (外部リンク・隠しシート・エラー値・固定画像・入力規則・先頭ゼロ・個人情報)。PHASE 13
-  const a = await auditWorkbook(saved, spec.metrics.length + (spec.composition ? 1 : 0));
+  const charts = spec.metrics.length + (spec.composition ? 1 : 0);
+  const a = await auditWorkbook(saved, charts);
   const failures = [...r.failures, ...a.failures];
   writeReadiness(spec, rel, sha(saved), allAlts, r.checks + a.checks, failures, unverified);
-  return { subjectId: spec.subjectId, kind: spec.lineage ? "cross-xlsx" : "comparison-xlsx", dataMode, passed: failures.length === 0, checks: r.checks + a.checks, failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
+  return { subjectId: spec.subjectId, kind: spec.lineage ? "cross-xlsx" : "comparison-xlsx", dataMode, passed: failures.length === 0, checks: r.checks + a.checks, failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, charts, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
 }
 
 async function prefectureProduct(design: { productId: string; template: { metricKeys: string[]; chartTitles: string[] } }): Promise<IndexEntry> {
@@ -189,7 +190,7 @@ async function prefectureProduct(design: { productId: string; template: { metric
   const yearGaps = titleYears.filter(({ t, year }) => year && !t.includes(year)).map(({ t, year }) => `設計の図題「${t}」と git の値の年 (${year}) が違う。試作は値の年で表示`);
   const names = SELECTION[id] ?? ["東京都", "大阪府", "愛知県"];
   const spec: ComparisonSpec = {
-    title: `${id} 地域比較テンプレート (非公開試作)`,
+    title: `${id} 地域比較テンプレート`,
     subjectId: id,
     areaUnit: "prefecture",
     areas: PREF_AREAS,
@@ -223,7 +224,7 @@ async function municipality(): Promise<IndexEntry> {
   const categories = ind.industries.map((i) => ({ key: i.code, label: i.label }));
   const values: Record<string, Record<string, CellValue>> = Object.fromEntries(ind.rows.map((r) => [r.areaCode, r.values]));
   const spec: ComparisonSpec = {
-    title: "MUNI-MANUFACTURING 市区町村の製造業比較 (非公開試作)",
+    title: "市区町村の製造業比較テンプレート (MUNI-MANUFACTURING)",
     subjectId: "MUNI-MANUFACTURING",
     areaUnit: "municipality",
     areas,
@@ -257,7 +258,7 @@ function figureGuide(): IndexEntry {
     return `<g id="pref-${p.code5}" data-value="${v ?? ""}"><rect x="${x}" y="${y}" width="84" height="54" fill="${fill}" stroke="#888"/><text x="${x + 42}" y="${y + 32}" font-size="12" text-anchor="middle">${p.name}</text></g>`;
   });
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470"><title>総人口 (${ds.year}年・人) 県別タイル図 編集見本</title><desc>出典: ${ds.source.surveyName}。4 段階の四分位で塗り分け。県の色は各 g 要素 (id=pref-地域コード) の rect の fill を書き換える</desc><text x="20" y="40" font-size="18">総人口 (${ds.year}年・人)</text>${tiles.join("")}<text x="20" y="460" font-size="11">出典: ${ds.source.surveyName} (${ds.year}年)。stats47 作成</text></svg>\n`;
-  const guide = `# P-11 図版の貼り方と編集の手順 (非公開試作)\n\n1. 地図 PNG は PowerPoint の「挿入 → 画像」で貼る。縮小しても出典の行が読める幅 (スライド幅の 1/2 以上) にする。\n2. 編集用 SVG は「挿入 → 画像」で貼り、右クリック「図形に変換」で県ごとの図形になる。\n3. 県の色を変えるときは、SVG をテキストで開き \`id="pref-13000"\` の rect の \`fill\` を書き換える (見本: pref-tile-sample.svg)。\n4. 図ごとに基準年と出典を図の下に書く。例: 「出典: ${ds.source.surveyName} (${ds.year}年)。stats47 作成」\n5. 年の違う図を並べるときは、図題に年を入れて混同を防ぐ。\n`;
+  const guide = `# P-11 図版の貼り方と編集の手順\n\n1. 地図 PNG は PowerPoint の「挿入 → 画像」で貼る。縮小しても出典の行が読める幅 (スライド幅の 1/2 以上) にする。\n2. 編集用 SVG は「挿入 → 画像」で貼り、右クリック「図形に変換」で県ごとの図形になる。\n3. 県の色を変えるときは、SVG をテキストで開き \`id="pref-13000"\` の rect の \`fill\` を書き換える (見本: pref-tile-sample.svg)。\n4. 図ごとに基準年と出典を図の下に書く。例: 「出典: ${ds.source.surveyName} (${ds.year}年)。stats47 作成」\n5. 年の違う図を並べるときは、図題に年を入れて混同を防ぐ。\n`;
   const dir = path.join(OUT, "P-11");
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "pref-tile-sample.svg"), svg);
@@ -308,7 +309,7 @@ async function cross(id: string, title: string, parts: { productId: string; metr
   const lineage = parts.map((p, i) => ({ column: metrics[i].label, productId: p.productId, version: deliveryVersion(p.productId), metricKey: p.metricKey, year: metrics[i].year, areaUnit: "prefecture" as const, source: metrics[i].source }));
   const years = new Set(metrics.map((m) => m.year));
   const spec: ComparisonSpec = {
-    title: `${id} ${title} (横断・非公開試作)`,
+    title: `${title} (横断比較テンプレート)`,
     subjectId: id,
     areaUnit: "prefecture",
     areas: PREF_AREAS,
@@ -394,7 +395,7 @@ function gisJoin(): IndexEntry {
   fs.mkdirSync(dir, { recursive: true });
   const csvText = `\uFEFF${table.map((r) => r.map((c) => (/[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c)).join(",")).join("\n")}\n`;
   fs.writeFileSync(path.join(dir, "join-table.csv"), csvText);
-  const guide = `# DC-08 自治体の統計地図: CSV と境界の結合手順 (非公開試作)\n\n- 境界: 国土数値情報 行政区域 (N03)。この試作の境界は ${boundaryDate.replace(/^(\d{2})(\d{2})(\d{2})$/, "20$1-$2-$3")} 時点。利用条件は台帳 (${datasetPath("geo.ksj-datasets")}) で ${license}。図に「国土数値情報 (行政区域データ) を加工して作成」と書く\n- 値: 社会・人口統計体系 製造品出荷額等 (2023年・百万円)\n\n1. QGIS で境界を読み込み、属性 N03_007 (地域コード) を文字列のまま使う。数値に変換すると先頭のゼロが落ちて北海道〜茨城県が結合できない。\n2. join-table.csv を「区切りテキスト」で読み込み、地域コードの列の型を文字列にする。\n3. 政令指定都市は境界が区ごとなので、「ベクタ → ジオプロセシング → ディゾルブ」で市名ごとにまとめてから結合する (規則の列に「政令指定都市」とある ${counts.dissolve} 市)。\n4. 「結合できない」行 (${counts.unmatched} 件) は地図に出ない。境界の基準日以降に合併・名称変更が無いかを原典で確かめ、境界の版を CSV の年にそろえる。\n5. 秘匿・欠測の自治体は塗らずに斜線などで区別し、0 として塗らない。\n\n結合の集計: コード一致 ${counts.direct}・政令市のまとめ ${counts.dissolve}・結合できない ${counts.unmatched}・値の無い境界 ${unusedBoundary.length}\n`;
+  const guide = `# 自治体の統計地図: CSV と境界の結合手順\n\n- 境界: 国土数値情報 行政区域 (N03)。この版の境界は ${boundaryDate.replace(/^(\d{2})(\d{2})(\d{2})$/, "20$1-$2-$3")} 時点。利用条件は台帳 (${datasetPath("geo.ksj-datasets")}) で ${license}。図に「国土数値情報 (行政区域データ) を加工して作成」と書く\n- 値: 社会・人口統計体系 製造品出荷額等 (2023年・百万円)\n\n1. QGIS で境界を読み込み、属性 N03_007 (地域コード) を文字列のまま使う。数値に変換すると先頭のゼロが落ちて北海道〜茨城県が結合できない。\n2. join-table.csv を「区切りテキスト」で読み込み、地域コードの列の型を文字列にする。\n3. 政令指定都市は境界が区ごとなので、「ベクタ → ジオプロセシング → ディゾルブ」で市名ごとにまとめてから結合する (規則の列に「政令指定都市」とある ${counts.dissolve} 市)。\n4. 「結合できない」行 (${counts.unmatched} 件) は地図に出ない。境界の基準日以降に合併・名称変更が無いかを原典で確かめ、境界の版を CSV の年にそろえる。\n5. 秘匿・欠測の自治体は塗らずに斜線などで区別し、0 として塗らない。\n\n結合の集計: コード一致 ${counts.direct}・政令市のまとめ ${counts.dissolve}・結合できない ${counts.unmatched}・値の無い境界 ${unusedBoundary.length}\n`;
   fs.writeFileSync(path.join(dir, "guide.md"), guide);
   const failures: string[] = [];
   let checks = 0;

@@ -752,6 +752,9 @@ export const DATASETS = [
   d("products.rollout-evidence", "data/products/rollout-evidence.json", "evidence", "product", "data", "データ商品の非公開試作・原稿・導線の検査記録 (検査スクリプト .claude/scripts/products/verify-data-pack-rollout.mjs が作る派生の証跡。生成物の置き場・SHA・検算件数・未確認の項目。生成物の実体は git 外の .local/)。手で書かない", {
     schema: "config/schema/products.rollout-evidence.schema.json",
   }),
+  d("products.delivery-candidates", "data/products/delivery-candidates.json", "evidence", "product", "data", "販売用の納品候補 ZIP の検査記録 (.claude/scripts/products/build-data-pack-deliveries.ts が ZIP を展開して読み直して書く派生の証跡。ファイル名・容量・SHA-256・検査結果・前の版・既購入者への影響・復旧先。有料の中身は書かない。実体は git 外の .local/data-packs/_candidates/)。手で書かない。DATA-PACK-ROLLOUT-01 PHASE 14", {
+    schema: "config/schema/products.delivery-candidates.schema.json",
+  }),
   d("products.ranking-guidance", "data/products/ranking-guidance.json", "ledger", "product", "data", "ランキングの既存の商品案内を、問いと作成例への案内に差し替える試作 (先行は最大1商品。enabled=false の間は既定表示を変えない。公開は承認の記録が要る)。読み込みは apps/web/src/features/products/lib/ranking-guidance.ts。DATA-PACK-SALES-PLAN-01", {
     schema: "config/schema/products.ranking-guidance.schema.json",
     refs: [{ field: "pilots[].productId", to: "products.landings", key: "productId" },

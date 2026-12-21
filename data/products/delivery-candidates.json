@@ -1,0 +1,1872 @@
+{
+  "schemaVersion": 1,
+  "description": "販売用の納品候補 ZIP の検査記録。build-data-pack-deliveries.ts が ZIP を展開して読み直して書く。実体は .local/data-packs/_candidates/<revision>/ (非公開)。手で書かない",
+  "revision": "candidate-20261221T0654Z",
+  "generatedAt": "2026-12-21T06:54:59.834Z",
+  "prototypesGeneratedAt": "2026-12-21T06:52:13.160Z",
+  "candidates": [
+    {
+      "subjectId": "MUNI-MANUFACTURING",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v3",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/MUNI-MANUFACTURING/muni-manufacturing-candidate-20261221T0654Z.zip",
+        "sha256": "493e520a937fdfe60855aa149d8af7be63088832e1e232d3ce7576fba956534e",
+        "bytes": 9117011
+      },
+      "files": [
+        {
+          "path": "manufacturing-shipment-amount_industry_check.csv",
+          "bytes": 340076,
+          "sha256": "8e34e8cd9b0ba21cc1c8e3e0e7b937ad80afeb4bee89ecb76db19015673cbef9",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_industry_municipalities_utf8.csv",
+          "bytes": 12198233,
+          "sha256": "35bc6aedddf02f84328af17575c50dba7a1112c57d72cb5ca669b3e5dff5f6da",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_industry_municipalities_utf8bom.csv",
+          "bytes": 12198236,
+          "sha256": "2caee5eab408b85112c0445e40a118c061e312489ae071254a027402dfeca503",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_industry_wards_utf8.csv",
+          "bytes": 1413210,
+          "sha256": "31f587e479037dd4537869dcbcd15c0d9ec0257db31cfcd7ef930edd8245c210",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_industry_wards_utf8bom.csv",
+          "bytes": 1413213,
+          "sha256": "5ef3aa4da41404c486d4aafb2acca858ad45a38f5cad9c6e2dceb1a84ba8c535",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_municipalities_utf8.csv",
+          "bytes": 4064520,
+          "sha256": "80e51bf47744e9e40551960e5d306ddd20b1db454daa53b91dff322361ff119b",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_municipalities_utf8bom.csv",
+          "bytes": 4064523,
+          "sha256": "8b4dc43da01d7cda9f10e480b5ebc308b05692fd2fe957e98d8e1a3066ccc6bd",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_national_check.csv",
+          "bytes": 2535,
+          "sha256": "143e4515cd629b55bc2a64c415c69617274860e381f1c35ac01970754805a55d",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_wards_utf8.csv",
+          "bytes": 582176,
+          "sha256": "066d35a618b4cc3397c1cda69332abb12e13644990f3f4a8ad639fa33e085eb5",
+          "origin": "base"
+        },
+        {
+          "path": "manufacturing-shipment-amount_wards_utf8bom.csv",
+          "bytes": 582179,
+          "sha256": "2ebe57de36fce01e7f7e9d6079e37e2384772f4bc51edad1d23830d3e57fc239",
+          "origin": "base"
+        },
+        {
+          "path": "municipalities_r2census_boundary.geojson",
+          "bytes": 22580431,
+          "sha256": "b3bcd16b223b8e085612857d513db3d63bd0001d6745665cbc70cb5c54c8001c",
+          "origin": "base"
+        },
+        {
+          "path": "README.md",
+          "bytes": 12129,
+          "sha256": "067f588b0110d89e84bc566fc78e363b65c576fe48ef9c42330eeb0d5618b8cc",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 309547,
+          "sha256": "e3221666db79cb579002f264a111a6b5fa76f73ce635327ec69a8f41e6960c45",
+          "origin": "added"
+        },
+        {
+          "path": "gis/join-table.csv",
+          "bytes": 111857,
+          "sha256": "0c93afb732d5950269c8df927f127bfcfc2df0fe3ae1b4c7ce68128251ece663",
+          "origin": "added"
+        },
+        {
+          "path": "gis/join-guide.md",
+          "bytes": 1261,
+          "sha256": "f617b05a2605e2c121ddc3034b619f37cb733f0c0595288e88f89943ad6d77f7",
+          "origin": "added"
+        },
+        {
+          "path": "templates/README-ja.md",
+          "bytes": 1696,
+          "sha256": "97e8e6601009f7c9d62f91a34173cbbad87a60581f7f8355c1260f68a6c5f3a6",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 774,
+          "sha256": "1f49a4cd2cc1d9607ba04329030f29d60e885abfc543af7dd004183d5809102c",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 2640,
+          "sha256": "f08027c076250ed94516aca357f0b4a3c58eb1e6aab0735d23b116bedea0ac6e",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "README.md",
+        "templates/README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [
+        "DC-01",
+        "DC-08"
+      ],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-sales/muni-manufacturing-shipment-data/product/muni-manufacturing-shipment-data-v3.zip",
+        "sha256": "fbda8a7af06a8927b305cc89a161b8fd63eeda065e09b8734cb6359dd4ee92f8"
+      },
+      "title": "市区町村別 製造品出荷額等",
+      "checks": 199,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-01",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-01/p-01-candidate-20261221T0654Z.zip",
+        "sha256": "90096bbb488026d597834d2bbf346185807c546184db0b09640200efc4993d5a",
+        "bytes": 10035223
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 203099,
+          "sha256": "9ff6f523f6b5fecaa4b191b690d96628dc99f2b3422f1025b512fbccb144eed3",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 42472,
+          "sha256": "76df3b0ab0f89c5cc6cbe65bd83f490d2333798508166396bc2d2904f0d99d90",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3781982,
+          "sha256": "62b24a9101dd06ecb790ab76bc61ec6fa2733b2368d65412157bb26a0737c396",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1675,
+          "sha256": "fee2686277416e74162eee0f5de15e0c0fd473707d1e09a04def0e3b29f1d182",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43672639,
+          "sha256": "86ee6ec6576b4962e2296190c6385856c8abc11f3d446fa35ee1ed0c6de0f962",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 146257,
+          "sha256": "d86a2190568b0dcfb1c3d21ce67aae2f233d18e9f1f4d95bb84a2ec42f3fde20",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 56624,
+          "sha256": "2eb32118cb2a11cc9b1e1f66858176312d91806cce88720624c749a9c94ab0df",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16682,
+          "sha256": "8f9d4fe2884a6201b354143b3dfe35e8218df1c8b9afa9b8531b4440734cfce2",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1224,
+          "sha256": "5b9c63ec0fa1d62b1e67a61b932f778fc556e2c9e29f6c859329ac4e2b72e650",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1574,
+          "sha256": "cbe83c0da88c675d5dd3436ecb33321e138cef25b2775dd49338dab4b8cf124b",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-01/v4-20261024-mac-r2/d660e1a968a82d4b9073d1e681038ba9ab772f2eda97f1e0b133e2e01935e933.zip",
+        "sha256": "d660e1a968a82d4b9073d1e681038ba9ab772f2eda97f1e0b133e2e01935e933"
+      },
+      "title": "都道府県別 人口・世帯データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-02",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-02/p-02-candidate-20261221T0654Z.zip",
+        "sha256": "e787485b14e37b5982326cfe98faaaf69ccf273c0f8e7d652bfaa0bd72fffd6d",
+        "bytes": 9898976
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 208220,
+          "sha256": "5998bbc9c5d025aeb0b8b4706bacdf5a21e02fc6270411ff4267a27bec7c5b2f",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 32472,
+          "sha256": "36f500631dd06bbae6146eb1e5aacfe0b1cbae183c30c0358dde9caf783d311e",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3670119,
+          "sha256": "bd68adbf67a62b1a7a6cbf1c7a343cda4717506e8889000f7abbfece70edf121",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1265,
+          "sha256": "07eb760b739ab2c84ce33c7f3fdfaeee5f9f3118dc8efdbc36fccbc0767d4f29",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43672841,
+          "sha256": "51dc64ed4915a72444943e86be2ddda45193b6dabaeb8e4df76aa33c6b47d45a",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 116443,
+          "sha256": "a0f6d1026a3ea7b35028af4d8f14b2341fd237c9c4b02988e1519951fa1a8f37",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 47622,
+          "sha256": "5e0747ff55dcf23111d53ef24c8e8ce141bd85832cdb89e0ee9574a9d198655b",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16391,
+          "sha256": "0b6869704a4633b2b7fe4049c499a1dc23e31fbbe148e6e28b9b4292bc4e1944",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1236,
+          "sha256": "0c0e3b3b32efef3e423127be658c167a42e42e90a9d24e5f060d23116b12bd22",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1574,
+          "sha256": "5b03bc4c5285d5e12f9475dbda61e01d83afb0789e2e8dc6194012e36b137ae0",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-02/v4-20261024-mac-r2/c67013355f3e07aca14f5989e947ea63f574bae97eea4916b36d687b10467974.zip",
+        "sha256": "c67013355f3e07aca14f5989e947ea63f574bae97eea4916b36d687b10467974"
+      },
+      "title": "都道府県別 賃金・求人・働き方データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-03",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-03/p-03-candidate-20261221T0654Z.zip",
+        "sha256": "ff7129bbdabb32410d2f92293facfd9a825ae812183e61d3d26be96cfc2108e0",
+        "bytes": 9596379
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 208272,
+          "sha256": "eec85a7d4ca59e9970bb6af324bd8eaecd3a86e9a780117b5df6a08f952e4d99",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 14525,
+          "sha256": "9bb7d4199f097f3aa04ad57b036b44165263d94e68eaef8c48b9f28e73ce363d",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3415180,
+          "sha256": "cbb442ae0e0c1603d1f853536430f444f7afd4b484db98f8e1ef268a46099bbc",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1668,
+          "sha256": "099c152253f879bfdcc752ef5bf463ebc4a28011a9cc7ae98a222784f8cc5b94",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43672733,
+          "sha256": "2e1fdd02e18e1b711fb51688c5e0d975305c202449241d58d44e176e33f4dab1",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 59410,
+          "sha256": "c52b1ae119ca34173e6e2dd3227543e3fee097c50cd9e3f5528d31605d699aac",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 18775,
+          "sha256": "06a9aa06c63d2e398dd7e8d212b444ef634de3d6fc7251c66e925b8dad42a92f",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16457,
+          "sha256": "ac8a8687cb690eb8fa9590b88d7a7bbaa08b65e65358e1d76818988fb4bb7aa4",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1233,
+          "sha256": "dc4529999d4ea83ebbff13f955037b4520bbcb9100d11af80e9c0ad3ce9c64b9",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1573,
+          "sha256": "8a0f4db759b155dd8b728d92c10ed1a73a27c9ccaf5afc8d04657edf7a254759",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [
+        "DC-02"
+      ],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-03/v4-20261024-mac-r2/4b799e3f4922e079853dab2e4c02fca6e9cf830d19b66b89408559ef07b31ac1.zip",
+        "sha256": "4b799e3f4922e079853dab2e4c02fca6e9cf830d19b66b89408559ef07b31ac1"
+      },
+      "title": "都道府県別 宿泊・交通・旅行データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-04",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-04/p-04-candidate-20261221T0654Z.zip",
+        "sha256": "3bc37ce142ccb21a653379700d584a117f7520295c8324a4d022952e33cb348c",
+        "bytes": 10018412
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 211785,
+          "sha256": "f191059e0e6b90c325e9658485ac027e60acc7697d9fee66a21b5c12583fee28",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 50326,
+          "sha256": "66aae6b7333c1f248f17cd4074088d845107928c12ebade412d304a65ff2f59f",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3742131,
+          "sha256": "f0b9aed10d677fb0b8502875251a47af20f36183f292c3318ca4d2cbe7c083fc",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1669,
+          "sha256": "71402cb172c99ed1a80b2e38bb8cd02ece9f5e98987d92bc16431ef2bf47c7ba",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43676444,
+          "sha256": "bf6d7385cd8d05a1b9d6b158a418c32c81cd7923d6689ac4b29c55bc25fa035a",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 150269,
+          "sha256": "a77b25c86d54ef2d7eafc9164409a8289fc30bddb42fb9c80e7886a342990a27",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 52471,
+          "sha256": "b4edb08fa6f74f6f1a9985860002590a51a1a525e1f0bf15d25cb343ade2a5ef",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16294,
+          "sha256": "2476049a058fa61d9e54e4fbd1fe4eb32c291f68381cdbefb6005f65dafd1ba2",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1239,
+          "sha256": "ad7fbb87ebf43767dd31f7a72aa7fee9356dc93a9f16143228ffe98beda51267",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1574,
+          "sha256": "481754dbdb8f9213335d32b9f6d44b99740e4c6b340ea572ac9be45b3203cd7c",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-04/v4-20261024-mac-r2/d9b9b654d9506084e1170782dd5f99dc7e5655a676a914b9bcca286828d60fc3.zip",
+        "sha256": "d9b9b654d9506084e1170782dd5f99dc7e5655a676a914b9bcca286828d60fc3"
+      },
+      "title": "都道府県別 自治体財政・職員給与データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-05",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-05/p-05-candidate-20261221T0654Z.zip",
+        "sha256": "9b38224430f3d226a0befc6e4144228c210faa0a0116394aab65cf3c1a540b15",
+        "bytes": 10560709
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 220191,
+          "sha256": "aa78d3996aca2c39699c5d324e29d12946f06e743863bf3b8a7c79e634ff4ba8",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 74442,
+          "sha256": "890bb0a965871c11b53e9cca5f8b45c0eb34fbcf82bf9de36377804e9b95149a",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 4207590,
+          "sha256": "431bb4afa5c773cd2b7e03b5906b4f380bc583c2e49b9933c0e733657e866363",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1671,
+          "sha256": "215badf03b510fc57b23a2e153cd32468f96fcb934b91fd6c5e34d55f1e8360f",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43673915,
+          "sha256": "5b294fedecb3cf915fcbfb9ac0944895080f96f36f5f0686de6939ad1a12c300",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 245561,
+          "sha256": "ecafff74d8817ccfcdf563df1c22899f76167dde549aa6a5b51fc8c01d96aaa8",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 105249,
+          "sha256": "82bc843887564aab079090e7ec5e30d32567fa93e5ea902f731eeb8841cbbb09",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16393,
+          "sha256": "15c89a1f072aa0156d4c837d91e31de5cc16dc0197a0b7e6bed45a206c3dfeea",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1224,
+          "sha256": "66458ef3947a733028b44d9336b9f3ccf20751a1e531fdb892df58efb412c316",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1575,
+          "sha256": "4d69cfc65c9ba25b3bbadf58d1c400be94aa09c1d777c5f6e64ba0cc9b15f613",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-05/v4-20261024-mac-r2/530abeb1677f3b768d8067d4428f4d28111b7dd2c16ab4cbf116ba08aa34afd0.zip",
+        "sha256": "530abeb1677f3b768d8067d4428f4d28111b7dd2c16ab4cbf116ba08aa34afd0"
+      },
+      "title": "都道府県別 医療・介護データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-06",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-06/p-06-candidate-20261221T0654Z.zip",
+        "sha256": "ee2cef45d3ecfd605c3432ed47635ee7af75a58bcc0bb20ced507b43ab9a558f",
+        "bytes": 10555665
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 209116,
+          "sha256": "eb666740f791119d62a5764f98619c6c15c9f3a40dbd057019b403d8d9ca28cd",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 71316,
+          "sha256": "d284e68e3640498bd742fa1225934c5dd7c8dea286ce505a1188200a7ec4cd95",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 4223566,
+          "sha256": "e24f44d779392e2d8cf7a996cc4c9ebdb7e57e5b1815514ce489f88914fc8c31",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1275,
+          "sha256": "c589640218b52c9748c3e88f8d19ec7bbde84abffe443970c1665c324b1fda1d",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43673215,
+          "sha256": "2a0d591f16186e526ea9d7dc136a85d3ec51ca0c04ac4404628bf4f9182bd76d",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 243157,
+          "sha256": "e62ff7f2ee4ec5413f523dcb3a5f8bb1ecfd59ec8255591c688a223f34c86979",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 101738,
+          "sha256": "37f8126c043b9e11de5aabfbfc2a2a10d864557ec251d814d4c016bec4b3670c",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16333,
+          "sha256": "a2dfb4c30a2c2bb196b05373ad7491e5c6eed4d9e515079d9cccf92cdfbb2767",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1239,
+          "sha256": "c52b8eb41832e3d95370335d55c18b3f750ce36a4072a94d807cd7d5771573e3",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1575,
+          "sha256": "7eedd8490b44f2888835f87e2964f767c9f15d1cec988215a07ab44d1804b64f",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-06/v4-20261024-mac-r2/fec123fa91cc886e7fc03607b11cca31d78f96dae8dceb499a5476e116630114.zip",
+        "sha256": "fec123fa91cc886e7fc03607b11cca31d78f96dae8dceb499a5476e116630114"
+      },
+      "title": "都道府県別 学校・保育・社会教育データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-07",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-07/p-07-candidate-20261221T0654Z.zip",
+        "sha256": "aa8322014203cb7b1250af15657e7d45fbb0c0f816a2ab0d3d12ca6d1135aa3b",
+        "bytes": 9758295
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 220697,
+          "sha256": "c161a66a7d20fbe4ff5e0c21bd8e2adc233781db975aaf5334ae54fb325928e3",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 23408,
+          "sha256": "16769db4efc3acb2b1b3b4e9747d3dba9646c25c0fb563f886bb784888e23a8d",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3542944,
+          "sha256": "9d5a57a6235c72041454d9a6497db3e8e215540e94b9ca20bd3baf6d24048c07",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1582,
+          "sha256": "39942c5f92f9a6eb5094cf468d7e615a471a7584958c84c5a7671cd3c0b9928a",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43673940,
+          "sha256": "8ae90bea468bc487c4a9ff121fb18dee6c26020d4eeac1716df441fba5bd7a96",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 86541,
+          "sha256": "7aefd88480516fa85e3fcf2ca111a276f2ef791665559cb80ca0e5a813190233",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 32821,
+          "sha256": "6737fa96c981e5fd11948625627d346f1dd9d0455878063efae00fa2c75116f0",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16293,
+          "sha256": "a3d75b48542a87272ae5812d4a421d1b4099749b82606ef76f4e42b99127356b",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1236,
+          "sha256": "0ad91ec56e832a6008c2856b1c526a1b3af8258eca7f07a9285a923774e8865e",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1573,
+          "sha256": "24994c6501fbdd40ba7af68266e8a40359f1ac6fadbe3d7c17f0f81824747ac5",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-07/v4-20261024-mac-r2/f3d64146d4b59041844b1e1951af36076136cc052a983046991c084307fe40ab.zip",
+        "sha256": "f3d64146d4b59041844b1e1951af36076136cc052a983046991c084307fe40ab"
+      },
+      "title": "都道府県別 住居費・物価・気候データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-08",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-08/p-08-candidate-20261221T0654Z.zip",
+        "sha256": "d5d92ec34f941691da1fb2d7cf55bcc33bd47cbd9fd10e053ce8f63aadb8e50a",
+        "bytes": 9729254
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 216631,
+          "sha256": "34a010e0b12138985a6c35d81625beafe27f66d2c7742cd01c6d19edd5a292cd",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 23145,
+          "sha256": "5a814f828c094baccf525c0bc8fcdd650327d78304aaa706ee4941a3b7b7a8ba",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3518388,
+          "sha256": "df7347bc10997c72e1e5b3043e85915d17520a478abd5a6a2f3d84aeb2dd321e",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1265,
+          "sha256": "07eb760b739ab2c84ce33c7f3fdfaeee5f9f3118dc8efdbc36fccbc0767d4f29",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43677260,
+          "sha256": "341ba14c54dc3ab96472f258324154b475e0191435f70120f90a1e5632c09b50",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 81429,
+          "sha256": "db6dd64b6bd98d84daf42bb35756c8d3ce35b3534b5d93be86d6aac739ebfc11",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 30349,
+          "sha256": "cec125c5d51ff86a34b74f620d48a3c168f81ceb69bfcaa2e072f70bc72d6efc",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16496,
+          "sha256": "b2be1154c1d2dd6385058b06080f4bacd46a1548ab570d5f8b73abe4bdc1b4c9",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1224,
+          "sha256": "a983945cdb0bdf000fc3e6eb260f302a5cbbf93cdda41bbf4bff25da82117b75",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1573,
+          "sha256": "83a974727d34ca601bc40b58b2bc04d3bd26aaab31973cfec5dba4092200e23e",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-08/v4-20261024-mac-r2/c8b621732235b120e4985adaa784ad75495eb08dac842aa5e21acd83f6010ccb.zip",
+        "sha256": "c8b621732235b120e4985adaa784ad75495eb08dac842aa5e21acd83f6010ccb"
+      },
+      "title": "都道府県別 商業・小売データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-09",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-09/p-09-candidate-20261221T0654Z.zip",
+        "sha256": "5713d1b8b5c23280812aae569a4f45406180bbb843efdaaf87fdb4d80c48e865",
+        "bytes": 10055765
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 207181,
+          "sha256": "ca51f0096fcaae25af15549655a20bb16ecb016a0ee4e276752bc7c197312a88",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 43815,
+          "sha256": "8971f96318a5d619e28fce79d23e1250a90c68d6d93e7224c0a6da238f79c6e5",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3784793,
+          "sha256": "f1380c17d78c2c28791356ad90aeb58f2c9111d611f0b92b94b3efdab5a258e3",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1681,
+          "sha256": "91384bfd2b1a0e1ccae83bc3aced16a0ffbcd03d1912140d999c048993e6b077",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43674466,
+          "sha256": "346b5605ec2e127efeee3b7361cf2e29995238334357c91b3a39ef264a2c901f",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 152337,
+          "sha256": "4d08617b06e612524a1540eecc46f566bb17ba136075d53a63936a2c0026a94e",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 61266,
+          "sha256": "8ced7b1298b6582e92b3baaee1e060b66b0ba9fd5e395f8935cf11599a4c4a82",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16513,
+          "sha256": "40d769fe33bc92bf7dedba5fd92d034b2f52fb0c65cec1b4375eb7a6686ec83d",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1224,
+          "sha256": "137422674b0e8d2ff98ae5aa6196abf02a7b96d558e6b425727e2cc2096f81a8",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1574,
+          "sha256": "2de7db7e7c0d3110bb89303d3dcfcc86f4a69f0f9955b89e023dfe1e6290d8b0",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-09/v4-20261024-mac-r2/4077bc2a3098b05f2c3be8469444518cb6b7b1deb5df2978e8578e6e501509a1.zip",
+        "sha256": "4077bc2a3098b05f2c3be8469444518cb6b7b1deb5df2978e8578e6e501509a1"
+      },
+      "title": "都道府県別 産業・経済データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-10",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-10/p-10-candidate-20261221T0654Z.zip",
+        "sha256": "9fbe448857afcf5f2aba82236e266e19e4e5e13c778bf73ca30fda40a63511e5",
+        "bytes": 10539224
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 210264,
+          "sha256": "7876377dc6911c75ba8aa4f5e767cb2d11e97b3a3ee68a3b33688240a0b3f099",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 71847,
+          "sha256": "483295325ab16a2bdc2d42c5f59632cb3836afa8f7b29d12ae589dade6a87cab",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 4180027,
+          "sha256": "4fdd96875461be52036f614ad0371bd3e78b8ded11b022063d899999cff5cc05",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1986,
+          "sha256": "5a637ec59482eebe59d5eb13c69b3f6afb7574db51545f9e2713f3cade1eb6a5",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43673354,
+          "sha256": "0ae47d94afc1f08f15641dd7dad0b16a4dea21663407122358706bf697ccb33e",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 251202,
+          "sha256": "a2e1e7dd0c7a109ed5df837032aeebb261f516a86633ba30016672834691278b",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 98026,
+          "sha256": "6638ad4ebc2d3e8e536dcf7adf26c77cb82d05cddc3156d10b7490e3ce19f1f6",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16317,
+          "sha256": "822522ea1b38d194b56500d6cb558d2fba16fefd62fe31866f057f32a65e6dff",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1239,
+          "sha256": "e285fdbb707140678a3acd01ebf2c1d642c65ff090b365887cb40eb515e54a3b",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1574,
+          "sha256": "504c9ca638e1c1df2aaccfd28017daa13625913891f0c6cd094a2309e9062864",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-10/v4-20261024-mac-r2/5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2.zip",
+        "sha256": "5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2"
+      },
+      "title": "都道府県別 防災・交通・インフラデータ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-11",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-11/p-11-candidate-20261221T0654Z.zip",
+        "sha256": "d8c03c9b6f1fc4b383b8956114f61d05c5ec6363ee4441f55b6f1fcd4c9cfa04",
+        "bytes": 9339145
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 203099,
+          "sha256": "9ff6f523f6b5fecaa4b191b690d96628dc99f2b3422f1025b512fbccb144eed3",
+          "origin": "base"
+        },
+        {
+          "path": "assets/choropleth-map.svg",
+          "bytes": 1560495,
+          "sha256": "dc2f7bfd07dc587926a17e0b00c745aef62129ff2f82c8fa12414c22810499ac",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 10149,
+          "sha256": "5d27083c78056fc5068cb8bc70e32ead2da535641f149cbd892da71c95f4e041",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 3351402,
+          "sha256": "ef0b14fc75df0eb0efc004ed8d93bd439f7775485401b08ea9c621bc6c098702",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1737,
+          "sha256": "dba2e7c2005162ed4075fbddc58a0decb1b98dd585b930f1d93dbbc4f0056586",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 40766888,
+          "sha256": "aea613308770c9c3aa97a5257676d53de9772900c81ad0e402aececc36248714",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 13937,
+          "sha256": "049811bae6eb68c273b05bf2592772e95c37e0ad59266190f5efc0952f29e242",
+          "origin": "base"
+        },
+        {
+          "path": "templates/pref-tile-sample.svg",
+          "bytes": 9644,
+          "sha256": "b731edcfc9df530658b2d471b2eef78e1b649f277113b489d75b005fd85a3234",
+          "origin": "added"
+        },
+        {
+          "path": "templates/figure-guide.md",
+          "bytes": 737,
+          "sha256": "000df168384533c03cf5a1fb5ead53dc31bd1cf8b69817c31ee201d532440939",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1265,
+          "sha256": "1dbff92c1584b6fce7610efc0f4ed2bf5c9ca433ef6fab9db10ca8777d476721",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 676,
+          "sha256": "adb2a65ac390762d2ffc69ae687259b8ef39435e7cfa045894895d52244a418d",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1690,
+          "sha256": "4ad23d0979b4b5a4e148ed4fea59e59420c7100e3b810f358e59b9f8d1b0bd50",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {},
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-11/v4-20261024-mac-r2/137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548.zip",
+        "sha256": "137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548"
+      },
+      "title": "都道府県の地図・ランキング素材",
+      "checks": 114,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-12",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v4-20261024-mac-r2",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-12/p-12-candidate-20261221T0654Z.zip",
+        "sha256": "266b76f819018e744fabf15547ab939aed1d831ec2ee078cb757b976ac8fc63b",
+        "bytes": 20278431
+      },
+      "files": [
+        {
+          "path": "assets/choropleth-map.png",
+          "bytes": 203099,
+          "sha256": "9ff6f523f6b5fecaa4b191b690d96628dc99f2b3422f1025b512fbccb144eed3",
+          "origin": "base"
+        },
+        {
+          "path": "assets/choropleth-map.svg",
+          "bytes": 1560495,
+          "sha256": "dc2f7bfd07dc587926a17e0b00c745aef62129ff2f82c8fa12414c22810499ac",
+          "origin": "base"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 691963,
+          "sha256": "4054567b1216571ccae65da6e05c31129ee6c8f72cd14434a361c0cb66799a34",
+          "origin": "base"
+        },
+        {
+          "path": "databook.pdf",
+          "bytes": 11830272,
+          "sha256": "1d2c17396e65ff2bc7469a5d6bd281e0eadf4073c4523ccf31d1ea22de2f8399",
+          "origin": "base"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 2620,
+          "sha256": "e87387622e1ca190167d706dfe842df30cb35094d90cdf7ff8904b6b61f0d158",
+          "origin": "base"
+        },
+        {
+          "path": "product.pptx",
+          "bytes": 43676975,
+          "sha256": "c926e05ec35f304b3af2bcb253d3a5f71dafacc3fee389d53cd34760965ecc4f",
+          "origin": "base"
+        },
+        {
+          "path": "product.xlsx",
+          "bytes": 2353697,
+          "sha256": "8bcc604e4bc6cc229c19686e8f65a08668255d8c79e4bac8ca9bc62efa23aeca",
+          "origin": "base"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 955366,
+          "sha256": "83e7a1c6728b9d0fecb8e4c89eb58553dc2cbd93732c3f549c7aa27f130b6d4f",
+          "origin": "base"
+        },
+        {
+          "path": "templates/comparison-template.xlsx",
+          "bytes": 16464,
+          "sha256": "a68f517898c022deb6076eae506dd4b237594280c34a6ba6bc6ae36f4f928e02",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1221,
+          "sha256": "636c067c9b115a3d347855903700d6b09e72f36c679ea940d2aac589e3200f69",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "a2b0d5e816ca2b3fcca6aaea4a34b24fd20563b1150fd519ae88e575003520b5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1721,
+          "sha256": "4866f03a03edae80f2cdae26f270a18591ce6e137bd157e5b6f755ce114a7be4",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "LICENSE-ja.txt",
+        "CHANGELOG-ja.md",
+        "FILES.csv",
+        "data.csv",
+        "SOURCES.csv",
+        "README-ja.md"
+      ],
+      "workbooks": {
+        "templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-12/v4-20261024-mac-r2/833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379.zip",
+        "sha256": "833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379"
+      },
+      "title": "都道府県 統計データ総合集",
+      "checks": 137,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "P-14",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": "v5-20261104-mac-r1",
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/P-14/p-14-candidate-20261221T0654Z.zip",
+        "sha256": "442fcaae17c0fccac96cd39c4b23aa817482ea043006aed01f904027bc855ddf",
+        "bytes": 13751978
+      },
+      "files": [
+        {
+          "path": "P-14/assets/choropleth-map.png",
+          "bytes": 225418,
+          "sha256": "0f87b6d3681f1e071a407e14109288e61084d0cc6aa733f9100e3d4eea065538",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/data.csv",
+          "bytes": 316165,
+          "sha256": "98bd975d7595458fa75c1ccd358aaa149985dfcc167fb6feeb654b491913fa0e",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/databook.pdf",
+          "bytes": 6725877,
+          "sha256": "6f3134261e643b58d9a775428af706eca89082ba3094cd3584816457da170a56",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/LICENSE-ja.txt",
+          "bytes": 1265,
+          "sha256": "07eb760b739ab2c84ce33c7f3fdfaeee5f9f3118dc8efdbc36fccbc0767d4f29",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/product.pptx",
+          "bytes": 43685182,
+          "sha256": "bf72adf43b8d9737a522819c6d628f617150df3634ff8ac7f3dc811daa1c15d2",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/product.xlsx",
+          "bytes": 1053455,
+          "sha256": "426c266bf0af83a2479ebea6746d760a8ee6cedbf7035f399586bce8b6e83754",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/SOURCES.csv",
+          "bytes": 432981,
+          "sha256": "181c9ee6ac10d06df1c2a6195770e90cfc81037cd8cccc646266f0fafcc3205f",
+          "origin": "base"
+        },
+        {
+          "path": "P-14/templates/comparison-template.xlsx",
+          "bytes": 16366,
+          "sha256": "756edc7426a916880e186c1589573c1085ebbaa4f1ba08d6bf316c1c41253241",
+          "origin": "added"
+        },
+        {
+          "path": "P-14/README-ja.md",
+          "bytes": 1227,
+          "sha256": "985f0cac1babeffdd6402b8a60b5f8d474826befca5aa5474f7bc1c930738dd9",
+          "origin": "added"
+        },
+        {
+          "path": "P-14/CHANGELOG-ja.md",
+          "bytes": 632,
+          "sha256": "cee735bbb3b5a3b085f3096e15fade709e2d748d056c67a65c32507272c7bf97",
+          "origin": "added"
+        },
+        {
+          "path": "P-14/FILES.csv",
+          "bytes": 1632,
+          "sha256": "3bacfbb453ed60b38b1431397271e5d07a36d7ae6badfdda5f52a1a2f4c4fd3e",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "P-14/LICENSE-ja.txt",
+        "P-14/CHANGELOG-ja.md",
+        "P-14/FILES.csv",
+        "P-14/data.csv",
+        "P-14/SOURCES.csv",
+        "P-14/README-ja.md"
+      ],
+      "workbooks": {
+        "P-14/templates/comparison-template.xlsx": 2
+      },
+      "kind": "revision",
+      "bundles": [],
+      "restore": {
+        "bucket": "stats47-private",
+        "key": "note/product-archives/P-14/v5-20261104-mac-r1/404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d.zip",
+        "sha256": "404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d"
+      },
+      "title": "県庁所在市別 家計・消費データ",
+      "checks": 127,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "前の版のファイルは同じバイト。追加のみで、既存の購入者が持つファイルとの食い違いは無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "DC-03",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": null,
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/DC-03/dc-03-candidate-20261221T0654Z.zip",
+        "sha256": "b5e092ac3675cc7deabb3214af2acd66b37555c22040b02b40e851d584f6e059",
+        "bytes": 20332
+      },
+      "files": [
+        {
+          "path": "comparison-template.xlsx",
+          "bytes": 17407,
+          "sha256": "9289c0fbf651cee6409966cb79200893e82d3b89f679803b28141f8acf52d7f5",
+          "origin": "added"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 1618,
+          "sha256": "a1e1e9ba84b9e59bf68199dfca24684c150896c50cd1689c290a86c8c4c7c0a1",
+          "origin": "added"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 1070,
+          "sha256": "4cff45bc25ae12f92f909a191bc44045c206f82ac51a3aa89542dd826aa38398",
+          "origin": "added"
+        },
+        {
+          "path": "LINEAGE.csv",
+          "bytes": 415,
+          "sha256": "ed4903bc945734fe1c91093a5e19bc5724a8029426e0b44f2fbac6f3dab45ce1",
+          "origin": "added"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1675,
+          "sha256": "fee2686277416e74162eee0f5de15e0c0fd473707d1e09a04def0e3b29f1d182",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 983,
+          "sha256": "b4a5b181cb4efe02af1a663baec8bf39405d3a9384e0cead280702a137a57712",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 167,
+          "sha256": "2204caf8ca04925556357136600eef99a93a7434a2a192963750eab3837d6798",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1181,
+          "sha256": "10fdf3cef35acdf77692740f289484773d0ef42ca966b1835abd7e31bcecfdf9",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "comparison-template.xlsx",
+        "data.csv",
+        "SOURCES.csv",
+        "LINEAGE.csv",
+        "LICENSE-ja.txt",
+        "README-ja.md",
+        "CHANGELOG-ja.md",
+        "FILES.csv"
+      ],
+      "workbooks": {
+        "comparison-template.xlsx": 2
+      },
+      "kind": "cross-new",
+      "bundles": [],
+      "lineage": [
+        {
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "total-population",
+          "year": "2024"
+        },
+        {
+          "productId": "P-08",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "annual-sales-amount",
+          "year": "2022"
+        }
+      ],
+      "title": "出店候補県の比較",
+      "checks": 97,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "新しい商品の候補。既存の購入者への影響は無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "DC-04",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": null,
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/DC-04/dc-04-candidate-20261221T0654Z.zip",
+        "sha256": "bb1e7e8b5ee34ba6aa0c73286ca94b4c4a2eb8d3236e242b2735193a31c9f266",
+        "bytes": 20040
+      },
+      "files": [
+        {
+          "path": "comparison-template.xlsx",
+          "bytes": 17316,
+          "sha256": "5a382c1a56b76307834b42eef61dd6dd2a326f85cd7e5428749d6314df647641",
+          "origin": "added"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 1395,
+          "sha256": "7e7784bd622727b954ba90aab8aabeb03a7ddae7f7aad7002a1ce4727b3785f5",
+          "origin": "added"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 1088,
+          "sha256": "9d4654af6629765e1c33a28e78ebf118b7acfd85f7678da142f75839281a8ae4",
+          "origin": "added"
+        },
+        {
+          "path": "LINEAGE.csv",
+          "bytes": 391,
+          "sha256": "be7cd11eaa95e8b5c6275ea739b3d3799bed3dec6f6992b8bbb59ba61de085ba",
+          "origin": "added"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1681,
+          "sha256": "91384bfd2b1a0e1ccae83bc3aced16a0ffbcd03d1912140d999c048993e6b077",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 986,
+          "sha256": "2740fbbe348daed7b9fe64f24d875256c0c53854fa0b205dd4f7060ac70e29b4",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 167,
+          "sha256": "4928a9ca789e733e2164ed20fd3710d0ec1c6cf8ac7472c288242220e13a816b",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1181,
+          "sha256": "f0392c910527dd3b3255ca5daf56381cc912881533e76fe4d00932546e99c072",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "comparison-template.xlsx",
+        "data.csv",
+        "SOURCES.csv",
+        "LINEAGE.csv",
+        "LICENSE-ja.txt",
+        "README-ja.md",
+        "CHANGELOG-ja.md",
+        "FILES.csv"
+      ],
+      "workbooks": {
+        "comparison-template.xlsx": 2
+      },
+      "kind": "cross-new",
+      "bundles": [],
+      "lineage": [
+        {
+          "productId": "P-09",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "manufacturing-employees",
+          "year": "2024"
+        },
+        {
+          "productId": "P-02",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "active-job-opening-ratio",
+          "year": "2022"
+        }
+      ],
+      "title": "工場立地の下調べ",
+      "checks": 97,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "新しい商品の候補。既存の購入者への影響は無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "DC-05",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": null,
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/DC-05/dc-05-candidate-20261221T0654Z.zip",
+        "sha256": "cb4136a219934d46639b66e01eaeea8869bbf2ee3d56242ac49dfc46ff66289a",
+        "bytes": 20931
+      },
+      "files": [
+        {
+          "path": "comparison-template.xlsx",
+          "bytes": 17635,
+          "sha256": "e1d66f4a473c6a48c1102daa5b292c2ec1715a5fd99531ecb142a931681c3162",
+          "origin": "added"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 1547,
+          "sha256": "54bef97ae7aca94b89909cbc4bb0312b84df90168981be7b5afdffda8148486a",
+          "origin": "added"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 1501,
+          "sha256": "6f2bae4fd963bc55c1ef6dd79169013468124f3dc7cdce8b33fbcf13ea15648d",
+          "origin": "added"
+        },
+        {
+          "path": "LINEAGE.csv",
+          "bytes": 563,
+          "sha256": "91d80d5ebb733fd64195804b436395315bb44963db72cb6a1bdffdb048917e24",
+          "origin": "added"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1675,
+          "sha256": "fee2686277416e74162eee0f5de15e0c0fd473707d1e09a04def0e3b29f1d182",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 1037,
+          "sha256": "7835a603a24ec2d57bdd70c675db66e30a5aa993e2c27336177de59f6f83163e",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 167,
+          "sha256": "8a7de469251a854dcb8f8ba694cd4f2811faec88647b89f67098a5f8046686d5",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1182,
+          "sha256": "6c6c84e4fe45ba19505f14abdb8a0f4c225b91423e467f259991ae000c9b277c",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "comparison-template.xlsx",
+        "data.csv",
+        "SOURCES.csv",
+        "LINEAGE.csv",
+        "LICENSE-ja.txt",
+        "README-ja.md",
+        "CHANGELOG-ja.md",
+        "FILES.csv"
+      ],
+      "workbooks": {
+        "comparison-template.xlsx": 2
+      },
+      "kind": "cross-new",
+      "bundles": [],
+      "lineage": [
+        {
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "ratio-65-plus",
+          "year": "2025"
+        },
+        {
+          "productId": "P-05",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
+          "year": "2023"
+        }
+      ],
+      "title": "高齢者施設の地域比較",
+      "checks": 97,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "新しい商品の候補。既存の購入者への影響は無い",
+      "status": "candidate"
+    },
+    {
+      "subjectId": "DC-06",
+      "candidateVersion": "candidate-20261221T0654Z",
+      "baseVersion": null,
+      "zip": {
+        "path": ".local/data-packs/_candidates/candidate-20261221T0654Z/DC-06/dc-06-candidate-20261221T0654Z.zip",
+        "sha256": "2af2fab71c422c23ff3b33771df99892359e351a57d5a7911956ca92fff1db01",
+        "bytes": 20163
+      },
+      "files": [
+        {
+          "path": "comparison-template.xlsx",
+          "bytes": 17358,
+          "sha256": "3ac0e706297f6fb22861adb94ea0cc3330cf3abd763b8c9874f66352c79a8be8",
+          "origin": "added"
+        },
+        {
+          "path": "data.csv",
+          "bytes": 1583,
+          "sha256": "ff9a782892e1bde3cc079d082590e488d47aaa8966a671d755dd25620d6c4a16",
+          "origin": "added"
+        },
+        {
+          "path": "SOURCES.csv",
+          "bytes": 1043,
+          "sha256": "984086ad8cc07cda2a6497f00725b2b77714f0e8a91c219e29519e22cd5b97dc",
+          "origin": "added"
+        },
+        {
+          "path": "LINEAGE.csv",
+          "bytes": 404,
+          "sha256": "207e62468d9a10d86525bd0400418e03f7cf4749b56a01912701b4b140c2a2ef",
+          "origin": "added"
+        },
+        {
+          "path": "LICENSE-ja.txt",
+          "bytes": 1675,
+          "sha256": "fee2686277416e74162eee0f5de15e0c0fd473707d1e09a04def0e3b29f1d182",
+          "origin": "added"
+        },
+        {
+          "path": "README-ja.md",
+          "bytes": 968,
+          "sha256": "8981663abdccff0745b1bd18de2233c5d89197d20ebb884b0edd082687369af8",
+          "origin": "added"
+        },
+        {
+          "path": "CHANGELOG-ja.md",
+          "bytes": 167,
+          "sha256": "bba58d6e18104278d6f20c32a2c4a7dd3acfb9dde7daa85829b8b29af0480f21",
+          "origin": "added"
+        },
+        {
+          "path": "FILES.csv",
+          "bytes": 1181,
+          "sha256": "d3e307d9777a23c2d0ef1db041ffec7e3453949a5459970ceb0880e96daec50e",
+          "origin": "added"
+        }
+      ],
+      "required": [
+        "comparison-template.xlsx",
+        "data.csv",
+        "SOURCES.csv",
+        "LINEAGE.csv",
+        "LICENSE-ja.txt",
+        "README-ja.md",
+        "CHANGELOG-ja.md",
+        "FILES.csv"
+      ],
+      "workbooks": {
+        "comparison-template.xlsx": 2
+      },
+      "kind": "cross-new",
+      "bundles": [],
+      "lineage": [
+        {
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "total-population",
+          "year": "2024"
+        },
+        {
+          "productId": "P-04",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "fiscal-strength-index-prefecture",
+          "year": "2022"
+        }
+      ],
+      "title": "県勢の現況比較",
+      "checks": 97,
+      "failures": [],
+      "passed": true,
+      "buyerImpact": "新しい商品の候補。既存の購入者への影響は無い",
+      "status": "candidate"
+    }
+  ]
+}

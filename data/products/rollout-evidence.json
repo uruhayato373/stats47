@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:44:40.214Z",
+  "generatedAt": "2026-12-21T06:56:03.837Z",
   "prototypes": [
     {
       "subjectId": "P-03",
@@ -16,7 +16,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
-        "sha256": "892cf361e9a2d79c8b27c053df478721b322597e520a2517f2f97ec8b1554d7f"
+        "sha256": "ac8a8687cb690eb8fa9590b88d7a7bbaa08b65e65358e1d76818988fb4bb7aa4"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03"
     },
@@ -36,7 +36,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
-        "sha256": "d24c5f2281f1d338bd221e406a5433e20cd3071039fc15a1d2fc218ed60094f1"
+        "sha256": "e3221666db79cb579002f264a111a6b5fa76f73ce635327ec69a8f41e6960c45"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING"
     },
@@ -54,7 +54,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-09/P-09-comparison.xlsx",
-        "sha256": "942346934e2a44254c50cb1c2ec71a847b33bce11c9902e0330bf526a0b5dee4"
+        "sha256": "40d769fe33bc92bf7dedba5fd92d034b2f52fb0c65cec1b4375eb7a6686ec83d"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-09"
     },
@@ -73,7 +73,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-01/P-01-comparison.xlsx",
-        "sha256": "f63213cd08c3b13c48f1f7943e69f1563db1dd7dfdb134faee1fd0543ae2e063"
+        "sha256": "8f9d4fe2884a6201b354143b3dfe35e8218df1c8b9afa9b8531b4440734cfce2"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-01"
     },
@@ -91,7 +91,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-08/P-08-comparison.xlsx",
-        "sha256": "64430491c319b226a610af4e971b1a87ec2b76fc426dc9e6f2bd6376f4b63c30"
+        "sha256": "b2be1154c1d2dd6385058b06080f4bacd46a1548ab570d5f8b73abe4bdc1b4c9"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-08"
     },
@@ -109,7 +109,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-05/P-05-comparison.xlsx",
-        "sha256": "8ddd5e821fb5403fe946af72633409a58845e9a792fe002ca99dad9c52f74eec"
+        "sha256": "15c89a1f072aa0156d4c837d91e31de5cc16dc0197a0b7e6bed45a206c3dfeea"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-05"
     },
@@ -127,7 +127,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-04/P-04-comparison.xlsx",
-        "sha256": "b4a01ad14a2c4cbb5dcf39a585c4ef473aa63127ebec2fa7118156ef55e3323a"
+        "sha256": "2476049a058fa61d9e54e4fbd1fe4eb32c291f68381cdbefb6005f65dafd1ba2"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-04"
     },
@@ -145,7 +145,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-02/P-02-comparison.xlsx",
-        "sha256": "826661b4332afa629afda9975e1e974a4bbfac2b7976e0d12166e644b5d27c2e"
+        "sha256": "0b6869704a4633b2b7fe4049c499a1dc23e31fbbe148e6e28b9b4292bc4e1944"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-02"
     },
@@ -163,7 +163,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-06/P-06-comparison.xlsx",
-        "sha256": "09c0bb048b83f25b5feb279772160c2a9f64c61f0bf4d7ed3a1af60a63ebef9a"
+        "sha256": "a2dfb4c30a2c2bb196b05373ad7491e5c6eed4d9e515079d9cccf92cdfbb2767"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-06"
     },
@@ -182,7 +182,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-14/P-14-comparison.xlsx",
-        "sha256": "e508c7d5946df7e589eafa6ae503886a2967f70d4223405f47f31a31acb47a5a"
+        "sha256": "756edc7426a916880e186c1589573c1085ebbaa4f1ba08d6bf316c1c41253241"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-14"
     },
@@ -202,7 +202,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-07/P-07-comparison.xlsx",
-        "sha256": "09dbac2fc99387c1e38f5703ddd356844db44b2e0da0c6bdf9e7fe119e04a8e0"
+        "sha256": "a3d75b48542a87272ae5812d4a421d1b4099749b82606ef76f4e42b99127356b"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-07"
     },
@@ -220,7 +220,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-10/P-10-comparison.xlsx",
-        "sha256": "1560576bab164f0f6e8302c87a531d1aed156ab3ee2df7b9adc5088a16866dd7"
+        "sha256": "822522ea1b38d194b56500d6cb558d2fba16fefd62fe31866f057f32a65e6dff"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-10"
     },
@@ -239,7 +239,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-12/P-12-comparison.xlsx",
-        "sha256": "ca7358ac919754d34ffc0082f6f6b4be076a202c531c4fe58642951e4a871e0d"
+        "sha256": "a68f517898c022deb6076eae506dd4b237594280c34a6ba6bc6ae36f4f928e02"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-12"
     },
@@ -277,7 +277,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
-        "sha256": "d24c5f2281f1d338bd221e406a5433e20cd3071039fc15a1d2fc218ed60094f1"
+        "sha256": "e3221666db79cb579002f264a111a6b5fa76f73ce635327ec69a8f41e6960c45"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING (DC-01 は MUNI-MANUFACTURING の試作を使う)"
     },
@@ -296,7 +296,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
-        "sha256": "892cf361e9a2d79c8b27c053df478721b322597e520a2517f2f97ec8b1554d7f"
+        "sha256": "ac8a8687cb690eb8fa9590b88d7a7bbaa08b65e65358e1d76818988fb4bb7aa4"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03 (DC-02 は P-03 の試作を使う)"
     },
@@ -315,7 +315,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-03/DC-03-comparison.xlsx",
-        "sha256": "c7979b514ec4505883396c70028f700e7ad99c07a9670215a7fbe72fe19472de"
+        "sha256": "9289c0fbf651cee6409966cb79200893e82d3b89f679803b28141f8acf52d7f5"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-03",
       "lineage": [
@@ -354,7 +354,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-04/DC-04-comparison.xlsx",
-        "sha256": "18716851f903ccd78669e00c340ab0f8480c00486e70b4a0cdc963a6f6581969"
+        "sha256": "5a382c1a56b76307834b42eef61dd6dd2a326f85cd7e5428749d6314df647641"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-04",
       "lineage": [
@@ -393,7 +393,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-05/DC-05-comparison.xlsx",
-        "sha256": "94707f35fae0268929a0d3c953e1299862a6c85b5fec59b3b0615f8509fb6e1b"
+        "sha256": "e1d66f4a473c6a48c1102daa5b292c2ec1715a5fd99531ecb142a931681c3162"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-05",
       "lineage": [
@@ -432,7 +432,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-06/DC-06-comparison.xlsx",
-        "sha256": "1b7e23595c7a2ec247796eabe14248e7fa0547bd1e1302482b6f2bacdee8faff"
+        "sha256": "3ac0e706297f6fb22861adb94ea0cc3330cf3abd763b8c9874f66352c79a8be8"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-06",
       "lineage": [
@@ -472,7 +472,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-07/DC-07-comparison.xlsx",
-        "sha256": "cb076a74aff3c809830a21d9f5a404e7252d4ee9d4077c19c7b3b102553c8bf4"
+        "sha256": "2d4b6cc8865d817f95bf3b190d7392d0f701b6e98291de48a37aa5689b7bdc1a"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-07"
     },
