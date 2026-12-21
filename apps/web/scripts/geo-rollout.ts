@@ -106,13 +106,15 @@ async function verifyR2() {
   const jobs = pages.filter(p => (!only || p.dataId === only) && p.rollout.repairs?.length).flatMap(p =>
     p.rollout.repairs!.flatMap(a => a.files.map(f => ({ id: p.dataId, held: p.rollout.delivery === 'hold', ...f }))));
   const rows = new Map<string, { held: boolean; ok: number; missing: number; mismatch: number; sample: string[] }>();
+  const stamp = Date.now();
   let next = 0;
   await Promise.all(Array.from({ length: 8 }, async () => {
     while (next < jobs.length) {
       const job = jobs[next++];
       const row = rows.get(job.id) ?? { held: job.held, ok: 0, missing: 0, mismatch: 0, sample: [] };
       rows.set(job.id, row);
-      const res = await fetch(`${origin}/app/geo/datasets/${job.id}/areas/${job.hash}.bin`, { signal: AbortSignal.timeout(120000) });
+      // CDNが作成前の404を保持するため、照合ごとにキャッシュを避ける。
+      const res = await fetch(`${origin}/app/geo/datasets/${job.id}/areas/${job.hash}.bin?verify=${stamp}`, { signal: AbortSignal.timeout(120000) });
       if (res.status === 404) { row.missing++; if (row.sample.length < 3) row.sample.push(job.file); continue; }
       const bytes = Buffer.from(await res.arrayBuffer());
       const body = bytes[0] === 31 && bytes[1] === 139 ? gunzipSync(bytes) : bytes;
