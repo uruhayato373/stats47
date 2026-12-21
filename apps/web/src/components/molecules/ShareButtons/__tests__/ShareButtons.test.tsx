@@ -8,7 +8,10 @@ import { ShareButtons } from '..';
 const { trackShare } = vi.hoisted(() => ({ trackShare: vi.fn() }));
 vi.mock('@/lib/analytics/events', () => ({ trackShare }));
 
-afterEach(() => vi.restoreAllMocks());
+afterEach(() => {
+  vi.restoreAllMocks();
+  trackShare.mockClear();
+});
 
 describe('共有メニュー', () => {
   it('ボタン1つから共有先を開き、既存のURL生成と計測を使う', async () => {
@@ -54,6 +57,9 @@ describe('共有メニュー', () => {
     await user.keyboard('{Enter}');
     await user.click(await screen.findByRole('menuitem', { name: 'リンクをコピー' }));
     expect(write).toHaveBeenCalledWith('https://stats47.jp/ranking/total-population');
+    // コピーも共有として 1 回だけ数え、URL は送らない
+    expect(trackShare).toHaveBeenCalledTimes(1);
+    expect(trackShare).toHaveBeenCalledWith({ method: 'リンクをコピー', contentType: 'page' });
     expect(await screen.findByRole('button', { name: 'コピーしました' })).toBeVisible();
     expect(screen.queryByRole('menu')).not.toBeInTheDocument();
   });

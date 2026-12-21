@@ -89,7 +89,13 @@ export function ShareButtons({
   // URL を渡さないページは、押したときの URL (年・計算方法・開いた県の ?year= / ?norm= / ?pref= を含む) を共有する。
   // 開いたときの URL を覚えておくと、その後に条件を変えても古い条件のリンクになっていた (2026-12-21)
   const resolveShareUrl = () => url || window.location.href;
-  const { copied, copy } = useClipboard(resolveShareUrl);
+  const { copied, copy: copyToClipboard } = useClipboard(resolveShareUrl);
+  // コピーも共有の 1 つとして数える (共有先のボタンと同じ share イベント。URL・検索語は送らない)。
+  // 条件のリンクのコピーだけ計測が無く、条件からの再開を数えられなかった (2026-12-21)
+  const copy = () => {
+    trackShare({ method: "リンクをコピー", contentType: "page" });
+    void copyToClipboard();
+  };
   const isProminent = variant === "prominent";
 
   // 並べる共有先の一覧 (名前と色)。リンク先の URL は押したときに作り直す
