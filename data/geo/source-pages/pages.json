@@ -5,9 +5,13 @@
       "version": "11",
       "rollout": {
         "wave": 6,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "1kmメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -101,9 +105,15 @@
       "version": "25",
       "rollout": {
         "wave": 2,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "point",
-        "kml": "planned"
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "L02_022",
+        "cityField": "L02_020"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2025年7月1日時点の基準地の調査価格を、用途や所在地と併せて確認できます。",
@@ -134,6 +144,10 @@
           "key": "L02_007",
           "unit": "%",
           "description": "継続する基準地の前年価格に対する変化。"
+        },
+        {
+          "key": "L02_022",
+          "description": "基準地の所在地（地番）。"
         }
       ],
       "relatedIds": [
@@ -199,7 +213,7 @@
       "version": "05",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -215,7 +229,11 @@
             ]
           }
         ],
-        "repairVersion": "05"
+        "repairVersion": "05",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "05",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "湖や貯水池の形と広がりを確認し、湖沼名や収録されている水深情報を調べられます。",
@@ -252,7 +270,7 @@
       "version": "19",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -268,7 +286,11 @@
             ]
           }
         ],
-        "repairVersion": "19"
+        "repairVersion": "19",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "19",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "国有林野を管理する小班ごとの区画と、管理署・国有林名などの属性を確認できます。",
@@ -413,9 +435,13 @@
       "version": "11",
       "rollout": {
         "wave": 6,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "500mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -460,9 +486,13 @@
       "version": "11",
       "rollout": {
         "wave": 6,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "250mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -507,7 +537,7 @@
       "version": "15",
       "rollout": {
         "wave": 5,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -523,7 +553,11 @@
             ]
           }
         ],
-        "repairVersion": "15"
+        "repairVersion": "15",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "15",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "周囲より低く排水が難しい低位地帯の範囲を、標高資料から抽出した地図です。",
@@ -904,7 +938,7 @@
       "version": "17",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -920,7 +954,11 @@
             ]
           }
         ],
-        "repairVersion": "17"
+        "repairVersion": "17",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "17",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2017年時点で過疎地域として指定されていた地域を確認できます。",
@@ -969,7 +1007,7 @@
       "version": "16",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -985,7 +1023,11 @@
             ]
           }
         ],
-        "repairVersion": "16"
+        "repairVersion": "16",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "豪雪地帯・特別豪雪地帯として指定された地域の範囲を確認できます。",
@@ -1067,9 +1109,13 @@
       "version": "20",
       "rollout": {
         "wave": 3,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "check",
-        "kml": "planned"
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "一次・二次・三次医療圏の区域と名称を確認できます。",
@@ -1189,7 +1235,7 @@
       "version": "03",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -1216,7 +1262,11 @@
             ]
           }
         ],
-        "repairVersion": "03"
+        "repairVersion": "03",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "03",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "首都圏・中部圏・近畿圏の整備に関する法律で定められた計画区域を確認できます。",
@@ -1257,7 +1307,7 @@
       "version": "18",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -1273,7 +1323,11 @@
             ]
           }
         ],
-        "repairVersion": "18"
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "都市地域と、市街化区域・市街化調整区域などの区分を確認できます。",
@@ -2030,7 +2084,7 @@
       "version": "18",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -2051,7 +2105,11 @@
             ]
           }
         ],
-        "repairVersion": "18"
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "古都の歴史的風土保存区域・歴史的風土特別保存地区の範囲を確認できます。",
@@ -2084,7 +2142,7 @@
       "version": "18",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -2100,7 +2158,11 @@
             ]
           }
         ],
-        "repairVersion": "18"
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "伝統的建造物群保存地区の範囲と、港町・城下町などの種別を確認できます。",
@@ -2142,7 +2204,7 @@
       "version": "18",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -2158,7 +2220,11 @@
             ]
           }
         ],
-        "repairVersion": "18"
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "歴史的風致維持向上計画の重点区域と、計画名・期間を確認できます。",
@@ -2200,7 +2266,7 @@
       "version": "24",
       "rollout": {
         "wave": 5,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -2216,7 +2282,11 @@
             ]
           }
         ],
-        "repairVersion": "24"
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "想定最大規模の雨で排水が追いつかない場合の、内水浸水想定区域を確認できます。",
@@ -2569,7 +2639,7 @@
       "version": "24",
       "rollout": {
         "wave": 5,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "web-only",
         "repairs": [
@@ -2605,7 +2675,11 @@
             ]
           }
         ],
-        "repairVersion": "24"
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "複数の降雨規模で想定される浸水範囲・浸水深を確認できます。",
@@ -2745,9 +2819,14 @@
       "version": "20",
       "rollout": {
         "wave": 2,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "point",
-        "kml": "planned"
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "facilityName"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "病院・一般診療所・歯科診療所の位置と、名称・診療科目・病床数を確認できます。",
@@ -3004,9 +3083,13 @@
       "version": "07",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "07",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "2007年版の空港区域・標点・ターミナルビルと、収録された調査情報を確認できます。",
@@ -3051,9 +3134,13 @@
       "version": "25",
       "rollout": {
         "wave": 2,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "check",
-        "kml": "planned"
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "旅客鉄道の路線と駅を、路線名・運営会社とともに確認できます。",
@@ -3100,9 +3187,13 @@
       "version": "22",
       "rollout": {
         "wave": 2,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "check",
-        "kml": "planned"
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "22",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "路線バス・コミュニティバスが通る経路と、運行事業者を確認できます。",
@@ -3127,9 +3218,13 @@
       "version": "25",
       "rollout": {
         "wave": 2,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "check",
-        "kml": "planned"
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "駅ごとの乗降客数と、データの有無・記載場所を確認できます。",
@@ -3206,9 +3301,13 @@
       "version": "21",
       "rollout": {
         "wave": 4,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "空港の区域や標点が、いつ・どのように変わったかを確認できます。",
@@ -3275,9 +3374,13 @@
       "version": "18",
       "rollout": {
         "wave": 6,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "地域間で運ばれる貨物と旅客を、出発地・到着地の関係から確認できます。",
@@ -3340,9 +3443,13 @@
       "version": "16",
       "rollout": {
         "wave": 6,
-        "rights": "source",
+        "rights": "verified-legacy",
         "geometry": "check",
-        "kml": "web-only"
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "港と港の間の貨物流通や、海上定期便のつながりを確認できます。",
@@ -3373,7 +3480,7 @@
       "version": "24",
       "rollout": {
         "wave": 3,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "planned",
         "repairs": [
@@ -3389,7 +3496,11 @@
             ]
           }
         ],
-        "repairVersion": "24"
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "1kmの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
@@ -3446,7 +3557,7 @@
       "version": "24",
       "rollout": {
         "wave": 3,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "planned",
         "repairs": [
@@ -3487,7 +3598,11 @@
             ]
           }
         ],
-        "repairVersion": "24"
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "250mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
@@ -3544,7 +3659,7 @@
       "version": "24",
       "rollout": {
         "wave": 3,
-        "rights": "source",
+        "rights": "verified-cc",
         "geometry": "repair",
         "kml": "planned",
         "repairs": [
@@ -3560,7 +3675,11 @@
             ]
           }
         ],
-        "repairVersion": "24"
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "500mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
