@@ -15,12 +15,12 @@ on:
   workflow_dispatch:
     inputs:
       ids:
-        description: 'areas (approved display copies only), all, none (indexes), or comma-separated repair IDs'
+        description: 'areas (approved display copies only), acquire (official KSJ sources of one version into gis/, needs only), all, none (indexes), or comma-separated repair IDs'
         required: true
         default: 'all'
         type: string
       only:
-        description: 'With ids=areas, limit to one repair ID (e.g. A31a). Empty = all approved areas'
+        description: 'With ids=areas, limit to one repair ID (e.g. A31a). Empty = all approved areas. Required with ids=acquire'
         required: false
         default: ''
         type: string
@@ -45,6 +45,29 @@ env:
   R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
 
 jobs:
+  # 版を上げた原典を gis/mlit-ksj/<ID>/<版>/ へ新しく置く。公式のアーカイブ数が台帳と一致しないと止まる。
+  # 書いたあとは ids=areas only=<ID> で原典照合済みの表示用ファイルを作る。
+  acquire:
+    if: github.event_name == 'workflow_dispatch' && inputs.ids == 'acquire'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Acquire one dataset's official archives
+        env:
+          APPLY: ${{ inputs.apply }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          [[ "$ONLY" =~ ^[A-Za-z0-9-]+$ ]] || { echo "ids=acquire needs only=<ID>"; exit 1; }
+          flags=(--data-id "$ONLY")
+          if [[ "$APPLY" == true ]]; then flags+=(--apply); fi
+          node --max-old-space-size=5500 --import tsx packages/gis/src/mlit-ksj/scripts/acquire-public-ksj.ts "${flags[@]}"
+
   areas:
     if: github.event_name == 'workflow_dispatch' && inputs.ids == 'areas'
     runs-on: ubuntu-latest
@@ -75,7 +98,7 @@ jobs:
           path: ${{ runner.temp }}/areas/out/*.json
           retention-days: 30
   publish:
-    if: github.event_name == 'push' || inputs.ids != 'areas'
+    if: github.event_name == 'push' || (inputs.ids != 'areas' && inputs.ids != 'acquire')
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
