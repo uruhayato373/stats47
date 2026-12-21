@@ -25,7 +25,7 @@ updated: 2026-12-15
 段内の掲載順は週次計画の参照順。上限10件。今月の重点は monthly.md、日々の着手は `npm run backlog:next` で全体から選ぶ。
 
 ### [MEMBERSHIP-LAUNCH-01] 公務員×AI の note メンバーシップを作り、商品を設計する
-タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [期日:2026-12-31] [領域:商品]
+タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
 
 - **目的** Issue #1388 の受け口を、やると決めた作業にする。在職中の副業で手応えと仕組みを確かめる（ゼロから起業しない）。
 - **複業計画書（8項目）**
@@ -41,6 +41,8 @@ updated: 2026-12-15
 - **確かめること** 職場の了解の範囲に、継続課金のコミュニティと有料の型の販売が入っているか。守秘義務（職場・案件・部署・人名・実ファイル名を出さない）。
 - **完了条件** メンバーシップが作成され、最初の買い切りの型の中身と価格が決まっている。立ち上げ後3か月の観測（会員数・書き込み数・入会元の記事・型の売上）を improvements.md に置く。
 - （出典: vault の複業計画書・memos/じぶんコンテンツ棚卸し.md の候補 E、決定記録 20261218_decision_公務員AI業務効率化のメンバーシップをstats47で始める）
+- **観測 (2026-12-21)** 作成ボタンの直前まで進めた。① note に無料のプランは無い (会費は通常会員100〜50,000円・あとから変更不可)。月100円＋初月無料 (入会日が請求日なら入会から1か月無料、参加期間を限定しない) にする。流れは作成→プラン申請→審査→会費の設定→公開 (ヘルプ「メンバーシップをつくる」を12/21に閲覧) ② 名前「公務員AIノート｜職場の制約の中で、AIで仕事を楽にする」・プラン「掲示板プラン」・説明・特典の文面を決めた ③ 最初の買い切りの型は新しく作らず KNOWHOW-PRODUCT-PILOT-01 の e-Stat × Claude Code キット (1,980円) にする ④ 画像はメンバーシップ画像1920×1006とプラン画像1920×1080を Codex imagegen で作り、既存カバーの見た目にそろえた (経路 note-membership を config/image-generation-routes.json に登録)。入力内容の一覧・画像・record.json は Drive の stats47/note-membership/公務員AIノート/ (写しは .local/note-membership/koumuin-ai/)。残り (オーナー): 職場の了解の範囲 (継続課金と有料の型) の確認、事業戦略 §4.3・note戦略.md の「メンバーシップは作らない」と12/10の「新しい有料は足さない」を12/18の決定で書き換えるか、作成・申請・会費の設定・公開の操作
+- **変更 (2026-12-21)** 作成直前まで準備済み。職場の了解の確認と作成・公開の操作はオーナー
 
 ## 🟡 中 — 2〜3ヶ月以内
 
@@ -1408,6 +1410,7 @@ updated: 2026-12-15
 - **完了条件**: 4 domain とも生 snapshot の commit-back が消え、`npm run state:pull -- <domain>` が 4 domain で動き、各 domain の index.json が公開 URL で 200 を返す。
 - **追記 (2026-11-16)**: psi の週次 snapshot は `PSI_API_KEY` が未設定で取れていない (W45 のレビューの申し送りで、受け皿のカードが無かった)。psi の domain を閉じる前に、キーの登録先 (CI の secret) と取得が通ることを確かめる。
 - **進捗 (2026-11-25・998f3f74b)**: `state-publish.mjs` と `state:pull` は domain を列挙しない作りで、`cloudflare/snapshots` はコードの変更なしに動くことをテストで固定した。残り (cloudflare): `cloudflare-usage-daily.yml` に prepare → `diff-push-r2.ts --prefix "state/cloudflare/snapshots/"` → verify を入れて `git add` を history.csv と LATEST.md に絞る、`prune-state-snapshots` の cloudflare を消す、`config/datasets.mjs` の行を `live/` と `r2State` に直す、`r2-key-classes.ts` に行を足す、digest の読み先を直す。url-inspection・search-growth は未着手。
+- **観測 (2026-12-21)** 2026-12-10 の「4 週の判定まで新しい有料・面は足さない」を一部変える (2026-12-21 オーナー決定・vault の 12/18 決定を優先)。例外は公務員AIノートのメンバーシップ 1 つだけ (月 100 円・初月無料・MEMBERSHIP-LAUNCH-01)。有料の型はこのキット 1 本のままで、新しい有料記事・マガジンは引き続き判定のあと。判定 (EXP-015) の対象・価格・期間・基準は変えない。メンバーシップからキットへの案内は 1 行に留め、メンバーシップ経由の閲覧・購入は判定の数字と分けて記録する
 - **観測 (2026-12-15)** 2026-12-15: psi は済み (state/psi/index.json が 200)。cloudflare は 12-01 以降も日次の書き戻しが 12 コミットあり未着手。期限 12-12 は過ぎたままにして、12-19 の週次で着手するか候補へ下げるかを決める
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「cloudflare-usage-daily.yml に prepare → diff-push-r2.ts --prefix state/cloudflare/snapshots/ → verify を入れ git add を history.csv と LATEST.md に絞る変更とテストを書く」。確かめ方: git log --since=4.weeks --oneline -- data/cloudflare/snapshots が日次 commit を出さず、state/cloudflare/index.json が 200
 - **観測 (2026-12-17)** 残り 3 領域 (cloudflare・url-inspection・search-growth) の移行を実装し、枝 feat/state-r2-cutover に置いた。develop だけ先に変えると、main の定期実行が新しい保存先へ出さずに生データを失うため、次の本番リリースの直前に develop へ入れる。リリース後に 4 本の workflow を 1 回ずつ動かし、state/ の index.json が 200 を返すことを確かめて閉じる。Cloudflare の過去 30 日分は R2 に無いので、残すなら 1 回だけ送る
