@@ -1,3 +1,4 @@
+import { hasBrokenArea } from '@stats47/gis/mlit-ksj/geometry';
 import { feature } from 'topojson-client';
 
 import { sampleGeoSourceFeatures } from './geo-source-sampling';
@@ -7,6 +8,7 @@ import type { Topology, GeometryObject } from 'topojson-specification';
 
 type Bounds = [number, number, number, number];
 let maxVisible = 3000;
+let excluded = 0;
 let records: { feature: Feature; bounds: Bounds }[] = [];
 const scope = self as unknown as {
   onmessage: ((event: MessageEvent) => void) | null;
@@ -81,12 +83,16 @@ scope.onmessage = async ({ data }) => {
       const features = (
         await Promise.all((data.urls as string[]).map(loadFeatures))
       ).flat();
-      records = features
-        .filter((f) => f.geometry)
+      const subset = data.cityField
+        ? features.filter(f => String(f.properties?.[data.cityField]) === '13201')
+        : features;
+      records = subset
+        .filter((f) => f.geometry && !hasBrokenArea(f.geometry))
         .map((f) => ({ feature: f, bounds: geometryBounds(f.geometry) }))
         .filter((r) => r.bounds.every(Number.isFinite));
+      excluded = subset.length - records.length;
       if (!records.length)
-        throw Error('この配布区画には表示できる地物がありません。');
+        throw Error(excluded ? '形状を確認できないため地図を表示できません。原典をご確認ください。' : 'この配布区画には表示できる地物がありません。');
       const bounds: Bounds = [Infinity, Infinity, -Infinity, -Infinity];
       for (const record of records) {
         bounds[0] = Math.min(bounds[0], record.bounds[0]);
@@ -113,6 +119,7 @@ scope.onmessage = async ({ data }) => {
           features: selected.map((record) => record.feature),
         } satisfies FeatureCollection,
         matched,
+        excluded,
         total: records.length,
       });
     }

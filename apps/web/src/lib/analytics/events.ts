@@ -68,6 +68,14 @@ export function trackGeoRegionSelect(
   });
 }
 
+/** 閲覧・取得を区別。表示範囲の座標や入力した住所は送らない。 */
+export function trackGeoSource(action: 'view' | 'download', dataId: string, version: string, example: boolean): void {
+  sendEvent(action === 'view' ? 'geo_source_view' : 'file_download', {
+    data_id: dataId, data_version: version, map_example: example ? 'hachioji' : 'viewport',
+    ...(action === 'download' ? { file_extension: 'kml', file_name: dataId + '-' + version + '.kml' } : {}),
+  });
+}
+
 // ─── ファイルダウンロード ───────────────────────────────────
 
 /**
