@@ -9,6 +9,7 @@ import {
     type RankingReferenceValue,
     type RankingValue,
     buildRankingDisplayInfo,
+    metricNameQualifier,
     resolveRankingValueDisplay,
 } from "@stats47/ranking";
 
@@ -181,6 +182,15 @@ export function RankingKeyPageClient({
 
     // h1 と操作の行は ArticleShell の header (本文と右レールの列より前の全幅) に置く。
     // 本文に入れると右レールが h1 の横から始まり、右レールの最初のカードが本文の最初のカードより上にずれていた。
+    // 計算方法の切り替えの「元の値」のボタンの名前。系列の切り替えと並ぶときは指標の副題 (例: 総額)
+    const originalLabel = rankingItem.calculation?.normalizationOptions?.some((option) => option.type === "series")
+        ? rankingItem.subtitle ?? "総数"
+        : "総数";
+    // 名前を区別する補足 (「高校2年・男子」)。計算方法を選んでも変わらない元の指標から作り、読み込み後に消えて行が縮まないようにする。
+    // 切り替えのボタンが同じ語 (「総数」・系列の副題) を出しているときは重ねない
+    const qualifier = metricNameQualifier({ title: rankingItem.title, subtitle: rankingItem.subtitle });
+    const headerQualifier = rankingItem.calculation?.normalizationOptions?.length && qualifier === originalLabel ? null : qualifier;
+
     const pageHeader = (
         <div className="mb-4 flex min-w-0 flex-col gap-4">
             <RankingHeaderPanel
@@ -189,6 +199,7 @@ export function RankingKeyPageClient({
                 latestYear={activeRankingItem.latestYear}
                 nowYear={nowYear}
                 shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} variant="menu" />}
+                qualifier={headerQualifier}
             />
             {/* 最初の画面で答え (年・1 位・最下位・値と単位) を読めるようにする。市区町村は表を先に見せる形のまま */}
             {currentAreaType === "prefecture" && (
@@ -202,11 +213,7 @@ export function RankingKeyPageClient({
             <RankingHeaderControls
                 normalizationOptions={rankingItem.calculation?.normalizationOptions}
                 normalizationValue={normalizationType ?? "original"}
-                originalLabel={
-                    rankingItem.calculation?.normalizationOptions?.some((option) => option.type === "series")
-                        ? rankingItem.subtitle ?? "総数"
-                        : "総数"
-                }
+                originalLabel={originalLabel}
                 onNormalizationChange={handleNormalizationChange}
                 normalizationDisabled={isPending}
             />

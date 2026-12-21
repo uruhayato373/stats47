@@ -20,6 +20,12 @@ interface RankingHeaderPanelProps {
   nowYear: number;
   /** 共有ボタン。題の右 (スマホは題の下) に置く */
   shareButton?: ReactNode;
+  /**
+   * 同じ名前の指標を区別する補足 (「高校2年・男子」「人口100万人当たり」)。題の直下の「最新」の行の先頭に出す
+   * (説明の行は足さない。見出しの密度の決定 2026-11-26)。
+   * 題・タブの題・検索の一覧は補足つきで、ページの題だけ補足が無く、6 つの平均身長が同じ見出しに見えていた (2026-12-21)
+   */
+  qualifier?: string | null;
 }
 
 /**
@@ -47,6 +53,7 @@ export function RankingHeaderPanel({
   latestYear,
   nowYear,
   shareButton,
+  qualifier,
 }: RankingHeaderPanelProps) {
   const updated = updatedAt ? new Date(updatedAt) : null;
   const date = updated && !Number.isNaN(updated.getTime())
@@ -61,8 +68,12 @@ export function RankingHeaderPanel({
     <PageHeader
       className="mb-0"
       title={buildRankingPageTitle(metricTitle)}
-      meta={(latestYear || date) && (
+      meta={(qualifier || latestYear || date) && (
         <>
+          {qualifier && (
+            <span data-metric-qualifier className="font-medium text-foreground">{qualifier}</span>
+          )}
+          {qualifier && (latestYear || date) && <span aria-hidden="true"> ・ </span>}
           {latestYear && (
             <span
               data-latest-year
