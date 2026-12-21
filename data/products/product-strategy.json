@@ -196,6 +196,131 @@
       }
     }
   ],
+  "developmentCandidates": [
+    {
+      "name": "製造業の3市比較",
+      "form": "included",
+      "audience": "産業調査担当",
+      "output": "自治体を選んで総額と業種構成を示すExcel",
+      "check": "総額と業種別の期間を分け、秘匿を含む市では比率を出さない。",
+      "sources": [
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "industry-composition"
+        },
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "long-term-change"
+        }
+      ]
+    },
+    {
+      "name": "宿泊需要の比較",
+      "form": "included",
+      "audience": "観光協会",
+      "output": "近隣県の延べ宿泊者数と客室稼働率を並べるExcel",
+      "check": "人泊と稼働率を別の軸で示し、元表と照合する。",
+      "sources": [
+        {
+          "productId": "P-03",
+          "exampleId": "overnight-demand"
+        },
+        {
+          "productId": "P-03",
+          "exampleId": "room-utilization"
+        }
+      ]
+    },
+    {
+      "name": "出店候補県の比較",
+      "form": "bundle",
+      "audience": "店舗開発担当",
+      "output": "人口規模と商業販売額を別図で比較する候補県一覧",
+      "check": "年の違いを残す。人口当たりの計算や売上予測には使わない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "population-scale"
+        },
+        {
+          "productId": "P-08",
+          "exampleId": "commercial-sales"
+        }
+      ]
+    },
+    {
+      "name": "工場立地の下調べ",
+      "form": "bundle",
+      "audience": "事業企画担当",
+      "output": "製造業従業者数と求人動向を県別に見る調査シート",
+      "check": "求人の対象職種と調査時点を確認し、採用可能人数と区別する。",
+      "sources": [
+        {
+          "productId": "P-09",
+          "exampleId": "manufacturing-employment"
+        },
+        {
+          "productId": "P-02",
+          "exampleId": "job-opening-comparison"
+        }
+      ]
+    },
+    {
+      "name": "高齢者施設の地域比較",
+      "form": "bundle",
+      "audience": "介護法人の企画担当",
+      "output": "高齢化率と高齢者人口当たり施設数を並べる説明資料",
+      "check": "分母と基準年を明記する。施設不足や将来需要を推定しない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "aging-distribution"
+        },
+        {
+          "productId": "P-05",
+          "exampleId": "nursing-facilities-per-elderly"
+        }
+      ]
+    },
+    {
+      "name": "県勢の現況比較",
+      "form": "bundle",
+      "audience": "県の企画担当",
+      "output": "同じ地域区分で人口と財政を比較する計画資料",
+      "check": "対象は都道府県。指定した県の財政年度を確認する。市町村の類似団体比較には流用しない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "population-scale"
+        },
+        {
+          "productId": "P-04",
+          "exampleId": "fiscal-strength-comparison"
+        }
+      ]
+    },
+    {
+      "name": "持ち込みCSVの比較表",
+      "form": "standalone",
+      "audience": "調査担当",
+      "output": "自社の表を差し替えて地域別の図を更新するExcel",
+      "check": "列名の違い、欠測、重複と地域コード先頭のゼロを検査する。単体需要を確かめる。",
+      "sources": []
+    },
+    {
+      "name": "自治体の統計地図",
+      "form": "included",
+      "audience": "地図作成担当",
+      "output": "地域コードでCSVと境界を結合するGISの操作例",
+      "check": "境界の基準日・利用条件とコードの対応を検算する。",
+      "sources": [
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "regional-comparison"
+        }
+      ]
+    }
+  ],
   "agenda": [
     {
       "topic": "買う人の確認",

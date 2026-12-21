@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Cell, DataTable, PanelCard, Row, StatusBadge } from "@/components/admin-ui";
 import { Stack } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
-import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readDataSales, readProductLedger } from "@/lib/server/product-ledger";
+import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readDataSales, readProductLedger, resolveCandidate } from "@/lib/server/product-ledger";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
@@ -15,6 +15,8 @@ const STANCE: Record<ProductLineSummary["stance"], { label: string; tone: "info"
   hold: { label: "保留", tone: "neutral" },
   stop: { label: "止める", tone: "bad" },
 };
+
+const FORM = { included: "同梱", bundle: "横断パック", standalone: "単品" };
 
 const yen = (value: number | null) => (value === null ? "未計測" : `¥${value.toLocaleString()}`);
 
@@ -35,7 +37,8 @@ export default function ProductLedgerPage() {
       </>
     );
   }
-  const { policy, products } = readDataSales(ledger);
+  const { development, policy, products } = readDataSales(ledger);
+  const candidates = strategy.developmentCandidates ?? [];
   const reasons = new Map(strategy.lines.map((line) => [line.id, line]));
   const due = ledger.experiments.filter((experiment) => experiment.due);
 
@@ -52,6 +55,10 @@ export default function ProductLedgerPage() {
         </p>
       </PageHeading>
       <Stack>
+        <p className="text-sm">
+          <Link href="#data-sales" className="underline underline-offset-4">販売中のデータ商品</Link>
+          {" ・ "}<Link href="#development" className="underline underline-offset-4">商品開発の候補と判断</Link>
+        </p>
         {due.length > 0 ? <StatusBadge tone="warn">判定の期日が来た価格実験 {due.map((experiment) => experiment.id).join("・")}</StatusBadge> : null}
         {ledger.unassigned.length > 0 ? <StatusBadge tone="bad">商品群に入らない商品 {ledger.unassigned.length} 件</StatusBadge> : null}
         <DataTable columns={["商品群", "構え", "本数", "価格", "閲覧", "売上", "次の見直し"]}>
@@ -101,6 +108,43 @@ export default function ProductLedgerPage() {
             </DataTable>
           </PanelCard>
         )}
+        <PanelCard id="development" title={`商品開発の候補 ${candidates.length}件`}
+          description="どんな資料を作れるようにするか。企画段階のため、販売本数や売上には含みません。">
+          <p className="text-sm leading-7">
+            <Link href="/plan/backlog?id=DATA-PACK-DEVELOPMENT-01" className="underline underline-offset-4">Excelの試作と検証</Link>
+            {" ・ "}<Link href="/plan/backlog?id=DATA-PACK-CLASSIFY-01" className="underline underline-offset-4">新商品を登録する前の分類改修</Link>
+          </p>
+          {hasError(products) ? <ErrorNote error="企画と販売中の商品の照合ができません。" /> : candidates.length === 0 ? (
+            <p>検討中の企画はありません。</p>
+          ) : (
+            <DataTable columns={["形態", "企画と対象者", "作れる資料", "参考にする商品", "試作で確認すること"]}>
+              {candidates.map((candidate) => {
+                const { names, issues } = resolveCandidate(candidate, products);
+                return (
+                  <Row key={candidate.name}>
+                    <Cell nowrap><StatusBadge tone="neutral">{FORM[candidate.form]}</StatusBadge></Cell>
+                    <Cell><strong>{candidate.name}</strong><div className="text-muted-foreground">{candidate.audience}</div></Cell>
+                    <Cell>{candidate.output}</Cell>
+                    <Cell>
+                      {names.join("、") || (candidate.sources.length ? "—" : "自分のデータを使用")}
+                      {issues.map((issue) => <StatusBadge key={issue} tone="warn">{issue}</StatusBadge>)}
+                    </Cell>
+                    <Cell>{candidate.check}</Cell>
+                  </Row>
+                );
+              })}
+            </DataTable>
+          )}
+        </PanelCard>
+        <PanelCard title="新しい統計を商品にするか">
+          {hasError(development) ? <ErrorNote error={development.error} /> : (
+            <DataTable columns={development.header}>
+              {development.rows.map(([step, question, action]) => (
+                <Row key={step}><Cell nowrap>{step}</Cell><Cell>{question}</Cell><Cell>{action}</Cell></Row>
+              ))}
+            </DataTable>
+          )}
+        </PanelCard>
         <DataTable columns={["商品群", "読者", "HARM", "支払う理由", "価格の考え方", "需要の証拠", "決めた日"]}>
           {ledger.lines.map((line) => {
             const reason = reasons.get(line.id);

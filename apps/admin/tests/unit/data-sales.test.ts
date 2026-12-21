@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { datasetPath } from "../../../../config/datasets.mjs";
-import { readDataSales, readProductLedger, salesExamples } from "@/lib/server/product-ledger";
+import { readDataSales, readProductLedger, resolveCandidate, salesExamples, type DevelopmentCandidate } from "@/lib/server/product-ledger";
 import { hasError, readJson } from "@/lib/server/state-io";
 
 const item = {
@@ -47,5 +47,45 @@ describe("データ販売の管理表示", () => {
     expect(products.map((p) => p.key).sort()).toEqual(published.map((a) => a.key).sort());
     expect(products.length).toBeGreaterThan(0);
     expect(products.filter((p) => !p.use || !p.exampleCount).map((p) => p.key)).toEqual([]);
+  });
+});
+
+describe("商品開発の候補", () => {
+  const example = salesExamples([item], [landing], [source])[0];
+  const second = { ...example, name: "別の分野", productId: "other", exampleIds: ["line"] };
+  const candidate: DevelopmentCandidate = {
+    name: "試作", audience: "企画", output: "比較表", check: "基準年", form: "bundle",
+    sources: [{ productId: "test", exampleId: "map" }, { productId: "other", exampleId: "line" }],
+  };
+
+  it("横断は異なる2商品以上を必要とし、商品と見本を組で照合する", () => {
+    expect(resolveCandidate(candidate, [example, second])).toEqual({ names: ["比較", "別の分野"], issues: [] });
+    const same = { ...candidate, sources: [candidate.sources[0], { productId: "test", exampleId: "bar" }] };
+    expect(resolveCandidate(same, [example]).issues).toContain("別の商品が必要");
+    const mismatch = { ...candidate, sources: [candidate.sources[0], { productId: "other", exampleId: "map" }] };
+    expect(resolveCandidate(mismatch, [example, second]).issues).toContain("作成例を要照合");
+    expect(resolveCandidate(candidate, [example]).issues).toContain("元商品を要照合");
+    expect(resolveCandidate(candidate, [example, example, second]).issues).toContain("元商品を要照合");
+  });
+
+  it("同梱は一商品で複数の図を使え、持ち込み用の単品は参照元が不要", () => {
+    const one: DevelopmentCandidate = { ...candidate, form: "included" };
+    expect(resolveCandidate(one, [example, second]).issues).toContain("同梱先を一つ指定");
+    const first = candidate.sources[0];
+    expect(resolveCandidate({ ...one, sources: [first, first] }, [example]).issues).toContain("見本の重複");
+    expect(resolveCandidate({ ...one, sources: [first, { ...first, exampleId: "bar" }] }, [example])).toEqual({ names: ["比較"], issues: [] });
+    expect(resolveCandidate({ ...candidate, form: "standalone", sources: [] }, []).issues).toEqual([]);
+  });
+
+  it("開発判断を正本から読み、企画を販売件数に加えず、実際の参照先と突合する", () => {
+    const { ledger, strategy } = readProductLedger();
+    if (!ledger || !strategy) throw new Error("台帳がありません");
+    const { development, products } = readDataSales(ledger);
+    if (hasError(development) || hasError(products)) throw new Error("開発判断か販売品の読取失敗");
+    expect(development.header).toHaveLength(3);
+    expect(development.rows.some(([step]) => step === "横断パック")).toBe(true);
+    const candidates = strategy.developmentCandidates ?? [];
+    expect(new Set(candidates.map((c) => c.name)).size).toBe(candidates.length);
+    for (const c of candidates) expect(resolveCandidate(c, products).issues, c.name).toEqual([]);
   });
 });
