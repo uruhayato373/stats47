@@ -4554,7 +4554,7 @@
     },
     {
       "metricKey": "postnatal-health-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:postnatal-health-guidance-count-health-center",
       "title": "産婦保健指導数",
       "sources": [
         {
@@ -4589,7 +4589,7 @@
     },
     {
       "metricKey": "postnatal-health-guidance-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:postnatal-health-guidance-count-municipality",
       "title": "産婦保健指導数",
       "sources": [
         {
@@ -9221,7 +9221,7 @@
     },
     {
       "metricKey": "prenatal-health-guidance-count-municipality",
-      "pageId": null,
+      "pageId": "ranking:prenatal-health-guidance-count-municipality",
       "title": "妊婦保健指導数",
       "sources": [
         {
@@ -9291,7 +9291,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-health-guidance-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-health-guidance-count-health-center",
       "title": "妊産婦保健指導数",
       "sources": [
         {
@@ -9396,7 +9396,7 @@
     },
     {
       "metricKey": "prenatal-postnatal-home-visit-count-health-center",
-      "pageId": null,
+      "pageId": "ranking:prenatal-postnatal-home-visit-count-health-center",
       "title": "妊産婦訪問指導数",
       "sources": [
         {

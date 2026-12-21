@@ -5973,7 +5973,7 @@
     },
     {
       "metricKey": "agriculture-forestry-private-net-value-added",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-private-net-value-added",
       "title": "業種別の純付加価値額",
       "sources": [
         {
@@ -6007,7 +6007,7 @@
     },
     {
       "metricKey": "agriculture-forestry-private-sales",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-private-sales",
       "title": "売上金額",
       "sources": [
         {

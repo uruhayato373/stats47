@@ -1,0 +1,134 @@
+name: 🆕 Ingest new metrics before release (develop の新しい指標を取り込む)
+
+# develop に入った新しい指標の定義の値を、リリースの前に R2 へ取り込む。
+# 定義を含む 1 回の develop→main のリリースで、その指標の /ranking/<key> が 200 を返し、sitemap に載るようにする
+# (それまでは定義のリリース → 取り込み → 一覧の作り直し → もう 1 回のリリースの 2 回が要った。2026-12-20〜21 の 188 件・184 件)。
+#
+# 流れ:
+#   1. develop と main の差分で足した・変えた指標の定義のうち、R2 にまだ観測値が無い新しい指標を選ぶ
+#      (有効・都道府県・退役でない・e-Stat か家計調査から取る。判定は packages/ops/src/ci/ingest-new-metrics.mjs)
+#   2. 50 件ずつ data-refresh.yml を develop のコード (source_ref=develop・snapshot_scope=ranking) で 1 本ずつ起動して終わりを待つ。
+#      data-refresh が値と item.json を R2 に入れ、続く job (sync-ranking-keys.yml) が公開の一覧 (KNOWN・sitemap 等) を develop に記録する
+#   3. 失敗した束は半分に割って起動し直す。取り込めなかった指標は一覧に入らず 410 のまま (値の無いページは出ない)
+#
+# 値がある指標は扱わない (develop のコードで観測値の正本を書き換えない)。それはリリース後の
+# deploy-workers.yml の ingest-changed-metrics が main のコードで扱う。
+# AI 解説はこの流れに含めない (公開の後に run-claude-batch.sh で作る。ranking-publisher.md の 3.5)。
+# 正典: .claude/rules/metric-config-standards.md「取り込みの確かめと反映」
+
+on:
+  push:
+    branches: [develop]
+    paths: ['data/metrics/*.ts']
+  workflow_dispatch:
+    inputs:
+      metric:
+        description: "取り込む新しい指標の key (カンマ区切り。空なら develop と main の差分から選ぶ)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  # data-refresh.yml を workflow_dispatch で起動し、run の結論を読む
+  actions: write
+  # 取り込みが終わらなかったときに Issue を立てる
+  issues: write
+
+# 取り込みの起動役は 1 本ずつ。後から来た push は待ち、そのとき差分を選び直す (済んだ指標は R2 に値があるので外れる)
+concurrency:
+  group: ingest-new-metrics
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    # data-refresh の全範囲 (最長 180 分) が r2-write を持っている間は起動を待つので長めに取る (GitHub hosted の上限は 360 分)
+    timeout-minutes: 350
+    steps:
+      - name: 🧰 Checkout develop
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          fetch-depth: 0
+
+      - name: 🔎 Changed metric definitions (develop と main の差分)
+        id: changed
+        env:
+          INPUT_METRIC: ${{ inputs.metric }}
+        run: |
+          if [ -n "$INPUT_METRIC" ]; then
+            KEYS="$INPUT_METRIC"
+          else
+            KEYS=$(node packages/ops/src/ci/plan-metric-ingest.mjs origin/main HEAD)
+          fi
+          echo "候補: ${KEYS:-(なし)}"
+          echo "keys=$KEYS" >> "$GITHUB_OUTPUT"
+
+      - name: 🟢 Setup Node.js
+        if: steps.changed.outputs.keys != ''
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: 📦 Restore node_modules cache
+        id: node-modules-cache
+        if: steps.changed.outputs.keys != ''
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            node_modules
+            apps/*/node_modules
+            packages/*/node_modules
+          key: node-modules-${{ runner.os }}-node20-${{ hashFiles('package-lock.json') }}
+
+      - name: 📦 Install dependencies
+        if: steps.changed.outputs.keys != '' && steps.node-modules-cache.outputs.cache-hit != 'true'
+        run: npm ci
+
+      - name: 🆕 Ingest new metrics via data-refresh (develop のコード)
+        if: steps.changed.outputs.keys != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEYS: ${{ steps.changed.outputs.keys }}
+        run: |
+          set -o pipefail
+          npx tsx packages/ops/src/ci/ingest-new-metrics.mjs run --keys "$KEYS" | tee /tmp/ingest-new-metrics.log
+          # pipe の終了コードは pipefail で tsx の終了コードになる (取り込めなかった指標が残れば赤)
+
+      - name: 📝 Summary
+        if: always() && steps.changed.outputs.keys != ''
+        run: |
+          {
+            echo "### 新しい指標のリリース前の取り込み"
+            echo ""
+            echo "結果の JSON (ingested = 値と item.json を入れた指標。公開の一覧は data-refresh の sync-ranking-keys が develop に記録する。"
+            echo "開いている develop→main の PR があるときは chore/ranking-keys-deferred の PR に記録する):"
+            echo ""
+            echo '```'
+            tail -n 200 /tmp/ingest-new-metrics.log 2>/dev/null || echo "(ログなし)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 🚨 Open issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="[Ingest New Metrics Alert] 新しい指標のリリース前の取り込みが終わらなかった"
+          {
+            echo "- run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo ""
+            echo "取り込めなかった指標は公開の一覧に入らないので、リリースしても 410 のまま (値の無いページは出ない)。"
+            echo "run の Summary の failed (data-refresh の取得に落ちた)・storedByFailedRun (観測値だけ入った)・exhausted (待ち枠が空かず回せなかった) を見る。"
+            echo "exhausted は workflow_dispatch で起動し直せば続きから回る。failed は data-refresh の Issue と run のログで原因を直す。"
+            echo ""
+            echo "正典: .claude/rules/metric-config-standards.md「取り込みの確かめと反映」"
+          } > /tmp/ingest-new-metrics-issue.md
+          gh label create ingest-new-metrics-alert --description "新しい指標のリリース前の取り込みの失敗" --color "b60205" --force 2>/dev/null || true
+          EXISTING=$(gh issue list --state open --label ingest-new-metrics-alert --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file /tmp/ingest-new-metrics-issue.md
+          else
+            gh issue create --title "$TITLE" --label "ingest-new-metrics-alert,auto-generated" --body-file /tmp/ingest-new-metrics-issue.md
+          fi

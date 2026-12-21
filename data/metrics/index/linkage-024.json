@@ -1220,7 +1220,7 @@
     },
     {
       "metricKey": "interactive-whiteboard-classroom-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboard-classroom-rate-elementary",
       "title": "普通教室の電子黒板整備率",
       "sources": [
         {
@@ -1252,7 +1252,7 @@
     },
     {
       "metricKey": "interactive-whiteboard-classroom-rate-high-school",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboard-classroom-rate-high-school",
       "title": "普通教室の電子黒板整備率",
       "sources": [
         {
@@ -1284,7 +1284,7 @@
     },
     {
       "metricKey": "interactive-whiteboard-classroom-rate-junior-high",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboard-classroom-rate-junior-high",
       "title": "普通教室の電子黒板整備率",
       "sources": [
         {
@@ -1316,7 +1316,7 @@
     },
     {
       "metricKey": "interactive-whiteboards-per-school-elementary",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboards-per-school-elementary",
       "title": "1学校当たりの電子黒板の整備台数",
       "sources": [
         {
@@ -1348,7 +1348,7 @@
     },
     {
       "metricKey": "interactive-whiteboards-per-school-high-school",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboards-per-school-high-school",
       "title": "1学校当たりの電子黒板の整備台数",
       "sources": [
         {
@@ -1380,7 +1380,7 @@
     },
     {
       "metricKey": "interactive-whiteboards-per-school-junior-high",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboards-per-school-junior-high",
       "title": "1学校当たりの電子黒板の整備台数",
       "sources": [
         {
@@ -5301,7 +5301,7 @@
     },
     {
       "metricKey": "job-changer-ratio",
-      "pageId": null,
+      "pageId": "ranking:job-changer-ratio",
       "title": "転職者比率",
       "sources": [
         {

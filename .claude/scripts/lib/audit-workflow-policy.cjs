@@ -187,6 +187,35 @@ function collectScriptsNeedingNodeModules() {
   return out;
 }
 
+/**
+ * 呼び出し専用の workflow (on が workflow_call だけ) は自分の run を持たず、呼び元の run の job として走る。
+ * そのため concurrency は呼び元が持つ (呼ばれた側で同じ group を宣言すると呼び元の run と競合する。
+ * https://docs.github.com/en/actions/reference/workflows-and-actions/reusable-workflows 2026-12-21 確認)。
+ */
+function isCallOnly(workflow) {
+  const on = workflow?.on;
+  return Boolean(on && typeof on === 'object' && !Array.isArray(on) && Object.keys(on).join() === 'workflow_call');
+}
+
+/** `uses: ./.github/workflows/<file>` で呼ぶ job ごとに、その job (無ければ呼び元の workflow) の concurrency group を返す */
+function callerGroups(relative) {
+  const groupOf = (value) => (value && typeof value === 'object' ? value.group : null);
+  const groups = [];
+  for (const file of workflowFiles()) {
+    let caller;
+    try {
+      caller = YAML.parse(fs.readFileSync(file, 'utf8'));
+    } catch {
+      continue;
+    }
+    for (const job of Object.values(caller?.jobs || {})) {
+      if (job?.uses !== `./${relative}`) continue;
+      groups.push(groupOf(job.concurrency) ?? groupOf(caller.concurrency));
+    }
+  }
+  return groups;
+}
+
 function auditFile(file) {
   const relative = path.relative(ROOT, file).split(path.sep).join('/');
   const findings = [];
@@ -333,10 +362,13 @@ function auditFile(file) {
     // quality-suite-weekly.yml の 1 job にしたため。他の job まで r2-write で待たせない)
     const groupOf = (value) =>
       value && typeof value === 'object' ? value.group : null;
-    const writerGroups = imageWriters.map(
-      ({ jobId }) => groupOf(jobs[jobId]?.concurrency) ?? groupOf(workflow?.concurrency)
-    );
-    if (writerGroups.some((group) => group !== 'r2-write')) {
+    // 呼び出し専用の workflow は、呼ぶ側のすべてが r2-write の中で呼んでいることを見る (呼び元が 0 件なら違反)
+    const writerGroups = isCallOnly(workflow)
+      ? callerGroups(relative)
+      : imageWriters.map(
+          ({ jobId }) => groupOf(jobs[jobId]?.concurrency) ?? groupOf(workflow?.concurrency)
+        );
+    if (writerGroups.length === 0 || writerGroups.some((group) => group !== 'r2-write')) {
       findings.push({
         code: 'IMAGE_WRITE_NO_SHARED_CONCURRENCY',
         file: relative,
@@ -655,7 +687,9 @@ function auditFile(file) {
   }
   for (const [jobId, job] of Object.entries(jobs)) {
     if (!job || typeof job !== 'object') continue;
-    if (!job['timeout-minutes']) {
+    // 再利用 workflow を呼ぶ job (uses:) には timeout-minutes を書けない。時間の上限は呼ばれた側の job が持ち、そちらを検査する
+    // (呼ぶ job で使える keyword の一覧: https://docs.github.com/en/actions/reference/workflows-and-actions/reusable-workflows 2026-12-21 確認)
+    if (!job['timeout-minutes'] && typeof job.uses !== 'string') {
       findings.push({
         code: 'JOB_NO_TIMEOUT',
         file: relative,

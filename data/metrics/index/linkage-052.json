@@ -2837,7 +2837,7 @@
     },
     {
       "metricKey": "waste-related-test-count",
-      "pageId": null,
+      "pageId": "ranking:waste-related-test-count",
       "title": "廃棄物関係検査件数",
       "sources": [
         {
@@ -5117,7 +5117,7 @@
     },
     {
       "metricKey": "welfare-pension-payment-annual-amount",
-      "pageId": null,
+      "pageId": "ranking:welfare-pension-payment-annual-amount",
       "title": "福祉年金支給年額",
       "sources": [
         {
@@ -5151,7 +5151,7 @@
     },
     {
       "metricKey": "welfare-pension-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:welfare-pension-recipient-count",
       "title": "福祉年金受給者数",
       "sources": [
         {

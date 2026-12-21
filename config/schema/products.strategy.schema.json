@@ -78,6 +78,35 @@
         }
       }
     },
+    "developmentCandidates": {
+      "description": "販売前の企画。商品や売上の行を作らず、参考にする販売版と作成例を組で指定する。",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "form", "audience", "output", "check", "sources"],
+        "properties": {
+          "name": { "type": "string", "pattern": "\\S" },
+          "form": { "enum": ["included", "bundle", "standalone"] },
+          "audience": { "type": "string", "pattern": "\\S" },
+          "output": { "type": "string", "pattern": "\\S" },
+          "check": { "type": "string", "pattern": "\\S" },
+          "sources": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["productId", "exampleId"],
+              "properties": {
+                "productId": { "type": "string", "pattern": "\\S" },
+                "exampleId": { "type": "string", "pattern": "\\S" }
+              }
+            }
+          }
+        }
+      }
+    },
     "agenda": {
       "type": "array",
       "items": {
