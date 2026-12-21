@@ -48,6 +48,17 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [RANKING-AI-CONTENT-NEW-KEYS-01] 12-18 以降に公開したランキング 2,403 件に AI 解説が無く、公開のたびの生成も回っていない
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all] [起票:2026-12-21] [領域:サイト] [待ち:判断]
+
+- **担当工程** [S] `ranking-content-author` 是正キューの missing 2,403 件を公開日ごとに分け、`run-claude-batch.sh` で作る最初の 10 件を選ぶ。
+- **再現** 2026-12-21 に `build-ai-content-queue.mjs --scope all` を作り直すと、active 5,070 件のうち done 2,624・needs-regen 2,446 (missing 2,403・stale-year 43)。12-15 の前回は 2,667 件すべて done だった。12-20 公開の 188 件と 12-21 公開の 184 件は、R2 の `app/ranking/<key>/ai-content.json` が全件 404 (比較の total-population は 200)。
+- **原因** 毎朝の生成段は 2026-12-07 に外し (daily-task.test.mjs が再混入を止める)、Gemini の CI も 12-03 から schedule なし。公開のたびの手順 (ranking-publisher の 3.5) は手動で、12-18 の 1,994 件以降の公開で回っていない。キューは派生ビューで、作り直さないと台帳の数字が 12-15 のまま止まる。
+- **次** ① 公開の手順 3.5 を実行の対象と費用の上限つきで回す (12-15 の実績は 1 件あたり約 0.12 ドル。2,403 件なら約 290 ドル)。範囲と予算はオーナーが決める。② 公開のたびにキューを作り直し、missing の件数を release の報告に出す仕組みを足すかを決める。
+- **停止条件** 予算の決定前に一括生成しない。audit-ai-content.mjs の blocker が出たものは公開しない。R2 へは publish-ai-content.yml 経由だけで書く。
+- **完了条件** キューの missing が 0、または残す件数と理由が決まり、新しい公開で missing が増えたら気づける形になっている。
+- **起票元** session-2026-12-21
+
 ### [DATA-PACK-ROLLOUT-01] 既存データ商品全件の販売準備と開発候補の採否を管理画面で検収する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:商品]
 
