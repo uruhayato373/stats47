@@ -6,6 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import YAML from 'yaml';
+import { statsR2Key } from '../../../../packages/r2-storage/mirror/r2-keys.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
 const workflow = YAML.parse(fs.readFileSync(path.join(root, '.github/workflows/data-refresh.yml'), 'utf8'));
@@ -119,6 +120,7 @@ if (has('generate-city-databooks.ts')) {
   write('.local/r2/app/areas/01000/cities/01100/databook.json', {});
 }
 if (has('diff-push-r2.ts') && fixture.pushFails) process.exit(1);
+if (has('ingest-new-metrics.mjs') && fixture.notNew) process.exit(1);
 `, { mode: 0o755 });
   try {
     const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', scripts], {
@@ -420,4 +422,75 @@ test('機械が起動した取り込みの失敗と回復は Issue で知らせ�
   for (const entry of [open, close]) {
     assert.match(entry.if, /github\.event_name != 'workflow_dispatch' \|\| github\.actor == 'github-actions\[bot\]'/);
   }
+});
+
+/**
+ * 守る意図 (source_ref=develop): 定義を含む 1 回のリリースで新しい指標を公開するため、リリース前に develop のコードで値を入れる。
+ * ただし develop のコードで本番 R2 に書くのは、まだ観測値の無い新しい指標の都道府県ランキングだけにする。
+ * 値のある指標や全範囲の派生を develop のコードで書くと、観測値の正本と本番の派生をマージ前の定義で書き換える。
+ */
+test('source_ref は main が既定で、develop のときだけ develop を checkout し、R2 の正本の上書きを強制で止める', () => {
+  const input = workflow.on.workflow_dispatch.inputs.source_ref;
+  assert.deepEqual([input.type, input.default, input.options], ['choice', 'main', ['main', 'develop']]);
+  const checkout = steps.find(entry => entry.name.includes('Checkout'));
+  assert.equal(checkout.with.ref, "${{ github.event_name == 'push' && github.ref_name || (inputs.source_ref == 'develop' && 'develop') || 'main' }}");
+  assert.equal(workflow.env.R2_AUTHORITATIVE_GUARD, "${{ inputs.source_ref == 'develop' && 'enforce' || '' }}");
+});
+
+test('source_ref=develop は ranking の範囲だけを受け付け、push の起動では develop の指定を読まない', () => {
+  const ok = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_SOURCE_REF: 'develop', INPUT_DRY_RUN: 'false' });
+  assert.equal(ok.status, 0, ok.stderr);
+  assert.match(ok.outputs, /^source_ref=develop$/m);
+  for (const scope of ['auto', 'all', 'municipality']) {
+    const rejected = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: scope, INPUT_SOURCE_REF: 'develop' });
+    assert.notEqual(rejected.status, 0, scope);
+    assert.equal(rejected.outputs, '', scope);
+  }
+  const main = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: 'ranking' });
+  assert.match(main.outputs, /^source_ref=main$/m);
+  const push = run(resolveInputs.run, { EVENT_NAME: 'push', INPUT_SOURCE_REF: 'develop' }, { request: { metric: keys, snapshotScope: 'all', dryRun: false } });
+  assert.equal(push.status, 0, push.stderr);
+  assert.match(push.outputs, /^source_ref=push$/m);
+});
+
+test('source_ref=develop で値のある指標が混じれば、取得の前に止まり R2 に何も書かない', () => {
+  const result = run(sequence, { SOURCE_REF: 'develop' }, { notNew: true });
+  assert.notEqual(result.status, 0);
+  const assertNew = result.calls.find(args => args.some(arg => arg.endsWith('ingest-new-metrics.mjs')));
+  assert.deepEqual(assertNew.slice(-3), ['assert-new', '--keys', keys]);
+  assert.equal(result.calls.some(args => args.some(arg => arg.endsWith('page-data-batch.ts'))), false);
+  assert.deepEqual(puts(result), []);
+});
+
+test('source_ref=develop の観測値と全国の系列の push は上書きを許す印を付けない (main のコードのときは付ける)', () => {
+  const japanSequence = [validate, batch, observations, japan].map(entry => entry.run).join('\n');
+  const develop = run(japanSequence, { SOURCE_REF: 'develop' }, { japanKey: keys.split(',')[0] });
+  assert.equal(develop.status, 0, develop.stderr);
+  const developPuts = puts(develop);
+  assert.ok(developPuts.some(args => args.includes('app/japan/' + keys.split(',')[0] + '/')));
+  const statsPrefixes = keys.split(',').map(key => path.posix.dirname(statsR2Key(key, 'prefecture')) + '/');
+  assert.deepEqual(developPuts.filter(args => args.some(arg => statsPrefixes.includes(arg))).length, statsPrefixes.length);
+  assert.equal(developPuts.some(args => args.includes('--allow-authoritative-overwrite')), false);
+  const main = run(japanSequence, { SOURCE_REF: 'main' }, { japanKey: keys.split(',')[0] });
+  assert.equal(main.status, 0, main.stderr);
+  assert.ok(puts(main).every(args => args.includes('--allow-authoritative-overwrite')));
+  assert.equal(main.calls.some(args => args.some(arg => arg.endsWith('ingest-new-metrics.mjs'))), false);
+  for (const entry of [validate, observations, japan]) assert.equal(entry.env.SOURCE_REF, '${{ steps.resolve.outputs.source_ref }}');
+});
+
+test('リリース前の取り込みの起動役は develop の指標の定義の push で動き、r2-write を持たずに data-refresh を待つ', () => {
+  const ingest = YAML.parse(fs.readFileSync(path.join(root, '.github/workflows/ingest-new-metrics.yml'), 'utf8'));
+  assert.deepEqual(ingest.on.push, { branches: ['develop'], paths: ['data/metrics/*.ts'] });
+  assert.ok(ingest.on.workflow_dispatch);
+  // 起動役が r2-write を持つと、起動した data-refresh が起動役の終わりを待ち、どちらも進まない
+  assert.notEqual(ingest.concurrency.group, 'r2-write');
+  assert.equal(ingest.concurrency['cancel-in-progress'], false);
+  assert.equal(ingest.permissions.actions, 'write');
+  const job = ingest.jobs.ingest;
+  assert.equal(job.steps.find(entry => entry.name.includes('Checkout')).with.ref, 'develop');
+  assert.match(job.steps.find(entry => entry.name.includes('Changed metric')).run, /plan-metric-ingest\.mjs origin\/main HEAD/);
+  const runStep = job.steps.find(entry => entry.name.includes('Ingest new metrics via data-refresh'));
+  assert.match(runStep.run, /ingest-new-metrics\.mjs run --keys "\$KEYS"/);
+  assert.match(runStep.run, /set -o pipefail/);
+  assert.equal(runStep.env.GH_TOKEN, '${{ github.token }}');
 });

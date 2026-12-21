@@ -244,23 +244,42 @@ npm run sync:estat-years --workspace=@stats47/data-configs
 対象の範囲の断りは `seoNote` (説明文の後ろに付ける 1 文・年と値は書かない) に書く。年と値を含まない言い回しの上書き
 (家計調査の「県庁所在市の二人以上世帯」など) だけは `seoTitle` に残してよい。
 
-### 取り込みの確かめと反映 (2026-11-23 オーナー判断)
+### 取り込みの確かめと反映 (2026-11-23 オーナー判断・2026-12-21 に 1 回のリリースで公開する形へ)
 
-指標の定義 (`data/metrics/<key>.ts`) を変えたら、次の 4 段で本番の値と公開の一覧まで届ける。人が CI を起動する工程は無い。
+指標の定義 (`data/metrics/<key>.ts`) を変えたら、次の 5 段で本番の値と公開の一覧まで届ける。人が CI を起動する工程は無い。
+**新しい指標は、定義を含む 1 回の develop→main のリリースで `/ranking/<key>` が 200 になり sitemap に載る** (段 3 と 4 がリリースの前に終わるため)。
 
 | 段 | いつ | コマンド・仕組み | 何を確かめるか |
 |---|---|---|---|
 | 1. 生成物 | commit の前 | `npm run metrics:regen-derived` → `npm run preflight:pr` | 指標から作る生成物 (schema・索引・出典の辞書・調査の分類・掲載価値など) の作り直しと古さ |
-| 2. 取り込み | push の前 | `npm run data:check` (`-- --metric a,b` で指定) | e-Stat から実際に取り、0 件・重複・打ち切り・県の欠け・公開中の値からの後退を見る。R2 には書かない |
-| 3. 反映 | main に入ったあと | `deploy-workers.yml` の job `ingest-changed-metrics` | その差分で変えた指標のうち、R2 の値の記録 (`meta.recipe.configHash`) が今の設定と違うものだけを `data-refresh.yml` に渡す |
-| 4. 公開の一覧 | 3 の data-refresh が成功したあと | `data-refresh.yml` の job `sync-ranking-keys` (`sync-ranking-keys.yml`) | R2 の item.json から既知キー・sitemap とその lastmod・掲載の重み・展開のキュー・ページの索引・指標の逆引きを作り直し、develop に記録する。次のリリースで新しい指標が 410 から 200 になる |
+| 2. 取り込みの確かめ | push の前 | `npm run data:check` (`-- --metric a,b` で指定) | e-Stat から実際に取り、0 件・重複・打ち切り・県の欠け・公開中の値からの後退を見る。R2 には書かない |
+| 3. リリース前の取り込み | develop に入ったあと | `ingest-new-metrics.yml` (develop の `data/metrics/*.ts` の push で動く) | develop と main の差分の指標のうち、**R2 にまだ観測値の無い新しい指標**だけを、50 件ずつ `data-refresh.yml` (develop のコード・`snapshot_scope=ranking`・`source_ref=develop`) で取り込む |
+| 4. 公開の一覧 | 3 か 5 の data-refresh が成功したあと | `data-refresh.yml` の job `sync-ranking-keys` (`sync-ranking-keys.yml`) | R2 の item.json から既知キー・sitemap とその lastmod・掲載の重み・展開のキュー・ページの索引・指標の逆引きを作り直し、develop に記録する。次のリリースで新しい指標が 410 から 200 になる |
+| 5. 反映 | main に入ったあと | `deploy-workers.yml` の job `ingest-changed-metrics` | その差分で変えた指標のうち、R2 の値の記録 (`meta.recipe.configHash`) が今の設定と違うものだけを main のコードで `data-refresh.yml` に渡す。段 3 で入れた指標は記録が同じなので渡らない |
 
-- 2 は R2 の書き込みの鍵を使わず、R2 は公開の URL から読む (app id は page-data-batch の既定どおり手元の設定ファイルから読む)。手元から R2 には書けない (書き込みの鍵は CI だけにあり、`_assert-ci-write` が止める)。
-- 3 の失敗は data-refresh が Issue (`data-refresh-alert`) を立てる。人が手で起動した data-refresh では立てない。4 の失敗も機械が起動した run なら同じラベルで Issue を立てる (`sync-ranking-keys.yml` の最後の段)。
+- **1 回のリリースで出す手順**: 定義を develop に push したら、`gh run list --workflow ingest-new-metrics.yml --branch develop --limit 1` が success で終わり、
+  develop に `chore(keys): sync known ranking / sitemap / tag keys from R2` の記録が入ったのを見てから develop→main の PR を開く。
+  PR を先に開くと段 4 の記録は退避の PR (`chore/ranking-keys-deferred`) に入り、そのリリースには載らない (先頭を奪わないため。下の段 4 の注記)。
+- **段 3 が develop のコードで本番 R2 に書くのは、新しい指標の都道府県ランキングだけ。** 判定は `packages/ops/src/ci/ingest-new-metrics.mjs`
+  (有効・都道府県の値を持つ・退役でない・e-Stat か家計調査から取る・R2 に観測値が無い)。`data-refresh.yml` は `source_ref=develop` のとき
+  同じ判定 (`assert-new`) を取得の前に通し、範囲は `ranking` だけを受け付け、R2 の正本 (`app/stats`・`app/japan`) の上書きを
+  `R2_AUTHORITATIVE_GUARD=enforce` と上書きを許す印の除外で止める。値のある指標を develop のコードで取り直すことはしない (段 5 が main のコードで扱う)。
+- 段 3 は 1 本ずつ起動して終わりを待つ。起動の前に r2-write を使う workflow の待ち (pending) の run が無くなるのを待ち (待っているデプロイ等を取り消さないため)、
+  取り消された束は起動し直し、失敗した束は半分に割って起動し直す。取り込めなかった指標は item.json が無いので一覧に入らず 410 のまま (値の無いページは出ない)。
+  終わらなかった指標があれば Issue (`ingest-new-metrics-alert`) を立てる。`workflow_dispatch` で起動し直すと、値の無い指標だけを続きから回す。
+- 段 3 の data-refresh は develop の registry から全件の索引 (`app/ranking-items/all.json`) を作る。本番の一覧の読み手は配信中のコードの既知キーで絞るので
+  (`read-ranking-items-snapshot.ts` の `enumerateRankingItemKeys`)、リリース前に新しい指標が本番の一覧に出ることはない。リリースのデプロイが main の registry から作り直す。
+  ほかの all.json の読み手まで網羅して確かめたわけではない。
+- **AI 解説は 1 回のリリースに含めない。** 解説の無いページも 200 を返し、解説は公開の後に `run-claude-batch.sh` で作る (`ranking-publisher.md` の 3.5。
+  Claude を CI で無人実行しない規律があり、生成と審査に 1 件あたり数分かかるため)。
+- デプロイの工程 (`deploy-workers.yml`) は変えていない。反映の後にアプリの公開が止まる場合の窓 (`branch-workflow.md`) は広がらない。
+- 3・5 の失敗は data-refresh が Issue (`data-refresh-alert`) を立てる (機械の起動の actor は `github-actions[bot]`)。人が手で起動した data-refresh では立てない。
+  4 の失敗も機械が起動した run なら同じラベルで Issue を立てる (`sync-ranking-keys.yml` の最後の段)。
 - 4 は snapshot の範囲が `all` か `ranking` のときだけ走る (`municipality` は都道府県の item.json を書かない)。工程の定義は `sync-ranking-keys.yml` だけにあり、`sync-snapshots.yml` も同じものを呼ぶ。キーが減ったときは develop に書かず main 宛ての PR にし、develop→main の release PR が開いているときは先頭を奪わないよう develop 宛ての PR (`chore/ranking-keys-deferred`) に退避する。退避の PR は後の実行が develop へ直接記録したときに自動で閉じるが、それまでは人がマージする。
-- 3 は表の更新だけの指標と、記録が今の設定と同じ指標を取り込まない。全範囲の定期の更新は 2026-11-05 から止めている (カード DATA-REFRESH-SCHEDULE-RESUME-01)。
+- 5 は表の更新だけの指標と、記録が今の設定と同じ指標を取り込まない。全範囲の定期の更新は 2026-11-05 から止めている (カード DATA-REFRESH-SCHEDULE-RESUME-01)。
 - 対象の決め方は `packages/ops/src/ci/plan-metric-ingest.mjs` (直下の 1 ファイルを 1 指標として扱い、`policy/` などの下の階層と消したファイルは外す)。
-- 背景: 手で起動する data-refresh は main のコードで走るので、設定を変えた指標はリリースの後に人が起動する必要があった。2026-11-23 に医療施設の 6 指標へ補助の出典を足したときも、取り込みはリリースの後の手作業として残った。出典の辞書の作り直し忘れは 11-12・11-23 の 2 回、PR の CI で初めて分かった。
+- 背景: 手で起動する data-refresh は main のコードで走るので、設定を変えた指標はリリースの後に人が起動する必要があった。2026-11-23 に医療施設の 6 指標へ補助の出典を足したときも、取り込みはリリースの後の手作業として残った。出典の辞書の作り直し忘れは 11-12・11-23 の 2 回、PR の CI で初めて分かった。新しい指標は、定義のリリース → 取り込み → 一覧の作り直し → もう 1 回のリリースの 2 回のデプロイを要した (2026-12-20 の 188 件・12-21 の 184 件)。
+- **未確認 (実 CI)**: 段 3 は 2026-12-21 時点で一度も本番で動いていない。最初の新しい指標の定義を develop に入れたときに、run の結論・R2 の値・develop の記録・リリース後の 200 を実測する。
 
 ## SSDS の `yearFormat` は出典の期間から決める (2026-11-14)
 

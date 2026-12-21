@@ -86,6 +86,12 @@ on:
         required: false
         default: false
         type: boolean
+      source_ref:
+        description: "動かすコード。main (既定) か develop。develop は snapshot_scope=ranking で、R2 にまだ観測値の無い新しい指標だけ (ingest-new-metrics.yml が使う)"
+        required: false
+        default: main
+        type: choice
+        options: [main, develop]
   # ★毎月 5 日の定期実行は 2026-11-05 のオーナー判断で停止した。指標の台帳とカタログの整理が
   #   終わるまで全範囲の更新は手動で起動する。再開はカード DATA-REFRESH-SCHEDULE-RESUME-01。
 
@@ -110,6 +116,9 @@ env:
   R2_PUBLIC_FETCH_URL: https://storage.stats47.jp
   NEXT_PUBLIC_ESTAT_APP_ID: ${{ vars.NEXT_PUBLIC_ESTAT_APP_ID }}
   WORKER_CACHE_PURGE_SECRET: ${{ secrets.WORKER_CACHE_PURGE_SECRET }}
+  # develop のコードで動かすときは、R2 の正本 (app/stats・app/japan) を上書きする差分で必ず止める。
+  # CI の既定は「警告して続行」(diff-push-r2-core.ts の resolveAuthoritativeGuardMode)。上書きを許す印も下の push で外す。
+  R2_AUTHORITATIVE_GUARD: ${{ inputs.source_ref == 'develop' && 'enforce' || '' }}
 
 jobs:
   refresh:
@@ -126,10 +135,11 @@ jobs:
     steps:
       # push トリガーは develop (request file がそこにある)。
       # dispatch / schedule は従来どおり main (本番と同じ config で走らせる)。
+      # dispatch の source_ref=develop だけは develop (リリース前に新しい指標の値を入れる。ingest-new-metrics.yml)。
       - name: 🧰 Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event_name == 'push' && github.ref_name || 'main' }}
+          ref: ${{ github.event_name == 'push' && github.ref_name || (inputs.source_ref == 'develop' && 'develop') || 'main' }}
           fetch-depth: 1
 
       # request file と workflow_dispatch inputs を 1 か所に統合する。
@@ -147,6 +157,7 @@ jobs:
           INPUT_ALLOW_EMPTY: ${{ inputs.allow_empty }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_MIGRATE_LEGACY_RECIPES: ${{ inputs.migrate_legacy_recipes }}
+          INPUT_SOURCE_REF: ${{ inputs.source_ref }}
         run: |
           REQ=data/data-refresh-requests.json
           if [ "$EVENT_NAME" = "push" ] && [ -f "$REQ" ]; then
@@ -178,6 +189,16 @@ jobs:
             auto|all|ranking|municipality) ;;
             *) echo 'snapshot_scope must be auto, all, ranking or municipality' >&2; exit 1 ;;
           esac
+          # develop のコードで本番 R2 へ書くのは、新しい指標の都道府県ランキングだけ (派生の全範囲を develop で作らない)
+          SOURCE_REF="main"
+          [ "$EVENT_NAME" = "push" ] && SOURCE_REF="push"
+          if [ "$EVENT_NAME" != "push" ] && [ "$INPUT_SOURCE_REF" = "develop" ]; then
+            SOURCE_REF="develop"
+            if [ "$SNAPSHOT_SCOPE" != "ranking" ]; then
+              echo 'source_ref=develop requires snapshot_scope=ranking' >&2
+              exit 1
+            fi
+          fi
           # ranking入力はGITHUB_OUTPUTへ渡す前にも形式を限定する。
           if { [ "$SNAPSHOT_SCOPE" = "ranking" ] || [ "$SNAPSHOT_SCOPE" = "municipality" ] || { [ "$SNAPSHOT_SCOPE" = "auto" ] && [ -n "$METRIC" ]; }; } && ! [[ "$METRIC" =~ ^[a-z0-9]+(-[a-z0-9]+)*(,[a-z0-9]+(-[a-z0-9]+)*)*$ ]]; then
             echo 'ranking/municipality scope requires explicit comma-separated metric keys' >&2
@@ -190,6 +211,7 @@ jobs:
             echo "allow_empty=$ALLOW_EMPTY"
             echo "dry_run=$DRY"
             echo "migrate_legacy_recipes=$MIGRATE_LEGACY_RECIPES"
+            echo "source_ref=$SOURCE_REF"
           } >> "$GITHUB_OUTPUT"
           echo "解決: metric='$METRIC' since='$SINCE' dry_run='$DRY'"
           # allowEmpty は「未修正の 0 件を通した」証跡なので件数を必ず残す
@@ -248,8 +270,13 @@ jobs:
           REFRESH_SINCE: ${{ steps.resolve.outputs.since }}
           REFRESH_ALLOW_EMPTY: ${{ steps.resolve.outputs.allow_empty }}
           MIGRATE_LEGACY_RECIPES: ${{ steps.resolve.outputs.migrate_legacy_recipes }}
+          SOURCE_REF: ${{ steps.resolve.outputs.source_ref }}
         run: |
           [ "$SNAPSHOT_SCOPE" != "all" ] || exit 0
+          if [ "$SOURCE_REF" = "develop" ]; then
+            # 全件が「R2 にまだ観測値の無い新しい指標」でなければ、取得の前に止める (判定は ingest-new-metrics.yml と同じ部品)
+            npx tsx packages/ops/src/ci/ingest-new-metrics.mjs assert-new --keys "$REFRESH_METRIC"
+          fi
           if [ -n "$REFRESH_SINCE" ] || [ -n "$REFRESH_ALLOW_EMPTY" ] || [ "$MIGRATE_LEGACY_RECIPES" = "true" ]; then
             echo 'scoped refresh requires full fetch without allow_empty; 互換recipeの移行と併用不可' >&2
             exit 1
@@ -331,7 +358,11 @@ jobs:
           SNAPSHOT_SCOPE: ${{ steps.scope.outputs.snapshot_scope }}
           REFRESH_METRIC: ${{ steps.resolve.outputs.metric }}
           BATCH_OUTCOME: ${{ steps.batch.outcome }}
+          SOURCE_REF: ${{ steps.resolve.outputs.source_ref }}
         run: |
+          # develop のコードで動かすときは上書きを許さない (新しい key の追加だけ。既存の正本に当たれば止まる)
+          OVERWRITE=(--allow-authoritative-overwrite)
+          [ "$SOURCE_REF" = "develop" ] && OVERWRITE=()
           if [ "$SNAPSHOT_SCOPE" = "ranking" ]; then
             test "$BATCH_OUTCOME" = "success" || { echo 'Scoped fetch failed; no observations published' >&2; exit 1; }
             # 全対象の取得成功とstagingの完全一致を、最初のPUTより前に検査する。
@@ -349,8 +380,8 @@ jobs:
             '
             IFS=',' read -r -a KEYS <<< "$REFRESH_METRIC"
             for KEY in "${KEYS[@]}"; do
-              # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す
-              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix "app/stats/$KEY/"
+              # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す (develop のコードのときは除く)
+              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix "app/stats/$KEY/"
             done
           elif [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
             test "$BATCH_OUTCOME" = "success" || { echo 'Scoped fetch failed; no observations published' >&2; exit 1; }
@@ -425,12 +456,15 @@ jobs:
         if: steps.resolve.outputs.skip != 'true' && steps.resolve.outputs.dry_run != 'true' && steps.scope.outputs.snapshot_scope == 'ranking'
         env:
           REFRESH_METRIC: ${{ steps.resolve.outputs.metric }}
+          SOURCE_REF: ${{ steps.resolve.outputs.source_ref }}
         run: |
+          OVERWRITE=(--allow-authoritative-overwrite)
+          [ "$SOURCE_REF" = "develop" ] && OVERWRITE=()
           npx tsx packages/stats-r2/src/scripts/refresh-japan-series.ts --metrics "$REFRESH_METRIC"
           IFS=',' read -r -a KEYS <<< "$REFRESH_METRIC"
           for KEY in "${KEYS[@]}"; do
             if [ -f ".local/r2/app/japan/$KEY/series.json" ]; then
-              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix "app/japan/$KEY/"
+              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix "app/japan/$KEY/"
             fi
           done
 
