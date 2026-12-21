@@ -227,7 +227,9 @@ export default async function MunicipalityPrefectureRankingPage({
         <section aria-label="全国分布" className="mt-5">
           <SectionHeader
             title="全国分布"
-            action={`縦線 = ${prefecture.prefName}の各${areaLabel}、濃い棒 = それを含む階級`}
+            // 図の読み方の文なので、操作の欄 (action・折り返さない) ではなく説明に置く。action だと幅 390px 以下で
+            // 文が画面の右端を越えて切れていた (2026-12-21 の幅の点検)
+            description={`縦線 = ${prefecture.prefName}の各${areaLabel}、濃い棒 = それを含む階級`}
             hideRule
             className="mb-0"
           />
