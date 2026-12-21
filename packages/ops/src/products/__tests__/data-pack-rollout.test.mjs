@@ -211,7 +211,7 @@ test('実機確認: 追加物から要る環境を決め、同じ ZIP の SHA �
   const ok = (env, extra = {}) => ({ subjectId: 'P-01', zipSha256: sha, environment: env, result: 'pass', checkedOn: '2026-12-22', checkedBy: 'owner', ...extra });
   const all = [ok('excel-win'), ok('excel-mac'), ok('qgis')];
   assert.equal(deviceStatus(muni, all).reached, true);
-  assert.deepEqual(deviceStatus(muni, all.slice(0, 2)).missing, ['qgis'], '環境が欠ければ未確認');
+  assert.deepEqual(deviceStatus(muni, all.filter((c) => c.environment !== 'qgis')).missing, ['qgis'], '環境が欠ければ未確認');
   assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, zipSha256: 'b'.repeat(64) }))).reached, false, '作り直す前の ZIP の確認は引き継がない');
   const failedLater = [...all, ok('excel-mac', { result: 'fail', checkedOn: '2026-12-23' })];
   assert.deepEqual(deviceStatus(muni, failedLater).failed, ['excel-mac'], '同じ環境は最後の記録を採る');
@@ -219,4 +219,8 @@ test('実機確認: 追加物から要る環境を決め、同じ ZIP の SHA �
   assert.equal(deviceStatus(muni, fixedLater).reached, true);
   assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, subjectId: 'P-02' }))).reached, false, '別の商品の記録は使わない');
   assert.equal(deviceStatus(null, all).reached, false);
+  const excluded = deviceStatus(muni, all, [{ subjectId: 'P-01', reason: '登録しない', decidedOn: '2026-12-22' }]);
+  assert.equal(excluded.reached, false, '差し替えないと決めた候補は、記録があっても確認済みの段階に進めない');
+  assert.match(excluded.basis, /対象外.*登録しない/);
+  assert.deepEqual(excluded.missing, [], '対象外の候補を確認待ちに数えない');
 });

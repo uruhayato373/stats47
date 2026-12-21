@@ -223,7 +223,7 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       profit.verdict = profit.contributionYen >= 0 ? "固定費を回収" : `固定費まで ${-profit.contributionYen} 円`;
     }
     const deliveryRow = (sources.deliveries?.candidates ?? []).find((x) => x.subjectId === id) ?? null;
-    const stages = salesStages({ row, proto: p, delivery: deliveryRow, soldDelivery: sources.soldDeliveries?.[id] ?? null, measure: m, profit, stance: strategy.lines.find((l) => l.id === row.line)?.stance, deviceChecks: sources.deviceChecks });
+    const stages = salesStages({ row, proto: p, delivery: deliveryRow, soldDelivery: sources.soldDeliveries?.[id] ?? null, measure: m, profit, stance: strategy.lines.find((l) => l.id === row.line)?.stance, deviceChecks: sources.deviceChecks, deviceExclusions: sources.deviceExclusions });
     const settled = PHASES.every((ph) => SETTLED.has(phases[ph.id].status));
     return {
       productId: id,
@@ -258,8 +258,10 @@ export function requiredEnvironments(candidate) {
  * 実機確認の判定。台帳 products.delivery-device-checks の記録のうち、候補の ZIP の SHA-256 が同じものだけを使う
  * (作り直した候補には前の確認を引き継がない)。環境ごとに最後の記録を採り、全環境が pass なら確認済み。
  */
-export function deviceStatus(candidate, checks) {
+export function deviceStatus(candidate, checks, exclusions = []) {
   if (!candidate) return { reached: false, basis: "納品候補なし", missing: [], failed: [] };
+  const excluded = exclusions.find((x) => x.subjectId === candidate.subjectId);
+  if (excluded) return { reached: false, excluded: true, basis: `対象外 (${excluded.decidedOn}): ${excluded.reason}`, missing: [], failed: [] };
   const envs = requiredEnvironments(candidate);
   const mine = (checks ?? []).filter((c) => c.subjectId === candidate.subjectId && c.zipSha256 === candidate.zip.sha256);
   const latest = (env) => mine.filter((c) => c.environment === env).sort((a, b) => a.checkedOn.localeCompare(b.checkedOn)).at(-1);
@@ -291,7 +293,7 @@ export const SALES_STAGES = [
  * sold = 販売中の版 (note に添付済み)、candidate = 納品候補 (未公開)。
  * judgement = 改善・停止・保留 (商品群の構え) は段階とは別に持つ。
  */
-export function salesStages({ row, proto, delivery, soldDelivery, measure, profit, stance, deviceChecks = [] }) {
+export function salesStages({ row, proto, delivery, soldDelivery, measure, profit, stance, deviceChecks = [], deviceExclusions = [] }) {
   const st = (id, reached, basis) => ({ id, label: SALES_STAGES.find(([k]) => k === id)[1], reached, basis });
   const observed = measure?.salesCoverage === "covered";
   const profitable = profit?.contributionYen !== null && profit?.contributionYen !== undefined && profit.contributionYen >= 0;
@@ -312,7 +314,7 @@ export function salesStages({ row, proto, delivery, soldDelivery, measure, profi
     st("prototype", Boolean(proto?.passed), proto ? `${proto.kind} 検算 ${proto.checks} 件${proto.passed ? "" : "・不合格"}` : "試作なし"),
     st("real-data", proto?.dataMode === "real", proto ? (proto.dataMode === "real" ? "実データ" : `入力が ${proto.dataMode}`) : "試作なし"),
     st("deliverable", Boolean(c?.passed), c ? `${c.candidateVersion}・${c.files.length} ファイル・検査 ${c.checks} 件${c.passed ? "" : `・不合格 ${c.failures.length}`}` : "納品候補なし"),
-    (() => { const d = deviceStatus(c, deviceChecks); return st("device", d.reached, d.basis); })(),
+    (() => { const d = deviceStatus(c, deviceChecks, deviceExclusions); return st("device", d.reached, d.basis); })(),
     st("approval", ["approved", "published"].includes(c?.status), "販売添付の差し替えは運営者の承認が要る"),
     st("on-sale", c?.status === "published", "未公開"),
     st("buyer-receipt", false, "未公開"),

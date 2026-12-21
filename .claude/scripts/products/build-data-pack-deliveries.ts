@@ -269,21 +269,25 @@ function writeDeviceChecklist() {
     const table = t.match(/## 実機確認[^\n]*\n\n([\s\S]*?)\n\n## /);
     return table ? table[1].split("\n") : ["(手順を読み取れない)"];
   };
+  const { exclusions = [] } = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("products.delivery-device-checks")), "utf8")) as { exclusions?: { subjectId: string; reason: string }[] };
+  const excludedIds = new Set(exclusions.map((x) => x.subjectId));
+  const targets = ledger.candidates.filter((c) => !excludedIds.has(c.subjectId));
   const lines = [
     `# 実機確認の手順 (${ledger.revision})`, "",
     "販売添付を差し替える前に、候補の ZIP を各環境で開いて確かめる。Mac (この環境) には Excel・PowerPoint・QGIS が無いので、確認できる PC で行う。",
     "",
     "## 進め方", "",
     "1. 下の表の ZIP を、確認する PC にコピーして展開する (ファイルは非公開。共有ドライブや公開の場所に置かない)。",
-    "2. 商品ごとの手順に沿って開き、期待値どおりかを見る。Excel は Windows と Mac の両方、P-11 は PowerPoint、MUNI は QGIS も見る。",
+    "2. 商品ごとの手順に沿って開き、期待値どおりかを見る。Excel は Windows と Mac の両方、P-11 は PowerPoint で見る。",
     `3. 結果を \`${datasetPath("products.delivery-device-checks")}\` の checks に 1 環境 1 行で足す (下の書き方)。会話で結果を伝えれば Claude が書く。`,
     "4. 管理画面 /product/ledger#sales-stages で、その商品の納品候補の「実機確認済み」が済になる。ZIP を作り直すと SHA が変わり、確認はやり直しになる。",
     "",
     "## 対象", "",
     "| 候補 | ZIP | SHA-256 (先頭 12 桁) | 確認する環境 |",
     "|---|---|---|---|",
-    ...ledger.candidates.map((c) => `| ${c.subjectId} | ${path.basename(c.zip.path)} | ${c.zip.sha256.slice(0, 12)} | ${envs(c).map((e) => envName[e]).join("・")} |`),
+    ...targets.map((c) => `| ${c.subjectId} | ${path.basename(c.zip.path)} | ${c.zip.sha256.slice(0, 12)} | ${envs(c).map((e) => envName[e]).join("・")} |`),
     "",
+    ...(exclusions.length ? ["## 確認しなくてよい候補", "", ...exclusions.map((x) => `- ${x.subjectId}: ${x.reason}`), ""] : []),
     "## 記録の書き方", "",
     "```json",
     `{ "subjectId": "P-01", "zipSha256": "<表の ZIP の SHA-256 全桁>", "environment": "excel-win", "result": "pass", "checkedOn": "YYYY-MM-DD", "checkedBy": "owner", "version": "Microsoft 365 バージョン …", "notes": "" }`,
@@ -291,7 +295,7 @@ function writeDeviceChecklist() {
     "environment は excel-win / excel-mac / powerpoint / qgis。期待と違ったら result を fail にし、notes に何が違ったかを書く。", "",
     "## 商品ごとの手順", "",
   ];
-  for (const c of ledger.candidates) {
+  for (const c of targets) {
     lines.push(`### ${c.subjectId}${c.title ? ` ${c.title}` : ""}`, "", `- ZIP: \`${path.basename(c.zip.path)}\` (SHA-256 \`${c.zip.sha256}\`)`);
     const xlsx = c.files.find((f) => f.origin === "added" && f.path.endsWith(".xlsx"));
     if (xlsx) lines.push(`- 開くファイル: \`${xlsx.path}\``);
