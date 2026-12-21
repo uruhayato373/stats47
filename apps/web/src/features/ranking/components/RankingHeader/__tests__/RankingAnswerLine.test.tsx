@@ -1,3 +1,4 @@
+import { NATIONAL_AREA_CODE } from '@stats47/area/area-code';
 import { CAPITAL_CITY_SCOPE, PREFECTURE_SCOPE, type RankingValue } from '@stats47/ranking';
 import { render, screen } from '@testing-library/react';
 import { renderToString } from 'react-dom/server';
@@ -13,7 +14,7 @@ const ITEM = { unit: 'kg', valueDisplay: undefined };
 
 describe('RankingAnswerLine (RANKING-FIRST-VIEW-RELEASE-01)', () => {
   it('年・1位・最下位を表と同じ単位と桁で 1 行に書く', () => {
-    const values = [row('00000', '全国', 60, 0), row('07000', '福島市', 75, 1), row('18000', '福井市', 72.82, 2), row('34000', '広島市', 47.24, 3)];
+    const values = [row(NATIONAL_AREA_CODE, '全国', 60, 0), row('07000', '福島市', 75, 1), row('18000', '福井市', 72.82, 2), row('34000', '広島市', 47.24, 3)];
     render(<RankingAnswerLine rankingItem={ITEM} rankingValues={values} areaScope={CAPITAL_CITY_SCOPE} yearName="2025年" />);
 
     const line = screen.getByText((_, el) => el?.hasAttribute('data-ranking-answer') ?? false);
