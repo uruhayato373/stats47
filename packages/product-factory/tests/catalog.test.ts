@@ -53,10 +53,10 @@ describe("pack catalog", () => {
     }
   });
 
-  it("実データの台帳 (products.pack-datasets) の 55 件は key がファイル名と同じで、登録簿と同じ集合", () => {
+  it("実データの台帳 (products.pack-datasets) の 59 件は key がファイル名と同じで、登録簿と同じ集合", () => {
     const dir = resolve(__dirname, "../../../data/products/packs/datasets");
     const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
-    expect(files).toHaveLength(55);
+    expect(files).toHaveLength(59);
     for (const file of files) {
       const { key } = JSON.parse(readFileSync(resolve(dir, file), "utf8")) as { key: string };
       expect(`${key}.json`).toBe(file);

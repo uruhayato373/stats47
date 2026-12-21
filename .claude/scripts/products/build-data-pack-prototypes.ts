@@ -6,7 +6,9 @@
  *   node .claude/scripts/products/verify-data-pack-rollout.mjs --only prototypes   # 索引を証跡へ反映
  *
  * 入力: 商品設計 (products.pack-designs) の template.metricKeys と、git の pack datasets。
- * 手元に無い指標は架空の値で列を作り、シート・索引の両方に「架空」と書く (dataMode: mixed)。
+ * git の pack datasets に無い指標は止める (架空の値で埋めない)。2026-12-21 (PHASE 12) に、架空で埋めていた
+ * 4 指標を pack datasets へ、MUNI の業種構成を実データの非公開入力へ置き換え、架空で埋める処理を外した。
+ * 架空の入力はテスト (packages/product-factory/src/generators/__tests__) と DC-07 の持ち込み CSV の検算だけで使う。
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -36,42 +38,26 @@ const COMMON_UNVERIFIED = [
   "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
 ];
 
-interface Dataset { key: string; indicator: string; unit: string; year: string; source: { surveyName: string; tableName?: string }; values: { code: string; value: number | null }[] }
+interface Dataset { key: string; indicator: string; unit: string; year: string; isSample?: boolean; source: { surveyName: string; tableName?: string }; values: { code: string; value: number | null }[] }
 const datasetFile = (key: string) => path.join(ROOT, datasetDir("products.pack-datasets"), `${key}.json`);
 function loadDataset(key: string): Dataset | null {
   const p = datasetFile(key);
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null;
 }
 
-/** 架空の値 (決定的)。実データと誤読されないよう列名・出典に「架空」を付ける */
-function fictitious(key: string, codes: readonly string[], [lo, hi]: [number, number], digits: number): Record<string, CellValue> {
-  return Object.fromEntries(codes.map((c) => {
-    const h = parseInt(sha(`${key}:${c}`).slice(0, 8), 16) / 0xffffffff;
-    return [c, Number((lo + (hi - lo) * h).toFixed(digits))];
-  }));
-}
-/** 手元に無い指標の架空列の範囲と表示名 (設計の chartTitles に合わせる) */
-const FICTITIOUS: Record<string, { label: string; unit: string; range: [number, number]; digits: number }> = {
-  "room-utilization-rate": { label: "客室稼働率", unit: "%", range: [40, 80], digits: 1 },
-  "ratio-65-plus": { label: "65歳以上人口割合", unit: "%", range: [23, 39], digits: 1 },
-  "scheduled-salary-male": { label: "所定内給与額(男)", unit: "千円", range: [280, 420], digits: 1 },
-  "beef-consumption-quantity": { label: "牛肉消費量", unit: "g", range: [3000, 10000], digits: 0 },
-};
-
 const PREF_AREAS = PREFECTURES.map((p) => ({ code: p.code5, name: p.name }));
 const PREF_CODES = PREF_AREAS.map((a) => a.code);
 const codeOf = (name: string) => PREF_AREAS.find((a) => a.name === name)!.code;
 
-function metricFrom(key: string): { metric: CompareMetric; real: boolean } {
+function metricFrom(key: string): { metric: CompareMetric } {
   const ds = loadDataset(key);
   if (ds) {
     const values: Record<string, CellValue> = Object.fromEntries(PREF_CODES.map((c) => [c, null]));
     for (const v of ds.values) values[v.code] = v.value;
-    return { real: true, metric: { key, label: ds.indicator, unit: ds.unit, year: ds.year, source: `${ds.source.surveyName}${ds.source.tableName ? ` ${ds.source.tableName}` : ""}`, mode: "real", values } };
+    if (ds.isSample !== false) throw new Error(`${key}: pack datasets が実データ (isSample: false) でない`);
+    return { metric: { key, label: ds.indicator, unit: ds.unit, year: ds.year, source: `${ds.source.surveyName}${ds.source.tableName ? ` ${ds.source.tableName}` : ""}`, mode: "real", values } };
   }
-  const f = FICTITIOUS[key];
-  if (!f) throw new Error(`手元に無い指標で架空の範囲も未定義: ${key}`);
-  return { real: false, metric: { key, label: f.label, unit: f.unit, year: "架空", source: "架空 (動作確認用・販売版の値ではない)", mode: "fictitious", values: fictitious(key, PREF_CODES, f.range, f.digits) } };
+  throw new Error(`${key} が git の pack datasets (${datasetDir("products.pack-datasets")}) に無い。架空の値で埋めず、先に実データを登録する`);
 }
 
 /** 商品ごとの既定の 3 地域と、検算に使う別の選び方 (重複・一覧に無い名前を含む) */
@@ -102,9 +88,8 @@ async function prefectureProduct(design: { productId: string; template: { metric
   const id = design.productId;
   const built = design.template.metricKeys.map(metricFrom);
   const metrics = built.map((b) => b.metric);
-  const fict = built.filter((b) => !b.real).map((b) => b.metric.label);
   const titleYears = design.template.chartTitles.map((t, i) => ({ t, year: metrics[i]?.year }));
-  const yearGaps = titleYears.filter(({ t, year }) => year && year !== "架空" && !t.includes(year)).map(({ t, year }) => `設計の図題「${t}」と git の値の年 (${year}) が違う。試作は値の年で表示`);
+  const yearGaps = titleYears.filter(({ t, year }) => year && !t.includes(year)).map(({ t, year }) => `設計の図題「${t}」と git の値の年 (${year}) が違う。試作は値の年で表示`);
   const names = SELECTION[id] ?? ["東京都", "大阪府", "愛知県"];
   const spec: ComparisonSpec = {
     title: `${id} 地域比較テンプレート (非公開試作)`,
@@ -116,12 +101,13 @@ async function prefectureProduct(design: { productId: string; template: { metric
     notes: [
       ...(id === "P-03" ? ["延べ宿泊者数は人泊 (泊数の合計) で、実人数ではない", "客室稼働率と延べ宿泊者数は単位が違うため、別々のグラフで見る"] : []),
       ...(id === "P-14" ? ["県全域ではなく都道府県庁所在市 (東京都は区部) の二人以上世帯の値"] : []),
-      ...fict.map((l) => `「${l}」の列は手元に販売版の値が無いため架空の値。販売版では差し替える`),
+      ...(id === "P-01" ? ["65歳以上人口割合は令和7年国勢調査の原数値 (年齢「不詳」を除いて算出)。報道で使われる不詳補完値とは小数点以下が違う"] : []),
+      ...(id === "P-02" ? ["所定内給与額は男性の月額で、賞与・時間外手当を含まない。有効求人倍率 (2022年度) とは年が違うので 2 列を組み合わせた値は作らない"] : []),
       "欠測は「欠測」、秘匿は「秘匿」と表示し、グラフでは 0 として描かない",
     ],
     usage: ["「比較」シートの黄色いセル (A5〜A7) で都道府県を一覧から選ぶ", "表とグラフは選んだ県に合わせて変わる", "出典シートの年・単位を資料の注記に写す"],
   };
-  return writeWorkbook(spec, ALT, fict.length ? "mixed" : "real", [...COMMON_UNVERIFIED, ...fict.map((l) => `${l} は架空の値で検算 (販売版の値での検算は未実施)`), ...yearGaps]);
+  return writeWorkbook(spec, ALT, "real", [...COMMON_UNVERIFIED, ...yearGaps]);
 }
 
 async function municipality(): Promise<IndexEntry> {
@@ -131,29 +117,32 @@ async function municipality(): Promise<IndexEntry> {
   const areas = rows.map((r: { areaCode: string; areaName: string }) => ({ code: r.areaCode, name: r.areaName }));
   const totals: Record<string, CellValue> = Object.fromEntries(rows.map((r: { areaCode: string; value: number | null; missingReason?: string }) => [r.areaCode, r.value === null ? (r.missingReason === "X" ? "suppressed" : null) : r.value]));
   const pick = (name: string) => areas.find((a: { name: string }) => a.name === name)!.code;
-  const selection = ["愛知県 豊田市", "静岡県 浜松市", "神奈川県 横浜市"].map(pick);
-  const categories = [{ key: "transport", label: "輸送用機械" }, { key: "electronics", label: "電子部品" }, { key: "food", label: "食料品" }, { key: "chemical", label: "化学" }];
-  const shares = [0.4, 0.15, 0.12, 0.08];
-  // 業種の内訳は手元に無いので架空。分母は実データの公表総額。秘匿の業種がある市は比率を出さない例を 1 市入れる
-  const sample = [...selection, pick("静岡県 静岡市"), pick("北海道 札幌市")];
-  const values = Object.fromEntries(sample.map((code, i) => {
-    const total = totals[code];
-    const v = Object.fromEntries(categories.map((c, j) => [c.key, typeof total === "number" ? Math.round(total * shares[j] * (0.7 + 0.15 * ((i + j) % 4))) : null] as [string, CellValue]));
-    if (i === 1) v.electronics = "suppressed";
-    return [code, v];
-  }));
+  // 2023 年の出荷総額の上位 3 市 (LP の作成例「上位3市の業種構成」と同じ)
+  const selection = ["愛知県 豊田市", "岡山県 倉敷市", "千葉県 市原市"].map(pick);
+  // 業種構成は経済構造実態調査の産業中分類 24 業種 (fetch-muni-industry-composition.ts が取得・照合した非公開入力)
+  const industryPath = path.join(LOCAL_ROOT, ".local/data-packs/MUNI-MANUFACTURING/inputs/industry-composition-2023.json");
+  if (!fs.existsSync(industryPath)) throw new Error(`業種構成の入力が無い: ${industryPath}\n  npx tsx .claude/scripts/products/fetch-muni-industry-composition.ts で取得する`);
+  const ind = JSON.parse(fs.readFileSync(industryPath, "utf8")) as { source: { statsDataId: string; statName: string; title: string; openDate: string }; industries: { code: string; label: string }[]; rows: { areaCode: string; values: Record<string, number | "suppressed" | null> }[] };
+  const categories = ind.industries.map((i) => ({ key: i.code, label: i.label }));
+  const values: Record<string, Record<string, CellValue>> = Object.fromEntries(ind.rows.map((r) => [r.areaCode, r.values]));
   const spec: ComparisonSpec = {
     title: "MUNI-MANUFACTURING 市区町村の製造業比較 (非公開試作)",
     subjectId: "MUNI-MANUFACTURING",
     areaUnit: "municipality",
     areas,
     metrics: [{ key: "manufacturing-shipment-amount", label: "製造品出荷額等", unit: "百万円", year: "2023", source: `${m.source.label} ${m.source.title} (statsDataId ${m.source.statsDataId})`, mode: "real", values: totals }],
-    composition: { label: "業種構成", unit: "百万円", year: "架空 (分母は2023年の公表総額)", source: "架空 (動作確認用。販売版は工業統計・経済構造実態調査の業種別値に差し替える)", mode: "fictitious", totals, categories, values },
+    composition: { label: "業種構成", unit: "百万円", year: "2023", source: `${ind.source.statName} ${ind.source.title} (statsDataId ${ind.source.statsDataId}・${ind.source.openDate} 公表)`, mode: "real", totals, categories, values },
     selection,
-    notes: ["出荷総額は 2023 年の実データ。業種構成は架空の値で、総額と期間をそろえていない", "秘匿 (X) の市は「秘匿」と表示し、差し引きで値を復元しない", "業種に秘匿がある市は構成比を出さず、理由を表示する"],
+    notes: [
+      "出荷総額と業種構成はどちらも 2023 年の実績。業種構成の原表 (経済構造実態調査・初回公表) は出荷総額と全市区町村で一致する",
+      "秘匿 (X) の市は「秘匿」と表示し、差し引きで値を復元しない。秘匿の業種は「その他・秘匿の業種」にまとめる",
+      "政令指定都市は区の値を合計した。どれかの区が秘匿の業種は市も秘匿 (販売中の CSV は区の行を別に収録)",
+      "原表に総額しか無い市町村 (主に小さな町村) は業種の内訳が公表されていないため比率を出さない",
+      "経済センサスの確報を反映した参考表 (statsDataId 0004069480) とは値が異なる",
+    ],
     usage: ["「比較」シートの黄色いセルで「県名 市名」を一覧から選ぶ", "構成シートは同じ 3 市の業種構成を公表総額に対する割合で示す"],
   };
-  return writeWorkbook(spec, [["静岡県 静岡市", "北海道 札幌市", "北海道 歌志内市"], ["愛知県 豊田市", "愛知県 豊田市", "存在しない市"]], "mixed", [...COMMON_UNVERIFIED, "業種構成は架空の値 (24 業種の実データは手元に無い)", "2022 年との比較は試作に含めていない"]);
+  return writeWorkbook(spec, [["静岡県 静岡市", "北海道 札幌市", "北海道 歌志内市"], ["愛知県 豊田市", "愛知県 豊田市", "存在しない市"]], "real", [...COMMON_UNVERIFIED, "24 業種の積み上げグラフが Excel 実機で読める密度か", "2022 年との比較は試作に含めていない"]);
 }
 
 /** P-11 は Excel が収録物に無いため、県別タイル図の編集用 SVG と貼り方の手順書を代わりに作る */
@@ -212,9 +201,7 @@ function reuse(id: string, from: IndexEntry | undefined, note: string): IndexEnt
 /** 横断パック: 2 商品の指標を同じ都道府県の一覧に並べ、列ごとに構成元へ戻れる表を付ける */
 async function cross(id: string, title: string, parts: { productId: string; metricKey: string }[], notes: string[], alts: string[][], defaults: string[]): Promise<IndexEntry> {
   const metrics = parts.map((p) => {
-    const m = metricFrom(p.metricKey);
-    if (!m.real) throw new Error(`${id}: ${p.metricKey} が git の pack datasets に無い (横断は実データだけで作る)`);
-    return m.metric;
+    return metricFrom(p.metricKey).metric;
   });
   const lineage = parts.map((p, i) => ({ column: metrics[i].label, productId: p.productId, version: deliveryVersion(p.productId), metricKey: p.metricKey, year: metrics[i].year, areaUnit: "prefecture" as const, source: metrics[i].source }));
   const years = new Set(metrics.map((m) => m.year));
@@ -338,10 +325,11 @@ async function main() {
   }
   const candidates = readJson(datasetPath("products.strategy")).developmentCandidates as { id: string }[];
   const builders: Record<string, () => Promise<IndexEntry> | IndexEntry> = {
-    "DC-01": () => reuse("DC-01", entries.get("MUNI-MANUFACTURING"), "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は架空の値"),
-    "DC-02": () => reuse("DC-02", entries.get("P-03"), "同梱案は P-03 の試作と同じ。客室稼働率は架空の値"),
+    "DC-01": () => reuse("DC-01", entries.get("MUNI-MANUFACTURING"), "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は経済構造実態調査 (2023年) の実データ"),
+    "DC-02": () => reuse("DC-02", entries.get("P-03"), "同梱案は P-03 の試作と同じ。客室稼働率は宿泊旅行統計 (2024年) の実データ"),
     "DC-03": () => cross("DC-03", "出店候補県の比較", [{ productId: "P-01", metricKey: "total-population" }, { productId: "P-08", metricKey: "annual-sales-amount" }], ["人口当たりの販売額や売上の予測には使わない"], ALT, ["宮城県", "広島県", "福岡県"]),
     "DC-04": () => cross("DC-04", "工場立地の下調べ", [{ productId: "P-09", metricKey: "manufacturing-employees" }, { productId: "P-02", metricKey: "active-job-opening-ratio" }], ["有効求人倍率は全職種の値で、製造業の求人や採用できる人数ではない"], ALT, ["群馬県", "栃木県", "茨城県"]),
+    "DC-05": () => cross("DC-05", "高齢者施設の地域比較", [{ productId: "P-01", metricKey: "ratio-65-plus" }, { productId: "P-05", metricKey: "nursing-welfare-facility-count-per-100k-65plus" }], ["施設数は 65 歳以上人口 10 万人当たりで、高齢化率とは年が違う (2023 年と 2025 年)。2 列を掛け合わせた値は作らない", "施設の不足や将来の需要は推定しない。定員・待機者数は含まない"], ALT, ["秋田県", "高知県", "沖縄県"]),
     "DC-06": () => cross("DC-06", "県勢の現況比較", [{ productId: "P-01", metricKey: "total-population" }, { productId: "P-04", metricKey: "fiscal-strength-index-prefecture" }], ["対象は都道府県。市町村の類似団体比較には使わない", "財政力指数は年度の値"], ALT, ["岩手県", "宮城県", "福島県"]),
     "DC-07": csvCandidate,
     "DC-08": gisJoin,

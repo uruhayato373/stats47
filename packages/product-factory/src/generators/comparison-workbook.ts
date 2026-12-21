@@ -4,7 +4,8 @@
  * 購入者が「比較」シートの黄色いセルで地域を選ぶと、比較表・指標ごとの別々のグラフ・出典と注記が連動する。
  * - 数式は INDEX/MATCH で「データ」シートから引く。欠測・秘匿は 0 にせず、グラフ用の列は #N/A (線・棒を描かない)
  * - 地域コードは 5 桁の文字列 (先頭ゼロを保つ)。地域名は一覧から選ぶ (入力規則)
- * - 構成比 (composition) は公表総額を分母にし、秘匿を含む地域は比率を出さない (差し引きで復元しない)
+ * - 構成比 (composition) は公表総額を分母にする。秘匿の業種は比率を出さず、公表総額との差 (「その他・秘匿の業種」) に含める。
+ *   秘匿が 1 業種だけの地域は差が秘匿値そのものになるので、比率を一切出さない (差し引きで復元させない)。内訳の欠測・非公表の地域も出さない
  * - 横断パックは lineage で列ごとに元の商品ID・版・指標・年・地域単位・出典へ戻れる
  *
  * exceljs はグラフを書けないので、生成後に DrawingML のグラフ部品 (xl/charts・xl/drawings) を ZIP に足す。
@@ -71,6 +72,9 @@ export interface ComparisonSpec {
 export const SHEET = { compare: "比較", data: "データ", comp: "構成", compData: "構成データ", source: "出典", usage: "使い方", lineage: "構成元" } as const;
 export const FIRST_ROW = 5;
 const MISSING = "欠測";
+export const REASON_MISSING = "内訳が公表されていない・欠測があるため比率を出さない";
+export const REASON_SINGLE_SUPPRESSED = "秘匿が1業種だけのため比率を出さない (差し引きで秘匿値が分かる)";
+export const OTHER_LABEL = "その他・秘匿の業種";
 const SUPPRESSED = "秘匿";
 
 /** 入力の検査。直せない不一致は生成を止める (価格・名前で補わない) */
@@ -139,11 +143,10 @@ export function expectedShares(spec: ComparisonSpec, selected: readonly string[]
   const total = c.totals[row.code];
   const vals = c.categories.map((cat) => c.values[row.code]?.[cat.key]);
   if (total === undefined || total === null || total === "suppressed" || total === 0) return { reason: "公表総額が無いため比率を出さない", shares: vals.map(() => null), other: null };
-  if (vals.some((v) => v === "suppressed")) return { reason: "秘匿を含むため比率を出さない", shares: vals.map(() => null), other: null };
-  if (vals.some((v) => v === undefined || v === null)) return { reason: "内訳に欠測があるため比率を出さない", shares: vals.map(() => null), other: null };
-  const nums = vals as number[];
-  const sum = nums.reduce((t, v) => t + v, 0);
-  return { reason: "", shares: nums.map((v) => v / total), other: (total - sum) / total };
+  if (vals.some((v) => v === undefined || v === null)) return { reason: REASON_MISSING, shares: vals.map(() => null), other: null };
+  if (vals.filter((v) => v === "suppressed").length === 1) return { reason: REASON_SINGLE_SUPPRESSED, shares: vals.map(() => null), other: null };
+  const sum = vals.reduce<number>((t, v) => t + (typeof v === "number" ? v : 0), 0);
+  return { reason: "", shares: vals.map((v) => (typeof v === "number" ? v / total : null)), other: (total - sum) / total };
 }
 
 export interface BuiltWorkbook {
@@ -204,7 +207,7 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
   const noteStart = last + 2;
   const notes = [
     ...spec.metrics.map((m) => `${m.label}: ${m.year}年・${m.unit}。出典: ${m.source}${m.mode === "fictitious" ? " ※この列は架空の値" : ""}`),
-    ...(spec.composition ? [`${spec.composition.label}: ${spec.composition.year}年・${spec.composition.unit}。分母は公表総額。秘匿を含む地域は比率を出さない。出典: ${spec.composition.source}${spec.composition.mode === "fictitious" ? " ※架空の値" : ""}`] : []),
+    ...(spec.composition ? [`${spec.composition.label}: ${spec.composition.year}年・${spec.composition.unit}。分母は公表総額。秘匿の業種は「その他・秘匿の業種」に含め、秘匿が1業種だけの地域と内訳の無い地域は比率を出さない。出典: ${spec.composition.source}${spec.composition.mode === "fictitious" ? " ※架空の値" : ""}`] : []),
     ...spec.notes,
     "加工: stats47 が出典の表から抽出・整形。国・府省・自治体の公認・推奨を示すものではありません。",
   ];
@@ -240,19 +243,24 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
   if (spec.composition) {
     const c = spec.composition;
     const cd = wb.addWorksheet(SHEET.compData);
-    cd.addRow(["地域コード", `公表総額 (${c.year}年・${c.unit})`, "内訳の秘匿・欠測", ...c.categories.map((x) => x.label)]);
-    for (const a of spec.areas) {
+    const sumCol = colLetter(4 + c.categories.length);
+    cd.addRow(["地域コード", `公表総額 (${c.year}年・${c.unit})`, "内訳の秘匿・欠測", ...c.categories.map((x) => x.label), "公表された業種の合計"]);
+    spec.areas.forEach((a, ai) => {
       const vals = c.categories.map((x) => c.values[a.code]?.[x.key]);
       const total = c.totals[a.code];
-      const flag = total === "suppressed" || total === null || total === undefined || total === 0 ? "総額なし" : vals.some((v) => v === "suppressed") ? SUPPRESSED : vals.some((v) => v === undefined || v === null) ? MISSING : "";
-      const added = cd.addRow([a.code, typeof total === "number" ? total : null, flag, ...vals.map((v) => (typeof v === "number" ? v : null))]);
+      const flag = total === "suppressed" || total === null || total === undefined || total === 0 ? "総額なし" : vals.some((v) => v === undefined || v === null) ? MISSING : vals.filter((v) => v === "suppressed").length === 1 ? SUPPRESSED : "";
+      const row = ai + 2;
+      const published = vals.reduce<number>((t, v) => t + (typeof v === "number" ? v : 0), 0);
+      // 業種のセルは空白にしない (数値・「秘匿」・「欠測」)。空白は Excel と検査器で ISNUMBER の結果が違うため
+      const added = cd.addRow([a.code, typeof total === "number" ? total : null, flag, ...vals.map((v) => (typeof v === "number" ? v : v === "suppressed" ? SUPPRESSED : MISSING)),
+        { formula: `SUM(D${row}:${colLetter(3 + c.categories.length)}${row})`, result: published }]);
       added.getCell(1).numFmt = "@";
-    }
+    });
     const comp = wb.addWorksheet(SHEET.comp, { pageSetup: { orientation: "landscape", fitToPage: true, fitToWidth: 1, fitToHeight: 0, paperSize: 9 } });
     comp.getCell("A1").value = `${c.label} (${c.year}年・公表総額に占める割合)`;
     comp.getCell("A1").font = { bold: true, size: 13 };
-    comp.getCell("A2").value = "比率は公表総額を分母にする。秘匿・欠測を含む地域は比率を出さず、理由を表示する。総額の推移と内訳は対象期間が違う。";
-    const head = ["地域", "比率を出さない理由", ...c.categories.map((x) => x.label), "その他 (公表総額との差)"];
+    comp.getCell("A2").value = "比率は公表総額を分母にする。秘匿の業種は空欄にし「その他・秘匿の業種」に含める。秘匿が1業種だけの地域と内訳の無い地域は比率を出さず、理由を表示する。";
+    const head = ["地域", "比率を出さない理由", ...c.categories.map((x) => x.label), `${OTHER_LABEL} (公表総額との差)`];
     head.forEach((h, i) => { const cell = comp.getCell(FIRST_ROW - 1, i + 1); cell.value = h; cell.font = { bold: true }; });
     const cr = (col: string) => `${q(SHEET.compData)}!$${col}$2:$${col}$${D}`;
     for (let i = 0; i < k; i += 1) {
@@ -260,15 +268,14 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
       const er = expectedShares(spec, defaults, i);
       const at = (col: string) => `INDEX(${cr(col)},MATCH(${q(SHEET.compare)}!$B${r},${cr("A")},0))`;
       comp.getCell(r, 1).value = { formula: `${q(SHEET.compare)}!$A${r}`, result: defaults[i] };
-      comp.getCell(r, 2).value = { formula: `IF(${q(SHEET.compare)}!$C${r}<>"","",IF(${at("C")}="総額なし","公表総額が無いため比率を出さない",IF(${at("C")}="${SUPPRESSED}","秘匿を含むため比率を出さない",IF(${at("C")}="${MISSING}","内訳に欠測があるため比率を出さない",""))))`, result: er.reason };
+      comp.getCell(r, 2).value = { formula: `IF(${q(SHEET.compare)}!$C${r}<>"","",IF(${at("C")}="総額なし","公表総額が無いため比率を出さない",IF(${at("C")}="${SUPPRESSED}","${REASON_SINGLE_SUPPRESSED}",IF(${at("C")}="${MISSING}","${REASON_MISSING}",""))))`, result: er.reason };
       c.categories.forEach((_, ci) => {
         const col = colLetter(4 + ci);
         const share = er.shares[ci];
-        comp.getCell(r, 3 + ci).value = { formula: `IF(OR(${q(SHEET.compare)}!$C${r}<>"",$B${r}<>""),NA(),${at(col)}/${at("B")})`, result: share === null ? { error: "#N/A" } : share } as ExcelJS.CellValue;
+        comp.getCell(r, 3 + ci).value = { formula: `IF(OR(${q(SHEET.compare)}!$C${r}<>"",$B${r}<>""),NA(),IF(ISNUMBER(${at(col)}),${at(col)}/${at("B")},NA()))`, result: share === null ? { error: "#N/A" } : share } as ExcelJS.CellValue;
         comp.getCell(r, 3 + ci).numFmt = "0.0%";
       });
-      const sumExpr = c.categories.map((_, ci) => at(colLetter(4 + ci))).join("+");
-      comp.getCell(r, 3 + c.categories.length).value = { formula: `IF(OR(${q(SHEET.compare)}!$C${r}<>"",$B${r}<>""),NA(),(${at("B")}-(${sumExpr}))/${at("B")})`, result: er.other === null ? { error: "#N/A" } : er.other } as ExcelJS.CellValue;
+      comp.getCell(r, 3 + c.categories.length).value = { formula: `IF(OR(${q(SHEET.compare)}!$C${r}<>"",$B${r}<>""),NA(),(${at("B")}-${at(sumCol)})/${at("B")})`, result: er.other === null ? { error: "#N/A" } : er.other } as ExcelJS.CellValue;
       comp.getCell(r, 3 + c.categories.length).numFmt = "0.0%";
     }
     comp.getColumn(1).width = 20;
@@ -301,7 +308,7 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
       : { col: 3 + (spec.composition?.categories.length ?? 0) + 2, row: 3, cols: 10, rows: 20 },
     catCache: defaults,
     valCaches: c.valRefs.map(chartCache),
-    seriesNames: c.sheet === SHEET.comp ? [...spec.composition!.categories.map((x) => x.label), "その他"] : [c.title],
+    seriesNames: c.sheet === SHEET.comp ? [...spec.composition!.categories.map((x) => x.label), OTHER_LABEL] : [c.title],
     stacked: c.sheet === SHEET.comp,
   })));
   return { buffer, charts };

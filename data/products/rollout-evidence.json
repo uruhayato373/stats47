@@ -1,43 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:27:03.302Z",
+  "generatedAt": "2026-12-21T06:38:55.491Z",
   "prototypes": [
     {
       "subjectId": "P-03",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
       "checks": 119,
       "failures": [],
       "unverified": [
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
-        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "客室稼働率 は架空の値で検算 (販売版の値での検算は未実施)"
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
-        "sha256": "4ea1c8d256c3d6bc6ad5c056072b56993140586eefb1b22fab5889e19d5e3ce5"
+        "sha256": "f213c0f34497f37ab46fe92c29c0bd51730d1be3bc08e45dd4518368a0bbb3a7"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03"
     },
     {
       "subjectId": "MUNI-MANUFACTURING",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
-      "checks": 1836,
+      "checks": 2016,
       "failures": [],
       "unverified": [
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
         "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "業種構成は架空の値 (24 業種の実データは手元に無い)",
+        "24 業種の積み上げグラフが Excel 実機で読める密度か",
         "2022 年との比較は試作に含めていない"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
-        "sha256": "017ab168253c810cb38741e31f5bbfbb6175b029c694221209a2dfa672867acc"
+        "sha256": "9a226baf517e9d548005c3c3f66937d5d0bbc4273a67fcdc5c4f44462223f20b"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING"
     },
@@ -55,14 +54,14 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-09/P-09-comparison.xlsx",
-        "sha256": "9a2e31192e5ead280d85f096fa10d9c1da9f27d31efe92bbb13d481a08baca6a"
+        "sha256": "920e30b9d12ea79160da734042cfced1468c0b70a45b6efd25bd95203567c866"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-09"
     },
     {
       "subjectId": "P-01",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
       "checks": 119,
       "failures": [],
@@ -70,12 +69,11 @@
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
         "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "65歳以上人口割合 は架空の値で検算 (販売版の値での検算は未実施)",
         "設計の図題「総人口の県別比較(2025年・人)」と git の値の年 (2024) が違う。試作は値の年で表示"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-01/P-01-comparison.xlsx",
-        "sha256": "d08bfe39cf89be2788e7beb8278363ae94e138c2b33d83235c8891143cc015fa"
+        "sha256": "4a0cd20b29e5ea7a10b0850dd8050f290e1fdb7d5b6290b9bc06ba9583240dc6"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-01"
     },
@@ -93,7 +91,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-08/P-08-comparison.xlsx",
-        "sha256": "82e3b0ae762725a306a2940376634373399042c7ff853cffb79991b700936139"
+        "sha256": "a11a3707e0eb00735c3d6bd6ce7959c49e7f5175ef51262702453e02a57461dd"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-08"
     },
@@ -111,7 +109,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-05/P-05-comparison.xlsx",
-        "sha256": "0383a455f23a20955add1ad9b93d0e66e0460c5843519833b37f0535362ee450"
+        "sha256": "bcf33abf6a3a8669f9ce0145a38419d01485afbcfa335945d8abdd76dd13951d"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-05"
     },
@@ -129,26 +127,25 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-04/P-04-comparison.xlsx",
-        "sha256": "81af6eab009a958dc05ebe221683a47c7c77fc47122baf04da9818905f605e7c"
+        "sha256": "2825fd54f84691ad899dc09235487e3a8d56cf4bc3319d02221d44621e1b933d"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-04"
     },
     {
       "subjectId": "P-02",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
       "checks": 119,
       "failures": [],
       "unverified": [
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
-        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "所定内給与額(男) は架空の値で検算 (販売版の値での検算は未実施)"
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-02/P-02-comparison.xlsx",
-        "sha256": "f76b5b5c5372c81114a0c3ea9b4b2bd92cefefedd70377370e984c2f0d6b2a8b"
+        "sha256": "16bfde5f915929407d457a362e23b0a8c7b426349b6df6f65f18a3415ad900ce"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-02"
     },
@@ -166,14 +163,14 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-06/P-06-comparison.xlsx",
-        "sha256": "d66972290e63b4dc564bf295def3d6b6e16f85ec0fa52f6849d963e8a6c9f57b"
+        "sha256": "4c16031ecf51484607d4032456de57cad2d4cff8ba1d9490a5c0d16eee4f6c65"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-06"
     },
     {
       "subjectId": "P-14",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
       "checks": 119,
       "failures": [],
@@ -181,12 +178,11 @@
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
         "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "牛肉消費量 は架空の値で検算 (販売版の値での検算は未実施)",
         "設計の図題「牛肉消費支出額の県庁所在市別比較(2025年・円・二人以上世帯)」と git の値の年 (2024) が違う。試作は値の年で表示"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-14/P-14-comparison.xlsx",
-        "sha256": "5d8b52b5f76d68a805f16da72690b50815c0b46b06d54e56cb176b5e59b98a1f"
+        "sha256": "c0d3b842bdf3a8626bd3078a2dcbf3c81a68a4c08b4cd437f29b4e6e91a2e271"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-14"
     },
@@ -206,7 +202,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-07/P-07-comparison.xlsx",
-        "sha256": "665c7a4cbe04bc3029d731eeb2a196e308e4946f00f7ca3d2e22bffb0f14d796"
+        "sha256": "bed1c6222e51e32cf22c80b0ab6ef2b428259906461ff9e5fb9ef8c52fd2a9a2"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-07"
     },
@@ -224,7 +220,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-10/P-10-comparison.xlsx",
-        "sha256": "f97fc89241d10d45ae93d3c7c088623854f27a89a955bb35c532934eda8eba24"
+        "sha256": "d44637df4de0053c8d4a1268246ef435c5ddc1e0c4056492df926116b5f0c944"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-10"
     },
@@ -243,7 +239,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-12/P-12-comparison.xlsx",
-        "sha256": "c60cbb9461900821b54cd6586ab22a63b5b794f2acf357bd3204d61fae50b3c7"
+        "sha256": "0b583499348ea8fab0cd19a32f46cd066c054658bfc7ca1b51fb0c320d9e66c1"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-12"
     },
@@ -267,28 +263,28 @@
     {
       "subjectId": "DC-01",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
-      "checks": 1836,
+      "checks": 2016,
       "failures": [],
       "unverified": [
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
         "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "業種構成は架空の値 (24 業種の実データは手元に無い)",
+        "24 業種の積み上げグラフが Excel 実機で読める密度か",
         "2022 年との比較は試作に含めていない",
-        "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は架空の値"
+        "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は経済構造実態調査 (2023年) の実データ"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
-        "sha256": "017ab168253c810cb38741e31f5bbfbb6175b029c694221209a2dfa672867acc"
+        "sha256": "9a226baf517e9d548005c3c3f66937d5d0bbc4273a67fcdc5c4f44462223f20b"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING (DC-01 は MUNI-MANUFACTURING の試作を使う)"
     },
     {
       "subjectId": "DC-02",
       "kind": "comparison-xlsx",
-      "dataMode": "mixed",
+      "dataMode": "real",
       "passed": true,
       "checks": 119,
       "failures": [],
@@ -296,12 +292,11 @@
         "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
         "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
         "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
-        "客室稼働率 は架空の値で検算 (販売版の値での検算は未実施)",
-        "同梱案は P-03 の試作と同じ。客室稼働率は架空の値"
+        "同梱案は P-03 の試作と同じ。客室稼働率は宿泊旅行統計 (2024年) の実データ"
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
-        "sha256": "4ea1c8d256c3d6bc6ad5c056072b56993140586eefb1b22fab5889e19d5e3ce5"
+        "sha256": "f213c0f34497f37ab46fe92c29c0bd51730d1be3bc08e45dd4518368a0bbb3a7"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03 (DC-02 は P-03 の試作を使う)"
     },
@@ -320,7 +315,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-03/DC-03-comparison.xlsx",
-        "sha256": "8355d523d0c7001ff437900654fedb212dbee31718ef8549535fe152bf01da47"
+        "sha256": "6813de45013e7b511879a411879639710552924cf20ce7b65394850ae94ab475"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-03",
       "lineage": [
@@ -359,7 +354,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-04/DC-04-comparison.xlsx",
-        "sha256": "34a4970699b3d86306b8e35a38bd72d9154bb4a78d38f137a64724b349072f3f"
+        "sha256": "8d28e9afdfda65a331136d4b5a3e5c750996803a5f07686a36c6571ca15834ea"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-04",
       "lineage": [
@@ -384,6 +379,45 @@
       ]
     },
     {
+      "subjectId": "DC-05",
+      "kind": "cross-xlsx",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 122,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "横断パックとしての価格・ライセンス・販売ページは未設計 (data-pack-cross の行は 2027-01-05 まで hold)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/DC-05/DC-05-comparison.xlsx",
+        "sha256": "caa5fa94020d8aab404b6d91f9c0b054e04cf2cfa581d1377035766e40c8c1af"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-05",
+      "lineage": [
+        {
+          "column": "65歳以上人口割合",
+          "productId": "P-01",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "ratio-65-plus",
+          "year": "2025",
+          "areaUnit": "prefecture",
+          "source": "国勢調査（総務省統計局） 男女、年齢（3区分）、国籍総数か日本人別人口構成比［年齢別］－全国、都道府県、市区町村"
+        },
+        {
+          "column": "65歳以上人口10万人当たり介護老人福祉施設数",
+          "productId": "P-05",
+          "version": "v4-20261024-mac-r2",
+          "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
+          "year": "2023",
+          "areaUnit": "prefecture",
+          "source": "社会・人口統計体系（政府統計の総合窓口 e-Stat） 介護老人福祉施設数（65歳以上人口10万対）"
+        }
+      ]
+    },
+    {
       "subjectId": "DC-06",
       "kind": "cross-xlsx",
       "dataMode": "real",
@@ -398,7 +432,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-06/DC-06-comparison.xlsx",
-        "sha256": "63ab571097bc7dc4b6647f7f93e3b0643955cece634e12227a21de13c381fb9a"
+        "sha256": "0483e5840a400b05b56e8aace189a78fc88317d11c257fa5b2c32d5dfb4113c4"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-06",
       "lineage": [
@@ -438,7 +472,7 @@
       ],
       "output": {
         "path": ".local/data-packs/_prototypes/DC-07/DC-07-comparison.xlsx",
-        "sha256": "6d7355c76558bcc77a093213ac934491a62c48a6b2cf1df15c6de5fbdda881ce"
+        "sha256": "1e118f885eb4126ce77efe22de1d57a81719754c7d88a1291adaedf983ef8670"
       },
       "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only DC-07"
     },

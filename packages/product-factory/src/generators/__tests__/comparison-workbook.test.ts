@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import ExcelJS from "exceljs";
 import JSZip from "jszip";
-import { buildComparisonWorkbook, type ComparisonSpec, validateSpec } from "../comparison-workbook";
+import { buildComparisonWorkbook, type ComparisonSpec, expectedShares, REASON_MISSING, REASON_SINGLE_SUPPRESSED, validateSpec } from "../comparison-workbook";
 import { FormulaEvaluator, verifyComparisonWorkbook } from "../workbook-verify";
 
 // 架空の入力 (実データではない)。先頭ゼロ・実測ゼロ・欠測・秘匿を含める
@@ -81,7 +81,7 @@ describe("地域比較の分析テンプレート", () => {
     expect(() => validateSpec({ ...spec, metrics: [] })).toThrow(/1〜2列/);
   });
 
-  it("構成比は公表総額を分母にし、秘匿を含む市は比率を出さず理由を出す", async () => {
+  it("構成比は公表総額を分母にし、秘匿の業種は差に含め、秘匿1業種と内訳欠測の市は比率を出さない", async () => {
     const muni: ComparisonSpec = {
       ...spec,
       subjectId: "TEST-MUNI",
@@ -91,8 +91,8 @@ describe("地域比較の分析テンプレート", () => {
       composition: {
         label: "業種別の製造品出荷額等", unit: "百万円", year: "2023", source: "架空", mode: "fictitious",
         totals: { "23211": 1000, "33202": 500, "12219": 400, "01100": 300 },
-        categories: [{ key: "car", label: "輸送機械" }, { key: "chem", label: "化学" }],
-        values: { "23211": { car: 800, chem: 100 }, "33202": { car: 100, chem: "suppressed" }, "12219": { car: 0, chem: 300 }, "01100": { car: 10, chem: null } },
+        categories: [{ key: "car", label: "輸送機械" }, { key: "chem", label: "化学" }, { key: "food", label: "食料品" }],
+        values: { "23211": { car: 800, chem: 100, food: 50 }, "33202": { car: 100, chem: "suppressed", food: 20 }, "12219": { car: 120, chem: "suppressed", food: "suppressed" }, "01100": { car: 10, chem: null, food: 5 } },
       },
       selection: ["23211", "33202", "12219"],
     };
@@ -103,9 +103,20 @@ describe("地域比較の分析テンプレート", () => {
     await wb.xlsx.load(buffer as unknown as ArrayBuffer);
     const ev = new FormulaEvaluator(wb);
     expect(ev.cell("構成", "C5")).toBeCloseTo(0.8);
-    expect(ev.cell("構成", "E5")).toBeCloseTo(0.1); // その他 = (1000 - 900) / 1000
-    expect(ev.cell("構成", "B6")).toBe("秘匿を含むため比率を出さない");
-    expect(ev.cell("構成", "D6")).toEqual({ error: "#N/A" });
+    expect(ev.cell("構成", "F5")).toBeCloseTo(0.05); // その他・秘匿 = (1000 - 950) / 1000
+    // 秘匿が 1 業種だけ: 差が秘匿値そのものになるので比率を一切出さない
+    expect(ev.cell("構成", "B6")).toBe(REASON_SINGLE_SUPPRESSED);
+    expect(ev.cell("構成", "C6")).toEqual({ error: "#N/A" });
+    expect(ev.cell("構成", "F6")).toEqual({ error: "#N/A" });
+    // 秘匿が 2 業種: 公表された業種の比率は出し、秘匿の 2 業種は差にまとめる (個々は分からない)
+    expect(ev.cell("構成", "B7")).toBe("");
+    expect(ev.cell("構成", "C7")).toBeCloseTo(0.3);
+    expect(ev.cell("構成", "D7")).toEqual({ error: "#N/A" });
+    expect(ev.cell("構成", "F7")).toBeCloseTo(0.7);
+    // 内訳に欠測がある (原表に内訳が無い) 市は比率を出さない
+    const r2 = await verifyComparisonWorkbook(buffer, muni, [["D市", "A市", "C市"]]);
+    expect(r2.failures).toEqual([]);
+    expect(expectedShares(muni, ["D市", "A市", "C市"], 0).reason).toBe(REASON_MISSING);
   });
 
   it("横断パックは列ごとに構成元へ戻れ、地域単位の違う構成元を止める", async () => {
