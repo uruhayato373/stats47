@@ -1,0 +1,123 @@
+import { describe, expect, it } from "vitest";
+import ExcelJS from "exceljs";
+import JSZip from "jszip";
+import { buildComparisonWorkbook, type ComparisonSpec, validateSpec } from "../comparison-workbook";
+import { FormulaEvaluator, verifyComparisonWorkbook } from "../workbook-verify";
+
+// 架空の入力 (実データではない)。先頭ゼロ・実測ゼロ・欠測・秘匿を含める
+const areas = [
+  { code: "01000", name: "北の県" },
+  { code: "02000", name: "東の県" },
+  { code: "13000", name: "都の県" },
+  { code: "27000", name: "西の県" },
+  { code: "47000", name: "南の県" },
+];
+const spec: ComparisonSpec = {
+  title: "架空の宿泊比較",
+  subjectId: "TEST-LODGING",
+  areaUnit: "prefecture",
+  areas,
+  metrics: [
+    { key: "guests", label: "延べ宿泊者数", unit: "人泊", year: "2024", source: "架空", mode: "fictitious", values: { "01000": 300, "02000": 0, "13000": 900, "27000": null, "47000": 500 } },
+    { key: "rate", label: "客室稼働率", unit: "%", year: "2024", source: "架空", mode: "fictitious", values: { "01000": 55.5, "02000": 40, "13000": "suppressed", "27000": 70, "47000": 61.2 } },
+  ],
+  selection: ["01000", "13000", "47000"],
+  notes: ["人泊は泊数の合計で、実人数ではない"],
+  usage: ["黄色のセルで県を選ぶ"],
+};
+
+describe("地域比較の分析テンプレート", () => {
+  it("既定と2通りの選択で、表とグラフ用の列が元の入力と一致する (欠測・秘匿・重複は #N/A、実測ゼロは 0)", async () => {
+    const { buffer } = await buildComparisonWorkbook(spec);
+    const r = await verifyComparisonWorkbook(buffer, spec, [["東の県", "西の県", "北の県"], ["南の県", "南の県", "都の県"]]);
+    expect(r.failures).toEqual([]);
+    expect(r.checks).toBeGreaterThan(40);
+  });
+
+  it("地域コードの先頭ゼロを文字列で保ち、選択セルに一覧の入力規則がある", async () => {
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load((await buildComparisonWorkbook(spec)).buffer as unknown as ArrayBuffer);
+    expect(wb.getWorksheet("データ")!.getCell("A2").value).toBe("01000");
+    expect(wb.getWorksheet("比較")!.getCell("A5").dataValidation?.type).toBe("list");
+  });
+
+  it("実測ゼロは0、欠測は「欠測」、秘匿は「秘匿」と表示し、グラフでは0として描かない", async () => {
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load((await buildComparisonWorkbook(spec)).buffer as unknown as ArrayBuffer);
+    const ev = new FormulaEvaluator(wb, new Map([["比較!A5", "東の県"], ["比較!A6", "西の県"], ["比較!A7", "都の県"]]));
+    expect(ev.cell("比較", "D5")).toBe(0);
+    expect(ev.cell("比較", "F5")).toBe(0);
+    expect(ev.cell("比較", "D6")).toBe("欠測");
+    expect(ev.cell("比較", "F6")).toEqual({ error: "#N/A" });
+    expect(ev.cell("比較", "E7")).toBe("秘匿");
+    expect(ev.cell("比較", "G7")).toEqual({ error: "#N/A" });
+  });
+
+  it("グラフは比較シートのグラフ用の列を参照し、画像ではない", async () => {
+    const zip = await JSZip.loadAsync((await buildComparisonWorkbook(spec)).buffer);
+    const chart = await zip.file("xl/charts/chart1.xml")!.async("string");
+    expect(chart).toContain("<c:f>&apos;比較&apos;!$F$5:$F$7</c:f>".replace(/&apos;/g, "'"));
+    expect(Object.keys(zip.files).some((p) => p.startsWith("xl/media/"))).toBe(false);
+  });
+
+  it("検査器は壊れた生成物を見逃さない (グラフの参照範囲がずれた場合)", async () => {
+    const { buffer } = await buildComparisonWorkbook(spec);
+    const zip = await JSZip.loadAsync(buffer);
+    const xml = await zip.file("xl/charts/chart1.xml")!.async("string");
+    zip.file("xl/charts/chart1.xml", xml.replace("$F$5:$F$7", "$F$5:$F$6"));
+    const broken = Buffer.from(await zip.generateAsync({ type: "nodebuffer" }));
+    const r = await verifyComparisonWorkbook(broken, spec, []);
+    expect(r.failures.some((f) => f.includes("$F$5:$F$7"))).toBe(true);
+  });
+
+  it("コードの重複・県と市の取り違え・一覧に無いコード・既定選択の重複・年の欠落は生成を止める", () => {
+    expect(() => validateSpec({ ...spec, areas: [...areas, areas[0]] })).toThrow(/重複/);
+    expect(() => validateSpec({ ...spec, areas: [...areas, { code: "13101", name: "千代田区" }] })).toThrow(/市区町村コード/);
+    expect(() => validateSpec({ ...spec, areaUnit: "municipality" })).toThrow(/都道府県コード/);
+    expect(() => validateSpec({ ...spec, areas: [{ code: "1000", name: "x" }, ...areas.slice(1)] })).toThrow(/5桁/);
+    expect(() => validateSpec({ ...spec, metrics: [{ ...spec.metrics[0], values: { "99000": 1 } }] })).toThrow(/一覧に無いコード/);
+    expect(() => validateSpec({ ...spec, selection: ["01000", "01000", "13000"] })).toThrow(/重複/);
+    expect(() => validateSpec({ ...spec, metrics: [{ ...spec.metrics[0], year: "" }] })).toThrow(/年・単位/);
+    expect(() => validateSpec({ ...spec, metrics: [] })).toThrow(/1〜2列/);
+  });
+
+  it("構成比は公表総額を分母にし、秘匿を含む市は比率を出さず理由を出す", async () => {
+    const muni: ComparisonSpec = {
+      ...spec,
+      subjectId: "TEST-MUNI",
+      areaUnit: "municipality",
+      areas: [{ code: "23211", name: "A市" }, { code: "33202", name: "B市" }, { code: "12219", name: "C市" }, { code: "01100", name: "D市" }],
+      metrics: [{ key: "total", label: "製造品出荷額等", unit: "百万円", year: "2023", source: "架空", mode: "fictitious", values: { "23211": 1000, "33202": 500, "12219": 400, "01100": 300 } }],
+      composition: {
+        label: "業種別の製造品出荷額等", unit: "百万円", year: "2023", source: "架空", mode: "fictitious",
+        totals: { "23211": 1000, "33202": 500, "12219": 400, "01100": 300 },
+        categories: [{ key: "car", label: "輸送機械" }, { key: "chem", label: "化学" }],
+        values: { "23211": { car: 800, chem: 100 }, "33202": { car: 100, chem: "suppressed" }, "12219": { car: 0, chem: 300 }, "01100": { car: 10, chem: null } },
+      },
+      selection: ["23211", "33202", "12219"],
+    };
+    const { buffer } = await buildComparisonWorkbook(muni);
+    const r = await verifyComparisonWorkbook(buffer, muni, [["D市", "A市", "C市"]]);
+    expect(r.failures).toEqual([]);
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(buffer as unknown as ArrayBuffer);
+    const ev = new FormulaEvaluator(wb);
+    expect(ev.cell("構成", "C5")).toBeCloseTo(0.8);
+    expect(ev.cell("構成", "E5")).toBeCloseTo(0.1); // その他 = (1000 - 900) / 1000
+    expect(ev.cell("構成", "B6")).toBe("秘匿を含むため比率を出さない");
+    expect(ev.cell("構成", "D6")).toEqual({ error: "#N/A" });
+  });
+
+  it("横断パックは列ごとに構成元へ戻れ、地域単位の違う構成元を止める", async () => {
+    const lineage = [
+      { column: "延べ宿泊者数", productId: "P-03", version: "v4", metricKey: "guests", year: "2024", areaUnit: "prefecture" as const, source: "架空" },
+      { column: "客室稼働率", productId: "P-03", version: "v4", metricKey: "rate", year: "2024", areaUnit: "prefecture" as const, source: "架空" },
+    ];
+    const { buffer } = await buildComparisonWorkbook({ ...spec, lineage });
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(buffer as unknown as ArrayBuffer);
+    expect(wb.getWorksheet("構成元")!.getCell("B2").value).toBe("P-03");
+    expect(() => validateSpec({ ...spec, lineage: [{ ...lineage[0], areaUnit: "municipality" }, lineage[1]] })).toThrow(/地域単位/);
+    expect(() => validateSpec({ ...spec, lineage: [lineage[0]] })).toThrow(/構成元に戻れない列/);
+  });
+});

@@ -1,7 +1,270 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:08:40.844Z",
-  "prototypes": [],
+  "generatedAt": "2026-12-21T05:18:41.390Z",
+  "prototypes": [
+    {
+      "subjectId": "P-03",
+      "kind": "excel-comparison",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "客室稼働率 は架空の値で検算 (販売版の値での検算は未実施)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-03/P-03-comparison.xlsx",
+        "sha256": "5435acfa4f72b454ea0cae47b32bf0fa7ca03dae8bc03ee91aa70f6a97917619"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-03"
+    },
+    {
+      "subjectId": "MUNI-MANUFACTURING",
+      "kind": "excel-comparison",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 1836,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "業種構成は架空の値 (24 業種の実データは手元に無い)",
+        "2022 年との比較は試作に含めていない"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/MUNI-MANUFACTURING/MUNI-MANUFACTURING-comparison.xlsx",
+        "sha256": "43facdd882776c54a78a80290b63bfd28245e00d4f319df8f0a600fe632ee652"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only MUNI-MANUFACTURING"
+    },
+    {
+      "subjectId": "P-09",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-09/P-09-comparison.xlsx",
+        "sha256": "7cb2026a28322f7e784ab8f5d93335384d0111d1c10c365c2da8b090daeb8456"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-09"
+    },
+    {
+      "subjectId": "P-01",
+      "kind": "excel-comparison",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "65歳以上人口割合 は架空の値で検算 (販売版の値での検算は未実施)",
+        "設計の図題「総人口の県別比較(2025年・人)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-01/P-01-comparison.xlsx",
+        "sha256": "642f98bee41140311da4c48b15431764849258c2f906ec60023337715e8d41ce"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-01"
+    },
+    {
+      "subjectId": "P-08",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-08/P-08-comparison.xlsx",
+        "sha256": "94e53fdf15dca5732bcae9ff6156d8cba4bd75964fcc9b960797bdcbe0b4a7eb"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-08"
+    },
+    {
+      "subjectId": "P-05",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-05/P-05-comparison.xlsx",
+        "sha256": "920ba75b21382aa02083bd853c2b726fec145c9233ca2abda91eeb3beb4a970b"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-05"
+    },
+    {
+      "subjectId": "P-04",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-04/P-04-comparison.xlsx",
+        "sha256": "d5b24ff7f7fa729f8c2ae0940ee5258cf4b9ec2da41e459b403873b9776d2a97"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-04"
+    },
+    {
+      "subjectId": "P-02",
+      "kind": "excel-comparison",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "所定内給与額(男) は架空の値で検算 (販売版の値での検算は未実施)"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-02/P-02-comparison.xlsx",
+        "sha256": "09f2ee5ede7b76797f25cde82995c11a8c7cf14b9e7dd5d68febcda5ce5c2eee"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-02"
+    },
+    {
+      "subjectId": "P-06",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-06/P-06-comparison.xlsx",
+        "sha256": "edb3d56cffe963c6d9800c1a9081eb06abbe9125cc1f98daa91d5d0c378894c9"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-06"
+    },
+    {
+      "subjectId": "P-14",
+      "kind": "excel-comparison",
+      "dataMode": "mixed",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "牛肉消費量 は架空の値で検算 (販売版の値での検算は未実施)",
+        "設計の図題「牛肉消費支出額の県庁所在市別比較(2025年・円・二人以上世帯)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-14/P-14-comparison.xlsx",
+        "sha256": "9777bcd481bdff9c8e4ed56e6007613a8a9ee79fd3d901ddf80046c70234980d"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-14"
+    },
+    {
+      "subjectId": "P-07",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "設計の図題「物価地域差指数・総合の県別比較(2025年・全国=100)」と git の値の年 (2024) が違う。試作は値の年で表示",
+        "設計の図題「物価地域差指数・住居の県別比較(2025年・全国=100)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-07/P-07-comparison.xlsx",
+        "sha256": "10f73a9a3c07ea9b9dcdf67e26dc76bcd92dbafe7c7b3dd28b5481dc998f8069"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-07"
+    },
+    {
+      "subjectId": "P-10",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-10/P-10-comparison.xlsx",
+        "sha256": "2fa736c9e7e65e4a0530c11d52565a775c16480c18208cae8f9218975fa819a3"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-10"
+    },
+    {
+      "subjectId": "P-12",
+      "kind": "excel-comparison",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 119,
+      "failures": [],
+      "unverified": [
+        "Excel 365 (Windows / Mac) 実機での再計算・グラフ描画・入力規則の操作",
+        "印刷プレビュー (A4 横・1 ページ幅) の実機確認",
+        "2 人目が使い方シートだけで同じ表を作れるかと所要時間",
+        "設計の図題「総人口の県別比較(2025年・人)」と git の値の年 (2024) が違う。試作は値の年で表示"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-12/P-12-comparison.xlsx",
+        "sha256": "b177b50688e7fda333de23b10f1dedb39104502a12fc18e83ad91cd646508c99"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-12"
+    },
+    {
+      "subjectId": "P-11",
+      "kind": "figure-guide",
+      "dataMode": "real",
+      "passed": true,
+      "checks": 51,
+      "failures": [],
+      "unverified": [
+        "PowerPoint 365 で SVG を図形に変換したときの県ごとの分割",
+        "編集手順を 2 人目が再現できるかと所要時間"
+      ],
+      "output": {
+        "path": ".local/data-packs/_prototypes/P-11/pref-tile-sample.svg",
+        "sha256": "b731edcfc9df530658b2d471b2eef78e1b649f277113b489d75b005fd85a3234"
+      },
+      "command": "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts --only P-11"
+    }
+  ],
   "drafts": [
     {
       "productId": "P-01",
