@@ -7,6 +7,7 @@
  */
 import { createHash } from 'node:crypto';
 import {
+  appendFileSync,
   existsSync,
   mkdirSync,
   readFileSync,
@@ -75,6 +76,30 @@ function sourceFiles(id: string, zip: string) {
 }
 /** N03 は全国の 2 ファイル (市区町村・都道府県) を、旧変換が県コード別に分けている。境界の種類と県を取り違えない。 */
 const N03_FILE = /^(N03-\d{8}(?:_prefecture)?)\.(\d{2})\.topojson$/;
+const splitDirs = new Map<string, Promise<string>>();
+/** 全国ファイル (500MB) を県ごとに読み直さないよう、1 回だけ読んで県別に置く。順序は原典のまま。 */
+function splitByPrefecture(source: string) {
+  let dir = splitDirs.get(source);
+  if (!dir) {
+    dir = (async () => {
+      const out = source.replace(/\.geojson$/, '-by-pref');
+      rmSync(out, { recursive: true, force: true });
+      mkdirSync(out);
+      for await (const group of streamGeoJsonFeatureBatches(source, {
+        maxBytes: 16000000,
+        maxFeatures: 2000,
+      }))
+        for (const f of group)
+          appendFileSync(
+            join(out, String(f.properties?.N03_001) + '.ndjson'),
+            JSON.stringify(f) + '\n'
+          );
+      return out;
+    })();
+    splitDirs.set(source, dir);
+  }
+  return dir;
+}
 async function* batches(id: string, zip: string, file: string) {
   if (id === 'N07') {
     const { files: entries } = await unzipper.Open.file(zip);
@@ -89,14 +114,12 @@ async function* batches(id: string, zip: string, file: string) {
     const source = files.find((f) => basename(f) === stem + '.geojson');
     const name = PREF_NAME_BY_CODE[pref];
     if (!source || !name) throw Error('N03 の境界の種類か県が不明 ' + file);
-    const features = [];
-    for await (const group of streamGeoJsonFeatureBatches(source, {
-      maxBytes: 16000000,
-      maxFeatures: 2000,
-    })) {
-      for (const f of group) if (f.properties?.N03_001 === name) features.push(f);
-    }
-    yield features;
+    const part = join(await splitByPrefecture(source), name + '.ndjson');
+    if (!existsSync(part)) throw Error('N03 に県の地物なし ' + file);
+    yield readFileSync(part, 'utf8')
+      .trimEnd()
+      .split('\n')
+      .map((line) => JSON.parse(line) as Feature);
     return;
   }
   const groups =
