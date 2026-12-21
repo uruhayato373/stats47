@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { acceptanceFailures, buildMatrix, buildPopulation, designGaps, diffBaseline, evaluateCandidates, requiredSales, summarizePhases, PHASES } from '../lib/data-pack-rollout.mjs';
+import { acceptanceFailures, buildMatrix, buildPopulation, designGaps, diffBaseline, evaluateCandidates, requiredSales, summarizePhases, PHASES, deviceStatus, requiredEnvironments } from '../lib/data-pack-rollout.mjs';
 import { buildRollout, loadRolloutInputs } from '../lib/data-pack-rollout-io.mjs';
 import { breakEven, judgeTrial, measureProducts, noteSalesFromDaily, parseCsv } from '../lib/data-pack-measure.mjs';
 
@@ -200,4 +200,23 @@ test('note の売上明細: 公開日から途切れずに観測された期間�
   assert.equal(m.units, 2);
   assert.equal(m.salesCoverage, 'covered');
   assert.equal(measureProducts({ rows, week: null, referralsCsv: null, navCsv: null, salesLedger: null }).products[0].units, null, '明細が無ければ欠測のまま');
+});
+
+test('実機確認: 追加物から要る環境を決め、同じ ZIP の SHA の記録だけで全環境 pass のときに確認済みにする', () => {
+  const sha = 'a'.repeat(64);
+  const cand = (files) => ({ subjectId: 'P-01', zip: { sha256: sha }, files: files.map((p) => ({ path: p, origin: 'added' })) });
+  const muni = cand(['templates/comparison-template.xlsx', 'gis/join-table.csv']);
+  assert.deepEqual(requiredEnvironments(muni), ['excel-win', 'excel-mac', 'qgis']);
+  assert.deepEqual(requiredEnvironments(cand(['templates/pref-tile-sample.svg'])), ['powerpoint']);
+  const ok = (env, extra = {}) => ({ subjectId: 'P-01', zipSha256: sha, environment: env, result: 'pass', checkedOn: '2026-12-22', checkedBy: 'owner', ...extra });
+  const all = [ok('excel-win'), ok('excel-mac'), ok('qgis')];
+  assert.equal(deviceStatus(muni, all).reached, true);
+  assert.deepEqual(deviceStatus(muni, all.slice(0, 2)).missing, ['qgis'], '環境が欠ければ未確認');
+  assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, zipSha256: 'b'.repeat(64) }))).reached, false, '作り直す前の ZIP の確認は引き継がない');
+  const failedLater = [...all, ok('excel-mac', { result: 'fail', checkedOn: '2026-12-23' })];
+  assert.deepEqual(deviceStatus(muni, failedLater).failed, ['excel-mac'], '同じ環境は最後の記録を採る');
+  const fixedLater = [...failedLater, ok('excel-mac', { checkedOn: '2026-12-24' })];
+  assert.equal(deviceStatus(muni, fixedLater).reached, true);
+  assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, subjectId: 'P-02' }))).reached, false, '別の商品の記録は使わない');
+  assert.equal(deviceStatus(null, all).reached, false);
 });

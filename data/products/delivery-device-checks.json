@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "description": "納品候補の実機確認の記録。人が確認して書く (1 行 = 1 候補 × 1 環境 × 1 回)。zipSha256 は data/products/delivery-candidates.json の zip.sha256 と同じ値。手順は .local/data-packs/_candidates/<revision>/DEVICE-CHECK.md",
+  "checks": []
+}

@@ -5,7 +5,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { datasetDir, datasetPath } from "../../../../../config/datasets.mjs";
-import { acceptanceFailures, buildMatrix, buildPopulation, diffBaseline, evaluateCandidates, summarizePhases } from "./data-pack-rollout.mjs";
+import { acceptanceFailures, buildMatrix, deviceStatus, buildPopulation, diffBaseline, evaluateCandidates, summarizePhases } from "./data-pack-rollout.mjs";
 import { measureProducts } from "./data-pack-measure.mjs";
 
 /** 採算の目安に使う運営者の時間単価 (仮定値。2026-12-21 の実行計画「採算の目安」と同じ) */
@@ -28,6 +28,7 @@ export function loadRolloutInputs(root) {
     rolloutEvidence: maybe(datasetPath("products.rollout-evidence"), {}),
     guidance: maybe(datasetPath("products.ranking-guidance"), { pilots: [] }),
     deliveries: maybe(datasetPath("products.delivery-candidates"), { candidates: [] }),
+    deviceChecks: maybe(datasetPath("products.delivery-device-checks"), { checks: [] }).checks,
     soldDeliveries: soldDeliveries(maybe(datasetPath("products.note-pack-deliveries"), { packs: {} }), dir("products.landing-evidence")),
     measurementInputs: loadMeasurementInputs(root, maybe, read),
   };
@@ -74,13 +75,14 @@ export function buildRollout(inputs) {
   const matrix = buildMatrix({
     population,
     strategy: inputs.strategy,
-    sources: { designs: inputs.designs, evidence: inputs.rolloutEvidence, guidance: inputs.guidance, candidates, measurement: measurement.products, deliveries: inputs.deliveries, soldDeliveries: inputs.soldDeliveries },
+    sources: { designs: inputs.designs, evidence: inputs.rolloutEvidence, guidance: inputs.guidance, candidates, measurement: measurement.products, deliveries: inputs.deliveries, soldDeliveries: inputs.soldDeliveries, deviceChecks: inputs.deviceChecks },
     hourlyYen: ASSUMED_HOURLY_YEN,
   });
   const candidateRows = evaluateCandidates({ candidates, evidence: inputs.rolloutEvidence }).map((c) => {
     const d = (inputs.deliveries?.candidates ?? []).find((x) => x.subjectId === c.id);
     const pz = candidates.find((x) => x.id === c.id)?.productization ?? null;
-    return { ...c, delivery: d ? { version: d.candidateVersion, passed: d.passed, checks: d.checks, files: d.files.length, status: d.status } : null,
+    const dev = d ? deviceStatus(d, inputs.deviceChecks) : null;
+    return { ...c, delivery: d ? { version: d.candidateVersion, passed: d.passed, checks: d.checks, files: d.files.length, status: d.status, device: dev.basis, deviceVerified: dev.reached } : null,
       productization: pz ? { title: pz.title, buyer: pz.buyer, priceYenProposal: pz.priceYenProposal, netPerSaleYen: pz.netPerSaleYen, requiredSales: pz.requiredSales, recommendation: pz.recommendation } : null };
   });
   const baselineDiff = diffBaseline({ rows: population.rows, candidates });

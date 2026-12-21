@@ -21,15 +21,16 @@ import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectu
 import { verifyDeliveryCandidate, type CandidateFile, type DeliveryCandidate } from "../../../packages/product-factory/src/build/delivery-candidate";
 
 const ROOT = path.resolve(__dirname, "../../..");
-const { values: args } = parseArgs({ options: { revision: { type: "string" }, only: { type: "string" } } });
-const revision = args.revision ?? "";
-if (!/^candidate-\d{8}T\d{4}Z$/.test(revision)) throw new Error("--revision candidate-YYYYMMDDTHHMMZ が要る");
+const { values: args } = parseArgs({ options: { revision: { type: "string" }, only: { type: "string" }, "checklist-only": { type: "boolean" } } });
+const CHECKLIST_ONLY = Boolean(args["checklist-only"]);
+const revision = CHECKLIST_ONLY ? "" : args.revision ?? "";
+if (!CHECKLIST_ONLY && !/^candidate-\d{8}T\d{4}Z$/.test(revision)) throw new Error("--revision candidate-YYYYMMDDTHHMMZ が要る (手順書だけを作り直すときは --checklist-only)");
 const only = args.only ? new Set(args.only.split(",")) : null;
 const commonDir = execFileSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], { cwd: ROOT, encoding: "utf8" }).trim();
 const BASE = path.dirname(commonDir);
 const PACKS = path.join(BASE, ".local/data-packs");
 const OUT = path.join(PACKS, "_candidates", revision);
-if (fs.existsSync(OUT)) throw new Error(`同じ revision が既にある (上書きしない): ${OUT}`);
+if (!CHECKLIST_ONLY && fs.existsSync(OUT)) throw new Error(`同じ revision が既にある (上書きしない): ${OUT}`);
 const sha = (b: Buffer | string) => createHash("sha256").update(b).digest("hex");
 const readJson = (rel: string) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8"));
 const ZIP_DATE = new Date("2026-12-21T00:00:00Z"); // ZIP 内の日時を固定し、同じ入力から同じ SHA を作る
@@ -247,7 +248,65 @@ async function packCross(id: string, name: string): Promise<{ candidate: Deliver
   return { candidate, zip, extra: { lineage: lineage.map((l) => ({ productId: l.productId, version: l.version, metricKey: l.metricKey, year: l.year })), title: name } };
 }
 
+/**
+ * 実機確認の手順書 (DEVICE-CHECK.md) を台帳の候補から作る。手順は試作の READINESS.md (候補に入れた Excel と同じバイト) から写す。
+ * 結果は data/products/delivery-device-checks.json に 1 候補 × 1 環境で書く (ZIP の SHA で結ぶ)。
+ */
+function writeDeviceChecklist() {
+  const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("products.delivery-candidates")), "utf8")) as { revision: string; candidates: (DeliveryCandidate & { kind: string; title?: string })[] };
+  const dir = path.join(PACKS, "_candidates", ledger.revision);
+  const envName: Record<string, string> = { "excel-win": "Excel 365 (Windows)", "excel-mac": "Excel 365 (Mac)", powerpoint: "PowerPoint 365", qgis: "QGIS" };
+  const envs = (c: DeliveryCandidate) => {
+    const added = c.files.filter((f) => f.origin === "added").map((f) => f.path);
+    return [...(added.some((p) => p.endsWith(".xlsx")) ? ["excel-win", "excel-mac"] : []), ...(added.some((p) => p.endsWith(".svg")) ? ["powerpoint"] : []), ...(added.some((p) => /(^|\/)gis\//.test(p)) ? ["qgis"] : [])];
+  };
+  const steps = (id: string) => {
+    const f = path.join(PACKS, "_prototypes", id, "READINESS.md");
+    if (!fs.existsSync(f)) return ["(試作の READINESS.md が無い)"];
+    const t = fs.readFileSync(f, "utf8");
+    const m = t.match(/手順 \(最短 5 分\):\n\n([\s\S]*?)\n\n## /);
+    if (m) return m[1].split("\n");
+    const table = t.match(/## 実機確認[^\n]*\n\n([\s\S]*?)\n\n## /);
+    return table ? table[1].split("\n") : ["(手順を読み取れない)"];
+  };
+  const lines = [
+    `# 実機確認の手順 (${ledger.revision})`, "",
+    "販売添付を差し替える前に、候補の ZIP を各環境で開いて確かめる。Mac (この環境) には Excel・PowerPoint・QGIS が無いので、確認できる PC で行う。",
+    "",
+    "## 進め方", "",
+    "1. 下の表の ZIP を、確認する PC にコピーして展開する (ファイルは非公開。共有ドライブや公開の場所に置かない)。",
+    "2. 商品ごとの手順に沿って開き、期待値どおりかを見る。Excel は Windows と Mac の両方、P-11 は PowerPoint、MUNI は QGIS も見る。",
+    "3. 結果を `data/products/delivery-device-checks.json` の checks に 1 環境 1 行で足す (下の書き方)。会話で結果を伝えれば Claude が書く。",
+    "4. 管理画面 /product/ledger#sales-stages で、その商品の納品候補の「実機確認済み」が済になる。ZIP を作り直すと SHA が変わり、確認はやり直しになる。",
+    "",
+    "## 対象", "",
+    "| 候補 | ZIP | SHA-256 (先頭 12 桁) | 確認する環境 |",
+    "|---|---|---|---|",
+    ...ledger.candidates.map((c) => `| ${c.subjectId} | ${path.basename(c.zip.path)} | ${c.zip.sha256.slice(0, 12)} | ${envs(c).map((e) => envName[e]).join("・")} |`),
+    "",
+    "## 記録の書き方", "",
+    "```json",
+    `{ "subjectId": "P-01", "zipSha256": "<表の ZIP の SHA-256 全桁>", "environment": "excel-win", "result": "pass", "checkedOn": "YYYY-MM-DD", "checkedBy": "owner", "version": "Microsoft 365 バージョン …", "notes": "" }`,
+    "```", "",
+    "environment は excel-win / excel-mac / powerpoint / qgis。期待と違ったら result を fail にし、notes に何が違ったかを書く。", "",
+    "## 商品ごとの手順", "",
+  ];
+  for (const c of ledger.candidates) {
+    lines.push(`### ${c.subjectId}${c.title ? ` ${c.title}` : ""}`, "", `- ZIP: \`${path.basename(c.zip.path)}\` (SHA-256 \`${c.zip.sha256}\`)`);
+    const xlsx = c.files.find((f) => f.origin === "added" && f.path.endsWith(".xlsx"));
+    if (xlsx) lines.push(`- 開くファイル: \`${xlsx.path}\``);
+    const guide = c.files.find((f) => f.origin === "added" && /figure-guide\.md$/.test(f.path));
+    lines.push("", ...steps(c.subjectId).map((l) => (guide ? l.replace(/guide\.md/g, guide.path) : l)));
+    if (c.subjectId === "MUNI-MANUFACTURING") lines.push("", "QGIS: ZIP の `gis/join-guide.md` の手順 1〜5 で、同梱の境界 (municipalities_r2census_boundary.geojson) に `gis/join-table.csv` を結合する。期待は「結合」1,719 件・値なし 0 件で、東京都特別区部 (13100) が 1 つの形として塗られること。");
+    lines.push("");
+  }
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "DEVICE-CHECK.md"), `${lines.join("\n")}\n`);
+  console.log(`手順書: ${path.relative(BASE, path.join(dir, "DEVICE-CHECK.md"))}`);
+}
+
 async function main() {
+  if (CHECKLIST_ONLY) { writeDeviceChecklist(); return; }
   fs.mkdirSync(OUT, { recursive: true });
   const revisionTargets = [...Object.keys(deliveries), "MUNI-MANUFACTURING"].sort();
   const crossTargets: [string, string][] = [["DC-03", "出店候補県の比較"], ["DC-04", "工場立地の下調べ"], ["DC-05", "高齢者施設の地域比較"], ["DC-06", "県勢の現況比較"]];
@@ -276,7 +335,7 @@ async function main() {
     const ledger = { description: "販売用の納品候補 ZIP の検査記録。build-data-pack-deliveries.ts が ZIP を展開して読み直して書く。実体は .local/data-packs/_candidates/<revision>/ (非公開)。手で書かない", ...report };
     fs.writeFileSync(path.join(ROOT, datasetPath("products.delivery-candidates")), `${JSON.stringify(ledger, null, 2)}\n`);
   }
-  if (!only) writeRevisionDrafts(rows);
+  if (!only) { writeRevisionDrafts(rows); writeDeviceChecklist(); }
   if (rows.some((r) => !r.passed)) process.exitCode = 1;
 }
 

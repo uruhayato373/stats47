@@ -31,7 +31,7 @@ export type Rollout = {
   asOf: string;
   matrix: RolloutRow[];
   phases: { id: string; name: string; total: number; counts: Record<RolloutStatus, number>; incompleteIds: string[] }[];
-  candidateRows: { id: string; name: string; form: string; verdictLabel: string | null; reason: string | null; reopen: string | null; status: RolloutCell; delivery: { version: string; passed: boolean; checks: number; files: number; status: string } | null; productization: { title: string; buyer: string; priceYenProposal: number; netPerSaleYen: number; requiredSales: number | null; recommendation: string } | null }[];
+  candidateRows: { id: string; name: string; form: string; verdictLabel: string | null; reason: string | null; reopen: string | null; status: RolloutCell; delivery: { version: string; passed: boolean; checks: number; files: number; status: string; device: string; deviceVerified: boolean } | null; productization: { title: string; buyer: string; priceYenProposal: number; netPerSaleYen: number; requiredSales: number | null; recommendation: string } | null }[];
   baselineDiff: { addedProducts: string[]; removedProducts: string[]; addedCandidates: string[]; removedCandidates: string[] };
   population: { anomalies: { kind: string; ref: string; reason: string }[] };
   measurement: { week: string | null; products: { productId: string; I: number | null; C: number | null; CI: number | null; B: number | null; O: number | null; OB: number | null; units: number | null; salesCoverage: string; byCta: Record<string, { B: number | null; O: number | null; rate: number | null }> }[] };

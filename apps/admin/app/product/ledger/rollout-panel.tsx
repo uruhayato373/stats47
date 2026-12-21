@@ -125,7 +125,7 @@ export function RolloutPanel() {
               <Cell nowrap>{c.form}</Cell>
               <Cell nowrap>{c.verdictLabel ?? "未記録"}</Cell>
               <Cell><StatusBadge tone={TONE[c.status.status]}>{LABEL[c.status.status]}</StatusBadge><div className="text-muted-foreground">{c.status.basis}</div></Cell>
-              <Cell>{c.delivery ? <><StatusBadge tone={c.delivery.passed ? "info" : "bad"}>{c.delivery.passed ? "納品物完成・実機確認待ち" : "検査不合格"}</StatusBadge><div className="text-muted-foreground">{c.delivery.version}・{c.delivery.files} ファイル・検査 {c.delivery.checks} 件</div></> : "—"}</Cell>
+              <Cell>{c.delivery ? <><StatusBadge tone={!c.delivery.passed ? "bad" : c.delivery.deviceVerified ? "good" : "info"}>{!c.delivery.passed ? "検査不合格" : c.delivery.deviceVerified ? "実機確認済み" : "納品物完成・実機確認待ち"}</StatusBadge><div className="text-muted-foreground">{c.delivery.device}</div><div className="text-muted-foreground">{c.delivery.version}・{c.delivery.files} ファイル・検査 {c.delivery.checks} 件</div></> : "—"}</Cell>
               <Cell>{c.productization ? <><strong>{c.productization.title}</strong><div className="text-muted-foreground">{c.productization.buyer}・提案価格 ¥{c.productization.priceYenProposal.toLocaleString()} (手取り ¥{c.productization.netPerSaleYen.toLocaleString()})・必要販売数 {c.productization.requiredSales ?? "—"}</div><div>{c.productization.recommendation}</div></> : "—"}</Cell>
               <Cell>{c.reason ?? "—"}</Cell>
               <Cell>{c.reopen ?? "—"}</Cell>
