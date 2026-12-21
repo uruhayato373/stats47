@@ -57,8 +57,29 @@ C28/07のDBFはCP932。N08/21では公式GeoJSONとDBFの備考1件が途中で�
 同梱UTF-8 GMLの関係ID・設置期間・変遷IDを照合して復元する。ZIPのSHAが変われば停止する。
 一般の再デコードや名称からの推測では修復しない。
 
-単体ページの確認状況は `data/geo/source-pages.json`、残作業は
-`.claude/todo/backlog.md` の `GEO-SOURCE-PAGES-01` を参照する。
+### GISの展開順と確認
+
+版・原典・許諾は `geo.ksj-datasets`、公開判定は `geo.ksj-license-policy` に従う。
+各版の提供方法は `geo.source-pages`（`data/geo/source-pages/pages.json` の各行の `rollout`）で決める。
+登録済みの `data/geo/source-pages.json` はローカル表示の監査結果で、公開許可やタスクの正本には使わない。
+
+1. `npm run geo:rollout` で公開候補との全件一致、版、配布条件を照合し、作業別のID一覧を得る。
+   `-- --wave=1` で第1段階、`-- --id=A52` で単一データに絞る。
+   wave は点、地域別、面、需要確認、Web優先、局所表示の順。権利と形状の点検は段階を問わず配布前に済ませる。
+2. `rights` の source は原典参照、review は台帳との不一致、conditions は個別条件あり。
+   viewport は同じ版の点で、原典を照合した verified-cc、確認日、名称の属性が揃い、構造化データの配布が許されるときだけ有効。
+   planned と web-only はダウンロードを付けない。会員向け同梱は別に確認する。
+3. `geometry` の repair は原典照合待ち。判定を変える前に全対象区画の地物、穴、ID、属性を確認する。
+   同じ順序・範囲の原典GeoJSONと現行の単一TopoJSONは
+   `npm run geo:verify-area-repair -- --id A52 --source /tmp/source.geojson --current /tmp/current.topojson --datum jgd`
+   で再変換を試し、件数とSHAを記録できる。測地系は原典に合わせる。分割や並び替えがある場合は識別子で別途照合する。
+   この検査は書き込まない。R2の既存GIS正本の差し替えは対象と復元方法を明示し、承認後にCIで扱う。
+4. `npm run geo:rollout -- --local=http://127.0.0.1:3000 --render` でモバイル幅の代表区画とHTMLを確認する。
+   公開後は `npm run geo:rollout -- --production --render`。HTMLだけなら `--render` を省く。
+   一部表示は修復待ちとして残る。failed は巡回の失敗数で、除外ゼロを表さない。
+5. 作業の期日・保留・完了はバックログにだけ記録する。出力のカードIDで `npm run backlog -- show <ID>` を開き、
+   対象版・再現コマンド・検査結果を observe で追記する。閉じる前に各カードの完了条件を確認する。
+   端末試験、会員記事の確認、検索流入の評価はHTMLの巡回では完了しない。
 
 ### 単体GISのカード画像
 

@@ -22,6 +22,7 @@ import {
 } from '../lib/geo-source-initial-asset';
 
 import type { GeoSourceItem } from '../lib/geo-source-catalog';
+import type { PointExport } from '../lib/geo-source-publication';
 import type { GeoSourceField } from '@stats47/data-configs/geo';
 import type { KsjAttributeClassification } from '@stats47/gis/mlit-ksj/classifications';
 const SourceMap = dynamic(
@@ -41,9 +42,11 @@ const subscribe = () => () => {};
 export function GeoSourceExplorer({
   item,
   fields = [],
+  pointExport,
   classification = null,
 }: {
   item: GeoSourceItem;
+  pointExport?: PointExport;
   fields?: GeoSourceField[];
   /** 区分の台帳 (サーバーで dataId から引いて渡す)。あれば地図を色分けする */
   classification?: KsjAttributeClassification | null;
@@ -65,6 +68,7 @@ export function GeoSourceExplorer({
   const [opened, setOpened] = useState<number | typeof ALL_ASSETS | null>(
     combinedView ? ALL_ASSETS : initialIndex
   );
+  const [example, setExample] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [page, setPage] = useState(Math.floor((initialIndex ?? 0) / 100));
   const filtered = item.assets
@@ -97,6 +101,9 @@ export function GeoSourceExplorer({
       : opened === ALL_ASSETS
         ? item.assets
         : [item.assets[opened]];
+  const exportConfig = pointExport?.id === item.dataId && pointExport.version === item.version ? pointExport : undefined;
+  const exampleIndex = exportConfig?.cityField
+    ? item.assets.findIndex(asset => /\/(?:13|national)\.topojson$/.test(asset.key)) : -1;
   const showSelection = item.assets.length > 1 || initialIndex === null;
   return (
     <SurfaceCard
@@ -196,6 +203,7 @@ export function GeoSourceExplorer({
             className="min-h-11"
             onClick={() => {
               if (!selection) return;
+              setExample(false);
               setOpened(allSelected ? ALL_ASSETS : selection.index);
               setAttempt((n) => n + 1);
             }}
@@ -203,6 +211,15 @@ export function GeoSourceExplorer({
             選んだ区画を地図で見る
           </Button>
         </ContentDisclosure>
+      )}
+      {exampleIndex >= 0 && (
+        <Button variant="outline" className="min-h-11" onClick={() => {
+          setExample(!example);
+          setOpened(example ? initialIndex : exampleIndex);
+          setAttempt(n => n + 1);
+        }}>
+          {example ? '通常の地図に戻る' : '八王子市だけで試す'}
+        </Button>
       )}
       {opened !== null && (
         <SourceMap
@@ -212,8 +229,10 @@ export function GeoSourceExplorer({
               `/api/geo/source/${item.dataId}/${item.assets.indexOf(asset)}?file=${encodeURIComponent(asset.key)}`
           )}
           combinedView={opened === ALL_ASSETS ? combinedView : null}
+          pointExport={exportConfig}
+          cityField={example ? exportConfig?.cityField : undefined}
           label={
-            opened === ALL_ASSETS && combinedView
+            example ? '八王子市（市区町村コード13201）' : opened === ALL_ASSETS && combinedView
               ? combinedView.label
               : openedAssets[0].label
           }

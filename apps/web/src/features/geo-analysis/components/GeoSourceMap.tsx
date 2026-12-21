@@ -24,8 +24,11 @@ import {
   GEO_BASEMAP_SHORELINE_ATTRIBUTION,
 } from '@/components/charts/leaflet-basemap';
 
+import { trackGeoSource } from '@/lib/analytics/events';
+
 import { fitGeoSourceBounds } from '../lib/fit-geo-source-bounds';
 import { GEO_MAP_COLORS } from '../lib/geo-map.palette';
+import { buildPointKml, pointExportIssue } from '../lib/geo-point-kml';
 import {
   formatGeoSourceProperty,
   visibleGeoSourceFields,
@@ -34,6 +37,7 @@ import { resolveCssColor } from '../lib/resolve-css-color';
 
 
 import type { GeoSourceCombinedView } from '../lib/geo-source-initial-asset';
+import type { PointExport } from '../lib/geo-source-publication';
 import type { GeoSourceField } from '@stats47/data-configs/geo';
 import type { FeatureCollection } from 'geojson';
 
@@ -42,6 +46,8 @@ type MapStatus =
       total: number;
       matched: number;
       displayed: number;
+      excluded: number;
+      collection: FeatureCollection;
     }
   | { error: string }
   | null;
@@ -64,6 +70,7 @@ function SourceContent({
   classification,
   hiddenCodes,
   onBounds,
+  cityField,
   onStatus,
 }: {
   urls: readonly string[];
@@ -72,6 +79,7 @@ function SourceContent({
   classification: KsjAttributeClassification | null;
   hiddenCodes: ReadonlySet<string>;
   onBounds: (bounds: L.LatLngBoundsExpression) => void;
+  cityField?: string;
   onStatus: (status: MapStatus) => void;
 }) {
   const map = useMap();
@@ -101,7 +109,7 @@ function SourceContent({
       bounds: [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()],
     });
   };
-  useMapEvents({ moveend: sendView });
+  useMapEvents({ movestart: () => onStatus(null), moveend: sendView });
   useEffect(() => {
     const instance = new Worker(
       new URL('../lib/geo-source-worker.ts', import.meta.url)
@@ -143,6 +151,8 @@ function SourceContent({
           total: data.total,
           matched: data.matched,
           displayed: data.collection.features.length,
+          excluded: data.excluded,
+          collection: data.collection,
         });
       }
       if (data.type === 'error') onStatus({ error: data.message });
@@ -152,7 +162,7 @@ function SourceContent({
         error:
           '地図を処理できませんでした。ページを再読み込みし、別の配布区画でもお試しください。',
       });
-    instance.postMessage({ type: 'load', urls, maxVisible: combinedView?.maxVisible });
+    instance.postMessage({ type: 'load', urls, cityField, maxVisible: combinedView?.maxVisible });
     return () => {
       resizeObserver.disconnect();
       instance.terminate();
@@ -225,11 +235,15 @@ function SourceContent({
 }
 export function GeoSourceMap({
   urls,
+  pointExport,
+  cityField,
   combinedView = null,
   label,
   fields = [],
   classification = null,
 }: {
+  pointExport?: PointExport;
+  cityField?: string;
   /** 描く配布ファイル。ふだんは 1 つ、まとめて見る表示では全ファイル */
   urls: readonly string[];
   /** 全ファイルをまとめて描くときの範囲と上限 */
@@ -250,6 +264,35 @@ export function GeoSourceMap({
   const map = useRef<L.Map | null>(null);
   const [bounds, setBounds] = useState<L.LatLngBoundsExpression | null>(null);
   const [status, setStatus] = useState<MapStatus>(null);
+  const [saveError, setSaveError] = useState('');
+  const tracked = useRef(false);
+  const view = status && 'collection' in status ? status : null;
+  useEffect(() => {
+    if (view?.total && pointExport && !tracked.current) {
+      tracked.current = true;
+      trackGeoSource('view', pointExport.id, pointExport.version, Boolean(cityField));
+    }
+  }, [view, pointExport, cityField]);
+  const points = pointExport && view ? view.collection.features.filter(f => {
+    if (!classification || !hiddenCodes.size) return true;
+    return !hiddenCodes.has(classifyKsjFeature(classification, f.properties)?.code ?? KSJ_UNCLASSIFIED_KEY);
+  }) : [];
+  const issue = view && pointExportIssue(view.matched, view.displayed, points.length);
+  const save = () => {
+    if (!pointExport || !view || issue) return;
+    try {
+      const kml = buildPointKml(pointExport, fields, points, view.matched, view.displayed, view.excluded);
+      const link = document.createElement('a');
+      const url = URL.createObjectURL(new Blob([kml], { type: 'application/vnd.google-earth.kml+xml' }));
+      link.href = url;
+      link.download = `${pointExport.id}-${pointExport.version}-${cityField ? '13201' : 'map'}.kml`;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      trackGeoSource('download', pointExport.id, pointExport.version, Boolean(cityField));
+    } catch (e) {
+      setSaveError(e instanceof Error ? e.message : 'KMLを作成できませんでした。');
+    }
+  };
   const error = status && 'error' in status ? status.error : '';
   return (
     <div className="space-y-2">
@@ -292,7 +335,8 @@ export function GeoSourceMap({
             classification={classification}
             hiddenCodes={hiddenCodes}
             onBounds={setBounds}
-            onStatus={setStatus}
+            cityField={cityField}
+            onStatus={next => { setSaveError(''); setStatus(next); }}
           />
         </MapContainer>
       </div>
@@ -307,7 +351,7 @@ export function GeoSourceMap({
             { key: KSJ_UNCLASSIFIED_KEY, label: '区分のない地物', color: KSJ_UNCLASSIFIED_COLOR },
           ]}
           hiddenKeys={hiddenCodes}
-          onToggle={toggleClass}
+          onToggle={code => { setSaveError(''); toggleClass(code); }}
         />
       )}
       <p
@@ -320,6 +364,17 @@ export function GeoSourceMap({
             : 'total' in status &&
               `区画内 ${status.total.toLocaleString('ja-JP')}地物／表示対象候補 ${status.matched.toLocaleString('ja-JP')}地物${status.matched > status.displayed ? `。うち${status.displayed}地物を表示中。拡大すると表示対象を絞れます。` : classification ? '。地物をタップして属性を確認。' : '。青い地物をタップして属性を確認。'}`)}
       </p>
+      {view && view.excluded > 0 && (
+        <p role="alert" className="text-sm">元の{(view.total + view.excluded).toLocaleString('ja-JP')}件のうち、形状を確認できない{view.excluded.toLocaleString('ja-JP')}件を除いています。表示のない場所も原典で確認してください。</p>
+      )}
+      {pointExport && view && (
+        <div className="space-y-2">
+          <Button type="button" variant="outline" className="min-h-11" disabled={Boolean(issue)} onClick={save}>
+            {issue ? '表示範囲のKMLを保存' : `表示範囲の${points.length.toLocaleString('ja-JP')}件をKMLで保存`}
+          </Button>
+          <p role="status" className="text-sm">{saveError || issue || `選択した区画で、画面内の${({ point: '地点', line: '線', area: '区域', mixed: '地点・区域' } as const)[pointExport.shape]}と属性を保存します。${view.excluded ? '形状を確認できない地物は含みません。' : ''}パソコンのGoogleマイマップで「インポート」を選び、保存したファイルを開いてください。`}</p>
+        </div>
+      )}
       <p className="text-xs leading-relaxed text-muted-foreground">
         {GEO_BASEMAP_SHORELINE_ATTRIBUTION}
       </p>

@@ -1,10 +1,13 @@
 // @vitest-environment node
+import { feature } from "topojson-client";
 import { describe, expect, it } from "vitest";
 
+import bundled from "../../../../../../packages/visualization/src/server/prefecture-topology.generated.json";
 import { buildMapGeoJson, buildMapKml, MAP_BOUNDARY_ATTRIBUTION } from "../build-map-download";
 
 import type { RankingValue } from "@stats47/ranking";
 import type { Feature } from "geojson";
+import type { Topology, GeometryCollection } from "topojson-specification";
 
 
 const square = (x: number): Feature => ({
@@ -31,6 +34,21 @@ const values: RankingValue[] = [
 const meta = { rankingKey: "total-population", pageUrl: "https://stats47.jp/ranking/total-population" };
 
 describe("build-map-download", () => {
+  it("実境界47県で島と穴の数を保ち、全国概観のKMLだけを4万点以内に収める", () => {
+    const topology = bundled as unknown as Topology;
+    const input = { features: feature(topology, topology.objects.pref as GeometryCollection).features, values, meta };
+    const geo = buildMapGeoJson(input);
+    const kml = buildMapKml(input);
+    expect(kml.match(/<Placemark>/g)).toHaveLength(47);
+    expect(kml.match(/<Polygon>/g)).toHaveLength(geo.features.flatMap(f => f.geometry.coordinates).length);
+    const rings = geo.features.flatMap(f => f.geometry.coordinates.flat());
+    const exported = [...kml.matchAll(/<coordinates>([^<]+)<\/coordinates>/g)];
+    expect(exported).toHaveLength(rings.length);
+    expect(rings.flat().length).toBeGreaterThan(50000);
+    expect(exported.reduce((n,m) => n + m[1].split(" ").length, 0)).toBeLessThanOrEqual(40000);
+    expect(Buffer.byteLength(kml)).toBeLessThan(4000000);
+    expect(kml).toContain("14,000,000 人");
+  });
   it("最新年の値だけを県コードで境界に結合し、値の無い県は null にする", () => {
     const geo = buildMapGeoJson({ features, values, meta });
     const byName = Object.fromEntries(geo.features.map((f) => [f.properties?.prefName, f.properties]));

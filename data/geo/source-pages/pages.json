@@ -3,6 +3,17 @@
     {
       "dataId": "G04-a",
       "version": "11",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-legacy",
+        "geometry": "area",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04a_001"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "1kmメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
       "period": "2011年度整備。主な標高の原資料は2009年5月1日時点（北方領土は2008年3月31日時点）。",
@@ -44,6 +55,16 @@
     {
       "dataId": "L01",
       "version": "26",
+      "rollout": {
+        "wave": 1,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "nameField": "L01_025",
+        "cityField": "L01_001",
+        "reviewedVersion": "26",
+        "reviewedAt": "2026-12-21"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2026年1月1日時点の標準地の地価公示価格を、地点と属性から確認できます。",
       "period": "2026年1月1日時点の価格。",
@@ -83,6 +104,18 @@
     {
       "dataId": "L02",
       "version": "25",
+      "rollout": {
+        "wave": 2,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "L02_022",
+        "cityField": "L02_020"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2025年7月1日時点の基準地の調査価格を、用途や所在地と併せて確認できます。",
       "period": "2025年7月1日時点の価格。",
@@ -112,6 +145,10 @@
           "key": "L02_007",
           "unit": "%",
           "description": "継続する基準地の前年価格に対する変化。"
+        },
+        {
+          "key": "L02_022",
+          "description": "基準地の所在地（地番）。"
         }
       ],
       "relatedIds": [
@@ -123,7 +160,17 @@
     {
       "dataId": "L03-a",
       "version": "21",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-cc",
+        "geometry": "check",
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "2021年度のオープンデータを、政府標準利用規約準拠版の互換条項に従いCC BY 4.0で利用しています。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "1kmメッシュの中に、田・森林・建物用地などがそれぞれどれだけあるかを面積で確認できます。",
       "period": "データ基準年度2021年度。配布・更新年度とは区別します。",
       "coverage": "2021年度版として収録された地域の1kmメッシュ。原典の整備範囲を確認してください。",
@@ -165,6 +212,31 @@
     {
       "dataId": "W09",
       "version": "05",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "W09/W09-05/W09-05_GML.zip",
+            "sha256": "e5d0f1bc77427c8c44a855ff361d3b9d94b76fe3c5e31a423ab9abc570950787",
+            "files": [
+              {
+                "file": "national.topojson",
+                "hash": "aacb41ca179cea662a5724cc22f94a7e78219385a7f1bddb438bbc071fd00994",
+                "bytes": 3459919
+              }
+            ]
+          }
+        ],
+        "repairVersion": "05",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "05",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "W09_001"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "湖や貯水池の形と広がりを確認し、湖沼名や収録されている水深情報を調べられます。",
       "period": "2005年9月1日時点を基準に整備。原資料の作成年は資料ごとに異なります。",
@@ -198,6 +270,31 @@
     {
       "dataId": "A45",
       "version": "19",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A45/A45-19/A45-19_13_GML.zip",
+            "sha256": "3ff33ea5f846e22fbb814f67e7f27d96a60c4cff01fa5e6614502a0b34eb2b95",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "72731720c82a70a50edd9c1e145156a0749d23218b7930a27e0aa8d20cc3f254",
+                "bytes": 1706887
+              }
+            ]
+          }
+        ],
+        "repairVersion": "19",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "19",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A45_013"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "国有林野を管理する小班ごとの区画と、管理署・国有林名などの属性を確認できます。",
       "period": "2019年度整備。原資料は2018年4月1日時点。",
@@ -236,7 +333,76 @@
     {
       "dataId": "A54",
       "version": "23",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A54/A54-23/A54-23_GEOJSON.zip",
+            "sha256": "a077caec8b9b7e04561c17970c07ca56f9e3c3c31097b4593854c01c25bcd37a",
+            "files": [
+              {
+                "file": "national/data-001.topojson",
+                "hash": "e33a0e2aae071044135488eb7e3a9901d803b2954f752a5bd5afbe452b068d0b",
+                "bytes": 5636372
+              },
+              {
+                "file": "national/data-002.topojson",
+                "hash": "0fe786ed9cb3675a49f33add04a5530c1238c58956a5b5c994c195b425f4886f",
+                "bytes": 2959066
+              },
+              {
+                "file": "national/data-003.topojson",
+                "hash": "0c23e48fafd3a7c433ad171b9b57ec0282646408e35ac19bf7ff05be352d8bc2",
+                "bytes": 2665423
+              },
+              {
+                "file": "national/data-004.topojson",
+                "hash": "bab9036c86dd3c1e4fbd1c03542a603df7c30d0807f0fe1ed5766a3b8cfbe426",
+                "bytes": 1658948
+              },
+              {
+                "file": "national/data-005.topojson",
+                "hash": "abb1ad9f67026e92c96dcb41efef63b092abb93ecdd608683e42be9c8c88c712",
+                "bytes": 5844948
+              },
+              {
+                "file": "national/data-006.topojson",
+                "hash": "f8cbaede475857773000c5380b683f4d58a4f0017d246bd8abe78d68705a8f2c",
+                "bytes": 4139893
+              },
+              {
+                "file": "national/data-007.topojson",
+                "hash": "f8e952e7d0ae1e9d5535b56ee4057ef2dae3897d5e9d863377dc6e41fefb5000",
+                "bytes": 5192774
+              },
+              {
+                "file": "national/data-008.topojson",
+                "hash": "c9e7efe4a05f93924c1c6b64650fc4c63bc0bc0ed726fb164e388087f3b5827d",
+                "bytes": 4940645
+              },
+              {
+                "file": "national/data-009.topojson",
+                "hash": "4aea905af35ebb2af4f6215492beb02826960fedcc9ddaecbd1913b3653ef4cc",
+                "bytes": 4818590
+              },
+              {
+                "file": "national/data-010.topojson",
+                "hash": "5a79e1ecd79e058fb31f3219c8460cf0e1f09d3b02a210869c9a3a0bd0d278de",
+                "bytes": 4333178
+              }
+            ]
+          }
+        ],
+        "repairVersion": "23",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "23",
+        "delivery": "web-only",
+        "basis": "安全性を確認する対象の参考表示です。個別の土地の安全性を示しません。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "大規模盛土造成地のおおよその範囲と、谷埋め型・腹付け型などの区分を確認できます。",
       "period": "2023年3月31日時点。",
       "coverage": "自治体の資料を国土交通省が集約した造成地の範囲。",
@@ -270,6 +436,17 @@
     {
       "dataId": "G04-c",
       "version": "11",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-legacy",
+        "geometry": "area",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04c_001"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "500mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
       "period": "2011年度整備。主な標高の原資料は2009年5月1日時点（北方領土は2008年3月31日時点）。",
@@ -311,6 +488,17 @@
     {
       "dataId": "G04-d",
       "version": "11",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-legacy",
+        "geometry": "area",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04d_001"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "250mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
       "period": "2011年度整備。主な標高の原資料は2009年5月1日時点（北方領土は2008年3月31日時点）。",
@@ -352,6 +540,30 @@
     {
       "dataId": "G08",
       "version": "15",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "G08/G08-15/G08-15_13_GML.zip",
+            "sha256": "c1cce92038905c556042fe94a8feff3cbf3092eb9a6cdda032a7f0e1258a80bb",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "cf06867ace17b8872e25eb991db073043a69717b7037de9035ad3771211da35a",
+                "bytes": 2205588
+              }
+            ]
+          }
+        ],
+        "repairVersion": "15",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "15",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "周囲より低く排水が難しい低位地帯の範囲を、標高資料から抽出した地図です。",
       "period": "2015年度整備。",
@@ -383,7 +595,18 @@
     {
       "dataId": "L03-b",
       "version": "21",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-cc",
+        "geometry": "area",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "細分メッシュコード"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "100mメッシュごとの土地利用を、田・森林・建物用地などの区分で確認できます。",
       "period": "データ基準年度2021年度。画像の撮影日は区画ごとに確認できます。",
       "coverage": "全国の土地利用を100mメッシュ単位で収録。",
@@ -432,7 +655,18 @@
     {
       "dataId": "L03-b-c",
       "version": "21",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-cc",
+        "geometry": "area",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "詳細メッシュコード"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "三大都市圏の土地利用を、50mメッシュ単位で詳しく確認できます。",
       "period": "データ基準年度2021年度。",
       "coverage": "三大都市圏。全国を同じ範囲で収録したデータではありません。",
@@ -481,7 +715,142 @@
     {
       "dataId": "L03-b-u",
       "version": "21",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "L03-b-u/L03-b-u-21/L03-b-u-21_5339-jgd2011_GML.zip",
+            "sha256": "f53b124d2ae83703db62c42a92d82f7db10886cf11ddb9a9f66afa176a2e4c39",
+            "files": [
+              {
+                "file": "5339-jgd2011/data-001.topojson",
+                "hash": "9dbafb085af11afa484597d254d116caca3d6ef992acc272e20410f3f4065c5e",
+                "bytes": 294232
+              },
+              {
+                "file": "5339-jgd2011/data-002.topojson",
+                "hash": "73cea5ba56e4db019eac8c9541225d4c22f45791198557b2166f01f7b52988bc",
+                "bytes": 292498
+              },
+              {
+                "file": "5339-jgd2011/data-003.topojson",
+                "hash": "c2f5deb2671a1898ef0d2e980d654008f246a4c50020ed5153d48f5d55330e21",
+                "bytes": 290730
+              },
+              {
+                "file": "5339-jgd2011/data-004.topojson",
+                "hash": "5b843ba222e998e8024d8d3175c752ae16632a8b91d2664ca529a0ca962dbcaf",
+                "bytes": 289019
+              },
+              {
+                "file": "5339-jgd2011/data-005.topojson",
+                "hash": "dddd8bc90bb1568aed16da9820bd75a713eb03a1097381fe3bfe936a4481633b",
+                "bytes": 291871
+              },
+              {
+                "file": "5339-jgd2011/data-006.topojson",
+                "hash": "bbe121303de341a54d76c9055f320fa1b9bc185ef6ebd2e23c498ec0d63cd7da",
+                "bytes": 293290
+              },
+              {
+                "file": "5339-jgd2011/data-007.topojson",
+                "hash": "e7433460101adc49d7679ff071acf7f60caa4f64d0996076d0be01500ad44e76",
+                "bytes": 292536
+              },
+              {
+                "file": "5339-jgd2011/data-008.topojson",
+                "hash": "a52b47b38fe4eb89f225966998d9413da40cd74ebd43e60a7bf6bd4791bc2782",
+                "bytes": 292589
+              },
+              {
+                "file": "5339-jgd2011/data-009.topojson",
+                "hash": "ca44a543174a955f1466a6ea7a00ff5cac3910532a46d460fec5a118d34313a1",
+                "bytes": 293752
+              },
+              {
+                "file": "5339-jgd2011/data-010.topojson",
+                "hash": "15217e40641e01d21711c5a12ae5d367573a31b9c9bcde07d5a60a4eba3a736d",
+                "bytes": 293432
+              },
+              {
+                "file": "5339-jgd2011/data-011.topojson",
+                "hash": "ab7858d158cbc870f678e137a6abd24c6d12c0108d66ba36bcfcbeb850b55a1f",
+                "bytes": 294190
+              },
+              {
+                "file": "5339-jgd2011/data-012.topojson",
+                "hash": "ecd132884d460065e1f5b234ae378c34f209bfb72b4accf9d0b02b852cc1d760",
+                "bytes": 291846
+              },
+              {
+                "file": "5339-jgd2011/data-013.topojson",
+                "hash": "22d68cb213ef7de5e5f9dd24aca66efeadae29e1cb47a5d27f91ee491a48ce79",
+                "bytes": 296728
+              },
+              {
+                "file": "5339-jgd2011/data-014.topojson",
+                "hash": "c9334d89326cf190bb5737a2c9d2f8417e037f0d2ab50c1577c7ef79e59bb141",
+                "bytes": 299073
+              },
+              {
+                "file": "5339-jgd2011/data-015.topojson",
+                "hash": "d65697f9cb6c689f4d6fc934e3ced8ebd94d524047a59aaf1440a41a9e813d61",
+                "bytes": 292242
+              },
+              {
+                "file": "5339-jgd2011/data-016.topojson",
+                "hash": "76f072da526d8c85393c6f2ae4282b2a1dba6347998ce06795567248c5853313",
+                "bytes": 287843
+              },
+              {
+                "file": "5339-jgd2011/data-017.topojson",
+                "hash": "7bb21a88149a9fdeb9adb037aa6ecda23291a3f776b8e365f1e72544c0bdd778",
+                "bytes": 293614
+              },
+              {
+                "file": "5339-jgd2011/data-018.topojson",
+                "hash": "c953e5a6316d0188a0ffe0b4f9b90725f6c282f6997ce6d75fff0207d7060e0a",
+                "bytes": 294541
+              },
+              {
+                "file": "5339-jgd2011/data-019.topojson",
+                "hash": "3660965cf31c98f0bb14d2583879552a8f2f74709b05b4e6cec100e3a4429e99",
+                "bytes": 296606
+              },
+              {
+                "file": "5339-jgd2011/data-020.topojson",
+                "hash": "b0bdab6b2e08d96817be1c95d0e75ba9630ba73c14612606eae9736c3e781d4d",
+                "bytes": 291907
+              },
+              {
+                "file": "5339-jgd2011/data-021.topojson",
+                "hash": "2336e19c7fb353b22ded0e75628fb4023dcc148c2e5af067e94611b494c6a623",
+                "bytes": 293998
+              },
+              {
+                "file": "5339-jgd2011/data-022.topojson",
+                "hash": "289378fe34799f1c960be51ac9b4a57ced974e125927c5626a16c3aa67e367ac",
+                "bytes": 293283
+              },
+              {
+                "file": "5339-jgd2011/data-023.topojson",
+                "hash": "b83142923ad815a8aa01ac9d387e23162ecb16b03fa90fed51f2bbf9435b5d7d",
+                "bytes": 290824
+              }
+            ]
+          }
+        ],
+        "repairVersion": "21",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "細分メッシュコード"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "100mメッシュの土地利用を、高層建物・工場・低層建物など都市の用途を含む区分で確認できます。",
       "period": "データ基準年度2021年度。",
       "coverage": "全国の土地利用を、都市の用途を細かく分けた100mメッシュで収録。",
@@ -510,7 +879,32 @@
     {
       "dataId": "A16",
       "version": "20",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 3,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A16/A16-20/A16-20_GML.zip",
+            "sha256": "ebcb2b73ea298a44f8868b6eea6403e8b2f21e0bd454971da67616b1f5eb1e7e",
+            "files": [
+              {
+                "file": "national.topojson",
+                "hash": "bccda1c3ecbcf21edc632396320fa291aef7f861a25b58d4730c1c80011c1aae",
+                "bytes": 2840667
+              }
+            ]
+          }
+        ],
+        "repairVersion": "20",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20",
+        "delivery": "with-credit",
+        "basis": "2020年版は1995年以降の商用可に該当します。旧版に同じ条件を適用できません。",
+        "nameField": "A16_003"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "国勢調査の人口集中地区（DID）の広がりと、地区内の人口・世帯数を確認できます。",
       "period": "2020年国勢調査の人口集中地区。",
       "coverage": "全国の人口集中地区。市区町村ごとに定められた地区を面で収録しています。",
@@ -551,6 +945,31 @@
     {
       "dataId": "A17",
       "version": "17",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A17/A17-17/A17-17_13_GML.zip",
+            "sha256": "9efdfde10276681bcd2e9e3d14c93826a3f1a53d2c24867fe336b3a6fc3f5c5c",
+            "files": [
+              {
+                "file": "13.topojson",
+                "hash": "a31bbe76a6495ea1e8540bb69ae8f861695c8dbc898b86385a5390bd4dddca1c",
+                "bytes": 796183
+              }
+            ]
+          }
+        ],
+        "repairVersion": "17",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "17",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "A17_006"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2017年時点で過疎地域として指定されていた地域を確認できます。",
       "period": "2017年版。過疎地域自立促進特別措置法に基づく当時の指定。",
@@ -596,6 +1015,30 @@
     {
       "dataId": "A22",
       "version": "16",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A22/A22-16/A22-16_03_GML.zip",
+            "sha256": "a5fedcd9f09fc4c44e0e6fc9c76ef3d3eec7b8682abb878b7b7b00bec6c68ceb",
+            "files": [
+              {
+                "file": "03.topojson",
+                "hash": "f9123a9145e4b19da8205462d56b52c21e866a5d59cbdf6bdb803689f61869e9",
+                "bytes": 5987754
+              }
+            ]
+          }
+        ],
+        "repairVersion": "16",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "豪雪地帯・特別豪雪地帯として指定された地域の範囲を確認できます。",
       "period": "2016年度版の指定区域。",
@@ -633,7 +1076,17 @@
     {
       "dataId": "A31b",
       "version": "25",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "check",
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "web-only",
+        "basis": "2025年度の一次メッシュ版です。自治体公表の図と異なる場合があり、東京都では内水等を含む図と浸水範囲が異なることがあります。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "想定最大規模の洪水で、浸水が想定された範囲と浸水深の区分を確認できます。",
       "period": "2025年度版（2026年5月公表）。各河川のシミュレーション作成時点は原典を参照。",
       "coverage": "原典のうち、想定最大規模の浸水深を収録した表示用ファイル。計画規模・継続時間・家屋倒壊の図はこのページの表示対象に含めていません。",
@@ -664,6 +1117,16 @@
     {
       "dataId": "A38",
       "version": "20",
+      "rollout": {
+        "wave": 3,
+        "rights": "verified-cc",
+        "geometry": "check",
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "一次・二次・三次医療圏の区域と名称を確認できます。",
       "period": "2020年度版。人口・面積の基準は医療計画、住民基本台帳など項目ごとに異なります。",
@@ -723,7 +1186,31 @@
     {
       "dataId": "N03",
       "version": "20250101",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "N03/N03-2025/N03-20250101_GML.zip",
+            "sha256": "df20ebf7193e445ef3846b41578068848bb1a79836151cc8c1ec6275cca984a5",
+            "files": [
+              {
+                "file": "N03-20250101_prefecture.01.topojson",
+                "hash": "9dc43d67209d92730b0fcdf310b4c38cb991d79145f8240525e0a2516feeeced",
+                "bytes": 5309152
+              }
+            ]
+          }
+        ],
+        "repairVersion": "20250101",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20250101",
+        "delivery": "web-only",
+        "basis": "国土数値情報の2025年1月版です。境界未定地域を含み、別に加工された行政界の利用条件には適用されません。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "都道府県・市区町村の行政区域と、その名称・行政コードを確認できます。",
       "period": "2025年1月1日時点。",
       "coverage": "全国の行政区域。都道府県単位にまとめたファイルと、市区町村の境界を含むファイルがあります。",
@@ -756,6 +1243,42 @@
     {
       "dataId": "A03",
       "version": "03",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A03/A03-03/A03-03_CHUBU-tky_GML.zip",
+            "sha256": "750eeab56dfb4e543fe138cb7ed61d672f520d72c55b925182097319060e53f9",
+            "files": [
+              {
+                "file": "CHUBU-tky/A03-03_CHUBU-g_ThreeMajorMetroPlanArea.topojson",
+                "hash": "4afa95ed19ba16bcc0ecee87b2c0fbf61b94983e6c5abde13dbf59ae69a77fba",
+                "bytes": 1477471
+              }
+            ]
+          },
+          {
+            "archive": "A03/A03-03/A03-03_KINKI-tky_GML.zip",
+            "sha256": "097f5be0da61b5ad64fbe2d87f6866ce8f5c3be52895cf3de0af6ad29ef5beb8",
+            "files": [
+              {
+                "file": "KINKI-tky/A03-03_KINKI-g_ThreeMajorMetroPlanArea.topojson",
+                "hash": "2a9fd2a395e87c7637abf5e5f0af52b59447d5d4c730a702aa8f1714c36eb396",
+                "bytes": 1222806
+              }
+            ]
+          }
+        ],
+        "repairVersion": "03",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "03",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A03_004"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "首都圏・中部圏・近畿圏の整備に関する法律で定められた計画区域を確認できます。",
       "period": "2003年10月1日時点。",
@@ -793,6 +1316,30 @@
     {
       "dataId": "A09",
       "version": "18",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A09/A09-18/A09-18_13_GML.zip",
+            "sha256": "4740543ca7f5f43f23d52bec83e8d77317545402b54b30a07ed996dea3239b84",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "382f9688d2f7112ed2558db7cb72e00aad05790e1e518dd1294d4b9ee708e3b8",
+                "bytes": 2465407
+              }
+            ]
+          }
+        ],
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "都市地域と、市街化区域・市街化調整区域などの区分を確認できます。",
       "period": "2018年度版。作成時点は2018年1月1日。",
@@ -828,7 +1375,31 @@
     {
       "dataId": "A18",
       "version": "16",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A18/A18-16/A18-16_24_GML.zip",
+            "sha256": "95fa05189389645193fadf22b9a19262075e448fbebe4fd62e56665509ef066a",
+            "files": [
+              {
+                "file": "24/data.topojson",
+                "hash": "54aab377966d8fbd83699540f476c4ae1474dbe09e2cae4baf276a90628fe7ea",
+                "bytes": 4400195
+              }
+            ]
+          }
+        ],
+        "repairVersion": "16",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "半島振興対策の対象として指定された地域と半島名を確認できます。",
       "period": "2016年版。",
       "coverage": "半島振興法に基づく半島振興対策実施地域。",
@@ -865,7 +1436,17 @@
     {
       "dataId": "A19",
       "version": "17",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "check",
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "17",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "離島振興対策の対象地域と、島名・離島地域名を確認できます。",
       "period": "2017年版。",
       "coverage": "離島振興法に基づく離島振興対策実施地域。",
@@ -898,7 +1479,31 @@
     {
       "dataId": "A23",
       "version": "16",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A23/A23-16/A23-16_38_GML.zip",
+            "sha256": "b83eb5c2ac2c88943f084d05030d4c48be4dc96e5a3210a584ff4233a936add3",
+            "files": [
+              {
+                "file": "38/data.topojson",
+                "hash": "8e95db5931de5e6442cf1afe2815775664389034660f6e75dd6bfae251cf65d6",
+                "bytes": 3418411
+              }
+            ]
+          }
+        ],
+        "repairVersion": "16",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "特殊土壌地帯の防災・農地改良などの対策対象として指定された地域を確認できます。",
       "period": "2016年度版。",
       "coverage": "特殊土壌地帯災害防除及び振興臨時措置法に基づく指定地域。",
@@ -935,7 +1540,17 @@
     {
       "dataId": "A24",
       "version": "16",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "check",
+        "kml": "web-only",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "山村振興法に基づく振興山村の指定範囲を確認できます。",
       "period": "2016年版。",
       "coverage": "振興山村に指定された地域。旧市町村単位の区域を含みます。",
@@ -973,7 +1588,32 @@
     {
       "dataId": "A25",
       "version": "16",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A25/A25-16/A25-16_13_GML.zip",
+            "sha256": "d8ee249427bb674798833040c9a8e80d166c619da4c861d9fca55b2bcce0731e",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "08c04043899b181afcc5025cb3b6408d2aa4ec74adcb66969680473c9d2e8846",
+                "bytes": 275889
+              }
+            ]
+          }
+        ],
+        "repairVersion": "16",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "A25_006"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "特定農山村法の対象となる地域を確認できます。",
       "period": "2016年版。",
       "coverage": "特定農山村地域。市町村の一部を対象とする地域も含みます。",
@@ -1006,7 +1646,31 @@
     {
       "dataId": "A30a5",
       "version": "11",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-legacy",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A30a5/A30a5-11/A30a5-11_5339-jgd_GML.zip",
+            "sha256": "1d17bd42d650566228ae94e4e8b68ff31df8868ea3535c5ef77f5ec93e6b4b33",
+            "files": [
+              {
+                "file": "5339-jgd/data.topojson",
+                "hash": "085d0300d7dfeede5ed6f70e7bd9e2317da9fe3f87d327445be43164eb5bb3e7",
+                "bytes": 3606
+              }
+            ]
+          }
+        ],
+        "repairVersion": "11",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "11",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "2006〜2009年度の土砂災害・雪崩の発生記録を、5kmメッシュで確認できます。",
       "period": "2006〜2009年度の記録を基に2011年度に作成。",
       "coverage": "原典に記録された災害の発生場所を含む5kmメッシュ。",
@@ -1043,7 +1707,321 @@
     {
       "dataId": "A31a",
       "version": "24",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A31a/A31a-24/A31a-24_01_10_GEOJSON.zip",
+            "sha256": "fcdd93b671d0fe0e42f64384b56a4160dede4f9e4a314f5d69418326fb25b223",
+            "files": [
+              {
+                "file": "01_10/data-001.topojson",
+                "hash": "8ee2d1360e0cc71da64de7b5805a4d99a3b45f9a77624b63426e94472d1ea9f4",
+                "bytes": 1343607
+              },
+              {
+                "file": "01_10/data-002.topojson",
+                "hash": "e8d7c596b9699eb2473128101dfe3d4b0764dfdb7b749e2232c34afe4eebaa9a",
+                "bytes": 2143283
+              },
+              {
+                "file": "01_10/data-003.topojson",
+                "hash": "c22f67960233775494ea50ed68dd848d72c7ab15e174595996b237eece0649cd",
+                "bytes": 618363
+              },
+              {
+                "file": "01_10/data-004.topojson",
+                "hash": "35fd2d4947686fca4212c57a8c738a68a7652091024a9778ce1ea60382edf4ab",
+                "bytes": 2199274
+              },
+              {
+                "file": "01_10/data-005.topojson",
+                "hash": "2843b2b78336b24f21bca75dfafdf848e3be279fa574ac63e43f9ff58d0671cb",
+                "bytes": 1735781
+              },
+              {
+                "file": "01_10/data-006.topojson",
+                "hash": "7b46c6a96c04a2276420dc52a5565a922c729a7ca00bc669d09e2642d32d4168",
+                "bytes": 1150413
+              },
+              {
+                "file": "01_10/data-007.topojson",
+                "hash": "806490d11e1a278938991a6c78769eede32d4f5543433261f3dcb3223a2e45ff",
+                "bytes": 1800231
+              },
+              {
+                "file": "01_10/data-008.topojson",
+                "hash": "dbcce1e0d8682dd1dfc080fa8ec325c7304f1849e04ea527cb1f6bc5f7868d32",
+                "bytes": 1797155
+              },
+              {
+                "file": "01_10/data-009.topojson",
+                "hash": "2ffc243a1d65c22f5fd0f072242cacfafa45b9cb178b4931c96b6daf49489e6f",
+                "bytes": 394488
+              },
+              {
+                "file": "01_10/data-010.topojson",
+                "hash": "420d5e64ce31065ef5d6a54ce51b035cc7f92d2781b5bb6d16e6c35e350a9331",
+                "bytes": 1894891
+              },
+              {
+                "file": "01_10/data-011.topojson",
+                "hash": "ff227f2b658c68c97da668f3f6d04103ccfc9ab1b5119fa84cbb14a0de58d7e1",
+                "bytes": 1987411
+              },
+              {
+                "file": "01_10/data-012.topojson",
+                "hash": "65f06a034d8c51fa5af55a5a2f1a4479d0dee24478dc5c241b9fab39a95bf3d5",
+                "bytes": 1605641
+              },
+              {
+                "file": "01_10/data-013.topojson",
+                "hash": "24c9c2aa511293fbcadbe652e930428de27697618ee68bd6fcb5a1b7c7830018",
+                "bytes": 2044419
+              },
+              {
+                "file": "01_10/data-014.topojson",
+                "hash": "0548a071b5ec2831baac4a30c2c96ef6a3f42ef76b46e878d4306c960a2473a8",
+                "bytes": 1914034
+              },
+              {
+                "file": "01_10/data-015.topojson",
+                "hash": "ce603d348862fd3909f6fe43d84c1830b6401d8db3c6e4305cfcc83627a0c8a1",
+                "bytes": 2099246
+              },
+              {
+                "file": "01_10/data-016.topojson",
+                "hash": "7e647935566ce665a2eefa6bc82d8dd7d19ef44db9e0dd34fe57894245a76308",
+                "bytes": 2899161
+              },
+              {
+                "file": "01_10/data-017.topojson",
+                "hash": "8cc696ffa154062f501964792608612370bf9d0e228e1bc9eec7ab249b299bbb",
+                "bytes": 3496871
+              },
+              {
+                "file": "01_10/data-018.topojson",
+                "hash": "82b720e9454ea9414e2de7cb4fa2f811315a1ea1f3983797a5bca569ec040d29",
+                "bytes": 1479377
+              },
+              {
+                "file": "01_10/data-019.topojson",
+                "hash": "714b3af9e7c480752334e2d2d64732f771e925a63ec4b9bc948dcb181a47fa6f",
+                "bytes": 3643774
+              },
+              {
+                "file": "01_10/data-020.topojson",
+                "hash": "e8d10b97d5d39eaf70b17d6f12794df9341b112cde62924dbc6b2d7f8438d7c2",
+                "bytes": 2805812
+              },
+              {
+                "file": "01_10/data-021.topojson",
+                "hash": "dd7d086a893e69e24b55c14d00da46176c5567a799e0c7a2ed923a39d5a72f40",
+                "bytes": 1857189
+              },
+              {
+                "file": "01_10/data-022.topojson",
+                "hash": "d8afa3115edd64c0dfad5fe0c08ed15fa3fb71176cff42a0ebb09d2334ebbd1b",
+                "bytes": 2355407
+              },
+              {
+                "file": "01_10/data-023.topojson",
+                "hash": "7effe7b783f9a6c11eb4fe241365c358f9834888ea8fa86cd361e5413256a556",
+                "bytes": 2703796
+              },
+              {
+                "file": "01_10/data-024.topojson",
+                "hash": "c3f34c50e62e2def7d0fd4bef1b77becd4bd5d31d31b9d30877271c386b6df30",
+                "bytes": 1910637
+              },
+              {
+                "file": "01_10/data-025.topojson",
+                "hash": "40e87ae4d26c19ed010d6f1b06564e3771eb7a4588bdaecf571c015ab4c16866",
+                "bytes": 3273888
+              },
+              {
+                "file": "01_10/data-026.topojson",
+                "hash": "9f59036ed42959f00f4decb902c1b80cf3f7a62d4f449cce82b8987bf5114158",
+                "bytes": 1729890
+              },
+              {
+                "file": "01_10/data-027.topojson",
+                "hash": "ea91cd5a97f07f77352cf83c2986ae2c498058d0b30308a92a49913672b58957",
+                "bytes": 2748271
+              },
+              {
+                "file": "01_10/data-028.topojson",
+                "hash": "9cff91f0ff29a212fd94d852832dfc4ea54f8fcaa00868cfb581459d8230997e",
+                "bytes": 2263593
+              },
+              {
+                "file": "01_10/data-029.topojson",
+                "hash": "a74fe52d84ef6e2838d1b03820bf4fd844268ce716febc957293dca19e0e75ad",
+                "bytes": 2916573
+              },
+              {
+                "file": "01_10/data-030.topojson",
+                "hash": "b901ed4760662656926f1dad96f16b62ce1db5fd15343508a5f293b8079f4771",
+                "bytes": 1938041
+              },
+              {
+                "file": "01_10/data-031.topojson",
+                "hash": "773373359e9592070acd2e2856c93c5f9a4847cdb02a1ff1308eed28435c8bac",
+                "bytes": 2795069
+              },
+              {
+                "file": "01_10/data-032.topojson",
+                "hash": "83b1a3a49c61c75ad942bf2597fc778d4b9580e4d43740001602c9dec4e13424",
+                "bytes": 2699048
+              },
+              {
+                "file": "01_10/data-033.topojson",
+                "hash": "e40c4d1c9842d318d72991c65881983e2000719306308177b35009ba10287ced",
+                "bytes": 2035007
+              },
+              {
+                "file": "01_10/data-034.topojson",
+                "hash": "e970786f927061b2386cfc42278633810a17fe02d3442049e56af729309aa354",
+                "bytes": 1587287
+              },
+              {
+                "file": "01_10/data-035.topojson",
+                "hash": "de9e04c036c80a701c5887d8c5f499d8c3fb9c1b2144da8764db47cf1c772070",
+                "bytes": 1407526
+              },
+              {
+                "file": "01_10/data-036.topojson",
+                "hash": "cbcc4f4f1196734dbe200352d36bb58a89b66616edf2acfa5cd4e369aa78e6f4",
+                "bytes": 3949325
+              },
+              {
+                "file": "01_10/data-037.topojson",
+                "hash": "b7c17302a861bf80401acc02a656abb04aed0587c0ac72fac248ff8293b27904",
+                "bytes": 1958845
+              },
+              {
+                "file": "01_10/data-038.topojson",
+                "hash": "6ea7c296ed9c6576e04efdf4e32778c648e292dc8e494c6403489a80fd79298f",
+                "bytes": 2275493
+              },
+              {
+                "file": "01_10/data-039.topojson",
+                "hash": "3cf8908cfc40713c7de830982e8867048f69c1dd5c29e40a64bd19f3ae325ecb",
+                "bytes": 2977878
+              },
+              {
+                "file": "01_10/data-040.topojson",
+                "hash": "4da889692dfc9458a089d2371f6deea84a6a5cf3cb3d51f381a3763709ea62e3",
+                "bytes": 2847050
+              },
+              {
+                "file": "01_10/data-041.topojson",
+                "hash": "8cf0d8d5a8690ab5f91d5eb47e2f500978b616dfbca09c2c1a864f68ce72e62a",
+                "bytes": 2204683
+              },
+              {
+                "file": "01_10/data-042.topojson",
+                "hash": "30e2273d6be38f7a2cf89bb6ecdec1c331b7d3053dee3151e6cd4125d92a16d5",
+                "bytes": 1741342
+              },
+              {
+                "file": "01_10/data-043.topojson",
+                "hash": "c22a9efe2156e935bce413091ebd2d3343d7a1a83bd6098a5da3958635117127",
+                "bytes": 1650162
+              },
+              {
+                "file": "01_10/data-044.topojson",
+                "hash": "4abd717f7537dca3f0b9a767806dd55bc0d7ef865db5c2477bdec5ad2577f9d9",
+                "bytes": 838002
+              },
+              {
+                "file": "01_10/data-045.topojson",
+                "hash": "4be53c246e4191f009b7c33b788e173243a79c1ef53e8a4436fc91a9dc63e17d",
+                "bytes": 850295
+              },
+              {
+                "file": "01_10/data-046.topojson",
+                "hash": "abbe839fc28c8faf34e55de840829e44df37aa215f8d65a6d6775930325bd6bf",
+                "bytes": 1104585
+              },
+              {
+                "file": "01_10/data-047.topojson",
+                "hash": "19e81c48b5599157d02d21a502f338c94f274845f4a0f41c4e5285343c4fb385",
+                "bytes": 1120522
+              },
+              {
+                "file": "01_10/data-048.topojson",
+                "hash": "a04e7f67e5ece39c3d18b804a97b8be0ce3a2be5057ba213d9d415361d333ea9",
+                "bytes": 517516
+              },
+              {
+                "file": "01_10/data-049.topojson",
+                "hash": "7af6102e305ac211187a8653449656480143bc82d199251c12f0a9b504b01d0b",
+                "bytes": 53411
+              },
+              {
+                "file": "01_10/data-050.topojson",
+                "hash": "1c6eda49b77ca35b40d896a9b83dce6ef777a62f10b64fe11d772b3daa7f31a8",
+                "bytes": 97750
+              },
+              {
+                "file": "01_10/data-051.topojson",
+                "hash": "1e253b17399f6237f617089539740e5105db9dccfc6cd790173ff5cb2be94027",
+                "bytes": 47071
+              },
+              {
+                "file": "01_10/data-052.topojson",
+                "hash": "1adcec001d62d4af05346db725dc7e4f658ad9840b83271f2be8ea5e556e14e0",
+                "bytes": 116034
+              },
+              {
+                "file": "01_10/data-053.topojson",
+                "hash": "c1e56283f0f1a8e033420deb3b4d7c32044863ab8cb1026258670a1018c1d03a",
+                "bytes": 337478
+              },
+              {
+                "file": "01_10/data-054.topojson",
+                "hash": "53c1e6524ed16a029187c61ad55288668396431cc860c83dc18ab7f3e40bd014",
+                "bytes": 134353
+              },
+              {
+                "file": "01_10/data-055.topojson",
+                "hash": "40c2094c5583e63437e13243012aa0d61fbfdb1996101f2469182b28166a40a7",
+                "bytes": 192820
+              },
+              {
+                "file": "01_10/data-056.topojson",
+                "hash": "d49605b0c0b0ed03d31fe5fb7975214f8dbed380ea44c970b8d0ef46842c09d1",
+                "bytes": 307588
+              },
+              {
+                "file": "01_10/data-057.topojson",
+                "hash": "e9888cd835b9ec0178b4d5645d20cd92a1aad6a991f52779934105e7ab4bce30",
+                "bytes": 290609
+              },
+              {
+                "file": "01_10/data-058.topojson",
+                "hash": "810a738e2a4ffc269ba7864ebdedd6a61419d74344c78114ba2712e4052ff2bb",
+                "bytes": 232369
+              },
+              {
+                "file": "01_10/data-059.topojson",
+                "hash": "f945b7bafb7d2ebbc58278aa7be2388bcf67dc841fea49b31fe9d709e3d61cb4",
+                "bytes": 96877
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "2024年度版の個別ページでCC BY 4.0を確認し、北海道（01_10）だけを表示します。2026-12-21時点で北海道向けの個別条件は掲載されていません。浸水の想定を示す参考表示で、個別の土地の安全性を示しません。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "河川ごとの洪水浸水想定区域を、河川名・想定の種類と併せて確認できます。",
       "period": "2024年度版。各河川の原典の公表日は資料ごとに異なります。",
       "coverage": "資料提供を受けた河川の計画規模・想定最大規模・浸水継続時間・家屋倒壊等の想定区域。",
@@ -1116,6 +2094,36 @@
     {
       "dataId": "A42",
       "version": "18",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A42/A42-18/A42-18_GML.zip",
+            "sha256": "3b35924dc8eee104262ffdc7fbb77b4ba557264ef6b35d74142124cb55298b5e",
+            "files": [
+              {
+                "file": "national/A42-18_Preservation_Area_of_Historic_Landscape.topojson",
+                "hash": "94ebcd5936e86d271eafb1b3a41332f325827e8e62d69af2a5cbf2351125b234",
+                "bytes": 695051
+              },
+              {
+                "file": "national/A42-18_Spacial_Preservation_Area_of_Historic_Landscape.topojson",
+                "hash": "3e85c7c4b08958e17d86ba4cae16f1f437d24bb1f847b961456727b763756306",
+                "bytes": 635439
+              }
+            ]
+          }
+        ],
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A42_004"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "古都の歴史的風土保存区域・歴史的風土特別保存地区の範囲を確認できます。",
       "period": "2018年度版。基準日は2019年1月1日。",
@@ -1145,6 +2153,31 @@
     {
       "dataId": "A43",
       "version": "18",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A43/A43-18/A43-18_GML.zip",
+            "sha256": "c13a90a6421195dd11f77f3c951b5c1660ac7d971ca4db7398cfd0e58cd8daa7",
+            "files": [
+              {
+                "file": "national/data.topojson",
+                "hash": "a5ace578b4cac4defb5d79d609cb447fce1612b6cb179112c0501c0ef7167777",
+                "bytes": 406891
+              }
+            ]
+          }
+        ],
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A43_004"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "伝統的建造物群保存地区の範囲と、港町・城下町などの種別を確認できます。",
       "period": "2018年度版。基準日は2019年1月1日。",
@@ -1183,6 +2216,31 @@
     {
       "dataId": "A44",
       "version": "18",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "A44/A44-18/A44-18_GML.zip",
+            "sha256": "ff7b9c348729d80e04c1f9f1f6f045375cd36e26d2407738bfd7622ba3e929cd",
+            "files": [
+              {
+                "file": "national/data.topojson",
+                "hash": "d2aabad455a5ce72842844aaf029f0d304cef67d8499930d34e24be03d4474bf",
+                "bytes": 551456
+              }
+            ]
+          }
+        ],
+        "repairVersion": "18",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A44_004"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "歴史的風致維持向上計画の重点区域と、計画名・期間を確認できます。",
       "period": "2018年度版。基準日は2019年1月1日。",
@@ -1221,6 +2279,30 @@
     {
       "dataId": "A51",
       "version": "24",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A51/A51-24/A51-24_13_GML.zip",
+            "sha256": "8c82c0b438f9da0b52bd64fdd889d24d0fb924a68ac3da14822b40c5d8a7d0b7",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "284e4364298967d1e70cb4fe466c2a0b8174d9f49a941974b7a8f030cabe0c2f",
+                "bytes": 38973
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "想定最大規模の雨で排水が追いつかない場合の、内水浸水想定区域を確認できます。",
       "period": "2024年度版。",
@@ -1250,12 +2332,289 @@
     {
       "dataId": "A52",
       "version": "23",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A52/A52-23/A52-23_13_GML.zip",
+            "sha256": "d42e7f91d497f59d45d3c1a919837f28463b053eccb0f1a656fe8c52a864fda1",
+            "files": [
+              {
+                "file": "13/data.topojson",
+                "hash": "1f44e260ca3d59c5aa22c1c0734a7a0db35f9578cff48a2c8e81ed25fa928fef",
+                "bytes": 597263
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_02_GML.zip",
+            "sha256": "e446d61fd5d7d99a9ada8533d95b845e4f7d2b7e7db1d1d2f50f048602612de4",
+            "files": [
+              {
+                "file": "02/data.topojson",
+                "hash": "588b23beb465f3d66af166f065aa43e236caca5834bba07a9cf7c10541d06673",
+                "bytes": 336501
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_03_GML.zip",
+            "sha256": "2da36d244048a9691b1093098031728d2d4e5dff0bcd930fb4836c0d588d9bf1",
+            "files": [
+              {
+                "file": "03/data.topojson",
+                "hash": "317613ace1c41c709ca9303597543f86971f9c7973604df0d18fe146a3bf2929",
+                "bytes": 779101
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_08_GML.zip",
+            "sha256": "4b099db3fdd4df6c72e86781c3b7002045205e5c1930a893149b6845c7f45e24",
+            "files": [
+              {
+                "file": "08/data.topojson",
+                "hash": "ffd8807bc76fad4b217404ddc79238e375510e6062719821a75802ed71d9ff1d",
+                "bytes": 758496
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_09_GML.zip",
+            "sha256": "4cb0eaa9753a411476e4bb20a8c761efea34e3b0d9fb3c5d5942136944d0346f",
+            "files": [
+              {
+                "file": "09/data.topojson",
+                "hash": "0dddccbf31f2567b8e6f192cc4b08caa9e4db5086dd6ac13aa13790442740c4e",
+                "bytes": 593301
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_11_GML.zip",
+            "sha256": "3849140a87951abefff9140df91cfd771223066b34a691abfc3491df3f3b88e5",
+            "files": [
+              {
+                "file": "11/data.topojson",
+                "hash": "0456bb0a896208fbb85f9a4fb62a01611ad4f1151aad8734b9792c93fbfd2d57",
+                "bytes": 1093027
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_12_GML.zip",
+            "sha256": "bac7ac637ebec77fc39d1b6c69321a8405cb484b73f7de4948cbeb1d1b3dc194",
+            "files": [
+              {
+                "file": "12/data.topojson",
+                "hash": "161742d3416ef1acaf41eda8492c1c9590662278852c7e07bece5adf6df24726",
+                "bytes": 459961
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_14_GML.zip",
+            "sha256": "2295400c920dbe8bd53d1ce88153e073a1783939ca9859a38443bea0500d59e0",
+            "files": [
+              {
+                "file": "14/data.topojson",
+                "hash": "d9184a9db8bd8ad67794b1998e35e14d8ba0567352b4c04bdb96b45dfd3d1c4f",
+                "bytes": 1691569
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_15_GML.zip",
+            "sha256": "a92ecc413aac9df29380c4ded6a7d1b47be5f41de88b9922f9aea3362132d60a",
+            "files": [
+              {
+                "file": "15/data.topojson",
+                "hash": "6ebb9ff3ca438825ae7e1fa684e0a93f9f0980697c36e843f3e3a544b9c2abf6",
+                "bytes": 2764873
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_17_GML.zip",
+            "sha256": "2f55e6e898c742e6642e9366663492730bb646c06f73e40f585c4c313e8caa51",
+            "files": [
+              {
+                "file": "17/data.topojson",
+                "hash": "7f126ad23773dcc3f55e20dd95d16644db4e6f36082ec47dec46a898e7f14fa8",
+                "bytes": 687989
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_20_GML.zip",
+            "sha256": "2e2517cdb44a43a052401b393a9c33873c1348cb8dd934d125b529ff5d82296e",
+            "files": [
+              {
+                "file": "20/data.topojson",
+                "hash": "28bbc5dd2d99ab79ec3f99f2067e0dcbb46f6095aec0fa2252ae51e00c7c6c0f",
+                "bytes": 5774157
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_21_GML.zip",
+            "sha256": "d579da043f934736e2b60a3110dfbfb95c64e8dd464b22ea9ab9677d4a1052c6",
+            "files": [
+              {
+                "file": "21/data.topojson",
+                "hash": "1ba11903732914231d3afb85b30505515085aeef24e623baf85afce030cf5550",
+                "bytes": 3478684
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_22_GML.zip",
+            "sha256": "bde61681a59afe27ce8324fbe604917cd370d1fa88f61a773d7fe681732df016",
+            "files": [
+              {
+                "file": "22/data.topojson",
+                "hash": "eba5258ff12beabc83f9bed40dbc9436d90f983a0a7cdfb3a8e675f002dca5d3",
+                "bytes": 1353873
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_25_GML.zip",
+            "sha256": "b8b2daf21ca585bbfb2ecfba5fae53556cc75e93ab77e803595c364074e94004",
+            "files": [
+              {
+                "file": "25/data.topojson",
+                "hash": "59f7631e6b15cc43d8129f240725b4271726d56de8e25dbb7d523aad41216a1b",
+                "bytes": 2394098
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_30_GML.zip",
+            "sha256": "a18a4ed3b1815319d446de284f58edeb2d13f4c4b9ddbc217ebf3a9fac227640",
+            "files": [
+              {
+                "file": "30/data.topojson",
+                "hash": "f76dbc24a77dea7aa72ff5da88038f1c95a2e89e9bab8120931654000bbce918",
+                "bytes": 2587227
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_32_GML.zip",
+            "sha256": "feac012a4632e70fa887abb66d5d9194d284b81f64b82cfff99cb65f0e36cedb",
+            "files": [
+              {
+                "file": "32/data.topojson",
+                "hash": "7406bc6024cf650735652e915473ec79b47078c08f6f173a8cfbb18f8d4ad455",
+                "bytes": 6502766
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_34_GML.zip",
+            "sha256": "bf7511a92862d297ae2aa872fb0dfd610ded5754a50d470280e184e61598d608",
+            "files": [
+              {
+                "file": "34/data.topojson",
+                "hash": "4ecedcaaef335dedcc7c7773d686861dc1a3d121da4427d186dea8bf480306af",
+                "bytes": 6361267
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_36_GML.zip",
+            "sha256": "41387900608e8b98529eb1a3de6a6049ffc7a91002a1dbf680c5fb3f3cf73fce",
+            "files": [
+              {
+                "file": "36/data.topojson",
+                "hash": "46ad611e5e37969b85f8e619064f76f5ee9f4dbb2473ba7b9d06c413c2ff99d4",
+                "bytes": 2660776
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_37_GML.zip",
+            "sha256": "ed8b14c1cf8db4232724a414d729115a4cc5ba48473dbe2594de736d70e614a9",
+            "files": [
+              {
+                "file": "37/data.topojson",
+                "hash": "bc5e3b2e184f585320a635165891f50e22e40493789a4f06ac44ecc9e00b15b1",
+                "bytes": 2089240
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_39_GML.zip",
+            "sha256": "08233c67b8548a7024d408aa2ca8c38f0f6e451eef0fdf705aba850369dbdc4f",
+            "files": [
+              {
+                "file": "39/data.topojson",
+                "hash": "9356c82faf7c459f0325a8173878edb7ce8a479a840f1173c50dba11f832dc76",
+                "bytes": 5526139
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_42_GML.zip",
+            "sha256": "0f4b5ae81584f256b5362ee61abbc2a3a29ee8c111aa7a79c3914fcf15b5f36d",
+            "files": [
+              {
+                "file": "42/data.topojson",
+                "hash": "b21b5fb89122fdda8338de566c1640e4a3c07f0d516ff609f9f7415d83b8b36e",
+                "bytes": 553305
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_43_GML.zip",
+            "sha256": "6db38e9069c317bc27b46c67d889e1aa6025daec08b21c89c0b204082c41cab5",
+            "files": [
+              {
+                "file": "43/data.topojson",
+                "hash": "26032b85b7b5585dc061a42ae706c23cf9f37176ca10a50311d66eb4de5c73d8",
+                "bytes": 2875560
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_46_GML.zip",
+            "sha256": "6f2acfbb8d154d8eb0a584e7bc9f33313db4a9ef360ee39055a1ed9200cb7edb",
+            "files": [
+              {
+                "file": "46/data.topojson",
+                "hash": "dd50703f926f13e9def1780ea5628a6e314167c2779b09d37380a698b57cd2af",
+                "bytes": 2443789
+              }
+            ]
+          },
+          {
+            "archive": "A52/A52-23/A52-23_47_GML.zip",
+            "sha256": "a1a94ae90a97788be50d7a986016b9dbbfee34d87444b3a64912e832e7ab44c9",
+            "files": [
+              {
+                "file": "47/data.topojson",
+                "hash": "07c1fd513a8a80c682650421299233e46d54ca7b5004dc651e6d805bbd484f99",
+                "bytes": 98890
+              }
+            ]
+          }
+        ],
+        "repairVersion": "23",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "23",
+        "delivery": "web-only",
+        "basis": "概略の参考表示に限定します。都道府県ごとに資料の時点が異なります。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "砂防法に基づいて指定された砂防指定地の範囲を確認できます。",
-      "period": "2023年度版。指定時点は個別の原典属性を参照。",
+      "period": "2023年度版。東京都は2018年3月末時点です。その他の地域は都道府県別の資料時点を確認してください。",
       "coverage": "都道府県から資料提供を受けた砂防指定地。",
       "reading": "河川名や市区町村、指定年月日・告示番号を確認し、土砂の流出等を防ぐために指定された土地の範囲を読み取ります。指定の方法には字・地番や標柱等があり、原典表記を併記しています。",
-      "limitations": "土砂災害警戒区域・特別警戒区域とは別の制度です。指定地の内外だけで災害危険度や土地利用の可否は判断できません。法的な範囲や現在の規制は自治体の告示・図面を参照してください。",
+      "limitations": "縮尺1/25,000〜1/50,000相当の概略図で、すべての指定地を網羅していません。重要事項説明・申請・根拠資料には使えません。空白でも管理者の資料を確認してください。土砂災害警戒区域とは別制度です。",
       "fields": [
         {
           "key": "A52_003",
@@ -1282,11 +2641,61 @@
         "A30a5",
         "A23",
         "G04-a"
+      ],
+      "additionalSources": [
+        {
+          "label": "砂防指定地の都道府県別データ時点（国土交通省・Excel）",
+          "url": "https://nlftp.mlit.go.jp/ksj/gml/codelist/A52_R5_datapoint.xlsx"
+        }
       ]
     },
     {
       "dataId": "A53",
       "version": "24",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A53/A53-24/A53-24_82_GEOJSON.zip",
+            "sha256": "f2ed247a3e881dbc3d72b8b09888b588d5a3481315b9458efec837814bffd824",
+            "files": [
+              {
+                "file": "82/data-001.topojson",
+                "hash": "4b1b8380709571fc71e8ae47cc9b8940f9f1a77af50fcf416f1ee1d1294cf6ab",
+                "bytes": 1008937
+              },
+              {
+                "file": "82/data-002.topojson",
+                "hash": "48427935e5052e0b9ce02cdc4929aedbfa125c49d3b6fd0b379ad50b6aea29d9",
+                "bytes": 2183056
+              },
+              {
+                "file": "82/data-003.topojson",
+                "hash": "4e3125b63b2adf5162a5bbd08679f7938249baf56fd8d0c08a967bd429cbef4c",
+                "bytes": 3442970
+              },
+              {
+                "file": "82/data-004.topojson",
+                "hash": "d9d69c5aecd1e2568867189578a4a7aa9a9503498244a7eaf924b3d032287f92",
+                "bytes": 3589213
+              },
+              {
+                "file": "82/data-005.topojson",
+                "hash": "6dc25a3f944ab49c964050806b4be8631467066e45ddea5314a997350bbefd5f",
+                "bytes": 408863
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
+      },
       "sourceCheckedAt": "2026-09-08",
       "summary": "複数の降雨規模で想定される浸水範囲・浸水深を確認できます。",
       "period": "2024年度版。対象河川・公表日・降雨条件は原典のデータ説明リストを参照。",
@@ -1333,7 +2742,56 @@
     {
       "dataId": "A55",
       "version": "24",
-      "sourceCheckedAt": "2026-09-08",
+      "rollout": {
+        "wave": 5,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "web-only",
+        "repairs": [
+          {
+            "archive": "A55/A55-24/A55-24_13000_GEOJSON.zip",
+            "sha256": "ac55cb5893e5e9a5e58d86d2f95fb22b2c1aed47789a26c377c75e57266a6488",
+            "files": [
+              {
+                "file": "13/data-001.topojson",
+                "hash": "defa3f4d0fe732bcf473f578ea8db4fe27826a703dc2e701837e776da3c1cbb1",
+                "bytes": 7557497
+              },
+              {
+                "file": "13/data-002.topojson",
+                "hash": "39c198b292c7c4f7f3038be52fb5c737158448acf1d2f88053411f22fd0515e2",
+                "bytes": 7368115
+              },
+              {
+                "file": "13/data-003.topojson",
+                "hash": "af8ad5dc55f6ea02b73cbca1103ae5fcaf0310a278af64658daee6a8186e2ada",
+                "bytes": 931727
+              },
+              {
+                "file": "13/data-004.topojson",
+                "hash": "91178046f978c42ff756b390c4a2b9d01660aefcb6fdac93b64530dd25efbbfe",
+                "bytes": 8020989
+              },
+              {
+                "file": "13/data-005.topojson",
+                "hash": "b0ece218f0c8e54cd1697388c4789f170eb92eeddc969b500f9d64f6c1095ff7",
+                "bytes": 7813013
+              },
+              {
+                "file": "13/data-006.topojson",
+                "hash": "ed95b02b8b12f2ed18220ca4fbc750ee120179daa27c99caa75a2e99f0d269aa",
+                "bytes": 4100661
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "web-only",
+        "basis": "自治体ごとの時点・収録範囲が異なり、都市計画決定の証明には使えません。"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "用途地域、防火地域、都市計画道路など、収録された都市計画の決定情報を確認できます。",
       "period": "2024年度版。自治体・計画ごとの時点は原典の公表自治体・掲載データ一覧を参照。",
       "coverage": "原典で提供された自治体・計画の種類を収録。区域の面と道路等の線を含みます。",
@@ -1363,11 +2821,28 @@
         "A09",
         "A42",
         "A44"
+      ],
+      "additionalSources": [
+        {
+          "label": "公表自治体と掲載データ一覧（国土交通省・Excel）",
+          "url": "https://nlftp.mlit.go.jp/ksj/gml/codelist/A55_R6_datalist.xlsx"
+        }
       ]
     },
     {
       "dataId": "P04",
       "version": "20",
+      "rollout": {
+        "wave": 2,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "20",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "facilityName"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "病院・一般診療所・歯科診療所の位置と、名称・診療科目・病床数を確認できます。",
       "period": "2020年度作成。各都道府県の医療機関一覧などを基に整備。",
@@ -1427,7 +2902,18 @@
     {
       "dataId": "P05",
       "version": "22",
-      "sourceCheckedAt": "2026-09-09",
+      "rollout": {
+        "wave": 1,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "22",
+        "delivery": "with-credit",
+        "basis": "2022年版のオープンデータを、公共データ利用規約第1.0版の互換条項に従いCC BY 4.0で利用しています。",
+        "nameField": "P05_003"
+      },
+      "sourceCheckedAt": "2026-12-21",
       "summary": "市区町村の役場・支所や、公民館などの公的集会施設を探せます。",
       "period": "2022年4月を基準に整備。",
       "coverage": "全国の役場、支所、出張所、連絡所と、市区町村が主体的に設置・管理・運営する公的集会施設。",
@@ -1467,6 +2953,15 @@
     {
       "dataId": "P11",
       "version": "22",
+      "rollout": {
+        "wave": 1,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "nameField": "bsn",
+        "reviewedVersion": "22",
+        "reviewedAt": "2026-12-21"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "路線バス・コミュニティバスの停留所と事業者を確認できます。",
       "period": "2022年度作成。おおむね2022年8月時点ですが、原資料の時点にばらつきがあります。",
@@ -1492,6 +2987,16 @@
     {
       "dataId": "P29",
       "version": "23",
+      "rollout": {
+        "wave": 1,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "nameField": "P29_004",
+        "cityField": "P29_001",
+        "reviewedVersion": "23",
+        "reviewedAt": "2026-12-21"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "学校の位置・名称・学校コードを確認し、地域の教育施設の分布を見られます。",
       "period": "2023年度版。2023年5月1日時点の学校コード一覧などを基に整備。",
@@ -1557,6 +3062,15 @@
     {
       "dataId": "P36",
       "version": "23",
+      "rollout": {
+        "wave": 1,
+        "rights": "verified-cc",
+        "geometry": "point",
+        "kml": "viewport",
+        "nameField": "bsn",
+        "reviewedVersion": "23",
+        "reviewedAt": "2026-12-21"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "高速バスが利用する停留所と、運行事業者を確認できます。",
       "period": "2023年度作成。おおむね2023年11月時点ですが、原資料の時点にばらつきがあります。",
@@ -1582,6 +3096,17 @@
     {
       "dataId": "C28",
       "version": "07",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "mixed",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "07",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "C28_005"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "2007年版の空港区域・標点・ターミナルビルと、収録された調査情報を確認できます。",
       "period": "空港の基準日は2007年8月2日。調査内容は個々の調査年を確認してください。",
@@ -1623,6 +3148,17 @@
     {
       "dataId": "N02",
       "version": "25",
+      "rollout": {
+        "wave": 2,
+        "rights": "verified-cc",
+        "geometry": "line",
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 2026-12-21: 線の形の破損（N02 25本・N07 709本）を直すまでKML配布から外す（オーナー指示）。",
+        "nameField": "lineName"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "旅客鉄道の路線と駅を、路線名・運営会社とともに確認できます。",
       "period": "2025年12月31日時点。",
@@ -1666,6 +3202,17 @@
     {
       "dataId": "N07",
       "version": "22",
+      "rollout": {
+        "wave": 2,
+        "rights": "verified-cc",
+        "geometry": "line",
+        "kml": "planned",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "22",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 2026-12-21: 線の形の破損（N02 25本・N07 709本）を直すまでKML配布から外す（オーナー指示）。",
+        "nameField": "boc"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "路線バス・コミュニティバスが通る経路と、運行事業者を確認できます。",
       "period": "2022年度作成。おおむね2022年8月時点ですが、原資料の時点にばらつきがあります。",
@@ -1687,6 +3234,17 @@
     {
       "dataId": "S12",
       "version": "25",
+      "rollout": {
+        "wave": 2,
+        "rights": "verified-cc",
+        "geometry": "line",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "25",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "stationName"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "駅ごとの乗降客数と、データの有無・記載場所を確認できます。",
       "period": "2025年度整備のファイルに、2011〜2024年度の乗降客数を収録。最新の統計年は2024年度です。",
@@ -1760,6 +3318,17 @@
     {
       "dataId": "N08",
       "version": "21",
+      "rollout": {
+        "wave": 4,
+        "rights": "verified-legacy",
+        "geometry": "mixed",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "21",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "N08_003"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "空港の区域や標点が、いつ・どのように変わったかを確認できます。",
       "period": "2021年12月31日時点までの変遷を収録。各記録の設置開始年・終了年を確認します。",
@@ -1823,6 +3392,17 @@
     {
       "dataId": "S05-d",
       "version": "18",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-legacy",
+        "geometry": "line",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "18",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "S05d_002"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "地域間で運ばれる貨物と旅客を、出発地・到着地の関係から確認できます。",
       "period": "2018年度の貨物・旅客地域流動調査を収録。",
@@ -1882,6 +3462,17 @@
     {
       "dataId": "S10a",
       "version": "16",
+      "rollout": {
+        "wave": 6,
+        "rights": "verified-legacy",
+        "geometry": "line",
+        "kml": "viewport",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "16",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "S10a_002"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "港と港の間の貨物流通や、海上定期便のつながりを確認できます。",
       "period": "2016年度作成。港湾間流通量は2015年、海上経路は2016年の資料が基準です。",
@@ -1909,6 +3500,31 @@
     {
       "dataId": "mesh1000r6",
       "version": "24",
+      "rollout": {
+        "wave": 3,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "m1kr6/m1kr6-24/1km_mesh_2024_13_GEOJSON.zip",
+            "sha256": "22b02c256cdfaca3413f906ffdf7ae3589f9c1f013ef0f0c9019087c3f6a5838",
+            "files": [
+              {
+                "file": "13.topojson",
+                "hash": "aa66d8488b1156d9dca9160399be6939a9a9a7c71e46bae3913c79c45989f116",
+                "bytes": 3090574
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "1kmの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
       "period": "2024年度作成（R6国政局推計）。2020年国勢調査を基準とし、2025〜2070年を5年刻みで推計。",
@@ -1962,6 +3578,56 @@
     {
       "dataId": "m250r6",
       "version": "24",
+      "rollout": {
+        "wave": 3,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "m250r6/m250r6-24/250m_mesh_2024_13_GEOJSON.zip",
+            "sha256": "d558d648398481435912bd4877c45e0782afd27201cc126e53a6c674ae99fb73",
+            "files": [
+              {
+                "file": "13/data-001.topojson",
+                "hash": "936f5278abb375f02ae459fe9287ac08f6ebf889323ff7c40c060d8154b828d5",
+                "bytes": 5478029
+              },
+              {
+                "file": "13/data-002.topojson",
+                "hash": "ba69277c972d83492f2f12ffcb0037238f0a7aa69019c3822b291f188acee7b5",
+                "bytes": 6166765
+              },
+              {
+                "file": "13/data-003.topojson",
+                "hash": "67bed8c2730fc16a33f74568c57a0a890306508a2879e64f3be0ec8bf105c5f1",
+                "bytes": 5876596
+              },
+              {
+                "file": "13/data-004.topojson",
+                "hash": "0115d7f2649333d9f1096cc54ed2bb937d1122055374ebbd9c9a1eccdf8c93ad",
+                "bytes": 6286854
+              },
+              {
+                "file": "13/data-005.topojson",
+                "hash": "47081524948875ee4e26a34f376c6c756812cd71e91ec90e28d414db868dfba1",
+                "bytes": 5815311
+              },
+              {
+                "file": "13/data-006.topojson",
+                "hash": "5a99da1a630aa775ee1d79ae7b85792950ec3b4b51ea7a8b0b370b17d38b36be",
+                "bytes": 3605551
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "250mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
       "period": "2024年度作成（R6国政局推計）。2020年国勢調査を基準とし、2025〜2070年を5年刻みで推計。",
@@ -2015,6 +3681,31 @@
     {
       "dataId": "m500r6",
       "version": "24",
+      "rollout": {
+        "wave": 3,
+        "rights": "verified-cc",
+        "geometry": "repair",
+        "kml": "viewport",
+        "repairs": [
+          {
+            "archive": "m500r6/m500r6-24/500m_mesh_2024_47_GEOJSON.zip",
+            "sha256": "7e44dd53ddf09cd7771f11f217d639b768196747365ebc251511ad6ccfb0e76a",
+            "files": [
+              {
+                "file": "47/data.topojson",
+                "hash": "478186e5725b44c2e0e9f80302ac2f541df8fe27cd67eb0946d73d479c900436",
+                "bytes": 5138423
+              }
+            ]
+          }
+        ],
+        "repairVersion": "24",
+        "reviewedAt": "2026-12-21",
+        "reviewedVersion": "24",
+        "delivery": "with-credit",
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
+      },
       "sourceCheckedAt": "2026-09-09",
       "summary": "500mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
       "period": "2024年度作成（R6国政局推計）。2020年国勢調査を基準とし、2025〜2070年を5年刻みで推計。",

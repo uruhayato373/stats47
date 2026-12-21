@@ -20,7 +20,22 @@ export type GeoSourceField = {
   /** A source may store zero for unpublished values or for a value recorded on another feature. */
   requiredCodes?: { key: string; values: string[]; fallback: string }[];
 };
+export type GeoSourceRollout = {
+  wave: number;
+  rights: 'source' | 'review' | 'conditions' | 'verified-cc' | 'verified-legacy';
+  basis?: string;
+  delivery?: 'hold' | 'web-only' | 'with-credit';
+  repairVersion?: string;
+  repairs?: {archive:string;sha256:string;files:{file:string;hash:string;bytes:number}[]}[];
+  geometry: 'repair' | 'check' | 'point' | 'line' | 'area' | 'mixed';
+  kml: 'web-only' | 'planned' | 'viewport';
+  nameField?: string;
+  cityField?: string;
+  reviewedVersion?: string;
+  reviewedAt?: string;
+};
 export type GeoSourcePageContent = {
+  rollout: GeoSourceRollout;
   dataId: string;
   version: string;
   summary: string;

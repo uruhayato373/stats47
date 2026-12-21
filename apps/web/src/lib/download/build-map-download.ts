@@ -1,4 +1,6 @@
 import { prefCodeFromTopoProperties, to2DigitPrefCode } from "@stats47/area/area-code";
+import { isAreaRing } from "@stats47/gis/mlit-ksj/geometry";
+import { overviewGeometry } from "@stats47/gis/mlit-ksj/overview";
 import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils";
 
 import type { RankingDownloadRow } from "@stats47/ranking";
@@ -79,11 +81,6 @@ function polygonsOf(geometry: Feature["geometry"]): Position[][][] {
   return [];
 }
 
-/** 丸めで点が 3 つ未満に潰れた環は面にならない */
-function isAreaRing(ring: Position[]): boolean {
-  return new Set(ring.map(([x, y]) => `${x},${y}`)).size >= 3;
-}
-
 /**
  * 座標を丸め、潰れた小島 (外周) と穴を落とす。
  * Google マイマップは潰れた外周を 1 つでも含む県を、塗りのない線として読み込む
@@ -132,7 +129,7 @@ function describe(
   return lines.filter(Boolean).join("\n");
 }
 
-export function buildMapGeoJson({ features, values, meta }: MapDownloadInput): FeatureCollection {
+export function buildMapGeoJson({ features, values, meta }: MapDownloadInput): FeatureCollection<MultiPolygon> {
   const { yearName, byCode } = latestYearValues(values);
   // 参考値は階級の境目を決める標本に入れず、色も付けない (画面の地図と同じ扱い)
   const classify = classifier([...byCode.values()].flatMap((v) => (v.value ?? null) === null || v.reference ? [] : [v.value as number]));
@@ -180,7 +177,7 @@ export function buildMapKml(input: MapDownloadInput): string {
   // 桁数は同じ地図に並ぶ 47 県の値から 1 度だけ決める
   const precision = resolveValuePrecision([...byCode.values()].flatMap((v) => (v.value === null || v.value === undefined ? [] : [v.value])));
   const rankedCount = [...byCode.values()].filter((v) => v.rank).length;
-  const collection = buildMapGeoJson(input);
+  const collection = overviewGeometry(buildMapGeoJson(input));
   const styleIds = [...CLASS_COLORS_HEX, NO_DATA_HEX];
   const styles = styleIds
     .map(
@@ -204,5 +201,7 @@ export function buildMapKml(input: MapDownloadInput): string {
     })
     .join("");
   const docName = `${input.meta.title || input.meta.rankingKey}${yearName ? `（${yearName}）` : ""}`;
-  return `<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>${escapeXml(docName)}</name><description>${escapeXml(`stats47 のランキングを都道府県の地図にしたものです。\n${input.meta.pageUrl}\n${MAP_BOUNDARY_ATTRIBUTION}`)}</description>${styles}${placemarks}</Document></kml>`;
+  const kml = `<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>${escapeXml(docName)}</name><description>${escapeXml(`全国の比較用に境界を簡略化しています。細部はGeoJSONで確認してください。\n${input.meta.pageUrl}\n${MAP_BOUNDARY_ATTRIBUTION}`)}</description>${styles}${placemarks}</Document></kml>`;
+  if (new TextEncoder().encode(kml).length > 5_000_000) throw new Error("KMLが5MBを超えています。");
+  return kml;
 }

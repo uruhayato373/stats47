@@ -1,9 +1,10 @@
 export const GEO_SOURCE_CATALOG_KEY = 'app/geo/layers/items.json';
-export type GeoSourceAsset = { key: string; label: string; bytes: number };
+export type GeoSourceAsset = { key: string; label: string; bytes: number; displayHash?: string };
 export type GeoSourceItem = {
   dataId: string;
   version: string;
   sourceUrl: string;
+  sourceCount?: number;
   assets: GeoSourceAsset[];
 };
 export type GeoSourceCatalog = {

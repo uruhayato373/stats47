@@ -56,6 +56,9 @@ const viewerHash = sha(
     'apps/web/src/features/geo-analysis/components/GeoSourceNavigationList.tsx',
     'apps/web/src/features/geo-analysis/components/GeoSourceReading.tsx',
     'apps/web/src/features/geo-analysis/lib/geo-source-worker.ts',
+    'apps/web/src/features/geo-analysis/lib/geo-source-publication.ts',
+    'apps/web/src/features/geo-analysis/lib/geo-point-kml.ts',
+    'packages/gis/src/mlit-ksj/geometry.ts',
     'apps/web/src/features/geo-analysis/lib/geo-source-sampling.ts',
     'apps/web/src/features/geo-analysis/lib/geo-source-properties.ts',
     'apps/web/src/features/geo-analysis/lib/geo-source-initial-asset.ts',
@@ -359,7 +362,7 @@ async function main() {
         await status.waitFor();
         const mapStatus = await status.innerText();
         if (
-          !mapStatus.includes(features.length.toLocaleString('ja-JP') + '地物')
+          !mapStatus.startsWith('区画内 ' + features.length.toLocaleString('ja-JP') + '地物／')
         )
           throw new Error('原典と表示の地物数が不一致');
         if (entry.dataId === 'L03-a') {

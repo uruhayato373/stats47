@@ -55,6 +55,8 @@
       "import": "./src/subjects/index.ts",
       "require": "./src/subjects/index.ts"
     },
+    "./mlit-ksj/geometry": "./src/mlit-ksj/geometry.ts",
+    "./mlit-ksj/overview": "./src/mlit-ksj/overview.ts",
     "./mlit-ksj/catalog": {
       "types": "./src/mlit-ksj/catalog.ts",
       "import": "./src/mlit-ksj/catalog.ts",
