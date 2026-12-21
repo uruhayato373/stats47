@@ -78,6 +78,7 @@ export function buildPopulation({ articles, landings, evidence, ledgerProducts }
       title: article.title,
       priceYen: article.priceJpy ?? null,
       noteId: article.noteUrl ? article.noteUrl.split("/").pop() : null,
+      publishedOn: article.publishedAt ?? null,
       productId: landing?.productId ?? null,
       displayTitle: landing?.displayTitle ?? null,
       use: landing?.useCases?.[0]?.title ?? null,
@@ -220,6 +221,8 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       profit.contributionYen = profit.netRevenueYen - profit.supportCostYen - profit.fixedCostYen;
       profit.verdict = profit.contributionYen >= 0 ? "固定費を回収" : `固定費まで ${-profit.contributionYen} 円`;
     }
+    const deliveryRow = (sources.deliveries?.candidates ?? []).find((x) => x.subjectId === id) ?? null;
+    const stages = salesStages({ row, proto: p, delivery: deliveryRow, soldDelivery: sources.soldDeliveries?.[id] ?? null, measure: m, profit, stance: strategy.lines.find((l) => l.id === row.line)?.stance });
     const settled = PHASES.every((ph) => SETTLED.has(phases[ph.id].status));
     return {
       productId: id,
@@ -233,9 +236,60 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       priority: design?.improvement?.priority ?? null,
       nextAction: nextAction(phases),
       phases,
+      stages,
       accepted: settled,
     };
   });
+}
+
+/** 販売の段階 (DATA-PACK-ROLLOUT-01 PHASE 21)。検査に合格しただけでは「販売中」「受取確認済み」「採算確認済み」にしない */
+export const SALES_STAGES = [
+  ["prototype", "非公開試作"],
+  ["real-data", "実データ検証済み"],
+  ["deliverable", "販売用納品物完成"],
+  ["device", "実機確認済み"],
+  ["approval", "公開承認"],
+  ["on-sale", "販売中"],
+  ["buyer-receipt", "購入者側の受取確認済み"],
+  ["observing", "効果観測中"],
+  ["profitable", "採算確認済み"],
+];
+
+/**
+ * 版ごとの段階。reached は true / false (根拠つき)。最後に連続して true の段階が現在地。
+ * sold = 販売中の版 (note に添付済み)、candidate = 納品候補 (未公開)。
+ * judgement = 改善・停止・保留 (商品群の構え) は段階とは別に持つ。
+ */
+export function salesStages({ row, proto, delivery, soldDelivery, measure, profit, stance }) {
+  const st = (id, reached, basis) => ({ id, label: SALES_STAGES.find(([k]) => k === id)[1], reached, basis });
+  const observed = measure?.salesCoverage === "covered";
+  const profitable = profit?.contributionYen !== null && profit?.contributionYen !== undefined && profit.contributionYen >= 0;
+  const profitStage = st("profitable", profitable, profit?.contributionYen === null || profit?.contributionYen === undefined ? "販売数が欠測で判定しない" : profit.verdict);
+  const sold = [
+    st("prototype", true, "販売中の版は試作の段階を経ずに公開済み (2026-10)"),
+    st("real-data", Boolean(soldDelivery), soldDelivery ? `固定版 ${soldDelivery.version} の SHA を台帳と照合` : "販売中の版の照合記録なし"),
+    st("deliverable", Boolean(soldDelivery), soldDelivery ? `添付 ZIP ${soldDelivery.sha256.slice(0, 12)}…` : "添付 ZIP の記録なし"),
+    st("device", soldDelivery?.officeValidation === "verified", soldDelivery?.officeValidation === "verified" ? `Office 実機 ${soldDelivery.verifiedAt ?? ""} (Windows)` : `Office 実機 ${soldDelivery?.officeValidation ?? "記録なし"}`),
+    st("approval", true, "公開済み"),
+    st("on-sale", row.noteId !== null, row.noteId ? `note ${row.noteId} (${row.publishedOn ?? "公開日不明"})` : "販売記事なし"),
+    st("buyer-receipt", false, "購入者アカウントでの受取の記録なし"),
+    st("observing", observed, observed ? `販売数 ${measure.units} 件 (${measure.salesPeriod})` : "販売数が欠測"),
+    profitStage,
+  ];
+  const c = delivery;
+  const candidate = [
+    st("prototype", Boolean(proto?.passed), proto ? `${proto.kind} 検算 ${proto.checks} 件${proto.passed ? "" : "・不合格"}` : "試作なし"),
+    st("real-data", proto?.dataMode === "real", proto ? (proto.dataMode === "real" ? "実データ" : `入力が ${proto.dataMode}`) : "試作なし"),
+    st("deliverable", Boolean(c?.passed), c ? `${c.candidateVersion}・${c.files.length} ファイル・検査 ${c.checks} 件${c.passed ? "" : `・不合格 ${c.failures.length}`}` : "納品候補なし"),
+    st("device", ["device-verified", "approved", "published"].includes(c?.status), c && c.status !== "candidate" ? c.status : "Excel / PowerPoint / QGIS の実機確認待ち"),
+    st("approval", ["approved", "published"].includes(c?.status), "販売添付の差し替えは運営者の承認が要る"),
+    st("on-sale", c?.status === "published", "未公開"),
+    st("buyer-receipt", false, "未公開"),
+    st("observing", false, "未公開"),
+    st("profitable", false, "未公開"),
+  ];
+  const current = (list) => { let last = null; for (const x of list) { if (!x.reached) break; last = x; } return last ? last.label : "未着手"; };
+  return { sold, candidate, soldStage: current(sold), candidateStage: current(candidate), judgement: { "price-test": "改善 (価格の実験中)", keep: "継続", hold: "保留", stop: "停止" }[stance] ?? "未分類" };
 }
 
 function nextAction(phases) {

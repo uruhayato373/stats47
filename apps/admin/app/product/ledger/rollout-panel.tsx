@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { Cell, DataTable, PanelCard, Row, StatusBadge, type Tone } from "@/components/admin-ui";
 import { ErrorNote } from "@/components/ops/primitives";
-import { type RolloutStatus, readRollout } from "@/lib/server/data-pack-rollout";
+import { type RolloutStatus, type SalesStage, readRollout } from "@/lib/server/data-pack-rollout";
 import { hasError } from "@/lib/server/state-io";
 
 const TONE: Record<RolloutStatus, Tone> = {
@@ -20,6 +20,16 @@ const LABEL: Record<RolloutStatus, string> = {
 };
 const pct = (v: number | null) => (v === null ? "—" : `${(v * 100).toFixed(2)}%`);
 const num = (v: number | null) => (v === null ? "未計測" : v.toLocaleString());
+
+function Stages({ list }: { list: SalesStage[] }) {
+  return (
+    <ul className="space-y-0.5 text-xs">
+      {list.map((s) => (
+        <li key={s.id}><StatusBadge tone={s.reached ? "good" : "neutral"}>{s.reached ? "済" : "未"}</StatusBadge> {s.label}<span className="text-muted-foreground"> — {s.basis}</span></li>
+      ))}
+    </ul>
+  );
+}
 
 /** 全件検収: 工程別の件数、商品×工程、商品別の実売・採算・次の作業、開発候補の採否、漏れ */
 export function RolloutPanel() {
@@ -43,6 +53,19 @@ export function RolloutPanel() {
               <Cell nowrap>{p.id} {p.name}</Cell>
               {STATUS_ORDER.map((s) => <Cell key={s} nowrap>{p.counts[s]}</Cell>)}
               <Cell>{p.incompleteIds.join("、") || "—"}</Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </PanelCard>
+      <PanelCard id="sales-stages" title="販売の段階 (版ごと)"
+        description="販売中の版 (note に添付した固定版) と納品候補 (未公開の改訂版・新商品) を分けて、段階ごとに済・未と根拠を出す。検査の合格だけでは販売中・受取確認済み・採算確認済みにしない。">
+        <DataTable columns={["商品", "販売中の版", "納品候補", "判断"]}>
+          {r.matrix.map((row) => (
+            <Row key={row.articleKey}>
+              <Cell nowrap><strong>{row.productId}</strong><div className="text-muted-foreground">{row.name}</div></Cell>
+              <Cell><Stages list={row.stages.sold} /></Cell>
+              <Cell><Stages list={row.stages.candidate} /></Cell>
+              <Cell nowrap>{row.stages.judgement}</Cell>
             </Row>
           ))}
         </DataTable>
@@ -95,13 +118,15 @@ export function RolloutPanel() {
         </DataTable>
       </PanelCard>
       <PanelCard title={`開発候補の採否 ${r.candidateRows.length}件`} description="販売商品とは別に数える。採用でも登録・公開は個別の承認が要る。">
-        <DataTable columns={["候補", "形態", "採否", "状態", "理由", "再開条件"]}>
+        <DataTable columns={["候補", "形態", "採否", "状態", "納品候補", "商品化の案", "理由", "再開条件"]}>
           {r.candidateRows.map((c) => (
             <Row key={c.id}>
               <Cell nowrap><strong>{c.id}</strong><div className="text-muted-foreground">{c.name}</div></Cell>
               <Cell nowrap>{c.form}</Cell>
               <Cell nowrap>{c.verdictLabel ?? "未記録"}</Cell>
               <Cell><StatusBadge tone={TONE[c.status.status]}>{LABEL[c.status.status]}</StatusBadge><div className="text-muted-foreground">{c.status.basis}</div></Cell>
+              <Cell>{c.delivery ? <><StatusBadge tone={c.delivery.passed ? "info" : "bad"}>{c.delivery.passed ? "納品物完成・実機確認待ち" : "検査不合格"}</StatusBadge><div className="text-muted-foreground">{c.delivery.version}・{c.delivery.files} ファイル・検査 {c.delivery.checks} 件</div></> : "—"}</Cell>
+              <Cell>{c.productization ? <><strong>{c.productization.title}</strong><div className="text-muted-foreground">{c.productization.buyer}・提案価格 ¥{c.productization.priceYenProposal.toLocaleString()} (手取り ¥{c.productization.netPerSaleYen.toLocaleString()})・必要販売数 {c.productization.requiredSales ?? "—"}</div><div>{c.productization.recommendation}</div></> : "—"}</Cell>
               <Cell>{c.reason ?? "—"}</Cell>
               <Cell>{c.reopen ?? "—"}</Cell>
             </Row>
