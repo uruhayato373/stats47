@@ -5,7 +5,7 @@ import { readDataSales, readProductLedger, resolveCandidate, salesExamples, type
 import { hasError, readJson } from "@/lib/server/state-io";
 
 const item = {
-  key: "example", title: "比較表", line: "data-pack-theme", channel: "note", status: "published",
+  key: "example", title: "比較表", line: "data-pack-theme", productClass: "theme" as const, channel: "note", status: "published",
   salesYen: null, pageViews: 0,
 };
 const landing = {
@@ -20,9 +20,15 @@ const source = {
 describe("データ販売の管理表示", () => {
   it("販売中のnoteデータ商品だけを取り、未計測と実測ゼロを保つ", () => {
     const rows = salesExamples([item, { ...item, status: "draft" }, { ...item, channel: "kdp" },
-      { ...item, line: "note-short" }, { ...item, line: "knowhow-kit" }], [landing], [source]);
+      { ...item, line: "note-short", productClass: null }, { ...item, line: "knowhow-kit", productClass: null },
+      { ...item, productClass: "free-sample" as const }], [landing], [source]);
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ name: "比較", use: "地域比較", exampleCount: 2, salesYen: null, pageViews: 0 });
+  });
+
+  it("商品群の名前や価格ではなく主分類で拾い、横断パックも同じ一覧に載せる", () => {
+    const rows = salesExamples([{ ...item, line: "renamed-line", productClass: "cross" as const }, { ...item, productClass: undefined }], [landing], [source]);
+    expect(rows.map((r) => r.productClass)).toEqual(["cross"]);
   });
 
   it("見本なし、異なる商品、重複、空の図は件数を確定せず、販売行を残す", () => {

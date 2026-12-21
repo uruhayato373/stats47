@@ -2,6 +2,7 @@
   "packs": {
     "P-01": {
       "theme": "population-household",
+      "productClass": "theme",
       "name": "人口・世帯データパック（47都道府県）",
       "audience": [
         "企画・営業",
@@ -46,6 +47,7 @@
     },
     "P-02": {
       "theme": "income-wage-hiring",
+      "productClass": "theme",
       "name": "所得・賃金・採用データパック（47都道府県）",
       "audience": [
         "人事・採用支援",
@@ -95,6 +97,7 @@
     },
     "P-03": {
       "theme": "tourism-lodging",
+      "productClass": "theme",
       "name": "観光・宿泊データパック（47都道府県）",
       "audience": [
         "観光事業者",
@@ -142,6 +145,7 @@
     },
     "P-04": {
       "theme": "municipal-finance",
+      "productClass": "theme",
       "name": "自治体財政データパック（47都道府県）",
       "audience": [
         "自治体・公務員",
@@ -190,6 +194,7 @@
     },
     "P-05": {
       "theme": "healthcare-nursing",
+      "productClass": "theme",
       "name": "医療・介護データパック（47都道府県）",
       "audience": [
         "医療・介護事業者",
@@ -237,6 +242,7 @@
     },
     "P-06": {
       "theme": "education-childcare",
+      "productClass": "theme",
       "name": "教育・子育てデータパック（47都道府県）",
       "audience": [
         "教育関係者",
@@ -284,6 +290,7 @@
     },
     "P-07": {
       "theme": "migration-living",
+      "productClass": "theme",
       "name": "移住・生活データパック（47都道府県）",
       "audience": [
         "移住支援",
@@ -332,6 +339,7 @@
     },
     "P-08": {
       "theme": "retail-trade-area",
+      "productClass": "theme",
       "name": "出店・商圏データパック（47都道府県）",
       "audience": [
         "小売・飲食事業者",
@@ -379,6 +387,7 @@
     },
     "P-09": {
       "theme": "industry-economy",
+      "productClass": "theme",
       "name": "産業・経済データパック（47都道府県）",
       "audience": [
         "事業企画",
@@ -425,6 +434,7 @@
     },
     "P-10": {
       "theme": "disaster-infrastructure",
+      "productClass": "theme",
       "name": "防災・インフラデータパック（47都道府県）",
       "audience": [
         "自治体・公務員",
@@ -472,6 +482,7 @@
     },
     "P-11": {
       "theme": "map-chart-assets",
+      "productClass": "theme",
       "name": "都道府県 地図・チャート素材集",
       "audience": [
         "編集者・ライター",
@@ -517,6 +528,7 @@
     },
     "P-12": {
       "theme": "all-in-one",
+      "productClass": "all-in-one",
       "name": "都道府県データ 全部入りバンドル",
       "audience": [
         "企画・営業",
@@ -611,6 +623,7 @@
     },
     "P-13": {
       "theme": "free-trial",
+      "productClass": "free-sample",
       "name": "都道府県データ 無料お試しサンプル",
       "audience": [
         "はじめての購入者"
@@ -646,6 +659,7 @@
     },
     "P-14": {
       "theme": "household-consumption",
+      "productClass": "theme",
       "name": "家計・消費データパック（47県庁所在市）",
       "audience": [
         "企画・営業",

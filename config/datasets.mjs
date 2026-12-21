@@ -662,6 +662,7 @@ export const DATASETS = [
     refs: [
       { field: "packs.*.licenseId", to: "products.licenses", key: "licenses.$keys" },
       { field: "packs.*.datasets[]", to: "products.pack-datasets", key: "key" },
+      { field: "packs.*.components[].productId", to: "products.landings", key: "productId" },
     ],
   }),
   d("products.pack-datasets", "data/products/packs/datasets/{name}.json", "evidence", "product", "data", "商品に焼く基準年固定の実データ (1 指標 1 ファイル。ファイル名と key は R2 の app/ranking/<key>/values.json の指標キー。47 県の値と手で書いた出典の行。正規化の前の入力)。読み込みは packages/product-factory/src/data/datasets/<key>.ts (正規化と export の組み立て)", {

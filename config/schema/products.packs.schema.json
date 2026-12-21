@@ -13,9 +13,26 @@
       "propertyNames": { "pattern": "^P-\\d{2}$" },
       "additionalProperties": {
         "type": "object",
-        "required": ["theme", "name", "audience", "jobToBeDone", "formats", "price", "dataMode", "metrics", "datasets", "templateIds", "licenseId", "supportLevel", "compatibility", "risk", "status"],
+        "required": ["theme", "productClass", "name", "audience", "jobToBeDone", "formats", "price", "dataMode", "metrics", "datasets", "templateIds", "licenseId", "supportLevel", "compatibility", "risk", "status"],
         "additionalProperties": false,
         "properties": {
+          "productClass": { "description": "主分類 (商品群を決める正本。価格で決めない。municipality=市区町村、theme=テーマ別、all-in-one=総合集、cross=横断パック、free-sample=無料見本)", "enum": ["municipality", "theme", "all-in-one", "cross", "free-sample"] },
+          "components": {
+            "description": "横断パックの構成元 (productClass が cross のときだけ持つ。内容の参照で、売上は構成元に足さない。商品ID・版・指標・年・地域単位から元の販売版に戻れる)",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["productId", "version", "metricKeys", "year", "areaUnit"],
+              "properties": {
+                "productId": { "type": "string", "pattern": "^[A-Z]+(-[A-Z0-9]+)+$" },
+                "version": { "type": "string", "minLength": 1 },
+                "metricKeys": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+                "year": { "type": "string", "minLength": 4 },
+                "areaUnit": { "enum": ["prefecture", "municipality"] }
+              }
+            }
+          },
           "theme": {
             "description": "パックのテーマ (PackTheme)。パックと 1:1",
             "enum": [

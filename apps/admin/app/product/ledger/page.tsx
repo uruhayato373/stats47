@@ -60,7 +60,14 @@ export default function ProductLedgerPage() {
           {" ・ "}<Link href="#development" className="underline underline-offset-4">商品開発の候補と判断</Link>
         </p>
         {due.length > 0 ? <StatusBadge tone="warn">判定の期日が来た価格実験 {due.map((experiment) => experiment.id).join("・")}</StatusBadge> : null}
-        {ledger.unassigned.length > 0 ? <StatusBadge tone="bad">商品群に入らない商品 {ledger.unassigned.length} 件</StatusBadge> : null}
+        {ledger.unassigned.length > 0 ? (
+          <>
+            <StatusBadge tone="bad">商品群に入らない商品 {ledger.unassigned.length} 件 (価格では割り当てない。要確認)</StatusBadge>
+            <ul className="list-disc pl-5 text-sm">
+              {ledger.unassigned.map((key) => <li key={key}>{key}: {ledger.unassignedReasons?.[key] ?? "理由の記録なし"}</li>)}
+            </ul>
+          </>
+        ) : null}
         <DataTable columns={["商品群", "構え", "本数", "価格", "閲覧", "売上", "次の見直し"]}>
           {ledger.lines.map((line) => (
             <Row key={line.id}>

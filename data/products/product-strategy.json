@@ -64,9 +64,7 @@
         "status": [
           "published"
         ],
-        "keys": [
-          "muni-manufacturing-shipment-data"
-        ]
+        "productClass": "municipality"
       }
     },
     {
@@ -90,9 +88,7 @@
         "status": [
           "published"
         ],
-        "vertical": "product-sales",
-        "minYen": 1,
-        "maxYen": 1000
+        "productClass": "theme"
       }
     },
     {
@@ -116,8 +112,31 @@
         "status": [
           "published"
         ],
-        "vertical": "product-sales",
-        "minYen": 1001
+        "productClass": "all-in-one"
+      }
+    },
+    {
+      "id": "data-pack-cross",
+      "name": "横断パック",
+      "stance": "hold",
+      "audience": "複数の販売版から必要な列だけを組み合わせて使う人 (未登録。DATA-PACK-DEVELOPMENT-01 の候補評価を経て登録する)",
+      "harm": "M・A",
+      "payReason": "別々の商品に分かれた指標を、同じ地域コードと年の注記つきで一枚にまとめる手間を減らす",
+      "priceRule": "未登録のため価格なし。登録時に価格の履歴へ記録する",
+      "demandEvidence": "未確認。販売記事なし (2026-12-21 時点)",
+      "nextReviewOn": "2027-01-05",
+      "basis": {
+        "decidedOn": "2026-12-21",
+        "sections": [
+          "§4.4"
+        ]
+      },
+      "match": {
+        "channel": "note",
+        "status": [
+          "published"
+        ],
+        "productClass": "cross"
       }
     },
     {

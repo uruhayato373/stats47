@@ -71,6 +71,7 @@
               "status": { "type": "array", "minItems": 1, "items": { "type": "string" } },
               "keys": { "type": "array", "minItems": 1, "items": { "type": "string" }, "description": "この商品だけを指すときの商品のキー (記事台帳の key・KDP の id)" },
               "vertical": { "type": "string" },
+              "productClass": { "description": "主分類で指す商品群 (商品IDの定義の productClass)。販売記事 (product-sales) は productClass か keys の商品群にだけ入り、価格の範囲では割り当てない", "enum": ["municipality", "theme", "all-in-one", "cross", "free-sample"] },
               "minYen": { "type": "integer" },
               "maxYen": { "type": "integer" }
             }
