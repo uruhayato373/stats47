@@ -183,7 +183,8 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       if (stopped) return cell("stopped", "商品群の構えが停止。点検と停止理由まで");
       if (!item) return cell("incomplete", "原稿の検査記録なし");
       if (item.failures?.length) return cell("incomplete", `照合の不一致: ${item.failures.join(",")}`);
-      return cell("awaiting-approval", `非公開原稿 ${item.sections} 項目を販売版と照合済み。公開は個別承認`, { sha256: item.sha256 });
+      if (kind === "lpNote" && d.revision?.failures?.length) return cell("incomplete", `改訂の差分原稿の不一致: ${d.revision.failures.join(",")}`);
+      return cell("awaiting-approval", `非公開原稿 ${item.sections} 項目を販売版と照合済み${kind === "lpNote" && d.revision ? "・改訂の差分原稿を候補の収録一覧と照合済み" : ""}。公開は個別承認`, { sha256: item.sha256 });
     };
     phases.P5 = draftCell("lpNote");
     const r = routes.get(id);

@@ -86,7 +86,7 @@ function describeFile(p: string): string {
   if (n === "join-table.csv") return "地図ソフトで境界と結合するための表";
   if (n === "join-guide.md") return "QGIS での結合手順";
   if (n === "README-ja.md") return "使い方と注意事項";
-  if (n === "FILES.csv") return "収録一覧 (このファイル)";
+  if (n === "FILES.csv") return "収録一覧 (ファイル名・容量・SHA-256・前の版との違い)";
   if (n === "CHANGELOG-ja.md") return "変更履歴";
   if (n === "LINEAGE.csv") return "列ごとの構成元 (商品・版・指標・年)";
   if (n === "README.md") return "使い方と注意事項 (前の版の説明)";
@@ -276,7 +276,36 @@ async function main() {
     const ledger = { description: "販売用の納品候補 ZIP の検査記録。build-data-pack-deliveries.ts が ZIP を展開して読み直して書く。実体は .local/data-packs/_candidates/<revision>/ (非公開)。手で書かない", ...report };
     fs.writeFileSync(path.join(ROOT, datasetPath("products.delivery-candidates")), `${JSON.stringify(ledger, null, 2)}\n`);
   }
+  if (!only) writeRevisionDrafts(rows);
   if (rows.some((r) => !r.passed)) process.exitCode = 1;
+}
+
+/**
+ * 販売文の差分原稿 (PHASE 16)。既存の LP・note 原稿 (販売中の版を説明) は変えず、改訂候補で増える物だけを
+ * .local/product-portfolio/drafts/<ID>/revision.md に書く。中身は候補の収録一覧から作り、手で数字を書かない。
+ * verify-data-pack-rollout.mjs --only drafts が候補の版・追加ファイルとの一致を検査する。
+ */
+function writeRevisionDrafts(rows: Record<string, unknown>[]) {
+  for (const r of rows.filter((x) => x.kind === "revision" && x.passed)) {
+    const c = r as unknown as DeliveryCandidate & { title: string };
+    const added = c.files.filter((f) => f.origin === "added");
+    const body = [
+      `# 改訂版の販売文 (差分): ${c.title} (${c.subjectId})`, "",
+      "> **非公開原稿・未承認・配信禁止。** 販売添付の差し替えと本文の更新は運営者の承認後に行う。承認までは販売中の版の説明 (lp.md・note.md) のまま。", "",
+      `- 対象の候補版: ${c.candidateVersion}`,
+      `- 元の販売版: ${c.baseVersion} (ファイルはバイト単位で同じまま収録)`, "",
+      "## 収録内容に足す行", "",
+      ...added.map((f) => `- \`${f.path}\`: ${describeFile(f.path)}`), "",
+      "## 本文に足す説明 (案)", "",
+      `この版では、販売中の版 (${c.baseVersion}) の中身はそのままに、${added.some((f) => f.path.endsWith("comparison-template.xlsx")) ? "地域を選ぶと表とグラフが変わる地域比較の Excel テンプレート" : "図の編集用の素材"}と、使い方・収録一覧・変更履歴を追加しました。既に購入した方が持っているファイルの中身は変わりません。`, "",
+      "## 承認前に確かめること", "",
+      "- Excel 365 (Windows / Mac)・PowerPoint・QGIS での実機確認 (READINESS.md の手順)",
+      "- note の添付を差し替えた後、購入者の画面から ZIP を受け取り、SHA-256 が候補版と一致すること",
+    ].join("\n");
+    const dir = path.join(BASE, ".local/product-portfolio/drafts", c.subjectId);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "revision.md"), `${body}\n`);
+  }
 }
 
 main().catch((e) => { console.error(e instanceof Error ? e.message : e); process.exit(1); });

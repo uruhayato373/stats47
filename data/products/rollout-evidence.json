@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:56:03.837Z",
+  "generatedAt": "2026-12-21T07:05:35.062Z",
   "prototypes": [
     {
       "subjectId": "P-03",
@@ -504,6 +504,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-01/revision.md",
+        "sha256": "53cdc08155b85088027ef6b8ac5ecce5c4d9ca695d484d6bdb8464cadb226a04",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-01/promo.md",
         "sha256": "3f2134098e4aaf203466acd1118b74d75834b89eded96f4634e7bb2275ad8c37",
@@ -517,6 +522,11 @@
         "path": ".local/product-portfolio/drafts/P-02/lp.md",
         "sha256": "83690aa121c90e45ec969cfecd0ea8dbbe6b2d0376dbe91145a2728e5c22e665",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-02/revision.md",
+        "sha256": "e6374a1f375d33b8e304763e024794f093cbd6c0fd972edbb7f84e77336dd543",
         "failures": []
       },
       "promo": {
@@ -534,6 +544,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-03/revision.md",
+        "sha256": "0a0b5315c02d7bdde07a90d070f6363dac59b1e54f2ca23fb7e22f51c65b9af4",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-03/promo.md",
         "sha256": "bdcf79e379b1fd1e80fde9bc8aa0e310e4bfe7cc7addb1a98a9a5ffed8cd0f25",
@@ -547,6 +562,11 @@
         "path": ".local/product-portfolio/drafts/P-04/lp.md",
         "sha256": "f82652222260282d7f181f10732044f24f17c5e4a848ac8e5273cea6b8d1bd60",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-04/revision.md",
+        "sha256": "365f356277676186119dc1b23e4b6f76c683207d81c4cfff18167e851f13f335",
         "failures": []
       },
       "promo": {
@@ -564,6 +584,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-05/revision.md",
+        "sha256": "423e900944719c0aa97a548da5e3b94c690102a651cf0c5d462ccb520a242793",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-05/promo.md",
         "sha256": "90ac69d5b78db2db5d7a189ca07bd144a1781506eaea7e14efc6253d428d5627",
@@ -577,6 +602,11 @@
         "path": ".local/product-portfolio/drafts/P-06/lp.md",
         "sha256": "1891d891213b4c8312f05c6ac5833c0b66fe9ae80db6e22b1a2cadaebc23142e",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-06/revision.md",
+        "sha256": "1d64295db9e2d209083d31fac896e13aa676ca9800f7929d8462d095c0ca4d09",
         "failures": []
       },
       "promo": {
@@ -594,6 +624,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-07/revision.md",
+        "sha256": "b000d2b689eed6af64e8b7a0909f4ebf800bbefd8e14c1604138646868ec02f6",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-07/promo.md",
         "sha256": "941c52862aa884438c8728c640525a89b4121e36a3427bf4d97a6b09544a17b7",
@@ -607,6 +642,11 @@
         "path": ".local/product-portfolio/drafts/P-08/lp.md",
         "sha256": "c7ec023b6a9a3c80664e4b1794b370c5ddfb5a4b4af8b7516d0598adc4f12dbd",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-08/revision.md",
+        "sha256": "4af201b4a41fb4dfddedf8f1f61d364e5601c152603000a6a02974f3b1ad4724",
         "failures": []
       },
       "promo": {
@@ -624,6 +664,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-09/revision.md",
+        "sha256": "90cf413cd370af30f0c19a52781294fafa5baff0fc9a9f6d095e81a76f12c92e",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-09/promo.md",
         "sha256": "83535df6f609c2c596a37696e346604015765a4eddc97a658d1fa4c1fbcef27b",
@@ -637,6 +682,11 @@
         "path": ".local/product-portfolio/drafts/P-10/lp.md",
         "sha256": "afb209b5d374ae9a71e4cf537df82c267909c78fcd81848e9639505c07a0b653",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-10/revision.md",
+        "sha256": "c5366503d5e4fad6e144876ca0a0064d823bbb0e28b82f961e7c7fa333854bdf",
         "failures": []
       },
       "promo": {
@@ -654,6 +704,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-11/revision.md",
+        "sha256": "a202d9bd6bf778502ba8f790672f54cfdbecaaabffb2d0e402fda555ca396bc3",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-11/promo.md",
         "sha256": "6ae13e44acabe1b0dc737aea1d9e0b6259b098a6da2cb24bf3859c9df912c6d7",
@@ -667,6 +722,11 @@
         "path": ".local/product-portfolio/drafts/P-12/lp.md",
         "sha256": "03e63fd8df5d51843afeee09587da65930e82ea5ab7abc3e2901bd42d6051e9e",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-12/revision.md",
+        "sha256": "32528067284d759307738fbcfaef12ecddfeaebeddfce62580a2f4d21a36a74c",
         "failures": []
       },
       "promo": {
@@ -684,6 +744,11 @@
         "sections": 17,
         "failures": []
       },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/P-14/revision.md",
+        "sha256": "6050abc59c9d33604c0095198c6cc532d6da358c0b01bc159e2d6e49d1d15a87",
+        "failures": []
+      },
       "promo": {
         "path": ".local/product-portfolio/drafts/P-14/promo.md",
         "sha256": "4eccda0fd8fe7365d07a6c21eb391d61fffde302d5867408536e02b1a42a5967",
@@ -697,6 +762,11 @@
         "path": ".local/product-portfolio/drafts/MUNI-MANUFACTURING/lp.md",
         "sha256": "e21b7b7ba887e5a5be406a9d968b663e7286ce517eadfed76029b48a866b7d5f",
         "sections": 17,
+        "failures": []
+      },
+      "revision": {
+        "path": ".local/product-portfolio/drafts/MUNI-MANUFACTURING/revision.md",
+        "sha256": "cdd827f9a81cd615466bd6ecf5fd75eac8fbf372bae6b25ef8f38aac3718e048",
         "failures": []
       },
       "promo": {
