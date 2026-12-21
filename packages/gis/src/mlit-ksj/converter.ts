@@ -5,6 +5,8 @@
  */
 
 import * as fs from "node:fs";
+import { feature as decode } from "topojson-client";
+import { hasBrokenArea } from "./geometry";
 import proj4 from "proj4";
 import * as topojsonServer from "topojson-server";
 import * as topojsonSimplify from "topojson-simplify";
@@ -183,21 +185,38 @@ export function convertGeoJsonFeatureCollectionToTopoJson(
     simplifyOptions.quantize
   );
 
+  // 量子化や簡略化で小さな外周・穴が潰れたファイルは、同じ地物順で精度を戻す。
+  // 大きな配布区画を二重に展開しないよう、1 地物ずつ検査する。
+  function valid(candidate: Topology): boolean {
+    const object = candidate.objects[objectName];
+    if (object.type !== "GeometryCollection" || object.geometries.length !== featureCount) return false;
+    return object.geometries.every((part) => {
+      if (part.type !== "Polygon" && part.type !== "MultiPolygon" && part.type !== "GeometryCollection") return true;
+      const decoded = decode(candidate, part);
+      return decoded.type === "FeatureCollection"
+        ? decoded.features.every(f => !hasBrokenArea(f.geometry))
+        : !hasBrokenArea(decoded.geometry);
+    });
+  }
+
   // 簡略化（ポイントデータは不要）
   if (simplifyOptions.simplifyQuantile > 0) {
     const presimplified = topojsonSimplify.presimplify(topo as never);
     const minWeight = topojsonSimplify.quantile(
       presimplified,
-      simplifyOptions.simplifyQuantile
+      // topojson-simplify は重みの降順。設定値は「除く割合」。
+      1 - simplifyOptions.simplifyQuantile
     );
     const simplified = topojsonSimplify.simplify(presimplified, minWeight);
     console.log(
       `  簡略化: quantize=${simplifyOptions.quantize}, quantile=${simplifyOptions.simplifyQuantile}`
     );
-    return { topology: simplified as unknown as Topology, featureCount };
+    if (valid(simplified)) return { topology: simplified, featureCount };
   }
-
-  return { topology: topo as unknown as Topology, featureCount };
+  if (valid(topo)) return { topology: topo, featureCount };
+  const original = topojsonServer.topology({ [objectName]: geojson as never });
+  if (!valid(original)) throw new Error(`${dataId}: 原典の面が退化しています。外周と穴を確認してください。`);
+  return { topology: original, featureCount };
 }
 
 /**
