@@ -3,6 +3,7 @@ import ExcelJS from "exceljs";
 import JSZip from "jszip";
 import { buildComparisonWorkbook, type ComparisonSpec, expectedShares, REASON_MISSING, REASON_SINGLE_SUPPRESSED, validateSpec } from "../comparison-workbook";
 import { FormulaEvaluator, verifyComparisonWorkbook } from "../workbook-verify";
+import { auditWorkbook } from "../workbook-audit";
 
 // 架空の入力 (実データではない)。先頭ゼロ・実測ゼロ・欠測・秘匿を含める
 const areas = [
@@ -141,5 +142,41 @@ describe("地域比較の分析テンプレート", () => {
     const wrong = { ...crossSpec, lineage: [crossSpec.lineage![0], { ...crossSpec.lineage![1], version: "v3" }] };
     expect((await verifyComparisonWorkbook(buffer, wrong, [])).failures.some((f) => f.includes("TEST-B v3"))).toBe(true);
     expect(() => validateSpec({ ...crossSpec, lineage: [crossSpec.lineage![0]] })).toThrow(/構成元に戻れない列/);
+  });
+});
+
+describe("販売前の Excel の値以外の検査 (workbook-audit)", () => {
+  const spec: ComparisonSpec = {
+    title: "テスト", subjectId: "TEST-AUDIT", areaUnit: "prefecture",
+    areas: [{ code: "01000", name: "北海道" }, { code: "13000", name: "東京都" }, { code: "47000", name: "沖縄県" }],
+    metrics: [{ key: "a", label: "指標A", unit: "人", year: "2024", source: "テスト", mode: "real", values: { "01000": 1, "13000": 0, "47000": null } }],
+    selection: ["01000", "13000", "47000"], notes: [], usage: ["選ぶ"],
+  };
+  it("生成したままの Excel は合格する", async () => {
+    const { buffer } = await buildComparisonWorkbook(spec);
+    expect((await auditWorkbook(buffer, 1)).failures).toEqual([]);
+  });
+  it("外部リンク・隠しシート・作業用シート・個人名・固定画像・#REF! を検出する (意図的に壊して確かめる)", async () => {
+    const { buffer } = await buildComparisonWorkbook(spec);
+    const zip = await JSZip.loadAsync(buffer);
+    zip.file("xl/externalLinks/externalLink1.xml", "<externalLink/>");
+    zip.file("xl/media/image1.png", "x");
+    zip.file("xl/workbook.xml", (await zip.file("xl/workbook.xml")!.async("string")).replace('name="出典" state="visible"', 'name="出典" state="hidden"'));
+    zip.file("docProps/core.xml", (await zip.file("docProps/core.xml")!.async("string")).replace("<cp:lastModifiedBy>Unknown</cp:lastModifiedBy>", "<cp:lastModifiedBy>山田太郎</cp:lastModifiedBy>"));
+    const broken = await zip.generateAsync({ type: "nodebuffer" });
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(broken as unknown as ArrayBuffer);
+    wb.addWorksheet("作業用");
+    wb.getWorksheet("比較")!.getCell("Z1").value = { formula: "[1]Sheet1!A1", result: { error: "#REF!" } } as ExcelJS.CellValue;
+    const rewritten = Buffer.from(await wb.xlsx.writeBuffer());
+    const f = (await auditWorkbook(broken, 1)).failures.join(" / ");
+    expect(f).toMatch(/外部ブックへのリンク/);
+    expect(f).toMatch(/固定画像/);
+    expect(f).toMatch(/隠しシート/);
+    expect(f).toMatch(/最終更新者に名前/);
+    const g = (await auditWorkbook(rewritten, 1)).failures.join(" / ");
+    expect(g).toMatch(/想定外のシート「作業用」/);
+    expect(g).toMatch(/外部参照か #REF!/);
+    expect(g).toMatch(/#REF!/);
   });
 });

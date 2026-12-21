@@ -19,8 +19,9 @@ import { PREFECTURE_COUNT } from "@stats47/area";
 import { codeOf as n03AreaCodeOf } from "@stats47/gis/ward-mode-topology";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectures";
-import { buildComparisonWorkbook, type CellValue, type CompareMetric, type ComparisonSpec } from "../../../packages/product-factory/src/generators/comparison-workbook";
+import { buildComparisonWorkbook, expectedRow, expectedShares, FIRST_ROW, type CellValue, type CompareMetric, type ComparisonSpec } from "../../../packages/product-factory/src/generators/comparison-workbook";
 import { verifyComparisonWorkbook } from "../../../packages/product-factory/src/generators/workbook-verify";
+import { auditWorkbook } from "../../../packages/product-factory/src/generators/workbook-audit";
 import { importAreaCsv } from "../../../packages/product-factory/src/generators/csv-import";
 
 const ROOT = path.resolve(__dirname, "../../..");
@@ -73,6 +74,97 @@ const ALT = [["鳥取県", "島根県", "岡山県"], ["沖縄県", "沖縄県",
 interface IndexEntry { subjectId: string; kind: string; dataMode: "real" | "mixed" | "fictitious"; passed: boolean; checks: number; failures: string[]; unverified: string[]; output: string; sha256: string; command: string; lineage?: unknown }
 const COMMAND = "npx tsx .claude/scripts/products/build-data-pack-prototypes.ts";
 
+/**
+ * 実データの中から検算しにくい地域を選んだ組を足す: 先頭ゼロの地域・欠測・秘匿・実測ゼロ・内訳の無い地域。
+ * 該当が無い性質は入れない (無い値を作らない)。3 地域に満たなければ先頭の地域で埋める
+ */
+function edgeSelections(spec: ComparisonSpec): string[][] {
+  const pickBy = (pred: (code: string) => boolean) => spec.areas.find((a) => pred(a.code));
+  const picked = [
+    pickBy((c) => c.startsWith("0")),
+    pickBy((c) => spec.metrics.some((m) => m.values[c] === null || m.values[c] === undefined)),
+    pickBy((c) => spec.metrics.some((m) => m.values[c] === "suppressed")),
+    pickBy((c) => spec.metrics.some((m) => m.values[c] === 0)),
+    ...(spec.composition ? [
+      pickBy((c) => Object.values(spec.composition!.values[c] ?? {}).filter((v) => v === "suppressed").length >= 2),
+      pickBy((c) => Object.values(spec.composition!.values[c] ?? {}).some((v) => v === null)),
+    ] : []),
+  ].filter((a): a is { code: string; name: string } => Boolean(a));
+  const names = [...new Set(picked.map((a) => a.name))];
+  const groups: string[][] = [];
+  for (let i = 0; i < names.length; i += 3) groups.push(names.slice(i, i + 3));
+  return groups.map((g) => [...g, ...Array(3 - g.length).fill(spec.areas[0].name)].slice(0, spec.selection.length));
+}
+
+const ENV = `Node ${process.version} / ${process.platform} ${process.arch} / exceljs ${JSON.parse(fs.readFileSync(require.resolve("exceljs/package.json"), "utf8")).version}`;
+const col = (n: number) => String.fromCharCode(64 + n);
+
+/**
+ * 版ごとの READINESS.md。自動検査の結果と、実機でしか確かめられない項目の手順・期待値を分けて書く。
+ * 実機の欄は確認した人が書く。自動検査の合格で実機の欄を埋めない (PHASE 13)
+ */
+function writeReadiness(spec: ComparisonSpec, rel: string, fileSha: string, alts: string[][], checks: number, failures: string[], unverified: string[]) {
+  const today = new Date().toISOString().slice(0, 10);
+  const sel = alts[0] ?? spec.selection.map((c) => spec.areas.find((a) => a.code === c)!.name);
+  const expectLines = sel.flatMap((name, i) => {
+    const row = expectedRow(spec, sel, i);
+    const cells = spec.metrics.map((m, j) => `${col(4 + j)}${FIRST_ROW + i} = ${row.status || row.metrics[j].display}`);
+    const comp = spec.composition ? (() => { const e = expectedShares(spec, sel, i); return [`構成 B${FIRST_ROW + i} = 「${e.reason || "(空欄)"}」`, ...(e.shares[0] === null ? [] : [`構成 C${FIRST_ROW + i} = ${(e.shares[0] * 100).toFixed(1)}%`])]; })() : [];
+    return [`  - A${FIRST_ROW + i} に「${name}」→ ${[...cells, ...comp].join("、")}`];
+  });
+  const md = [
+    `# ${spec.subjectId} 販売前の確認記録 (READINESS)`,
+    "",
+    `- ファイル: \`${path.basename(rel)}\` (SHA-256 \`${fileSha}\`)`,
+    `- 入力: ${spec.metrics.map((m) => `${m.label} ${m.year}年・${m.unit} (${m.source}・${m.mode === "real" ? "実データ" : "架空"})`).join(" / ")}${spec.composition ? ` / ${spec.composition.label} ${spec.composition.year}年 (${spec.composition.source})` : ""}`,
+    `- 生成: \`${COMMAND} --only ${spec.subjectId}\``,
+    "",
+    "## 自動検査",
+    "",
+    "| 項目 | 内容 |",
+    "|---|---|",
+    `| 操作 | 既定の選択と、別の選び方 ${alts.length} 組 (${alts.map((a) => a.join("・")).join(" / ")}) を数式評価で再計算 |`,
+    "| 期待値 | 元表の値・欠測/秘匿の表示・グラフ用の #N/A・構成比 (公表総額が分母) |",
+    `| 実測 | 検算 ${checks} 件、不合格 ${failures.length} 件${failures.length ? `: ${failures.slice(0, 5).join(" / ")}` : ""} |`,
+    "| 値以外 | 外部リンク・マクロ・コメント・隠しシート・作業用シート・固定画像・#N/A 以外のエラー・外部参照・入力規則・先頭ゼロ・作成者名・開いたときの再計算 |",
+    "| 確認者 | 自動検査 (build-data-pack-prototypes.ts + workbook-verify + workbook-audit) |",
+    `| 環境 | ${ENV} |`,
+    `| 日付 | ${today} |`,
+    "",
+    "## 実機確認 (未実施。確認した人が結果を書く)",
+    "",
+    "| 環境 | 確認する操作 | 期待 | 結果 | 確認者 | 日付 |",
+    "|---|---|---|---|---|---|",
+    "| Excel 365 Windows | 下の手順 1〜5 | 手順の期待値どおり | 未実施 (実機確認待ち) | | |",
+    "| Excel 365 Mac | 下の手順 1〜5 | 手順の期待値どおり | 未実施 (実機確認待ち) | | |",
+    "| 2 人目の再現 | 「使い方」シートだけを渡し、同じ 3 地域の表とグラフを作る | 10 分以内で同じ表 | 未実施 | | |",
+    "",
+    "手順 (最短 5 分):",
+    "",
+    "1. ファイルを開き、「比較」シートの値が下の期待値と同じか見る (開いた時点で再計算される)。",
+    "2. 黄色いセルの▼から地域を選ぶ (一覧にない名前は入力規則で止まる):",
+    ...expectLines,
+    "3. グラフが選んだ地域に合わせて変わり、欠測・秘匿の地域は棒が描かれない (0 の棒にならない) ことを見る。",
+    "4. 印刷プレビューで A4 横・1 ページ幅に収まる。",
+    "5. 「データ」シートの A 列 (地域コード) を別のシートに貼り付け、先頭のゼロ (01000 など) が残る。保存して開き直しても同じ。",
+    "",
+    "## 未確認の事項",
+    "",
+    ...unverified.map((u) => `- ${u}`),
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(LOCAL_ROOT, path.dirname(rel), "READINESS.md"), md);
+}
+
+function simpleReadiness(dir: string, id: string, file: string, fileSha: string, checks: number, failures: string[], device: string[][], unverified: string[]) {
+  const today = new Date().toISOString().slice(0, 10);
+  const md = [`# ${id} 販売前の確認記録 (READINESS)`, "", `- ファイル: \`${file}\` (SHA-256 \`${fileSha}\`)`, `- 生成: \`${COMMAND} --only ${id}\``, "",
+    "## 自動検査", "", `- 検算 ${checks} 件、不合格 ${failures.length} 件${failures.length ? `: ${failures.join(" / ")}` : ""}`, "- 確認者: 自動検査 (build-data-pack-prototypes.ts)", `- 環境: ${ENV}`, `- 日付: ${today}`, "",
+    "## 実機確認 (未実施。確認した人が結果を書く)", "", "| 環境 | 確認する操作 | 期待 | 結果 | 確認者 | 日付 |", "|---|---|---|---|---|---|",
+    ...device.map(([env, op, exp]) => `| ${env} | ${op} | ${exp} | 未実施 (実機確認待ち) | | |`), "", "## 未確認の事項", "", ...unverified.map((u) => `- ${u}`), ""].join("\n");
+  fs.writeFileSync(path.join(dir, "READINESS.md"), md);
+}
+
 async function writeWorkbook(spec: ComparisonSpec, alts: string[][], dataMode: IndexEntry["dataMode"], unverified: string[]): Promise<IndexEntry> {
   const { buffer } = await buildComparisonWorkbook(spec);
   const rel = `${OUT_REL}/${spec.subjectId}/${spec.subjectId}-comparison.xlsx`;
@@ -80,8 +172,13 @@ async function writeWorkbook(spec: ComparisonSpec, alts: string[][], dataMode: I
   fs.writeFileSync(path.join(LOCAL_ROOT, rel), buffer);
   // 書き出したファイルを読み直して検算する (メモリ上の生成物ではなく保存物を検査する)
   const saved = fs.readFileSync(path.join(LOCAL_ROOT, rel));
-  const r = await verifyComparisonWorkbook(saved, spec, alts);
-  return { subjectId: spec.subjectId, kind: spec.lineage ? "cross-xlsx" : "comparison-xlsx", dataMode, passed: r.failures.length === 0, checks: r.checks, failures: r.failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
+  const allAlts = [...alts, ...edgeSelections(spec)];
+  const r = await verifyComparisonWorkbook(saved, spec, allAlts);
+  // 値以外の検査 (外部リンク・隠しシート・エラー値・固定画像・入力規則・先頭ゼロ・個人情報)。PHASE 13
+  const a = await auditWorkbook(saved, spec.metrics.length + (spec.composition ? 1 : 0));
+  const failures = [...r.failures, ...a.failures];
+  writeReadiness(spec, rel, sha(saved), allAlts, r.checks + a.checks, failures, unverified);
+  return { subjectId: spec.subjectId, kind: spec.lineage ? "cross-xlsx" : "comparison-xlsx", dataMode, passed: failures.length === 0, checks: r.checks + a.checks, failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
 }
 
 async function prefectureProduct(design: { productId: string; template: { metricKeys: string[]; chartTitles: string[] } }): Promise<IndexEntry> {
@@ -181,6 +278,11 @@ function figureGuide(): IndexEntry {
   checks++; if (!saved.includes(`${ds.year}年`) || !saved.includes(ds.source.surveyName)) failures.push("年か出典が無い");
   checks++; if (!guide.includes("pref-tile-sample.svg") || !guide.includes(ds.source.surveyName)) failures.push("手順書が見本と出典を指していない");
   const rel = `${OUT_REL}/P-11/pref-tile-sample.svg`;
+  simpleReadiness(dir, "P-11", "pref-tile-sample.svg", sha(saved), checks, failures, [
+    ["PowerPoint 365 (Windows・Mac)", "SVG を「挿入 → 画像」で貼り、右クリック「図形に変換」", "47 県が別々の図形になり、1 県だけ色を変えられる"],
+    ["PowerPoint 365", "guide.md の手順 3 で pref-13000 の fill を書き換えて貼り直す", "東京都だけ色が変わる。出典の行が読める"],
+    ["2 人目の再現", "guide.md だけを渡し、3 県の色を変えた図を作る", "10 分以内に同じ図"],
+  ], ["PowerPoint 365 で SVG を図形に変換したときの県ごとの分割", "編集手順を 2 人目が再現できるかと所要時間"]);
   return { subjectId: "P-11", kind: "alternative-figure", dataMode: "real", passed: failures.length === 0, checks, failures, unverified: ["PowerPoint 365 で SVG を図形に変換したときの県ごとの分割", "編集手順を 2 人目が再現できるかと所要時間"], output: rel, sha256: sha(saved), command: `${COMMAND} --only P-11` };
 }
 
@@ -305,6 +407,11 @@ function gisJoin(): IndexEntry {
   checks++; if (wardsByCity.get("北海道 札幌市")?.size !== 10) failures.push(`札幌市の区の境界が 10 件でない (${wardsByCity.get("北海道 札幌市")?.size})`);
   checks++; if (!saved.some((l) => l.includes("秘匿"))) failures.push("秘匿の自治体が「秘匿」と書かれていない");
   checks++; if (!boundaryDate) failures.push("境界の基準日が読めない");
+  simpleReadiness(dir, "DC-08", "join-table.csv", sha(fs.readFileSync(path.join(dir, "join-table.csv"))), checks, failures, [
+    ["QGIS 3.x", "guide.md の手順 1〜2 で境界と CSV を地域コード (文字列) で結合", `未結合 ${counts.unmatched} 件、北海道 (01xxx) も結合される`],
+    ["QGIS 3.x", "手順 3 で政令指定都市の区をディゾルブして結合", `政令市 ${counts.dissolve} 市が 1 つの図形になり値が入る`],
+    ["QGIS 3.x", "段階区分で塗り、秘匿・欠測を斜線で区別、凡例と境界の基準日を図に書く", "秘匿・欠測が 0 として塗られない"],
+  ], [`境界 (${boundaryDate}) と値 (2023年) の基準日の違いによる結合漏れ ${counts.unmatched} 件の原因確認`]);
   const rel = `${OUT_REL}/DC-08/join-table.csv`;
   return { subjectId: "DC-08", kind: "gis-join", dataMode: "real", passed: failures.length === 0, checks, failures, unverified: ["QGIS 実機でのディゾルブと結合の操作", `境界 (${boundaryDate}) と値 (2023年) の基準日の違いによる結合漏れ ${counts.unmatched} 件の原因確認`, "結合後の地図の見た目と凡例"], output: rel, sha256: sha(fs.readFileSync(path.join(dir, "join-table.csv"))), command: `${COMMAND} --only DC-08` };
 }

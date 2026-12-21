@@ -159,6 +159,7 @@ export async function buildComparisonWorkbook(spec: ComparisonSpec): Promise<Bui
   const wb = new ExcelJS.Workbook();
   wb.creator = "stats47";
   wb.title = spec.title;
+  wb.calcProperties = { fullCalcOnLoad: true }; // 地域を選び直す前でも、開いた時点で Excel が数式を計算し直す
   const n = spec.areas.length;
   const D = n + 1; // データの最終行
   const k = spec.selection.length;
