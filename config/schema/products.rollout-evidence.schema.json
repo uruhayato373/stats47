@@ -37,7 +37,18 @@
         "properties": {
           "productId": { "type": "string" },
           "lpNote": { "$ref": "#/definitions/draft" },
-          "promo": { "$ref": "#/definitions/draft" }
+          "promo": { "$ref": "#/definitions/draft" },
+          "revision": {
+            "description": "改訂候補の販売文の差分原稿 (revision.md) と納品候補の収録一覧の照合",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["path", "sha256", "failures"],
+            "properties": {
+              "path": { "type": "string" },
+              "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+              "failures": { "type": "array", "items": { "type": "string" } }
+            }
+          }
         }
       }
     },
