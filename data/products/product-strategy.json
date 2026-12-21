@@ -73,9 +73,9 @@
       "id": "data-pack-theme",
       "name": "テーマ別データ集",
       "stance": "price-test",
-      "audience": "仕事で県別の比較資料を作る職員・企画担当 (個人で支払う想定。支払者は未確認)",
+      "audience": "地域の比較資料を作る職員・企画担当（支払者は未確認）",
       "harm": "M・A (資料づくりの時間を減らす)",
-      "payReason": "分野ごとの県別データ・時系列・塗り分け地図を1つのパックで買う。最新年の比較表 (Excel・CSV)、同じ指標の年ごとの推移、色を変えられる PowerPoint の地図と SVG が、出典とともに同じ版に揃っている",
+      "payReason": "用途に合う比較表や図を選び、地域・年・出典を照合する手間を減らす。収録形式と地域単位は販売版ごとに確認する",
       "priceRule": "¥980 に統一 (PRICE-DATA-PACK-2026-11)。試しに買える価格で、データでみる県勢 2026 の ¥3,300 より下に置く",
       "demandEvidence": "未確認。2026-10 の売上 ¥0。公開から約 1 週間で計 93 PV",
       "nextReviewOn": "2026-12-30",
@@ -101,8 +101,8 @@
       "stance": "price-test",
       "audience": "複数の分野の県別データをまとめて使う人",
       "harm": "M・A",
-      "payReason": "全分野のパック (2,073 指標の比較表・時系列・塗り分け地図) を 1 回で揃える。テーマ別 3 本分の価格で全分野が手に入る",
-      "priceRule": "¥2,980 (PRICE-DATA-PACK-2026-11)。データでみる県勢 2026 の ¥3,300 より下で、テーマ別 3 本分と同じ",
+      "payReason": "複数分野の統計をまとめて調達し、地域の概要資料を作る時間を短くする。単品と重なる収録範囲を購入前に示す",
+      "priceRule": "¥2,980 (PRICE-DATA-PACK-2026-11)。単品との価格差は必要な分野の組み合わせで比較する",
       "demandEvidence": "未確認。2026-10 の売上 ¥0・14 PV",
       "nextReviewOn": "2026-12-30",
       "basis": {
@@ -194,6 +194,131 @@
           "prepared"
         ]
       }
+    }
+  ],
+  "developmentCandidates": [
+    {
+      "name": "製造業の3市比較",
+      "form": "included",
+      "audience": "産業調査担当",
+      "output": "自治体を選んで総額と業種構成を示すExcel",
+      "check": "総額と業種別の期間を分け、秘匿を含む市では比率を出さない。",
+      "sources": [
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "industry-composition"
+        },
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "long-term-change"
+        }
+      ]
+    },
+    {
+      "name": "宿泊需要の比較",
+      "form": "included",
+      "audience": "観光協会",
+      "output": "近隣県の延べ宿泊者数と客室稼働率を並べるExcel",
+      "check": "人泊と稼働率を別の軸で示し、元表と照合する。",
+      "sources": [
+        {
+          "productId": "P-03",
+          "exampleId": "overnight-demand"
+        },
+        {
+          "productId": "P-03",
+          "exampleId": "room-utilization"
+        }
+      ]
+    },
+    {
+      "name": "出店候補県の比較",
+      "form": "bundle",
+      "audience": "店舗開発担当",
+      "output": "人口規模と商業販売額を別図で比較する候補県一覧",
+      "check": "年の違いを残す。人口当たりの計算や売上予測には使わない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "population-scale"
+        },
+        {
+          "productId": "P-08",
+          "exampleId": "commercial-sales"
+        }
+      ]
+    },
+    {
+      "name": "工場立地の下調べ",
+      "form": "bundle",
+      "audience": "事業企画担当",
+      "output": "製造業従業者数と求人動向を県別に見る調査シート",
+      "check": "求人の対象職種と調査時点を確認し、採用可能人数と区別する。",
+      "sources": [
+        {
+          "productId": "P-09",
+          "exampleId": "manufacturing-employment"
+        },
+        {
+          "productId": "P-02",
+          "exampleId": "job-opening-comparison"
+        }
+      ]
+    },
+    {
+      "name": "高齢者施設の地域比較",
+      "form": "bundle",
+      "audience": "介護法人の企画担当",
+      "output": "高齢化率と高齢者人口当たり施設数を並べる説明資料",
+      "check": "分母と基準年を明記する。施設不足や将来需要を推定しない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "aging-distribution"
+        },
+        {
+          "productId": "P-05",
+          "exampleId": "nursing-facilities-per-elderly"
+        }
+      ]
+    },
+    {
+      "name": "県勢の現況比較",
+      "form": "bundle",
+      "audience": "県の企画担当",
+      "output": "同じ地域区分で人口と財政を比較する計画資料",
+      "check": "対象は都道府県。指定した県の財政年度を確認する。市町村の類似団体比較には流用しない。",
+      "sources": [
+        {
+          "productId": "P-01",
+          "exampleId": "population-scale"
+        },
+        {
+          "productId": "P-04",
+          "exampleId": "fiscal-strength-comparison"
+        }
+      ]
+    },
+    {
+      "name": "持ち込みCSVの比較表",
+      "form": "standalone",
+      "audience": "調査担当",
+      "output": "自社の表を差し替えて地域別の図を更新するExcel",
+      "check": "列名の違い、欠測、重複と地域コード先頭のゼロを検査する。単体需要を確かめる。",
+      "sources": []
+    },
+    {
+      "name": "自治体の統計地図",
+      "form": "included",
+      "audience": "地図作成担当",
+      "output": "地域コードでCSVと境界を結合するGISの操作例",
+      "check": "境界の基準日・利用条件とコードの対応を検算する。",
+      "sources": [
+        {
+          "productId": "MUNI-MANUFACTURING",
+          "exampleId": "regional-comparison"
+        }
+      ]
     }
   ],
   "agenda": [

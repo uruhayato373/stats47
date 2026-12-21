@@ -646,7 +646,13 @@ export const DATASETS = [
       { field: "coverage[].productIds[]", to: "products.kindle-books", key: "books.$keys" },
     ],
   }),
-  d("products.strategy", "data/products/product-strategy.json", "ledger", "product", "data", "商品戦略の台帳 (商品群の判断・決定の記録・次の論点。価格と実績は持たない)", { schema: "config/schema/products.strategy.schema.json" }),
+  d("products.strategy", "data/products/product-strategy.json", "ledger", "product", "data", "商品群の判断・開発候補と次の論点", {
+    schema: "config/schema/products.strategy.schema.json",
+    refs: [
+      { field: "developmentCandidates[].sources[].productId", to: "products.landings", key: "productId" },
+      { field: "developmentCandidates[].sources[].exampleId", to: "products.landings", key: "examples[].id" },
+    ],
+  }),
   d("products.note-pack-deliveries", "data/products/note-pack-deliveries.json", "ledger", "product", "data", "note 有料データパックの納品物の固定値 (置き場・manifest の SHA・指標数)。2026-11-08 にココナラの出品台帳から移した", {
     schema: "config/schema/products.note-pack-deliveries.schema.json",
     refs: [{ field: "packs.$keys", to: "products.packs", key: "packs.$keys" }],

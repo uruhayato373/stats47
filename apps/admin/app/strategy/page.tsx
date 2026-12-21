@@ -101,6 +101,8 @@ export default function StrategyPolicyPage() {
           value={EXPERIMENT_STATUS.filter(([k]) => experiments[k]).map(([k, label]) => `${label} ${experiments[k]}`).join("・") || "なし"}
           sub="試している施策と判定日"
         />
+        <LinkCard href="/product/ledger#development" title="商品開発" value="次の商品候補" sub="同梱・横断パック・単品の選び方" />
+        <LinkCard href="/product/ledger#data-sales" title="データ販売" value="商品の台帳" sub="販売手順・用途・作成例と実売" />
         <LinkCard href="/strategy/lanes" title="領域と構え" value={`攻める ${attacking.length} / ${lanes.lanes.length}`} sub="どの領域に力を入れるか" />
         <LinkCard href="/strategy/status" title="経営状況" value="KPI と判断ゲート" sub="今の数字" />
         <LinkCard href={docUrl(GATE_TABLE_DOC)} title="戦略の文書" value="理由" sub="何をなぜ選んだか" />
