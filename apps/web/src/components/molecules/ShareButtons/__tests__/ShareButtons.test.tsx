@@ -74,4 +74,14 @@ describe('共有メニュー', () => {
     expect(new URL(open.mock.calls[0]![0] as string).searchParams.get('url')).toBe(`${window.location.origin}/ranking/rice-consumption-quantity?year=2023&pref=07`);
     window.history.replaceState(null, '', '/');
   });
+
+  it('url が空の文字列でも開いているページの URL をコピーする (空のリンクを写さない)', async () => {
+    const user = userEvent.setup();
+    const write = vi.spyOn(navigator.clipboard, 'writeText');
+    render(<ShareButtons title="総人口" url="" variant="menu" />);
+    await user.tab();
+    await user.keyboard('{Enter}');
+    await user.click(await screen.findByRole('menuitem', { name: 'リンクをコピー' }));
+    expect(write).toHaveBeenCalledWith(window.location.href);
+  });
 });

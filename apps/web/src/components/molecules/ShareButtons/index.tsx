@@ -88,7 +88,7 @@ export function ShareButtons({
 }: ShareButtonsProps) {
   // URL を渡さないページは、押したときの URL (年・計算方法・開いた県の ?year= / ?norm= / ?pref= を含む) を共有する。
   // 開いたときの URL を覚えておくと、その後に条件を変えても古い条件のリンクになっていた (2026-12-21)
-  const resolveShareUrl = () => url ?? window.location.href;
+  const resolveShareUrl = () => url || window.location.href;
   const { copied, copy } = useClipboard(resolveShareUrl);
   const isProminent = variant === "prominent";
 
@@ -105,7 +105,7 @@ export function ShareButtons({
   const size = isProminent ? "icon-lg" : "icon";
   const share = (link: (typeof shareLinks)[number]) => {
     trackShare({ method: link.name, contentType: "page" });
-    const href = generateShareLinks(title, resolveShareUrl(), shareText).find((l) => l.name === link.name)?.href ?? link.href;
+    const href = generateShareLinks(title, resolveShareUrl(), shareText).find((l) => l.name === link.name)!.href;
     window.open(href, "_blank", "width=600,height=400");
   };
 
