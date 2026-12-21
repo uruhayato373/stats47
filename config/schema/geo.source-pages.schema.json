@@ -22,7 +22,7 @@
             "properties": {
               "wave": { "type": "integer", "minimum": 1, "maximum": 6 },
               "rights": { "enum": ["source", "review", "conditions", "verified-cc", "verified-legacy"] },
-              "geometry": { "enum": ["repair", "check", "point"] },
+              "geometry": { "enum": ["repair", "check", "point", "line", "area", "mixed"] },
               "kml": { "enum": ["web-only", "planned", "viewport"] },
               "basis": { "type": "string", "minLength": 1 },
               "delivery": { "enum": ["hold", "web-only", "with-credit"] },
@@ -56,7 +56,7 @@
             "if": { "properties": { "kml": { "const": "viewport" } } },
             "then": {
               "required": ["nameField", "reviewedVersion", "reviewedAt"],
-              "properties": { "rights": { "const": "verified-cc" }, "geometry": { "const": "point" } }
+              "properties": { "rights": { "enum": ["verified-cc", "verified-legacy"] }, "geometry": { "enum": ["point", "line", "area", "mixed", "repair"] }, "delivery": { "const": "with-credit" } }
             }
           },
           "dataId": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },

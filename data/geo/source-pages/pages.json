@@ -6,12 +6,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "area",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "11",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04a_001"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "1kmメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -215,7 +216,7 @@
         "wave": 4,
         "rights": "verified-legacy",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "W09/W09-05/W09-05_GML.zip",
@@ -233,7 +234,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "05",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "W09_001"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "湖や貯水池の形と広がりを確認し、湖沼名や収録されている水深情報を調べられます。",
@@ -272,7 +274,7 @@
         "wave": 4,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A45/A45-19/A45-19_13_GML.zip",
@@ -290,7 +292,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "19",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A45_013"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "国有林野を管理する小班ごとの区画と、管理署・国有林名などの属性を確認できます。",
@@ -436,12 +439,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "area",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "11",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04c_001"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "500mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -487,12 +491,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "area",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "11",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "G04d_001"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "250mメッシュごとに、平均・最高・最低の標高と傾斜角度を確認できます。",
@@ -593,12 +598,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "area",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "21",
         "delivery": "with-credit",
-        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "細分メッシュコード"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "100mメッシュごとの土地利用を、田・森林・建物用地などの区分で確認できます。",
@@ -652,12 +658,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "area",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "21",
         "delivery": "with-credit",
-        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "詳細メッシュコード"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "三大都市圏の土地利用を、50mメッシュ単位で詳しく確認できます。",
@@ -712,7 +719,7 @@
         "wave": 6,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "L03-b-u/L03-b-u-21/L03-b-u-21_5339-jgd2011_GML.zip",
@@ -840,7 +847,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "21",
         "delivery": "with-credit",
-        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "2021年度版の個別ページでCC BY 4.0を確認。画像・背景図を含めず、データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "細分メッシュコード"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "100mメッシュの土地利用を、高層建物・工場・低層建物など都市の用途を含む区分で確認できます。",
@@ -875,7 +883,7 @@
         "wave": 3,
         "rights": "verified-legacy",
         "geometry": "repair",
-        "kml": "planned",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A16/A16-20/A16-20_GML.zip",
@@ -893,7 +901,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "20",
         "delivery": "with-credit",
-        "basis": "2020年版は1995年以降の商用可に該当します。旧版に同じ条件を適用できません。"
+        "basis": "2020年版は1995年以降の商用可に該当します。旧版に同じ条件を適用できません。",
+        "nameField": "A16_003"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "国勢調査の人口集中地区（DID）の広がりと、地区内の人口・世帯数を確認できます。",
@@ -940,7 +949,7 @@
         "wave": 4,
         "rights": "verified-legacy",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A17/A17-17/A17-17_13_GML.zip",
@@ -958,7 +967,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "17",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "A17_006"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "2017年時点で過疎地域として指定されていた地域を確認できます。",
@@ -1237,7 +1247,7 @@
         "wave": 4,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A03/A03-03/A03-03_CHUBU-tky_GML.zip",
@@ -1266,7 +1276,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "03",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A03_004"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "首都圏・中部圏・近畿圏の整備に関する法律で定められた計画区域を確認できます。",
@@ -1581,7 +1592,7 @@
         "wave": 4,
         "rights": "verified-legacy",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A25/A25-16/A25-16_13_GML.zip",
@@ -1599,7 +1610,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "16",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "A25_006"
       },
       "sourceCheckedAt": "2026-12-21",
       "summary": "特定農山村法の対象となる地域を確認できます。",
@@ -2086,7 +2098,7 @@
         "wave": 4,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A42/A42-18/A42-18_GML.zip",
@@ -2109,7 +2121,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "18",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A42_004"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "古都の歴史的風土保存区域・歴史的風土特別保存地区の範囲を確認できます。",
@@ -2144,7 +2157,7 @@
         "wave": 4,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A43/A43-18/A43-18_GML.zip",
@@ -2162,7 +2175,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "18",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A43_004"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "伝統的建造物群保存地区の範囲と、港町・城下町などの種別を確認できます。",
@@ -2206,7 +2220,7 @@
         "wave": 4,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "web-only",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "A44/A44-18/A44-18_GML.zip",
@@ -2224,7 +2238,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "18",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "A44_004"
       },
       "sourceCheckedAt": "2026-09-08",
       "summary": "歴史的風致維持向上計画の重点区域と、計画名・期間を確認できます。",
@@ -3084,12 +3099,13 @@
       "rollout": {
         "wave": 4,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "mixed",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "07",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "C28_005"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "2007年版の空港区域・標点・ターミナルビルと、収録された調査情報を確認できます。",
@@ -3135,12 +3151,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
+        "geometry": "line",
         "kml": "planned",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "25",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 2026-12-21: 線の形の破損（N02 25本・N07 709本）を直すまでKML配布から外す（オーナー指示）。",
+        "nameField": "lineName"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "旅客鉄道の路線と駅を、路線名・運営会社とともに確認できます。",
@@ -3188,12 +3205,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
+        "geometry": "line",
         "kml": "planned",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "22",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 2026-12-21: 線の形の破損（N02 25本・N07 709本）を直すまでKML配布から外す（オーナー指示）。",
+        "nameField": "boc"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "路線バス・コミュニティバスが通る経路と、運行事業者を確認できます。",
@@ -3219,12 +3237,13 @@
       "rollout": {
         "wave": 2,
         "rights": "verified-cc",
-        "geometry": "check",
-        "kml": "planned",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "25",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "stationName"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "駅ごとの乗降客数と、データの有無・記載場所を確認できます。",
@@ -3302,12 +3321,13 @@
       "rollout": {
         "wave": 4,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "mixed",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "21",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "N08_003"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "空港の区域や標点が、いつ・どのように変わったかを確認できます。",
@@ -3375,12 +3395,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "18",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "S05d_002"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "地域間で運ばれる貨物と旅客を、出発地・到着地の関係から確認できます。",
@@ -3444,12 +3465,13 @@
       "rollout": {
         "wave": 6,
         "rights": "verified-legacy",
-        "geometry": "check",
-        "kml": "web-only",
+        "geometry": "line",
+        "kml": "viewport",
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "16",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。"
+        "basis": "対象版の個別ページで商用可。再配布時には出典・加工者、権利の所在、精度の限界と旧約款の内容を引き継いでください。",
+        "nameField": "S10a_002"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "港と港の間の貨物流通や、海上定期便のつながりを確認できます。",
@@ -3482,7 +3504,7 @@
         "wave": 3,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "planned",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "m1kr6/m1kr6-24/1km_mesh_2024_13_GEOJSON.zip",
@@ -3500,7 +3522,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "24",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "1kmの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
@@ -3559,7 +3582,7 @@
         "wave": 3,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "planned",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "m250r6/m250r6-24/250m_mesh_2024_13_GEOJSON.zip",
@@ -3602,7 +3625,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "24",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "250mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",
@@ -3661,7 +3685,7 @@
         "wave": 3,
         "rights": "verified-cc",
         "geometry": "repair",
-        "kml": "planned",
+        "kml": "viewport",
         "repairs": [
           {
             "archive": "m500r6/m500r6-24/500m_mesh_2024_47_GEOJSON.zip",
@@ -3679,7 +3703,8 @@
         "reviewedAt": "2026-12-21",
         "reviewedVersion": "24",
         "delivery": "with-credit",
-        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。"
+        "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。",
+        "nameField": "MESH_ID"
       },
       "sourceCheckedAt": "2026-09-09",
       "summary": "500mの区画ごとに、2020年を基準とする将来推計人口を確認できます。",

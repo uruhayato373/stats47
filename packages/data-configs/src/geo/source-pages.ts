@@ -27,7 +27,7 @@ export type GeoSourceRollout = {
   delivery?: 'hold' | 'web-only' | 'with-credit';
   repairVersion?: string;
   repairs?: {archive:string;sha256:string;files:{file:string;hash:string;bytes:number}[]}[];
-  geometry: 'repair' | 'check' | 'point';
+  geometry: 'repair' | 'check' | 'point' | 'line' | 'area' | 'mixed';
   kml: 'web-only' | 'planned' | 'viewport';
   nameField?: string;
   cityField?: string;

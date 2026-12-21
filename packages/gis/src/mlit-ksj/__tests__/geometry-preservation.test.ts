@@ -2,7 +2,7 @@ import { feature } from 'topojson-client';
 import { describe, expect, it } from 'vitest';
 
 import { convertGeoJsonFeatureCollectionToTopoJson as convert } from '../converter';
-import { hasBrokenArea, isAreaRing } from '../geometry';
+import { hasBrokenArea, hasBrokenLine, isAreaRing } from '../geometry';
 
 const outer = [[0,0],[2,0],[2,2],[0,2],[0,0]];
 const small = [[1,1],[1.000001,1],[1,1.000001],[1,1]];
@@ -33,5 +33,18 @@ describe('国土数値情報の簡略化', () => {
     expect(hasBrokenArea({ type:'GeometryCollection', geometries: [
       {type:'MultiPolygon',coordinates:[[outer,flat]]}]})).toBe(true);
     expect(() => roundtrip({type:'Polygon',coordinates:[flat]})).toThrow('退化');
+  });
+});
+
+describe('線の形の確認', () => {
+  it('異なる2点がない線と空の複線を壊れた線とし、正常な線と点・面は通す', () => {
+    expect(hasBrokenLine({type:'LineString',coordinates:[[139,35],[139,35]]})).toBe(true);
+    expect(hasBrokenLine({type:'LineString',coordinates:[[139,35]]})).toBe(true);
+    expect(hasBrokenLine({type:'LineString',coordinates:[[139,35],[Number.NaN,35]]})).toBe(true);
+    expect(hasBrokenLine({type:'MultiLineString',coordinates:[]})).toBe(true);
+    expect(hasBrokenLine({type:'MultiLineString',coordinates:[[[139,35],[139.1,35]],[[140,36],[140,36]]]})).toBe(true);
+    expect(hasBrokenLine({type:'LineString',coordinates:[[139,35],[139,35],[139.1,35]]})).toBe(false);
+    expect(hasBrokenLine({type:'Point',coordinates:[139,35]})).toBe(false);
+    expect(hasBrokenLine({type:'Polygon',coordinates:[outer]})).toBe(false);
   });
 });

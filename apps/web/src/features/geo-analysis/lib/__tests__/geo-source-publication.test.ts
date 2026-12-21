@@ -58,6 +58,77 @@ describe('GIS原典ページとKMLの配布条件', () => {
   });
 });
 
+describe('線のKML', () => {
+  const railway = GEO_SOURCE_PAGES.find(page => page.dataId === 'S12')!;
+  const railMeta = GIS_DATASETS.find(entry => entry.dataId === 'S12')!;
+  const line = pointExportFor(railMeta, railway)!;
+  const section: Feature = {type:'Feature',geometry:{type:'LineString',coordinates:[[139.3,35.6],[139.31,35.61]]},
+    properties:{stationName:'八王子',operatorName:'東日本旅客鉄道'}};
+  it('台帳で線と確認した地図だけを線として保存させる', () => {
+    expect(line.shape).toBe('line');
+    expect(settings.shape).toBe('point');
+    expect(pointExportFor({...railMeta,geometryType:'polygon'},railway)).toBeUndefined();
+    expect(pointExportFor(railMeta,{...railway,rollout:{...railway.rollout,geometry:'check'}})).toBeUndefined();
+  });
+  it('線と複線を座標の順に書き、除外した件数を出典に添える', () => {
+    const multi: Feature = {...section,geometry:{type:'MultiLineString',coordinates:[[[139,35],[139.1,35]],[[140,36],[140.1,36.1]]]}};
+    const kml = buildPointKml(line,railway.fields,[section,multi],2,2,3);
+    expect(kml).toContain('<name>八王子</name>');
+    expect(kml).toContain('<LineString><tessellate>1</tessellate><coordinates>139.3,35.6 139.31,35.61</coordinates></LineString>');
+    expect(kml).toContain('<MultiGeometry><LineString><tessellate>1</tessellate><coordinates>139,35 139.1,35</coordinates></LineString>');
+    expect(kml).toContain('形状を確認できない3件は含みません');
+    expect(buildPointKml(line,railway.fields,[section],1,1)).not.toContain('含みません');
+  });
+  it('異なる2点のない線、形の違う地物、不正な座標を書かない', () => {
+    expect(() => buildPointKml(line,railway.fields,[{...section,geometry:{type:'LineString',coordinates:[[139,35],[139,35]]}}],1,1)).toThrow('形状');
+    expect(() => buildPointKml(line,railway.fields,[point],1,1)).toThrow('形');
+    expect(() => buildPointKml(settings,school.fields,[section],1,1)).toThrow('形');
+    expect(() => buildPointKml(line,railway.fields,[{...section,geometry:{type:'LineString',coordinates:[[139,35],[200,35]]}}],1,1)).toThrow('座標');
+  });
+});
+
+describe('面・混在・旧約款のKML', () => {
+  const pick = (id: string) => [GIS_DATASETS.find(m => m.dataId === id)!, GEO_SOURCE_PAGES.find(p => p.dataId === id)!] as const;
+  const square = (x: number): number[][] => [[x,35],[x+0.1,35],[x+0.1,35.1],[x,35.1],[x,35]];
+  const area = (props: Record<string, string>, coordinates = [square(139), square(139.02)]): Feature =>
+    ({type:'Feature',geometry:{type:'Polygon',coordinates},properties:props});
+  it('原典照合済みの面と、全件で形を確かめた面・混在・線を、台帳で開いた種類だけ保存させる', () => {
+    const [m, p] = pick('A43');
+    expect(pointExportFor(m, p)).toMatchObject({shape:'area',terms:'cc-by-4.0'});
+    expect(pointExportFor(...pick('G04-a'))).toMatchObject({shape:'area',terms:'commercial-ok'});
+    expect(pointExportFor(...pick('C28'))).toMatchObject({shape:'mixed'});
+    expect(pointExportFor(...pick('S10a'))).toMatchObject({shape:'line',terms:'commercial-ok'});
+    expect(pointExportFor(m, {...p, rollout:{...p.rollout, geometry:'check'}})).toBeUndefined();
+    expect(pointExportFor({...m, license:'commercial-ok'}, p)).toBeUndefined();
+  });
+  it('破損の見つかった種類、閲覧のみの種類、1地物が大きすぎる種類はKMLを出さない', () => {
+    for (const id of ['A24','N07','N02','A31b','A19','A51','A53','A31a','A22','A09','A18','A23','A38','A30a5'])
+      expect(pointExportFor(...pick(id)), id).toBeUndefined();
+  });
+  it('面は外周と穴を書き、旧約款は商用可の約款を出典に書く', () => {
+    const [, p] = pick('A43');
+    const kml = buildPointKml(pointExportFor(...pick('A43'))!, p.fields, [area({A43_004:'川越'})], 1, 1);
+    expect(kml).toContain('<name>川越</name>');
+    expect(kml).toContain('<Polygon><outerBoundaryIs><LinearRing><coordinates>139,35 139.1,35');
+    expect(kml).toContain('</outerBoundaryIs><innerBoundaryIs><LinearRing><coordinates>139.02,35');
+    expect(kml).toContain('CC BY 4.0');
+    const [, g] = pick('G04-a');
+    const legacy = buildPointKml(pointExportFor(...pick('G04-a'))!, g.fields, [area({G04a_001:'53394611'},[square(139)])], 1, 1);
+    expect(legacy).toContain('agreement_02.html');
+    expect(legacy).not.toContain('CC BY');
+  });
+  it('混在は点と面を地物ごとに書き、面積のない面と線は書かない', () => {
+    const [, p] = pick('C28');
+    const mixed = pointExportFor(...pick('C28'))!;
+    const kml = buildPointKml(mixed, p.fields, [area({C28_005:'長崎空港'},[square(129)]), {...point, properties:{C28_005:'長崎空港'}}], 2, 2);
+    expect(kml).toContain('<Polygon>');
+    expect(kml).toContain('<Point>');
+    expect(() => buildPointKml(mixed, p.fields, [area({}, [[[129,35],[129,35],[129,35],[129,35]]])], 1, 1)).toThrow('形状');
+    expect(() => buildPointKml(mixed, p.fields, [{...point, geometry:{type:'LineString',coordinates:[[129,35],[129.1,35]]}}], 1, 1)).toThrow('形');
+    expect(() => buildPointKml(pointExportFor(...pick('A43'))!, p.fields, [point], 1, 1)).toThrow('形');
+  });
+});
+
 describe('原典照合を済ませた配信ファイルの選別', () => {
   const page = GEO_SOURCE_PAGES.find(p=>p.dataId==='A52')!;
   const entry = GIS_DATASETS.find(m=>m.dataId===page.dataId)!;
