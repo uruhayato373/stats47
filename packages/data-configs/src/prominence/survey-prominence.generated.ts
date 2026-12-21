@@ -391,7 +391,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "commercial-statistics": {
-    "categoryKey": "infrastructure",
+    "categoryKey": "commercial",
     "representatives": [
       {
         "rankingKey": "book-magazine-retail-annual-sales",
@@ -1298,6 +1298,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "laborwage",
     "representatives": [
       {
+        "rankingKey": "labor-dispute-count",
+        "title": "労働争議件数",
+        "readerLabel": "労働争議件数"
+      },
+      {
         "rankingKey": "labor-dispute-lost-working-days",
         "title": "労働損失日数",
         "readerLabel": "労働損失日数"
@@ -1326,6 +1331,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "employment-rate",
         "title": "就職率",
         "readerLabel": "就職率"
+      }
+    ]
+  },
+  "labor-union-basic-survey": {
+    "categoryKey": "laborwage",
+    "representatives": [
+      {
+        "rankingKey": "labor-union-count",
+        "title": "労働組合数",
+        "readerLabel": "労働組合数"
+      },
+      {
+        "rankingKey": "labor-union-member-count",
+        "title": "労働組合員数",
+        "readerLabel": "労働組合員数"
       }
     ]
   },
@@ -1929,6 +1949,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "medical-expenses-per-capita",
         "title": "1人当たりの医療費",
         "readerLabel": "1人当たりの医療費"
+      }
+    ]
+  },
+  "national-price-statistics-survey": {
+    "categoryKey": "economy",
+    "representatives": [
+      {
+        "rankingKey": "national-price-regional-difference-index-clothing-footwear",
+        "title": "全国物価地域差指数",
+        "readerLabel": "全国物価地域差指数",
+        "subtitle": "被服及び履物"
+      },
+      {
+        "rankingKey": "national-price-regional-difference-index-culture-recreation",
+        "title": "全国物価地域差指数",
+        "readerLabel": "全国物価地域差指数",
+        "subtitle": "教養娯楽"
+      },
+      {
+        "rankingKey": "national-price-regional-difference-index-education",
+        "title": "全国物価地域差指数",
+        "readerLabel": "全国物価地域差指数",
+        "subtitle": "教育"
       }
     ]
   },
@@ -2573,6 +2616,52 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "平均身長",
         "readerLabel": "平均身長",
         "subtitle": "中学2年・男子"
+      }
+    ]
+  },
+  "school-ict-environment-survey": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "digital-textbook-deployment-rate-elementary",
+        "title": "デジタル教科書の整備率",
+        "readerLabel": "デジタル教科書の整備率",
+        "subtitle": "小学校"
+      },
+      {
+        "rankingKey": "interactive-whiteboard-classroom-rate-elementary",
+        "title": "普通教室の電子黒板整備率",
+        "readerLabel": "普通教室の電子黒板整備率",
+        "subtitle": "小学校"
+      },
+      {
+        "rankingKey": "interactive-whiteboards-per-school-elementary",
+        "title": "1学校当たりの電子黒板の整備台数",
+        "readerLabel": "1学校当たりの電子黒板の整備台数",
+        "subtitle": "小学校"
+      }
+    ]
+  },
+  "service-industry-dynamics-survey": {
+    "categoryKey": "economy",
+    "representatives": [
+      {
+        "rankingKey": "service-industry-sales-accommodation-food",
+        "title": "サービス産業の売上高",
+        "readerLabel": "サービス産業の売上高",
+        "subtitle": "宿泊業、飲食サービス業"
+      },
+      {
+        "rankingKey": "service-industry-sales-education-learning-support",
+        "title": "サービス産業の売上高",
+        "readerLabel": "サービス産業の売上高",
+        "subtitle": "教育、学習支援業"
+      },
+      {
+        "rankingKey": "service-industry-sales-living-related-entertainment",
+        "title": "サービス産業の売上高",
+        "readerLabel": "サービス産業の売上高",
+        "subtitle": "生活関連サービス業、娯楽業"
       }
     ]
   },
