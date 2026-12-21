@@ -276,7 +276,7 @@ function writeDeviceChecklist() {
     "## 進め方", "",
     "1. 下の表の ZIP を、確認する PC にコピーして展開する (ファイルは非公開。共有ドライブや公開の場所に置かない)。",
     "2. 商品ごとの手順に沿って開き、期待値どおりかを見る。Excel は Windows と Mac の両方、P-11 は PowerPoint、MUNI は QGIS も見る。",
-    "3. 結果を `data/products/delivery-device-checks.json` の checks に 1 環境 1 行で足す (下の書き方)。会話で結果を伝えれば Claude が書く。",
+    `3. 結果を \`${datasetPath("products.delivery-device-checks")}\` の checks に 1 環境 1 行で足す (下の書き方)。会話で結果を伝えれば Claude が書く。`,
     "4. 管理画面 /product/ledger#sales-stages で、その商品の納品候補の「実機確認済み」が済になる。ZIP を作り直すと SHA が変わり、確認はやり直しになる。",
     "",
     "## 対象", "",

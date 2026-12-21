@@ -614,12 +614,12 @@
         "source": "vault memos/stats47_悩み起点リサーチ.md・data/products/sales-ledger.json",
         "note": "GSC「製造品出荷額 ランキング 市町村」CTR 46%・平均1.3位、該当ページ28日390クリック。データ販売の実売は0"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-28T03:14:01.490Z",
       "started_at": "2026-11-04T04:11:16.000Z",
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "NONE",
+      "learnings": ["販売 0 件 (2026-11-04〜12-18、note 日次記録で全期間観測済み)。", "ランキングからのクリック率は W48 0% (0/547)・W50 0.44% (2/450)。目標 2% に届かない。詳細から note への product_click は W45〜W50 で 0 件。", "11-10 の価格実験 PRICE-MUNI-INDUSTRY-2026-11 が価格 (¥980→¥1,980)・業種別の表・題名を同時に変えたため、売れなかった理由を価格に帰せない。", "再現: git show origin/develop:data/ga4/snapshots/2026-W50/product-referrals.csv | grep n5d86476e9c73"],
+      "closed_at": "2026-12-21T09:00:00.000Z",
       "actions": [
         "2026-11-04 note 有料記事 (¥980) 公開 https://note.com/stats47/n/n5d86476e9c73",
         "2026-11-04 市区町村ランキング (manufacturing-shipment-amount) に商品ページへの案内を設置 (e08614740f, PR #1219)",
@@ -636,6 +636,11 @@
           "date": "2026-11-08T21:51:44.719Z",
           "action": "running",
           "note": "2026-11-04 に note で ¥980 で販売開始し、同日 PR #1219 (main 13:11 JST) で市区町村ランキング→/products/data-muni-manufacturing の案内を本番に出した。2026-11-09 に本番の両 URL が HTTP 200・案内リンクありを確認"
+        },
+        {
+          "date": "2026-12-21T09:00:00.000Z",
+          "action": "done",
+          "summary": "2026-12-21 オーナー決定で停止 (会話で「停止で確定」)。6週 (2026-11-04〜12-16) の販売 0 件・返金 0 (note の日次記録で 11-04〜12-18 が途切れず観測)。ランキングの案内は GA4 の28日 snapshot W48 (11-01〜11-28) で表示 547・商品ページへのクリック 0、W50 (11-15〜12-12) で表示 450・クリック 2 (0.44%)。事前条件 (クリック率2%以上かつ販売3件以上、0件で停止) により停止。12-13〜12-16 の4日は未取得。11-10 に価格・中身・題名を同時に変えたため、価格単独の効果は言えない。"
         }
       ],
       "card": "MUNI-DATA-PRODUCT-PILOT-01",
