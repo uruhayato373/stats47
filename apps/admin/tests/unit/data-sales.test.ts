@@ -60,7 +60,7 @@ describe("商品開発の候補", () => {
   const example = salesExamples([item], [landing], [source])[0];
   const second = { ...example, name: "別の分野", productId: "other", exampleIds: ["line"] };
   const candidate: DevelopmentCandidate = {
-    name: "試作", audience: "企画", output: "比較表", check: "基準年", form: "bundle",
+    id: "DC-01", name: "試作", audience: "企画", output: "比較表", check: "基準年", form: "bundle",
     sources: [{ productId: "test", exampleId: "map" }, { productId: "other", exampleId: "line" }],
   };
 
@@ -93,5 +93,19 @@ describe("商品開発の候補", () => {
     const candidates = strategy.developmentCandidates ?? [];
     expect(new Set(candidates.map((c) => c.name)).size).toBe(candidates.length);
     for (const c of candidates) expect(resolveCandidate(c, products).issues, c.name).toEqual([]);
+  });
+});
+
+describe("データ商品の全件検収", () => {
+  it("正本から商品×工程を作り、販売中の全商品と候補を一行ずつ持ち、工程の件数が全件数に一致する", async () => {
+    const { readRollout } = await import("@/lib/server/data-pack-rollout");
+    const r = readRollout();
+    if (hasError(r)) throw new Error(r.error);
+    const { articles } = readJson<{ articles: { key: string; vertical: string; status: string; isPaid: boolean }[] }>(datasetPath("note.articles"));
+    const published = articles.filter((a) => a.vertical === "product-sales" && a.isPaid && a.status === "published");
+    expect(r.matrix.map((m) => m.articleKey).sort()).toEqual(published.map((a) => a.key).sort());
+    for (const p of r.phases) expect(Object.values(p.counts).reduce((t, n) => t + n, 0)).toBe(r.matrix.length);
+    const { strategy } = readProductLedger();
+    expect(r.candidateRows.map((c) => c.id)).toEqual((strategy?.developmentCandidates ?? []).map((c) => c.id));
   });
 });

@@ -35,12 +35,14 @@ export type ProductLedger = {
 };
 
 export type DevelopmentCandidate = {
+  id: string;
   name: string;
   form: "included" | "bundle" | "standalone";
   audience: string;
   output: string;
   check: string;
   sources: { productId: string; exampleId: string }[];
+  evaluation?: { verdict: "included" | "bundle" | "standalone" | "hold" | "rejected"; reason: string; reopen?: string };
 };
 
 export type ProductStrategy = {

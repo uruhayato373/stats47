@@ -85,8 +85,9 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["name", "form", "audience", "output", "check", "sources"],
+        "required": ["id", "name", "form", "audience", "output", "check", "sources"],
         "properties": {
+          "id": { "type": "string", "pattern": "^DC-[0-9]{2}$", "description": "候補の識別子 (全件検収の突合に使う。採否が決まっても番号を使い回さない)" },
           "name": { "type": "string", "pattern": "\\S" },
           "form": { "enum": ["included", "bundle", "standalone"] },
           "audience": { "type": "string", "pattern": "\\S" },

@@ -217,6 +217,7 @@
   ],
   "developmentCandidates": [
     {
+      "id": "DC-01",
       "name": "製造業の3市比較",
       "form": "included",
       "audience": "産業調査担当",
@@ -234,6 +235,7 @@
       ]
     },
     {
+      "id": "DC-02",
       "name": "宿泊需要の比較",
       "form": "included",
       "audience": "観光協会",
@@ -251,6 +253,7 @@
       ]
     },
     {
+      "id": "DC-03",
       "name": "出店候補県の比較",
       "form": "bundle",
       "audience": "店舗開発担当",
@@ -268,6 +271,7 @@
       ]
     },
     {
+      "id": "DC-04",
       "name": "工場立地の下調べ",
       "form": "bundle",
       "audience": "事業企画担当",
@@ -285,6 +289,7 @@
       ]
     },
     {
+      "id": "DC-05",
       "name": "高齢者施設の地域比較",
       "form": "bundle",
       "audience": "介護法人の企画担当",
@@ -302,6 +307,7 @@
       ]
     },
     {
+      "id": "DC-06",
       "name": "県勢の現況比較",
       "form": "bundle",
       "audience": "県の企画担当",
@@ -319,6 +325,7 @@
       ]
     },
     {
+      "id": "DC-07",
       "name": "持ち込みCSVの比較表",
       "form": "standalone",
       "audience": "調査担当",
@@ -327,6 +334,7 @@
       "sources": []
     },
     {
+      "id": "DC-08",
       "name": "自治体の統計地図",
       "form": "included",
       "audience": "地図作成担当",
