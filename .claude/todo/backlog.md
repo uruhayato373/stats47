@@ -64,6 +64,7 @@ updated: 2026-12-15
 - **停止条件** 予算の決定前に一括生成しない。audit-ai-content.mjs の blocker が出たものは公開しない。R2 へは publish-ai-content.yml 経由だけで書く。
 - **完了条件** キューの missing が 0、または残す件数と理由が決まり、新しい公開で missing が増えたら気づける形になっている。
 - **起票元** session-2026-12-21
+- **観測 (2026-12-21)** 是正キュー data/ai-content/remediation/remediation-queue.json が 1.58MB で repo hygiene の上限 1MB を超え、PR #1470 で止まった。公開サイトは読まないので .claude/config/repo-hygiene-baseline.json に理由付きで例外を足した (2026-12-21 オーナー判断)。build-ai-content-queue.mjs を状態ごとなど数ファイルに分けて書く形に直し、読み手 (管理画面・sync/compose 系) を追従させたら例外の行を消す。1 ランキング 1 ファイルにはしない (5,070 ファイルになる)
 
 ### [DATA-PACK-ROLLOUT-01] 既存データ商品全件の販売準備と開発候補の採否を管理画面で検収する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:商品]
