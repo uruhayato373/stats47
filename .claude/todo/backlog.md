@@ -50,6 +50,7 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 旧公務員マガジン2つ (m512ad7023815・m1b836e4c8dce) は購入者0のまま 2026-12-21 に note 上で削除 (記事は単品で残る)。magazines.json の noteUrl とリンクカード台帳の pageUrl を null・not-published にした (キーは記事台帳の系列として据え置き)。旧マガジンを案内する本文は20本、差し替え文は .local/note-membership/koumuin-ai/old-magazine-link-replacements.md (Drive にも写し)。note の本文編集は本人
 - **観測 (2026-12-21)** 旧マガジン案内の差し替え (記事20本) はメンバーシップの公開後に回す (本人判断: 未公開のメンバーシップを埋め込むとカードが note の汎用画像・説明になり、リンク先も読者に見えないため)。公開後の手順: 旧マガジン案内の差し替え一覧.md に沿って20本を書き換えて更新する。カードは note エディタの「＋ → 埋め込み」で https://note.com/stats47/membership を入れる (URL を打って Enter ではカードにならない)。n455ec72c5d62 (Claude Code とは何か) は note 上に未公開の下書きの変更が残っている: 末尾の A の文は差し替え済みで、カードの代わりにメンバーシップの URL がリンクの段落で入っている。公開後はこのリンクの段落をカードに替えてから更新する
 - **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi・空白抜き約3,000字) を台帳に draft で登録し private R2 へ保存。【本人が書き足す】1か所あり。カバーは紺×緑・ロボットなしの新カテゴリ方針 NCP-009 (membership) で生成し、候補 (NCI-00520) を private R2 に登録 (採用は管理画面 /channel/note/covers で本人)。写しは Drive の note-membership/公務員AIノート/限定記事_第1回/
+- **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi) を note に下書きで保存した。note の記事番号は n4b3504c5e7c7 (編集: https://editor.note.com/notes/n4b3504c5e7c7/edit/)。タイトル・本文・採用カバー (NCI-00520) 入り。公開範囲 (メンバー限定) は公開手続きで設定する。台帳の note キーは公開時に記録する
 
 ## 🟡 中 — 2〜3ヶ月以内
 
