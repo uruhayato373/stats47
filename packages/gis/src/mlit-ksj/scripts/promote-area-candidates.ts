@@ -6,6 +6,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
+import { datasetPath } from '../../../../../config/datasets.mjs';
 import {
   mergeAreaCandidates,
   type AreaCandidate,
@@ -23,7 +24,8 @@ const { dir, id } = values;
 if (!dir || !id) throw Error('--dir と --id が必要です');
 const ledger = resolve(
   __dirname,
-  '../../../../../data/geo/source-pages/pages.json'
+  '../../../../..',
+  datasetPath('geo.source-pages')
 );
 const data = JSON.parse(readFileSync(ledger, 'utf8')) as {
   pages: {
