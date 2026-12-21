@@ -230,7 +230,8 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="mb-4 space-y-2">
-            <div className="flex items-center gap-2">
+            {/* 幅 320px ではラベル (w-24) と札が 1 行に入らず、札が余白を越えて枠で切れていた (2026-12-21)。入らないときは札を次の行へ送る */}
+            <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-muted-foreground w-24 shrink-0">主要データソース</span>
               <a
                 href={EXTERNAL_LINKS.eStat}
@@ -244,13 +245,13 @@ export default function AboutPage() {
                 <ExternalLink className="h-3 w-3 text-muted-foreground" />
               </a>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-muted-foreground w-24 shrink-0">データ鮮度</span>
               <Badge variant="outline" className="text-xs">
                 公開後 24 時間以内に反映（自動化）
               </Badge>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-muted-foreground w-24 shrink-0">出典明示</span>
               <Badge variant="outline" className="text-xs">
                 全記事末尾に一次情報リンク
