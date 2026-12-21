@@ -575,7 +575,7 @@
       "key": "fire-dispatch-count-storm-flood",
       "title": "消防機関出動回数",
       "href": "/ranking/fire-dispatch-count-storm-flood",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:fire-dispatch-count-total",
@@ -1199,7 +1199,7 @@
       "key": "flood-damage-buildings-below-floor-level-count",
       "title": "床下浸水の建物被害",
       "href": "/ranking/flood-damage-buildings-below-floor-level-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:flood-damage-general-assets",
@@ -4087,7 +4087,7 @@
       "key": "government-final-consumption-expenditure-nominal-h17",
       "title": "政府最終消費支出",
       "href": "/ranking/government-final-consumption-expenditure-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-final-consumption-expenditure-nominal-h23",
@@ -4103,7 +4103,7 @@
       "key": "government-final-consumption-expenditure-real-h17",
       "title": "政府最終消費支出",
       "href": "/ranking/government-final-consumption-expenditure-real-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-final-consumption-expenditure-real-h23",
@@ -4119,7 +4119,7 @@
       "key": "government-managed-health-insurance-benefit-amount-dependents",
       "title": "政府管掌健康保険給付金額",
       "href": "/ranking/government-managed-health-insurance-benefit-amount-dependents",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-managed-health-insurance-benefit-amount-insured",
@@ -4127,7 +4127,7 @@
       "key": "government-managed-health-insurance-benefit-amount-insured",
       "title": "政府管掌健康保険給付金額",
       "href": "/ranking/government-managed-health-insurance-benefit-amount-insured",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-managed-health-insurance-benefit-case-count-dependents",
@@ -4135,7 +4135,7 @@
       "key": "government-managed-health-insurance-benefit-case-count-dependents",
       "title": "政府管掌健康保険給付件数",
       "href": "/ranking/government-managed-health-insurance-benefit-case-count-dependents",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-managed-health-insurance-benefit-case-count-insured",
@@ -4143,7 +4143,7 @@
       "key": "government-managed-health-insurance-benefit-case-count-insured",
       "title": "政府管掌健康保険給付件数",
       "href": "/ranking/government-managed-health-insurance-benefit-case-count-insured",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-salary-prefecture",
@@ -4311,7 +4311,7 @@
       "key": "greenhouse-gas-calculated-emissions-share",
       "title": "温室効果ガス算定排出量",
       "href": "/ranking/greenhouse-gas-calculated-emissions-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenway-area",
@@ -4335,7 +4335,7 @@
       "key": "gross-capital-formation-nominal-h17",
       "title": "県内総資本形成",
       "href": "/ranking/gross-capital-formation-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-capital-formation-nominal-h23",
@@ -4359,7 +4359,7 @@
       "key": "gross-capital-formation-real-h17",
       "title": "県内総資本形成",
       "href": "/ranking/gross-capital-formation-real-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-capital-formation-real-h23",
@@ -4383,7 +4383,7 @@
       "key": "gross-fixed-capital-formation-nominal-h17",
       "title": "総固定資本形成",
       "href": "/ranking/gross-fixed-capital-formation-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-fixed-capital-formation-nominal-h23",
@@ -4407,7 +4407,7 @@
       "key": "gross-fixed-capital-formation-real-h17",
       "title": "総固定資本形成",
       "href": "/ranking/gross-fixed-capital-formation-real-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-fixed-capital-formation-real-h23",
@@ -4431,7 +4431,7 @@
       "key": "gross-prefectural-expenditure-nominal-h17",
       "title": "県内総生産（支出側）",
       "href": "/ranking/gross-prefectural-expenditure-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-expenditure-nominal-h23",
@@ -4447,7 +4447,7 @@
       "key": "gross-prefectural-expenditure-real-h17",
       "title": "県内総生産（支出側）",
       "href": "/ranking/gross-prefectural-expenditure-real-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-expenditure-real-h23",
@@ -4503,7 +4503,7 @@
       "key": "gross-prefectural-income-nominal-h17",
       "title": "県民総所得",
       "href": "/ranking/gross-prefectural-income-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-income-nominal-h23",
@@ -4543,7 +4543,7 @@
       "key": "gross-prefectural-product-agriculture-forestry-fisheries-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-agriculture-forestry-fisheries-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-agriculture-forestry-fisheries-h23",
@@ -4583,7 +4583,7 @@
       "key": "gross-prefectural-product-construction-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-construction-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-construction-h23",
@@ -4639,7 +4639,7 @@
       "key": "gross-prefectural-product-finance-insurance-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-finance-insurance-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-finance-insurance-h23",
@@ -4663,7 +4663,7 @@
       "key": "gross-prefectural-product-fisheries-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-fisheries-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-fisheries-h23",
@@ -4759,7 +4759,7 @@
       "key": "gross-prefectural-product-information-communication-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-information-communication-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-information-communication-h23",
@@ -4799,7 +4799,7 @@
       "key": "gross-prefectural-product-mining-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-mining-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-mining-h23",
@@ -4839,7 +4839,7 @@
       "key": "gross-prefectural-product-primary-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-primary-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-primary-h23",
@@ -4895,7 +4895,7 @@
       "key": "gross-prefectural-product-real-estate-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-real-estate-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-real-estate-h23",
@@ -4919,7 +4919,7 @@
       "key": "gross-prefectural-product-secondary-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-secondary-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-secondary-h23",
@@ -4951,7 +4951,7 @@
       "key": "gross-prefectural-product-tertiary-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-tertiary-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-tertiary-h23",
@@ -5007,7 +5007,7 @@
       "key": "gross-prefectural-product-wholesale-retail-h17",
       "title": "県内総生産額",
       "href": "/ranking/gross-prefectural-product-wholesale-retail-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-prefectural-product-wholesale-retail-h23",
@@ -5335,7 +5335,7 @@
       "key": "health-checkup-recipients-health-center-general",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-health-center-general",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-health-center-infant",
@@ -5343,7 +5343,7 @@
       "key": "health-checkup-recipients-health-center-infant",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-health-center-infant",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-health-center-lifestyle-diseases",
@@ -5351,7 +5351,7 @@
       "key": "health-checkup-recipients-health-center-lifestyle-diseases",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-health-center-lifestyle-diseases",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-health-center-mental",
@@ -5359,7 +5359,7 @@
       "key": "health-checkup-recipients-health-center-mental",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-health-center-mental",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-health-center-pregnant-postnatal",
@@ -5367,7 +5367,7 @@
       "key": "health-checkup-recipients-health-center-pregnant-postnatal",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-health-center-pregnant-postnatal",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-lifestyle-diseases",
@@ -5391,7 +5391,7 @@
       "key": "health-checkup-recipients-municipality-tuberculosis",
       "title": "健康診断受診者数",
       "href": "/ranking/health-checkup-recipients-municipality-tuberculosis",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:health-checkup-recipients-tuberculosis",
@@ -7407,7 +7407,7 @@
       "key": "income-from-outside-prefecture-nominal-h17",
       "title": "県外からの所得",
       "href": "/ranking/income-from-outside-prefecture-nominal-h17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:income-from-outside-prefecture-nominal-h23",
@@ -7631,7 +7631,7 @@
       "key": "infant-home-visit-count-health-center",
       "title": "乳幼児訪問指導数",
       "href": "/ranking/infant-home-visit-count-health-center",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:infant-home-visit-count-municipality",
@@ -8071,7 +8071,7 @@
       "key": "interactive-whiteboard-classroom-rate-elementary",
       "title": "普通教室の電子黒板整備率",
       "href": "/ranking/interactive-whiteboard-classroom-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interactive-whiteboard-classroom-rate-high-school",
@@ -8079,7 +8079,7 @@
       "key": "interactive-whiteboard-classroom-rate-high-school",
       "title": "普通教室の電子黒板整備率",
       "href": "/ranking/interactive-whiteboard-classroom-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interactive-whiteboard-classroom-rate-junior-high",
@@ -8087,7 +8087,7 @@
       "key": "interactive-whiteboard-classroom-rate-junior-high",
       "title": "普通教室の電子黒板整備率",
       "href": "/ranking/interactive-whiteboard-classroom-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interactive-whiteboards-per-school-elementary",
@@ -8095,7 +8095,7 @@
       "key": "interactive-whiteboards-per-school-elementary",
       "title": "1学校当たりの電子黒板の整備台数",
       "href": "/ranking/interactive-whiteboards-per-school-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interactive-whiteboards-per-school-high-school",
@@ -8103,7 +8103,7 @@
       "key": "interactive-whiteboards-per-school-high-school",
       "title": "1学校当たりの電子黒板の整備台数",
       "href": "/ranking/interactive-whiteboards-per-school-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interactive-whiteboards-per-school-junior-high",
@@ -8111,7 +8111,7 @@
       "key": "interactive-whiteboards-per-school-junior-high",
       "title": "1学校当たりの電子黒板の整備台数",
       "href": "/ranking/interactive-whiteboards-per-school-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:interest-tax-grant-municipal",
@@ -8511,7 +8511,7 @@
       "key": "job-changer-ratio",
       "title": "転職者比率",
       "href": "/ranking/job-changer-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:job-changers-employment-structure-survey",
@@ -9615,7 +9615,7 @@
       "key": "labor-dispute-count",
       "title": "労働争議件数",
       "href": "/ranking/labor-dispute-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:labor-dispute-lost-working-days",
@@ -9703,7 +9703,7 @@
       "key": "labor-union-count",
       "title": "労働組合数",
       "href": "/ranking/labor-union-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:labor-union-member-count",
@@ -9711,7 +9711,7 @@
       "key": "labor-union-member-count",
       "title": "労働組合員数",
       "href": "/ranking/labor-union-member-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:lake-count",
@@ -9815,7 +9815,7 @@
       "key": "large-display-classroom-rate-elementary",
       "title": "普通教室の大型提示装置整備率",
       "href": "/ranking/large-display-classroom-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:large-display-classroom-rate-high-school",
@@ -9823,7 +9823,7 @@
       "key": "large-display-classroom-rate-high-school",
       "title": "普通教室の大型提示装置整備率",
       "href": "/ranking/large-display-classroom-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:large-display-classroom-rate-junior-high",
@@ -9831,7 +9831,7 @@
       "key": "large-display-classroom-rate-junior-high",
       "title": "普通教室の大型提示装置整備率",
       "href": "/ranking/large-display-classroom-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:large-retail-store-count",
@@ -10015,7 +10015,7 @@
       "key": "learning-pc-per-student-elementary",
       "title": "児童生徒一人当たりの学習用PC台数",
       "href": "/ranking/learning-pc-per-student-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:learning-pc-per-student-high-school",
@@ -10023,7 +10023,7 @@
       "key": "learning-pc-per-student-high-school",
       "title": "児童生徒一人当たりの学習用PC台数",
       "href": "/ranking/learning-pc-per-student-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:learning-pc-per-student-junior-high",
@@ -10031,7 +10031,7 @@
       "key": "learning-pc-per-student-junior-high",
       "title": "児童生徒一人当たりの学習用PC台数",
       "href": "/ranking/learning-pc-per-student-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:leek-consumption-expenditure",
@@ -13015,7 +13015,7 @@
       "key": "national-pension-disability-beneficiary-count",
       "title": "国民年金の障害年金受給権者数",
       "href": "/ranking/national-pension-disability-beneficiary-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-pension-enrollees-type1-per-1000-20-59",
@@ -13055,7 +13055,7 @@
       "key": "national-pension-old-age-beneficiary-count",
       "title": "国民年金の老齢年金受給権者数",
       "href": "/ranking/national-pension-old-age-beneficiary-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-pension-old-age-benefit-total-amount",
@@ -13063,7 +13063,7 @@
       "key": "national-pension-old-age-benefit-total-amount",
       "title": "国民年金の老齢年金受給権者年金総額",
       "href": "/ranking/national-pension-old-age-benefit-total-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-pension-partial-exemption-rate",
@@ -13087,7 +13087,7 @@
       "key": "national-pension-survivor-beneficiary-count",
       "title": "国民年金の遺族年金受給権者数",
       "href": "/ranking/national-pension-survivor-beneficiary-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-pension-transitional-old-age-beneficiary-count",
@@ -13095,7 +13095,7 @@
       "key": "national-pension-transitional-old-age-beneficiary-count",
       "title": "国民年金の通算老齢年金受給権者数",
       "href": "/ranking/national-pension-transitional-old-age-beneficiary-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-clothing-footwear",
@@ -13103,7 +13103,7 @@
       "key": "national-price-regional-difference-index-clothing-footwear",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-clothing-footwear",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-culture-recreation",
@@ -13111,7 +13111,7 @@
       "key": "national-price-regional-difference-index-culture-recreation",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-culture-recreation",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-education",
@@ -13119,7 +13119,7 @@
       "key": "national-price-regional-difference-index-education",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-education",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-food",
@@ -13127,7 +13127,7 @@
       "key": "national-price-regional-difference-index-food",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-food",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-furniture-household",
@@ -13135,7 +13135,7 @@
       "key": "national-price-regional-difference-index-furniture-household",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-furniture-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-health-medical",
@@ -13143,7 +13143,7 @@
       "key": "national-price-regional-difference-index-health-medical",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-health-medical",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-housing",
@@ -13151,7 +13151,7 @@
       "key": "national-price-regional-difference-index-housing",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-housing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-miscellaneous",
@@ -13159,7 +13159,7 @@
       "key": "national-price-regional-difference-index-miscellaneous",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-miscellaneous",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-overall",
@@ -13167,7 +13167,7 @@
       "key": "national-price-regional-difference-index-overall",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-overall",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-overall-excl-fresh-food",
@@ -13175,7 +13175,7 @@
       "key": "national-price-regional-difference-index-overall-excl-fresh-food",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-overall-excl-fresh-food",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-overall-excl-rent",
@@ -13183,7 +13183,7 @@
       "key": "national-price-regional-difference-index-overall-excl-rent",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-overall-excl-rent",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-transport-communication",
@@ -13191,7 +13191,7 @@
       "key": "national-price-regional-difference-index-transport-communication",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-transport-communication",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-price-regional-difference-index-utilities",
@@ -13199,7 +13199,7 @@
       "key": "national-price-regional-difference-index-utilities",
       "title": "全国物価地域差指数",
       "href": "/ranking/national-price-regional-difference-index-utilities",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:national-quasi-national-park-visits",
@@ -13687,7 +13687,7 @@
       "key": "new-owner-occupied-sale-housing-starts-floor-area",
       "title": "着工新設持家・分譲住宅床面積",
       "href": "/ranking/new-owner-occupied-sale-housing-starts-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:new-owner-occupied-starts",
@@ -13775,7 +13775,7 @@
       "key": "night-soil-treatment-population-ratio-until-2011",
       "title": "し尿処理人口比率の旧系列",
       "href": "/ranking/night-soil-treatment-population-ratio-until-2011",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:night-soil-treatment-volume",
@@ -14175,7 +14175,7 @@
       "key": "npo-certified-corporation-count",
       "title": "NPO法人認証数",
       "href": "/ranking/npo-certified-corporation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:nuclear-family-household-count",

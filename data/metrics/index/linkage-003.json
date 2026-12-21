@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "book-magazine-retail-establishments",
-      "pageId": null,
+      "pageId": "ranking:book-magazine-retail-establishments",
       "title": "書籍・雑誌小売業事業所数",
       "sources": [
         {
@@ -294,7 +294,7 @@
     },
     {
       "metricKey": "bookstore-stationery-retail-establishments",
-      "pageId": null,
+      "pageId": "ranking:bookstore-stationery-retail-establishments",
       "title": "書籍・文房具小売業事業所数",
       "sources": [
         {
@@ -1276,7 +1276,7 @@
     },
     {
       "metricKey": "breast-cancer-screening-recipients-workplace",
-      "pageId": null,
+      "pageId": "ranking:breast-cancer-screening-recipients-workplace",
       "title": "乳がん検診受診者数",
       "sources": [
         {

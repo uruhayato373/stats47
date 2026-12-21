@@ -5662,7 +5662,7 @@
     },
     {
       "metricKey": "students-per-educational-computer-elementary",
-      "pageId": null,
+      "pageId": "ranking:students-per-educational-computer-elementary",
       "title": "教育用コンピュータ1台当たりの児童数",
       "sources": [
         {
@@ -5694,7 +5694,7 @@
     },
     {
       "metricKey": "students-per-educational-computer-high-school",
-      "pageId": null,
+      "pageId": "ranking:students-per-educational-computer-high-school",
       "title": "教育用コンピュータ1台当たりの生徒数",
       "sources": [
         {
@@ -5726,7 +5726,7 @@
     },
     {
       "metricKey": "students-per-educational-computer-junior-high",
-      "pageId": null,
+      "pageId": "ranking:students-per-educational-computer-junior-high",
       "title": "教育用コンピュータ1台当たりの生徒数",
       "sources": [
         {

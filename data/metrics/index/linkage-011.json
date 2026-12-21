@@ -935,7 +935,7 @@
     },
     {
       "metricKey": "elderly-medical-benefit-case-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-medical-benefit-case-count",
       "title": "老人医療受給件数",
       "sources": [
         {
@@ -970,7 +970,7 @@
     },
     {
       "metricKey": "elderly-medical-benefit-case-count-treatment",
-      "pageId": null,
+      "pageId": "ranking:elderly-medical-benefit-case-count-treatment",
       "title": "老人医療受給件数",
       "sources": [
         {
@@ -1005,7 +1005,7 @@
     },
     {
       "metricKey": "elderly-medical-expense-treatment",
-      "pageId": null,
+      "pageId": "ranking:elderly-medical-expense-treatment",
       "title": "老人医療費",
       "sources": [
         {
@@ -1039,7 +1039,7 @@
     },
     {
       "metricKey": "elderly-medical-visit-rate",
-      "pageId": null,
+      "pageId": "ranking:elderly-medical-visit-rate",
       "title": "老人医療受診率",
       "sources": [
         {

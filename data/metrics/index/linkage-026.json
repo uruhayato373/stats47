@@ -933,7 +933,7 @@
     },
     {
       "metricKey": "labor-dispute-count",
-      "pageId": null,
+      "pageId": "ranking:labor-dispute-count",
       "title": "労働争議件数",
       "sources": [
         {
@@ -1935,7 +1935,7 @@
     },
     {
       "metricKey": "labor-union-count",
-      "pageId": null,
+      "pageId": "ranking:labor-union-count",
       "title": "労働組合数",
       "sources": [
         {
@@ -1967,7 +1967,7 @@
     },
     {
       "metricKey": "labor-union-member-count",
-      "pageId": null,
+      "pageId": "ranking:labor-union-member-count",
       "title": "労働組合員数",
       "sources": [
         {
@@ -3560,7 +3560,7 @@
     },
     {
       "metricKey": "large-display-classroom-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:large-display-classroom-rate-elementary",
       "title": "普通教室の大型提示装置整備率",
       "sources": [
         {
@@ -3592,7 +3592,7 @@
     },
     {
       "metricKey": "large-display-classroom-rate-high-school",
-      "pageId": null,
+      "pageId": "ranking:large-display-classroom-rate-high-school",
       "title": "普通教室の大型提示装置整備率",
       "sources": [
         {
@@ -3624,7 +3624,7 @@
     },
     {
       "metricKey": "large-display-classroom-rate-junior-high",
-      "pageId": null,
+      "pageId": "ranking:large-display-classroom-rate-junior-high",
       "title": "普通教室の大型提示装置整備率",
       "sources": [
         {
@@ -5979,7 +5979,7 @@
     },
     {
       "metricKey": "learning-pc-per-student-elementary",
-      "pageId": null,
+      "pageId": "ranking:learning-pc-per-student-elementary",
       "title": "児童生徒一人当たりの学習用PC台数",
       "sources": [
         {
@@ -6011,7 +6011,7 @@
     },
     {
       "metricKey": "learning-pc-per-student-high-school",
-      "pageId": null,
+      "pageId": "ranking:learning-pc-per-student-high-school",
       "title": "児童生徒一人当たりの学習用PC台数",
       "sources": [
         {
@@ -6043,7 +6043,7 @@
     },
     {
       "metricKey": "learning-pc-per-student-junior-high",
-      "pageId": null,
+      "pageId": "ranking:learning-pc-per-student-junior-high",
       "title": "児童生徒一人当たりの学習用PC台数",
       "sources": [
         {

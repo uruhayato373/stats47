@@ -2974,7 +2974,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3008,7 +3008,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount-dependents",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount-dependents",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3042,7 +3042,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount-insured",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount-insured",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3076,7 +3076,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount-treatment",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount-treatment",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3110,7 +3110,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount-treatment-dependents",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount-treatment-dependents",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3144,7 +3144,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-amount-treatment-insured",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-amount-treatment-insured",
       "title": "船員保険給付金額",
       "sources": [
         {
@@ -3178,7 +3178,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3213,7 +3213,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count-dependents",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-dependents",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3248,7 +3248,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count-insured",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-insured",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3283,7 +3283,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count-treatment",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-treatment",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3318,7 +3318,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count-treatment-dependents",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-treatment-dependents",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3353,7 +3353,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-benefit-case-count-treatment-insured",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-treatment-insured",
       "title": "船員保険給付件数",
       "sources": [
         {
@@ -3388,7 +3388,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-dependents-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-dependents-count",
       "title": "船員保険被扶養者数",
       "sources": [
         {
@@ -3423,7 +3423,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-insured-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-insured-count",
       "title": "船員保険被保険者数",
       "sources": [
         {
@@ -3458,7 +3458,7 @@
     },
     {
       "metricKey": "seamen-insurance-sickness-shipowner-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-sickness-shipowner-count",
       "title": "船員保険船舶所有者数",
       "sources": [
         {
@@ -3493,7 +3493,7 @@
     },
     {
       "metricKey": "seamen-insurance-unemployment-benefit-amount",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-unemployment-benefit-amount",
       "title": "船員保険失業保険金給付金額",
       "sources": [
         {
@@ -3527,7 +3527,7 @@
     },
     {
       "metricKey": "seamen-insurance-unemployment-benefit-case-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-unemployment-benefit-case-count",
       "title": "船員保険失業保険金給付件数",
       "sources": [
         {
@@ -3562,7 +3562,7 @@
     },
     {
       "metricKey": "seamen-insurance-unemployment-insured-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-unemployment-insured-count",
       "title": "船員保険被保険者数",
       "sources": [
         {
@@ -3597,7 +3597,7 @@
     },
     {
       "metricKey": "seamen-insurance-unemployment-shipowner-count",
-      "pageId": null,
+      "pageId": "ranking:seamen-insurance-unemployment-shipowner-count",
       "title": "船員保険船舶所有者数",
       "sources": [
         {
@@ -6516,7 +6516,7 @@
     },
     {
       "metricKey": "service-industry-sales-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:service-industry-sales-accommodation-food",
       "title": "サービス産業の売上高",
       "sources": [
         {
@@ -6550,7 +6550,7 @@
     },
     {
       "metricKey": "service-industry-sales-education-learning-support",
-      "pageId": null,
+      "pageId": "ranking:service-industry-sales-education-learning-support",
       "title": "サービス産業の売上高",
       "sources": [
         {

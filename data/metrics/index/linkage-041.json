@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "public-high-school-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-building-floor-area",
       "title": "高等学校校舎面積",
       "sources": [
         {
@@ -72,7 +72,7 @@
     },
     {
       "metricKey": "public-high-school-pool-count",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-pool-count",
       "title": "高等学校プール保有校数",
       "sources": [
         {
@@ -203,7 +203,7 @@
     },
     {
       "metricKey": "public-junior-high-school-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-building-floor-area",
       "title": "中学校校舎面積",
       "sources": [
         {
@@ -304,7 +304,7 @@
     },
     {
       "metricKey": "public-junior-high-school-gymnasium-count",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-gymnasium-count",
       "title": "中学校屋内運動場保有校数",
       "sources": [
         {
@@ -339,7 +339,7 @@
     },
     {
       "metricKey": "public-junior-high-school-gymnasium-floor-area",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-gymnasium-floor-area",
       "title": "中学校屋内運動場面積",
       "sources": [
         {
@@ -371,7 +371,7 @@
     },
     {
       "metricKey": "public-junior-high-school-pool-count",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-pool-count",
       "title": "中学校プール保有校数",
       "sources": [
         {
@@ -438,7 +438,7 @@
     },
     {
       "metricKey": "public-junior-high-school-wooden-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-wooden-building-floor-area",
       "title": "中学校木造校舎面積",
       "sources": [
         {

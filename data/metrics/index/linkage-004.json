@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "cervical-cancer-screening-recipients-workplace",
-      "pageId": null,
+      "pageId": "ranking:cervical-cancer-screening-recipients-workplace",
       "title": "子宮頸がん検診受診者数",
       "sources": [
         {
@@ -6411,7 +6411,7 @@
     },
     {
       "metricKey": "clinical-laboratory-test-count",
-      "pageId": null,
+      "pageId": "ranking:clinical-laboratory-test-count",
       "title": "臨床学的検査件数",
       "sources": [
         {

@@ -112,7 +112,7 @@
     },
     {
       "metricKey": "employees-pension-disability-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-disability-beneficiary-count",
       "title": "厚生年金保険の障害年金受給権者数",
       "sources": [
         {
@@ -182,7 +182,7 @@
     },
     {
       "metricKey": "employees-pension-old-age-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-old-age-beneficiary-count",
       "title": "厚生年金保険の老齢年金受給権者数",
       "sources": [
         {
@@ -217,7 +217,7 @@
     },
     {
       "metricKey": "employees-pension-old-age-benefit-total-amount",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-old-age-benefit-total-amount",
       "title": "厚生年金保険の老齢年金受給権者年金総額",
       "sources": [
         {
@@ -251,7 +251,7 @@
     },
     {
       "metricKey": "employees-pension-survivor-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-survivor-beneficiary-count",
       "title": "厚生年金保険の遺族年金受給権者数",
       "sources": [
         {
@@ -286,7 +286,7 @@
     },
     {
       "metricKey": "employees-pension-transitional-old-age-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-transitional-old-age-beneficiary-count",
       "title": "厚生年金保険の通算老齢年金受給権者数",
       "sources": [
         {
@@ -321,7 +321,7 @@
     },
     {
       "metricKey": "employees-pension-transitional-survivor-beneficiary-count",
-      "pageId": null,
+      "pageId": "ranking:employees-pension-transitional-survivor-beneficiary-count",
       "title": "厚生年金保険の通算遺族年金受給権者数",
       "sources": [
         {
