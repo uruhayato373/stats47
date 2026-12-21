@@ -3,7 +3,8 @@ import Link from "next/link";
 import { Cell, DataTable, PanelCard, Row, StatusBadge } from "@/components/admin-ui";
 import { Stack } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
-import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readProductLedger } from "@/lib/server/product-ledger";
+import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readDataSales, readProductLedger } from "@/lib/server/product-ledger";
+import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "商品の台帳 — stats47 admin" };
@@ -34,6 +35,7 @@ export default function ProductLedgerPage() {
       </>
     );
   }
+  const { policy, products } = readDataSales(ledger);
   const reasons = new Map(strategy.lines.map((line) => [line.id, line]));
   const due = ledger.experiments.filter((experiment) => experiment.due);
 
@@ -41,7 +43,7 @@ export default function ProductLedgerPage() {
     <>
       <PageHeading title="商品の台帳" source={source}>
         <p className="max-w-4xl text-sm text-muted-foreground">
-          {ledger.asOf} 時点。note の閲覧と売上は {ledger.notePeriod ? `${ledger.notePeriod.start}〜${ledger.notePeriod.end}` : "記録なし"}、KDP の売上は販売台帳の累計 (手取り)。
+          どの商品をどんな用途で案内し、販売を続けるか。{ledger.asOf} 時点。note の閲覧と売上は {ledger.notePeriod ? `${ledger.notePeriod.start}〜${ledger.notePeriod.end}` : "記録なし"}、KDP の売上は販売台帳の累計 (手取り)。
           閲覧を測れない販売面は未計測と書く。他の販売者の出品と価格は{" "}
           <Link href="/product/competitors" className="font-medium underline-offset-4 hover:underline">
             競合の観測
@@ -69,6 +71,36 @@ export default function ProductLedgerPage() {
             </Row>
           ))}
         </DataTable>
+        <PanelCard id="data-sales" title="データ商品の販売手順" description="どの資料を作れると伝え、何を確かめて次の商品に広げるか。">
+          {hasError(policy) ? <ErrorNote error={policy.error} /> : (
+            <DataTable columns={policy.header}>
+              {policy.rows.map(([step, action, check]) => (
+                <Row key={step}><Cell nowrap>{step}</Cell><Cell>{action}</Cell><Cell>{check}</Cell></Row>
+              ))}
+            </DataTable>
+          )}
+          <p className="text-sm leading-7">
+            <Link className="underline underline-offset-4" href="/plan/reviews/analyses?f=2026-12-21-data-pack-sales.md">商品別の設計と原稿案</Link>
+            {" ・ "}<Link className="underline underline-offset-4" href="/plan/backlog?id=DATA-PACK-SALES-PLAN-01">担当と次の作業</Link>
+            {" ・ "}<Link className="underline underline-offset-4" href="/strategy/pilots">実験と判定条件</Link>
+          </p>
+        </PanelCard>
+        {hasError(products) ? <ErrorNote error="販売中のデータ商品と作成例を照合できません。" /> : (
+          <PanelCard title={`販売中のデータ商品 ${products.length}件`}
+            description={`用途と作成例の記録がそろう商品は${products.filter((p) => p.use && p.exampleCount).length}件です。作成例の数は台帳の照合結果です。添付の内容や販売件数は別途確認します。`}>
+            <DataTable columns={["商品", "用途の例", "作成例", "note閲覧", "note売上"]}>
+              {products.map((p) => (
+                <Row key={p.key}>
+                  <Cell>{p.name}</Cell>
+                  <Cell>{p.use || "要確認"}</Cell>
+                  <Cell nowrap>{p.exampleCount === null ? <StatusBadge tone="warn">要照合</StatusBadge> : `${p.exampleCount}件`}</Cell>
+                  <Cell nowrap>{p.pageViews ?? "未計測"}</Cell>
+                  <Cell nowrap>{yen(p.salesYen)}</Cell>
+                </Row>
+              ))}
+            </DataTable>
+          </PanelCard>
+        )}
         <DataTable columns={["商品群", "読者", "HARM", "支払う理由", "価格の考え方", "需要の証拠", "決めた日"]}>
           {ledger.lines.map((line) => {
             const reason = reasons.get(line.id);
