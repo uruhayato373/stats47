@@ -5,6 +5,12 @@
   "findings": [
     {
       "code": "LARGE_FILE",
+      "file": "data/ai-content/remediation/remediation-queue.json",
+      "message": "1583567 bytes exceeds 1048576 bytes",
+      "reason": "運用の是正キュー (公開サイトは読まない。読み手は管理画面と運用スクリプト)。2026-12-21 に active 5,070 件で作り直して超えた。分割は RANKING-AI-CONTENT-NEW-KEYS-01 の観測に記録 (状態ごとなど数ファイルに分ける)。分割したらこの行を消す"
+    },
+    {
+      "code": "LARGE_FILE",
       "file": "data/estat/expansion-queue.json",
       "message": "1399387 bytes exceeds 1048576 bytes"
     },
