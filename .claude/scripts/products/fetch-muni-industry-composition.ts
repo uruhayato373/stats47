@@ -20,6 +20,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { parseArgs } from "node:util";
 import { getAppId } from "../../../packages/ops/src/estat/catalog-api.mjs";
+import { to2DigitPrefCode } from "@stats47/area";
 
 const STATS_DATA_ID = "0004035178";
 const SHIPMENT = "000004080070"; // 製造品出荷額等【万円】
@@ -83,7 +84,7 @@ async function main() {
     let wards: string[] | undefined;
     if (!hasIndustries) {
       // 政令指定都市: 同じ県で市名から始まり「区」で終わる、市区町村の一覧に無い地域
-      wards = [...byArea.keys()].filter((a) => a.slice(0, 2) === m.areaCode.slice(0, 2) && !muniCodes.has(a) && a !== m.areaCode && nameOf.get(a)!.startsWith(cityName) && nameOf.get(a)!.endsWith("区")).sort();
+      wards = [...byArea.keys()].filter((a) => to2DigitPrefCode(a) === to2DigitPrefCode(m.areaCode) && !muniCodes.has(a) && a !== m.areaCode && nameOf.get(a)!.startsWith(cityName) && nameOf.get(a)!.endsWith("区")).sort();
       if (!wards.length) {
         // 内訳の公表が無い。総額だけを照合して、業種は null のまま書く
         const totalRaw = own.get("00")!;
