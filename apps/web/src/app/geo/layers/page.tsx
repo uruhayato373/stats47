@@ -18,7 +18,11 @@ import {
 
 import type { Metadata } from 'next';
 
-export const revalidate = 86400;
+// 一覧 (app/geo/layers/items.json) と下の 3 枚の地図プレビューは R2 を読む。build 環境は R2 を読めず、
+// 静的 prerender だと「公開GIS一覧を取得できませんでした」とプレビュー失敗 3 件が焼き込まれ、
+// 毎日の deploy で焼き直されるので 24 時間の再生成でも直らなかった (2026-12-21 本番で確認・GEO-LAYERS-CATALOG-01)。
+// `/geo` (2026-09-23 に同じ障害) と同じくランタイム描画にする。
+export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: 'GISを探す',
   description:

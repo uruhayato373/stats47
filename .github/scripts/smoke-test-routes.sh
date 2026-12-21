@@ -98,6 +98,7 @@ STRICT_URLS=(
   "${BASE_URL}/geo/population-public-facility-access"
   "${BASE_URL}/geo/population-low-elevation"
   "${BASE_URL}/geo/ic-population"                          # 問いのページ (R2 の計算結果を読む)
+  "${BASE_URL}/geo/layers"                                  # GIS 一覧 (R2 の索引と県 bundle を読む。取得失敗の焼き込みを検出)
   "${BASE_URL}/geo/map"
   "${BASE_URL}/geo/history"
   # 県名×市区町村ランキング (MUNI-PREF-RANKING-ROUTE-01)。2026-10-28 に旧 URL 構造の判定 (ranking + 5 桁コード → 410) が
@@ -160,6 +161,17 @@ for url in "${URLS[@]}" "${STRICT_URLS[@]}"; do
   if echo "$title" | grep -qE "$NOTFOUND_RE"; then
     echo "  ❌ [200 notFound] ${url}"
     echo "        title: ${title}"
+    fail=$((fail + 1))
+    continue
+  fi
+
+  # 読み込み失敗の文言が 200 の HTML に焼き込まれていないか。ビルド時に R2 を読めず失敗表示のまま
+  # 静的に保存されると、title は正常なので notFound の検査では見つからない (2026-12-21 /geo/layers・GEO-LAYERS-CATALOG-01)
+  # pipefail の下で grep -q を pipe の後ろに置くと、先に一致して閉じたとき perl が SIGPIPE で 141 を返し、
+  # 大きな HTML で一致を取りこぼす。本文を変数に取ってから照らす
+  visible_text=$(printf '%s' "$body" | perl -0pe 's/<script\b[^>]*>.*?<\/script>//gs')
+  if grep -q 'を取得できませんでした' <<<"$visible_text"; then
+    echo "  ❌ [200 取得失敗の表示] ${url}"
     fail=$((fail + 1))
     continue
   fi
