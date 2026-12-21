@@ -17,6 +17,7 @@ import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectures";
 import { buildComparisonWorkbook, type CellValue, type CompareMetric, type ComparisonSpec } from "../../../packages/product-factory/src/generators/comparison-workbook";
 import { verifyComparisonWorkbook } from "../../../packages/product-factory/src/generators/workbook-verify";
+import { importAreaCsv } from "../../../packages/product-factory/src/generators/csv-import";
 
 const ROOT = path.resolve(__dirname, "../../..");
 const { values: args } = parseArgs({ options: { only: { type: "string" }, "local-root": { type: "string" } } });
@@ -92,7 +93,7 @@ async function writeWorkbook(spec: ComparisonSpec, alts: string[][], dataMode: I
   // 書き出したファイルを読み直して検算する (メモリ上の生成物ではなく保存物を検査する)
   const saved = fs.readFileSync(path.join(LOCAL_ROOT, rel));
   const r = await verifyComparisonWorkbook(saved, spec, alts);
-  return { subjectId: spec.subjectId, kind: "excel-comparison", dataMode, passed: r.failures.length === 0, checks: r.checks, failures: r.failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
+  return { subjectId: spec.subjectId, kind: spec.lineage ? "cross-xlsx" : "comparison-xlsx", dataMode, passed: r.failures.length === 0, checks: r.checks, failures: r.failures, unverified, output: rel, sha256: sha(saved), command: `${COMMAND} --only ${spec.subjectId}`, ...(spec.lineage ? { lineage: spec.lineage } : {}) };
 }
 
 async function prefectureProduct(design: { productId: string; template: { metricKeys: string[]; chartTitles: string[] } }): Promise<IndexEntry> {
@@ -189,7 +190,134 @@ function figureGuide(): IndexEntry {
   checks++; if (!saved.includes(`${ds.year}年`) || !saved.includes(ds.source.surveyName)) failures.push("年か出典が無い");
   checks++; if (!guide.includes("pref-tile-sample.svg") || !guide.includes(ds.source.surveyName)) failures.push("手順書が見本と出典を指していない");
   const rel = `${OUT_REL}/P-11/pref-tile-sample.svg`;
-  return { subjectId: "P-11", kind: "figure-guide", dataMode: "real", passed: failures.length === 0, checks, failures, unverified: ["PowerPoint 365 で SVG を図形に変換したときの県ごとの分割", "編集手順を 2 人目が再現できるかと所要時間"], output: rel, sha256: sha(saved), command: `${COMMAND} --only P-11` };
+  return { subjectId: "P-11", kind: "alternative-figure", dataMode: "real", passed: failures.length === 0, checks, failures, unverified: ["PowerPoint 365 で SVG を図形に変換したときの県ごとの分割", "編集手順を 2 人目が再現できるかと所要時間"], output: rel, sha256: sha(saved), command: `${COMMAND} --only P-11` };
+}
+
+// ---- PHASE 4: 開発候補 (DC-xx) の試作 ----
+
+/** 販売版の版 (固定納品の保管キーの版の部分) */
+function deliveryVersion(productId: string): string {
+  const ev = readJson(path.join(datasetDir("products.landing-evidence"), `${productId.toLowerCase()}.json`));
+  return String(ev.sourceArchive.key).split("/")[3];
+}
+
+/** 既存商品の試作をそのまま同梱案の試作として使う (同じ生成物・同じ SHA) */
+function reuse(id: string, from: IndexEntry | undefined, note: string): IndexEntry {
+  if (!from) throw new Error(`${id} が使う試作が無い`);
+  return { ...from, subjectId: id, unverified: [...from.unverified, note], command: `${from.command} (${id} は ${from.subjectId} の試作を使う)` };
+}
+
+/** 横断パック: 2 商品の指標を同じ都道府県の一覧に並べ、列ごとに構成元へ戻れる表を付ける */
+async function cross(id: string, title: string, parts: { productId: string; metricKey: string }[], notes: string[], alts: string[][], defaults: string[]): Promise<IndexEntry> {
+  const metrics = parts.map((p) => {
+    const m = metricFrom(p.metricKey);
+    if (!m.real) throw new Error(`${id}: ${p.metricKey} が git の pack datasets に無い (横断は実データだけで作る)`);
+    return m.metric;
+  });
+  const lineage = parts.map((p, i) => ({ column: metrics[i].label, productId: p.productId, version: deliveryVersion(p.productId), metricKey: p.metricKey, year: metrics[i].year, areaUnit: "prefecture" as const, source: metrics[i].source }));
+  const years = new Set(metrics.map((m) => m.year));
+  const spec: ComparisonSpec = {
+    title: `${id} ${title} (横断・非公開試作)`,
+    subjectId: id,
+    areaUnit: "prefecture",
+    areas: PREF_AREAS,
+    metrics,
+    selection: defaults.map(codeOf),
+    notes: [...(years.size > 1 ? [`指標の年が違う (${metrics.map((m) => `${m.label} ${m.year}年`).join("・")})。同じ年の値として読まない`] : []), ...notes, "構成元シートで列ごとに元の商品・版・指標・年へ戻れる"],
+    usage: ["「比較」シートの黄色いセルで都道府県を選ぶ", "2 つの指標は別々のグラフで見る (割り算や合成順位は作らない)"],
+    lineage,
+  };
+  return writeWorkbook(spec, alts, "real", [...COMMON_UNVERIFIED, "横断パックとしての価格・ライセンス・販売ページは未設計 (data-pack-cross の行は 2027-01-05 まで hold)"]);
+}
+
+/** DC-07: 持ち込み CSV (架空) を取り込み、比較テンプレートを作って検算する。壊れた CSV を止められるかも検査する */
+async function csvCandidate(): Promise<IndexEntry> {
+  const csv = "\uFEFFcode,都道府県,店舗数(店),売上(百万円)\n1000,北海道,\"1,200\",30.5\n2000,青森県,0,-\n13000,東京都,X,812\n27000,大阪府,640,455\n47000,沖縄県,85,40\n";
+  const r = importAreaCsv(csv, { areas: PREF_AREAS, areaUnit: "prefecture", year: "2025", source: "持ち込み CSV (架空の自社調べ)" });
+  if (r.errors.length) throw new Error(`DC-07 の見本 CSV を取り込めない: ${r.errors.join(" / ")}`);
+  const metrics = r.metrics.map((m) => ({ ...m, mode: "fictitious" as const, values: Object.fromEntries(PREF_CODES.map((c) => [c, m.values[c] ?? null])) }));
+  const spec: ComparisonSpec = {
+    title: "DC-07 持ち込みCSVの比較表 (非公開試作)",
+    subjectId: "DC-07",
+    areaUnit: "prefecture",
+    areas: PREF_AREAS,
+    metrics,
+    selection: ["01000", "13000", "27000"],
+    notes: ["この表の値は架空の持ち込み CSV から作った", ...r.fixes.map((f) => `取り込み時の補正: ${f}`)],
+    usage: ["自社の CSV (地域コード・値 1〜2 列・見出しに単位) を取り込み直すと表とグラフが更新される", "地域コードの重複・一覧に無いコードは取り込みを止める"],
+  };
+  const entry = await writeWorkbook(spec, [["北海道", "青森県", "沖縄県"], ["東京都", "東京都", "存在しない県"]], "fictitious", [...COMMON_UNVERIFIED, "購入者の実際の CSV (Shift_JIS・結合セル・合計行) での取り込みは未確認", "単品としての需要は未確認"]);
+  // 壊れた CSV を止められるか (検算件数に加える)
+  const broken = [
+    ["地域コード,件数(件)\n01000,1\n1000,2\n", /重複/],
+    ["地域コード,件数(件)\n99000,1\n", /地域一覧に無い/],
+    ["地域コード,件数(件)\n01000,約3\n", /どれでもない/],
+  ] as const;
+  for (const [text, re] of broken) {
+    entry.checks++;
+    const e = importAreaCsv(text, { areas: PREF_AREAS, areaUnit: "prefecture", year: "2025", source: "架空" }).errors;
+    if (!e.some((x) => re.test(x))) { entry.failures.push(`壊れた CSV を止められない: ${re}`); entry.passed = false; }
+  }
+  entry.checks++;
+  if (!r.fixes.some((f) => f.includes("「1000」を「01000」"))) { entry.failures.push("先頭ゼロの補正が記録されない"); entry.passed = false; }
+  return entry;
+}
+
+/** DC-08: 市区町村 CSV (MUNI の 2023 年値) と行政区域の境界を地域コードで結合し、結合できない行を理由つきで出す */
+function gisJoin(): IndexEntry {
+  const topo = JSON.parse(fs.readFileSync(path.join(ROOT, "apps/remotion/public/buzz-map/municipalities.topojson"), "utf8"));
+  const objectName = Object.keys(topo.objects)[0];
+  const license = readJson(datasetPath("geo.ksj-datasets")).datasets?.N03?.license as string | undefined;
+  if (!license) throw new Error("行政区域 (N03) の利用条件が台帳に無い");
+  const boundaryDate = objectName.match(/_(\d{6})$/)?.[1] ?? "";
+  const geoms = topo.objects[objectName].geometries as { properties: Record<string, string | null> }[];
+  const input = path.join(LOCAL_ROOT, ".local/data-packs/MUNI-MANUFACTURING/analysis-20261113/inputs/municipal-manufacturing.json");
+  const rows = (JSON.parse(fs.readFileSync(input, "utf8")).rows as { areaCode: string; areaName: string; year: number; value: number | null; missingReason?: string }[]).filter((r) => r.year === 2023);
+  // 境界の地域コード → 名前。政令指定都市は区の境界しか無いので、市名でまとめる規則を別に持つ
+  const boundary = new Map<string, string>();
+  const wardsByCity = new Map<string, Set<string>>();
+  for (const g of geoms) {
+    const p = g.properties;
+    const code = p.N03_007;
+    if (!code) continue;
+    const city = p.N03_003 ?? "";
+    const ward = p.N03_004 ?? "";
+    boundary.set(code, `${p.N03_001} ${city}${ward}`);
+    if (city.endsWith("市") && ward.endsWith("区")) {
+      const key = `${p.N03_001} ${city}`;
+      if (!wardsByCity.has(key)) wardsByCity.set(key, new Set());
+      wardsByCity.get(key)!.add(code);
+    }
+  }
+  const table: string[][] = [["地域コード", "地域名", "製造品出荷額等_2023_百万円", "結合", "規則"]];
+  const counts = { direct: 0, dissolve: 0, unmatched: 0 };
+  const used = new Set<string>();
+  for (const r of rows) {
+    const v = r.value === null ? (r.missingReason === "X" ? "秘匿" : "欠測") : String(r.value);
+    if (boundary.has(r.areaCode)) { counts.direct++; used.add(r.areaCode); table.push([r.areaCode, r.areaName, v, "結合", "地域コードが一致"]); }
+    else if (wardsByCity.has(r.areaName)) { counts.dissolve++; for (const w of wardsByCity.get(r.areaName)!) used.add(w); table.push([r.areaCode, r.areaName, v, "結合", `政令指定都市: 区 ${wardsByCity.get(r.areaName)!.size} 件の境界を市でまとめる`]); }
+    else { counts.unmatched++; table.push([r.areaCode, r.areaName, v, "結合できない", `境界 (${boundaryDate}) に地域コードが無い。境界の基準日以降の廃置分合か、コード体系の違いを原典で確認する`]); }
+  }
+  const unusedBoundary = [...boundary.keys()].filter((c) => !used.has(c));
+  const dir = path.join(OUT, "DC-08");
+  fs.mkdirSync(dir, { recursive: true });
+  const csvText = `\uFEFF${table.map((r) => r.map((c) => (/[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c)).join(",")).join("\n")}\n`;
+  fs.writeFileSync(path.join(dir, "join-table.csv"), csvText);
+  const guide = `# DC-08 自治体の統計地図: CSV と境界の結合手順 (非公開試作)\n\n- 境界: 国土数値情報 行政区域 (N03)。この試作の境界は ${boundaryDate.replace(/^(\d{2})(\d{2})(\d{2})$/, "20$1-$2-$3")} 時点。利用条件は台帳 (${datasetPath("geo.ksj-datasets")}) で ${license}。図に「国土数値情報 (行政区域データ) を加工して作成」と書く\n- 値: 社会・人口統計体系 製造品出荷額等 (2023年・百万円)\n\n1. QGIS で境界を読み込み、属性 N03_007 (地域コード) を文字列のまま使う。数値に変換すると先頭のゼロが落ちて北海道〜茨城県が結合できない。\n2. join-table.csv を「区切りテキスト」で読み込み、地域コードの列の型を文字列にする。\n3. 政令指定都市は境界が区ごとなので、「ベクタ → ジオプロセシング → ディゾルブ」で市名ごとにまとめてから結合する (規則の列に「政令指定都市」とある ${counts.dissolve} 市)。\n4. 「結合できない」行 (${counts.unmatched} 件) は地図に出ない。境界の基準日以降に合併・名称変更が無いかを原典で確かめ、境界の版を CSV の年にそろえる。\n5. 秘匿・欠測の自治体は塗らずに斜線などで区別し、0 として塗らない。\n\n結合の集計: コード一致 ${counts.direct}・政令市のまとめ ${counts.dissolve}・結合できない ${counts.unmatched}・値の無い境界 ${unusedBoundary.length}\n`;
+  fs.writeFileSync(path.join(dir, "guide.md"), guide);
+  const failures: string[] = [];
+  let checks = 0;
+  const saved = fs.readFileSync(path.join(dir, "join-table.csv"), "utf8").replace(/^\uFEFF/, "").trim().split("\n").slice(1);
+  checks++; if (saved.length !== rows.length) failures.push(`結合表の行数 ${saved.length} が入力 ${rows.length} と違う`);
+  checks++; if (counts.direct + counts.dissolve + counts.unmatched !== rows.length) failures.push("結合の分類が入力行数と合わない");
+  checks++; if (!saved.every((l) => /^\d{5},/.test(l))) failures.push("地域コードが 5 桁の文字列で書かれていない行がある");
+  checks++; if (new Set(saved.map((l) => l.slice(0, 5))).size !== saved.length) failures.push("地域コードの重複");
+  // 政令市のまとめ: 札幌市は区の境界 10 件を使う (原典の区の数と一致するか)
+  checks++; if (wardsByCity.get("北海道 札幌市")?.size !== 10) failures.push(`札幌市の区の境界が 10 件でない (${wardsByCity.get("北海道 札幌市")?.size})`);
+  checks++; if (!saved.some((l) => l.includes("秘匿"))) failures.push("秘匿の自治体が「秘匿」と書かれていない");
+  checks++; if (!boundaryDate) failures.push("境界の基準日が読めない");
+  const rel = `${OUT_REL}/DC-08/join-table.csv`;
+  return { subjectId: "DC-08", kind: "gis-join", dataMode: "real", passed: failures.length === 0, checks, failures, unverified: ["QGIS 実機でのディゾルブと結合の操作", `境界 (${boundaryDate}) と値 (2023年) の基準日の違いによる結合漏れ ${counts.unmatched} 件の原因確認`, "結合後の地図の見た目と凡例"], output: rel, sha256: sha(fs.readFileSync(path.join(dir, "join-table.csv"))), command: `${COMMAND} --only DC-08` };
 }
 
 async function main() {
@@ -203,6 +331,24 @@ async function main() {
     const entry = d.productId === "MUNI-MANUFACTURING" ? await municipality()
       : !d.template.applicable ? figureGuide()
       : await prefectureProduct(d);
+    entries.set(entry.subjectId, entry);
+    console.log(`${entry.passed ? "✓" : "✗"} ${entry.subjectId} ${entry.kind} ${entry.dataMode} 検算 ${entry.checks} 件${entry.failures.length ? ` 失敗: ${entry.failures.slice(0, 3).join(" / ")}` : ""}`);
+  }
+  const candidates = readJson(datasetPath("products.strategy")).developmentCandidates as { id: string }[];
+  const builders: Record<string, () => Promise<IndexEntry> | IndexEntry> = {
+    "DC-01": () => reuse("DC-01", entries.get("MUNI-MANUFACTURING"), "同梱案は MUNI-MANUFACTURING の試作と同じ。業種構成は架空の値"),
+    "DC-02": () => reuse("DC-02", entries.get("P-03"), "同梱案は P-03 の試作と同じ。客室稼働率は架空の値"),
+    "DC-03": () => cross("DC-03", "出店候補県の比較", [{ productId: "P-01", metricKey: "total-population" }, { productId: "P-08", metricKey: "annual-sales-amount" }], ["人口当たりの販売額や売上の予測には使わない"], ALT, ["宮城県", "広島県", "福岡県"]),
+    "DC-04": () => cross("DC-04", "工場立地の下調べ", [{ productId: "P-09", metricKey: "manufacturing-employees" }, { productId: "P-02", metricKey: "active-job-opening-ratio" }], ["有効求人倍率は全職種の値で、製造業の求人や採用できる人数ではない"], ALT, ["群馬県", "栃木県", "茨城県"]),
+    "DC-06": () => cross("DC-06", "県勢の現況比較", [{ productId: "P-01", metricKey: "total-population" }, { productId: "P-04", metricKey: "fiscal-strength-index-prefecture" }], ["対象は都道府県。市町村の類似団体比較には使わない", "財政力指数は年度の値"], ALT, ["岩手県", "宮城県", "福島県"]),
+    "DC-07": csvCandidate,
+    "DC-08": gisJoin,
+  };
+  for (const c of candidates) {
+    if (only && !only.has(c.id)) continue;
+    const build = builders[c.id];
+    if (!build) { console.log(`- ${c.id} 試作の条件を満たさないため作らない (採否は product-strategy の evaluation)`); continue; }
+    const entry = await build();
     entries.set(entry.subjectId, entry);
     console.log(`${entry.passed ? "✓" : "✗"} ${entry.subjectId} ${entry.kind} ${entry.dataMode} 検算 ${entry.checks} 件${entry.failures.length ? ` 失敗: ${entry.failures.slice(0, 3).join(" / ")}` : ""}`);
   }

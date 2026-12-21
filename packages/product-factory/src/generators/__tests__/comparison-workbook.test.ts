@@ -120,4 +120,15 @@ describe("地域比較の分析テンプレート", () => {
     expect(() => validateSpec({ ...spec, lineage: [{ ...lineage[0], areaUnit: "municipality" }, lineage[1]] })).toThrow(/地域単位/);
     expect(() => validateSpec({ ...spec, lineage: [lineage[0]] })).toThrow(/構成元に戻れない列/);
   });
+  it("横断パックの構成元シートが版・指標と食い違えば検査器が落とす", async () => {
+    const crossSpec: ComparisonSpec = { ...spec, lineage: [
+      { column: "延べ宿泊者数", productId: "TEST-A", version: "v1", metricKey: "guests", year: "2024", areaUnit: "prefecture", source: "架空" },
+      { column: "客室稼働率", productId: "TEST-B", version: "v2", metricKey: "rate", year: "2024", areaUnit: "prefecture", source: "架空" },
+    ] };
+    const { buffer } = await buildComparisonWorkbook(crossSpec);
+    expect((await verifyComparisonWorkbook(buffer, crossSpec, [])).failures).toEqual([]);
+    const wrong = { ...crossSpec, lineage: [crossSpec.lineage![0], { ...crossSpec.lineage![1], version: "v3" }] };
+    expect((await verifyComparisonWorkbook(buffer, wrong, [])).failures.some((f) => f.includes("TEST-B v3"))).toBe(true);
+    expect(() => validateSpec({ ...crossSpec, lineage: [crossSpec.lineage![0]] })).toThrow(/構成元に戻れない列/);
+  });
 });

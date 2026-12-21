@@ -269,6 +269,16 @@ export async function verifyComparisonWorkbook(buffer: Buffer, spec: ComparisonS
     compare(new FormulaEvaluator(wb, overrides), names, `選択${si + 2}`);
   });
 
+  // 横断パック: 構成元シートで列ごとに元の商品・版・指標・年・地域単位へ戻れる
+  if (spec.lineage) {
+    const lin = wb.getWorksheet(SHEET.lineage);
+    ok(!!lin, "構成元シートがある");
+    spec.lineage.forEach((l, i) => {
+      const row = lin ? [1, 2, 3, 4, 5, 6].map((c) => lin.getCell(i + 2, c).value) : [];
+      ok(JSON.stringify(row) === JSON.stringify([l.column, l.productId, l.version, l.metricKey, l.year, l.areaUnit]), `構成元 ${l.column} が ${l.productId} ${l.version} ${l.metricKey} ${l.year} に戻れる`);
+    });
+  }
+
   // グラフ部品
   const zip = await JSZip.loadAsync(buffer);
   const chartFiles = Object.keys(zip.files).filter((p) => /^xl\/charts\/chart\d+\.xml$/.test(p));

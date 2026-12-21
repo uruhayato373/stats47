@@ -146,3 +146,15 @@ test('現物: 商品設計の優先順位は重複せず、全商品に設計が
   assert.equal(new Set(pr).size, pr.length);
   for (const l of landings) assert.ok(designs.some((d) => d.productId === l.productId), l.productId);
 });
+
+test('現物: 実行中に追加した候補 (台帳に登録しない仮の DC-99) も基準との差に出て、採否が無ければ検収が止まる', () => {
+  const inputs = loadRolloutInputs(ROOT);
+  const extra = { id: 'DC-99', name: '仮の追加候補', form: 'bundle', audience: '検査用', output: '検査用', check: '検査用', sources: [{ productId: 'P-01', exampleId: 'population-scale' }] };
+  const r = buildRollout({ ...inputs, strategy: { ...inputs.strategy, developmentCandidates: [...inputs.strategy.developmentCandidates, extra] } });
+  assert.deepEqual(r.baselineDiff.addedCandidates, ['DC-99']);
+  const row = r.candidateRows.find((c) => c.id === 'DC-99');
+  assert.equal(row.status.status, 'incomplete');
+  assert.ok(r.failures.some((f) => f.includes('DC-99')), r.failures.join('\n'));
+  // 既存の 8 候補はすべて採否と理由があり、保留・見送り以外は合格した試作がある
+  for (const c of r.candidateRows.filter((x) => x.id !== 'DC-99')) assert.notEqual(c.status.status, 'incomplete', `${c.id} ${c.status.basis}`);
+});
