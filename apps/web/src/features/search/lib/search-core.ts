@@ -90,9 +90,32 @@ function queryWords(query: string): string[][] {
  */
 export function matchesAllQueryTerms(queryTerms: readonly string[] | undefined, query: string): boolean | undefined {
   const tokens = uniqueTokens(query);
-  if (tokens.length < 2) return undefined;
-  const matched = new Set(queryTerms ?? []);
+  // 当たった語の記録の無い結果は判定しない (一部一致と決めつけない)
+  if (tokens.length < 2 || !queryTerms) return undefined;
+  const matched = new Set(queryTerms);
   return tokens.every((t) => matched.has(t));
+}
+
+/** 題名と検索語を比べる形 (全角半角・大文字小文字・空白の違いを無くす) */
+function normalizeTitle(text: string): string {
+  return text.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
+}
+
+/**
+ * 一致の強さの順に並べ直す。1. 題名が検索語と同じ 2. 検索語のトークンを全部含む 3. 一部だけに一致。
+ * 同じ段の中は MiniSearch の点数順のまま。
+ * 点数だけだと「総人口」で「全国総人口に占める人口割合」が「総人口」のランキングより先に出ていた (2026-12-21 本番の索引)
+ */
+export function orderByMatchStrength<T extends { title: string; queryTerms?: string[] }>(results: readonly T[], query: string): T[] {
+  const target = normalizeTitle(query);
+  const strength = (r: T): number => {
+    if (normalizeTitle(r.title) === target) return 0;
+    return matchesAllQueryTerms(r.queryTerms, query) === false ? 2 : 1;
+  };
+  return results
+    .map((r, index) => ({ r, index, s: strength(r) }))
+    .sort((a, b) => a.s - b.s || a.index - b.index)
+    .map(({ r }) => r);
 }
 
 /**
@@ -133,7 +156,7 @@ export function buildSearchResponse(
   }
 
   // 絞り込みの後に当てる (種別を選んだとき、その種別の中の最上位を基準にする)
-  filtered = filterLowRelevance(filtered, query);
+  filtered = orderByMatchStrength(filterLowRelevance(filtered, query), query);
 
   const limit = options?.limit ?? filtered.length;
   const offset = options?.offset ?? 0;

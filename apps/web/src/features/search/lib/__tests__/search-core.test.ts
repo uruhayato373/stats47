@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 
-import { buildSearchResponse, filterLowRelevance, matchesAllQueryTerms, RELEVANCE_FLOOR_RATIO } from "../search-core";
+import { buildSearchResponse, filterLowRelevance, matchesAllQueryTerms, orderByMatchStrength, RELEVANCE_FLOOR_RATIO } from "../search-core";
 
 /**
  * MiniSearch の rawResults 相当のモックデータ
@@ -183,11 +183,46 @@ describe("filterLowRelevance (SITE-SEARCH-PRECISION-01)", () => {
     // トークンが 1 つの検索は一部一致が無いので付けない。1 語でもトークンが 2 つ以上なら付ける (画面で出すかは SearchResults が決める)
     expect(matchesAllQueryTerms(["人口"], "人口")).toBeUndefined();
     expect(matchesAllQueryTerms(["人口"], "総人口")).toBe(false);
+    expect(matchesAllQueryTerms(undefined, "総人口")).toBeUndefined();
     const res = buildSearchResponse([
       { ...rawResults[0], score: 100, queryTerms: ["人口", "ランキング"] },
       { ...rawResults[2], score: 90, queryTerms: ["人口"] },
     ], "人口 ランキング");
     expect(res.results.map((r) => r.matchesAllTerms)).toEqual([true, false]);
     expect(buildSearchResponse([{ ...rawResults[0], score: 1, queryTerms: ["人口"] }], "人口").results[0]?.matchesAllTerms).toBeUndefined();
+  });
+});
+
+describe("orderByMatchStrength (SITE-SEARCH-PRECISION-01)", () => {
+  const doc = (title: string, queryTerms: string[]) => ({ title, queryTerms });
+
+  it("題名が検索語と同じ指標を先頭に出し、残りは点数順のまま (「総人口」で割合より総人口のランキング)", () => {
+    const ordered = orderByMatchStrength([
+      doc("全国総人口に占める人口割合", ["総", "人口"]),
+      doc("人口集中地区人口", ["人口"]),
+      doc("総人口", ["総", "人口"]),
+    ], "総人口");
+    expect(ordered.map((r) => r.title)).toEqual(["総人口", "全国総人口に占める人口割合", "人口集中地区人口"]);
+  });
+
+  it("2 語以上の検索で、全部の語を含む結果を一部だけの結果より先に出す", () => {
+    const ordered = orderByMatchStrength([
+      doc("製造品出荷額等", ["製造", "品", "出荷", "額"]),
+      doc("製造品出荷額 (市区町村)", ["製造", "品", "出荷", "額", "市区", "町村"]),
+    ], "製造品出荷額 市区町村");
+    expect(ordered.map((r) => r.title)).toEqual(["製造品出荷額 (市区町村)", "製造品出荷額等"]);
+  });
+
+  it("全角・半角と空白の違いでも題名の一致とみなす", () => {
+    const ordered = orderByMatchStrength([doc("DID人口密度", ["did", "人口"]), doc("ＤＩＤ 人口", ["did", "人口"])], "did人口");
+    expect(ordered.map((r) => r.title)).toEqual(["ＤＩＤ 人口", "DID人口密度"]);
+  });
+
+  it("buildSearchResponse も一致の強さの順で返す", () => {
+    const res = buildSearchResponse([
+      { id: "a", title: "全国総人口に占める人口割合", description: "", type: "ranking", url: "/a", score: 9, queryTerms: ["総", "人口"] },
+      { id: "b", title: "総人口", description: "", type: "ranking", url: "/b", score: 8, queryTerms: ["総", "人口"] },
+    ], "総人口");
+    expect(res.results.map((r) => r.id)).toEqual(["b", "a"]);
   });
 });
