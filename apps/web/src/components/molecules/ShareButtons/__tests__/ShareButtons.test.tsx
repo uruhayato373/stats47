@@ -57,4 +57,21 @@ describe('共有メニュー', () => {
     expect(await screen.findByRole('button', { name: 'コピーしました' })).toBeVisible();
     expect(screen.queryByRole('menu')).not.toBeInTheDocument();
   });
+
+  it('URL を渡さないときは、開いた後に変えた条件 (年・計算方法・県) を含む押したときの URL を共有・コピーする', async () => {
+    const user = userEvent.setup();
+    const write = vi.spyOn(navigator.clipboard, 'writeText');
+    const open = vi.spyOn(window, 'open').mockReturnValue(null);
+    render(<ShareButtons title="米の消費量" variant="menu" platforms={['LINE']} />);
+    // 描画の後に年と県を変える (ランキングは history.replaceState で URL に書く)
+    window.history.replaceState(null, '', '/ranking/rice-consumption-quantity?year=2023&pref=07');
+    await user.tab();
+    await user.keyboard('{Enter}');
+    await user.click(await screen.findByRole('menuitem', { name: 'リンクをコピー' }));
+    expect(write).toHaveBeenCalledWith(`${window.location.origin}/ranking/rice-consumption-quantity?year=2023&pref=07`);
+    await user.click(screen.getByRole('button', { name: 'コピーしました' }));
+    await user.click(await screen.findByRole('menuitem', { name: 'LINE' }));
+    expect(new URL(open.mock.calls[0]![0] as string).searchParams.get('url')).toBe(`${window.location.origin}/ranking/rice-consumption-quantity?year=2023&pref=07`);
+    window.history.replaceState(null, '', '/');
+  });
 });
