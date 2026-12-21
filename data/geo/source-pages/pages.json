@@ -2278,7 +2278,7 @@
     },
     {
       "dataId": "A51",
-      "version": "24",
+      "version": "25",
       "rollout": {
         "wave": 5,
         "rights": "verified-cc",
@@ -2286,8 +2286,74 @@
         "kml": "web-only",
         "repairs": [
           {
-            "archive": "A51/A51-24/A51-24_13_GML.zip",
-            "sha256": "8c82c0b438f9da0b52bd64fdd889d24d0fb924a68ac3da14822b40c5d8a7d0b7",
+            "archive": "A51/A51-25/A51-25_01_GML.zip",
+            "sha256": "1f514896f3bcb7130fae3f88c30812c7f4a02e5d4eb0c08570ba9a180b3496cc",
+            "files": [
+              {
+                "file": "01/data.topojson",
+                "hash": "2d4b67bb40737302adeb98d00eb84390fe4f5da8b1909bcc4a1d18c90dc7f8e7",
+                "bytes": 1364624
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_02_GML.zip",
+            "sha256": "03b48ec5b9351c2e2ff61487cf502d35d6374f43f6be93889d405a826c34e4a8",
+            "files": [
+              {
+                "file": "02/data.topojson",
+                "hash": "aa1adc89d2aaab0996c802477dc4740ac0fd507a0c7bc61af211445642a8dc74",
+                "bytes": 199990
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_04_GML.zip",
+            "sha256": "af620db7e1b8224d3b3e39108713ce7caf1fe4389633cc556f2ca2e7b61a3c12",
+            "files": [
+              {
+                "file": "04/data.topojson",
+                "hash": "a36c608f16737775044e33cb9eb8b11d76bbd22b111563f4b95bdfb1d041b711",
+                "bytes": 716760
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_10_GML.zip",
+            "sha256": "a6f7a7edc52b3980a6ef3efbbbeb182e678b138a5673b9d5e5cd28344bd13656",
+            "files": [
+              {
+                "file": "10/data.topojson",
+                "hash": "ea2122455e88c9686fdfa940b681886bd58ac1a831611b1a949083e631a66221",
+                "bytes": 206724
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_11_GML.zip",
+            "sha256": "76a91b39c5ea9abbcba8f75a7a8cb6922fd00928f9986e2ee7a65995838394ae",
+            "files": [
+              {
+                "file": "11/data.topojson",
+                "hash": "d14774598df0ab237635a59cffed34def2e130cc0c25cc44be0d58eae9058b65",
+                "bytes": 1779227
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_12_GML.zip",
+            "sha256": "323385a8ec04e33b40a2710a2e0fd18ba98f458d029cd1ba4c569476a7d4ee1a",
+            "files": [
+              {
+                "file": "12/data.topojson",
+                "hash": "da05a46c93e0d13a3e840ed7571e6e511a706900882dd3464b331730bc480e9c",
+                "bytes": 462279
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_13_GML.zip",
+            "sha256": "5f7adc91d0d3d3cd0829a663bec8d73d59ced958f482f5914d93202b3a6ccd23",
             "files": [
               {
                 "file": "13/data.topojson",
@@ -2295,17 +2361,187 @@
                 "bytes": 38973
               }
             ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_14_GML.zip",
+            "sha256": "1c1f675280a55679854d8e33ab2b12deb84ca6809d7a1306769c5bce652c5869",
+            "files": [
+              {
+                "file": "14/data.topojson",
+                "hash": "bc8b6ae3f008a1aab469f7435e41c4df0e99d06e2d0adcd2e7cf927edbdf4836",
+                "bytes": 923455
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_16_GML.zip",
+            "sha256": "38effc0dbcf6a70837b5d0821a60843cc065745c67ea284a76f97a2bd5fd1aba",
+            "files": [
+              {
+                "file": "16/data.topojson",
+                "hash": "9458daba82dffef196fc72f142127ffef464c9beb976f1c7be2747f8f3e0ff77",
+                "bytes": 627488
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_17_GML.zip",
+            "sha256": "862b5b384dc406a596ee0110327374972d7728e8d92173fecb07ad74dddd0c41",
+            "files": [
+              {
+                "file": "17/data.topojson",
+                "hash": "3de1d126405eb66265fa51f1dcc9601760134c87aab1469e29371f7386e382ff",
+                "bytes": 1548873
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_18_GML.zip",
+            "sha256": "76066d9a3de4c41e9cea58077c1338177584cf4a5b273e41278e4838cea4b3aa",
+            "files": [
+              {
+                "file": "18/data.topojson",
+                "hash": "abe9b0f96de670de2c44e23e2a1806643bfc1f2d578ff74b1270532c43fcc30c",
+                "bytes": 1051837
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_20_GML.zip",
+            "sha256": "19c388ff2ed5bb98ec7522c0a59b5531e6add5ac2a05357636e5bac3f2f48975",
+            "files": [
+              {
+                "file": "20/data.topojson",
+                "hash": "07776da682e3969b62a44f759858a6a048b54f2f095197c8a871cf75a07a8f45",
+                "bytes": 139696
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_23_GML.zip",
+            "sha256": "5126ac39b4b30117d1feddb802e191f537644399a9faff2360145120f5f36957",
+            "files": [
+              {
+                "file": "23/data.topojson",
+                "hash": "08684f51b059fb8e03bca4dc34fb9edb7d9e6cc64d3e1ea114a9e9e19627736f",
+                "bytes": 166936
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_28_GML.zip",
+            "sha256": "c8bff9d666492f7120bed2dfd8b5238562f058ef20bbe37cbd985b685abff531",
+            "files": [
+              {
+                "file": "28/data.topojson",
+                "hash": "6b78ea613257ac56f1568adf1c6ee410400eebc944c09ee2b8dd4f6675200c7d",
+                "bytes": 69501
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_31_GML.zip",
+            "sha256": "1c14a3b983c89cf6378659d05a7babba23fbb36522c98ce71ec3e2b87c875189",
+            "files": [
+              {
+                "file": "31/data.topojson",
+                "hash": "a1635ae579b8795c29f7c7b8e1286dc51a1999421ead149ba857ab930fd1508a",
+                "bytes": 1323407
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_32_GML.zip",
+            "sha256": "a812ebc9fd070fde78b43bd7736d31af45be20c43212fe41872bf306e0383c7c",
+            "files": [
+              {
+                "file": "32/data.topojson",
+                "hash": "66fc13d1dcb6bc20d6c5b6f73469bb41089a3a106b11e7ed61e2a2216dd32489",
+                "bytes": 47290
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_33_GML.zip",
+            "sha256": "2da44c5f0f361831926028b23faaf9ba27585f352e32cf4631bc1c35920db007",
+            "files": [
+              {
+                "file": "33/data.topojson",
+                "hash": "77a39300e31d0672e0052bf109c5a42a3c8097f0964a5f022d96bce4081b15f8",
+                "bytes": 177911
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_34_GML.zip",
+            "sha256": "d422fa2abddaba855013b668d7c06971096b2e12c84ad41e55e919f7851405d3",
+            "files": [
+              {
+                "file": "34/data.topojson",
+                "hash": "9f571bf455095ebe0f4c5f2c30eeab275312e4be1583a4dee224a411e8657717",
+                "bytes": 82511
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_35_GML.zip",
+            "sha256": "6f140197857ee8e0fa2323496c668e6da5718ec5ab5fc141d56ca1cfac790c0c",
+            "files": [
+              {
+                "file": "35/data.topojson",
+                "hash": "42893ed9a31fe69c6b6fb5311b306216ebe3bead35a3747d4274fabc16d6c952",
+                "bytes": 193577
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_37_GML.zip",
+            "sha256": "e74c7d352f138e38ee1887989be8634a463e79c07aac694a7042836e90230eac",
+            "files": [
+              {
+                "file": "37/data.topojson",
+                "hash": "a450deb651222756c0e2020090f2d2755a65976042e73a4344ebd1932dbe812b",
+                "bytes": 191272
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_38_GML.zip",
+            "sha256": "2bd71afca8b158de7c40af063b093abb3691d0f632cb244d6626239fbb4c5bbf",
+            "files": [
+              {
+                "file": "38/data.topojson",
+                "hash": "f89d10029e1de91ac8dbb87941009d2a85086427cd4f26ad7bfa08c905cfc1ed",
+                "bytes": 31015
+              }
+            ]
+          },
+          {
+            "archive": "A51/A51-25/A51-25_40_GML.zip",
+            "sha256": "69231ef9f1a5b63084a8438c43b6e368e89ff95403a7a2b48b34e3efdb9f596f",
+            "files": [
+              {
+                "file": "40/data-001.topojson",
+                "hash": "b662885450406031d8f0e97c6c01ef2966b75f961a94a34926500af92274e37b",
+                "bytes": 479293
+              },
+              {
+                "file": "40/data-002.topojson",
+                "hash": "63e572e592e73d161a457d47e1bc3e8a040533ae9bf85a74360c9391641eab22",
+                "bytes": 2293509
+              }
+            ]
           }
         ],
-        "repairVersion": "24",
+        "repairVersion": "25",
         "reviewedAt": "2026-12-21",
-        "reviewedVersion": "24",
+        "reviewedVersion": "25",
         "delivery": "web-only",
         "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
       },
-      "sourceCheckedAt": "2026-09-08",
+      "sourceCheckedAt": "2026-12-21",
       "summary": "想定最大規模の雨で排水が追いつかない場合の、内水浸水想定区域を確認できます。",
-      "period": "2024年度版。",
+      "period": "2025年度版。",
       "coverage": "原典の提供を受けた地域の雨水出水（内水）浸水想定区域。全国一律に整備された地図ではありません。",
       "reading": "市区町村名と浸水深の区分を確認します。河川からの洪水を扱う地図とは対象が異なるため、洪水浸水想定区域とそれぞれの前提を確かめながら見比べます。",
       "limitations": "空白は内水氾濫が起こらないことを示しません。実際の浸水が想定範囲より広がることがあります。区分は自治体の原図と異なる場合があるため、避難等には自治体の最新の防災情報を確認してください。",
@@ -2651,7 +2887,7 @@
     },
     {
       "dataId": "A53",
-      "version": "24",
+      "version": "25",
       "rollout": {
         "wave": 5,
         "rights": "verified-cc",
@@ -2659,46 +2895,864 @@
         "kml": "web-only",
         "repairs": [
           {
-            "archive": "A53/A53-24/A53-24_82_GEOJSON.zip",
-            "sha256": "f2ed247a3e881dbc3d72b8b09888b588d5a3481315b9458efec837814bffd824",
+            "archive": "A53/A53-25/A53-25_81_GEOJSON.zip",
+            "sha256": "a970b3215a167e41755999b95909262a1e38387fad4c3ad7c1a242c9eba3e026",
+            "files": [
+              {
+                "file": "81/data-001.topojson",
+                "hash": "e03e8bbaacfc30b86791f82dfde929abf05e9c7a36743acddf74a78843f8b0e9",
+                "bytes": 1344861
+              },
+              {
+                "file": "81/data-002.topojson",
+                "hash": "5f966a6c01bf38afd6241b790b2c4b69bf733ec7794f9deb40d84c20dfd438e3",
+                "bytes": 3106476
+              },
+              {
+                "file": "81/data-003.topojson",
+                "hash": "8bf9e1ec559928337e7a5376c553a0616664f99233ac4d84ac930a06febbef13",
+                "bytes": 4297703
+              },
+              {
+                "file": "81/data-004.topojson",
+                "hash": "607149c47d0e3bd51ac165327e09686919694d88f691998aa2fa84adf694dd5c",
+                "bytes": 623443
+              },
+              {
+                "file": "81/data-005.topojson",
+                "hash": "a0f130149fbe795bfba598332edd0a4d772e77f4d2a670d651d137f73fc03f33",
+                "bytes": 1637323
+              },
+              {
+                "file": "81/data-006.topojson",
+                "hash": "6757e8a3519969718dda90a8235f6d49f02a120cdfffdfdf10247031efc64be4",
+                "bytes": 2416907
+              },
+              {
+                "file": "81/data-007.topojson",
+                "hash": "be9d2932e0fbd62c93cd4ea87217fe8b7f65382a7257442259d6efc13bfd6af9",
+                "bytes": 3114303
+              },
+              {
+                "file": "81/data-008.topojson",
+                "hash": "0b20b0fdbeaf16e365e9458d29f92dc8fc5e277d8da5ecd653f4ef54371db37f",
+                "bytes": 1657545
+              },
+              {
+                "file": "81/data-009.topojson",
+                "hash": "d19d9d575cd423d9b306fd7b3e992a4b04523e52774d6c34d7aa63f340a16ab6",
+                "bytes": 1367130
+              },
+              {
+                "file": "81/data-010.topojson",
+                "hash": "581e00f901dc7b49f1d746300f2f8e61a2364d943ff380d3e6ee6c0e3cb0091f",
+                "bytes": 2221042
+              },
+              {
+                "file": "81/data-011.topojson",
+                "hash": "636bcb7b41244e78c75cfa42c753ece19aaf23a968719dcde674c7916faf88c4",
+                "bytes": 3608859
+              },
+              {
+                "file": "81/data-012.topojson",
+                "hash": "091b406a4d777b18cd4de1259ce19964fcecf022b6b06bb4c143b450e05a1e30",
+                "bytes": 532158
+              },
+              {
+                "file": "81/data-013.topojson",
+                "hash": "87ed7104ee66214a6a51e92f93d5885d8a4640d1abb5411015ef3c39e2db0f86",
+                "bytes": 870300
+              },
+              {
+                "file": "81/data-014.topojson",
+                "hash": "eb0c1432d272e1a9fc99e2678e5ae271456a8940adc4e4e3593d40d270dd58e6",
+                "bytes": 1035982
+              },
+              {
+                "file": "81/data-015.topojson",
+                "hash": "6b73792269bdc9a6560f15a91a9050bf6daea27bd46cb522b6dcce5115f75712",
+                "bytes": 912544
+              },
+              {
+                "file": "81/data-016.topojson",
+                "hash": "fe072a63113f4d6c6101738e85d443110eee8c63675f66538ead3a6cef709e4e",
+                "bytes": 1017711
+              },
+              {
+                "file": "81/data-017.topojson",
+                "hash": "c0417b452193730a8f340bd084a98be3f20e4b9fd6758ade903de7dc798da082",
+                "bytes": 1142603
+              },
+              {
+                "file": "81/data-018.topojson",
+                "hash": "bd95bac87279ba75c94173cbe0e0f970277df9af5d4e8f7820463df7d178174e",
+                "bytes": 1150905
+              },
+              {
+                "file": "81/data-019.topojson",
+                "hash": "528dd359971294bb27b80916b63e343c905b9b7338e370d2c20b7e0575ba2cdf",
+                "bytes": 1056031
+              },
+              {
+                "file": "81/data-020.topojson",
+                "hash": "37b27b4a3f406a7ddbf6bc22fc73643c7afd9a4af5acd645da79ebc4a9cebe24",
+                "bytes": 1471027
+              },
+              {
+                "file": "81/data-021.topojson",
+                "hash": "eab2fba79354f02fd0084107667e9b0acc124fd3b448d85d4dd49bd3a40a4208",
+                "bytes": 1754219
+              },
+              {
+                "file": "81/data-022.topojson",
+                "hash": "fe67d3c2c09f706f1189f755b17a4d60f4bb304e2be4cebb5880d8bd62d51651",
+                "bytes": 1965822
+              },
+              {
+                "file": "81/data-023.topojson",
+                "hash": "c9f3f49c210c8e33135b21dcb1f0764603f221e3488ba60c94421d2e2a694bcf",
+                "bytes": 2003897
+              },
+              {
+                "file": "81/data-024.topojson",
+                "hash": "bdff679948aa254e55c730c4fc03975a3e8a15cbe705da73a0c9620fb1452bb8",
+                "bytes": 2007551
+              },
+              {
+                "file": "81/data-025.topojson",
+                "hash": "2b61df36ee6d4700200deef506123b40dadc7d7b48df723472052a4d0a468c80",
+                "bytes": 1000575
+              },
+              {
+                "file": "81/data-026.topojson",
+                "hash": "827317ac14f13eb0055d59c9ad43254ab71fd8d427f5a44ea1f2d2bf9d28bdfe",
+                "bytes": 1173402
+              },
+              {
+                "file": "81/data-027.topojson",
+                "hash": "66136c241cecc2b2ca385aa8850b8f07feb7048319da4c2051fbd1a3d561b4cd",
+                "bytes": 1304101
+              },
+              {
+                "file": "81/data-028.topojson",
+                "hash": "9544d30495bf569400e3018a1250d82f8c562c6deae4f927b2639b285b28c8fe",
+                "bytes": 862280
+              },
+              {
+                "file": "81/data-029.topojson",
+                "hash": "7735c06e5b6d6e8a0275a15badc44da3bfd57858a1037b72d97f4a7839f9c38a",
+                "bytes": 1281041
+              },
+              {
+                "file": "81/data-030.topojson",
+                "hash": "651d1a5791963267783c6fec5a1a6981f0ed329850b2b0b3a40c2856d104a7e2",
+                "bytes": 1105438
+              },
+              {
+                "file": "81/data-031.topojson",
+                "hash": "a5fd44bb22af02c44748183ec19868b9c18e543e6390dce16284405837941b8b",
+                "bytes": 998610
+              },
+              {
+                "file": "81/data-032.topojson",
+                "hash": "b4191a363a041a728cbbedac24d39b220b8e5b69e7417991f4799efe02de1114",
+                "bytes": 1101557
+              },
+              {
+                "file": "81/data-033.topojson",
+                "hash": "9bfb85386c869a68ce9c334897582bfb6a6916ba1025ac8cd2c0958e3c987b51",
+                "bytes": 1212089
+              },
+              {
+                "file": "81/data-034.topojson",
+                "hash": "b9396f8744814531d2e3c1179d2df55d014a0ef600c68e03810975ce9a76770e",
+                "bytes": 1106039
+              },
+              {
+                "file": "81/data-035.topojson",
+                "hash": "565719e5f3afa87cc418d4757a8da80584003603f4f353076243d29a4f853f87",
+                "bytes": 1001626
+              },
+              {
+                "file": "81/data-036.topojson",
+                "hash": "f209089abdc11f9dd734f2db9212905f64a66693b01b14eca9d088ee892a1c1e",
+                "bytes": 1365528
+              },
+              {
+                "file": "81/data-037.topojson",
+                "hash": "0bb6ece4fc9f52788a961ca4068d0edfc092e38317091bd46c4940c18464fbcb",
+                "bytes": 1706960
+              },
+              {
+                "file": "81/data-038.topojson",
+                "hash": "f75cd686bc83a91607bdbf19327e52c41360dca4c2821a476edfe60ef3c279b7",
+                "bytes": 1736614
+              },
+              {
+                "file": "81/data-039.topojson",
+                "hash": "c30dbfe80bf5c7c32bb7ee3cc78c94db63e235726e94695308ca0a8326944b48",
+                "bytes": 2008024
+              },
+              {
+                "file": "81/data-040.topojson",
+                "hash": "12ed7de0e9ff8fcaef2ebea3b28c5103d09c0766b21d2453c491cda4f91a0a5d",
+                "bytes": 2057873
+              },
+              {
+                "file": "81/data-041.topojson",
+                "hash": "ae1ccefe98f33110bb1499718e1ea9b45faeca19f0629ae01b509725243b7964",
+                "bytes": 2071068
+              },
+              {
+                "file": "81/data-042.topojson",
+                "hash": "975bfa86190ea3e0db165491a955530fda38f7d4156f0332b51c7723365bfd68",
+                "bytes": 1568670
+              },
+              {
+                "file": "81/data-043.topojson",
+                "hash": "5f888a7194891484dc5a66a4b44318264b55de95c3f65840e1c62495d462d3bb",
+                "bytes": 939021
+              },
+              {
+                "file": "81/data-044.topojson",
+                "hash": "80b28c0ec361ffb3464671516eef05e7551039aa04e0e63b863a0f702dcd6954",
+                "bytes": 1306798
+              },
+              {
+                "file": "81/data-045.topojson",
+                "hash": "b8a04871825aee25146f96220f75baf0d36b2a7874943cc919f82d96a10c3bf8",
+                "bytes": 1399292
+              },
+              {
+                "file": "81/data-046.topojson",
+                "hash": "260da0e071159320c4883578d36521e5070df5024707fa6ea8210a122b68dada",
+                "bytes": 1446159
+              },
+              {
+                "file": "81/data-047.topojson",
+                "hash": "c4bd3ea5a58631a2ab39e4b47eef28cdf21b8fc704ebb14e807b9e0258775e05",
+                "bytes": 12475
+              },
+              {
+                "file": "81/data-048.topojson",
+                "hash": "d5bc8bbb53d08a6f6a0ad718fa57cce09e4a61bead90528922c8a58906251ded",
+                "bytes": 881289
+              },
+              {
+                "file": "81/data-049.topojson",
+                "hash": "0ea1ba5ecc64131558854d0a886aaa5c626e7f55619ea78669ea9641ac5c1e92",
+                "bytes": 1485485
+              },
+              {
+                "file": "81/data-050.topojson",
+                "hash": "8aeeff68ae579469a215d6e165dc3aa2b3826b42fbe7bf0514e18e8764b2f2d0",
+                "bytes": 1089433
+              },
+              {
+                "file": "81/data-051.topojson",
+                "hash": "4d75e1c185712c25d5b42d3ec9df41a31c379700cb5bbc00c6a0f16bad853c3c",
+                "bytes": 1021605
+              },
+              {
+                "file": "81/data-052.topojson",
+                "hash": "8dfa979dd9ac9dbe2d145808195a9ccac114a183aaf6bb481c3d9c4aaf8d116e",
+                "bytes": 1088771
+              },
+              {
+                "file": "81/data-053.topojson",
+                "hash": "637134863f2c78545ac9d9e854cca93f5ca1af29898285c69ee7e803a3594e91",
+                "bytes": 1248477
+              },
+              {
+                "file": "81/data-054.topojson",
+                "hash": "d62369cc46fd56b2e06dd100c1e743347362daf264b6e9b8dcd9653e91eac79e",
+                "bytes": 1163594
+              },
+              {
+                "file": "81/data-055.topojson",
+                "hash": "e50a570493c451418f8b3ff8ec411d4ad64ffc803b5494a1c93246d2275be439",
+                "bytes": 931732
+              },
+              {
+                "file": "81/data-056.topojson",
+                "hash": "a59a4784f589e65d2541e02d68196833626e03e363e515d712f03ae9097fb446",
+                "bytes": 1344409
+              },
+              {
+                "file": "81/data-057.topojson",
+                "hash": "201128d753887cf8dbe32260a158c505b1c16ec9df94d6df71a2b630f0541c3d",
+                "bytes": 1780508
+              },
+              {
+                "file": "81/data-058.topojson",
+                "hash": "91216dfb38e4efbc78ed4144e2872e582da341d7e5a3d6aedd962af7990b2dfe",
+                "bytes": 1714993
+              },
+              {
+                "file": "81/data-059.topojson",
+                "hash": "ff767ea0e453c5b5f10cbe9251973b81a10b2e6984fd7ed983dc46cfb50c502c",
+                "bytes": 2043982
+              },
+              {
+                "file": "81/data-060.topojson",
+                "hash": "861e95ac5be92dbe7783f0fda0a18ad5683f1ed032c1128377d21a4a0e291dec",
+                "bytes": 1854149
+              },
+              {
+                "file": "81/data-061.topojson",
+                "hash": "30adca14d3934f3f989d9286e43a957980211336a1fe52f73bfb97799fada780",
+                "bytes": 2102398
+              },
+              {
+                "file": "81/data-062.topojson",
+                "hash": "ff0a5d8fcd7eb2eccd763cc986ed4e19a86e5d63eb10d0cb626fcd5aad14835f",
+                "bytes": 2002783
+              },
+              {
+                "file": "81/data-063.topojson",
+                "hash": "23153fccf0149b2e1c0930730a1db5608ade5bcad5d478c2a247ab8d4446f1da",
+                "bytes": 1026112
+              },
+              {
+                "file": "81/data-064.topojson",
+                "hash": "f56e18af09bbce4f5e5f5dd5b0714dcac988f761f9e06a78622691dfa7e0c1d2",
+                "bytes": 1029850
+              },
+              {
+                "file": "81/data-065.topojson",
+                "hash": "5488530c4dda85c29f58218f160743d026160af834724b1603423f2cce8b31fa",
+                "bytes": 1421807
+              },
+              {
+                "file": "81/data-066.topojson",
+                "hash": "a78c3f72d27379fccea093b6c0c48a93c0f752ab765840e167af35bf5930ad62",
+                "bytes": 1465383
+              },
+              {
+                "file": "81/data-067.topojson",
+                "hash": "ea74b9058536e8f5771a5f5e74a630c2fa995f1ac52353592c731594d29eb83c",
+                "bytes": 1444760
+              },
+              {
+                "file": "81/data-068.topojson",
+                "hash": "9cba387350557a26cca405d9625b56944c2016bae00b62f89e743ae4ff9ced73",
+                "bytes": 801839
+              },
+              {
+                "file": "81/data-069.topojson",
+                "hash": "42a9f07509dd3dab02a1b99d9a45389c1d8a5d23f4f06f127796376c6460e238",
+                "bytes": 1817459
+              },
+              {
+                "file": "81/data-070.topojson",
+                "hash": "134ff35e19a6c3ca2d518a1a558995d8bc33dca2d8fae24f3af0e0f2628ef639",
+                "bytes": 1864509
+              },
+              {
+                "file": "81/data-071.topojson",
+                "hash": "c9e75ce98c863d46471d174ec713b705aade269bd01c6e427bdd6e32c7ba8e86",
+                "bytes": 1603689
+              },
+              {
+                "file": "81/data-072.topojson",
+                "hash": "acb4b06bb864c2c57c8969a3b07d48df654eb3bd103b812dcbf60fc186de66ef",
+                "bytes": 1913945
+              },
+              {
+                "file": "81/data-073.topojson",
+                "hash": "09a01d9bf2e14741db3b9ce5d6ff5a368fdaa948134c1aa1c4a4f3d6432d3bf0",
+                "bytes": 1888305
+              },
+              {
+                "file": "81/data-074.topojson",
+                "hash": "5cddf6a1f4f260918a9367a52d48d8ee7c4e995e1860b43fdfb1f429bde490f4",
+                "bytes": 1887366
+              },
+              {
+                "file": "81/data-075.topojson",
+                "hash": "030a07d48f35817fc5c3b67f6fb5eac8ff25e7cd6ab80555cb28b6846bb2eb15",
+                "bytes": 1570113
+              },
+              {
+                "file": "81/data-076.topojson",
+                "hash": "2c83a4c01dbcced0b11f81fd433224df34bfe24df36843a70217ba5b16b42e82",
+                "bytes": 1229681
+              },
+              {
+                "file": "81/data-077.topojson",
+                "hash": "c299e30789d135934b563e9a16bdb00329574875a5f7c521682349dc5a2d75db",
+                "bytes": 1505358
+              },
+              {
+                "file": "81/data-078.topojson",
+                "hash": "1af60906bc6c131d9ee0f703b9b860760e2c0026488be06dbcccc7d66b611055",
+                "bytes": 1459034
+              },
+              {
+                "file": "81/data-079.topojson",
+                "hash": "1f7b6ae29213caa3f3a8d931486d864f360e3718e2f2f18e2037b3602177057c",
+                "bytes": 4141732
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_82_GEOJSON.zip",
+            "sha256": "38a70eeb0d08e2b0b9e84c9a6dc235a2305bcd80f20ab8ee8593b7997fecb9bc",
             "files": [
               {
                 "file": "82/data-001.topojson",
-                "hash": "4b1b8380709571fc71e8ae47cc9b8940f9f1a77af50fcf416f1ee1d1294cf6ab",
-                "bytes": 1008937
+                "hash": "638eaf1301f8398cb35701271da199511a74fb63520dbc5212a1eed050a089fb",
+                "bytes": 672936
               },
               {
                 "file": "82/data-002.topojson",
-                "hash": "48427935e5052e0b9ce02cdc4929aedbfa125c49d3b6fd0b379ad50b6aea29d9",
-                "bytes": 2183056
+                "hash": "16d82f82e49793f1c4aab12b3246129bca30d9c91ad69173118ded9206f4ffe3",
+                "bytes": 3729874
               },
               {
                 "file": "82/data-003.topojson",
-                "hash": "4e3125b63b2adf5162a5bbd08679f7938249baf56fd8d0c08a967bd429cbef4c",
-                "bytes": 3442970
+                "hash": "4b8eb645d65732233cb7ea3b519524ad8e7f140a9981adf50f51c0b3b10572bd",
+                "bytes": 1464742
               },
               {
                 "file": "82/data-004.topojson",
-                "hash": "d9d69c5aecd1e2568867189578a4a7aa9a9503498244a7eaf924b3d032287f92",
-                "bytes": 3589213
+                "hash": "527bcf105cfb2bd41c05cc272e20c2a0a169ca4b187904e7b69ca0e0c3f69a19",
+                "bytes": 1455451
               },
               {
                 "file": "82/data-005.topojson",
-                "hash": "6dc25a3f944ab49c964050806b4be8631467066e45ddea5314a997350bbefd5f",
-                "bytes": 408863
+                "hash": "4a6c199e4a1dd8b72ee8de597c3066628968dcd24d595325d62005a87fb535cb",
+                "bytes": 1698628
+              },
+              {
+                "file": "82/data-006.topojson",
+                "hash": "b46820cefb9949b2a9984d02cfb96fda83ba79981933533a8442ad3e7488e1e1",
+                "bytes": 1005450
+              },
+              {
+                "file": "82/data-007.topojson",
+                "hash": "9529c151d4e262bc9b7e4d1d6388ddedcdab3fdf6ca75ba40b184ff47b6e0363",
+                "bytes": 1619463
+              },
+              {
+                "file": "82/data-008.topojson",
+                "hash": "6ef19b20fbd59f49da05236a67021b74602b77287b3a7fc503d65e93ecb5fc6e",
+                "bytes": 2056827
+              },
+              {
+                "file": "82/data-009.topojson",
+                "hash": "f33c1e94aa13fcb554d2b6243004c8d54e6d1eda85b39f8d5ae76b0dbafb6e9a",
+                "bytes": 2715921
+              },
+              {
+                "file": "82/data-010.topojson",
+                "hash": "f30b8a2116a74c78ea90366a8c799aa04c7510928a0bb46a91b0e20e3405e20b",
+                "bytes": 1608346
+              },
+              {
+                "file": "82/data-011.topojson",
+                "hash": "f3f8a121e9371949aa58e99c0e0f19d837beb92d144b5252b27c87275ac22c4d",
+                "bytes": 832554
+              },
+              {
+                "file": "82/data-012.topojson",
+                "hash": "f03699bb0a470b7002a49254776ddaa4e06dbcc437a0a7ceef2184395e01a334",
+                "bytes": 2596030
+              },
+              {
+                "file": "82/data-013.topojson",
+                "hash": "f959f20b4bf278b0ec4c1604f1379c0e09d7238b847590be9848c3e5d1fb7d9c",
+                "bytes": 4710137
+              },
+              {
+                "file": "82/data-014.topojson",
+                "hash": "313c9e056dd406a094e2fbbf2d1a097e4851d62efc2d581a81b6d09dcb0985db",
+                "bytes": 1468935
+              },
+              {
+                "file": "82/data-015.topojson",
+                "hash": "712401f8e4bbcdaf27993c9e90f5b673671e8181ae1e2f92070844150f3e5c94",
+                "bytes": 1345277
+              },
+              {
+                "file": "82/data-016.topojson",
+                "hash": "f2f07d44c17c8c81999c8c17dd6844731e21adf54ea63b7ea8d77a248fb39054",
+                "bytes": 1977529
+              },
+              {
+                "file": "82/data-017.topojson",
+                "hash": "bcb7cf9bf8b2ebd688cde42279edf8649bd966b0766022711f2628caa095acad",
+                "bytes": 1885792
+              },
+              {
+                "file": "82/data-018.topojson",
+                "hash": "553916a4a4f7ecf3cd2665719056350dc657ede8161a7eedb65cfda637d37223",
+                "bytes": 1997127
+              },
+              {
+                "file": "82/data-019.topojson",
+                "hash": "b2a2596679bba75c36ae266656997932fa8c938980f5bed1533b1119fe32c43e",
+                "bytes": 3114250
+              },
+              {
+                "file": "82/data-020.topojson",
+                "hash": "007cef83ac403e2899432cfb13d92cb43a39d7782f11b2c200dda836b3c910d6",
+                "bytes": 1781472
+              },
+              {
+                "file": "82/data-021.topojson",
+                "hash": "a41d1169255295a50276d4ea02faebc0853bd50112b233694339939255499035",
+                "bytes": 1019646
+              },
+              {
+                "file": "82/data-022.topojson",
+                "hash": "2572349df9c4ef54c4f6f18f7139af1b71aa97ca308de66d3a88bea51aecba30",
+                "bytes": 1964691
+              },
+              {
+                "file": "82/data-023.topojson",
+                "hash": "99261855d3d0651cddaf26d2dae51cacbcf97c562ccd107e6e7abbe9f3aae6bb",
+                "bytes": 1155478
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_83_GEOJSON.zip",
+            "sha256": "7e196c5c5eb9bfd2ddd3dba8995a30d0b38b5caca3831844c4bc1fbff1311d7d",
+            "files": [
+              {
+                "file": "83/data-001.topojson",
+                "hash": "23245c775668221bca80b5893204054dcef90e3b291579a75a1ed0efb4462dc0",
+                "bytes": 1351166
+              },
+              {
+                "file": "83/data-002.topojson",
+                "hash": "56f41a5bae2f99651cc0a7730c9f443c35a53b3b913cc77cbda789cb16f10f9e",
+                "bytes": 1297657
+              },
+              {
+                "file": "83/data-003.topojson",
+                "hash": "a7a2f2d9279cabbb303e2e06449c2334469f997dc667653a138667c7963949d3",
+                "bytes": 2003400
+              },
+              {
+                "file": "83/data-004.topojson",
+                "hash": "05cf80da5a62dd4fdb6b0ca41cce3048142deb1f5acf7a7d724e8d3625af0de5",
+                "bytes": 3810707
+              },
+              {
+                "file": "83/data-005.topojson",
+                "hash": "996c323d20af4f8ceae2174afd3ebb9f56643a0f66dff0ad27f6ebdde24d1de4",
+                "bytes": 1730577
+              },
+              {
+                "file": "83/data-006.topojson",
+                "hash": "39cce7aa8993e046cbcb12d1f1eede9ffa4f06aee9665c0cbd3f2c9affef4dfe",
+                "bytes": 1799451
+              },
+              {
+                "file": "83/data-007.topojson",
+                "hash": "57915aa9e72b3dbc51cfe0cabe60ccd33cf38104eed65f08bb44371cfa6f42c2",
+                "bytes": 1907913
+              },
+              {
+                "file": "83/data-008.topojson",
+                "hash": "8cc94f0630f7b57253be37928d32e4999a0ffb279dd194ebd83380b30ba58aec",
+                "bytes": 394849
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_84_GEOJSON.zip",
+            "sha256": "464823b5b98f78eac4f8aebce8ae3b92b35be1e6ba822c83f704e348d5121181",
+            "files": [
+              {
+                "file": "84/data-001.topojson",
+                "hash": "dcf70cd6c781074a72d1698dcd4c4df5f6a4b615f5ae0b5d93d4cc03a2de3f09",
+                "bytes": 1832044
+              },
+              {
+                "file": "84/data-002.topojson",
+                "hash": "2bb41d83970436705e905562d942296a0a1daa75203366348956e2697df42423",
+                "bytes": 1972623
+              },
+              {
+                "file": "84/data-003.topojson",
+                "hash": "4639cc0202a30ea49639bb8fdbc6adc42a1f4dd6dae9c5e86254d55fadd0935a",
+                "bytes": 2013693
+              },
+              {
+                "file": "84/data-004.topojson",
+                "hash": "94a0f40e6103cbf89d5813f259741f967362f01500b6a8b183e9742c27f4f093",
+                "bytes": 2068022
+              },
+              {
+                "file": "84/data-005.topojson",
+                "hash": "f34c151b60fd61137b54d976a1ab237c9f1e06513750e1fed1671b64feb3a45a",
+                "bytes": 2211674
+              },
+              {
+                "file": "84/data-006.topojson",
+                "hash": "5796f65f7bd2ba2dc96ee962bb71b943cd332cc94cce62314e03b26c6286aae8",
+                "bytes": 2980440
+              },
+              {
+                "file": "84/data-007.topojson",
+                "hash": "ad64c249f2d42a59607895af709fcfb8a099b8560228d3951e970e90d2c7b3b3",
+                "bytes": 1354574
+              },
+              {
+                "file": "84/data-008.topojson",
+                "hash": "af905f71fc19f311fd322623f7e60bb36d213b79182a3b57dafdb994a0ac461b",
+                "bytes": 2691581
+              },
+              {
+                "file": "84/data-009.topojson",
+                "hash": "adac7a95ad5dfd1415465bde10191cb8fc2fba5e0bad4e0ef85f6e2208d79989",
+                "bytes": 1245099
+              },
+              {
+                "file": "84/data-010.topojson",
+                "hash": "82bd931102612a37715572994ecadccbdaf1e55ff70e9b153000059846b20a3e",
+                "bytes": 1816683
+              },
+              {
+                "file": "84/data-011.topojson",
+                "hash": "865e7295a45a0c312887e953423d77f1db9bf17e79ba0ba9d119532ad36942b5",
+                "bytes": 1931662
+              },
+              {
+                "file": "84/data-012.topojson",
+                "hash": "1d58e493d11a1a0e98d05584b41552051b92e76b159a832924891637a348a6fa",
+                "bytes": 1705166
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_85_GEOJSON.zip",
+            "sha256": "d8e61020e21ee74e125b5b785b9b80be4120abdc4a016178253d4d30f2bf3c9d",
+            "files": [
+              {
+                "file": "85/data-001.topojson",
+                "hash": "d6e0fcb1477fdc793502f90167f63986431c9cca855b13790bea0316f67d3ae6",
+                "bytes": 1924192
+              },
+              {
+                "file": "85/data-002.topojson",
+                "hash": "b7b8c40aea99fad6a695b6b5db849ccee4d41808dbc08a98b271490d6771dc40",
+                "bytes": 2844731
+              },
+              {
+                "file": "85/data-003.topojson",
+                "hash": "41ddf4e84a1fc0eef1117c05fd828e51d0c61eb66bdb458c5dd6a063bf72da43",
+                "bytes": 5468063
+              },
+              {
+                "file": "85/data-004.topojson",
+                "hash": "3bc42629604d61b04e0337011b1405bbd4c4b3f2d4754dfd5312581e2028114c",
+                "bytes": 5630992
+              },
+              {
+                "file": "85/data-005.topojson",
+                "hash": "6dbd924c618bfd2401cc1556b42dc6be34b636b1b0adf2780faa75110e8a34b4",
+                "bytes": 1856107
+              },
+              {
+                "file": "85/data-006.topojson",
+                "hash": "3fb8a8e95fa766d8cd14d5f88625b803885d09ec77f394352798a6b7226a721f",
+                "bytes": 1054570
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_86_GEOJSON.zip",
+            "sha256": "d00ec2f73a60f38cf85b2a1d6cc2c0648ce1dc8285e9f55db7e43b4f023f1f5d",
+            "files": [
+              {
+                "file": "86/data-001.topojson",
+                "hash": "cca0f6afbc6a512ac9621e20ee199b09e5ddfdeadc0033cdee956a839578db9a",
+                "bytes": 1937879
+              },
+              {
+                "file": "86/data-002.topojson",
+                "hash": "f2d1eec0df9181fecaae4eb4d00121cdf51348a9e7c77134d03cf718656a8c19",
+                "bytes": 424517
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_87_GEOJSON.zip",
+            "sha256": "1c9427bf8f16ae5db6dd1a87e6f254c0da50a95b84a015d517e70565b22d4a3a",
+            "files": [
+              {
+                "file": "87/data-001.topojson",
+                "hash": "30ce82877c7033645df605eccf39385d233ee8f9087fc47bf541ca0eb8705bf2",
+                "bytes": 2019299
+              },
+              {
+                "file": "87/data-002.topojson",
+                "hash": "29452d80c3c9ced343ee847efde2bcdbf7c9aebb862c02a8a19bb73d0234dfc1",
+                "bytes": 1447207
+              },
+              {
+                "file": "87/data-003.topojson",
+                "hash": "d385835bf8708391328eec133933f7e9373e3140656e3de6b8092689a0f95796",
+                "bytes": 1257635
+              },
+              {
+                "file": "87/data-004.topojson",
+                "hash": "6f7feb35fa00e42c1e7aa608305aa940617442b0acf6ab40c415528d5994e741",
+                "bytes": 2045899
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_88_GEOJSON.zip",
+            "sha256": "09baf0612c0edbf4eb5e2c373d084bdd2c08ecf1ddd644d44859b9ac2039d12d",
+            "files": [
+              {
+                "file": "88/data-001.topojson",
+                "hash": "e46c7fd3c1ffce8a5d81f2e4cfcb0ce49751a5f48e775474c7af8214b6e75ee6",
+                "bytes": 1842995
+              },
+              {
+                "file": "88/data-002.topojson",
+                "hash": "73e6758270eddeb9ba04b214ef5bec1a897cf87f7526e4fcaeb302fc18697254",
+                "bytes": 1584441
+              },
+              {
+                "file": "88/data-003.topojson",
+                "hash": "1740f1e76e1512d22b2669f49a3367a395ce9077e6365f6d8c997e38f8dada8b",
+                "bytes": 1717108
+              },
+              {
+                "file": "88/data-004.topojson",
+                "hash": "872a5cb328076fcaa8f37d61f5139582509976b83916b772c7fc720ef45cb706",
+                "bytes": 1852139
+              },
+              {
+                "file": "88/data-005.topojson",
+                "hash": "9dd5b2effd7c463efc8027187fa9f14087547ab11b79ae7f2705bbe12f8f9922",
+                "bytes": 577086
+              },
+              {
+                "file": "88/data-006.topojson",
+                "hash": "62489219847f8e06b72d4e60c0c6636288ecf7ddc7e3fb13e399980075a61bea",
+                "bytes": 1598964
+              }
+            ]
+          },
+          {
+            "archive": "A53/A53-25/A53-25_89_GEOJSON.zip",
+            "sha256": "550bc1a70f5d1a2007be3f4ab92019b8b49ad6a9c9aa613a68067d2f67933871",
+            "files": [
+              {
+                "file": "89/data-001.topojson",
+                "hash": "a962692c8e32d8e2c86e1ae418414c3565468412b9e43957977d9973c9f64723",
+                "bytes": 1663390
+              },
+              {
+                "file": "89/data-002.topojson",
+                "hash": "ca3b52f5f0abd874212b9b5248c8a076e58a176996f2211c0cf225ee4c0d4eb0",
+                "bytes": 2059898
+              },
+              {
+                "file": "89/data-003.topojson",
+                "hash": "29841ad16e74dfaa854f029db2ed53062cee1ec0c0a0340b16ea14cc7e5de850",
+                "bytes": 2421693
+              },
+              {
+                "file": "89/data-004.topojson",
+                "hash": "dfc701ee3a2aeaee0495f03b272ce3ec9d05d525db806dc6e59887be2c706fb3",
+                "bytes": 1097016
+              },
+              {
+                "file": "89/data-005.topojson",
+                "hash": "7d4b42740d6e2f8841babeecde8c0143375c714d8254db7a579800e6aac039ca",
+                "bytes": 2358806
+              },
+              {
+                "file": "89/data-006.topojson",
+                "hash": "271d979335dc1b5ca6c7c998e3dfc8d445458baec0c251bdf8394801316110ba",
+                "bytes": 151757
+              },
+              {
+                "file": "89/data-007.topojson",
+                "hash": "8aca3c26aa3b58696b6c2080e03354da5b92377e1d058741dfd103fea7872d3d",
+                "bytes": 3023762
+              },
+              {
+                "file": "89/data-008.topojson",
+                "hash": "831610d75c03941f404656a2de98cd5147cfa47216d488efeef87a7747b2a578",
+                "bytes": 3580757
+              },
+              {
+                "file": "89/data-009.topojson",
+                "hash": "e8107f75c7756212bd3f9af0c41b6c12139ff8b795e485c1199741b2f8490337",
+                "bytes": 753144
+              },
+              {
+                "file": "89/data-010.topojson",
+                "hash": "0b2098919e9219b81315c639f09cb9bf429d891cdab1ef4ef6bb4d0a83ff6e23",
+                "bytes": 1850303
+              },
+              {
+                "file": "89/data-011.topojson",
+                "hash": "91866edd44b5585473608bb2ed2ee77a3cb16aa6508871ef6fb0b4914da4835e",
+                "bytes": 1032007
+              },
+              {
+                "file": "89/data-012.topojson",
+                "hash": "2d3c184cb02b750ab3a9b260ab15c6da4a3a970fb7b37fded702baff3c6b4155",
+                "bytes": 1453593
+              },
+              {
+                "file": "89/data-013.topojson",
+                "hash": "6e20d733003ce88d8dc417ce939a64dfb984408c924f0623ae0c937941cbbe7e",
+                "bytes": 1470286
+              },
+              {
+                "file": "89/data-014.topojson",
+                "hash": "7a9991d7993cd07557d643728fb77b7ee928f658897534579afb5059e724d401",
+                "bytes": 1849695
+              },
+              {
+                "file": "89/data-015.topojson",
+                "hash": "d4674099d67c1db0e9443b81f2fc2a5f6f610f53c1604911f8bfef87aeba15d3",
+                "bytes": 2677520
+              },
+              {
+                "file": "89/data-016.topojson",
+                "hash": "065c205740b20f75350d7d8a360d97a8c7467f7f27170caeb4a10e7772173343",
+                "bytes": 2212678
+              },
+              {
+                "file": "89/data-017.topojson",
+                "hash": "e1b6243601fc0c4ffa46daf98e6acf392ff3bb8eb20e53a050d0a938910df01d",
+                "bytes": 3352060
+              },
+              {
+                "file": "89/data-018.topojson",
+                "hash": "abfd6318c0c2869a0f7188c48bac1bfa32d0107ad5d514b9d01b99a30d2f134c",
+                "bytes": 3495335
+              },
+              {
+                "file": "89/data-019.topojson",
+                "hash": "0a4b669b60549c12213b52623db8b609e59cd78169ccf9fe61d8c3ad5f5fbb37",
+                "bytes": 3664713
               }
             ]
           }
         ],
-        "repairVersion": "24",
+        "repairVersion": "25",
         "reviewedAt": "2026-12-21",
-        "reviewedVersion": "24",
+        "reviewedVersion": "25",
         "delivery": "web-only",
         "basis": "対象版の個別ページでオープンデータ（CC BY 4.0）を確認。データ名、出典、加工内容、ライセンスを表示してください。 想定や地形の参考表示で、個別の土地の安全性を示しません。"
       },
-      "sourceCheckedAt": "2026-09-08",
+      "sourceCheckedAt": "2026-12-21",
       "summary": "複数の降雨規模で想定される浸水範囲・浸水深を確認できます。",
-      "period": "2024年度版。対象河川・公表日・降雨条件は原典のデータ説明リストを参照。",
+      "period": "2025年度版。対象河川・公表日・降雨条件は原典のデータ説明リストを参照。",
       "coverage": "河川管理者から提供された多段階浸水想定図を水系ごとに収録。",
       "reading": "水系名と降雨規模を先に確認します。降雨規模100は年超過確率1/100の分母を表し、「必ず100年に1回」という意味ではありません。浸水深の3段階と6段階の区分も別々に表示します。",
       "limitations": "異なる降雨規模の面が同じファイル内で重なる場合があります。青色は深さや発生確率を表していません。地図の面を選んで属性を確認してください。実際の災害の予報ではなく、空白も安全を保証しません。",
