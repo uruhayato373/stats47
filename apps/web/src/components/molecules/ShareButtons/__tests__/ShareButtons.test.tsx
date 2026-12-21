@@ -1,5 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { renderToString } from 'react-dom/server';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { ShareButtons } from '..';
@@ -26,6 +27,23 @@ describe('共有メニュー', () => {
     expect(target.hostname).toBe('social-plugins.line.me');
     expect(target.searchParams.get('url')).toBe('https://stats47.jp/ranking/total-population');
     expect(trackShare).toHaveBeenCalledWith({ method: 'LINE', contentType: 'page' });
+  });
+
+  it('URL を渡さなくてもサーバー描画でボタンを描き、ハイドレーション後に場所を空けない', () => {
+    // URL は押したときにしか使わない。サーバーで描かないと、ブラウザで現れたボタンが下の地図と表を押し下げる (CLS)
+    const html = renderToString(<ShareButtons title="総人口" variant="menu" />);
+    expect(html).toContain('共有');
+    expect(html).toContain('<button');
+  });
+
+  it('URL を渡さないときは開いているページの URL をコピーする', async () => {
+    const user = userEvent.setup();
+    const write = vi.spyOn(navigator.clipboard, 'writeText');
+    render(<ShareButtons title="総人口" variant="menu" />);
+    await user.tab();
+    await user.keyboard('{Enter}');
+    await user.click(await screen.findByRole('menuitem', { name: 'リンクをコピー' }));
+    expect(write).toHaveBeenCalledWith(window.location.href);
   });
 
   it('リンクをコピーするとメニューを閉じても成功表示が残る', async () => {

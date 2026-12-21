@@ -96,7 +96,9 @@ export function ShareButtons({
     ? allLinks.filter((l) => platforms.includes(l.name))
     : allLinks;
 
-  if (!shareUrl) return null;
+  // URL が決まる前 (サーバー描画と最初の描画) もボタンを描く。URL は押したときにしか使わず、
+  // 空のときに描かないと、ハイドレーション後に高さ 36px のボタンが現れて下の地図と表を押し下げる
+  // (2026-12-21 実測: ランキングのスマホで CLS 0.034・都道府県のランキング・市区町村の全国ページ・ブログ記事で共通)。
 
   const size = isProminent ? "icon-lg" : "icon";
   const share = (link: (typeof shareLinks)[number]) => {
