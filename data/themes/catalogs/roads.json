@@ -284,6 +284,17 @@
         "surveyedAt": "2026-12-22",
         "rationale": "混雑度と合わせて、朝夕の走りやすさを補う。2021年度の1時点なので推移には使わず、詳細索引に置く。"
       }
+    },
+    {
+      "rankingKey": "road-bridge-expenses-prefecture",
+      "shortLabel": "道路橋りょう費",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010104",
+        "surveyedAt": "2026-12-22",
+        "rationale": "道路と橋の整備・維持に都道府県がいくら使っているかが分かる。"
+      }
     }
   ],
   "charts": [],

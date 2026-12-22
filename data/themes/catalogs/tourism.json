@@ -242,6 +242,105 @@
       "rankingKey": "jr-passenger-transport",
       "shortLabel": "JR輸送人員",
       "role": "context"
+    },
+    {
+      "rankingKey": "total-guest-nights-out-of-prefecture",
+      "shortLabel": "県外からの延べ宿泊者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "宿泊者のうち県外から来た人の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "accommodation-capacity-utilization-rate",
+      "shortLabel": "宿泊施設の定員稼働率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "客室ではなく定員に対してどれだけ泊まっているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "foreign-guest-nights-south-korea",
+      "shortLabel": "韓国からの延べ宿泊者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "外国人宿泊のうち韓国からの宿泊の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "foreign-guest-nights-china",
+      "shortLabel": "中国からの延べ宿泊者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "外国人宿泊のうち中国からの宿泊の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "foreign-guest-nights-taiwan",
+      "shortLabel": "台湾からの延べ宿泊者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "外国人宿泊のうち台湾からの宿泊の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "foreign-guest-nights-usa",
+      "shortLabel": "米国からの延べ宿泊者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "外国人宿泊のうち米国からの宿泊の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "onsen-annual-overnight-guest-count",
+      "shortLabel": "温泉地の延べ宿泊利用者",
+      "role": "context",
+      "selection": {
+        "proposedBy": "環境省「温泉利用状況」（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.env.go.jp/nature/onsen/data/index.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "温泉地に泊まる人の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "onsen-source-count",
+      "shortLabel": "温泉の源泉数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "環境省「温泉利用状況」（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.env.go.jp/nature/onsen/data/index.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "観光の受け皿となる温泉の源泉がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "travel-annual-participation-rate",
+      "shortLabel": "旅行の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "その県に住む人のうち、1年間に旅行をした人の割合が分かる。"
+      }
     }
   ],
   "charts": [

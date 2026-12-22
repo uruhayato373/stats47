@@ -269,6 +269,36 @@ export const SAFETY_SET: IndicatorSet = {
       "rankingKey": "ambulance-vehicle-count",
       "shortLabel": "救急自動車数",
       "role": "context"
+    },
+    {
+      "rankingKey": "traffic-accidents-party-a-age-75-plus-per-100k",
+      "shortLabel": "75歳以上の運転者の事故率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "snow-weather-traffic-accidents-per-100k",
+      "shortLabel": "降雪時の交通事故率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elementary-pupils-7-12",
+      "shortLabel": "小学生の交通事故死傷者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "domestic-violence-consultations-per-100k",
+      "shortLabel": "配偶者暴力の相談件数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "building-fire-damage-amount-per-building-fire",
+      "shortLabel": "火災1件当たりの損害額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "elderly-driver-training-75plus",
+      "shortLabel": "高齢者講習の受講者数（75歳以上）",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -87,6 +87,60 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "after-school-club-waiting-children-per-100-registered",
+      "shortLabel": "学童の待機児童割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "surveyedAt": "2026-12-22",
+        "rationale": "放課後児童クラブに登録児童100人当たり何人が入れずにいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "unlicensed-nursery-children-count",
+      "shortLabel": "認可外保育の利用児童数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "認可外の保育施設を使っている児童の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "small-scale-nursery-enrolled-children",
+      "shortLabel": "小規模保育の在所児数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "小規模保育事業所が受け入れている児童の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "shortLabel": "幼稚園数(人口当たり)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010205",
+        "surveyedAt": "2026-12-22",
+        "rationale": "保育所以外の預け先である幼稚園が、幼児の人口に対してどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "childcare-fee-consumption-expenditure",
+      "shortLabel": "保育費用の支出額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が保育にいくら支出しているかが分かる。"
+      }
     }
   ],
   "charts": [],

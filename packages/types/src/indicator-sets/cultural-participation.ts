@@ -124,6 +124,51 @@ export const CULTURAL_PARTICIPATION_SET: IndicatorSet = {
       "rankingKey": "registered-museum-visitors",
       "shortLabel": "登録博物館の入館者数",
       "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-cinema",
+      "shortLabel": "映画館鑑賞の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-popular-music",
+      "shortLabel": "ポピュラー音楽鑑賞率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-japanese-music",
+      "shortLabel": "邦楽の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-chorus",
+      "shortLabel": "コーラス・声楽の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-japanese-dance",
+      "shortLabel": "邦舞・おどりの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-western-dance",
+      "shortLabel": "洋舞・社交ダンス行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-pottery",
+      "shortLabel": "陶芸・工芸の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-writing",
+      "shortLabel": "詩歌・小説創作の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "theater-music-hall",
+      "shortLabel": "劇場・音楽堂等数",
+      "role": "context"
     }
   ],
   "keywords": [

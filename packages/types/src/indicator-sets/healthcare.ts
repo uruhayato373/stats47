@@ -319,6 +319,71 @@ export const HEALTHCARE_SET: IndicatorSet = {
       "rankingKey": "suicide-count",
       "shortLabel": "自殺者数",
       "role": "context"
+    },
+    {
+      "rankingKey": "standardized-mortality-rate-per-1000",
+      "shortLabel": "標準化死亡率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "life-expectancy-65-male",
+      "shortLabel": "男性65歳の平均余命",
+      "role": "context"
+    },
+    {
+      "rankingKey": "dementia-death-rate",
+      "shortLabel": "認知症の死亡率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "complainant-count",
+      "shortLabel": "有訴者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "outpatient-count",
+      "shortLabel": "通院者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "perinatal-mortality-rate-per-1000-births",
+      "shortLabel": "周産期死亡率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "low-birthweight-rate-per-1000-births",
+      "shortLabel": "低出生体重児の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "midwife-count",
+      "shortLabel": "助産師数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "dental-clinic-count",
+      "shortLabel": "歯科診療所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "maternity-hospital-consumption-expenditure",
+      "shortLabel": "出産の入院料支出",
+      "role": "context"
+    },
+    {
+      "rankingKey": "inpatients-treated-outside-prefecture-rate",
+      "shortLabel": "県外に入院する患者の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "outpatients-treated-outside-prefecture-rate",
+      "shortLabel": "県外に通う患者の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "inpatients-from-outside-prefecture-rate",
+      "shortLabel": "県外からの入院患者の割合",
+      "role": "context"
     }
   ],
   "keywords": [

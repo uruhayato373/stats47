@@ -590,6 +590,83 @@
       "rankingKey": "general-households",
       "shortLabel": "一般世帯数",
       "role": "context"
+    },
+    {
+      "rankingKey": "detached-house-ratio",
+      "shortLabel": "一戸建住宅の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住宅のうち一戸建てがどれくらいを占めるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "apartment-ratio",
+      "shortLabel": "共同住宅の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住宅のうちマンションやアパートがどれくらいを占めるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "wooden-housing-ratio",
+      "shortLabel": "木造住宅の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住宅・土地統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004015760",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住宅のうち木造がどれくらいを占めるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "barrier-free-housing-rate",
+      "shortLabel": "バリアフリー化住宅の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住宅・土地統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004021599",
+        "surveyedAt": "2026-12-22",
+        "rationale": "高齢者などのための設備がある住宅の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "site-area-per-dwelling",
+      "shortLabel": "住宅の敷地面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "1住宅当たりの敷地の広さが分かる。"
+      }
+    },
+    {
+      "rankingKey": "floor-area-new-owner-dwelling",
+      "shortLabel": "新築持ち家の床面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新しく建てる持ち家1戸の広さの推移が分かる。"
+      }
+    },
+    {
+      "rankingKey": "census-household-change-rate-5y",
+      "shortLabel": "世帯数の5年間増減率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004065882",
+        "surveyedAt": "2026-12-22",
+        "rationale": "2020年から2025年にかけて世帯の数がどれだけ増減したかが分かる。"
+      }
     }
   ],
   "charts": [

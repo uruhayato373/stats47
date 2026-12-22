@@ -44,6 +44,21 @@ export const DISABILITY_SUPPORT_SET: IndicatorSet = {
       "rankingKey": "treatment-rate-mental-disorder-inpatient",
       "shortLabel": "精神及び行動の障害の受療率（入院・人口10万対）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "mental-disability-certificates-issued",
+      "shortLabel": "精神障害者手帳の交付件数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "intellectual-disability-certificates-issued",
+      "shortLabel": "療育手帳の交付数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "disability-support-facility-count",
+      "shortLabel": "障害者支援施設等数",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -834,6 +834,149 @@
       "rankingKey": "suicide-count",
       "shortLabel": "自殺者数",
       "role": "context"
+    },
+    {
+      "rankingKey": "standardized-mortality-rate-per-1000",
+      "shortLabel": "標準化死亡率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態統計（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
+        "surveyedAt": "2026-12-22",
+        "rationale": "年齢構成の違いをそろえた死亡の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "life-expectancy-65-male",
+      "shortLabel": "男性65歳の平均余命",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態統計（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
+        "surveyedAt": "2026-12-22",
+        "rationale": "掲載済みの女性の値と並べて、65歳の男性があと何年生きるかの推計が分かる。"
+      }
+    },
+    {
+      "rankingKey": "dementia-death-rate",
+      "shortLabel": "認知症の死亡率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411663",
+        "surveyedAt": "2026-12-22",
+        "rationale": "死因のうち認知症による死亡の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "complainant-count",
+      "shortLabel": "有訴者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "病気やけがの自覚症状がある人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "outpatient-count",
+      "shortLabel": "通院者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "病院などに通院している人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "perinatal-mortality-rate-per-1000-births",
+      "shortLabel": "周産期死亡率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態統計（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
+        "surveyedAt": "2026-12-22",
+        "rationale": "出産の前後の時期の死亡の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "low-birthweight-rate-per-1000-births",
+      "shortLabel": "低出生体重児の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態統計（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
+        "surveyedAt": "2026-12-22",
+        "rationale": "2,500g未満で生まれる子どもの出生の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "midwife-count",
+      "shortLabel": "助産師数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "お産を支える助産師がどれだけいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "dental-clinic-count",
+      "shortLabel": "歯科診療所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "身近な歯科の受診先がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "maternity-hospital-consumption-expenditure",
+      "shortLabel": "出産の入院料支出",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が出産の入院にいくら支出しているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "inpatients-treated-outside-prefecture-rate",
+      "shortLabel": "県外に入院する患者の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "患者調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004025792",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住んでいる県の外で入院している人がどれだけいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "outpatients-treated-outside-prefecture-rate",
+      "shortLabel": "県外に通う患者の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "患者調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004025792",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住んでいる県の外へ通院している人がどれだけいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "inpatients-from-outside-prefecture-rate",
+      "shortLabel": "県外からの入院患者の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "患者調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004025791",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県外の患者をどれだけ受け入れているかが分かる。"
+      }
     }
   ],
   "charts": [],

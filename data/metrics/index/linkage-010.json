@@ -1109,11 +1109,205 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:safety",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "ranking:domestic-violence-consultations-per-100k",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:safety",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "safety"
+      ]
     },
     {
       "metricKey": "donations-consumption-expenditure",
@@ -3764,6 +3958,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:earthquake-exposure",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "municipality-ranking:dwellings-built-1970-or-earlier",
           "kind": "municipality-ranking"
         },
@@ -3774,9 +4156,15 @@
         {
           "pageId": "ranking:dwellings-built-1970-or-earlier",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:earthquake-exposure",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "earthquake-exposure"
+      ]
     },
     {
       "metricKey": "dwellings-built-1971-1980",

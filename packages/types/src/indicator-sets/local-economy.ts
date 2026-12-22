@@ -99,6 +99,11 @@ export const LOCAL_ECONOMY_SET: IndicatorSet = {
       "rankingKey": "unemployment-rate",
       "shortLabel": "完全失業率",
       "role": "context"
+    },
+    {
+      "rankingKey": "private-employees",
+      "shortLabel": "民営事業所の従業者数",
+      "role": "context"
     }
   ],
   "keywords": [

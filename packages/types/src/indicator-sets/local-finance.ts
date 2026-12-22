@@ -229,6 +229,61 @@ export const LOCAL_FINANCE_SET: IndicatorSet = {
       "rankingKey": "independent-revenue-prefecture",
       "shortLabel": "自主財源額（都道府県財政）",
       "role": "context"
+    },
+    {
+      "rankingKey": "local-debt-current-ratio",
+      "shortLabel": "地方債現在高の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "general-revenue-ratio-pref-finance",
+      "shortLabel": "一般財源の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "public-bond-expenses-purpose-prefecture",
+      "shortLabel": "公債費",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sanitation-expenditure-ratio-pref-finance",
+      "shortLabel": "衛生費の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "commerce-industry-expenditure-ratio-pref-finance",
+      "shortLabel": "商工費の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
+      "shortLabel": "農林水産業費の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "police-expenditure-ratio-pref-finance",
+      "shortLabel": "警察費の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "avg-salary-all-prefecture",
+      "shortLabel": "全職種の平均給与月額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "bonus-admin-prefecture",
+      "shortLabel": "職員の期末・勤勉手当",
+      "role": "context"
+    },
+    {
+      "rankingKey": "retirement-allowance-admin-prefecture",
+      "shortLabel": "職員の定年退職手当",
+      "role": "context"
+    },
+    {
+      "rankingKey": "governor-salary-prefecture",
+      "shortLabel": "知事の給料月額",
+      "role": "context"
     }
   ],
   "keywords": [

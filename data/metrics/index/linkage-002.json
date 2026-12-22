@@ -882,6 +882,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:climate",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "area:01000",
           "kind": "area"
         },
@@ -1072,9 +1260,15 @@
         {
           "pageId": "ranking:average-relative-humidity",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:climate",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "climate"
+      ]
     },
     {
       "metricKey": "average-road-traffic-volume",
@@ -3215,6 +3409,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:nurse-income-prefecture-gap",
           "kind": "blog"
         },
@@ -3225,9 +3607,15 @@
         {
           "pageId": "ranking:avg-salary-all-prefecture",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "local-finance"
+      ]
     },
     {
       "metricKey": "avg-salary-education-prefecture",
@@ -5908,11 +6296,205 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:living-housing",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "ranking:barrier-free-housing-rate",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:living-housing",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "living-housing"
+      ]
     },
     {
       "metricKey": "baseball-field-public",

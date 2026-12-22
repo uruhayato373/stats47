@@ -214,6 +214,41 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
       "rankingKey": "general-households",
       "shortLabel": "一般世帯数",
       "role": "context"
+    },
+    {
+      "rankingKey": "detached-house-ratio",
+      "shortLabel": "一戸建住宅の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "apartment-ratio",
+      "shortLabel": "共同住宅の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "wooden-housing-ratio",
+      "shortLabel": "木造住宅の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "barrier-free-housing-rate",
+      "shortLabel": "バリアフリー化住宅の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "site-area-per-dwelling",
+      "shortLabel": "住宅の敷地面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "floor-area-new-owner-dwelling",
+      "shortLabel": "新築持ち家の床面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "census-household-change-rate-5y",
+      "shortLabel": "世帯数の5年間増減率",
+      "role": "context"
     }
   ],
   "keywords": [

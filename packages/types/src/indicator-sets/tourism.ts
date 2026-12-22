@@ -99,6 +99,51 @@ export const TOURISM_SET: IndicatorSet = {
       "rankingKey": "jr-passenger-transport",
       "shortLabel": "JR輸送人員",
       "role": "context"
+    },
+    {
+      "rankingKey": "total-guest-nights-out-of-prefecture",
+      "shortLabel": "県外からの延べ宿泊者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "accommodation-capacity-utilization-rate",
+      "shortLabel": "宿泊施設の定員稼働率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "foreign-guest-nights-south-korea",
+      "shortLabel": "韓国からの延べ宿泊者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "foreign-guest-nights-china",
+      "shortLabel": "中国からの延べ宿泊者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "foreign-guest-nights-taiwan",
+      "shortLabel": "台湾からの延べ宿泊者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "foreign-guest-nights-usa",
+      "shortLabel": "米国からの延べ宿泊者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "onsen-annual-overnight-guest-count",
+      "shortLabel": "温泉地の延べ宿泊利用者",
+      "role": "context"
+    },
+    {
+      "rankingKey": "onsen-source-count",
+      "shortLabel": "温泉の源泉数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "travel-annual-participation-rate",
+      "shortLabel": "旅行の行動者率",
+      "role": "context"
     }
   ],
   "keywords": [

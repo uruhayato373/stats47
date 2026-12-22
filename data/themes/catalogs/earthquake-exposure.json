@@ -48,6 +48,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "dwellings-built-1970-or-earlier",
+      "shortLabel": "1970年以前の住宅数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "旧い耐震基準の時期に建てられた住宅がどれだけ残っているかの目安が分かる。"
+      }
     }
   ],
   "charts": [],

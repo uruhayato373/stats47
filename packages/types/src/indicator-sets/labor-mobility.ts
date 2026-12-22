@@ -124,6 +124,36 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
       "rankingKey": "high-school-new-graduates-employed",
       "shortLabel": "高校新卒の就職者数",
       "role": "context"
+    },
+    {
+      "rankingKey": "average-job-tenure",
+      "shortLabel": "平均勤続年数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "annual-paid-leave-11-days-or-more-ratio",
+      "shortLabel": "有休を11日以上取った割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-opening-ratio",
+      "shortLabel": "高校新卒の求人倍率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "fulfillment-rate",
+      "shortLabel": "求人の充足率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "new-employment-rate",
+      "shortLabel": "新規就業率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "job-change-seekers",
+      "shortLabel": "転職を希望する人の数",
+      "role": "context"
     }
   ],
   "keywords": [

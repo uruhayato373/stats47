@@ -443,6 +443,9 @@
         "foreign-residents",
         "tourism"
       ],
+      "after-school-club-status-report": [
+        "childcare-services"
+      ],
       "age-adjusted-mortality-statistics": [
         "healthcare"
       ],
@@ -456,8 +459,12 @@
         "local-economy",
         "natural-environment"
       ],
+      "air-pollution-control-law-status": [
+        "environmental-quality"
+      ],
       "area-survey": [
-        "living-housing"
+        "living-housing",
+        "natural-environment"
       ],
       "buried-cultural-property-statistics": [
         "education-culture"
@@ -478,6 +485,7 @@
         "living-housing",
         "local-economy",
         "long-term-care",
+        "natural-environment",
         "population-dynamics",
         "railway",
         "regional-transport",
@@ -510,6 +518,9 @@
       "crop-statistics": [
         "agriculture-production"
       ],
+      "dv-consultation-report": [
+        "safety"
+      ],
       "economic-census-activity": [
         "business-demography",
         "construction-industry",
@@ -541,6 +552,7 @@
         "gender-participation",
         "labor-mobility",
         "labor-wages",
+        "long-term-care",
         "single-parent-households"
       ],
       "establishment-enterprise-census": [
@@ -548,6 +560,9 @@
       ],
       "factory-location-survey": [
         "manufacturing"
+      ],
+      "farmland-transfer-conversion-report": [
+        "agriculture-production"
       ],
       "financial-literacy-survey": [
         "household-assets-debt"
@@ -579,6 +594,7 @@
         "railway"
       ],
       "health-admin-report": [
+        "disability-support",
         "healthcare",
         "local-services",
         "tourism"
@@ -590,6 +606,7 @@
       ],
       "housing-land-survey": [
         "earthquake-exposure",
+        "geographic-access",
         "living-housing",
         "regional-energy"
       ],
@@ -613,17 +630,23 @@
         "sports-participation"
       ],
       "kakei-chousa": [
+        "childcare-services",
         "communication-access",
         "earthquake-exposure",
+        "education-culture",
         "fishery-marine",
+        "health-checkups",
+        "healthcare",
         "household-assets-debt",
         "household-food-spending",
         "living-housing",
         "local-services",
+        "long-term-care",
         "railway",
         "real-income",
         "regional-energy",
-        "regional-transport"
+        "regional-transport",
+        "water-services"
       ],
       "labor-market-annual": [
         "labor-mobility",
@@ -656,6 +679,7 @@
         "local-finance",
         "local-government-digital",
         "public-assistance",
+        "roads",
         "safety"
       ],
       "local-gov-staffing-survey": [
@@ -674,7 +698,8 @@
       ],
       "local-tax": [
         "local-economy",
-        "local-finance"
+        "local-finance",
+        "regional-transport"
       ],
       "long-term-care-insurance-annual-report": [
         "long-term-care"
@@ -699,6 +724,9 @@
         "geographic-access",
         "regional-transport"
       ],
+      "motor-vehicle-transport-survey": [
+        "regional-transport"
+      ],
       "municipal-settlement-survey": [
         "land-property-market",
         "local-finance"
@@ -708,6 +736,9 @@
       ],
       "national-child-fitness-survey": [
         "sports-participation"
+      ],
+      "national-election-results": [
+        "community-participation"
       ],
       "national-health-nutrition-survey": [
         "health-checkups",
@@ -748,6 +779,9 @@
         "disability-support",
         "healthcare"
       ],
+      "petroleum-sales-statistics": [
+        "regional-energy"
+      ],
       "physician-survey": [
         "healthcare"
       ],
@@ -761,6 +795,9 @@
       ],
       "population-projection": [
         "population-dynamics"
+      ],
+      "population-research": [
+        "healthcare"
       ],
       "port-statistics": [
         "freight-logistics",
@@ -777,6 +814,9 @@
       "prefectural-energy-consumption-statistics": [
         "regional-energy"
       ],
+      "prefectural-food-self-sufficiency": [
+        "agriculture-production"
+      ],
       "prefectural-land-price-survey": [
         "land-property-market",
         "manufacturing"
@@ -786,6 +826,7 @@
         "local-finance",
         "local-government-digital",
         "public-assistance",
+        "roads",
         "safety"
       ],
       "public-assistance-survey": [
@@ -796,12 +837,19 @@
       "public-facilities-status-survey": [
         "local-finance"
       ],
+      "regional-child-welfare-business-survey": [
+        "childcare-services"
+      ],
       "regional-health-promotion-report": [
         "health-checkups",
         "healthcare"
       ],
       "resident-registry-migration-report": [
+        "foreign-residents",
         "population-dynamics"
+      ],
+      "resident-registry-population-survey": [
+        "foreign-residents"
       ],
       "retail-price-survey": [
         "consumer-prices",
@@ -814,12 +862,16 @@
         "roads"
       ],
       "school-basic-survey": [
+        "childcare-services",
         "education-culture",
         "population-dynamics",
         "sports-participation"
       ],
       "sewerage-statistics": [
         "water-services"
+      ],
+      "sixth-industry-survey": [
+        "agriculture-production"
       ],
       "social-education-survey": [
         "community-participation",
@@ -834,6 +886,7 @@
         "daily-time-use",
         "education-culture",
         "gender-participation",
+        "labor-mobility",
         "sports-participation",
         "tourism"
       ],
@@ -889,6 +942,7 @@
         "labor-mobility",
         "labor-wages",
         "long-term-care",
+        "manufacturing",
         "occupation-salary",
         "regional-transport"
       ],
@@ -898,6 +952,9 @@
       "wastewater-treatment-coverage-report": [
         "environmental-quality",
         "water-services"
+      ],
+      "water-pollution-control-law-status": [
+        "environmental-quality"
       ],
       "water-pollution-survey": [
         "environmental-quality"
@@ -909,6 +966,7 @@
         "climate"
       ],
       "welfare-admin-report": [
+        "community-participation",
         "disability-support",
         "local-finance",
         "single-parent-households"
@@ -2561,7 +2619,9 @@
     {
       "surveyId": "after-school-club-status-report",
       "rankingCount": 3,
-      "themeKeys": [],
+      "themeKeys": [
+        "childcare-services"
+      ],
       "blogSlugs": []
     },
     {
@@ -2614,7 +2674,9 @@
     {
       "surveyId": "air-pollution-control-law-status",
       "rankingCount": 2,
-      "themeKeys": [],
+      "themeKeys": [
+        "environmental-quality"
+      ],
       "blogSlugs": [
         "pollution-complaints-regional-map",
         "swimming-pool-public-vs-smoke-emission-facility-count"
@@ -2624,7 +2686,8 @@
       "surveyId": "area-survey",
       "rankingCount": 6,
       "themeKeys": [
-        "living-housing"
+        "living-housing",
+        "natural-environment"
       ],
       "blogSlugs": [
         "allocation-tax-area",
@@ -2692,6 +2755,7 @@
         "living-housing",
         "local-economy",
         "long-term-care",
+        "natural-environment",
         "population-dynamics",
         "railway",
         "regional-transport",
@@ -2927,7 +2991,9 @@
     {
       "surveyId": "dv-consultation-report",
       "rankingCount": 1,
-      "themeKeys": [],
+      "themeKeys": [
+        "safety"
+      ],
       "blogSlugs": []
     },
     {
@@ -3072,6 +3138,7 @@
         "gender-participation",
         "labor-mobility",
         "labor-wages",
+        "long-term-care",
         "single-parent-households"
       ],
       "blogSlugs": [
@@ -3122,7 +3189,9 @@
     {
       "surveyId": "farmland-transfer-conversion-report",
       "rankingCount": 1,
-      "themeKeys": [],
+      "themeKeys": [
+        "agriculture-production"
+      ],
       "blogSlugs": []
     },
     {
@@ -3253,6 +3322,7 @@
       "surveyId": "health-admin-report",
       "rankingCount": 57,
       "themeKeys": [
+        "disability-support",
         "healthcare",
         "local-services",
         "tourism"
@@ -3333,6 +3403,7 @@
       "rankingCount": 279,
       "themeKeys": [
         "earthquake-exposure",
+        "geographic-access",
         "living-housing",
         "regional-energy"
       ],
@@ -3462,17 +3533,23 @@
       "surveyId": "kakei-chousa",
       "rankingCount": 853,
       "themeKeys": [
+        "childcare-services",
         "communication-access",
         "earthquake-exposure",
+        "education-culture",
         "fishery-marine",
+        "health-checkups",
+        "healthcare",
         "household-assets-debt",
         "household-food-spending",
         "living-housing",
         "local-services",
+        "long-term-care",
         "railway",
         "real-income",
         "regional-energy",
-        "regional-transport"
+        "regional-transport",
+        "water-services"
       ],
       "blogSlugs": [
         "accommodation-expenditure-ranking",
@@ -3996,6 +4073,7 @@
         "local-finance",
         "local-government-digital",
         "public-assistance",
+        "roads",
         "safety"
       ],
       "blogSlugs": [
@@ -4105,7 +4183,8 @@
       "rankingCount": 16,
       "themeKeys": [
         "local-economy",
-        "local-finance"
+        "local-finance",
+        "regional-transport"
       ],
       "blogSlugs": [
         "deposit-securities-prefecture-personality",
@@ -4219,7 +4298,9 @@
     {
       "surveyId": "motor-vehicle-transport-survey",
       "rankingCount": 2,
-      "themeKeys": [],
+      "themeKeys": [
+        "regional-transport"
+      ],
       "blogSlugs": []
     },
     {
@@ -4262,7 +4343,9 @@
     {
       "surveyId": "national-election-results",
       "rankingCount": 4,
-      "themeKeys": [],
+      "themeKeys": [
+        "community-participation"
+      ],
       "blogSlugs": [
         "voter-turnout-house-single-prefecture-gap"
       ]
@@ -4436,7 +4519,9 @@
     {
       "surveyId": "petroleum-sales-statistics",
       "rankingCount": 1,
-      "themeKeys": [],
+      "themeKeys": [
+        "regional-energy"
+      ],
       "blogSlugs": [
         "car-ownership-household-prefecture-gap",
         "energy-infrastructure-gas-electricity",
@@ -4559,7 +4644,9 @@
     {
       "surveyId": "population-research",
       "rankingCount": 2,
-      "themeKeys": [],
+      "themeKeys": [
+        "healthcare"
+      ],
       "blogSlugs": []
     },
     {
@@ -4619,7 +4706,9 @@
     {
       "surveyId": "prefectural-food-self-sufficiency",
       "rankingCount": 1,
-      "themeKeys": [],
+      "themeKeys": [
+        "agriculture-production"
+      ],
       "blogSlugs": [
         "food-self-sufficiency-rate-calorie-vs-national-assessment",
         "food-self-sufficiency-rate-calorie-vs-passport-issuance"
@@ -4645,6 +4734,7 @@
         "local-finance",
         "local-government-digital",
         "public-assistance",
+        "roads",
         "safety"
       ],
       "blogSlugs": [
@@ -4720,7 +4810,9 @@
     {
       "surveyId": "regional-child-welfare-business-survey",
       "rankingCount": 2,
-      "themeKeys": [],
+      "themeKeys": [
+        "childcare-services"
+      ],
       "blogSlugs": []
     },
     {
@@ -4745,6 +4837,7 @@
       "surveyId": "resident-registry-migration-report",
       "rankingCount": 30,
       "themeKeys": [
+        "foreign-residents",
         "population-dynamics"
       ],
       "blogSlugs": [
@@ -4770,7 +4863,9 @@
     {
       "surveyId": "resident-registry-population-survey",
       "rankingCount": 6,
-      "themeKeys": [],
+      "themeKeys": [
+        "foreign-residents"
+      ],
       "blogSlugs": [
         "foreign-resident-population-prefecture-gap"
       ]
@@ -4829,6 +4924,7 @@
       "surveyId": "school-basic-survey",
       "rankingCount": 272,
       "themeKeys": [
+        "childcare-services",
         "education-culture",
         "population-dynamics",
         "sports-participation"
@@ -4903,7 +4999,9 @@
     {
       "surveyId": "sixth-industry-survey",
       "rankingCount": 4,
-      "themeKeys": [],
+      "themeKeys": [
+        "agriculture-production"
+      ],
       "blogSlugs": []
     },
     {
@@ -4945,6 +5043,7 @@
         "daily-time-use",
         "education-culture",
         "gender-participation",
+        "labor-mobility",
         "sports-participation",
         "tourism"
       ],
@@ -5176,6 +5275,7 @@
         "labor-mobility",
         "labor-wages",
         "long-term-care",
+        "manufacturing",
         "occupation-salary",
         "regional-transport"
       ],
@@ -5255,7 +5355,9 @@
     {
       "surveyId": "water-pollution-control-law-status",
       "rankingCount": 1,
-      "themeKeys": [],
+      "themeKeys": [
+        "environmental-quality"
+      ],
       "blogSlugs": [
         "pollution-complaints-regional-map"
       ]
@@ -5303,6 +5405,7 @@
       "surveyId": "welfare-admin-report",
       "rankingCount": 37,
       "themeKeys": [
+        "community-participation",
         "disability-support",
         "local-finance",
         "single-parent-households"

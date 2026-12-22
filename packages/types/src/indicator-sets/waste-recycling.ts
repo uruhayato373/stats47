@@ -24,6 +24,26 @@ export const WASTE_RECYCLING_SET: IndicatorSet = {
       "rankingKey": "garbage-final-disposal",
       "shortLabel": "最終処分量",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "waste-per-capita-per-day",
+      "shortLabel": "1人1日当たりのごみ量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "waste-generated-group-collection",
+      "shortLabel": "ごみの集団回収量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "garbage-landfill-rate",
+      "shortLabel": "ごみの埋立率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "final-disposal-site-remaining-capacity",
+      "shortLabel": "最終処分場の残余容量",
+      "role": "context"
     }
   ],
   "keywords": [

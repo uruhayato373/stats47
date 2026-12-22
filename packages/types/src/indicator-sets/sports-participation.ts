@@ -189,6 +189,61 @@ export const SPORTS_PARTICIPATION_SET: IndicatorSet = {
       "rankingKey": "sports-park-count-per-100km2",
       "shortLabel": "運動公園数（可住地面積100km²当たり）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "health-checkup-exercise-habit-rate",
+      "shortLabel": "運動習慣のある人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-walking",
+      "shortLabel": "ウォーキングの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-jogging",
+      "shortLabel": "ジョギングの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-gym-training",
+      "shortLabel": "器具トレーニングの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-yoga",
+      "shortLabel": "ヨガの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-swimming",
+      "shortLabel": "水泳の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-baseball",
+      "shortLabel": "野球の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-soccer",
+      "shortLabel": "サッカーの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-tennis",
+      "shortLabel": "テニスの行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-table-tennis",
+      "shortLabel": "卓球の行動者率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-participation-rate-badminton",
+      "shortLabel": "バドミントンの行動者率",
+      "role": "context"
     }
   ],
   "keywords": [

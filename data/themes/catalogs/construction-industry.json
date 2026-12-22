@@ -230,6 +230,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "started-building-construction-cost",
+      "shortLabel": "着工建築物の工事費予定額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住宅以外も含めて着工された建築の金額規模が分かる。"
+      }
     }
   ],
   "charts": [

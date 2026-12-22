@@ -323,15 +323,209 @@
       ],
       "consumers": [
         {
+          "pageId": "area-theme:01000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:foreign-residents",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "municipality-ranking:departures-abroad",
           "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:departures-abroad",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:foreign-residents",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "foreign-residents"
+      ]
     },
     {
       "metricKey": "departures-abroad-foreign",
@@ -1990,6 +2184,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:living-housing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:living-housing",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:solar-panel-housing-prefecture-gap",
           "kind": "blog"
         },
@@ -2000,9 +2382,15 @@
         {
           "pageId": "ranking:detached-house-ratio",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:living-housing",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "living-housing"
+      ]
     },
     {
       "metricKey": "detached-houses",
@@ -2804,6 +3192,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:disability-support",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "municipality-ranking:disability-support-facility-count",
           "kind": "municipality-ranking"
         },
@@ -2814,9 +3390,15 @@
         {
           "pageId": "ranking:disability-support-facility-count",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:disability-support",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "disability-support"
+      ]
     },
     {
       "metricKey": "disabled-children-facility-capacity",
@@ -6458,11 +7040,205 @@
       ],
       "consumers": [
         {
+          "pageId": "area-theme:01000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:aging-society",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "ranking:divorced-ratio-male-age-40-49",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:aging-society",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "aging-society"
+      ]
     },
     {
       "metricKey": "divorced-ratio-male-age-50-59",

@@ -358,6 +358,72 @@
         "surveyedAt": "2026-12-22",
         "rationale": "求職と求人に対して、実際に就職した人数を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
       }
+    },
+    {
+      "rankingKey": "average-job-tenure",
+      "shortLabel": "平均勤続年数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "賃金構造基本統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003426933",
+        "surveyedAt": "2026-12-22",
+        "rationale": "一般労働者が同じ勤め先で働き続けている年数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "annual-paid-leave-11-days-or-more-ratio",
+      "shortLabel": "有休を11日以上取った割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456356",
+        "surveyedAt": "2026-12-22",
+        "rationale": "年次有給休暇を11日以上取得した雇用者の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-opening-ratio",
+      "shortLabel": "高校新卒の求人倍率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "掲載済みの求職者数と求人数の関係が1つの倍率で分かる。"
+      }
+    },
+    {
+      "rankingKey": "fulfillment-rate",
+      "shortLabel": "求人の充足率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "出された求人のうちどれだけが埋まったかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "new-employment-rate",
+      "shortLabel": "新規就業率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "仕事をしていなかった人が新たに働き始める動きが分かる。"
+      }
+    },
+    {
+      "rankingKey": "job-change-seekers",
+      "shortLabel": "転職を希望する人の数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+        "surveyedAt": "2026-12-22",
+        "rationale": "非正規に限らず、仕事を変えたいと考えている人の規模が分かる。"
+      }
     }
   ],
   "charts": [],

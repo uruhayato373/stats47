@@ -122,6 +122,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "establishment-ratio-300plus-employees-private",
+      "shortLabel": "300人以上の事業所割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010203",
+        "surveyedAt": "2026-12-22",
+        "rationale": "小規模な事業所の割合と対比して、大きな事業所がどれくらいあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "employee-ratio-300plus-employee-establishments-private",
+      "shortLabel": "300人以上の従業者割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010203",
+        "surveyedAt": "2026-12-22",
+        "rationale": "雇用のうち大きな事業所が支える割合が分かる。"
+      }
     }
   ],
   "charts": [],

@@ -159,6 +159,16 @@ export const REAL_INCOME_SET: IndicatorSet = {
       "rankingKey": "cpi-change-rate-total",
       "shortLabel": "物価上昇率(総合)",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "cpi-change-rate-food",
+      "shortLabel": "食料の物価上昇率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cpi-change-rate-utilities",
+      "shortLabel": "光熱・水道の物価上昇率",
+      "role": "context"
     }
   ],
   "keywords": [

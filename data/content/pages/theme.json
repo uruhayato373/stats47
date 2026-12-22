@@ -33,6 +33,11 @@
         "old-population-index",
         "elderly-workers-ratio",
         "mothers-age-at-first-birth",
+        "unmarried-ratio-male-30-34",
+        "unmarried-ratio-female-30-34",
+        "average-age-of-first-marriage-husband",
+        "divorced-ratio-male-age-40-49",
+        "elderly-single-households-in-dwellings-age-65plus",
         "theme-population-pyramid-0-4-male",
         "theme-population-pyramid-0-4-female",
         "theme-population-pyramid-5-9-male",
@@ -87,7 +92,16 @@
         "dairy-cattle-holdings",
         "beef-cattle-count",
         "pig-count",
-        "layer-hen-count"
+        "layer-hen-count",
+        "food-self-sufficiency-rate-calorie",
+        "rice-harvest-volume",
+        "rice-yield-per-10a",
+        "land-productivity-per-ha",
+        "cultivated-land-area-paddy",
+        "cultivated-land-area-field",
+        "subsistence-farm-households",
+        "agricultural-land-conversion-area",
+        "sixth-industry-sales-farm-direct-sales-outlets"
       ]
     },
     {
@@ -108,7 +122,9 @@
         "nonprimary-enterprises-employees",
         "nonprimary-enterprises-under5-employees",
         "establishment-ratio-1-4-employees-private",
-        "employee-ratio-1-4-employee-establishments-private"
+        "employee-ratio-1-4-employee-establishments-private",
+        "establishment-ratio-300plus-employees-private",
+        "employee-ratio-300plus-employee-establishments-private"
       ]
     },
     {
@@ -126,7 +142,12 @@
         "childcare-applicants",
         "nursery-waiting-children-count",
         "childcare-employment-rate",
-        "nursery-teacher-annual-income"
+        "nursery-teacher-annual-income",
+        "after-school-club-waiting-children-per-100-registered",
+        "unlicensed-nursery-children-count",
+        "small-scale-nursery-enrolled-children",
+        "kindergarten-count-per-100k-3-5",
+        "childcare-fee-consumption-expenditure"
       ]
     },
     {
@@ -146,7 +167,8 @@
         "annual-precipitation-days",
         "annual-snow-days",
         "maximum-snow-depth",
-        "heatstroke-emergency-transports"
+        "heatstroke-emergency-transports",
+        "average-relative-humidity"
       ]
     },
     {
@@ -165,7 +187,9 @@
         "public-phone-count-per-1000",
         "internet-fee-consumption-expenditure",
         "mobile-phone-bill-consumption-expenditure",
-        "pc-ownership-multi-person-households-per-1000"
+        "pc-ownership-multi-person-households-per-1000",
+        "residential-telephone-subscription-count-per-1000",
+        "information-communication-coefficient"
       ]
     },
     {
@@ -183,7 +207,12 @@
         "library-books",
         "library-lending-books",
         "voter-turnout-mayor",
-        "voter-turnout-pref-assembly"
+        "voter-turnout-pref-assembly",
+        "voter-turnout-house-single",
+        "voter-turnout-council-district",
+        "voter-turnout-city-assembly",
+        "welfare-commissioner-count-per-100k",
+        "hobby-leisure-annual-participation-rate"
       ]
     },
     {
@@ -208,7 +237,8 @@
         "public-construction-contract-amount",
         "carpenter-annual-income",
         "electrician-annual-income",
-        "new-housing-starts"
+        "new-housing-starts",
+        "started-building-construction-cost"
       ]
     },
     {
@@ -265,7 +295,16 @@
         "museum-count-per-million",
         "library-books",
         "library-registered-users",
-        "registered-museum-visitors"
+        "registered-museum-visitors",
+        "hobby-participation-rate-cinema",
+        "hobby-participation-rate-popular-music",
+        "hobby-participation-rate-japanese-music",
+        "hobby-participation-rate-chorus",
+        "hobby-participation-rate-japanese-dance",
+        "hobby-participation-rate-western-dance",
+        "hobby-participation-rate-pottery",
+        "hobby-participation-rate-writing",
+        "theater-music-hall"
       ]
     },
     {
@@ -296,7 +335,23 @@
         "monthly-average-actual-working-hours-female",
         "employees-weekly-hours-60plus-rate",
         "relaxation-avg-time-female",
-        "relaxation-avg-time-male"
+        "relaxation-avg-time-male",
+        "tertiary-activity-avg-time-employed-male",
+        "tertiary-activity-avg-time-employed-female",
+        "secondary-activity-avg-time-employed-male",
+        "secondary-activity-avg-time-employed-female",
+        "childcare-avg-time-male-employed",
+        "commute-avg-time-male",
+        "hobby-leisure-avg-time-male",
+        "media-avg-time-male",
+        "medical-care-avg-time-male",
+        "personal-care-avg-time-male",
+        "schoolwork-avg-time-male",
+        "shopping-avg-time-male-employed",
+        "socializing-avg-time-male",
+        "sports-avg-time-male",
+        "self-study-avg-time-male",
+        "work-avg-time-male"
       ]
     },
     {
@@ -313,7 +368,10 @@
         "physical-disability-certificates-issued-per-1000",
         "disabled-employment-rate",
         "treatment-rate-mental-disorder-outpatient",
-        "treatment-rate-mental-disorder-inpatient"
+        "treatment-rate-mental-disorder-inpatient",
+        "mental-disability-certificates-issued",
+        "intellectual-disability-certificates-issued",
+        "disability-support-facility-count"
       ]
     },
     {
@@ -327,7 +385,8 @@
         "earthquake-renovation-rate",
         "earthquake-retrofit-housing",
         "fire-earthquake-insurance-consumption-expenditure",
-        "individual-evacuation-plan-coverage-rate"
+        "individual-evacuation-plan-coverage-rate",
+        "dwellings-built-1970-or-earlier"
       ]
     },
     {
@@ -383,7 +442,19 @@
         "national-assessment-elementary-mathematics-correct-rate",
         "national-assessment-junior-high-mathematics-correct-rate",
         "national-assessment-elementary-self-esteem-rate",
-        "national-assessment-junior-high-self-esteem-rate"
+        "national-assessment-junior-high-self-esteem-rate",
+        "university-capacity-index",
+        "national-assessment-elementary-japanese-correct-rate",
+        "national-assessment-junior-high-japanese-correct-rate",
+        "national-assessment-elementary-school-enjoyment-rate",
+        "national-assessment-junior-high-school-enjoyment-rate",
+        "high-school-students-per-teacher",
+        "junior-high-school-education-cost-per-student",
+        "high-school-education-cost-fulltime-per-student",
+        "supplementary-education-group-consumption-expenditure",
+        "important-cultural-property-count",
+        "national-treasure-count",
+        "historic-site-scenic-natural-monument-count"
       ]
     },
     {
@@ -402,7 +473,9 @@
         "cod-pollution-load",
         "pollution-complaints-received-per-100k",
         "ss-pollution-load",
-        "sewerage-coverage-rate"
+        "sewerage-coverage-rate",
+        "smoke-emission-facility-count",
+        "water-pollution-control-law-facility-count"
       ]
     },
     {
@@ -461,7 +534,13 @@
         "foreign-resident-count-usa",
         "total-overnight-guests-foreign",
         "foreign-worker-count",
-        "foreign-employing-establishment-count"
+        "foreign-employing-establishment-count",
+        "foreign-resident-population",
+        "resident-foreigner-asia",
+        "resident-foreigner-europe",
+        "resident-foreigner-south-america",
+        "arrivals-from-abroad",
+        "departures-abroad"
       ]
     },
     {
@@ -505,7 +584,8 @@
         "maritime-import-export-cargo",
         "port-count",
         "airport-count",
-        "road-heavy-vehicle-share"
+        "road-heavy-vehicle-share",
+        "port-vehicle-ferry"
       ]
     },
     {
@@ -543,7 +623,8 @@
         "airport-count",
         "commute-by-bus",
         "commuter-ratio-to-other-municipalities",
-        "gas-station-count"
+        "gas-station-count",
+        "main-household-ratio-main-earner-employee-commute-90min"
       ]
     },
     {
@@ -573,7 +654,17 @@
         "alcohol-sales-per-adult-shochu",
         "alcohol-sales-per-adult-total",
         "alcohol-sales-per-adult-whisky",
-        "alcohol-sales-per-adult-wine"
+        "alcohol-sales-per-adult-wine",
+        "health-checkup-exercise-habit-rate",
+        "health-checkup-daily-activity-rate",
+        "health-checkup-daily-drinking-rate",
+        "health-checkup-daily-snacking-rate",
+        "health-checkup-fast-eating-rate",
+        "health-checkup-fast-walking-rate",
+        "health-checkup-sufficient-sleep-rate",
+        "health-checkup-weight-gain-10kg-rate",
+        "health-checkup-blood-pressure-medication-rate",
+        "health-checkup-consumption-expenditure"
       ]
     },
     {
@@ -645,7 +736,20 @@
         "deaths-cerebral-infarction-per-100k",
         "breast-cancer-asr75-mortality-female",
         "heatstroke-deaths",
-        "suicide-count"
+        "suicide-count",
+        "standardized-mortality-rate-per-1000",
+        "life-expectancy-65-male",
+        "dementia-death-rate",
+        "complainant-count",
+        "outpatient-count",
+        "perinatal-mortality-rate-per-1000-births",
+        "low-birthweight-rate-per-1000-births",
+        "midwife-count",
+        "dental-clinic-count",
+        "maternity-hospital-consumption-expenditure",
+        "inpatients-treated-outside-prefecture-rate",
+        "outpatients-treated-outside-prefecture-rate",
+        "inpatients-from-outside-prefecture-rate"
       ]
     },
     {
@@ -668,7 +772,11 @@
         "current-securities-balance-ratio-multi-person-households",
         "housing-land-liabilities-ratio-multi-person-households",
         "financial-literacy-correct-rate",
-        "securities-balance"
+        "securities-balance",
+        "housing-land-liabilities-two-or-more-person-households-national-household-survey",
+        "land-house-debt-repayment-worker-households",
+        "net-increase-rate-deposits-worker-households",
+        "net-decrease-rate-land-house-loans-worker-households"
       ]
     },
     {
@@ -943,7 +1051,13 @@
         "commuter-ratio-to-other-municipalities",
         "high-school-new-graduates-job-seekers",
         "high-school-new-graduates-job-openings",
-        "high-school-new-graduates-employed"
+        "high-school-new-graduates-employed",
+        "average-job-tenure",
+        "annual-paid-leave-11-days-or-more-ratio",
+        "high-school-new-graduates-job-opening-ratio",
+        "fulfillment-rate",
+        "new-employment-rate",
+        "job-change-seekers"
       ]
     },
     {
@@ -973,7 +1087,13 @@
         "regular-cash-salary-male",
         "regular-cash-salary-female",
         "labor-force-population-ratio-woman",
-        "female-scheduled-earnings"
+        "female-scheduled-earnings",
+        "new-graduate-scheduled-salary-university-male",
+        "new-graduate-scheduled-salary-university-female",
+        "new-graduate-scheduled-salary-highschool-male",
+        "new-graduate-scheduled-salary-highschool-female",
+        "medical-welfare-industry-annual-income",
+        "scheduled-working-hours-male"
       ]
     },
     {
@@ -991,7 +1111,9 @@
         "residential-land-price-change-rate",
         "industrial-land-price-change-rate",
         "private-rental-housing-rent-per-3-3m2",
-        "per-capita-fixed-asset-tax-pref-municipal"
+        "per-capita-fixed-asset-tax-pref-municipal",
+        "standard-price-change-rate-commercial",
+        "standard-land-price-commercial"
       ]
     },
     {
@@ -1060,7 +1182,14 @@
         "urban-parks",
         "urban-parks-area",
         "three-generation-household-members",
-        "general-households"
+        "general-households",
+        "detached-house-ratio",
+        "apartment-ratio",
+        "wooden-housing-ratio",
+        "barrier-free-housing-rate",
+        "site-area-per-dwelling",
+        "floor-area-new-owner-dwelling",
+        "census-household-change-rate-5y"
       ]
     },
     {
@@ -1088,7 +1217,8 @@
         "private-establishment-net-value-added",
         "minimum-wage-by-region",
         "active-job-opening-ratio",
-        "unemployment-rate"
+        "unemployment-rate",
+        "private-employees"
       ]
     },
     {
@@ -1142,7 +1272,18 @@
         "furusato-tax-deduction-prefectural-prefecture",
         "local-bonds-prefecture",
         "business-tax",
-        "independent-revenue-prefecture"
+        "independent-revenue-prefecture",
+        "local-debt-current-ratio",
+        "general-revenue-ratio-pref-finance",
+        "public-bond-expenses-purpose-prefecture",
+        "sanitation-expenditure-ratio-pref-finance",
+        "commerce-industry-expenditure-ratio-pref-finance",
+        "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
+        "police-expenditure-ratio-pref-finance",
+        "avg-salary-all-prefecture",
+        "bonus-admin-prefecture",
+        "retirement-allowance-admin-prefecture",
+        "governor-salary-prefecture"
       ]
     },
     {
@@ -1162,7 +1303,8 @@
         "prefectural-auto-environment-tax-online-application-count",
         "prefectural-auto-environment-tax-application-count",
         "personnel-expenditure-ratio-pref-finance",
-        "prefectural-general-administration-staff"
+        "prefectural-general-administration-staff",
+        "opendata-adoption-rate-municipalities"
       ]
     },
     {
@@ -1194,7 +1336,8 @@
         "public-bath-count-per-100k",
         "barber-beauty-salon-count-per-100k",
         "cleaning-shop-count-per-100k",
-        "convenience-store-count-per-100k"
+        "convenience-store-count-per-100k",
+        "pachinko-shop-density-per-10k"
       ]
     },
     {
@@ -1219,7 +1362,16 @@
         "geriatric-health-facility-staff",
         "care-home-yogo-staff",
         "low-cost-care-home-staff",
-        "paid-nursing-home-staff"
+        "paid-nursing-home-staff",
+        "special-nursing-home-capacity",
+        "geriatric-health-facility-capacity",
+        "paid-nursing-home-capacity-per-1000-65plus",
+        "home-visit-care-office-count",
+        "home-visit-nursing-station-count",
+        "day-service-capacity",
+        "short-stay-care-capacity",
+        "elderly-care-employment-rate",
+        "nursing-care-consumption-expenditure"
       ]
     },
     {
@@ -1242,7 +1394,11 @@
         "food-manufacturing-establishments",
         "food-manufacturing-employees",
         "food-manufacturing-shipment-amount",
-        "factory-location-area-annual"
+        "factory-location-area-annual",
+        "manufacturing-value-added-ratio",
+        "factory-establishment-count",
+        "factory-industrial-park-rate",
+        "manufacturing-industry-annual-income"
       ]
     },
     {
@@ -1258,7 +1414,11 @@
         "artificial-forest-area",
         "natural-environment-conservation-area",
         "nature-park-area",
-        "national-quasi-national-park-visits"
+        "national-quasi-national-park-visits",
+        "national-park-area",
+        "quasi-national-park-area",
+        "prefectural-nature-park-area",
+        "major-lake-area"
       ]
     },
     {
@@ -1351,7 +1511,16 @@
         "five-year-residence-other-prefecture",
         "future-population",
         "future-population-change-rate-2050",
-        "sex-ratio-age-20-39"
+        "sex-ratio-age-20-39",
+        "census-population-change-rate-5y",
+        "moving-in-rate-japanese",
+        "moving-out-rate-japanese",
+        "net-migration-aged-20s",
+        "net-migration-aged-30s",
+        "net-migration-aged-0-14",
+        "net-migration-aged-65-plus",
+        "never-married-population-male",
+        "married-population-male"
       ]
     },
     {
@@ -1370,7 +1539,8 @@
         "port-inbound-ships",
         "port-ships-tonnage",
         "passenger-ship-transport",
-        "port-count"
+        "port-count",
+        "port-vehicle-ferry"
       ]
     },
     {
@@ -1388,7 +1558,17 @@
         "public-assistance-facility-capacity-per-1000",
         "protective-facility-capacity",
         "protective-facility-residents",
-        "protective-facility-staff"
+        "protective-facility-staff",
+        "elderly-on-public-assistance-per-1000-65plus",
+        "public-assistance-medical-beneficiaries-per-1000",
+        "public-assistance-nursing-beneficiaries-per-1000",
+        "public-assistance-housing-beneficiaries-per-1000",
+        "public-assistance-education-beneficiaries-per-1000",
+        "public-assistance-actual-households-sick-disabled",
+        "public-assistance-started-households",
+        "welfare-office-public-assistance-applications-per-1000-households",
+        "public-assistance-expenditure-ratio-pref-finance",
+        "elderly-public-assistance-recipients-age-65plus"
       ]
     },
     {
@@ -1406,7 +1586,8 @@
         "jr-freight-shipment",
         "commute-by-train",
         "train-commuter-pass-consumption-expenditure",
-        "train-fare-consumption-expenditure"
+        "train-fare-consumption-expenditure",
+        "train-student-pass-consumption-expenditure"
       ]
     },
     {
@@ -1446,7 +1627,9 @@
         "consumption-expenditure-multi-person-households-per-month",
         "current-liabilities-balance-multi-person-households-per-household",
         "avg-savings-rate-worker-households",
-        "cpi-change-rate-total"
+        "cpi-change-rate-total",
+        "cpi-change-rate-food",
+        "cpi-change-rate-utilities"
       ]
     },
     {
@@ -1477,7 +1660,12 @@
         "electricity-consumption-quantity",
         "gasoline-consumption-quantity",
         "electricity-generation-capacity",
-        "wind-power-capacity"
+        "wind-power-capacity",
+        "gasoline-sales-volume",
+        "greenhouse-gas-calculated-emissions",
+        "electricity-consumption-expenditure",
+        "city-gas-consumption-expenditure",
+        "propane-gas-consumption-expenditure"
       ]
     },
     {
@@ -1499,7 +1687,13 @@
         "automobile-related-group-consumption-expenditure",
         "bus-fare-consumption-expenditure",
         "taxi-driver-annual-income",
-        "bus-driver-annual-income"
+        "bus-driver-annual-income",
+        "bus-passenger-transport-persons-commercial",
+        "passenger-car-transport-persons-commercial",
+        "commute-by-bicycle",
+        "commute-on-foot",
+        "kei-car-count",
+        "monthly-parking-consumption-expenditure"
       ]
     },
     {
@@ -1517,7 +1711,11 @@
         "department-supermarket-count-per-100k",
         "convenience-store-count-commercial",
         "annual-sales-amount-per-establishment",
-        "annual-sales-amount-per-employee"
+        "annual-sales-amount-per-employee",
+        "food-store-count",
+        "non-store-retailer-count",
+        "convenience-store-sales",
+        "wholesale-annual-sales-amount"
       ]
     },
     {
@@ -1549,7 +1747,8 @@
         "traffic-accident-count-per-1000-km",
         "road-general-prefectural-length",
         "road-traffic-congestion",
-        "road-peak-travel-speed"
+        "road-peak-travel-speed",
+        "road-bridge-expenses-prefecture"
       ]
     },
     {
@@ -1611,7 +1810,13 @@
         "volunteer-firefighters",
         "volunteer-fire-corps-count",
         "volunteer-fire-corps-branch-count",
-        "ambulance-vehicle-count"
+        "ambulance-vehicle-count",
+        "traffic-accidents-party-a-age-75-plus-per-100k",
+        "snow-weather-traffic-accidents-per-100k",
+        "traffic-accident-casualties-elementary-pupils-7-12",
+        "domestic-violence-consultations-per-100k",
+        "building-fire-damage-amount-per-building-fire",
+        "elderly-driver-training-75plus"
       ]
     },
     {
@@ -1679,7 +1884,18 @@
         "junior-high-club-per100-volleyball",
         "golf-course-public",
         "private-sports-facility",
-        "sports-park-count-per-100km2"
+        "sports-park-count-per-100km2",
+        "health-checkup-exercise-habit-rate",
+        "sports-participation-rate-walking",
+        "sports-participation-rate-jogging",
+        "sports-participation-rate-gym-training",
+        "sports-participation-rate-yoga",
+        "sports-participation-rate-swimming",
+        "sports-participation-rate-baseball",
+        "sports-participation-rate-soccer",
+        "sports-participation-rate-tennis",
+        "sports-participation-rate-table-tennis",
+        "sports-participation-rate-badminton"
       ]
     },
     {
@@ -1707,7 +1923,16 @@
         "domestic-travel-consumption-by-destination",
         "inbound-travel-consumption-by-destination",
         "airport-count",
-        "jr-passenger-transport"
+        "jr-passenger-transport",
+        "total-guest-nights-out-of-prefecture",
+        "accommodation-capacity-utilization-rate",
+        "foreign-guest-nights-south-korea",
+        "foreign-guest-nights-china",
+        "foreign-guest-nights-taiwan",
+        "foreign-guest-nights-usa",
+        "onsen-annual-overnight-guest-count",
+        "onsen-source-count",
+        "travel-annual-participation-rate"
       ]
     },
     {
@@ -1720,7 +1945,8 @@
       "rankingKeys": [
         "tsunami-evacuation-building-count",
         "tsunami-evacuation-tower-count",
-        "individual-evacuation-plan-coverage-rate"
+        "individual-evacuation-plan-coverage-rate",
+        "low-elevation-population-ratio-5m"
       ]
     },
     {
@@ -1733,7 +1959,11 @@
       "rankingKeys": [
         "garbage-total-output",
         "waste-recycling-rate",
-        "garbage-final-disposal"
+        "garbage-final-disposal",
+        "waste-per-capita-per-day",
+        "waste-generated-group-collection",
+        "garbage-landfill-rate",
+        "final-disposal-site-remaining-capacity"
       ]
     },
     {
@@ -1754,7 +1984,8 @@
         "water-supply-annual-volume",
         "water-supply-capacity",
         "sewage-treatment-coverage-rate",
-        "sewerage-penetration-rate-2012on"
+        "sewerage-penetration-rate-2012on",
+        "water-sewer-consumption-expenditure"
       ]
     }
   ]

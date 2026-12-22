@@ -49,6 +49,26 @@ export const RETAIL_COMMERCE_SET: IndicatorSet = {
       "rankingKey": "annual-sales-amount-per-employee",
       "shortLabel": "商業の従業者1人あたり年間商品販売額",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "food-store-count",
+      "shortLabel": "飲食料品小売店数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "non-store-retailer-count",
+      "shortLabel": "無店舗小売の事業所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "convenience-store-sales",
+      "shortLabel": "コンビニ販売額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "wholesale-annual-sales-amount",
+      "shortLabel": "卸売業の年間販売額",
+      "role": "context"
     }
   ],
   "keywords": [

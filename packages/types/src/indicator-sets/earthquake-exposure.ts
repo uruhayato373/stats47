@@ -29,6 +29,11 @@ export const EARTHQUAKE_EXPOSURE_SET: IndicatorSet = {
       "rankingKey": "individual-evacuation-plan-coverage-rate",
       "shortLabel": "個別避難計画の作成率",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "dwellings-built-1970-or-earlier",
+      "shortLabel": "1970年以前の住宅数",
+      "role": "context"
     }
   ],
   "keywords": [

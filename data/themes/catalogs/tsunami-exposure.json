@@ -54,6 +54,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "low-elevation-population-ratio-5m",
+      "shortLabel": "海抜5m以下の人口割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国土数値情報（標高・傾斜度3次メッシュ、1kmメッシュ別将来推計人口）（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-G04-a.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "津波の備えが必要となる低い土地に住む人の割合が分かる。"
+      }
     }
   ],
   "charts": [],

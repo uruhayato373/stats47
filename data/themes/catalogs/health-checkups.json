@@ -214,6 +214,116 @@
       "rankingKey": "alcohol-sales-per-adult-wine",
       "shortLabel": "酒類販売数量（ワイン・成人1人）",
       "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-exercise-habit-rate",
+      "shortLabel": "運動習慣のある人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者のうち、週2日以上の運動を続けている人の割合が分かる。運動習慣は生活習慣の柱で、掲載済みの食事・喫煙・飲酒の指標では分からないため主要な列に置く。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-daily-activity-rate",
+      "shortLabel": "1日1時間以上歩く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者の日常の身体活動の状況が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-daily-drinking-rate",
+      "shortLabel": "毎日飲酒する人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "酒の販売数量では分からない、毎日飲む人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-daily-snacking-rate",
+      "shortLabel": "毎日間食をとる人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者が間食や甘い飲み物をとる習慣が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-fast-eating-rate",
+      "shortLabel": "食べる速度が速い人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者の食べ方の習慣が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-fast-walking-rate",
+      "shortLabel": "歩く速度が速い人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者が自分の歩く速さをどう答えているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-sufficient-sleep-rate",
+      "shortLabel": "睡眠で休養できる人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者のうち、睡眠で休養が取れていると答えた人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-weight-gain-10kg-rate",
+      "shortLabel": "体重が10kg以上増えた割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者のうち、20歳の頃から体重が大きく増えた人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-blood-pressure-medication-rate",
+      "shortLabel": "血圧の薬を使う人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "健診受診者のうち、血圧を下げる薬を使っている人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "health-checkup-consumption-expenditure",
+      "shortLabel": "人間ドック等の受診料支出",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が任意の健診にいくら支出しているかが分かる。"
+      }
     }
   ],
   "charts": [],

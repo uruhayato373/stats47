@@ -245,6 +245,105 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-cinema",
+      "shortLabel": "映画館鑑賞の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "映画館で映画を見た人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-popular-music",
+      "shortLabel": "ポピュラー音楽鑑賞率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "ポピュラー音楽を会場などで鑑賞した人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-japanese-music",
+      "shortLabel": "邦楽の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "邦楽に取り組む人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-chorus",
+      "shortLabel": "コーラス・声楽の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "合唱や声楽に取り組む人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-japanese-dance",
+      "shortLabel": "邦舞・おどりの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "邦舞やおどりに取り組む人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-western-dance",
+      "shortLabel": "洋舞・社交ダンス行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "洋舞や社交ダンスに取り組む人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-pottery",
+      "shortLabel": "陶芸・工芸の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "陶芸や工芸を制作する人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-participation-rate-writing",
+      "shortLabel": "詩歌・小説創作の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456573",
+        "surveyedAt": "2026-12-22",
+        "rationale": "詩・俳句・小説などを創作する人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "theater-music-hall",
+      "shortLabel": "劇場・音楽堂等数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "舞台芸術を鑑賞する施設がどれだけあるかが分かる。"
+      }
     }
   ],
   "charts": [],

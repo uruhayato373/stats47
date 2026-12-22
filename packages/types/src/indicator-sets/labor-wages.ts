@@ -109,6 +109,36 @@ export const LABOR_WAGES_SET: IndicatorSet = {
       "rankingKey": "female-scheduled-earnings",
       "shortLabel": "女性所定内給与額",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-university-male",
+      "shortLabel": "大卒男性の新卒賃金",
+      "role": "context"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-university-female",
+      "shortLabel": "大卒女性の新卒賃金",
+      "role": "context"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-male",
+      "shortLabel": "高卒男性の新卒賃金",
+      "role": "context"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-female",
+      "shortLabel": "高卒女性の新卒賃金",
+      "role": "context"
+    },
+    {
+      "rankingKey": "medical-welfare-industry-annual-income",
+      "shortLabel": "医療・福祉の平均年収",
+      "role": "context"
+    },
+    {
+      "rankingKey": "scheduled-working-hours-male",
+      "shortLabel": "所定内の労働時間（男性）",
+      "role": "context"
     }
   ],
   "keywords": [

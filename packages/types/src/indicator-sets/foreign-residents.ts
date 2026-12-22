@@ -69,6 +69,36 @@ export const FOREIGN_RESIDENTS_SET: IndicatorSet = {
       "rankingKey": "foreign-employing-establishment-count",
       "shortLabel": "外国人を雇用する事業所数",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "foreign-resident-population",
+      "shortLabel": "住民基本台帳の外国人数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "resident-foreigner-asia",
+      "shortLabel": "在留外国人(アジア)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "resident-foreigner-europe",
+      "shortLabel": "在留外国人(欧州)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "resident-foreigner-south-america",
+      "shortLabel": "在留外国人(南米)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "arrivals-from-abroad",
+      "shortLabel": "国外からの転入者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "departures-abroad",
+      "shortLabel": "国外への転出者数",
+      "role": "context"
     }
   ],
   "keywords": [

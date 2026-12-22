@@ -894,6 +894,194 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:local-debt-current-ratio-prefecture-gap",
           "kind": "blog"
         },
@@ -908,9 +1096,15 @@
         {
           "pageId": "ranking:local-debt-current-ratio",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "local-finance"
+      ]
     },
     {
       "metricKey": "local-government-final-consumption-expenditure-nominal-h27",
@@ -2577,15 +2771,209 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:healthcare",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:low-birthweight-rate-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "ranking:low-birthweight-rate-per-1000-births",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:healthcare",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "healthcare"
+      ]
     },
     {
       "metricKey": "low-cost-care-home-capacity",
@@ -2975,15 +3363,209 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:tsunami-exposure",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "geo:population-low-elevation",
           "kind": "geo"
         },
         {
           "pageId": "ranking:low-elevation-population-ratio-5m",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:tsunami-exposure",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "tsunami-exposure"
+      ]
     },
     {
       "metricKey": "lowest-monthly-mean-daily-min-temperature",
@@ -3858,15 +4440,209 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:shumai-consumption-expenditure-vs-main-household-ratio-main",
           "kind": "blog"
         },
         {
           "pageId": "ranking:main-household-ratio-main-earner-employee-commute-90min",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:geographic-access",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "geographic-access"
+      ]
     },
     {
       "metricKey": "main-households-census",
@@ -5788,6 +6564,194 @@
       ],
       "consumers": [
         {
+          "pageId": "area-theme:01000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:natural-environment",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:major-lake-area-prefecture-gap",
           "kind": "blog"
         },
@@ -5802,9 +6766,15 @@
         {
           "pageId": "ranking:major-lake-area",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:natural-environment",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "natural-environment"
+      ]
     },
     {
       "metricKey": "male-part-time-hourly-wage",

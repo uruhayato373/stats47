@@ -74,6 +74,26 @@ export const MANUFACTURING_SET: IndicatorSet = {
       "rankingKey": "factory-location-area-annual",
       "shortLabel": "工場立地敷地面積（年次）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "manufacturing-value-added-ratio",
+      "shortLabel": "製造業の付加価値率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "factory-establishment-count",
+      "shortLabel": "工場立地件数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "factory-industrial-park-rate",
+      "shortLabel": "工業団地内への立地率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "manufacturing-industry-annual-income",
+      "shortLabel": "製造業の平均年収",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -48,6 +48,10 @@ const chapterExtensionKeys = [
   // 消防の体制の実数。人口で割った値ではないので、分母の審査は要らない
   'fire-station-count', 'volunteer-firefighters', 'volunteer-fire-corps-count',
   'volunteer-fire-corps-branch-count', 'ambulance-vehicle-count',
+  // 詳細索引に足したもの。率は分母を subtitle に書いてあり、講習の受講者数と児童の死傷者数は実数
+  'traffic-accidents-party-a-age-75-plus-per-100k', 'snow-weather-traffic-accidents-per-100k',
+  'domestic-violence-consultations-per-100k', 'building-fire-damage-amount-per-building-fire',
+  'traffic-accident-casualties-elementary-pupils-7-12', 'elderly-driver-training-75plus',
 ];
 
 /** 人口・面積で割る選択肢だけ (series は割り算をしないので除く) */

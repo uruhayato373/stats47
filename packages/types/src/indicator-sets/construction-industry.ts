@@ -84,6 +84,11 @@ export const CONSTRUCTION_INDUSTRY_SET: IndicatorSet = {
       "rankingKey": "new-housing-starts",
       "shortLabel": "着工新設住宅戸数",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "started-building-construction-cost",
+      "shortLabel": "着工建築物の工事費予定額",
+      "role": "context"
     }
   ],
   "keywords": [

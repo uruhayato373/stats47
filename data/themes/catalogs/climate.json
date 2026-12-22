@@ -112,6 +112,17 @@
         "surveyedAt": "2026-09-09",
         "rationale": "熱中症救急搬送人員を既存テーマの独立章へ追加する。"
       }
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "shortLabel": "年平均相対湿度",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+        "surveyedAt": "2026-12-22",
+        "rationale": "気温や降水では分からない空気の湿り具合が分かる。"
+      }
     }
   ],
   "charts": [],

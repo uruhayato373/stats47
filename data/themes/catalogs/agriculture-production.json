@@ -187,6 +187,105 @@
         "readerQuestion": "採卵鶏（鶏卵生産）の飼養規模は都道府県ごとにどのように分布しているか。",
         "targetReaderOrDecision": "鶏卵生産の産地構造を分析する研究者・行政担当者。"
       }
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "shortLabel": "食料自給率(カロリー)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "農林水産省「都道府県別食料自給率」（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/zikyu_10.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "地域の食料供給をカロリーで見た自給の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "rice-harvest-volume",
+      "shortLabel": "水稲収穫量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "作物統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+        "surveyedAt": "2026-12-22",
+        "rationale": "稲作の生産量の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "rice-yield-per-10a",
+      "shortLabel": "水稲の10a当たり収量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "作物統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+        "surveyedAt": "2026-12-22",
+        "rationale": "水田10a当たりでどれだけの米が収穫されるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "land-productivity-per-ha",
+      "shortLabel": "耕地1ha当たり生産性",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010203",
+        "surveyedAt": "2026-12-22",
+        "rationale": "耕地面積に対してどれだけの生産額があるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "cultivated-land-area-paddy",
+      "shortLabel": "田の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "耕地のうち田がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "cultivated-land-area-field",
+      "shortLabel": "畑の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "耕地のうち畑がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "subsistence-farm-households",
+      "shortLabel": "自給的農家数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "販売を主としない農家がどれだけいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "agricultural-land-conversion-area",
+      "shortLabel": "農地の転用面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "農地が他の用途へどれだけ移されたかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets",
+      "shortLabel": "農産物直売所の販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "地域の直売所で農産物がどれだけ販売されているかが分かる。"
+      }
     }
   ],
   "charts": [],

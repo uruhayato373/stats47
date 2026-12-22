@@ -139,6 +139,72 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "bus-passenger-transport-persons-commercial",
+      "shortLabel": "営業用バスの輸送人員",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "バスが実際にどれだけの人を運んでいるかが分かる。掲載済みの指標は支出・通勤者数・事業者数で、利用の規模そのものが欠けているため主要な列に置く。"
+      }
+    },
+    {
+      "rankingKey": "passenger-car-transport-persons-commercial",
+      "shortLabel": "タクシー等の輸送人員",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "営業用の乗用車がどれだけの人を運んでいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "commute-by-bicycle",
+      "shortLabel": "自転車の通勤・通学者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "車や公共交通のほかに、自転車で通う人の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "commute-on-foot",
+      "shortLabel": "徒歩の通勤・通学者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "乗り物を使わずに歩いて通う人の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "kei-car-count",
+      "shortLabel": "軽自動車等の台数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "車への依存のうち、軽自動車がどれだけ使われているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "monthly-parking-consumption-expenditure",
+      "shortLabel": "月極駐車場代の支出",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が車の置き場所にいくら支出しているかが分かる。"
+      }
     }
   ],
   "charts": [],

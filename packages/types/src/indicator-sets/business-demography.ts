@@ -64,6 +64,16 @@ export const BUSINESS_DEMOGRAPHY_SET: IndicatorSet = {
       "rankingKey": "employee-ratio-1-4-employee-establishments-private",
       "shortLabel": "1〜4人事業所の従業者割合",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "establishment-ratio-300plus-employees-private",
+      "shortLabel": "300人以上の事業所割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "employee-ratio-300plus-employee-establishments-private",
+      "shortLabel": "300人以上の従業者割合",
+      "role": "context"
     }
   ],
   "keywords": [

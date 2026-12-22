@@ -356,15 +356,209 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:business-demography",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:business-demography",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:small-business-dominance-map",
           "kind": "blog"
         },
         {
           "pageId": "ranking:establishment-ratio-300plus-employees-private",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:business-demography",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "business-demography"
+      ]
     },
     {
       "metricKey": "establishment-ratio-5-9-employees-private",
@@ -2311,11 +2505,205 @@
       ],
       "consumers": [
         {
+          "pageId": "area-theme:01000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "ranking:factory-establishment-count",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:manufacturing",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "manufacturing"
+      ]
     },
     {
       "metricKey": "factory-industrial-park-rate",
@@ -2340,11 +2728,205 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "area-theme:01000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:manufacturing",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "ranking:factory-industrial-park-rate",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:manufacturing",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "manufacturing"
+      ]
     },
     {
       "metricKey": "factory-location-area-annual",
@@ -4248,6 +4830,194 @@
       ],
       "consumers": [
         {
+          "pageId": "area-theme:01000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
           "pageId": "blog:final-disposal-site-remaining-capacity-prefecture-gap",
           "kind": "blog"
         },
@@ -4262,9 +5032,15 @@
         {
           "pageId": "ranking:final-disposal-site-remaining-capacity",
           "kind": "ranking"
+        },
+        {
+          "pageId": "theme:waste-recycling",
+          "kind": "theme"
         }
       ],
-      "themes": []
+      "themes": [
+        "waste-recycling"
+      ]
     },
     {
       "metricKey": "final-education-elementary-junior-high-ratio",

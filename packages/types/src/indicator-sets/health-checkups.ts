@@ -109,6 +109,56 @@ export const HEALTH_CHECKUPS_SET: IndicatorSet = {
       "rankingKey": "alcohol-sales-per-adult-wine",
       "shortLabel": "酒類販売数量（ワイン・成人1人）",
       "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-exercise-habit-rate",
+      "shortLabel": "運動習慣のある人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-daily-activity-rate",
+      "shortLabel": "1日1時間以上歩く人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-daily-drinking-rate",
+      "shortLabel": "毎日飲酒する人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-daily-snacking-rate",
+      "shortLabel": "毎日間食をとる人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-fast-eating-rate",
+      "shortLabel": "食べる速度が速い人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-fast-walking-rate",
+      "shortLabel": "歩く速度が速い人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-sufficient-sleep-rate",
+      "shortLabel": "睡眠で休養できる人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-weight-gain-10kg-rate",
+      "shortLabel": "体重が10kg以上増えた割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-blood-pressure-medication-rate",
+      "shortLabel": "血圧の薬を使う人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-consumption-expenditure",
+      "shortLabel": "人間ドック等の受診料支出",
+      "role": "context"
     }
   ],
   "keywords": [

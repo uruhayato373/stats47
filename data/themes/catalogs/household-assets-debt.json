@@ -124,6 +124,50 @@
       "rankingKey": "securities-balance",
       "shortLabel": "有価証券保有額",
       "role": "context"
+    },
+    {
+      "rankingKey": "housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "shortLabel": "住宅・土地の負債残高",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010112",
+        "surveyedAt": "2026-12-22",
+        "rationale": "二人以上世帯が住宅・土地のために抱える負債の金額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "land-house-debt-repayment-worker-households",
+      "shortLabel": "住宅ローンの返済額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010112",
+        "surveyedAt": "2026-12-22",
+        "rationale": "勤労者世帯が土地・住宅の借金を毎月いくら返しているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-increase-rate-deposits-worker-households",
+      "shortLabel": "預貯金の純増率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010212",
+        "surveyedAt": "2026-12-22",
+        "rationale": "勤労者世帯が可処分所得のうちどれだけを預貯金の積み増しに回したかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-decrease-rate-land-house-loans-worker-households",
+      "shortLabel": "住宅ローンの純減率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010212",
+        "surveyedAt": "2026-12-22",
+        "rationale": "勤労者世帯が可処分所得のうちどれだけを住宅・土地の借金の減少に充てたかが分かる。"
+      }
     }
   ],
   "charts": [],

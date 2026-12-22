@@ -114,6 +114,31 @@ export const REGIONAL_ENERGY_SET: IndicatorSet = {
       "rankingKey": "wind-power-capacity",
       "shortLabel": "風力発電導入量(設備容量)",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "gasoline-sales-volume",
+      "shortLabel": "ガソリン販売量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "greenhouse-gas-calculated-emissions",
+      "shortLabel": "大口事業者の温室効果ガス",
+      "role": "context"
+    },
+    {
+      "rankingKey": "electricity-consumption-expenditure",
+      "shortLabel": "世帯の電気代",
+      "role": "context"
+    },
+    {
+      "rankingKey": "city-gas-consumption-expenditure",
+      "shortLabel": "世帯の都市ガス代",
+      "role": "context"
+    },
+    {
+      "rankingKey": "propane-gas-consumption-expenditure",
+      "shortLabel": "世帯のプロパンガス代",
+      "role": "context"
     }
   ],
   "keywords": [

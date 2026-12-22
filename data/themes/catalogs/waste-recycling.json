@@ -37,6 +37,50 @@
         "surveyedAt": "2026-09-09",
         "rationale": "排出量とは異なる処理段階の量として、合計や補数を作らず比較する。"
       }
+    },
+    {
+      "rankingKey": "waste-per-capita-per-day",
+      "shortLabel": "1人1日当たりのごみ量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "人口の大きさに左右されないごみの出し方の水準が分かる。掲載済みの排出量は総量で、量の水準を比べる指標が欠けているため主要な列に置く。"
+      }
+    },
+    {
+      "rankingKey": "waste-generated-group-collection",
+      "shortLabel": "ごみの集団回収量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住民団体などの集団回収で資源になる量が分かる。"
+      }
+    },
+    {
+      "rankingKey": "garbage-landfill-rate",
+      "shortLabel": "ごみの埋立率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "出たごみのうち埋め立てに回る割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "final-disposal-site-remaining-capacity",
+      "shortLabel": "最終処分場の残余容量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "今後埋め立てられる量がどれだけ残っているかが分かる。"
+      }
     }
   ],
   "charts": [],

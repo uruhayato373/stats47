@@ -64,6 +64,50 @@
         "surveyedAt": "2026-09-09",
         "rationale": "国立・国定公園の年間延べ利用者数を都道府県別の実値として比較する。"
       }
+    },
+    {
+      "rankingKey": "national-park-area",
+      "shortLabel": "国立公園の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自然公園のうち国立公園がどれだけを占めるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "quasi-national-park-area",
+      "shortLabel": "国定公園の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自然公園のうち国定公園がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "prefectural-nature-park-area",
+      "shortLabel": "県立自然公園の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+        "surveyedAt": "2026-12-22",
+        "rationale": "都道府県が指定する自然公園の広さが分かる。"
+      }
+    },
+    {
+      "rankingKey": "major-lake-area",
+      "shortLabel": "主要湖沼の面積",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+        "surveyedAt": "2026-12-22",
+        "rationale": "森林以外の自然の要素である湖沼の広さが分かる。"
+      }
     }
   ],
   "charts": [],
