@@ -1,0 +1,25 @@
+{
+  "kind": "scatter",
+  "xKey": "manufacturing-employees",
+  "yKey": "manufacturing-shipment-amount",
+  "year": "2024",
+  "xSource": "r2:app/ranking/manufacturing-employees/values.json",
+  "ySource": "r2:app/ranking/manufacturing-shipment-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug manufacturing-productivity --keys manufacturing-employees,manufacturing-shipment-amount --data-name chart1-bar-shipment-employees",
+  "note": "従業者数は2025年があるが、出荷額は2024年が最新のため、両方そろう2024年で描く。2指標を1枚で示すため棒グラフから散布図に変えた。2020年以降は調査が年により切り替わる。",
+  "fetchedAt": "2026-12-22T11:00:24.088Z",
+  "axes": {
+    "x": {
+      "metricKey": "manufacturing-employees",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-shipment-amount",
+      "year": "2024年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": 0.9593670479795366,
+  "pointCount": 47
+}

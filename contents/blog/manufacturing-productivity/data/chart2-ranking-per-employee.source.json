@@ -1,0 +1,12 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-shipment-amount-per-employee",
+  "year": "2023",
+  "unit": "万円",
+  "label": "従業者1人当たり製造品出荷額等",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/manufacturing-shipment-amount-per-employee/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug manufacturing-productivity --keys manufacturing-shipment-amount-per-employee --data-name chart2-ranking-per-employee",
+  "note": "公式指標 (社会・人口統計体系) の最新年。出荷額の総額より1年遅い。",
+  "fetchedAt": "2026-12-22T11:00:24.179Z"
+}

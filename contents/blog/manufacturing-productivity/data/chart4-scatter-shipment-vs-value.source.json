@@ -1,0 +1,38 @@
+{
+  "kind": "calculated",
+  "xKey": "calculated",
+  "yKey": "manufacturing-industry-added-value",
+  "year": "2024",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "role": "numerator"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "role": "denominator"
+    }
+  ],
+  "formula": "x = (製造品出荷額[百万円] * 1e6 / 従業者数[人]) / 10000 [万円/人] (小数第2位)、y = 製造業付加価値額[百万円]。すべて2024年",
+  "otherAxisSource": "r2:app/ranking/manufacturing-industry-added-value/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.560Z",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 0.913
+  },
+  "restore": "R2 の manufacturing-shipment-amount・manufacturing-employees・manufacturing-industry-added-value の yearCode=2024 を areaCode で join して formula で計算する",
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "metricKey": "manufacturing-industry-added-value",
+      "year": "2024年",
+      "proof": "values"
+    }
+  },
+  "note": "3指標がそろう2024年で描く。出荷額は全事業所、付加価値額は従業者4人以上の事業所が対象 (指標の定義)。2020年以降は調査が年により切り替わる。",
+  "pearsonR": 0.4118662483186579,
+  "pointCount": 47
+}
