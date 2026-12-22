@@ -81,6 +81,14 @@ describe("buildArticleMaterials", () => {
     expect(buildArticleMaterials([metric({ rows })])).toContain("1位と最下位の差: 0.2円");
   });
 
+  it("長い小数の差は小数第2位までにする", () => {
+    const rows = [
+      { rank: 1, areaName: "東京都", value: 77.0738461538 },
+      { rank: 2, areaName: "大阪府", value: 71.0521792901 },
+    ];
+    expect(buildArticleMaterials([metric({ rows, unit: "％" })])).toContain("1位と最下位の差: 6.02ポイント");
+  });
+
   it("2 指標なら両方の上位に入る県と順位の開きを足す", () => {
     const second = metric({
       readerLabel: "第2指標",

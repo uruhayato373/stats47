@@ -18,6 +18,8 @@ import type { GroundTruthMetric, GroundTruthRow } from "./prompts/blog-article-p
 
 /** 上位・下位の内訳を数える県の数 */
 const EDGE_SIZE = 10;
+/** 差・中央値の小数の上限。原典の割り算の桁のまま渡すと「6.021666863736201 ポイント」が本文に出る */
+const MAX_DECIMALS = 2;
 /** 2 指標の順位の開きを出す県の数 */
 const PAIR_GAP_COUNT = 3;
 
@@ -88,7 +90,7 @@ function metricMaterials(metric: GroundTruthMetric, heading: string): string {
   const rows = byRank(metric.rows);
   if (rows.length < 2) return "";
   const { unit } = metric;
-  const decimals = Math.max(...rows.map((r) => decimalsOf(r.value)));
+  const decimals = Math.min(MAX_DECIMALS, Math.max(...rows.map((r) => decimalsOf(r.value))));
   const first = rows[0];
   const second = rows[1];
   const last = rows[rows.length - 1];
@@ -103,7 +105,7 @@ function metricMaterials(metric: GroundTruthMetric, heading: string): string {
   if (ratio !== null) lines.push(`- 1位は最下位の ${ratio.toFixed(2)} 倍`);
   lines.push(
     `- 1位と2位の差: ${formatComputed(first.value - second.value, decimals, differenceUnit(unit))} (2位は${formatRow(second, unit)})`,
-    `- 中央値: ${formatComputed(medianOf(rows), decimals + 1, unit)}`,
+    `- 中央値: ${formatComputed(medianOf(rows), Math.min(MAX_DECIMALS, decimals + 1), unit)}`,
   );
   const tied = new Map<number, string[]>();
   for (const row of rows) tied.set(row.rank, [...(tied.get(row.rank) ?? []), row.areaName]);
