@@ -886,7 +886,7 @@
       "description": "一般病院・一般診療所・一般病院の病床・医療施設に従事する医師を、人口10万人当たりで比べます。病院・診療所・病床は2023年まで、医師は2022年までの値です。",
       "metricGroupKeys": [
         "supply-1",
-        "supply-2"
+        "supply-7"
       ]
     },
     {
@@ -915,7 +915,7 @@
       "description": "分娩を扱う施設は2023年、総合周産期母子医療センターは2026年の値です。施設の数は総数なので、人口の多い県ほど大きくなります。新生児死亡率は、出生数の少ない県では年ごとに大きく上下します。",
       "metricGroupKeys": [
         "perinatal-and-pediatric-care-1",
-        "perinatal-and-pediatric-care-2"
+        "perinatal-and-pediatric-care-7"
       ]
     },
     {
@@ -924,8 +924,8 @@
       "concern": "うつ病などの心の不調や自殺が、自分の県でどれくらいあるのか知りたい。",
       "description": "気分障害の外来受療率は2023年の患者調査で、受診した人をもとにした値です。K6が10点以上の割合は2025年の国民生活基礎調査の回答から求めた値で、病気と診断された人の割合ではありません。自殺率は2009年から2023年までの値です。",
       "metricGroupKeys": [
-        "mental-health-support-1",
-        "mental-health-support-2"
+        "mental-health-support-7",
+        "mental-health-support-8"
       ]
     }
   ],
@@ -944,7 +944,7 @@
       ]
     },
     {
-      "key": "supply-2",
+      "key": "supply-7",
       "title": "医療施設に従事する医師数（人口10万人当たり）",
       "rankingKeys": [
         "physicians-in-medical-facilities-per-100k"
@@ -1005,7 +1005,7 @@
       "view": "tiles"
     },
     {
-      "key": "perinatal-and-pediatric-care-2",
+      "key": "perinatal-and-pediatric-care-7",
       "title": "新生児死亡率",
       "rankingKeys": [
         "neonatal-mortality-rate-per-1000-births"
@@ -1015,7 +1015,7 @@
       ]
     },
     {
-      "key": "mental-health-support-1",
+      "key": "mental-health-support-7",
       "title": "気分障害の受療とこころの状態",
       "rankingKeys": [
         "treatment-rate-mood-disorder-outpatient",
@@ -1027,7 +1027,7 @@
       "view": "tiles"
     },
     {
-      "key": "mental-health-support-2",
+      "key": "mental-health-support-8",
       "title": "自殺率",
       "rankingKeys": [
         "suicide-rate-per-100k"

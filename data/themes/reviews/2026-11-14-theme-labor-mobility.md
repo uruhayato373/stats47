@@ -60,7 +60,7 @@ tags: [theme-catalog, proposal, theme-page-review]
 | 2 | `turnover` | 仕事を辞める人・変える人・変えたい人はどれくらいいるか | 離職率・転職率・就業異動率 (推移 1 枚)、非正規雇用者の転職希望割合 (2022 年・数値 1 枚) |
 | 3 | `family-and-employment-form` (新) | 共働きの世帯や非正規雇用で働く人は、どれくらいいるか | 共働き世帯割合 (推移 1 枚)、非正規雇用率 (2022 年・数値 1 枚) |
 | 4 | `working-hours-and-flexible-work` | 長時間労働が少なく、テレワークができる働き方か | 月間平均実労働時間 (男性・女性)・週 60 時間以上の雇用者割合・テレワーク率 (数値 1 枚・いまのまま) |
-| 5 | `regional-commute` (`work-style` を改題) | 地元で働けるか、市区町村の外へ通勤しているか | 昼夜間人口比率・他市区町村への通勤者比率 (推移 1 枚)、埋め込み `commute-flow` (図 1) |
+| 5 | `work-style` (`work-style` を改題) | 地元で働けるか、市区町村の外へ通勤しているか | 昼夜間人口比率・他市区町村への通勤者比率 (推移 1 枚)、埋め込み `commute-flow` (図 1) |
 
 章 3 の key はカタログの既存の key に合わせて実装時に決める (案の名前)。章 1 は検索語の多い失業率を先頭の指標にする。
 
@@ -123,7 +123,7 @@ tags: [theme-catalog, proposal, theme-page-review]
 
 ## 実装の記録 (2026-12-22)
 
-- 5 章の案のとおりカタログを手で直した。章 3 の key は `family-and-employment-form`、通勤の章の key は `work-style` から `regional-commute` に変えた。
+- 5 章の案のとおりカタログを手で直した。章 3 の key は `family-and-employment-form`、通勤の章の key は `work-style` から `work-style` に変えた。
 - 追加した共働き世帯割合の選定根拠は、`selection-backfill.mjs apply` の引用照合を通して書いた。
 - テスト `expansion-semantics.test.ts` の「カードに出る指標」から、外した非正規の 2 指標 (総数・継続就業希望割合) を除き、共働き世帯割合を足した。
 - 検証 (2026-12-22): `validate:catalog` error 0 (警告は 238 から 237。3 テーマの新しい警告は無し)、`generate:catalog --check`・件数の基準・依存ミラー・調査の分類・内訳の台帳・`metrics:check`・`content:check`、`packages/data-configs` の vitest 1593 件、`apps/web` の theme 関係と `src/__tests__` の vitest 780 件、`theme:quality:test`、品質警告の上限 (`--base origin/main`)、`data-configs`・`types`・`apps/web` の型検査が通った。
