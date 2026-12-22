@@ -30,6 +30,7 @@ main への push は `deploy-workers.yml` の `scope` job が差分から判定�
 - skip でも workflow は success で終わるので、`workflow_run` で続く Post-Deploy Smoke などは動く。
 - 一覧へ足す前に、Worker の build の import と Deploy job の生成工程が読まないことを確かめる。Worker は実行時に git のファイルを読めない。
 - 指標の入力を変えていない PR は Build Check の指標生成 (実測 4.2 分) を省く。判定は同じファイルの `needsMetricMetadata`。
+- 効果の実測 (2026-12-22・CI-LEAD-TIME-01): 本番に関係しない push の Deploy job の skip は run 48940726219 (12-12)、本番に効く push は 11-13〜21 の 4 回すべて Deploy 成功。PR の Build Check は指標生成なしで中央値 6.35 分 (3 件)・ありで 11.3 分。PR 検査の cancel は 69/135=51% (前は 21/34=62%) で、うち 38 件は Static Gates の失敗による自動停止。
 
 ### 手順を足す前に削る
 
