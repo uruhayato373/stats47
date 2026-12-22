@@ -124,6 +124,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 12/22 行7は終わり: A31a の全国 1,814/1,815 区画を閲覧のみで R2 へ配信し照合済み (apply run 51000201760)。残る1件 (07_20) は公式 ZIP の破損で、国交省が差し替えたら同じ手順で足す。画面に出るのは次のリリース。オーナーが会話で「明日のリリースで本番に反映して」と承認 (12/23・1回)。版24の削除は 12/29 10:30 JST に予約済み (stats47-geo-v24-delete-once-20261229)
 - **観測 (2026-12-22)** 12/22 訂正: 行7の残り1件 (A31a 07_20 福島県のその他の河川) も配信した。壊れていたのは公式の GeoJSON 版だけで、同じ版のシェープ形式 (A31a-24_07_20_SHP.zip) は正常。旧ファイルと 8,993 地物の並び・属性が一致し、河川名の文字化けも直した。CI 試行 run 51009893146・配信 run 51012053123 成功、R2 照合 ok=1815 missing=0 mismatch=0、手元390px幅で描画確認。国交省の差し替え待ちは不要。本番反映は 12/23 11:00 JST に予約済み (stats47-release-a31a-once-20261223)
 - **観測 (2026-12-22)** 2026-12-22 GIS 記事の集計中に見つけた 2 件。(1) バス停留所 P11-22 は喜界町・久米島町など 98 市区町村で域内の停留所が 0 件。バスが無いのか収録漏れかを原典から区別できないので、P11 を使うページに欠けの注記を足す (一覧は contents/blog/geo-car-free-elderly/data/evidence/summary.json)。(2) 公開中の app/geo/data-catalog/items.json は N02・A31b の出典ページが版 25 なのに 2024 年版を指し、mesh500r6 の許諾区分が git の台帳 (cc-by-4.0) と違って commercial-ok になっている
+- **観測 (2026-12-22)** 2026-12-22: GIS の記事5本に、入力から集計までの流れを示す図が無い (文章で補った)。geo-analysis-standards の lineage を図で示すかは、公開後の改稿で決める。
 
 ### [MEMBERSHIP-LAUNCH-01] 公務員×AI の note メンバーシップを作り、商品を設計する
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1472,6 +1473,7 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19 週次監査 blog-remediation の chart-axes が 0 → 4。公開中の散布図 4 枚に source.json の axes が無い (fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter・manufacturing-strength-factory-size/workforce-productivity-scatter・vacant-houses-population-decline の population-vs-abandoned-vacancy-scatter と population-vs-rental-vacancy-scatter)。ほかに low-birthweight-rate-prefecture-gap の時系列の図 1 枚が指標の今の値と違う。直すには generate-article-charts で作り直して R2 の記事データを上書きする (承認が要る)。再現: npx tsx .claude/scripts/blog/audit-chart-axes.ts
 - **観測 (2026-12-22)** 2026-12-22 図の年の更新 (refresh-chart-year) で見つけた穴: (1) 図の source.json の rankingKey が本文・alt の指標と違っても止まらない (中華そばの図が生うどん・そば、労働生産性の図が出荷額の総額。2本とも修正済み)。alt と label の照合を quality-gate に足す。(2) 取り直した値の unit が元の data の unit と違っても元の unit を残す (実収入が 80,398万円 と表示。修正済み)。rebuildChartData で unit の不一致を止める。(3) 本文に残る「[仮説]」「実データ」「data」と、書き手向けの制約文を gate が検出しない
 - **観測 (2026-12-22)** 2026-12-22 本文の機械検査 STATS_TABLE_UNVERIFIED が、e-Gov の法令 URL の番号 (laws.e-gov.go.jp/law/333CO0000000189) の数字10桁を統計表 ID と取り違えて止める。geo-school-distance-children は法令へのリンクを外して回避した。URL の中の番号を対象から外す
+- **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
