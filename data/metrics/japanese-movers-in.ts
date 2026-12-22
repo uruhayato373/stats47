@@ -46,6 +46,16 @@ export const japaneseMoversIn: MetricConfig = {
         "unit": "人/100km²",
         "decimalPlaces": 2,
       },
+      {
+        "type": "series",
+        "metric": "japanese-movers-in-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "japanese-movers-in-female",
+        "label": "女性",
+      },
     ],
   },
   "isActive": true,

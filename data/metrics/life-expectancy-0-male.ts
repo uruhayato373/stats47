@@ -43,6 +43,18 @@ export const lifeExpectancy0Male: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "life-expectancy-0-male-age-40",
+        "label": "40歳時点",
+      },
+      {
+        "type": "series",
+        "metric": "life-expectancy-0-male-age-60",
+        "label": "60歳時点",
+      },
+    ],
   },
   "isActive": true,
 };

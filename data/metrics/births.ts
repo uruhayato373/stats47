@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const births: MetricConfig = {
   "key": "births",
   "title": "出生数",
+  "subtitle": "総数",
   "description": "人口動態統計で把握した、1年間に出生した子の数です。",
   "unit": "人",
   "category": "population",
@@ -44,6 +45,16 @@ export const births: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
+      },
+      {
+        "type": "series",
+        "metric": "births-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "births-female",
+        "label": "女性",
       },
     ],
   },

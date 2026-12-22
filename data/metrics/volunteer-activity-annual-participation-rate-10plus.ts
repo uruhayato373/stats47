@@ -39,6 +39,73 @@ export const volunteerActivityAnnualParticipationRate10plus: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-health",
+        "label": "健康や医療サービス",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-elderly",
+        "label": "高齢者を対象",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-disability",
+        "label": "障害者を対象",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-children",
+        "label": "子供を対象",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-sports-culture",
+        "label": "スポーツ・文化・芸術・学術",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-community",
+        "label": "まちづくり",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-safety",
+        "label": "安全な生活",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-environment",
+        "label": "自然や環境",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-disaster",
+        "label": "災害",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-other",
+        "label": "その他",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-participation-rate-international",
+        "label": "国際協力",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-activity-annual-participation-rate-10plus-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "volunteer-activity-annual-participation-rate-10plus-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

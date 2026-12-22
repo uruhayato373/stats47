@@ -47,7 +47,12 @@ export const kindergartenTeachersTeachingAssistant: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-teachers-teaching-assistant-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -47,7 +47,12 @@ export const kindergartenTeachersSchoolNurse: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-teachers-school-nurse-female",
+        "label": "女性",
+      },
     ]
   }
 };

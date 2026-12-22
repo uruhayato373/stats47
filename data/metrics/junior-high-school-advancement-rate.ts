@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const juniorHighSchoolAdvancementRate: MetricConfig = {
   "key": "junior-high-school-advancement-rate",
   "title": "中学校卒業者の進学率",
+  "subtitle": "男女計",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -32,6 +33,18 @@ export const juniorHighSchoolAdvancementRate: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "junior-high-school-advancement-rate-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "junior-high-school-advancement-rate-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

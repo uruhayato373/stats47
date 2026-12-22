@@ -41,7 +41,17 @@ export const elementarySchoolTeachers: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
-      }
+      },
+      {
+        "type": "series",
+        "metric": "elementary-school-teachers-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "elementary-school-teachers-female",
+        "label": "女性",
+      },
     ]
   },
   "isActive": true,

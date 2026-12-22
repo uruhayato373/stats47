@@ -1994,6 +1994,14 @@
       "published": true
     },
     {
+      "id": "ranking:overseas-travel-annual-participation-rate-10plus-female",
+      "kind": "ranking",
+      "key": "overseas-travel-annual-participation-rate-10plus-female",
+      "title": "海外旅行行動者率",
+      "href": "/ranking/overseas-travel-annual-participation-rate-10plus-female",
+      "published": false
+    },
+    {
       "id": "ranking:overseas-travel-annual-participation-rate-15plus",
       "kind": "ranking",
       "key": "overseas-travel-annual-participation-rate-15plus",
@@ -2938,6 +2946,54 @@
       "published": true
     },
     {
+      "id": "ranking:personal-care-avg-time-female",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-female",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-female-employed",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-female-nonworking",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-avg-time-male",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-male",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-male-employed",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "personal-care-avg-time-male-nonworking",
+      "title": "身の回りの用事の平均時間",
+      "href": "/ranking/personal-care-avg-time-male-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:personal-computer-consumption-expenditure",
       "kind": "ranking",
       "key": "personal-computer-consumption-expenditure",
@@ -3786,6 +3842,22 @@
       "published": true
     },
     {
+      "id": "ranking:population-15plus-employment-structure-survey-female",
+      "kind": "ranking",
+      "key": "population-15plus-employment-structure-survey-female",
+      "title": "15歳以上人口（就業構造基本調査結果）",
+      "href": "/ranking/population-15plus-employment-structure-survey-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-15plus-employment-structure-survey-male",
+      "kind": "ranking",
+      "key": "population-15plus-employment-structure-survey-male",
+      "title": "15歳以上人口（就業構造基本調査結果）",
+      "href": "/ranking/population-15plus-employment-structure-survey-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-0",
       "kind": "ranking",
       "key": "population-age-0",
@@ -3802,12 +3874,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-0-female",
+      "kind": "ranking",
+      "key": "population-age-0-female",
+      "title": "0歳人口",
+      "href": "/ranking/population-age-0-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-0-male",
+      "kind": "ranking",
+      "key": "population-age-0-male",
+      "title": "0歳人口",
+      "href": "/ranking/population-age-0-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-1",
       "kind": "ranking",
       "key": "population-age-1",
       "title": "1歳人口",
       "href": "/ranking/population-age-1",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-1-female",
+      "kind": "ranking",
+      "key": "population-age-1-female",
+      "title": "1歳人口",
+      "href": "/ranking/population-age-1-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-1-male",
+      "kind": "ranking",
+      "key": "population-age-1-male",
+      "title": "1歳人口",
+      "href": "/ranking/population-age-1-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-10",
@@ -3826,12 +3930,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-10-female",
+      "kind": "ranking",
+      "key": "population-age-10-female",
+      "title": "10歳人口",
+      "href": "/ranking/population-age-10-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-10-male",
+      "kind": "ranking",
+      "key": "population-age-10-male",
+      "title": "10歳人口",
+      "href": "/ranking/population-age-10-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-100plus",
       "kind": "ranking",
       "key": "population-age-100plus",
       "title": "100歳以上人口",
       "href": "/ranking/population-age-100plus",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-100plus-female",
+      "kind": "ranking",
+      "key": "population-age-100plus-female",
+      "title": "100歳以上人口",
+      "href": "/ranking/population-age-100plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-100plus-male",
+      "kind": "ranking",
+      "key": "population-age-100plus-male",
+      "title": "100歳以上人口",
+      "href": "/ranking/population-age-100plus-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-11",
@@ -3842,12 +3978,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-11-female",
+      "kind": "ranking",
+      "key": "population-age-11-female",
+      "title": "11歳人口",
+      "href": "/ranking/population-age-11-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-11-male",
+      "kind": "ranking",
+      "key": "population-age-11-male",
+      "title": "11歳人口",
+      "href": "/ranking/population-age-11-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-12",
       "kind": "ranking",
       "key": "population-age-12",
       "title": "12歳人口",
       "href": "/ranking/population-age-12",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-12-female",
+      "kind": "ranking",
+      "key": "population-age-12-female",
+      "title": "12歳人口",
+      "href": "/ranking/population-age-12-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-12-male",
+      "kind": "ranking",
+      "key": "population-age-12-male",
+      "title": "12歳人口",
+      "href": "/ranking/population-age-12-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-13",
@@ -3858,12 +4026,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-13-female",
+      "kind": "ranking",
+      "key": "population-age-13-female",
+      "title": "13歳人口",
+      "href": "/ranking/population-age-13-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-13-male",
+      "kind": "ranking",
+      "key": "population-age-13-male",
+      "title": "13歳人口",
+      "href": "/ranking/population-age-13-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-14",
       "kind": "ranking",
       "key": "population-age-14",
       "title": "14歳人口",
       "href": "/ranking/population-age-14",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-14-female",
+      "kind": "ranking",
+      "key": "population-age-14-female",
+      "title": "14歳人口",
+      "href": "/ranking/population-age-14-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-14-male",
+      "kind": "ranking",
+      "key": "population-age-14-male",
+      "title": "14歳人口",
+      "href": "/ranking/population-age-14-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-15",
@@ -3882,12 +4082,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-15-female",
+      "kind": "ranking",
+      "key": "population-age-15-female",
+      "title": "15歳人口",
+      "href": "/ranking/population-age-15-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-15-male",
+      "kind": "ranking",
+      "key": "population-age-15-male",
+      "title": "15歳人口",
+      "href": "/ranking/population-age-15-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-16",
       "kind": "ranking",
       "key": "population-age-16",
       "title": "16歳人口",
       "href": "/ranking/population-age-16",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-16-female",
+      "kind": "ranking",
+      "key": "population-age-16-female",
+      "title": "16歳人口",
+      "href": "/ranking/population-age-16-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-16-male",
+      "kind": "ranking",
+      "key": "population-age-16-male",
+      "title": "16歳人口",
+      "href": "/ranking/population-age-16-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-17",
@@ -3898,6 +4130,22 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-17-female",
+      "kind": "ranking",
+      "key": "population-age-17-female",
+      "title": "17歳人口",
+      "href": "/ranking/population-age-17-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-17-male",
+      "kind": "ranking",
+      "key": "population-age-17-male",
+      "title": "17歳人口",
+      "href": "/ranking/population-age-17-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-18",
       "kind": "ranking",
       "key": "population-age-18",
@@ -3906,12 +4154,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-18-female",
+      "kind": "ranking",
+      "key": "population-age-18-female",
+      "title": "18歳人口",
+      "href": "/ranking/population-age-18-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-18-male",
+      "kind": "ranking",
+      "key": "population-age-18-male",
+      "title": "18歳人口",
+      "href": "/ranking/population-age-18-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-2",
       "kind": "ranking",
       "key": "population-age-2",
       "title": "2歳人口",
       "href": "/ranking/population-age-2",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-2-female",
+      "kind": "ranking",
+      "key": "population-age-2-female",
+      "title": "2歳人口",
+      "href": "/ranking/population-age-2-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-2-male",
+      "kind": "ranking",
+      "key": "population-age-2-male",
+      "title": "2歳人口",
+      "href": "/ranking/population-age-2-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-20-24",
@@ -3994,6 +4274,22 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-6-female",
+      "kind": "ranking",
+      "key": "population-age-6-female",
+      "title": "6歳人口",
+      "href": "/ranking/population-age-6-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-6-male",
+      "kind": "ranking",
+      "key": "population-age-6-male",
+      "title": "6歳人口",
+      "href": "/ranking/population-age-6-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-60-64",
       "kind": "ranking",
       "key": "population-age-60-64",
@@ -4016,6 +4312,22 @@
       "title": "7歳人口",
       "href": "/ranking/population-age-7",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-7-female",
+      "kind": "ranking",
+      "key": "population-age-7-female",
+      "title": "7歳人口",
+      "href": "/ranking/population-age-7-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-7-male",
+      "kind": "ranking",
+      "key": "population-age-7-male",
+      "title": "7歳人口",
+      "href": "/ranking/population-age-7-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-70-74",
@@ -4042,12 +4354,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-8-female",
+      "kind": "ranking",
+      "key": "population-age-8-female",
+      "title": "8歳人口",
+      "href": "/ranking/population-age-8-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-8-male",
+      "kind": "ranking",
+      "key": "population-age-8-male",
+      "title": "8歳人口",
+      "href": "/ranking/population-age-8-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-80-84",
       "kind": "ranking",
       "key": "population-age-80-84",
       "title": "80～84歳人口",
       "href": "/ranking/population-age-80-84",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-80-84-female",
+      "kind": "ranking",
+      "key": "population-age-80-84-female",
+      "title": "80〜84歳人口",
+      "href": "/ranking/population-age-80-84-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-80-84-male",
+      "kind": "ranking",
+      "key": "population-age-80-84-male",
+      "title": "80〜84歳人口",
+      "href": "/ranking/population-age-80-84-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-85-89",
@@ -4058,12 +4402,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-85-89-female",
+      "kind": "ranking",
+      "key": "population-age-85-89-female",
+      "title": "85〜89歳人口",
+      "href": "/ranking/population-age-85-89-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-85-89-male",
+      "kind": "ranking",
+      "key": "population-age-85-89-male",
+      "title": "85〜89歳人口",
+      "href": "/ranking/population-age-85-89-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-9",
       "kind": "ranking",
       "key": "population-age-9",
       "title": "9歳人口",
       "href": "/ranking/population-age-9",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-9-female",
+      "kind": "ranking",
+      "key": "population-age-9-female",
+      "title": "9歳人口",
+      "href": "/ranking/population-age-9-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-9-male",
+      "kind": "ranking",
+      "key": "population-age-9-male",
+      "title": "9歳人口",
+      "href": "/ranking/population-age-9-male",
+      "published": false
     },
     {
       "id": "ranking:population-age-90-94",
@@ -4074,12 +4450,44 @@
       "published": true
     },
     {
+      "id": "ranking:population-age-90-94-female",
+      "kind": "ranking",
+      "key": "population-age-90-94-female",
+      "title": "90〜94歳人口",
+      "href": "/ranking/population-age-90-94-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-90-94-male",
+      "kind": "ranking",
+      "key": "population-age-90-94-male",
+      "title": "90〜94歳人口",
+      "href": "/ranking/population-age-90-94-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-age-95-99",
       "kind": "ranking",
       "key": "population-age-95-99",
       "title": "95～99歳人口",
       "href": "/ranking/population-age-95-99",
       "published": true
+    },
+    {
+      "id": "ranking:population-age-95-99-female",
+      "kind": "ranking",
+      "key": "population-age-95-99-female",
+      "title": "95〜99歳人口",
+      "href": "/ranking/population-age-95-99-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-age-95-99-male",
+      "kind": "ranking",
+      "key": "population-age-95-99-male",
+      "title": "95〜99歳人口",
+      "href": "/ranking/population-age-95-99-male",
+      "published": false
     },
     {
       "id": "ranking:population-aged-0-15",
@@ -5306,12 +5714,156 @@
       "published": true
     },
     {
+      "id": "ranking:primary-activity-avg-time-female-age-15-24",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-15-24",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-25-34",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-25-34",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-35-44",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-35-44",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-45-54",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-45-54",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-55-64",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-55-64",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-65-74",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-65-74",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-age-75plus",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-age-75plus",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-age-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-employed",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-female-nonworking",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-female-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:primary-activity-avg-time-male",
       "kind": "ranking",
       "key": "primary-activity-avg-time-male",
       "title": "1次活動の平均時間",
       "href": "/ranking/primary-activity-avg-time-male",
       "published": true
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-15-24",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-15-24",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-25-34",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-25-34",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-35-44",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-35-44",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-45-54",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-45-54",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-55-64",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-55-64",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-65-74",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-65-74",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-age-75plus",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-age-75plus",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-age-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-employed",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-activity-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "primary-activity-avg-time-male-nonworking",
+      "title": "1次活動の平均時間",
+      "href": "/ranking/primary-activity-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:primary-industry-employees-economic-census-basic",
@@ -5904,6 +6456,22 @@
       "title": "15～64歳人口割合",
       "href": "/ranking/production-age-population-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:production-age-population-ratio-female",
+      "kind": "ranking",
+      "key": "production-age-population-ratio-female",
+      "title": "15〜64歳人口割合",
+      "href": "/ranking/production-age-population-ratio-female",
+      "published": false
+    },
+    {
+      "id": "ranking:production-age-population-ratio-male",
+      "kind": "ranking",
+      "key": "production-age-population-ratio-male",
+      "title": "15〜64歳人口割合",
+      "href": "/ranking/production-age-population-ratio-male",
+      "published": false
     },
     {
       "id": "ranking:production-process-laborers-upto2005",
@@ -7370,12 +7938,44 @@
       "published": true
     },
     {
+      "id": "ranking:ratio-65-plus-female",
+      "kind": "ranking",
+      "key": "ratio-65-plus-female",
+      "title": "65歳以上人口割合",
+      "href": "/ranking/ratio-65-plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:ratio-65-plus-male",
+      "kind": "ranking",
+      "key": "ratio-65-plus-male",
+      "title": "65歳以上人口割合",
+      "href": "/ranking/ratio-65-plus-male",
+      "published": false
+    },
+    {
       "id": "ranking:ratio-never-married-15-plus",
       "kind": "ranking",
       "key": "ratio-never-married-15-plus",
       "title": "未婚者割合",
       "href": "/ranking/ratio-never-married-15-plus",
       "published": true
+    },
+    {
+      "id": "ranking:ratio-never-married-15-plus-female-age-20-24",
+      "kind": "ranking",
+      "key": "ratio-never-married-15-plus-female-age-20-24",
+      "title": "未婚者割合",
+      "href": "/ranking/ratio-never-married-15-plus-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:ratio-never-married-15-plus-male-age-20-24",
+      "kind": "ranking",
+      "key": "ratio-never-married-15-plus-male-age-20-24",
+      "title": "未婚者割合",
+      "href": "/ranking/ratio-never-married-15-plus-male-age-20-24",
+      "published": false
     },
     {
       "id": "ranking:ratio-of-general-households-to-national",
@@ -7962,12 +8562,44 @@
       "published": true
     },
     {
+      "id": "ranking:relaxation-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "relaxation-avg-time-female-employed",
+      "title": "休養・くつろぎの平均時間",
+      "href": "/ranking/relaxation-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:relaxation-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "relaxation-avg-time-female-nonworking",
+      "title": "休養・くつろぎの平均時間",
+      "href": "/ranking/relaxation-avg-time-female-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:relaxation-avg-time-male",
       "kind": "ranking",
       "key": "relaxation-avg-time-male",
       "title": "休養・くつろぎの平均時間",
       "href": "/ranking/relaxation-avg-time-male",
       "published": true
+    },
+    {
+      "id": "ranking:relaxation-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "relaxation-avg-time-male-employed",
+      "title": "休養・くつろぎの平均時間",
+      "href": "/ranking/relaxation-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:relaxation-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "relaxation-avg-time-male-nonworking",
+      "title": "休養・くつろぎの平均時間",
+      "href": "/ranking/relaxation-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:religious-believers-total",
@@ -9442,6 +10074,30 @@
       "published": true
     },
     {
+      "id": "ranking:scheduled-salary-male-female",
+      "kind": "ranking",
+      "key": "scheduled-salary-male-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-salary-male-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-working-hours-female",
+      "kind": "ranking",
+      "key": "scheduled-working-hours-female",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-working-hours-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-working-hours-male",
+      "kind": "ranking",
+      "key": "scheduled-working-hours-male",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-working-hours-male",
+      "published": false
+    },
+    {
       "id": "ranking:school-bag-consumption-expenditure",
       "kind": "ranking",
       "key": "school-bag-consumption-expenditure",
@@ -9496,6 +10152,54 @@
       "title": "小中学校教員の平均年収",
       "href": "/ranking/school-teacher-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-female",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-female",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-female-employed",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-female-nonworking",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-male",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-male",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-male-employed",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:schoolwork-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "schoolwork-avg-time-male-nonworking",
+      "title": "学業の平均時間",
+      "href": "/ranking/schoolwork-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:science-museum-count",
@@ -9704,6 +10408,134 @@
       "title": "2次活動の平均時間",
       "href": "/ranking/secondary-activity-avg-time-employed-male",
       "published": true
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-15-24",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-15-24",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-25-34",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-25-34",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-35-44",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-35-44",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-45-54",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-45-54",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-55-64",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-55-64",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-65-74",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-65-74",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-female-age-75plus",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-female-age-75plus",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-female-age-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-15-24",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-15-24",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-25-34",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-25-34",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-35-44",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-35-44",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-45-54",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-45-54",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-55-64",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-55-64",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-65-74",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-65-74",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-activity-avg-time-male-age-75plus",
+      "kind": "ranking",
+      "key": "secondary-activity-avg-time-male-age-75plus",
+      "title": "2次活動の平均時間",
+      "href": "/ranking/secondary-activity-avg-time-male-age-75plus",
+      "published": false
     },
     {
       "id": "ranking:secondary-activity-avg-time-unemployed-female",
@@ -9991,6 +10823,70 @@
       "key": "self-service-store-count-per-100k",
       "title": "セルフサービス事業所数",
       "href": "/ranking/self-service-store-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-annual-participation-rate",
+      "kind": "ranking",
+      "key": "self-study-annual-participation-rate",
+      "title": "学習・自己啓発・訓練行動者率",
+      "href": "/ranking/self-study-annual-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-annual-participation-rate-female",
+      "kind": "ranking",
+      "key": "self-study-annual-participation-rate-female",
+      "title": "学習・自己啓発・訓練行動者率",
+      "href": "/ranking/self-study-annual-participation-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-annual-participation-rate-male",
+      "kind": "ranking",
+      "key": "self-study-annual-participation-rate-male",
+      "title": "学習・自己啓発・訓練行動者率",
+      "href": "/ranking/self-study-annual-participation-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-avg-time-female",
+      "kind": "ranking",
+      "key": "self-study-avg-time-female",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）",
+      "href": "/ranking/self-study-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "self-study-avg-time-female-nonworking",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）",
+      "href": "/ranking/self-study-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-avg-time-male",
+      "kind": "ranking",
+      "key": "self-study-avg-time-male",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）",
+      "href": "/ranking/self-study-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "self-study-avg-time-male-employed",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）",
+      "href": "/ranking/self-study-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "self-study-avg-time-male-nonworking",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）",
+      "href": "/ranking/self-study-avg-time-male-nonworking",
       "published": false
     },
     {
@@ -10450,6 +11346,30 @@
       "published": true
     },
     {
+      "id": "ranking:shopping-avg-time-female",
+      "kind": "ranking",
+      "key": "shopping-avg-time-female",
+      "title": "買い物の平均時間",
+      "href": "/ranking/shopping-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:shopping-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "shopping-avg-time-female-employed",
+      "title": "買い物の平均時間",
+      "href": "/ranking/shopping-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:shopping-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "shopping-avg-time-male-employed",
+      "title": "買い物の平均時間",
+      "href": "/ranking/shopping-avg-time-male-employed",
+      "published": false
+    },
+    {
       "id": "ranking:short-stay-care-capacity",
       "kind": "ranking",
       "key": "short-stay-care-capacity",
@@ -10762,6 +11682,46 @@
       "published": true
     },
     {
+      "id": "ranking:single-father-households-age-15-24",
+      "kind": "ranking",
+      "key": "single-father-households-age-15-24",
+      "title": "父子世帯数",
+      "href": "/ranking/single-father-households-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:single-father-households-age-25-34",
+      "kind": "ranking",
+      "key": "single-father-households-age-25-34",
+      "title": "父子世帯数",
+      "href": "/ranking/single-father-households-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:single-father-households-age-35-44",
+      "kind": "ranking",
+      "key": "single-father-households-age-35-44",
+      "title": "父子世帯数",
+      "href": "/ranking/single-father-households-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:single-father-households-age-45-54",
+      "kind": "ranking",
+      "key": "single-father-households-age-45-54",
+      "title": "父子世帯数",
+      "href": "/ranking/single-father-households-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:single-father-households-age-55plus",
+      "kind": "ranking",
+      "key": "single-father-households-age-55plus",
+      "title": "父子世帯数",
+      "href": "/ranking/single-father-households-age-55plus",
+      "published": false
+    },
+    {
       "id": "ranking:single-household-members-with-65plus",
       "kind": "ranking",
       "key": "single-household-members-with-65plus",
@@ -10832,6 +11792,46 @@
       "title": "子供が3人以上の母子世帯数",
       "href": "/ranking/single-mother-households-3plus-children",
       "published": true
+    },
+    {
+      "id": "ranking:single-mother-households-age-15-24",
+      "kind": "ranking",
+      "key": "single-mother-households-age-15-24",
+      "title": "母子世帯数",
+      "href": "/ranking/single-mother-households-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:single-mother-households-age-25-34",
+      "kind": "ranking",
+      "key": "single-mother-households-age-25-34",
+      "title": "母子世帯数",
+      "href": "/ranking/single-mother-households-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:single-mother-households-age-35-44",
+      "kind": "ranking",
+      "key": "single-mother-households-age-35-44",
+      "title": "母子世帯数",
+      "href": "/ranking/single-mother-households-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:single-mother-households-age-45-54",
+      "kind": "ranking",
+      "key": "single-mother-households-age-45-54",
+      "title": "母子世帯数",
+      "href": "/ranking/single-mother-households-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:single-mother-households-age-55plus",
+      "kind": "ranking",
+      "key": "single-mother-households-age-55plus",
+      "title": "母子世帯数",
+      "href": "/ranking/single-mother-households-age-55plus",
+      "published": false
     },
     {
       "id": "ranking:single-mother-households-income-100to199",
@@ -11050,12 +12050,44 @@
       "published": true
     },
     {
+      "id": "ranking:sleep-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "sleep-avg-time-female-employed",
+      "title": "睡眠の平均時間",
+      "href": "/ranking/sleep-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:sleep-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "sleep-avg-time-female-nonworking",
+      "title": "睡眠の平均時間",
+      "href": "/ranking/sleep-avg-time-female-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:sleep-avg-time-male",
       "kind": "ranking",
       "key": "sleep-avg-time-male",
       "title": "睡眠の平均時間",
       "href": "/ranking/sleep-avg-time-male",
       "published": true
+    },
+    {
+      "id": "ranking:sleep-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "sleep-avg-time-male-employed",
+      "title": "睡眠の平均時間",
+      "href": "/ranking/sleep-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:sleep-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "sleep-avg-time-male-nonworking",
+      "title": "睡眠の平均時間",
+      "href": "/ranking/sleep-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:small-scale-farm-households",
@@ -11320,6 +12352,54 @@
       "title": "社会福祉施設従事者数",
       "href": "/ranking/social-welfare-facility-staff-count-fulltime",
       "published": true
+    },
+    {
+      "id": "ranking:socializing-avg-time-female",
+      "kind": "ranking",
+      "key": "socializing-avg-time-female",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:socializing-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "socializing-avg-time-female-employed",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:socializing-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "socializing-avg-time-female-nonworking",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:socializing-avg-time-male",
+      "kind": "ranking",
+      "key": "socializing-avg-time-male",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:socializing-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "socializing-avg-time-male-employed",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:socializing-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "socializing-avg-time-male-nonworking",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:software-engineer-annual-income",
@@ -11712,6 +12792,54 @@
       "title": "スポーツの年間行動者率",
       "href": "/ranking/sports-annual-participation-rate-10plus",
       "published": true
+    },
+    {
+      "id": "ranking:sports-annual-participation-rate-10plus-female",
+      "kind": "ranking",
+      "key": "sports-annual-participation-rate-10plus-female",
+      "title": "スポーツ行動者率",
+      "href": "/ranking/sports-annual-participation-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-participation-rate-10plus-male",
+      "kind": "ranking",
+      "key": "sports-annual-participation-rate-10plus-male",
+      "title": "スポーツ行動者率",
+      "href": "/ranking/sports-annual-participation-rate-10plus-male",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "sports-avg-time-female-nonworking",
+      "title": "スポーツの平均時間",
+      "href": "/ranking/sports-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-avg-time-male",
+      "kind": "ranking",
+      "key": "sports-avg-time-male",
+      "title": "スポーツの平均時間",
+      "href": "/ranking/sports-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "sports-avg-time-male-employed",
+      "title": "スポーツの平均時間",
+      "href": "/ranking/sports-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "sports-avg-time-male-nonworking",
+      "title": "スポーツの平均時間",
+      "href": "/ranking/sports-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:sports-club-fee-consumption-expenditure",
@@ -13018,6 +14146,134 @@
       "published": true
     },
     {
+      "id": "ranking:tertiary-activity-avg-time-female",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-15-24",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-15-24",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-25-34",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-25-34",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-35-44",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-35-44",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-45-54",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-45-54",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-55-64",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-55-64",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-65-74",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-65-74",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-female-age-75plus",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-female-age-75plus",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-female-age-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-15-24",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-15-24",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-15-24",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-25-34",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-25-34",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-25-34",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-35-44",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-35-44",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-35-44",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-45-54",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-45-54",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-45-54",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-55-64",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-55-64",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-55-64",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-65-74",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-65-74",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-65-74",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-activity-avg-time-male-age-75plus",
+      "kind": "ranking",
+      "key": "tertiary-activity-avg-time-male-age-75plus",
+      "title": "3次活動の平均時間",
+      "href": "/ranking/tertiary-activity-avg-time-male-age-75plus",
+      "published": false
+    },
+    {
       "id": "ranking:tertiary-activity-avg-time-unemployed-female",
       "kind": "ranking",
       "key": "tertiary-activity-avg-time-unemployed-female",
@@ -14314,6 +15570,30 @@
       "published": true
     },
     {
+      "id": "ranking:travel-annual-participation-rate",
+      "kind": "ranking",
+      "key": "travel-annual-participation-rate",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-annual-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-annual-participation-rate-female",
+      "kind": "ranking",
+      "key": "travel-annual-participation-rate-female",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-annual-participation-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-annual-participation-rate-male",
+      "kind": "ranking",
+      "key": "travel-annual-participation-rate-male",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-annual-participation-rate-male",
+      "published": false
+    },
+    {
       "id": "ranking:travel-bag-consumption-expenditure",
       "kind": "ranking",
       "key": "travel-bag-consumption-expenditure",
@@ -14330,12 +15610,76 @@
       "published": true
     },
     {
+      "id": "ranking:travel-excluding-commute-avg-time-female",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-female",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-excluding-commute-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-female-employed",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-excluding-commute-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-female-nonworking",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-excluding-commute-avg-time-male",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-male",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-excluding-commute-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-male-employed",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-excluding-commute-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "travel-excluding-commute-avg-time-male-nonworking",
+      "title": "移動の平均時間（通勤・通学を除く）",
+      "href": "/ranking/travel-excluding-commute-avg-time-male-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:travel-leisure-annual-participation-rate-10plus",
       "kind": "ranking",
       "key": "travel-leisure-annual-participation-rate-10plus",
       "title": "旅行・行楽の年間行動者率",
       "href": "/ranking/travel-leisure-annual-participation-rate-10plus",
       "published": true
+    },
+    {
+      "id": "ranking:travel-leisure-annual-participation-rate-10plus-female",
+      "kind": "ranking",
+      "key": "travel-leisure-annual-participation-rate-10plus-female",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-leisure-annual-participation-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-leisure-annual-participation-rate-10plus-male",
+      "kind": "ranking",
+      "key": "travel-leisure-annual-participation-rate-10plus-male",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-leisure-annual-participation-rate-10plus-male",
+      "published": false
     },
     {
       "id": "ranking:travel-leisure-annual-participation-rate-15plus",
@@ -14354,12 +15698,44 @@
       "published": true
     },
     {
+      "id": "ranking:travel-participation-rate-day-trip-female",
+      "kind": "ranking",
+      "key": "travel-participation-rate-day-trip-female",
+      "title": "行楽行動者率",
+      "href": "/ranking/travel-participation-rate-day-trip-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-day-trip-male",
+      "kind": "ranking",
+      "key": "travel-participation-rate-day-trip-male",
+      "title": "行楽行動者率",
+      "href": "/ranking/travel-participation-rate-day-trip-male",
+      "published": false
+    },
+    {
       "id": "ranking:travel-participation-rate-domestic",
       "kind": "ranking",
       "key": "travel-participation-rate-domestic",
       "title": "国内旅行の行動者率",
       "href": "/ranking/travel-participation-rate-domestic",
       "published": true
+    },
+    {
+      "id": "ranking:travel-participation-rate-domestic-female",
+      "kind": "ranking",
+      "key": "travel-participation-rate-domestic-female",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/travel-participation-rate-domestic-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-domestic-male",
+      "kind": "ranking",
+      "key": "travel-participation-rate-domestic-male",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/travel-participation-rate-domestic-male",
+      "published": false
     },
     {
       "id": "ranking:travel-participation-rate-domestic-tourism",
@@ -15082,6 +16458,22 @@
       "published": true
     },
     {
+      "id": "ranking:university-students-female",
+      "kind": "ranking",
+      "key": "university-students-female",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-female",
+      "published": false
+    },
+    {
+      "id": "ranking:university-students-male",
+      "kind": "ranking",
+      "key": "university-students-male",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-male",
+      "published": false
+    },
+    {
       "id": "ranking:university-students-national",
       "kind": "ranking",
       "key": "university-students-national",
@@ -15360,6 +16752,22 @@
       "title": "有業者数",
       "href": "/ranking/usual-workers-count",
       "published": true
+    },
+    {
+      "id": "ranking:usual-workers-count-female",
+      "kind": "ranking",
+      "key": "usual-workers-count-female",
+      "title": "有業者数",
+      "href": "/ranking/usual-workers-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:usual-workers-count-male",
+      "kind": "ranking",
+      "key": "usual-workers-count-male",
+      "title": "有業者数",
+      "href": "/ranking/usual-workers-count-male",
+      "published": false
     },
     {
       "id": "ranking:usual-workers-mainly-working",
@@ -15906,6 +17314,22 @@
       "published": true
     },
     {
+      "id": "ranking:volunteer-activity-annual-participation-rate-10plus-female",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-10plus-female",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-annual-participation-rate-10plus-male",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-10plus-male",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-10plus-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-activity-annual-participation-rate-15plus",
       "kind": "ranking",
       "key": "volunteer-activity-annual-participation-rate-15plus",
@@ -15943,6 +17367,94 @@
       "key": "volunteer-firefighters",
       "title": "消防団員数",
       "href": "/ranking/volunteer-firefighters",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children",
+      "title": "子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community",
+      "title": "まちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disability",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disability",
+      "title": "障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disability",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster",
+      "title": "災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly",
+      "title": "高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-environment",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-environment",
+      "title": "自然や環境を守るためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-environment",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health",
+      "title": "健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-international",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other",
+      "title": "その他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safety",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safety",
+      "title": "安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safety",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture",
+      "title": "スポーツ・文化・芸術・学術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture",
       "published": false
     },
     {
@@ -16514,6 +18026,246 @@
       "published": true
     },
     {
+      "id": "ranking:widowed-population-female",
+      "kind": "ranking",
+      "key": "widowed-population-female",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-25-29",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-25-29",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-30-34",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-30-34",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-35-39",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-35-39",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-40-44",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-40-44",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-45-49",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-45-49",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-50-54",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-50-54",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-55-59",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-55-59",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-60-64",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-60-64",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-60plus",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-60plus",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-60plus",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-65-69",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-65-69",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-70-74",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-70-74",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-75-79",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-75-79",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-80-84",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-80-84",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-female-age-85plus",
+      "kind": "ranking",
+      "key": "widowed-population-female-age-85plus",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male",
+      "kind": "ranking",
+      "key": "widowed-population-male",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-25-29",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-25-29",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-30-34",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-30-34",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-35-39",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-35-39",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-40-44",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-40-44",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-45-49",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-45-49",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-50-54",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-50-54",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-55-59",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-55-59",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-60-64",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-60-64",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-60plus",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-60plus",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-60plus",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-65-69",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-65-69",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-70-74",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-70-74",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-75-79",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-75-79",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-80-84",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-80-84",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-population-male-age-85plus",
+      "kind": "ranking",
+      "key": "widowed-population-male-age-85plus",
+      "title": "死別人口",
+      "href": "/ranking/widowed-population-male-age-85plus",
+      "published": false
+    },
+    {
       "id": "ranking:widowed-ratio-female-60plus",
       "kind": "ranking",
       "key": "widowed-ratio-female-60plus",
@@ -16826,6 +18578,38 @@
       "published": true
     },
     {
+      "id": "ranking:work-avg-time-female",
+      "kind": "ranking",
+      "key": "work-avg-time-female",
+      "title": "仕事の平均時間",
+      "href": "/ranking/work-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:work-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "work-avg-time-female-nonworking",
+      "title": "仕事の平均時間",
+      "href": "/ranking/work-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:work-avg-time-male",
+      "kind": "ranking",
+      "key": "work-avg-time-male",
+      "title": "仕事の平均時間",
+      "href": "/ranking/work-avg-time-male",
+      "published": false
+    },
+    {
+      "id": "ranking:work-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "work-avg-time-male-nonworking",
+      "title": "仕事の平均時間",
+      "href": "/ranking/work-avg-time-male-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:work-seekers",
       "kind": "ranking",
       "key": "work-seekers",
@@ -17072,6 +18856,22 @@
       "title": "15歳未満人口割合",
       "href": "/ranking/young-population-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:young-population-ratio-female",
+      "kind": "ranking",
+      "key": "young-population-ratio-female",
+      "title": "15歳未満人口割合",
+      "href": "/ranking/young-population-ratio-female",
+      "published": false
+    },
+    {
+      "id": "ranking:young-population-ratio-male",
+      "kind": "ranking",
+      "key": "young-population-ratio-male",
+      "title": "15歳未満人口割合",
+      "href": "/ranking/young-population-ratio-male",
+      "published": false
     },
     {
       "id": "ranking:youth-class-lecture-count",

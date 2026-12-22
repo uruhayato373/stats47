@@ -1745,7 +1745,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "monthly-working-days",
         "title": "労働日数",
-        "readerLabel": "労働日数"
+        "readerLabel": "労働日数",
+        "subtitle": "男女計"
       }
     ]
   },
@@ -2587,7 +2588,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "junior-high-school-advancement-rate",
         "title": "中学校卒業者の進学率",
-        "readerLabel": "中学校卒業者の進学率"
+        "readerLabel": "中学校卒業者の進学率",
+        "subtitle": "男女計"
       },
       {
         "rankingKey": "high-school-graduates-job-ratio",

@@ -5,6 +5,7 @@ export const populationAge100plus: MetricConfig = {
   "isActive": true,
   "key": "population-age-100plus",
   "title": "100歳以上人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge100plus: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-100plus-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-100plus-female",
+        "label": "女性",
+      },
     ]
   }
 };

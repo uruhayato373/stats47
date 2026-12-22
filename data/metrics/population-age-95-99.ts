@@ -5,6 +5,7 @@ export const populationAge9599: MetricConfig = {
   "isActive": true,
   "key": "population-age-95-99",
   "title": "95～99歳人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge9599: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-95-99-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-95-99-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5325,
-    "activeMetrics": 5180,
-    "applicableMetrics": 5098,
-    "activeApplicableMetrics": 4955,
-    "notApplicable": 227,
-    "activeNotApplicable": 225,
-    "resolved": 5098,
+    "metrics": 5811,
+    "activeMetrics": 5666,
+    "applicableMetrics": 5582,
+    "activeApplicableMetrics": 5439,
+    "notApplicable": 229,
+    "activeNotApplicable": 227,
+    "resolved": 5582,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4955,
+    "activeResolved": 5439,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -47,6 +47,8 @@
       "driver-license-holders-class1-ordinary-under-3-5t-75plus",
       "driver-license-holders-class1-semi-medium-under-7-5t",
       "driver-license-holders-class1-semi-medium-under-7-5t-75plus",
+      "elderly-driver-training-70-74",
+      "elderly-driver-training-75plus",
       "elderly-medical-benefit-case-count",
       "elderly-medical-benefit-case-count-treatment",
       "elderly-medical-expense-treatment",
@@ -258,7 +260,7 @@
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 46,
-      "census": 514,
+      "census": 762,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
@@ -276,7 +278,7 @@
       "electricity-business-statistics": 3,
       "emergency-rescue-status": 12,
       "employment-insurance-annual-report": 14,
-      "employment-structure-survey": 47,
+      "employment-structure-survey": 55,
       "employment-trends-survey": 1,
       "establishment-enterprise-census": 42,
       "factory-location-survey": 3,
@@ -313,7 +315,7 @@
       "labor-union-basic-survey": 2,
       "late-elderly-medical-annual-report": 4,
       "life-insurance-business-statistics": 9,
-      "life-tables": 8,
+      "life-tables": 12,
       "livestock-statistics": 5,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
@@ -332,7 +334,7 @@
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
       "mlit-ksj": 4,
-      "monthly-labour-survey": 1,
+      "monthly-labour-survey": 3,
       "motor-vehicle-transport-statistics": 4,
       "motor-vehicle-transport-survey": 2,
       "municipal-settlement-survey": 98,
@@ -355,7 +357,7 @@
       "petroleum-sales-statistics": 1,
       "physician-survey": 20,
       "police-statistics": 49,
-      "population-estimates": 66,
+      "population-estimates": 76,
       "population-projection": 2,
       "population-research": 2,
       "port-statistics": 9,
@@ -365,23 +367,23 @@
       "prefectural-food-self-sufficiency": 1,
       "prefectural-land-price-survey": 7,
       "prefectural-settlement-survey": 127,
-      "public-assistance-survey": 40,
+      "public-assistance-survey": 41,
       "public-facilities-status-survey": 18,
       "regional-child-welfare-business-survey": 2,
       "regional-health-promotion-report": 67,
       "religious-yearbook": 6,
-      "resident-registry-migration-report": 12,
+      "resident-registry-migration-report": 20,
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
       "road-statistics": 25,
-      "school-basic-survey": 231,
+      "school-basic-survey": 272,
       "school-health-survey": 12,
       "school-ict-environment-survey": 18,
       "service-industry-dynamics-survey": 9,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 4,
       "social-education-survey": 105,
-      "social-life-basic-survey": 117,
+      "social-life-basic-survey": 274,
       "social-welfare-facility-survey": 136,
       "sole-proprietor-survey": 3,
       "special-forest-products-statistics": 2,
@@ -394,9 +396,9 @@
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 72,
+      "vital-statistics": 80,
       "voter-registration-statistics": 1,
-      "wage-structure-survey": 86,
+      "wage-structure-survey": 89,
       "waste-management-survey": 21,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
@@ -2677,7 +2679,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 514,
+      "rankingCount": 762,
       "themeKeys": [
         "aging-society",
         "construction-industry",
@@ -3063,7 +3065,7 @@
     },
     {
       "surveyId": "employment-structure-survey",
-      "rankingCount": 47,
+      "rankingCount": 55,
       "themeKeys": [
         "childcare-services",
         "daily-time-use",
@@ -3915,7 +3917,7 @@
     },
     {
       "surveyId": "life-tables",
-      "rankingCount": 8,
+      "rankingCount": 12,
       "themeKeys": [
         "healthcare"
       ],
@@ -4201,7 +4203,7 @@
     },
     {
       "surveyId": "monthly-labour-survey",
-      "rankingCount": 1,
+      "rankingCount": 3,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -4475,7 +4477,7 @@
     },
     {
       "surveyId": "population-estimates",
-      "rankingCount": 66,
+      "rankingCount": 76,
       "themeKeys": [
         "aging-society",
         "living-housing",
@@ -4692,7 +4694,7 @@
     },
     {
       "surveyId": "public-assistance-survey",
-      "rankingCount": 40,
+      "rankingCount": 41,
       "themeKeys": [
         "local-finance",
         "public-assistance",
@@ -4741,7 +4743,7 @@
     },
     {
       "surveyId": "resident-registry-migration-report",
-      "rankingCount": 12,
+      "rankingCount": 20,
       "themeKeys": [
         "population-dynamics"
       ],
@@ -4825,7 +4827,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 231,
+      "rankingCount": 272,
       "themeKeys": [
         "education-culture",
         "population-dynamics",
@@ -4935,7 +4937,7 @@
     },
     {
       "surveyId": "social-life-basic-survey",
-      "rankingCount": 117,
+      "rankingCount": 274,
       "themeKeys": [
         "communication-access",
         "community-participation",
@@ -5112,7 +5114,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 72,
+      "rankingCount": 80,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -5163,7 +5165,7 @@
     },
     {
       "surveyId": "wage-structure-survey",
-      "rankingCount": 86,
+      "rankingCount": 89,
       "themeKeys": [
         "childcare-services",
         "construction-industry",

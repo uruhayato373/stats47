@@ -230,8 +230,8 @@ export const REGISTRIES = {
   metrics: {
     description: "都道府県の指標 (METRICS_REGISTRY のキー)",
     files: ["packages/data-configs/src/registry.ts"],
-    between: ["AUTOGEN_REGISTRY_START", "AUTOGEN_REGISTRY_END"],
-    pattern: '^\\s*"([a-z0-9][a-z0-9-]*)":',
+    between: ["AUTOGEN_IMPORTS_START", "AUTOGEN_IMPORTS_END"],
+    pattern: "data/metrics/([a-z0-9][a-z0-9_-]*)\";$",
   },
   "ranking-slug-redirects": {
     description: "公開後に置き換えた旧 ranking slug (RANKING_SLUG_REDIRECTS のキー。現行ページへ 301 する)",

@@ -52,6 +52,18 @@ export const ratio65Plus: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "ratio-65-plus-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "ratio-65-plus-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

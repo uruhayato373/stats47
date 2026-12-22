@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const scheduledSalaryMale: MetricConfig = {
   "key": "scheduled-salary-male",
   "title": "所定内給与額（男）",
+  "subtitle": "男女計",
   "description": "所定内給与額（男性、賃金構造基本統計調査）",
   "unit": "千円",
   "category": "laborwage",
@@ -34,6 +35,13 @@ export const scheduledSalaryMale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "scheduled-salary-male-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

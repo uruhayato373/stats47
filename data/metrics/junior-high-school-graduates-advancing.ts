@@ -5,6 +5,7 @@ export const juniorHighSchoolGraduatesAdvancing: MetricConfig = {
   "isActive": true,
   "key": "junior-high-school-graduates-advancing",
   "title": "中学校卒業者のうち進学者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -46,7 +47,17 @@ export const juniorHighSchoolGraduatesAdvancing: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "junior-high-school-graduates-advancing-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "junior-high-school-graduates-advancing-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -46,6 +46,16 @@ export const japaneseMoversOut: MetricConfig = {
         "unit": "人/100km²",
         "decimalPlaces": 2,
       },
+      {
+        "type": "series",
+        "metric": "japanese-movers-out-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "japanese-movers-out-female",
+        "label": "女性",
+      },
     ],
   },
   "isActive": true,

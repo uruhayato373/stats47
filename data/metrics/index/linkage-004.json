@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "certified-child-center-count-local-discretion-type",
+      "pageId": "ranking:certified-child-center-count-local-discretion-type",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2544"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2544"
+        },
+        "derived": false,
+        "configHash": "ec52a32b0ef7c4dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-child-center-count-local-discretion-type",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "certified-child-center-count-nursery-type",
+      "pageId": "ranking:certified-child-center-count-nursery-type",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2543"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2543"
+        },
+        "derived": false,
+        "configHash": "f3b79a9cf3fd8877"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-child-center-count-nursery-type",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "certified-child-center-count-total",
       "pageId": "ranking:certified-child-center-count-total",
       "title": "認定こども園数",
@@ -2800,6 +2870,138 @@
       "themes": [
         "childcare-services"
       ]
+    },
+    {
+      "metricKey": "childcare-avg-time-female",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M2602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M2602"
+        },
+        "derived": false,
+        "configHash": "c6a432604519eb23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-avg-time-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childcare-avg-time-female-employed",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M260201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M260201"
+        },
+        "derived": false,
+        "configHash": "1c6155c54faa8556"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-avg-time-female-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childcare-avg-time-female-nonworking",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M260202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M260202"
+        },
+        "derived": false,
+        "configHash": "09acf8f211a61ef1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-avg-time-female-nonworking",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childcare-avg-time-male-employed",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M260101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M260101"
+        },
+        "derived": false,
+        "configHash": "af40e49a7b8f63f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "childcare-avg-time-female",
+        "childcare-avg-time-female-employed",
+        "childcare-avg-time-female-nonworking"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-avg-time-male-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "childcare-employment-rate",
@@ -7617,233 +7819,6 @@
         },
         {
           "pageId": "ranking:clothing-footwear-expenditure-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-footwear-expenditure-worker-households-kakei",
-      "pageId": "ranking:clothing-footwear-expenditure-worker-households-kakei",
-      "title": "被服及び履物費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L321105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L321105"
-        },
-        "derived": false,
-        "configHash": "fc3dca54dce52abf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:clothing-footwear-expenditure-worker-households-kakei",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:clothing-footwear-expenditure-worker-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-footwear-expenditure-worker-households-national-survey",
-      "pageId": "ranking:clothing-footwear-expenditure-worker-households-national-survey",
-      "title": "被服及び履物費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L421105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L421105"
-        },
-        "derived": false,
-        "configHash": "a55a6ea5c592bc42"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:clothing-footwear-expenditure-worker-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:clothing-footwear-expenditure-worker-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-footwear-worker-households",
-      "pageId": "ranking:clothing-footwear-worker-households",
-      "title": "被服及び履物",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L721105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L721105"
-        },
-        "derived": false,
-        "configHash": "951a28b8e042e29b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:clothing-footwear-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:clothing-footwear-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-rental-consumption-expenditure",
-      "pageId": "ranking:clothing-rental-consumption-expenditure",
-      "title": "被服賃借料消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050800020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050800020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "02b542f9c7a570ea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:clothing-rental-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-services-group-consumption-expenditure",
-      "pageId": "ranking:clothing-services-group-consumption-expenditure",
-      "title": "被服関連サービス消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050800000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050800000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "06b18433a579b0ec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:clothing-services-group-consumption-expenditure-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:clothing-services-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cocoa-consumption-expenditure",
-      "pageId": "ranking:cocoa-consumption-expenditure",
-      "title": "ココア・ココア飲料消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "011020030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "011020030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "c8fe8795d009276e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:cocoa-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:cocoa-consumption-expenditure",
           "kind": "ranking"
         }
       ],

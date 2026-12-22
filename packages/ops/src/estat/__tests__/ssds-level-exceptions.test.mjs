@@ -12,11 +12,11 @@ const metricKeys = new Set(fs.readdirSync(new URL('../../../../../data/metrics/'
 const ctx = { queueIds: new Set(queue.map(e => e.id)), audit, metricKeys, verifiedProposal,
   settledIds: new Set(queue.filter(e => e.status !== 'candidate').map(e => e.id)) };
 
-test('SSDS の例外 30 件が統合・独立・保留のどれかに分類され、実データの検査と矛盾しない', () => {
-  assert.equal(ledger.decisions.length, 30);
+test('SSDS の例外 128 件が統合・独立・保留のどれかに分類され、実データの検査と矛盾しない', () => {
+  assert.equal(ledger.decisions.length, 128);
   assert.deepEqual(validateLedger(ledger, ctx), []);
   const count = d => ledger.decisions.filter(x => x.decision === d).length;
-  assert.deepEqual([count('merge'), count('independent'), count('hold')], [10, 2, 18]);
+  assert.deepEqual([count('merge'), count('independent'), count('hold')], [69, 2, 57]);
 });
 
 test('統合先は実在する県版キーで、保留は再検査条件を持つ', () => {
@@ -48,7 +48,7 @@ test('単位の表記差は台帳が確かめた独立候補で、観測値と�
 
 test('統合先あり・保留の候補は、検査を通っても次バッチに出ない', () => {
   const held = excludedIds(ledger);
-  assert.equal(held.size, 28);
+  assert.equal(held.size, 126);
   const pilot = { category: 'population', status: 'measured', trackedSince: '2026-12-15',
     gsc: { periodStart: '2026-12-16', week: '2027-W02', impressions: 1 } };
   const gap = { category: 'population', status: 'candidate', id: 'p|A', statsDataId: 'p', levelGap: true, cityMetricKey: 'x' };

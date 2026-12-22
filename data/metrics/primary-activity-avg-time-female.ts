@@ -44,6 +44,53 @@ export const primaryActivityAvgTimeFemale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-15-24",
+        "label": "15〜24歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-25-34",
+        "label": "25〜34歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-35-44",
+        "label": "35〜44歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-45-54",
+        "label": "45〜54歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-55-64",
+        "label": "55〜64歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-65-74",
+        "label": "65〜74歳",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-age-75plus",
+        "label": "75歳以上",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-employed",
+        "label": "有業者",
+      },
+      {
+        "type": "series",
+        "metric": "primary-activity-avg-time-female-nonworking",
+        "label": "無業者",
+      },
+    ],
   },
   "isActive": true,
 };

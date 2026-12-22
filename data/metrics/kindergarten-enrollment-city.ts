@@ -42,6 +42,18 @@ export const kindergartenEnrollmentCity: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "kindergarten-enrollment-city-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-enrollment-city-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

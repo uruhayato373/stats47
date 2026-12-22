@@ -40,7 +40,17 @@ export const kindergartenTeachers: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
-      }
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-teachers-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-teachers-female",
+        "label": "女性",
+      },
     ]
   },
   "isActive": true,

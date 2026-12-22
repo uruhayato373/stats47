@@ -56,6 +56,18 @@ export const ratioNeverMarried15Plus: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "ratio-never-married-15-plus-male-age-20-24",
+        "label": "男性・20〜24歳",
+      },
+      {
+        "type": "series",
+        "metric": "ratio-never-married-15-plus-female-age-20-24",
+        "label": "女性・20〜24歳",
+      },
+    ],
   },
   "isActive": true,
 };

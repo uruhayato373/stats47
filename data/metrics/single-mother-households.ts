@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const singleMotherHouseholds: MetricConfig = {
   "key": "single-mother-households",
   "title": "母子世帯数",
+  "subtitle": "総数",
   "unit": "世帯",
   "category": "population",
   "source": {
@@ -68,6 +69,31 @@ export const singleMotherHouseholds: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "世帯/100km²",
         "decimalPlaces": 2,
+      },
+      {
+        "type": "series",
+        "metric": "single-mother-households-age-15-24",
+        "label": "15〜24歳",
+      },
+      {
+        "type": "series",
+        "metric": "single-mother-households-age-25-34",
+        "label": "25〜34歳",
+      },
+      {
+        "type": "series",
+        "metric": "single-mother-households-age-35-44",
+        "label": "35〜44歳",
+      },
+      {
+        "type": "series",
+        "metric": "single-mother-households-age-45-54",
+        "label": "45〜54歳",
+      },
+      {
+        "type": "series",
+        "metric": "single-mother-households-age-55plus",
+        "label": "55歳以上",
       },
     ],
   },

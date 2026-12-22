@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const youngPopulationRatio: MetricConfig = {
   "key": "young-population-ratio",
   "title": "15歳未満人口割合",
+  "subtitle": "男女計",
   "description": "総人口に占める15歳未満人口の割合です。地域の年少人口の厚みを示し、65歳以上人口割合や生産年齢人口割合と合わせて人口構造を読みます。",
   "note": "2025年は令和7年国勢調査の原数値（年齢「不詳」を除いて算出）で、2020年以前の国勢調査年と同じ定義です。報道で使われる不詳補完値とは小数点以下が異なります。",
   "unit": "％",
@@ -51,6 +52,18 @@ export const youngPopulationRatio: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "young-population-ratio-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "young-population-ratio-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

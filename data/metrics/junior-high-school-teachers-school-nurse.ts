@@ -47,7 +47,12 @@ export const juniorHighSchoolTeachersSchoolNurse: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "junior-high-school-teachers-school-nurse-female",
+        "label": "女性",
+      },
     ]
   }
 };

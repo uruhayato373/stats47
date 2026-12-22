@@ -47,7 +47,17 @@ export const highSchoolTeachers: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "high-school-teachers-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "high-school-teachers-female",
+        "label": "女性",
+      },
     ]
   }
 };

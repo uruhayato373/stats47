@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const travelParticipationRateDayTrip: MetricConfig = {
   "key": "travel-participation-rate-day-trip",
   "title": "行楽（日帰り）の行動者率",
+  "subtitle": "男女計",
   "unit": "％",
   "category": "tourism",
   "source": {
@@ -32,6 +33,18 @@ export const travelParticipationRateDayTrip: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "travel-participation-rate-day-trip-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "travel-participation-rate-day-trip-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

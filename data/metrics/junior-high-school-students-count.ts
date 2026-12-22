@@ -48,6 +48,16 @@ export const juniorHighSchoolStudentsCount: MetricConfig = {
         "type": "series",
         "metric": "middle-school-students-1-per",
       },
+      {
+        "type": "series",
+        "metric": "junior-high-school-students-count-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "junior-high-school-students-count-female",
+        "label": "女性",
+      },
     ],
     "isCalculated": false,
   },

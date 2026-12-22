@@ -93,6 +93,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "births",
         "title": "出生数",
         "readerLabel": "出生数",
+        "subtitle": "総数",
         "hook": "出生数が最も多い県は？"
       },
       {
@@ -106,6 +107,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "young-population-ratio",
         "title": "15歳未満人口割合",
         "readerLabel": "15歳未満人口割合",
+        "subtitle": "男女計",
         "hook": "15歳未満人口割合が最も高い県は？"
       },
       {
@@ -125,6 +127,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "single-mother-households",
         "title": "母子世帯数",
         "readerLabel": "母子世帯数",
+        "subtitle": "総数",
         "hook": "母子世帯数が最も多い県は？"
       }
     ]
@@ -661,6 +664,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "death-count",
         "title": "死亡数",
         "readerLabel": "死亡数",
+        "subtitle": "総数",
         "hook": "死亡数が最も多い県は？"
       },
       {
@@ -808,6 +812,7 @@ export const HOME_FEATURED_PROMINENCE: ReadonlyArray<HomeFeaturedProminence> =
     "rankingKey": "births",
     "title": "出生数",
     "readerLabel": "出生数",
+    "subtitle": "総数",
     "hook": "出生数が最も多い県は？",
     "categoryKey": "population",
     "order": 2

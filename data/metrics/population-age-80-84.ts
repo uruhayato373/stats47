@@ -5,6 +5,7 @@ export const populationAge8084: MetricConfig = {
   "isActive": true,
   "key": "population-age-80-84",
   "title": "80～84歳人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge8084: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-80-84-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-80-84-female",
+        "label": "女性",
+      },
     ]
   }
 };

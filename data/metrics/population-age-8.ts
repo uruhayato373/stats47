@@ -5,6 +5,7 @@ export const populationAge8: MetricConfig = {
   "isActive": true,
   "key": "population-age-8",
   "title": "8歳人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge8: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-8-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-8-female",
+        "label": "女性",
+      },
     ]
   }
 };

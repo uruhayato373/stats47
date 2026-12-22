@@ -5,6 +5,7 @@ export const populationAge14: MetricConfig = {
   "isActive": true,
   "key": "population-age-14",
   "title": "14歳人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge14: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-14-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-14-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -48,6 +48,16 @@ export const elementarySchoolChildrenCount: MetricConfig = {
         "type": "series",
         "metric": "elementary-school-students-per-teacher",
       },
+      {
+        "type": "series",
+        "metric": "elementary-school-children-count-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "elementary-school-children-count-female",
+        "label": "女性",
+      },
     ],
     "isCalculated": false,
   },
