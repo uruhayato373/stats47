@@ -1759,6 +1759,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dual-income-household-ratio",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:earthquake-renovation-rate",
       "to": "theme:earthquake-exposure",
       "relation": "contains"
@@ -2466,6 +2471,11 @@
     {
       "from": "ranking:gender-wage-gap",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:general-clinic-count-per-100k",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -3959,6 +3969,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:neonatal-mortality-rate-per-1000-births",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:new-cancer-incidence-count",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -4605,6 +4620,11 @@
     },
     {
       "from": "ranking:private-rental-housing-rent-per-3-3m2",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:private-rental-housing-rent-per-3-3m2",
       "to": "theme:real-income",
       "relation": "contains"
     },
@@ -4886,6 +4906,11 @@
     {
       "from": "ranking:rental-car-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:rented-housing-ratio",
+      "to": "theme:living-housing",
       "relation": "contains"
     },
     {
@@ -5475,6 +5500,11 @@
     },
     {
       "from": "ranking:suicide-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:suicide-rate-per-100k",
       "to": "theme:healthcare",
       "relation": "contains"
     },

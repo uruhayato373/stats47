@@ -212,7 +212,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "どんな世帯が暮らしているか",
+            "sectionTitle": "一人暮らしや核家族の世帯はどれくらいいるか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -234,7 +234,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "どんな世帯が暮らしているか",
+            "sectionTitle": "一人暮らしや核家族の世帯はどれくらいいるか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -322,7 +322,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "どんな世帯が暮らしているか",
+            "sectionTitle": "一人暮らしや核家族の世帯はどれくらいいるか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -415,7 +415,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "labor-mobility",
             "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
             "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
@@ -437,7 +437,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "labor-mobility",
             "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
             "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
@@ -906,7 +906,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "healthcare",
             "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "医療人材と施設",
+            "sectionTitle": "近くに病院・診療所・病床・医師は足りているか",
             "href": "/themes/healthcare#theme-section-supply"
           }
         ],
@@ -928,7 +928,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "healthcare",
             "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "医療人材と施設",
+            "sectionTitle": "近くに病院・診療所・病床・医師は足りているか",
             "href": "/themes/healthcare#theme-section-supply"
           }
         ],
@@ -1185,7 +1185,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
+            "sectionTitle": "持ち家・借家・空き家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1207,7 +1207,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
+            "sectionTitle": "持ち家・借家・空き家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1807,7 +1807,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "labor-mobility",
             "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
             "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
@@ -1873,7 +1873,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "healthcare",
             "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "医療人材と施設",
+            "sectionTitle": "近くに病院・診療所・病床・医師は足りているか",
             "href": "/themes/healthcare#theme-section-supply"
           }
         ],
@@ -1917,7 +1917,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
+            "sectionTitle": "持ち家・借家・空き家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],

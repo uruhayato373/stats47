@@ -405,9 +405,9 @@
   "theme": {
     "themes": 56,
     "metricGroups": {
-      "total": 328,
+      "total": 332,
       "byStatus": {
-        "resolved": 296,
+        "resolved": 300,
         "unresolved": 0,
         "not-applicable": 32,
         "missing-lineage": 0
@@ -796,6 +796,7 @@
       "retail-price-survey": [
         "consumer-prices",
         "land-property-market",
+        "living-housing",
         "real-income"
       ],
       "road-statistics": [
@@ -4770,6 +4771,7 @@
       "themeKeys": [
         "consumer-prices",
         "land-property-market",
+        "living-housing",
         "real-income"
       ],
       "blogSlugs": [

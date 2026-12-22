@@ -21,6 +21,11 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
       "role": "secondary"
     },
     {
+      "rankingKey": "rented-housing-ratio",
+      "shortLabel": "借家比率",
+      "role": "secondary"
+    },
+    {
       "rankingKey": "floor-area-per-dwelling-owner",
       "shortLabel": "持ち家延べ面積（1住宅当たり）",
       "role": "secondary"
@@ -48,7 +53,7 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "single-person-household-old-population-ratio",
       "shortLabel": "高齢単独世帯（一般世帯に対して）",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "population-density-per-km2-inhabitable-area",
@@ -158,16 +163,21 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "average-persons-per-general-household",
       "shortLabel": "一般世帯の平均人員",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "housing-land-debt-per-household",
       "shortLabel": "住宅・土地のための負債（総世帯平均）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "private-rent-consumption-expenditure",
       "shortLabel": "家賃支出",
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "shortLabel": "民営家賃（3.3m²当たり月額）",
       "role": "secondary"
     },
     {

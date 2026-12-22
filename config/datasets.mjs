@@ -554,6 +554,7 @@ export const DATASETS = [
   d("adsense.reports", "data/adsense/{name}.md", "report", "ads", "data", "AdSense の要約・施策 before/after"),
   d("adsense.candidates", "data/adsense/candidates-latest.json", "state", "ads", "data", "AdSense の改善候補 (adsense-diagnostics・最大 3 件)"),
   d("adsense.experiments", "data/adsense/experiments.json", "ledger", "ads", "data", "AdSense 管理画面の設定観測とテスト結果", { schema: "config/schema/adsense.experiments.schema.json" }),
+  d("adsense.unit-flag-criteria", "data/adsense/unit-flag-criteria.json", "ledger", "ads", "data", "AdSense のユニットに外す候補の印を付ける条件 (印だけで自動撤去しない)", { schema: "config/schema/adsense.unit-flag-criteria.schema.json" }),
   d("adsense.past-effects", "data/adsense/past-effects.json", "ledger", "ads", "data", "AdSense 施策の効果判定", { schema: "config/schema/adsense.past-effects.schema.json" }),
   d("a8.report-log", "data/affiliate/a8-report-log.json", "ledger", "ads", "data", "A8 の月次レポート (成果・報酬)", { schema: "config/schema/a8.report-log.schema.json" }),
   d("a8.results", "data/affiliate/a8-results.json", "state", "ads", "data", "A8 の確定成果", { schema: "config/schema/a8.results.schema.json" }),
@@ -751,6 +752,12 @@ export const DATASETS = [
   }),
   d("products.rollout-evidence", "data/products/rollout-evidence.json", "evidence", "product", "data", "データ商品の非公開試作・原稿・導線の検査記録 (検査スクリプト .claude/scripts/products/verify-data-pack-rollout.mjs が作る派生の証跡。生成物の置き場・SHA・検算件数・未確認の項目。生成物の実体は git 外の .local/)。手で書かない", {
     schema: "config/schema/products.rollout-evidence.schema.json",
+  }),
+  d("products.delivery-candidates", "data/products/delivery-candidates.json", "evidence", "product", "data", "販売用の納品候補 ZIP の検査記録 (.claude/scripts/products/build-data-pack-deliveries.ts が ZIP を展開して読み直して書く派生の証跡。ファイル名・容量・SHA-256・検査結果・前の版・既購入者への影響・復旧先。有料の中身は書かない。実体は git 外の .local/data-packs/_candidates/)。手で書かない。DATA-PACK-ROLLOUT-01 PHASE 14", {
+    schema: "config/schema/products.delivery-candidates.schema.json",
+  }),
+  d("products.delivery-device-checks", "data/products/delivery-device-checks.json", "ledger", "product", "data", "納品候補の実機確認の記録 (人が確認して書く。1 行 = 1 候補 × 1 環境 × 1 回)。候補の ZIP の SHA-256 で結び、作り直した候補には引き継がない。必要な環境は data-pack-rollout.mjs の requiredEnvironments が追加物から決める。DATA-PACK-ROLLOUT-01", {
+    schema: "config/schema/products.delivery-device-checks.schema.json",
   }),
   d("products.ranking-guidance", "data/products/ranking-guidance.json", "ledger", "product", "data", "ランキングの既存の商品案内を、問いと作成例への案内に差し替える試作 (先行は最大1商品。enabled=false の間は既定表示を変えない。公開は承認の記録が要る)。読み込みは apps/web/src/features/products/lib/ranking-guidance.ts。DATA-PACK-SALES-PLAN-01", {
     schema: "config/schema/products.ranking-guidance.schema.json",

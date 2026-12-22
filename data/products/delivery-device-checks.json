@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "description": "納品候補の実機確認の記録。人が確認して書く (1 行 = 1 候補 × 1 環境 × 1 回)。zipSha256 は data/products/delivery-candidates.json の zip.sha256 と同じ値。手順は .local/data-packs/_candidates/<revision>/DEVICE-CHECK.md",
+  "exclusions": [
+    {
+      "subjectId": "MUNI-MANUFACTURING",
+      "reason": "EXP-007 を停止し、販売中の版を ¥1,980 のまま置く。改訂版への差し替えはしない",
+      "reopen": "運営者が改訂を改めて決めたとき",
+      "decidedOn": "2026-12-21"
+    },
+    {
+      "subjectId": "DC-03",
+      "reason": "新商品の登録は保留 (運営者が推奨案を承認)。構成元の商品が販売 0 件で、部分集合の別商品は需要の証拠にならない",
+      "reopen": "テーマ別データ集 (PRICE-DATA-PACK-2026-11) で販売が 1 件以上出て、構成元が売れたとき",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "DC-04",
+      "reason": "新商品の登録は保留 (運営者が推奨案を承認)。構成元の商品が販売 0 件で、部分集合の別商品は需要の証拠にならない",
+      "reopen": "テーマ別データ集 (PRICE-DATA-PACK-2026-11) で販売が 1 件以上出て、構成元が売れたとき",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "DC-05",
+      "reason": "新商品の登録は保留 (運営者が推奨案を承認)。構成元の商品が販売 0 件で、部分集合の別商品は需要の証拠にならない",
+      "reopen": "テーマ別データ集 (PRICE-DATA-PACK-2026-11) で販売が 1 件以上出て、構成元が売れたとき",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "DC-06",
+      "reason": "新商品の登録は保留 (運営者が推奨案を承認)。構成元の商品が販売 0 件で、部分集合の別商品は需要の証拠にならない",
+      "reopen": "テーマ別データ集 (PRICE-DATA-PACK-2026-11) で販売が 1 件以上出て、構成元が売れたとき",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-01",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-02",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-03",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-04",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-05",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-06",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-07",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-08",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-09",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-10",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-11",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-12",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    },
+    {
+      "subjectId": "P-14",
+      "reason": "この版は差し替えに使わない。地図 (product.pptx・choropleth-map) が作り直し前の版のままで、2026-11-22 のオーナー決定 (売る地図の境界を e-Stat の国勢調査の境界へ替える・DATA-PACK-BUNDLE-01) を満たさない",
+      "reopen": "e-Stat の境界で地図を作り直した候補ができたとき (ZIP の SHA が変わるので実機確認はその版で行う)",
+      "decidedOn": "2026-12-22"
+    }
+  ],
+  "checks": []
+}

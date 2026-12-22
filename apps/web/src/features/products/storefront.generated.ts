@@ -244,7 +244,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "どんな世帯が暮らしているか",
+            "sectionTitle": "一人暮らしや核家族の世帯はどれくらいいるか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -322,7 +322,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "labor-mobility",
             "sectionKey": "job-market",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "求人・求職と職業紹介",
+            "sectionTitle": "自分の県は仕事が見つかりやすいか",
             "href": "/themes/labor-mobility#theme-section-job-market"
           }
         ],
@@ -661,7 +661,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "healthcare",
             "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "医療人材と施設",
+            "sectionTitle": "近くに病院・診療所・病床・医師は足りているか",
             "href": "/themes/healthcare#theme-section-supply"
           }
         ],
@@ -682,7 +682,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "healthcare",
             "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "医療人材と施設",
+            "sectionTitle": "近くに病院・診療所・病床・医師は足りているか",
             "href": "/themes/healthcare#theme-section-supply"
           }
         ],
@@ -1364,7 +1364,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "どんな世帯が暮らしているか",
+            "sectionTitle": "一人暮らしや核家族の世帯はどれくらいいるか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],

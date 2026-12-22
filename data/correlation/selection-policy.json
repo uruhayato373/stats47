@@ -15,6 +15,7 @@
     }
   },
   "excludeCrossGrain": true,
+  "capitalCityPagesAllowCrossGrain": true,
   "dedupeByTitle": true,
   "nearDuplicate": {
     "sameSurveyMinAbsR": 0.95

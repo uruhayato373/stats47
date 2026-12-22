@@ -5294,6 +5294,39 @@
       ]
     },
     {
+      "id": "sns:1198",
+      "kind": "sns",
+      "key": "1198",
+      "title": "1996年度の銭湯は東京1,503か所、大阪1,502か所。差はたった1か所でした。",
+      "href": "https://www.instagram.com/reel/DhKxG-qvPDq/",
+      "published": true,
+      "rankingKeys": [
+        "public-bath-count"
+      ]
+    },
+    {
+      "id": "sns:1199",
+      "kind": "sns",
+      "key": "1199",
+      "title": "15歳未満の割合が15%以上の市町村は、全国で55。そのうち23が沖縄県に。",
+      "href": "https://x.com/stats47jp373/status/2134604732778086532",
+      "published": true,
+      "rankingKeys": [
+        "young-population-ratio"
+      ]
+    },
+    {
+      "id": "sns:1200",
+      "kind": "sns",
+      "key": "1200",
+      "title": "首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。",
+      "href": "https://www.instagram.com/reel/DhNQZEsvXP4/",
+      "published": true,
+      "rankingKeys": [
+        "number-of-simple-lodging-facilities"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14546,6 +14579,21 @@
     {
       "from": "sns:1197",
       "to": "ranking:day-time-population-ratio",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1198",
+      "to": "ranking:public-bath-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1199",
+      "to": "ranking:young-population-ratio",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1200",
+      "to": "ranking:number-of-simple-lodging-facilities",
       "relation": "uses"
     },
     {

@@ -15,7 +15,7 @@ import { loadPackSnapshotDatasets } from "../src/data/pack-snapshot";
 import type { Dataset } from "../src/data/dataset";
 import { renderLicenseText } from "../src/licenses/license-text";
 import { buildDatabook } from "../src/build/build-databook";
-import { buildDatabookPptx, buildProductPptx } from "../src/generators/pptx";
+import { barAxisMin, barLabelFormat, buildDatabookPptx, buildProductPptx, TABLE_COL_W, titleFontSize } from "../src/generators/pptx";
 import { syntheticGeometry } from "./helpers/synthetic-geometry";
 import { ALL_PRODUCTS } from "../src/catalog/products";
 import { JAPANESE_POPULATION_2024 } from "../src/data/datasets/japanese-population";
@@ -177,6 +177,11 @@ describe("不具合5: ランキング棒グラフは 1 位を一番上に描く"
       expect(valAx).toContain('<c:orientation val="minMax"/>');
       // 反転すると値軸が上に移るため、一番下 (最後のカテゴリ側) に固定する
       expect(valAx).toContain('<c:crosses val="max"/>');
+      // "low" は反転した側を指し、横軸の数字がグラフの上に出る (2026-12-22 に Windows の PowerPoint で実測)
+      expect(valAx).not.toContain('<c:tickLblPos val="low"/>');
+      expect(valAx).toContain('<c:tickLblPos val="nextTo"/>');
+      // 横軸は 0 から。自動だと差の小さい指標で棒の長さの差が実際より大きく見える
+      expect(valAx).toContain('<c:min val="0"/>');
     }
   }
 
@@ -195,6 +200,47 @@ describe("不具合5: ランキング棒グラフは 1 位を一番上に描く"
       const out = join(dir, "d.pptx");
       await buildDatabookPptx(packs.get("P-01")!.slice(0, 2), syntheticGeometry(), out, "t");
       expectTopRankedAtTop(await barChartXmls(out));
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+  }, 60000);
+});
+
+describe("不具合6: PowerPoint の表・棒の値・見出しが Windows の実機で崩れない", () => {
+  // 2026-12-22 の実機確認: 値の列 0.65 インチで 6 文字以上が折り返し、表が下端を超えた。
+  // 棒の値は既定の "#,##0" で 0.4 が 0 と表示され、長い見出しは fit: "shrink" でも縮まず 2 行になった。
+  it("棒の値は、値にある小数の桁まで表示する", () => {
+    expect(barLabelFormat([270584874, 0])).toBe("#,##0");
+    expect(barLabelFormat([0.548, 0.4, 1])).toBe("#,##0.000");
+  });
+
+  it("横軸は 0 から始め、負の値があるときだけ自動にする", () => {
+    expect(barAxisMin([99.8, 98.1, 0])).toBe(0);
+    expect(barAxisMin([3.2, -0.1])).toBeUndefined();
+  });
+
+  it("見出しは、短ければ 24pt のまま、長ければ 1 行の幅に収まる大きさになる", () => {
+    expect(titleFontSize("一覧：航空貨物輸送量（47 都道府県）")).toBe(24);
+    const long = "あ".repeat(60);
+    expect(titleFontSize(long) * 60).toBeLessThanOrEqual(12.1 * 72);
+    expect(titleFontSize(long)).toBeGreaterThanOrEqual(12);
+  });
+
+  it("書き出した PowerPoint に、列幅・値の書式・見出しの大きさが入る", async () => {
+    // 値の列は余白 0.2 インチを引いて、収録値で最長の 12 文字 (10pt) が入る幅
+    for (const w of TABLE_COL_W.filter((_, i) => i % 2 === 1)) expect((w - 0.2) * 72).toBeGreaterThan(12 * 10 * 0.68);
+    expect(TABLE_COL_W.reduce((a, b) => a + b, 0)).toBeCloseTo(12.3);
+    const base = packs.get("P-01")![0];
+    const ds = { ...base, indicator: "あ".repeat(50), values: base.values.map((v, i) => ({ ...v, value: 0.5 - i / 1000 })) };
+    const dir = mkdtempSync(join(tmpdir(), "pf-pptx-"));
+    try {
+      const out = join(dir, "d.pptx");
+      await buildDatabookPptx([ds], syntheticGeometry(), out, "t");
+      const zip = await JSZip.loadAsync(readFileSync(out));
+      const chart = Object.keys(zip.files).find((f) => /^ppt\/charts\/chart\d+\.xml$/.test(f))!;
+      expect(await zip.file(chart)!.async("string")).toContain('formatCode="#,##0.000"');
+      const table = await zip.file("ppt/slides/slide5.xml")!.async("string");
+      expect([...table.matchAll(/<a:gridCol w="(\d+)"/g)].map((m) => Number(m[1]) / 914400)).toEqual([...TABLE_COL_W]);
+      expect(table).toContain(`sz="${titleFontSize(`一覧：${ds.indicator}（47 都道府県）`) * 100}" b="1"`);
+      expect(table).not.toContain('sz="2400"');
     } finally { rmSync(dir, { recursive: true, force: true }); }
   }, 60000);
 });

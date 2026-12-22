@@ -20,7 +20,7 @@ const PALETTE_KEYS = new Set([
 
 /** 回収記事の一部は vertical が stats47-note のままなので、内容で補正する。 */
 const PRACTITIONER_KEYS = new Set([
-  'koumuin-shigoto-kouritsuka-ai',
+  'koumuin-shigoto-kouritsuka-ai', 'membership-kml-hachioji',
   'paid-n8558c1a6503a', 'paid-ncab0d7b04228', 'paid-n2c2df066e865',
   'paid-nfd3ab8213e1f', 'paid-n68eafab07946', 'paid-nbead1fe772c7',
   'paid-n2207f3039fd3', 'paid-naf942acdbe59', 'paid-nf0c82ce9cee0',

@@ -1,6 +1,11 @@
 export const MAX_BUFFERED_HTML_BYTES = 8 * 1024 * 1024;
 const MAX_RENDER_ATTEMPTS = 2;
 const HTML_TAIL_BYTES = 2048;
+/**
+ * 上流のデータを読めず代わりの表示を描いた HTML の目印 (要素の属性)。200 のまま共有キャッシュへ入ると、
+ * データが直ったあとも最大 24 時間 (stale を含めるとさらに長く) 失敗の表示が配られる。
+ */
+const UNAVAILABLE_MARKER = "data-page-unavailable=";
 
 async function readCompleteHtml(response: Response): Promise<Uint8Array<ArrayBuffer>> {
   if (!response.body) throw new Error("Missing HTML body");
@@ -42,6 +47,11 @@ export async function fetchCompletePageResponse(
       const body = await readCompleteHtml(response);
       const headers = new Headers(response.headers);
       headers.set("X-HTML-Integrity", "complete");
+      if (new TextDecoder().decode(body).includes(UNAVAILABLE_MARKER)) {
+        headers.set("Cache-Control", PRIVATE_PAGE_CACHE_CONTROL);
+        headers.delete("Cloudflare-CDN-Cache-Control");
+        headers.delete("Cache-Tag");
+      }
       return new Response(body, { status: response.status, statusText: response.statusText, headers });
     } catch {
       // Do not expose upstream errors or payloads. This event can be joined to the request trace.
@@ -53,4 +63,5 @@ export async function fetchCompletePageResponse(
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "private, no-store", "Retry-After": "1" },
   });
 }
+import { PRIVATE_PAGE_CACHE_CONTROL } from "./cache-policy";
 import { logger } from "./logger";

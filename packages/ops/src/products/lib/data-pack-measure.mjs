@@ -51,7 +51,27 @@ const sumWhere = (rows, pred) => rows.filter(pred).reduce((t, r) => t + Number(r
  * 商品別の I・C・C/I・B・O・O/B (上下別)・販売。スナップショットが無い指標は null (未計測)。
  * 実測ゼロは 0。分母 0 の比は null。
  */
-export function measureProducts({ rows, week, referralsCsv, navCsv, salesLedger }) {
+/**
+ * note の売上明細 (revenue.daily の note-<年月>.json) で、公開日から観測の終わりまで途切れずに観測されているか。
+ * 途切れた商品は欠測 (null) にし、0 にしない。明細の productId は note の記事 ID。
+ */
+export function noteSalesFromDaily({ noteId, publishedOn, daily }) {
+  if (!noteId || !publishedOn || !daily?.length) return null;
+  const spans = daily.flatMap((m) => m.coverage ?? []).map((c) => ({ start: c.start, end: c.end })).sort((a, b) => a.start.localeCompare(b.start));
+  const dayAfter = (d) => new Date(Date.parse(`${d}T00:00:00Z`) + 86400000).toISOString().slice(0, 10);
+  let reach = null;
+  for (const c of spans) {
+    if (reach === null) { if (c.start > publishedOn) return null; reach = c.end; continue; }
+    if (c.start > dayAfter(reach)) break;
+    if (c.end > reach) reach = c.end;
+  }
+  if (reach === null || reach < publishedOn) return null;
+  const mine = daily.flatMap((m) => m.rows ?? []).filter((r) => r.channel === "note" && r.productId === noteId && r.date >= publishedOn && r.date <= reach);
+  const sum = (kind, f) => mine.filter((r) => r.kind === kind).reduce((t, r) => t + f(r), 0);
+  return { units: sum("sales", (r) => r.quantity ?? 0), refunds: sum("refund", (r) => r.quantity ?? 0), grossYen: sum("sales", (r) => r.amountYen ?? 0), through: reach, from: publishedOn };
+}
+
+export function measureProducts({ rows, week, referralsCsv, navCsv, salesLedger, noteDaily = null }) {
   const refs = parseCsv(referralsCsv);
   const nav = parseCsv(navCsv);
   const noteCovered = (salesLedger?.coverage ?? []).filter((c) => c.channel === "note");
@@ -70,14 +90,19 @@ export function measureProducts({ rows, week, referralsCsv, navCsv, salesLedger 
     }));
     const B = mine ? DETAIL_CTAS.reduce((t, c) => t + byCta[c].B, 0) : null;
     const O = mine ? DETAIL_CTAS.reduce((t, c) => t + byCta[c].O, 0) : null;
-    const covered = noteCovered.some((c) => c.productIds.includes(row.articleKey) || c.productIds.includes(row.productId));
-    const units = covered
+    // 販売数の正本は 2 つ: 販売台帳 (sales.ledger) の note の観測と、認証付き計測が書く売上明細 (revenue.daily)。
+    // 販売台帳に note の網羅が無いときは売上明細を使う (2026-12-21 まで販売台帳は KDP だけで、note は常に欠測になっていた)
+    const ledgerCovered = noteCovered.some((c) => c.productIds.includes(row.articleKey) || c.productIds.includes(row.productId));
+    const daily = ledgerCovered ? null : noteSalesFromDaily({ noteId: row.noteId, publishedOn: row.publishedOn, daily: noteDaily });
+    const covered = ledgerCovered || daily !== null;
+    const units = ledgerCovered
       ? (salesLedger.observations ?? []).filter((o) => o.channel === "note" && [row.articleKey, row.productId].includes(o.productId)).reduce((t, o) => t + o.units, 0)
-      : null;
-    const refunds = covered
+      : daily?.units ?? null;
+    const refunds = ledgerCovered
       ? (salesLedger.observations ?? []).filter((o) => o.channel === "note" && [row.articleKey, row.productId].includes(o.productId)).reduce((t, o) => t + (o.refunds ?? 0), 0)
-      : null;
-    return { productId: row.productId, noteId: row.noteId, entryPlacements: entry, I, C, CI: ratio(C, I), guidance: { I: GI, C: GC, CI: ratio(GC, GI) }, B, O, OB: ratio(O, B), byCta, units, refunds, salesCoverage: covered ? "covered" : "missing" };
+      : daily?.refunds ?? null;
+    const salesPeriod = ledgerCovered ? "販売台帳" : daily ? `${daily.from}〜${daily.through} (売上明細)` : null;
+    return { productId: row.productId, noteId: row.noteId, entryPlacements: entry, I, C, CI: ratio(C, I), guidance: { I: GI, C: GC, CI: ratio(GC, GI) }, B, O, OB: ratio(O, B), byCta, units, refunds, salesCoverage: covered ? "covered" : "missing", salesPeriod };
   });
   return { week, products };
 }

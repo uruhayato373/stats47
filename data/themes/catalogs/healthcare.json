@@ -13,7 +13,7 @@
         "proposedBy": "医師・歯科医師・薬剤師統計 平成18(2006)年 結果の概要 3-2-4「都道府県(従業地)別にみた人口10万対医師数」（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/06/kekka1-2-4.html",
         "surveyedAt": "2026-09-16",
-        "rationale": "厚生労働省の医師・歯科医師・薬剤師統計は、人口10万対医師数を全国値と都道府県別値の両方で継続的に公表しており、経年比較・地域比較の基準指標として扱われている。医療人材の供給という章の冒頭で示す代表指標として適しており、読者が「自分の地域に医師はどれだけいるか」を最初に確認する起点になる。",
+        "rationale": "厚生労働省の医師・歯科医師・薬剤師統計は、人口10万対医師数を全国値と都道府県別値の両方で継続的に公表しており、経年比較・地域比較の基準指標として扱われている。病院・診療所・病床・医師の章で医療人材の供給を示す代表指標として適しており、読者が「自分の地域に医師はどれだけいるか」を最初に確認する起点になる。",
         "adoptionCriteria": [
           "representativeness",
           "comparability",
@@ -26,7 +26,7 @@
     {
       "rankingKey": "nurses-in-medical-facilities-per-100k",
       "shortLabel": "看護師・准看護師数（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "看護職員確保対策（看護師等の確保を促進するための措置に関する基本的指針の紹介ページ）（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000095525.html",
@@ -43,18 +43,34 @@
     {
       "rankingKey": "general-hospital-count-per-100k",
       "shortLabel": "一般病院数（人口10万人当たり）",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "令和4年医療施設調査・病院報告の概況（千葉県健康福祉部健康福祉指導課、令和4年）",
         "sourceUrl": "https://www.pref.chiba.lg.jp/kenshidou/toukeidata/kakushukousei/r04-shisetsu.html",
         "surveyedAt": "2026-09-16",
-        "rationale": "医療施設調査に基づくこの概況資料は、人口10万人当たりの病院数を都道府県順位（最高17.8、最低3.6）とともに示しており、人口規模の異なる都道府県間で入院医療を担う施設の密度を比較する基準として位置付けている。医療人材と施設の章で「医療資源の供給」をまず把握するための出発点となる指標である。",
+        "rationale": "医療施設調査に基づくこの概況資料は、人口10万人当たりの病院数を都道府県順位（最高17.8、最低3.6）とともに示しており、人口規模の異なる都道府県間で入院医療を担う施設の密度を比較する基準として位置付けている。病院・診療所・病床・医師の章で「医療資源の供給」をまず把握するための出発点となる指標である。",
         "adoptionCriteria": [
           "representativeness",
           "comparability"
         ],
         "readerQuestion": "自分の都道府県には人口当たりどれくらいの病院があるのか。",
         "targetReaderOrDecision": "地域の入院医療インフラの充実度を把握したい住民・自治体担当者。"
+      }
+    },
+    {
+      "rankingKey": "general-clinic-count-per-100k",
+      "shortLabel": "一般診療所数（人口10万人当たり）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "政府統計の総合窓口 e-Stat「統計項目の定義」I 健康・医療（一般診療所数）",
+        "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/I",
+        "surveyedAt": "2026-12-22",
+        "rationale": "一般診療所は、入院のための施設を持たないか、19人以下の入院施設を持つ医療機関で、病院とは区分される。身近な受診先の厚みは病院の数だけでは読めないため、人口10万人当たりの診療所数を病院数と並べて、近くに医療機関が足りているかという章の問いに答える。",
+        "adoptionCriteria": [
+          "comparability",
+          "complementarity"
+        ],
+        "readerQuestion": "自分の県は人口当たりの診療所が多いか。"
       }
     },
     {
@@ -221,12 +237,12 @@
     {
       "rankingKey": "treatment-rate-mood-disorder-outpatient",
       "shortLabel": "気分障害の外来受療率（人口10万人当たり）",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "令和5年患者調査 全国編Z5-2 第5-2表「受療率（人口10万対）の年次推移，入院－外来×傷病分類別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004025892",
         "surveyedAt": "2026-09-16",
-        "rationale": "厚生労働省の患者調査は傷病分類別受療率の再掲項目として「気分［感情］障害（躁うつ病を含む）」を入院・外来別に区分して長期時系列で公表しており、精神疾患の中でも特にうつ病を含む気分障害の外来受療動向を他の傷病と同一基準で追える構成になっている。テーマの「こころの状態と相談・受療」の章で、医療機関を実際に利用している患者側の規模を示す指標として、供給側指標（医師数や病床）を補完する役割を持つ。",
+        "rationale": "厚生労働省の患者調査は傷病分類別受療率の再掲項目として「気分［感情］障害（躁うつ病を含む）」を入院・外来別に区分して長期時系列で公表しており、精神疾患の中でも特にうつ病を含む気分障害の外来受療動向を他の傷病と同一基準で追える構成になっている。テーマの心の健康の章で、医療機関を実際に利用している患者側の規模を示す指標として、供給側指標（医師数や病床）を補完する役割を持つ。",
         "adoptionCriteria": [
           "representativeness",
           "complementarity",
@@ -273,7 +289,7 @@
         "proposedBy": "令和6年版 消防白書 第2章第5節「1．救急業務の実施状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68130.html",
         "surveyedAt": "2026-09-16",
-        "rationale": "消防白書は病院収容所要時間を「119番通報を受けてから医師に引き継ぐまでに要した時間」と定義し、全国平均の年次推移をコロナ禍前との比較で示すことで、救急搬送の迅速性が経年で悪化しているかを継続的に監視する指標として位置付けている。テーマの「救急搬送の所要時間と初診時の傷病程度」の章で、地域の医療アクセスの実態を利用者側の体感時間として示す指標になる。",
+        "rationale": "消防白書は病院収容所要時間を「119番通報を受けてから医師に引き継ぐまでに要した時間」と定義し、全国平均の年次推移をコロナ禍前との比較で示すことで、救急搬送の迅速性が経年で悪化しているかを継続的に監視する指標として位置付けている。テーマの救急車の章で、地域の医療アクセスの実態を利用者側の体感時間として示す指標になる。",
         "adoptionCriteria": [
           "representativeness",
           "readerValue",
@@ -301,6 +317,22 @@
         "sourceUrl": "https://www.mhlw.go.jp/toukei/list/81-1.html",
         "surveyedAt": "2026-09-14",
         "rationale": "出生千対の率を複数年推移・出生数と合わせて読む背景指標として詳細索引に保持する。"
+      }
+    },
+    {
+      "rankingKey": "neonatal-mortality-rate-per-1000-births",
+      "shortLabel": "新生児死亡率（出生千対）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "令和5年人口動態統計「用語の解説」（厚生労働省）",
+        "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/houkoku23/dl/04.pdf",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新生児死亡は生後4週未満の死亡と定義される。お産の体制の章は施設の数だけでは結果が読めないため、出生数千当たりの率を添える。出生数の少ない県では年ごとの上下が大きいので、1年の順位だけで優劣を決めない。",
+        "adoptionCriteria": [
+          "complementarity",
+          "comparability"
+        ],
+        "readerQuestion": "生まれて間もない赤ちゃんの死亡の率は県でどう違うか。"
       }
     },
     {
@@ -374,7 +406,7 @@
     {
       "rankingKey": "medical-physicians-pediatrics",
       "shortLabel": "小児科の医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6(2024)年医師・歯科医師・薬剤師統計の概況 全体概況「1 医師」主たる診療科別医師数（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_1gaikyo.pdf",
@@ -392,7 +424,7 @@
     {
       "rankingKey": "medical-physicians-obstetrics-gynecology",
       "shortLabel": "産婦人科系の医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6(2024)年医師・歯科医師・薬剤師統計の概況 全体概況「1 医師」主たる診療科別医師数（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_1gaikyo.pdf",
@@ -435,7 +467,7 @@
     {
       "rankingKey": "ambulance-transported-deaths",
       "shortLabel": "救急搬送人員（初診時死亡）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料2-5-5「救急自動車による事故種別傷病程度別搬送人員の状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69514.html",
@@ -450,7 +482,7 @@
     {
       "rankingKey": "ambulance-transported-severe",
       "shortLabel": "救急搬送人員（重症）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料2-5-5「救急自動車による事故種別傷病程度別搬送人員の状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69514.html",
@@ -465,7 +497,7 @@
     {
       "rankingKey": "ambulance-transported-moderate",
       "shortLabel": "救急搬送人員（中等症）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料2-5-5「救急自動車による事故種別傷病程度別搬送人員の状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69514.html",
@@ -480,7 +512,7 @@
     {
       "rankingKey": "ambulance-transported-mild",
       "shortLabel": "救急搬送人員（軽症）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料2-5-5「救急自動車による事故種別傷病程度別搬送人員の状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69514.html",
@@ -495,7 +527,7 @@
     {
       "rankingKey": "ambulance-transported-other",
       "shortLabel": "救急搬送人員（その他）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料2-5-5「救急自動車による事故種別傷病程度別搬送人員の状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69514.html",
@@ -561,7 +593,7 @@
     {
       "rankingKey": "general-perinatal-center-count",
       "shortLabel": "総合周産期母子医療センター（2026年）",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "東京都保健医療局「周産期医療とは」（周産期医療体制の解説ページ）",
         "sourceUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/syusankiiryo/syusankiiryotoha",
@@ -595,7 +627,7 @@
     {
       "rankingKey": "home-medical-visit-cases",
       "shortLabel": "訪問診療実施件数（2023年9月）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "厚生労働省 令和5年医療施設（静態・動態）調査 全国編 第166表「一般診療所数（重複計上）；実施件数，在宅医療サービス・開設者・病床の有無別」（e-Stat公表）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004026440",
@@ -612,7 +644,7 @@
     {
       "rankingKey": "home-nursing-visit-cases",
       "shortLabel": "訪問看護・指導実施件数（2023年9月）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -622,7 +654,7 @@
     {
       "rankingKey": "home-helper-users-per-office",
       "shortLabel": "訪問介護利用者数（1事業所当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ「Ｊ 福祉・社会保障」（総務省統計局、表番号0000010210）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
@@ -639,7 +671,7 @@
     {
       "rankingKey": "home-care-worker-annual-income",
       "shortLabel": "訪問介護従事者平均年収",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "賃金構造基本統計調査令和２年以降 一般_都道府県別_職種（特掲）DB（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003445758",
@@ -695,12 +727,12 @@
     {
       "rankingKey": "k6-score10plus-rate-12plus",
       "shortLabel": "K6が10点以上の割合（12歳以上・不詳除外）",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "国民生活基礎調査 健康02「世帯人員（12歳以上），悩みやストレスの有－悩みやストレスの原因（複数回答）－無・こころの状態（点数階級）・性別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002040959",
         "surveyedAt": "2026-09-16",
-        "rationale": "この統計表は国民生活基礎調査の健康票で、12歳以上の世帯人員についてK6の「こころの状態（点数階級）」を集計していることを示しており、同調査は保健・医療・福祉に関する国民生活の基礎資料を得ることを目的とした基幹統計である。K6が10点以上の割合は心理的苦痛を抱える人の推定割合を表し、身体的な医療資源・アウトカムだけでなく、医療・健康テーマの「こころの状態と相談・受療」の章でメンタルヘルス面から地域差を捉える指標として位置づけられる。",
+        "rationale": "この統計表は国民生活基礎調査の健康票で、12歳以上の世帯人員についてK6の「こころの状態（点数階級）」を集計していることを示しており、同調査は保健・医療・福祉に関する国民生活の基礎資料を得ることを目的とした基幹統計である。K6が10点以上の割合は心理的苦痛を抱える人の推定割合を表し、身体的な医療資源・アウトカムだけでなく、医療・健康テーマの心の健康の章でメンタルヘルス面から地域差を捉える指標として位置づけられる。",
         "adoptionCriteria": [
           "representativeness",
           "dataQuality",
@@ -708,6 +740,22 @@
         ],
         "readerQuestion": "自分の住む都道府県で心理的苦痛を感じている人（K6が10点以上）はどれくらいの割合いるのか。",
         "targetReaderOrDecision": "地域のメンタルヘルス施策を検討する自治体・保健関係者向け。"
+      }
+    },
+    {
+      "rankingKey": "suicide-rate-per-100k",
+      "shortLabel": "自殺率（人口10万人当たり）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "政府統計の総合窓口 e-Stat「統計項目の定義」I 健康・医療（自殺者・自殺率、人口動態調査）",
+        "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/I",
+        "surveyedAt": "2026-12-22",
+        "rationale": "社会・人口統計体系は、人口動態調査の死因が自殺の死亡者について、人口10万人対の自殺率を都道府県別に収録している。総数は人口の多い県ほど大きくなるため率で比べ、心の不調の受療や自覚症状と並べて、自殺が減っているかを2009年からの推移で読む。",
+        "adoptionCriteria": [
+          "representativeness",
+          "comparability"
+        ],
+        "readerQuestion": "自分の県の自殺率は下がってきているか。"
       }
     },
     {
@@ -833,75 +881,77 @@
   "sections": [
     {
       "key": "supply",
-      "title": "医療人材と施設",
-      "description": "医師・看護師・准看護師・一般病院を人口10万人当たりで比較します。医療人材は医療施設の従事者が対象です。",
+      "title": "近くに病院・診療所・病床・医師は足りているか",
+      "concern": "身近に受診できる病院や診療所、診てくれる医師が足りているか知りたい。",
+      "description": "一般病院・一般診療所・一般病院の病床・医療施設に従事する医師を、人口10万人当たりで比べます。病院・診療所・病床は2023年まで、医師は2022年までの値です。",
       "metricGroupKeys": [
-        "supply-1"
+        "supply-1",
+        "supply-7"
       ]
     },
     {
       "key": "life-expectancy-and-health",
-      "title": "健康寿命や平均寿命は延伸し生活習慣病のリスクを抑えられているか",
-      "concern": "長生きするだけでなく健康で元気に過ごせる期間が十分にあるかや重大な病気のリスクが心配です。",
+      "title": "健康に長く生きられる県か",
+      "concern": "長生きするだけでなく、健康に生活できる期間が十分にあるか知りたい。",
+      "description": "健康寿命は2019年と2022年、平均寿命は2020年までの5年ごとの値です。",
       "metricGroupKeys": [
-        "life-expectancy-and-health-1",
-        "healthy-years"
+        "healthy-years",
+        "life-expectancy-and-health-1"
       ]
     },
     {
       "key": "emergency-medical-care",
-      "title": "救急搬送の要請時に迅速な受け入れや体制が確保されているか",
-      "concern": "救急車の要請から病院収容までの時間や救急医療の受け入れ態勢が気になります。",
+      "title": "救急車を呼んだら病院まで何分かかるか",
+      "concern": "救急車を呼んでから病院に着くまでの時間が気になる。",
+      "description": "病院収容所要時間は2024年の値です。救急出動件数は人口千人当たりで、2023年までの値です。",
       "metricGroupKeys": [
-        "emergency-medical-care-1",
-        "emergency-medical-care-3"
+        "emergency-medical-care-1"
       ]
     },
     {
       "key": "perinatal-and-pediatric-care",
-      "title": "妊娠・出産や子どもへの専門医療体制は地域で確保されているか",
-      "concern": "身近な地域に分娩を扱う施設や小児科・産婦人科の医師が十分いるか心配です。",
+      "title": "お産ができる病院と周産期の体制は近くにあるか",
+      "concern": "身近な地域でお産ができ、赤ちゃんに何かあったときに診てもらえるか心配だ。",
+      "description": "分娩を扱う施設は2023年、総合周産期母子医療センターは2026年の値です。施設の数は総数なので、人口の多い県ほど大きくなります。新生児死亡率は、出生数の少ない県では年ごとに大きく上下します。",
       "metricGroupKeys": [
-        "perinatal-and-pediatric-care-1"
-      ],
-      "description": "医師数は2024年末、分娩を扱う施設は2023年の値です。"
+        "perinatal-and-pediatric-care-1",
+        "perinatal-and-pediatric-care-7"
+      ]
     },
     {
-      "key": "home-care-and-nursing",
-      "title": "在宅での医療・看護や介護サービスを受けられる環境は整っているか",
-      "concern": "住み慣れた自宅で医療や介護を受け続けられる基盤や介護人材が足りているか不安です。",
+      "key": "mental-health-support",
+      "title": "心の不調は県でどれくらいあり、自殺は減っているか",
+      "concern": "うつ病などの心の不調や自殺が、自分の県でどれくらいあるのか知りたい。",
+      "description": "気分障害の外来受療率は2023年の患者調査で、受診した人をもとにした値です。K6が10点以上の割合は2025年の国民生活基礎調査の回答から求めた値で、病気と診断された人の割合ではありません。自殺率は2009年から2023年までの値です。",
       "metricGroupKeys": [
-        "home-care-and-nursing-1",
-        "home-care-and-nursing-3"
+        "mental-health-support-7",
+        "mental-health-support-8"
       ]
     }
   ],
   "metricGroups": [
     {
       "key": "supply-1",
-      "title": "医師・看護師と一般病院の病床（人口10万人当たり）",
+      "title": "一般病院・一般診療所・一般病院の病床（人口10万人当たり）",
       "rankingKeys": [
-        "physicians-in-medical-facilities-per-100k",
-        "nurses-in-medical-facilities-per-100k",
+        "general-hospital-count-per-100k",
+        "general-clinic-count-per-100k",
         "general-hospital-bed-count-per-100k"
       ],
       "defaultCheckedKeys": [
-        "physicians-in-medical-facilities-per-100k",
-        "general-hospital-bed-count-per-100k"
+        "general-hospital-count-per-100k",
+        "general-clinic-count-per-100k"
       ]
     },
     {
-      "key": "life-expectancy-and-health-1",
-      "title": "男女の平均寿命の推移",
+      "key": "supply-7",
+      "title": "医療施設に従事する医師数（人口10万人当たり）",
       "rankingKeys": [
-        "life-expectancy-0-male",
-        "life-expectancy-0-female"
+        "physicians-in-medical-facilities-per-100k"
       ],
       "defaultCheckedKeys": [
-        "life-expectancy-0-male",
-        "life-expectancy-0-female"
-      ],
-      "view": "sex"
+        "physicians-in-medical-facilities-per-100k"
+      ]
     },
     {
       "key": "healthy-years",
@@ -917,68 +967,73 @@
       "view": "tiles"
     },
     {
-      "key": "emergency-medical-care-1",
-      "title": "救急出動の件数と病院収容までの時間",
+      "key": "life-expectancy-and-health-1",
+      "title": "男女の平均寿命の推移",
       "rankingKeys": [
-        "annual-emergency-dispatches-per-1000",
-        "ambulance-hospital-arrival-time"
+        "life-expectancy-0-male",
+        "life-expectancy-0-female"
       ],
       "defaultCheckedKeys": [
-        "annual-emergency-dispatches-per-1000",
-        "ambulance-hospital-arrival-time"
-      ]
+        "life-expectancy-0-male",
+        "life-expectancy-0-female"
+      ],
+      "view": "sex"
     },
     {
-      "key": "emergency-medical-care-3",
-      "title": "傷病程度別の救急搬送人員内訳",
+      "key": "emergency-medical-care-1",
+      "title": "病院収容までの時間と救急出動の件数",
       "rankingKeys": [
-        "ambulance-transported-deaths",
-        "ambulance-transported-severe",
-        "ambulance-transported-moderate",
-        "ambulance-transported-mild",
-        "ambulance-transported-other"
+        "ambulance-hospital-arrival-time",
+        "annual-emergency-dispatches-per-1000"
       ],
       "defaultCheckedKeys": [
-        "ambulance-transported-deaths"
+        "ambulance-hospital-arrival-time"
       ],
-      "view": "table"
+      "view": "tiles"
     },
     {
       "key": "perinatal-and-pediatric-care-1",
-      "title": "小児科・産婦人科の医師と分娩を扱う施設",
+      "title": "分娩を扱う施設と周産期の拠点",
       "rankingKeys": [
-        "medical-physicians-pediatrics",
-        "medical-physicians-obstetrics-gynecology",
         "delivery-hospital-count",
-        "delivery-clinic-count"
+        "delivery-clinic-count",
+        "general-perinatal-center-count"
       ],
       "defaultCheckedKeys": [
-        "medical-physicians-pediatrics"
+        "delivery-hospital-count"
       ],
       "view": "tiles"
     },
     {
-      "key": "home-care-and-nursing-1",
-      "title": "訪問診療と訪問看護の件数（2023年9月）",
+      "key": "perinatal-and-pediatric-care-7",
+      "title": "新生児死亡率",
       "rankingKeys": [
-        "home-medical-visit-cases",
-        "home-nursing-visit-cases"
+        "neonatal-mortality-rate-per-1000-births"
       ],
       "defaultCheckedKeys": [
-        "home-medical-visit-cases"
+        "neonatal-mortality-rate-per-1000-births"
+      ]
+    },
+    {
+      "key": "mental-health-support-7",
+      "title": "気分障害の受療とこころの状態",
+      "rankingKeys": [
+        "treatment-rate-mood-disorder-outpatient",
+        "k6-score10plus-rate-12plus"
+      ],
+      "defaultCheckedKeys": [
+        "treatment-rate-mood-disorder-outpatient"
       ],
       "view": "tiles"
     },
     {
-      "key": "home-care-and-nursing-3",
-      "title": "訪問介護の利用者数と従事者の年収",
+      "key": "mental-health-support-8",
+      "title": "自殺率",
       "rankingKeys": [
-        "home-helper-users-per-office",
-        "home-care-worker-annual-income"
+        "suicide-rate-per-100k"
       ],
       "defaultCheckedKeys": [
-        "home-helper-users-per-office",
-        "home-care-worker-annual-income"
+        "suicide-rate-per-100k"
       ]
     }
   ]

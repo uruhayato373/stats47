@@ -20,7 +20,7 @@ on:
         default: 'all'
         type: string
       only:
-        description: 'With ids=areas, limit to one repair ID (e.g. A31a). Empty = all approved areas. Required with ids=acquire'
+        description: 'With ids=areas, limit to one repair ID (e.g. A31a) or a JSON list run in parallel (e.g. ["A17","N07"]). Empty = all approved areas. Required with ids=acquire'
         required: false
         default: ''
         type: string
@@ -71,7 +71,13 @@ jobs:
   areas:
     if: github.event_name == 'workflow_dispatch' && inputs.ids == 'areas'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
+    # 種類ごとに別のジョブで照合する。書くのは内容ハッシュ名の新規キーだけなので、並べても互いに触らない。
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: ${{ fromJSON(startsWith(inputs.only, '[') && inputs.only || format('["{0}"]', inputs.only)) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
@@ -82,7 +88,7 @@ jobs:
       - name: Verify official archives and create immutable files
         env:
           APPLY: ${{ inputs.apply }}
-          ONLY: ${{ inputs.only }}
+          ONLY: ${{ matrix.id }}
         run: |
           flags=()
           if [[ "$APPLY" == true ]]; then flags+=(--apply); fi
@@ -94,7 +100,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
-          name: geo-areas-${{ github.run_id }}
+          name: geo-areas-${{ github.run_id }}-${{ strategy.job-index }}
           path: ${{ runner.temp }}/areas/out/*.json
           retention-days: 30
   publish:

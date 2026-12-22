@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-22",
   "notePeriod": {
     "start": "2026-11-21",
     "end": "2026-12-18"
@@ -21,13 +21,13 @@
     {
       "id": "muni-data",
       "name": "市区町村データ",
-      "stance": "price-test",
+      "stance": "keep",
       "products": 1,
       "priceMinYen": 1980,
       "priceMaxYen": 1980,
       "pageViews": 18,
       "salesYen": 0,
-      "nextReviewOn": "2027-01-05",
+      "nextReviewOn": "2027-06-30",
       "reviewDue": false
     },
     {
@@ -39,7 +39,7 @@
       "priceMaxYen": 980,
       "pageViews": 42,
       "salesYen": 0,
-      "nextReviewOn": "2026-12-30",
+      "nextReviewOn": "2027-06-30",
       "reviewDue": false
     },
     {
@@ -51,7 +51,7 @@
       "priceMaxYen": 2980,
       "pageViews": 1,
       "salesYen": 0,
-      "nextReviewOn": "2026-12-30",
+      "nextReviewOn": "2027-06-30",
       "reviewDue": false
     },
     {
@@ -107,18 +107,22 @@
     {
       "id": "PRICE-DATA-PACK-2026-11",
       "status": "running",
-      "reviewOn": "2026-12-30",
+      "reviewOn": "2027-06-30",
       "due": false
     },
     {
       "id": "PRICE-MUNI-INDUSTRY-2026-11",
-      "status": "running",
+      "status": "kept",
       "reviewOn": "2027-01-05",
       "due": false
     }
   ],
-  "unassigned": [],
-  "unassignedReasons": {},
+  "unassigned": [
+    "note:membership-estat-01-sokuhouchi"
+  ],
+  "unassignedReasons": {
+    "note:membership-estat-01-sokuhouchi": "どの商品群の条件にも当たらない"
+  },
   "products": [
     {
       "channel": "note",
@@ -471,6 +475,21 @@
       "status": "draft",
       "priceYen": 1980,
       "netPerSaleYen": 1692,
+      "pageViews": null,
+      "salesYen": null,
+      "unitsSold": null,
+      "lastPriceChange": null
+    },
+    {
+      "channel": "note",
+      "key": "membership-estat-01-sokuhouchi",
+      "title": "AIの統計の答えは「もっともらしい別の正しい数字」で間違える ── 速報値を選んだ試運転と、確かめ方",
+      "line": null,
+      "productId": null,
+      "productClass": null,
+      "status": "draft",
+      "priceYen": null,
+      "netPerSaleYen": null,
       "pageViews": null,
       "salesYen": null,
       "unitsSold": null,

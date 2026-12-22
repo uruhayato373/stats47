@@ -20,7 +20,6 @@ import { RankingAreaUnitSwitch } from "../RankingAreaUnitSwitch";
 import { RelatedArticlesCard } from '../RankingSidebar/RelatedArticlesCard';
 
 import { RankingKeyPageClient } from "./RankingKeyPageClient";
-import { RankingMakingOfLink } from "./RankingMakingOfLink";
 import { RankingPageFaqSection, RankingPageInsightsSection } from "./RankingPageAiSections";
 import {
   RankingPageCorrelationSection,
@@ -133,7 +132,6 @@ export function RankingPageClientShell({
               sources={[...resolveRankingItemDataSources(model.rankingItem), getReferenceDataSource("codh-historical-boundaries")]}
               surface="ranking_source"
             />
-            <RankingMakingOfLink rankingKey={rankingKey} />
           </div>
         ),
         adRowMid: midRow.length > 0 ? (

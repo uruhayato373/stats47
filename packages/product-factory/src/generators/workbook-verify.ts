@@ -96,11 +96,12 @@ export class FormulaEvaluator {
     const flat = (v: V): V[] => (Array.isArray(v) ? v.flat() : [v]);
     switch (fn) {
       case "NA": return NA;
+      case "ISNUMBER": { const v = h.scalar(args[0]()); return typeof v === "number"; }
       case "IF": { const c = h.scalar(args[0]()); if (isErr(c)) return c; const truthy = typeof c === "number" ? c !== 0 : Boolean(c); return truthy ? args[1]() : args[2] ? args[2]() : false; }
       case "IFERROR": { const v = h.scalar(args[0]()); return isErr(v) ? args[1]() : v; }
       case "OR": return args.some((a) => { const v = h.scalar(a()); return !isErr(v) && Boolean(v); });
       case "AND": return args.every((a) => { const v = h.scalar(a()); return !isErr(v) && Boolean(v); });
-      case "SUM": return flat(args.map((a) => a()) as unknown as V).reduce<number>((t, v) => t + (typeof v === "number" ? v : 0), 0);
+      case "SUM": return (args.map((a) => a()) as unknown[]).flat(Infinity as 1).reduce<number>((t, v) => t + (typeof v === "number" ? v : 0), 0); // 範囲は 2 次元なので深さを問わず平らにする
       case "INDEX": {
         const range = args[0]();
         if (!Array.isArray(range)) return range;

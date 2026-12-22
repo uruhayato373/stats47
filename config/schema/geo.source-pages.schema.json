@@ -24,6 +24,7 @@
               "rights": { "enum": ["source", "review", "conditions", "verified-cc", "verified-legacy"] },
               "geometry": { "enum": ["repair", "check", "point", "line", "area", "mixed"] },
               "kml": { "enum": ["web-only", "planned", "viewport"] },
+              "kmlReason": { "type": "string", "minLength": 1 },
               "basis": { "type": "string", "minLength": 1 },
               "delivery": { "enum": ["hold", "web-only", "with-credit"] },
               "repairVersion": { "type": "string", "minLength": 1 },
@@ -53,6 +54,7 @@
               "reviewedVersion": { "type": "string", "minLength": 1 },
               "reviewedAt": { "type": "string", "format": "date" }
             },
+            "allOf": [{ "if": { "properties": { "kml": { "const": "web-only" } } }, "then": { "required": ["kmlReason"] } }],
             "if": { "properties": { "kml": { "const": "viewport" } } },
             "then": {
               "required": ["nameField", "reviewedVersion", "reviewedAt"],

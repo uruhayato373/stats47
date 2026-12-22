@@ -22,6 +22,16 @@ describe("complete HTML before Workers Cache", () => {
     expect(fetchPage).toHaveBeenCalledTimes(2);
   });
 
+  it("keeps a page whose upstream data was unavailable out of the shared cache", async () => {
+    const page = html(complete.replace("人口動態", '<p data-page-unavailable="geo-source">地図ファイルを確認できませんでした</p>'));
+    page.headers.set("Cloudflare-CDN-Cache-Control", "public, max-age=86400");
+    const response = await fetchCompletePageResponse(request, vi.fn().mockResolvedValue(page));
+    expect(response.status).toBe(200);
+    expect(response.headers.get("Cache-Control")).toBe("private, no-store");
+    expect(response.headers.has("Cloudflare-CDN-Cache-Control")).toBe(false);
+    expect(response.headers.has("Cache-Tag")).toBe(false);
+  });
+
   it("returns an uncached 503 after two incomplete attempts", async () => {
     const fetchPage = vi.fn().mockImplementation(() => Promise.resolve(html("<html><body>incomplete")));
     const response = await fetchCompletePageResponse(request, fetchPage);

@@ -3,7 +3,7 @@ import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog
 import { describe, expect, it } from 'vitest';
 
 import { buildPointKml, pointExportIssue } from '../geo-point-kml';
-import { approvedAssets, datasetJson, pointExportFor } from '../geo-source-publication';
+import { approvedAssets, datasetJson, itemIndexIssue, pointExportFor } from '../geo-source-publication';
 
 import type { Feature } from 'geojson';
 
@@ -101,8 +101,15 @@ describe('面・混在・旧約款のKML', () => {
     expect(pointExportFor(m, {...p, rollout:{...p.rollout, geometry:'check'}})).toBeUndefined();
     expect(pointExportFor({...m, license:'commercial-ok'}, p)).toBeUndefined();
   });
-  it('破損の見つかった種類、閲覧のみの種類、1地物が大きすぎる種類はKMLを出さない', () => {
-    for (const id of ['A24','N07','N02','A31b','A19','A51','A53','A31a','A22','A09','A18','A23','A38','A30a5'])
+  it('原典から作り直した線は、承認した区画だけを線として保存させる', () => {
+    for (const id of ['N02','N07']) {
+      const [m, p] = pick(id);
+      expect(pointExportFor(m, p), id).toMatchObject({shape:'line',terms:'cc-by-4.0'});
+      expect(p.rollout.repairs?.length, id).toBeGreaterThan(0);
+    }
+  });
+  it('原典に破損がある種類、閲覧のみの種類、1地物が大きすぎる種類はKMLを出さない', () => {
+    for (const id of ['A24','A31b','A19','A51','A53','A31a','A22','A09','A18','A23','A38','A30a5'])
       expect(pointExportFor(...pick(id)), id).toBeUndefined();
   });
   it('面は外周と穴を書き、旧約款は商用可の約款を出典に書く', () => {
@@ -152,6 +159,11 @@ describe('原典照合を済ませた配信ファイルの選別', () => {
       expect(approvedAssets(item,entry,{...page,rollout:{...page.rollout,...change}})).toBeNull();
     }
     expect(approvedAssets(item,{...entry,license:'commercial-ok'},page)).toBeNull();
+  });
+  it('区画一覧が前の版のまま、または台帳の区画が載っていないと、地図が出ない原因として報告する',()=>{
+    expect(itemIndexIssue(page,item)).toBeUndefined();
+    expect(itemIndexIssue(page,{...item,version:'22'})).toContain('版');
+    expect(itemIndexIssue(page,{...item,assets:item.assets.slice(1)})).toContain('1区画');
   });
   it('原典のURL・版・ファイル・照合値が一意で、保留時は配信できない',()=>{
     for(const p of GEO_SOURCE_PAGES){

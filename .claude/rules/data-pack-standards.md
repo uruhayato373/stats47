@@ -140,6 +140,8 @@ npm run test:run   --workspace=@stats47/product-factory
 - 承認前の生成物を note.com、R2、公開用カタログへ自動反映しない。
 - 添付は `.local/data-packs/<id>/<version>/manifest.json` を参照し、商品ファイルを複製して
   新しいSSOTを作らない。
+- 販売中の記事の添付だけを替えるときは `replace-pack-attachments.mjs` (`store` → `update` → `record`) を使い、本文を貼り直さない。
+  地図の指標・出典の行数など、ZIP の中身を説明する本文の文が新しい版でも正しいかを、差し替える前に全商品で照合する (2026-12-22)。
 - 有料境界は `<!-- paid:start -->` を唯一のマーカーとし、有料ラインと添付物を境界より後ろに置く。
 
 ### 決定的検証

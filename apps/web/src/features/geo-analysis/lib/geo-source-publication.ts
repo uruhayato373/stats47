@@ -32,12 +32,21 @@ export function approvedAssets(item:GeoSourceItem,meta:GisDatasetMeta,page?:GeoS
   return {...item,assets:selected,sourceCount:assets.length};
 }
 
+/** 台帳の版と区画が R2 の区画一覧に揃っているか。揃わないと approvedAssets が地図を出さない。 */
+export function itemIndexIssue(page:GeoSourcePageContent,item:Pick<GeoSourceItem,'version'|'assets'>):string|undefined {
+  if(item.version!==page.version)return `版が ${item.version} のまま（台帳は ${page.version}）`;
+  const prefix='gis/mlit-ksj/'+page.dataId+'/'+page.version+'/';
+  const listed=new Set(item.assets.map(a=>a.key));
+  const missing=(page.rollout.repairs??[]).flatMap(a=>a.files).filter(f=>!listed.has(prefix+f.file));
+  return missing.length ? `台帳の${missing.length}区画が一覧に無い（${missing[0].file}）` : undefined;
+}
+
 export type KmlShape = 'point' | 'line' | 'area' | 'mixed';
 
 /** 台帳で確認した形と原典の形が一致するときだけ、KML に書く形を決める。repair は原典照合済みの区画だけを配信する。 */
 function kmlShape(checked: string, type: GisDatasetMeta['geometryType']): KmlShape | undefined {
   if (checked === 'point' && type === 'point') return 'point';
-  if (checked === 'line' && type === 'line') return 'line';
+  if ((checked === 'line' || checked === 'repair') && type === 'line') return 'line';
   if ((checked === 'area' || checked === 'repair') && (type === 'polygon' || type === 'mesh')) return 'area';
   if (checked === 'mixed' && type === 'mixed') return 'mixed';
   return undefined;

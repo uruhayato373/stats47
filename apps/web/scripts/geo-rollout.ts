@@ -4,7 +4,7 @@ import { R2_PUBLIC_ORIGIN } from '@stats47/r2-storage/keys';
 import { SITE } from '@stats47/types';
 
 import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
-import { datasetJson, pointExportFor } from '../src/features/geo-analysis/lib/geo-source-publication';
+import { datasetJson, itemIndexIssue, pointExportFor } from '../src/features/geo-analysis/lib/geo-source-publication';
 
 import type { Browser } from 'playwright';
 
@@ -124,14 +124,21 @@ async function verifyR2() {
       else { row.mismatch++; if (row.sample.length < 3) row.sample.push(job.file + ':' + res.status); }
     }
   }));
+  // サイトは区画一覧 item.json の版と区画が台帳と揃わないと地図を出さない。実体だけ揃っても公開できていない。
+  const broken: string[] = [];
+  for (const page of pages.filter(p => rows.has(p.dataId) && p.rollout.delivery !== 'hold')) {
+    const res = await fetch(`${origin}/app/geo/datasets/${page.dataId}/item.json?verify=${stamp}`, { signal: AbortSignal.timeout(120000) });
+    const issue = res.ok ? itemIndexIssue(page, await res.json()) : 'HTTP ' + res.status;
+    if (issue) { broken.push(page.dataId); console.log([page.dataId, '区画一覧', issue].join('\t')); }
+  }
   const sum = { ok: 0, missing: 0, mismatch: 0, held: 0 };
   for (const [id, r] of rows) {
     console.log([id, r.held ? 'hold' : 'serve', 'ok=' + r.ok, 'missing=' + r.missing, 'mismatch=' + r.mismatch, r.sample.join(' ')].join('\t'));
     if (r.held) sum.held += r.ok + r.missing + r.mismatch;
     else { sum.ok += r.ok; sum.missing += r.missing; sum.mismatch += r.mismatch; }
   }
-  console.log({ files: jobs.length, ...sum });
-  if (sum.missing || sum.mismatch) process.exitCode = 1;
+  console.log({ files: jobs.length, ...sum, brokenIndex: broken.length });
+  if (sum.missing || sum.mismatch || broken.length) process.exitCode = 1;
 }
 
 async function run() {

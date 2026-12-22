@@ -3,10 +3,11 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**761 件** (最終更新: 2026-12-20)
+**762 件** (最終更新: 2026-12-21)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-21 | 📸 Instagram | ranking/number-of-simple-lodging-facilities | 首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。  2019年度の簡易宿所の施設数です。2017〜202… | [🔗](https://www.instagram.com/reel/DhNQZEsvXP4/) |
 | 2026-12-20 | 📸 Instagram | ranking/public-bath-count | 1996年度の銭湯は東京1,503か所、大阪1,502か所。差はたった1か所でした。  その翌年、何か所差で逆転したと思… | [🔗](https://www.instagram.com/reel/DhKxG-qvPDq/) |
 | 2026-12-20 | 𝕏 X | buzz-map/high-child-share-cities | 15歳未満の割合が15%以上の市町村は、全国で55。そのうち23が沖縄県に。 「全都道府県」で沖縄県を選ぶと、どの街か探… | [🔗](https://x.com/stats47jp373/status/2134604732778086532) |
 | 2026-12-20 | 𝕏 X | buzz-map/daytime-population-hub-muni | 千代田区の昼の人口は、夜の約13.55倍。 通勤・通学で、あなたの街は増える？ 減る？ 「自治体名」で地元を検索。昼夜間… | [🔗](https://x.com/stats47jp373/status/2134487704582996153) |

@@ -1,7 +1,7 @@
 ---
 type: theme-catalog-review
 date: 2026-11-14
-status: proposal-ready
+status: implemented-pending-release
 theme: living-housing
 supersedes: null
 tags: [theme-catalog, proposal, theme-page-review]
@@ -124,11 +124,14 @@ tags: [theme-catalog, proposal, theme-page-review]
 - 確かめていない: 追加する 2 指標 (`rented-housing-ratio`・`private-rental-housing-rent-per-3-3m2`) は、このテーマの `selection` が無い。一次資料の出典を確かめたうえで `/backfill-theme-selection` の gate を通して書く。
 - 確かめていない: 空き家の構成比の図と、章 1 の 3 指標のカードが、同じ指標を二度見せない (`card-chart-duplicate`) ことは、図の指標が空き家の種類 4 つでカードと別なので問題にならない見込みだが、検査は実行していない。
 
+## 実装の記録 (2026-12-22)
+
+- 5 章の案のとおりカタログを手で直した。
+- 追加した借家比率・民営家賃と、カードへ上げた 65 歳以上の単独世帯の割合の選定根拠を、`selection-backfill.mjs apply` の引用照合を通して書いた。案の表は 65 歳以上の単独世帯に「既存の `selection` がある」としていたが、定型文だったので書き直した。
+- R2 の世帯の 3 指標 (単独世帯・核家族世帯・65 歳以上の単独世帯) は 2025 年の値まで入っている (2026-12-22 に `values.json` で 47 県を確認)。案の表の「最新は 2020 年」は古いので、章の説明には年を書いていない。
+- 検証 (2026-12-22): `validate:catalog` error 0 (警告は 238 から 237。3 テーマの新しい警告は無し)、`generate:catalog --check`・件数の基準・依存ミラー・調査の分類・内訳の台帳・`metrics:check`・`content:check`、`packages/data-configs` の vitest 1593 件、`apps/web` の theme 関係と `src/__tests__` の vitest 780 件、`theme:quality:test`、品質警告の上限 (`--base origin/main`)、`data-configs`・`types`・`apps/web` の型検査が通った。
+- 未確認: 画面の描画とページの高さ (`measure-theme-weight.mjs`) は実行していない。公開日の実験の登録 (`metricScope: all-routes`) は本番に出した日に行う。
+
 ## 採用決定
 
-ユーザー承認待ち。判断が要る点:
-
-1. 世帯の章を章 1 の次に置き、章の並びを検索語の多い順に近づけてよいか (章 1 は空き家が primary なので動かさない案)。
-2. 住宅ローンの負債と世帯の平均人員をカードから外してよいか。
-3. 住まいの広さの章 (検索語 1 回) を残すか。外す場合は章が 4 になり、空いた枠に何を置くかを決める (候補は無い)。
-4. 「住みやすい県」(表示 1,956 回) は、住まいの 1 テーマでは答えきれない。どのページが受けるか (ランキングの総合ページなど) を、別の判断として決めるか。
+2026-12-22: オーナーが章立ての提案を採用した。住まいの広さの章は残した。「住みやすい県」をどのページが受けるかは、この実装の範囲外で未決。

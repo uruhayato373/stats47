@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { acceptanceFailures, buildMatrix, buildPopulation, designGaps, diffBaseline, evaluateCandidates, requiredSales, summarizePhases, PHASES } from '../lib/data-pack-rollout.mjs';
+import { acceptanceFailures, buildMatrix, buildPopulation, designGaps, diffBaseline, evaluateCandidates, requiredSales, summarizePhases, PHASES, deviceStatus, requiredEnvironments } from '../lib/data-pack-rollout.mjs';
 import { buildRollout, loadRolloutInputs } from '../lib/data-pack-rollout-io.mjs';
-import { breakEven, judgeTrial, measureProducts, parseCsv } from '../lib/data-pack-measure.mjs';
+import { breakEven, judgeTrial, measureProducts, noteSalesFromDaily, parseCsv } from '../lib/data-pack-measure.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../../../..');
 
@@ -173,13 +173,54 @@ test('問いかけのリンクは商品カードの I・C と分けて数え、�
   assert.deepEqual(p.guidance, { I: 380, C: 9, CI: 9 / 380 });
 });
 
-test('現物: 採算は手取り・返金・費用を分け、販売数が欠測なら判定しない', () => {
+test('現物: 採算は手取り・返金・費用を分け、note の売上明細で公開日から観測された販売数で判定する', () => {
   const r = buildRollout(loadRolloutInputs(ROOT));
   for (const row of r.matrix.filter((x) => x.productId)) {
-    assert.equal(row.profit.units, null, row.productId);
-    assert.equal(row.profit.contributionYen, null);
-    assert.match(row.profit.verdict, /欠測/);
+    const m = r.measurement.products.find((p) => p.productId === row.productId);
+    assert.equal(m.salesCoverage, 'covered', `${row.productId}: 売上明細が公開日から途切れず観測されている`);
+    assert.equal(row.profit.units, m.units);
     assert.ok(row.profit.netPerSaleYen > 0 && row.profit.netPerSaleYen < row.profit.listPriceYen, row.productId);
     assert.ok(row.profit.fixedCostYen > 0);
+    assert.equal(row.profit.contributionYen, row.profit.netRevenueYen - row.profit.supportCostYen - row.profit.fixedCostYen);
   }
+});
+
+test('note の売上明細: 公開日から途切れずに観測された期間だけ数え、途切れ・観測前の公開は欠測にする', () => {
+  const month = (start, end, rows = []) => ({ coverage: [{ start, end }], rows });
+  const sale = (date, productId, quantity = 1, kind = 'sales') => ({ date, channel: 'note', productId, kind, quantity, amountYen: 980 * quantity });
+  const daily = [month('2026-10-01', '2026-10-31', [sale('2026-10-20', 'nA'), sale('2026-10-25', 'nA', 2), sale('2026-10-26', 'nB')]), month('2026-11-01', '2026-11-30', [sale('2026-11-03', 'nA', 1, 'refund')])];
+  assert.deepEqual(noteSalesFromDaily({ noteId: 'nA', publishedOn: '2026-10-24', daily }), { units: 2, refunds: 1, grossYen: 1960, through: '2026-11-30', from: '2026-10-24' }, '公開日より前の明細は数えない');
+  assert.equal(noteSalesFromDaily({ noteId: 'nA', publishedOn: '2026-09-15', daily }), null, '公開日が観測の始まりより前なら欠測');
+  const gap = [month('2026-10-01', '2026-10-31'), month('2026-11-05', '2026-11-30', [sale('2026-11-10', 'nA')])];
+  assert.equal(noteSalesFromDaily({ noteId: 'nA', publishedOn: '2026-10-24', daily: gap }).through, '2026-10-31', '途切れた後の期間は数えない');
+  assert.equal(noteSalesFromDaily({ noteId: 'nA', publishedOn: '2026-10-24', daily: gap }).units, 0);
+  assert.equal(noteSalesFromDaily({ noteId: null, publishedOn: '2026-10-24', daily }), null);
+  const rows = [{ productId: 'P-01', noteId: 'nA', articleKey: 'k', publishedOn: '2026-10-24' }];
+  const m = measureProducts({ rows, week: null, referralsCsv: null, navCsv: null, salesLedger: null, noteDaily: daily }).products[0];
+  assert.equal(m.units, 2);
+  assert.equal(m.salesCoverage, 'covered');
+  assert.equal(measureProducts({ rows, week: null, referralsCsv: null, navCsv: null, salesLedger: null }).products[0].units, null, '明細が無ければ欠測のまま');
+});
+
+test('実機確認: 追加物から要る環境を決め、同じ ZIP の SHA の記録だけで全環境 pass のときに確認済みにする', () => {
+  const sha = 'a'.repeat(64);
+  const cand = (files) => ({ subjectId: 'P-01', zip: { sha256: sha }, files: files.map((p) => ({ path: p, origin: 'added' })) });
+  const muni = cand(['templates/comparison-template.xlsx', 'gis/join-table.csv']);
+  assert.deepEqual(requiredEnvironments(muni), ['excel-win', 'excel-mac', 'qgis']);
+  assert.deepEqual(requiredEnvironments(cand(['templates/pref-tile-sample.svg'])), ['powerpoint']);
+  const ok = (env, extra = {}) => ({ subjectId: 'P-01', zipSha256: sha, environment: env, result: 'pass', checkedOn: '2026-12-22', checkedBy: 'owner', ...extra });
+  const all = [ok('excel-win'), ok('excel-mac'), ok('qgis')];
+  assert.equal(deviceStatus(muni, all).reached, true);
+  assert.deepEqual(deviceStatus(muni, all.filter((c) => c.environment !== 'qgis')).missing, ['qgis'], '環境が欠ければ未確認');
+  assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, zipSha256: 'b'.repeat(64) }))).reached, false, '作り直す前の ZIP の確認は引き継がない');
+  const failedLater = [...all, ok('excel-mac', { result: 'fail', checkedOn: '2026-12-23' })];
+  assert.deepEqual(deviceStatus(muni, failedLater).failed, ['excel-mac'], '同じ環境は最後の記録を採る');
+  const fixedLater = [...failedLater, ok('excel-mac', { checkedOn: '2026-12-24' })];
+  assert.equal(deviceStatus(muni, fixedLater).reached, true);
+  assert.equal(deviceStatus(muni, all.map((c) => ({ ...c, subjectId: 'P-02' }))).reached, false, '別の商品の記録は使わない');
+  assert.equal(deviceStatus(null, all).reached, false);
+  const excluded = deviceStatus(muni, all, [{ subjectId: 'P-01', reason: '登録しない', decidedOn: '2026-12-22' }]);
+  assert.equal(excluded.reached, false, '差し替えないと決めた候補は、記録があっても確認済みの段階に進めない');
+  assert.match(excluded.basis, /対象外.*登録しない/);
+  assert.deepEqual(excluded.missing, [], '対象外の候補を確認待ちに数えない');
 });

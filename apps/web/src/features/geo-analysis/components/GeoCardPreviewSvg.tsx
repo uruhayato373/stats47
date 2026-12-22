@@ -181,7 +181,7 @@ export function GeoCardPreviewSvg({
 /** 見本の地図を取得できなかったときに枠の中へ出す代わりの表示 */
 export function GeoCardPreviewFallback() {
   return (
-    <div className="flex h-full items-center justify-center gap-2 px-4 text-sm text-muted-foreground">
+    <div data-page-unavailable="geo-preview" className="flex h-full items-center justify-center gap-2 px-4 text-sm text-muted-foreground">
       <MapPin className="h-5 w-5" aria-hidden="true" />
       地図プレビューを取得できませんでした
     </div>
