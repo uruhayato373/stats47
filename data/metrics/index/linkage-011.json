@@ -2,6 +2,150 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
+      "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
+      "title": "高齢者等用設備住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H223005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H223005"
+        },
+        "derived": false,
+        "configHash": "944624d78ef83b04"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-with-fire-detection",
+      "pageId": "ranking:dwellings-with-fire-detection",
+      "title": "自動火災感知設備あり住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2250"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2250"
+        },
+        "derived": false,
+        "configHash": "65f95f7c04e19b4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-with-fire-detection",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:dwellings-with-fire-detection",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-with-fire-detection-non-wooden",
+      "pageId": "ranking:dwellings-with-fire-detection-non-wooden",
+      "title": "自動火災感知設備あり住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H225002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H225002"
+        },
+        "derived": false,
+        "configHash": "2634f15267a5bbe9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dwellings-with-fire-detection-non-wooden",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-with-fire-detection-owner-occupied",
+      "pageId": "ranking:dwellings-with-fire-detection-owner-occupied",
+      "title": "自動火災感知設備あり住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H225003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H225003"
+        },
+        "derived": false,
+        "configHash": "1337dda7e4dee788"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dwellings-with-fire-detection-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-with-fire-detection-rented",
       "pageId": "ranking:dwellings-with-fire-detection-rented",
       "title": "自動火災感知設備あり住宅数",
@@ -403,6 +547,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0003411564",
+          "filters": {
+            "cdCat01": "190"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003411562",
           "filters": {
@@ -428,12 +579,15 @@
               "estatParams": {
                 "statsDataId": "0003411562",
                 "cdCat01": "00260"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "f6198eee23d760f5"
+        "configHash": "c7f4cadcfd4d0bbf"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -444,6 +598,10 @@
         {
           "pageId": "blog:early-neonatal-deaths-prefecture-gap",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:early-neonatal-deaths",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:early-neonatal-deaths",
@@ -6242,159 +6400,6 @@
       "consumers": [
         {
           "pageId": "ranking:elderly-single-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-welfare-center-staff-count-dedicated",
-      "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
-      "title": "老人福祉センター従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230144"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230144"
-        },
-        "derived": false,
-        "configHash": "5f8afc149e96501f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-welfare-center-staff-count-fulltime",
-      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
-      "title": "老人福祉センター従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230145"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230145"
-        },
-        "derived": false,
-        "configHash": "4fbb1e418d159d4a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-welfare-expenditure-ratio-pref-finance",
-      "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
-      "title": "老人福祉費割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0310501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0310501"
-        },
-        "derived": false,
-        "configHash": "cc1d8769fe9830be"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:nursing-care-shortage-2040",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-welfare-expense-municipal",
-      "pageId": "ranking:elderly-welfare-expense-municipal",
-      "title": "老人福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3203032"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020204",
-          "filters": {
-            "cdCat01": "D3203032"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3203032"
-        },
-        "derived": false,
-        "configHash": "45a98b4401d6b28f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-welfare-expense-municipal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:elderly-welfare-expense-municipal",
           "kind": "ranking"
         }
       ],

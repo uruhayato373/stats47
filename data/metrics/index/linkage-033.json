@@ -2,6 +2,198 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "national-price-regional-difference-index-clothing-footwear",
+      "pageId": "ranking:national-price-regional-difference-index-clothing-footwear",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5209"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5209"
+        },
+        "derived": false,
+        "configHash": "f125a84523e773d6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-clothing-footwear",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-culture-recreation",
+      "pageId": "ranking:national-price-regional-difference-index-culture-recreation",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5213"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5213"
+        },
+        "derived": false,
+        "configHash": "fadc283cf397247f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-culture-recreation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-education",
+      "pageId": "ranking:national-price-regional-difference-index-education",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5212"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5212"
+        },
+        "derived": false,
+        "configHash": "684e9af1c2531ee6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-education",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-food",
+      "pageId": "ranking:national-price-regional-difference-index-food",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5205"
+        },
+        "derived": false,
+        "configHash": "27de42414ae78b9a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-food",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-furniture-household",
+      "pageId": "ranking:national-price-regional-difference-index-furniture-household",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5208"
+        },
+        "derived": false,
+        "configHash": "1bcbcb2055d48543"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-furniture-household",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-health-medical",
+      "pageId": "ranking:national-price-regional-difference-index-health-medical",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5210"
+        },
+        "derived": false,
+        "configHash": "0363f113234e362c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-health-medical",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-price-regional-difference-index-housing",
       "pageId": "ranking:national-price-regional-difference-index-housing",
       "title": "全国物価地域差指数",
@@ -3892,6 +4084,13 @@
           "filters": {
             "cdCat01": "A4280"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003411564",
+          "filters": {
+            "cdCat01": "140"
+          }
         }
       ],
       "recipe": {
@@ -3909,6 +4108,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:neonatal-deaths",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:neonatal-deaths",
           "kind": "ranking"
@@ -4265,6 +4468,345 @@
       "consumers": [
         {
           "pageId": "ranking:net-increase-rate-deposits-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-0-14",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "301",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "301",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat01": "301",
+          "cdCat02": "0",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "derived": false,
+        "configHash": "bdc3ec4b6b0d42ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-0-14",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-0-14",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-20s",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat02": "0",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "205",
+              "206"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "bd3557e725e468a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "net-migration-aged-20s-female",
+        "net-migration-aged-20s-male"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-20s",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-20s",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-20s-female",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "2",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "2",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat02": "2",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "205",
+              "206"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "dce47191cc741e84"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-20s-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-20s-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-20s-male",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "1",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "1",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat02": "1",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "205",
+              "206"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "e904df2add20d609"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-20s-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-20s-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-30s",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat02": "0",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "207",
+              "208"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "8e0bf0b362d0a6ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-30s",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-30s",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-migration-aged-65-plus",
+      "pageId": null,
+      "title": "転入超過数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "401",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003419945",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "401",
+            "cdCat02": "0",
+            "cdCat03": "60000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003419945",
+          "cdCat01": "401",
+          "cdCat02": "0",
+          "cdCat03": "60000",
+          "cdTab": "04"
+        },
+        "derived": false,
+        "configHash": "293c58a29068f69d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:net-migration-aged-65-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:net-migration-aged-65-plus",
           "kind": "ranking"
         }
       ],
@@ -6255,834 +6797,6 @@
       "consumers": [
         {
           "pageId": "ranking:new-graduate-starting-salary-highschool-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-graduate-starting-salary-university-female",
-      "pageId": "ranking:new-graduate-starting-salary-university-female",
-      "title": "新規学卒者初任給",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F0620305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0620305"
-        },
-        "derived": false,
-        "configHash": "a6154b3720f3e74c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-graduate-starting-salary-university-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-graduate-starting-salary-university-male",
-      "pageId": "ranking:new-graduate-starting-salary-university-male",
-      "title": "新規学卒者初任給",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F0620303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0620303"
-        },
-        "derived": false,
-        "configHash": "cf45975184ea3eba"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-graduate-starting-salary-university-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-hire-count",
-      "pageId": "ranking:new-hire-count",
-      "title": "入職者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003376330",
-          "filters": {
-            "cdCat01": "S100",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003376330",
-          "cdCat01": "S100",
-          "cdCat02": "100"
-        },
-        "derived": false,
-        "configHash": "b913901ebda1fd39"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:new-hire-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:new-hire-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-housing-construction-ratio",
-      "pageId": "ranking:new-housing-construction-ratio",
-      "title": "着工新設住宅比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H01204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H01204"
-        },
-        "derived": false,
-        "configHash": "36c62c30b1ac0cc3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:new-housing-construction-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-housing-floor-area",
-      "pageId": "ranking:new-housing-floor-area",
-      "title": "着工新設住宅床面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2600"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2600"
-        },
-        "derived": false,
-        "configHash": "3d6184f7feb5dd18"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:new-housing-floor-area",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:new-housing-floor-area",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-housing-starts",
-      "pageId": "ranking:new-housing-starts",
-      "title": "着工新設住宅戸数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1800"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1800"
-        },
-        "derived": false,
-        "configHash": "c5d7ac4cfabe9d9f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:construction-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:cc-estat-12-housing-treemap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:new-housing-starts-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:new-housing-starts",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:new-housing-starts",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:construction-industry",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:living-housing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "construction-industry",
-        "living-housing"
-      ]
-    },
-    {
-      "metricKey": "new-inpatients",
-      "pageId": "ranking:new-inpatients",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821002"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821002"
-        },
-        "derived": false,
-        "configHash": "999b2d26829ee5f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-inpatients-general-hospital",
-      "pageId": "ranking:new-inpatients-general-hospital",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821102"
-        },
-        "derived": false,
-        "configHash": "092157673237e32c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients-general-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-inpatients-psychiatric-hospital",
-      "pageId": "ranking:new-inpatients-psychiatric-hospital",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821202"
-        },
-        "derived": false,
-        "configHash": "96e442ac25bb16f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients-psychiatric-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-job-applications-general",
-      "pageId": "ranking:new-job-applications-general",
-      "title": "新規求職申込件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3101"
-        },
-        "derived": false,
-        "configHash": "f25de822ac476241"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-job-applications-general",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-owner-occupied-housing-ratio",
-      "pageId": "ranking:new-owner-occupied-housing-ratio",
-      "title": "着工新設持ち家比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H01601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H01601"
-        },
-        "derived": false,
-        "configHash": "2ef595c58530e45e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:new-owner-occupied-housing-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-owner-occupied-sale-housing-starts-floor-area",
-      "pageId": "ranking:new-owner-occupied-sale-housing-starts-floor-area",
-      "title": "着工新設持家・分譲住宅床面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2610"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2610"
-        },
-        "derived": false,
-        "configHash": "42cb07c4398715d7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:new-owner-occupied-sale-housing-starts-floor-area",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,156 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employee-ratio-300plus-employee-establishments-private",
+      "pageId": "ranking:employee-ratio-300plus-employee-establishments-private",
+      "title": "300人以上事業所の従業者割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C03210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C03210"
+        },
+        "derived": false,
+        "configHash": "0f493845af39e6ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:prefectural-income-gdp-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:employee-ratio-300plus-employee-establishments-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employee-ratio-5-9-employee-establishments-private",
+      "pageId": "ranking:employee-ratio-5-9-employee-establishments-private",
+      "title": "5〜9人事業所の従業者割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C03207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C03207"
+        },
+        "derived": false,
+        "configHash": "35414db5b0de24ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employee-ratio-5-9-employee-establishments-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-accommodation-food-services",
+      "pageId": "ranking:employees-accommodation-food-services",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220719"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220719"
+        },
+        "derived": false,
+        "configHash": "91e8e508cf07779b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employees-accommodation-food-services",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:employees-accommodation-food-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-agriculture-forestry",
+      "pageId": "ranking:employees-agriculture-forestry",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220703"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220703"
+        },
+        "derived": false,
+        "configHash": "54e0de95bf5ac266"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employees-agriculture-forestry",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:employees-agriculture-forestry",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-census",
       "pageId": "ranking:employees-census",
       "title": "雇用者数",
@@ -6076,335 +6226,6 @@
       "consumers": [
         {
           "pageId": "ranking:environment-pollution-test-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "environmental-sanitation-expenses-prefecture",
-      "pageId": "ranking:environmental-sanitation-expenses-prefecture",
-      "title": "環境衛生費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3103044"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3103044"
-        },
-        "derived": false,
-        "configHash": "a0597dd28c6afed1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:environmental-sanitation-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "establishment-ratio-1-4-employees-private",
-      "pageId": "ranking:establishment-ratio-1-4-employees-private",
-      "title": "従業者1～4人の事業所割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02206"
-        },
-        "derived": false,
-        "configHash": "11588a7b9a019630"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:establishment-ratio-1-4-employees-private",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:business-demography",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "business-demography"
-      ]
-    },
-    {
-      "metricKey": "establishment-ratio-10-29-employees-private",
-      "pageId": "ranking:establishment-ratio-10-29-employees-private",
-      "title": "従業者10～29人の事業所割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02208"
-        },
-        "derived": false,
-        "configHash": "2d7eccc92ba07742"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:establishment-ratio-10-29-employees-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "establishment-ratio-100-299-employees-private",
-      "pageId": "ranking:establishment-ratio-100-299-employees-private",
-      "title": "100〜299人の事業所割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C02209"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C02209"
-        },
-        "derived": false,
-        "configHash": "166348248a5933f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:establishment-ratio-100-299-employees-private",
           "kind": "ranking"
         }
       ],

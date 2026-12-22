@@ -2,6 +2,136 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "head-employment-income-worker-households",
+      "pageId": "ranking:head-employment-income-worker-households",
+      "title": "世帯主の勤め先収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L4111011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L4111011"
+        },
+        "derived": false,
+        "configHash": "288fd87b746acd06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:head-employment-income-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:head-employment-income-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-environmental-inspection-guidance-count",
+      "pageId": "ranking:health-center-environmental-inspection-guidance-count",
+      "title": "保健所の環境衛生監視員等による調査及び監視指導延施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I2501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I2501"
+        },
+        "derived": false,
+        "configHash": "c46a353375c18bc4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-environmental-inspection-guidance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-expenses-prefecture",
+      "pageId": "ranking:health-center-expenses-prefecture",
+      "title": "保健所費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3103046"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3103046"
+        },
+        "derived": false,
+        "configHash": "f6718aac1b165327"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-checkup-blood-pressure-medication-rate",
+      "pageId": "ranking:health-checkup-blood-pressure-medication-rate",
+      "title": "血圧を下げる薬を使っている人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711941.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "442123256f8d169e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-blood-pressure-medication-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-bmi-25-plus-rate",
       "pageId": null,
       "title": "BMIが25以上の人の割合",
@@ -7666,158 +7796,6 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-part-time-course-education-cost-per-student",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students",
-      "pageId": "ranking:high-school-students",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E4501"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020205",
-          "filters": {
-            "cdCat01": "E4501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E4501"
-        },
-        "derived": false,
-        "configHash": "d11b2d75565977f6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "high-school-students-female",
-        "high-school-students-male"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:high-school-students",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:education-culture",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:high-school-students",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-correspondence",
-      "pageId": "ranking:high-school-students-correspondence",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E4520"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E4520"
-        },
-        "derived": false,
-        "configHash": "fcd161aa2a44df51"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-correspondence",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-daytime-course",
-      "pageId": "ranking:high-school-students-daytime-course",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E450110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E450110"
-        },
-        "derived": false,
-        "configHash": "525e359ae403945d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-daytime-course",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-female",
-      "pageId": null,
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E450102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E450102"
-        },
-        "derived": false,
-        "configHash": "e4e237df10e94b14"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-female",
           "kind": "ranking"
         }
       ],

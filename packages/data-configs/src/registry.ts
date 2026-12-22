@@ -161,6 +161,8 @@ import { aquacultureHarvest } from "../../../data/metrics/aquaculture-harvest";
 import { aquariumCount } from "../../../data/metrics/aquarium-count";
 import { architectAnnualIncome } from "../../../data/metrics/architect-annual-income";
 import { areaRatioOfTotal } from "../../../data/metrics/area-ratio-of-total";
+import { arrivalsFromAbroadForeign } from "../../../data/metrics/arrivals-from-abroad-foreign";
+import { arrivalsFromAbroad } from "../../../data/metrics/arrivals-from-abroad";
 import { artMuseumCount } from "../../../data/metrics/art-museum-count";
 import { artificialForestArea } from "../../../data/metrics/artificial-forest-area";
 import { assemblyExpenseMunicipal } from "../../../data/metrics/assembly-expense-municipal";
@@ -905,6 +907,8 @@ import { departmentStores10Per } from "../../../data/metrics/department-stores-1
 import { departmentSupermarketCountPer100k } from "../../../data/metrics/department-supermarket-count-per-100k";
 import { departmentSupermarketCount } from "../../../data/metrics/department-supermarket-count";
 import { departmentSupermarketSales } from "../../../data/metrics/department-supermarket-sales";
+import { departuresAbroadForeign } from "../../../data/metrics/departures-abroad-foreign";
+import { departuresAbroad } from "../../../data/metrics/departures-abroad";
 import { dependentPopulationIndex } from "../../../data/metrics/dependent-population-index";
 import { depositBalancePerPerson } from "../../../data/metrics/deposit-balance-per-person";
 import { depositBalance } from "../../../data/metrics/deposit-balance";
@@ -2555,8 +2559,10 @@ import { inpatientDaysGeneralHospital } from "../../../data/metrics/inpatient-da
 import { inpatientDaysPsychiatricHospital } from "../../../data/metrics/inpatient-days-psychiatric-hospital";
 import { inpatientRateByBedtype } from "../../../data/metrics/inpatient-rate-by-bedtype";
 import { inpatientRatePer100k } from "../../../data/metrics/inpatient-rate-per-100k";
+import { inpatientsFromOutsidePrefectureRate } from "../../../data/metrics/inpatients-from-outside-prefecture-rate";
 import { inpatientsPerFulltimePhysicianPerDay } from "../../../data/metrics/inpatients-per-fulltime-physician-per-day";
 import { inpatientsPerNursePerDay } from "../../../data/metrics/inpatients-per-nurse-per-day";
+import { inpatientsTreatedOutsidePrefectureRate } from "../../../data/metrics/inpatients-treated-outside-prefecture-rate";
 import { insecticideConsumptionExpenditure } from "../../../data/metrics/insecticide-consumption-expenditure";
 import { instantNoodlesConsumptionExpenditure } from "../../../data/metrics/instant-noodles-consumption-expenditure";
 import { instantNoodlesConsumptionQuantity } from "../../../data/metrics/instant-noodles-consumption-quantity";
@@ -3345,6 +3351,12 @@ import { netDecreaseRateLandHouseLoansWorkerHouseholds } from "../../../data/met
 import { netExportsImportsDiscrepancyRealH23 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h23";
 import { netExportsImportsDiscrepancyRealH27 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h27";
 import { netIncreaseRateDepositsWorkerHouseholds } from "../../../data/metrics/net-increase-rate-deposits-worker-households";
+import { netMigrationAged014 } from "../../../data/metrics/net-migration-aged-0-14";
+import { netMigrationAged20sFemale } from "../../../data/metrics/net-migration-aged-20s-female";
+import { netMigrationAged20sMale } from "../../../data/metrics/net-migration-aged-20s-male";
+import { netMigrationAged20s } from "../../../data/metrics/net-migration-aged-20s";
+import { netMigrationAged30s } from "../../../data/metrics/net-migration-aged-30s";
+import { netMigrationAged65Plus } from "../../../data/metrics/net-migration-aged-65-plus";
 import { netValueAddedPrivateNonAgricultureExclPublic } from "../../../data/metrics/net-value-added-private-non-agriculture-excl-public";
 import { netValueAddedPrivateRetail } from "../../../data/metrics/net-value-added-private-retail";
 import { netValueAddedPrivateWholesale } from "../../../data/metrics/net-value-added-private-wholesale";
@@ -3773,6 +3785,7 @@ import { outpatientRatePer1000 } from "../../../data/metrics/outpatient-rate-per
 import { outpatientRatePer100k } from "../../../data/metrics/outpatient-rate-per-100k";
 import { outpatientVisitors } from "../../../data/metrics/outpatient-visitors";
 import { outpatientsPerFulltimePhysicianPerDay } from "../../../data/metrics/outpatients-per-fulltime-physician-per-day";
+import { outpatientsTreatedOutsidePrefectureRate } from "../../../data/metrics/outpatients-treated-outside-prefecture-rate";
 import { overseasPackageTourConsumptionExpenditure } from "../../../data/metrics/overseas-package-tour-consumption-expenditure";
 import { overseasTravelAnnualParticipationRate10plusFemale } from "../../../data/metrics/overseas-travel-annual-participation-rate-10plus-female";
 import { overseasTravelAnnualParticipationRate10plus } from "../../../data/metrics/overseas-travel-annual-participation-rate-10plus";
@@ -6052,6 +6065,8 @@ const METRICS: readonly MetricConfig[] = [
   aquariumCount,
   architectAnnualIncome,
   areaRatioOfTotal,
+  arrivalsFromAbroadForeign,
+  arrivalsFromAbroad,
   artMuseumCount,
   artificialForestArea,
   assemblyExpenseMunicipal,
@@ -6796,6 +6811,8 @@ const METRICS: readonly MetricConfig[] = [
   departmentSupermarketCountPer100k,
   departmentSupermarketCount,
   departmentSupermarketSales,
+  departuresAbroadForeign,
+  departuresAbroad,
   dependentPopulationIndex,
   depositBalancePerPerson,
   depositBalance,
@@ -8446,8 +8463,10 @@ const METRICS: readonly MetricConfig[] = [
   inpatientDaysPsychiatricHospital,
   inpatientRateByBedtype,
   inpatientRatePer100k,
+  inpatientsFromOutsidePrefectureRate,
   inpatientsPerFulltimePhysicianPerDay,
   inpatientsPerNursePerDay,
+  inpatientsTreatedOutsidePrefectureRate,
   insecticideConsumptionExpenditure,
   instantNoodlesConsumptionExpenditure,
   instantNoodlesConsumptionQuantity,
@@ -9236,6 +9255,12 @@ const METRICS: readonly MetricConfig[] = [
   netExportsImportsDiscrepancyRealH23,
   netExportsImportsDiscrepancyRealH27,
   netIncreaseRateDepositsWorkerHouseholds,
+  netMigrationAged014,
+  netMigrationAged20sFemale,
+  netMigrationAged20sMale,
+  netMigrationAged20s,
+  netMigrationAged30s,
+  netMigrationAged65Plus,
   netValueAddedPrivateNonAgricultureExclPublic,
   netValueAddedPrivateRetail,
   netValueAddedPrivateWholesale,
@@ -9664,6 +9689,7 @@ const METRICS: readonly MetricConfig[] = [
   outpatientRatePer100k,
   outpatientVisitors,
   outpatientsPerFulltimePhysicianPerDay,
+  outpatientsTreatedOutsidePrefectureRate,
   overseasPackageTourConsumptionExpenditure,
   overseasTravelAnnualParticipationRate10plusFemale,
   overseasTravelAnnualParticipationRate10plus,

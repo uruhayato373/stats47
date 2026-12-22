@@ -2,6 +2,707 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "paid-nursing-home-count-per-100k-65plus",
+      "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
+      "title": "有料老人ホーム数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02204"
+        },
+        "derived": false,
+        "configHash": "9b6d97bef6c269f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-residents",
+      "pageId": "ranking:paid-nursing-home-residents",
+      "title": "有料老人ホーム在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230223"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J230223"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230223"
+        },
+        "derived": false,
+        "configHash": "eb144872780a22fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:paid-nursing-home-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:paid-nursing-home-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-residents-per-1000-65plus",
+      "pageId": "ranking:paid-nursing-home-residents-per-1000-65plus",
+      "title": "有料老人ホーム在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J04204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J04204"
+        },
+        "derived": false,
+        "configHash": "02aacee05822e6e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:paid-nursing-home-residents-per-1000-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paid-nursing-home-staff",
+      "pageId": null,
+      "title": "有料老人ホーム従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230225"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230225"
+        },
+        "derived": false,
+        "configHash": "31624f0800dee45b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:paid-nursing-home-staff",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:long-term-care",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "long-term-care"
+      ]
+    },
+    {
+      "metricKey": "paper-diapers-consumption-expenditure",
+      "pageId": "ranking:paper-diapers-consumption-expenditure",
+      "title": "紙おむつ消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "060300010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "060300010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "ad0b2c7280835c8d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:paper-diapers-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:paper-diapers-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "park-within-500m-household-ratio",
+      "pageId": null,
+      "title": "公園まで500m未満の世帯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004025595",
+          "filters": {
+            "cdTab": "13-2023",
+            "cdCat01": "00"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004025595",
+          "filters": {
+            "cdTab": "13-2023",
+            "cdCat01": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004025595",
+          "cdCat01": "00",
+          "cdTab": "13-2023"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "1",
+              "2"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "f9de375faa247c16"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:park-within-500m-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:park-within-500m-household-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "part-time-employment-rate-regular",
+      "pageId": "ranking:part-time-employment-rate-regular",
+      "title": "パートタイム就職率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0320101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0320101"
+        },
+        "derived": false,
+        "configHash": "c368d456ea0c8391"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:part-time-employment-rate-regular",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "part-time-farms-commercial-farms",
+      "pageId": "ranking:part-time-farms-commercial-farms",
+      "title": "兼業農家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C310212"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C310212"
+        },
+        "derived": false,
+        "configHash": "c965009e4fe93ac5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:part-time-farms-commercial-farms",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:part-time-farms-commercial-farms",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "part-time-workers",
+      "pageId": "ranking:part-time-workers",
+      "title": "雇用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2411"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F2411"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2411"
+        },
+        "derived": false,
+        "configHash": "0f7f1c3f715f7cec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:part-time-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-wages",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:part-time-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-job-placements-regular",
+      "pageId": "ranking:parttime-job-placements-regular",
+      "title": "パートタイム就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3221"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3221"
+        },
+        "derived": false,
+        "configHash": "7079809b4622bc9c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-job-placements-regular",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-job-placements-temporary",
+      "pageId": "ranking:parttime-job-placements-temporary",
+      "title": "パートタイム就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3222"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3222"
+        },
+        "derived": false,
+        "configHash": "b2c83c84440e1957"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-job-placements-temporary",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-monthly-active-job-seekers-regular-annual-total",
+      "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
+      "title": "パートタイム月間有効求職者数（常用）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3211"
+        },
+        "derived": false,
+        "configHash": "adb9f14e3ebad1b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-monthly-active-job-seekers-temporary-annual-total",
+      "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
+      "title": "パートタイム月間有効求職者数（臨時）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3212"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3212"
+        },
+        "derived": false,
+        "configHash": "1536a8c95111d8ce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-monthly-active-job-seekers-temporary-annual-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "parttime-new-job-applications-regular",
       "pageId": "ranking:parttime-new-job-applications-regular",
       "title": "パートタイム新規求職申込件数",
@@ -5985,960 +6686,6 @@
       "consumers": [
         {
           "pageId": "ranking:perm-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "persimmon-consumption-expenditure",
-      "pageId": "ranking:persimmon-consumption-expenditure",
-      "title": "柿消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010610080",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010610080",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "5e711df6cd879c0d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:gifu-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hokkaido-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hyogo-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kanagawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kyoto-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyazaki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nara-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:persimmon-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tokyo-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:wakayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:persimmon-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "persimmon-consumption-quantity",
-      "pageId": "ranking:persimmon-consumption-quantity",
-      "title": "柿消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010610080",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010610080",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "65d116f32fbd4338"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:gifu-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hokkaido-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hyogo-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kanagawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:kyoto-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyazaki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nara-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:persimmon-consumption-quantity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tokyo-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:persimmon-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-female",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M1202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M1202"
-        },
-        "derived": false,
-        "configHash": "46bb36d5e50101e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-female-employed",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M120201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M120201"
-        },
-        "derived": false,
-        "configHash": "fbd186189ab7998b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-female-employed",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-female-nonworking",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M120202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M120202"
-        },
-        "derived": false,
-        "configHash": "44586797d495a070"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-female-nonworking",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-male",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M1201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M1201"
-        },
-        "derived": false,
-        "configHash": "6ac4ed427410b86d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "personal-care-avg-time-female",
-        "personal-care-avg-time-female-employed",
-        "personal-care-avg-time-female-nonworking",
-        "personal-care-avg-time-male-employed",
-        "personal-care-avg-time-male-nonworking"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-male-employed",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M120101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M120101"
-        },
-        "derived": false,
-        "configHash": "eff82e8f341b9198"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-male-employed",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-care-avg-time-male-nonworking",
-      "pageId": null,
-      "title": "身の回りの用事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M120102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M120102"
-        },
-        "derived": false,
-        "configHash": "731f9f10f0044b43"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-care-avg-time-male-nonworking",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-computer-consumption-expenditure",
-      "pageId": "ranking:personal-computer-consumption-expenditure",
-      "title": "パソコン消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090100050",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090100050",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "6c99fba30a648d0c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:personal-computer-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:personal-computer-consumption-expenditure",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "personal-computer-ownership-two-or-more-person-households",
-      "pageId": "ranking:personal-computer-ownership-two-or-more-person-households",
-      "title": "耐久消費財所有数量（二人以上の世帯）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L5114"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L5114"
-        },
-        "derived": false,
-        "configHash": "6b899df53b3c544e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-computer-ownership-two-or-more-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-effects-group-consumption-expenditure",
-      "pageId": "ranking:personal-effects-group-consumption-expenditure",
-      "title": "身の回り用品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100130000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100130000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "4c51a095f682ae82"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:personal-effects-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "personal-items-service-consumption-expenditure",
-      "pageId": "ranking:personal-items-service-consumption-expenditure",
-      "title": "身の回り用品関連サービス消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100133040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100133040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9108286a10feac0d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:personal-items-service-consumption-expenditure",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-services"
-      ]
-    },
-    {
-      "metricKey": "personal-services-entertainment-private-employees",
-      "pageId": "ranking:personal-services-entertainment-private-employees",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220848"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220848"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220848"
-        },
-        "derived": false,
-        "configHash": "3518ee65804e8aae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:personal-services-entertainment-private-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:personal-services-entertainment-private-employees",
           "kind": "ranking"
         }
       ],

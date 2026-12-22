@@ -2,6 +2,140 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-hospital-inpatients-per-nurse-per-day",
+      "pageId": "ranking:general-hospital-inpatients-per-nurse-per-day",
+      "title": "一般病院在院患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10103"
+        },
+        "derived": false,
+        "configHash": "99385606bce45205"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-inpatients-per-nurse-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-nurse-count",
+      "pageId": "ranking:general-hospital-nurse-count",
+      "title": "一般病院看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I641111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I641111"
+        },
+        "derived": false,
+        "configHash": "4f9b620b00db73b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-nurse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-nurses-hospital-report",
+      "pageId": "ranking:general-hospital-nurses-hospital-report",
+      "title": "一般病院看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I640111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I640111"
+        },
+        "derived": false,
+        "configHash": "df86a4f8b33c2a03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-nurses-hospital-report",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-hospital-nurses-per-100-beds",
+      "pageId": "ranking:general-hospital-nurses-per-100-beds",
+      "title": "一般病院看護師・准看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I0930301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I0930301"
+        },
+        "derived": false,
+        "configHash": "0c93b2877e953ae8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-nurses-per-100-beds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-hospital-outpatients-per-doctor-per-day",
       "pageId": "ranking:general-hospital-outpatients-per-doctor-per-day",
       "title": "一般病院外来患者数",
@@ -6711,140 +6845,6 @@
       "consumers": [
         {
           "pageId": "ranking:gross-fixed-capital-formation-nominal-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-fixed-capital-formation-real-h17",
-      "pageId": "ranking:gross-fixed-capital-formation-real-h17",
-      "title": "総固定資本形成",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C140301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C140301"
-        },
-        "derived": false,
-        "configHash": "26799e3824cf63bb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-fixed-capital-formation-real-h17",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-fixed-capital-formation-real-h23",
-      "pageId": "ranking:gross-fixed-capital-formation-real-h23",
-      "title": "総固定資本形成",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C141301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C141301"
-        },
-        "derived": false,
-        "configHash": "d7027de750f7f258"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-fixed-capital-formation-real-h23",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-fixed-capital-formation-real-h27",
-      "pageId": null,
-      "title": "総固定資本形成",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C142301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C142301"
-        },
-        "derived": false,
-        "configHash": "2af2b2164c5e8bf1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-fixed-capital-formation-real-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-expenditure-nominal-h17",
-      "pageId": "ranking:gross-prefectural-expenditure-nominal-h17",
-      "title": "県内総生産（支出側）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C1306"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C1306"
-        },
-        "derived": false,
-        "configHash": "566e80ef217901c0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-expenditure-nominal-h17",
           "kind": "ranking"
         }
       ],

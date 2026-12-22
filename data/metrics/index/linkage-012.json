@@ -2,6 +2,159 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-welfare-center-staff-count-dedicated",
+      "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
+      "title": "老人福祉センター従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230144"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230144"
+        },
+        "derived": false,
+        "configHash": "5f8afc149e96501f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-welfare-center-staff-count-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-welfare-center-staff-count-fulltime",
+      "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
+      "title": "老人福祉センター従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230145"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230145"
+        },
+        "derived": false,
+        "configHash": "4fbb1e418d159d4a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-welfare-center-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-welfare-expenditure-ratio-pref-finance",
+      "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
+      "title": "老人福祉費割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D0310501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D0310501"
+        },
+        "derived": false,
+        "configHash": "cc1d8769fe9830be"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:nursing-care-shortage-2040",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-welfare-expense-municipal",
+      "pageId": "ranking:elderly-welfare-expense-municipal",
+      "title": "老人福祉費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3203032"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D3203032"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3203032"
+        },
+        "derived": false,
+        "configHash": "45a98b4401d6b28f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-welfare-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:elderly-welfare-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-welfare-expenses-prefecture",
       "pageId": "ranking:elderly-welfare-expenses-prefecture",
       "title": "老人福祉費",
@@ -7807,146 +7960,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-by-workplace-finance-insurance-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-by-workplace-fishery-upto2005",
-      "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
-      "title": "従業地による就業者数（漁業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F280117"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F280117"
-        },
-        "derived": false,
-        "configHash": "4f19dc74c1b92cc7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-by-workplace-forestry-upto2005",
-      "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
-      "title": "従業地による就業者数（林業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F280116"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F280116"
-        },
-        "derived": false,
-        "configHash": "da9a1c6dfb15b5ee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-by-workplace-information-communication-upto2005",
-      "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
-      "title": "従業地による就業者数（情報通信業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F280122"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F280122"
-        },
-        "derived": false,
-        "configHash": "42bb009cf375f7e7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-by-workplace-manufacturing-upto2005",
-      "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
-      "title": "従業地による就業者数（製造業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F280120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F280120"
-        },
-        "derived": false,
-        "configHash": "0c5200ca75377015"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
           "kind": "ranking"
         }
       ],

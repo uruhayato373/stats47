@@ -2,6 +2,667 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "senior-recreation-home-count-per-100k-65plus",
+      "pageId": "ranking:senior-recreation-home-count-per-100k-65plus",
+      "title": "老人憩の家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02203"
+        },
+        "derived": false,
+        "configHash": "cb49963d82e33bca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-recreation-home-count-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "senior-recreation-home-staff-per-100k-65plus",
+      "pageId": "ranking:senior-recreation-home-staff-per-100k-65plus",
+      "title": "老人憩の家従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J03203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J03203"
+        },
+        "derived": false,
+        "configHash": "3882297ae0ad66d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-recreation-home-staff-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "senior-welfare-center-count",
+      "pageId": "ranking:senior-welfare-center-count",
+      "title": "老人福祉センター数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230141"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J230141"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230141"
+        },
+        "derived": false,
+        "configHash": "8ff88c2592a4dda6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:senior-welfare-center-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:senior-welfare-center-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "senior-welfare-center-count-per-100k-65plus",
+      "pageId": "ranking:senior-welfare-center-count-per-100k-65plus",
+      "title": "老人福祉センター数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02202"
+        },
+        "derived": false,
+        "configHash": "8c2d16701a8bedf3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-welfare-center-count-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "senior-welfare-center-staff-per-100k-65plus",
+      "pageId": "ranking:senior-welfare-center-staff-per-100k-65plus",
+      "title": "老人福祉センター従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J03202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J03202"
+        },
+        "derived": false,
+        "configHash": "3bca056fb5493310"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-welfare-center-staff-per-100k-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "septic-tank-flush-rate",
+      "pageId": "ranking:septic-tank-flush-rate",
+      "title": "水洗化率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H5508"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H5508"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H5508"
+        },
+        "derived": false,
+        "configHash": "57db1f219a8d3422"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:septic-tank-flush-rate",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:waste-recycling",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:septic-tank-flush-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "serious-crime-arrestees",
+      "pageId": "ranking:serious-crime-arrestees",
+      "title": "凶悪犯検挙人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K420301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K420301"
+        },
+        "derived": false,
+        "configHash": "5362b68e155deb7d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:serious-crime-arrestees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "serious-crime-clearance-count",
+      "pageId": "ranking:serious-crime-clearance-count",
+      "title": "凶悪犯検挙件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K420201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K420201"
+        },
+        "derived": false,
+        "configHash": "c12e022728d1e63c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:serious-crime-clearance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "serious-crime-per-100k",
+      "pageId": "ranking:serious-crime-per-100k",
+      "title": "凶悪犯認知件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K420101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K420101"
+        },
+        "derived": false,
+        "configHash": "92902c64386c13f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:serious-crime-per-100k-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:serious-crime-per-100k",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:safety",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "safety"
+      ]
+    },
+    {
+      "metricKey": "service-industry-sales-accommodation-food",
+      "pageId": "ranking:service-industry-sales-accommodation-food",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630104"
+        },
+        "derived": false,
+        "configHash": "0c1cb3314041ba7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-accommodation-food",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-education-learning-support",
+      "pageId": "ranking:service-industry-sales-education-learning-support",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630106"
+        },
+        "derived": false,
+        "configHash": "48803453a46516e0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-education-learning-support",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-living-related-entertainment",
+      "pageId": "ranking:service-industry-sales-living-related-entertainment",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630105"
+        },
+        "derived": false,
+        "configHash": "5321f97cb18341df"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-living-related-entertainment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-medical-welfare",
+      "pageId": "ranking:service-industry-sales-medical-welfare",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630107"
+        },
+        "derived": false,
+        "configHash": "ed497ec6c8a76b85"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-medical-welfare",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "service-industry-sales-other-services",
       "pageId": "ranking:service-industry-sales-other-services",
       "title": "サービス産業の売上高",
@@ -6506,1399 +7167,6 @@
       "consumers": [
         {
           "pageId": "ranking:single-father-households-age-55plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-household-members-with-65plus",
-      "pageId": "ranking:single-household-members-with-65plus",
-      "title": "65歳以上の親族のいる単独世帯人員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A811205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A811205"
-        },
-        "derived": false,
-        "configHash": "6b634978b491d9fb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:single-household-members-with-65plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-households-age65plus-female",
-      "pageId": "ranking:single-households-age65plus-female",
-      "title": "65歳以上の女性単独世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003445081",
-          "filters": {
-            "cdTab": "2020_16",
-            "cdCat01": "2",
-            "cdCat02": "0",
-            "cdCat03": "R2",
-            "cdCat04": "3"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003445081",
-          "cdCat01": "2",
-          "cdCat02": "0",
-          "cdCat03": "R2",
-          "cdCat04": "3",
-          "cdTab": "2020_16"
-        },
-        "derived": false,
-        "configHash": "242eaa8998693ad8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-households-age65plus-female",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:living-housing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "living-housing"
-      ]
-    },
-    {
-      "metricKey": "single-households-age65plus-male",
-      "pageId": "ranking:single-households-age65plus-male",
-      "title": "65歳以上の男性単独世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003445081",
-          "filters": {
-            "cdTab": "2020_16",
-            "cdCat01": "1",
-            "cdCat02": "0",
-            "cdCat03": "R2",
-            "cdCat04": "3"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003445081",
-          "cdCat01": "1",
-          "cdCat02": "0",
-          "cdCat03": "R2",
-          "cdCat04": "3",
-          "cdTab": "2020_16"
-        },
-        "derived": false,
-        "configHash": "7bff91e8785009b3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-households-age65plus-male",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:living-housing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "living-housing"
-      ]
-    },
-    {
-      "metricKey": "single-households-with-65plus",
-      "pageId": "ranking:single-households-with-65plus",
-      "title": "65歳以上の世帯員のいる単独世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A811105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A811105"
-        },
-        "derived": false,
-        "configHash": "c3dfd0a32d2a6ae0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:single-households-with-65plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-employment-rate",
-      "pageId": "ranking:single-mother-employment-rate",
-      "title": "母子世帯の母の就業割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003450603",
-          "filters": {
-            "cdTab": "2020_16",
-            "cdCat01": "1",
-            "cdCat02": "00"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003450603",
-          "cdCat01": "1",
-          "cdCat02": "00",
-          "cdTab": "2020_16"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat03",
-            "numeratorCodes": [
-              "11"
-            ],
-            "denominatorCodes": [
-              "11",
-              "12",
-              "2"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "39a14b3bf33b4ca4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:gasoline-consumption-quantity-vs-single-mother-employment",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:single-mother-employment-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
-    },
-    {
-      "metricKey": "single-mother-households",
-      "pageId": "ranking:single-mother-households",
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A8401"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004066033",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "1",
-            "cdCat02": "0"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A8401"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004066033",
-                "cdCat01": "1",
-                "cdCat02": "0",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "f5f4905c640f9437"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "single-mother-households-age-15-24",
-        "single-mother-households-age-25-34",
-        "single-mother-households-age-35-44",
-        "single-mother-households-age-45-54",
-        "single-mother-households-age-55plus",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "municipality-ranking:single-mother-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
-    },
-    {
-      "metricKey": "single-mother-households-1-child",
-      "pageId": "ranking:single-mother-households-1-child",
-      "title": "子供が1人の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840101"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A840101"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004066033",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "1",
-            "cdCat02": "1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840101"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004066033",
-                "cdCat01": "1",
-                "cdCat02": "1",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "72c9b86ec07b7e59"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-mother-households-1-child",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-1-child",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-2-children",
-      "pageId": null,
-      "title": "子供が2人の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840102"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A840102"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004066033",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "1",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840102"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004066033",
-                "cdCat01": "1",
-                "cdCat02": "2",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "526810b0748b2863"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-mother-households-2-children",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-2-children",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-3plus-children",
-      "pageId": "ranking:single-mother-households-3plus-children",
-      "title": "子供が3人以上の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840103"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A840103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840103"
-        },
-        "derived": false,
-        "configHash": "634c87eba5cc29d0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-mother-households-3plus-children",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-3plus-children",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-age-15-24",
-      "pageId": null,
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840201"
-        },
-        "derived": false,
-        "configHash": "5687f63a2f26c061"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:single-mother-households-age-15-24",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-age-25-34",
-      "pageId": null,
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840202"
-        },
-        "derived": false,
-        "configHash": "d0c75b99a7a0a3f2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:single-mother-households-age-25-34",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-age-35-44",
-      "pageId": null,
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840203"
-        },
-        "derived": false,
-        "configHash": "d7830ea0332edc0b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:single-mother-households-age-35-44",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-age-45-54",
-      "pageId": null,
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840204"
-        },
-        "derived": false,
-        "configHash": "4a7c72c75dcbb914"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:single-mother-households-age-45-54",
           "kind": "ranking"
         }
       ],

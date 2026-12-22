@@ -2,6 +2,146 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-by-workplace-fishery-upto2005",
+      "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
+      "title": "従業地による就業者数（漁業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F280117"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F280117"
+        },
+        "derived": false,
+        "configHash": "4f19dc74c1b92cc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-by-workplace-fishery-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-by-workplace-forestry-upto2005",
+      "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
+      "title": "従業地による就業者数（林業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F280116"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F280116"
+        },
+        "derived": false,
+        "configHash": "da9a1c6dfb15b5ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-by-workplace-information-communication-upto2005",
+      "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
+      "title": "従業地による就業者数（情報通信業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F280122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F280122"
+        },
+        "derived": false,
+        "configHash": "42bb009cf375f7e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-by-workplace-information-communication-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-by-workplace-manufacturing-upto2005",
+      "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
+      "title": "従業地による就業者数（製造業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F280120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F280120"
+        },
+        "derived": false,
+        "configHash": "0c5200ca75377015"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-by-workplace-manufacturing-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-by-workplace-medical-welfare-upto2005",
       "pageId": "ranking:employed-persons-by-workplace-medical-welfare-upto2005",
       "title": "従業地による就業者数（医療・福祉）",
@@ -3759,156 +3899,6 @@
       "consumers": [
         {
           "pageId": "ranking:employee-ratio-100-299-employee-establishments-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employee-ratio-300plus-employee-establishments-private",
-      "pageId": "ranking:employee-ratio-300plus-employee-establishments-private",
-      "title": "300人以上事業所の従業者割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C03210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C03210"
-        },
-        "derived": false,
-        "configHash": "0f493845af39e6ae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:prefectural-income-gdp-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:employee-ratio-300plus-employee-establishments-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employee-ratio-5-9-employee-establishments-private",
-      "pageId": "ranking:employee-ratio-5-9-employee-establishments-private",
-      "title": "5〜9人事業所の従業者割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010203",
-          "filters": {
-            "cdCat01": "#C03207"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010203",
-          "cdCat01": "#C03207"
-        },
-        "derived": false,
-        "configHash": "35414db5b0de24ea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employee-ratio-5-9-employee-establishments-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-accommodation-food-services",
-      "pageId": "ranking:employees-accommodation-food-services",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220719"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220719"
-        },
-        "derived": false,
-        "configHash": "91e8e508cf07779b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-accommodation-food-services",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-accommodation-food-services",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-agriculture-forestry",
-      "pageId": "ranking:employees-agriculture-forestry",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220703"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220703"
-        },
-        "derived": false,
-        "configHash": "54e0de95bf5ac266"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-agriculture-forestry",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-agriculture-forestry",
           "kind": "ranking"
         }
       ],

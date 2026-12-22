@@ -8106,6 +8106,14 @@
       "published": true
     },
     {
+      "id": "ranking:inpatients-from-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-from-outside-prefecture-rate",
+      "title": "県外から入院している患者の割合",
+      "href": "/ranking/inpatients-from-outside-prefecture-rate",
+      "published": false
+    },
+    {
       "id": "ranking:inpatients-per-fulltime-physician-per-day",
       "kind": "ranking",
       "key": "inpatients-per-fulltime-physician-per-day",
@@ -8120,6 +8128,14 @@
       "title": "一般病院在院患者数",
       "href": "/ranking/inpatients-per-nurse-per-day",
       "published": true
+    },
+    {
+      "id": "ranking:inpatients-treated-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-treated-outside-prefecture-rate",
+      "title": "県外の病院や診療所に入院している患者の割合",
+      "href": "/ranking/inpatients-treated-outside-prefecture-rate",
+      "published": false
     },
     {
       "id": "ranking:insecticide-consumption-expenditure",
@@ -14424,6 +14440,54 @@
       "title": "預貯金純増率",
       "href": "/ranking/net-increase-rate-deposits-worker-households",
       "published": true
+    },
+    {
+      "id": "ranking:net-migration-aged-0-14",
+      "kind": "ranking",
+      "key": "net-migration-aged-0-14",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-0-14",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-20s",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-20s-female",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s-female",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s-female",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-20s-male",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s-male",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s-male",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-30s",
+      "kind": "ranking",
+      "key": "net-migration-aged-30s",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-30s",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-65-plus",
+      "kind": "ranking",
+      "key": "net-migration-aged-65-plus",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-65-plus",
+      "published": false
     },
     {
       "id": "ranking:net-value-added-private-non-agriculture-excl-public",

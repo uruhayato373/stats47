@@ -13,9 +13,14 @@ export const earlyNeonatalDeaths: MetricConfig = {
     "displayName": "人口動態統計",
     "url": "https://www.mhlw.go.jp/toukei/list/81-1.html",
   },
-  "entities": [
-    "prefecture",
-  ],
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003411564",
+    "cdCat01": "190",
+    "displayName": "人口動態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003411564",
+  },
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 1995,
     "to": 2024,
@@ -23,6 +28,7 @@ export const earlyNeonatalDeaths: MetricConfig = {
   "supplementalSources": [
     {
       "years": [2024],
+      "entities": ["prefecture"],
       "source": {
         "kind": "estat",
         "statsDataId": "0003411562",

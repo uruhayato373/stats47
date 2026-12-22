@@ -2,6 +2,453 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "widowed-population-female-age-75-79",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603132"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603132"
+        },
+        "derived": false,
+        "configHash": "7ceaed278e91817a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-female-age-75-79",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-female-age-80-84",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603142"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603142"
+        },
+        "derived": false,
+        "configHash": "4af3359a52aa53f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-female-age-80-84",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-female-age-85plus",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603152"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603152"
+        },
+        "derived": false,
+        "configHash": "bf9d94a9e710a7fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-female-age-85plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603001"
+        },
+        "derived": false,
+        "configHash": "cbef47548322b0d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population",
+        "widowed-population-female",
+        "widowed-population-female-age-25-29",
+        "widowed-population-female-age-30-34",
+        "widowed-population-female-age-35-39",
+        "widowed-population-female-age-40-44",
+        "widowed-population-female-age-45-49",
+        "widowed-population-female-age-50-54",
+        "widowed-population-female-age-55-59",
+        "widowed-population-female-age-60-64",
+        "widowed-population-female-age-60plus",
+        "widowed-population-female-age-65-69",
+        "widowed-population-female-age-70-74",
+        "widowed-population-female-age-75-79",
+        "widowed-population-female-age-80-84",
+        "widowed-population-female-age-85plus",
+        "widowed-population-male-age-25-29",
+        "widowed-population-male-age-30-34",
+        "widowed-population-male-age-35-39",
+        "widowed-population-male-age-40-44",
+        "widowed-population-male-age-45-49",
+        "widowed-population-male-age-50-54",
+        "widowed-population-male-age-55-59",
+        "widowed-population-male-age-60-64",
+        "widowed-population-male-age-60plus",
+        "widowed-population-male-age-65-69",
+        "widowed-population-male-age-70-74",
+        "widowed-population-male-age-75-79",
+        "widowed-population-male-age-80-84",
+        "widowed-population-male-age-85plus"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-25-29",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603031"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603031"
+        },
+        "derived": false,
+        "configHash": "806515858f9ff89c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-25-29",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-30-34",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603041"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603041"
+        },
+        "derived": false,
+        "configHash": "559667a876afbce3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-30-34",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-35-39",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603051"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603051"
+        },
+        "derived": false,
+        "configHash": "10f67737dbbc707e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-35-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-40-44",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603061"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603061"
+        },
+        "derived": false,
+        "configHash": "6682fdfad1ec288d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-45-49",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603071"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603071"
+        },
+        "derived": false,
+        "configHash": "5ec09f69c7bb9d58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-45-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-50-54",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603081"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603081"
+        },
+        "derived": false,
+        "configHash": "836c587c5a5a3f0f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-55-59",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603091"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603091"
+        },
+        "derived": false,
+        "configHash": "78b31c8b47d98d2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-60-64",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603101"
+        },
+        "derived": false,
+        "configHash": "697ed2952c964314"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "widowed-population-male-age-60plus",
+      "pageId": null,
+      "title": "死別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1603201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1603201"
+        },
+        "derived": false,
+        "configHash": "1c74957e234399b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:widowed-population-male-age-60plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "widowed-population-male-age-65-69",
       "pageId": null,
       "title": "死別人口",

@@ -2,6 +2,452 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "psychiatric-hospital-physician-count-fulltime",
+      "pageId": "ranking:psychiatric-hospital-physician-count-fulltime",
+      "title": "精神科病院医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I611111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I611111"
+        },
+        "derived": false,
+        "configHash": "65b6da7647d5b715"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-physician-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-physicians-full-time-hospital-report",
+      "pageId": "ranking:psychiatric-hospital-physicians-full-time-hospital-report",
+      "title": "精神科病院医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I610111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I610111"
+        },
+        "derived": false,
+        "configHash": "2d7cbeb9a5b10bfa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-physicians-full-time-hospital-report",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-inpatients-per-fulltime-physician-per-day",
+      "pageId": "ranking:psychiatric-inpatients-per-fulltime-physician-per-day",
+      "title": "精神科病院在院患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10207"
+        },
+        "derived": false,
+        "configHash": "307335350aea3c82"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-inpatients-per-fulltime-physician-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-inpatients-per-nurse-per-day",
+      "pageId": "ranking:psychiatric-inpatients-per-nurse-per-day",
+      "title": "精神科病院在院患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10208"
+        },
+        "derived": false,
+        "configHash": "276ff656597a3aa5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-inpatients-per-nurse-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+      "pageId": "ranking:psychiatric-outpatients-per-fulltime-physician-per-day",
+      "title": "精神科病院外来患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10206"
+        },
+        "derived": false,
+        "configHash": "15c54f442ed54757"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-outpatients-per-fulltime-physician-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-actual-households-elderly",
+      "pageId": "ranking:public-assistance-actual-households-elderly",
+      "title": "現に保護を受けた生活保護被保護実世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110203"
+        },
+        "derived": false,
+        "configHash": "5d733d0f7d74235c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-actual-households-elderly",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-actual-households-receiving",
+      "pageId": "ranking:public-assistance-actual-households-receiving",
+      "title": "現に保護を受けた生活保護被保護実世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J1102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J1102"
+        },
+        "derived": false,
+        "configHash": "5e55c8143d25cc77"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-actual-households-receiving",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-actual-households-sick-disabled",
+      "pageId": "ranking:public-assistance-actual-households-sick-disabled",
+      "title": "現に保護を受けた生活保護被保護実世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110202"
+        },
+        "derived": false,
+        "configHash": "f40a7a42a9af5e89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-actual-households-sick-disabled",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-aided-households",
+      "pageId": "ranking:public-assistance-aided-households",
+      "title": "生活保護扶助世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J1104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J1104"
+        },
+        "derived": false,
+        "configHash": "5438363671daf825"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-aided-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-aided-households-education",
+      "pageId": "ranking:public-assistance-aided-households-education",
+      "title": "生活保護扶助世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110403"
+        },
+        "derived": false,
+        "configHash": "7193db25f952c476"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-aided-households-education",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-aided-households-funeral",
+      "pageId": "ranking:public-assistance-aided-households-funeral",
+      "title": "生活保護扶助世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110407"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110407"
+        },
+        "derived": false,
+        "configHash": "31566d4167c25eaa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-aided-households-funeral",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-aided-households-housing",
+      "pageId": "ranking:public-assistance-aided-households-housing",
+      "title": "生活保護扶助世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110402"
+        },
+        "derived": false,
+        "configHash": "8af31de862c2b1f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-aided-households-housing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-aided-households-livelihood-support",
+      "pageId": "ranking:public-assistance-aided-households-livelihood-support",
+      "title": "生活保護扶助世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J110406"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J110406"
+        },
+        "derived": false,
+        "configHash": "41264b14ecb756f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-aided-households-livelihood-support",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-assistance-aided-households-living",
       "pageId": "ranking:public-assistance-aided-households-living",
       "title": "生活保護扶助世帯数",
@@ -5075,2000 +5521,6 @@
         },
         {
           "pageId": "ranking:public-sewer-housing-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-swimming-pool-count-per-million",
-      "pageId": "ranking:public-swimming-pool-count-per-million",
-      "title": "水泳プール数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010207",
-          "filters": {
-            "cdCat01": "#G01326"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010207",
-          "cdCat01": "#G01326"
-        },
-        "derived": false,
-        "configHash": "24d1c449476a2bee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:sports-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-swimming-pool-count-per-million",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:sports-participation",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "sports-participation"
-      ]
-    },
-    {
-      "metricKey": "public-university-consumption-expenditure",
-      "pageId": "ranking:public-university-consumption-expenditure",
-      "title": "国公立大学消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "080100070",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "080100070",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "9e01b960cdf5391b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:income-quintile-education",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:public-university-consumption-expenditure",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "public-university-student-ratio",
-      "pageId": "ranking:public-university-student-ratio",
-      "title": "公立大学学生数割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0620402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0620402"
-        },
-        "derived": false,
-        "configHash": "7f5b845b55c32430"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-university-student-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-ur-corporation-rented-dwellings",
-      "pageId": "ranking:public-ur-corporation-rented-dwellings",
-      "title": "公的借家数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1321"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1321"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1321"
-        },
-        "derived": false,
-        "configHash": "6f0b51c08e8d0553"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:public-ur-corporation-rented-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:public-ur-corporation-rented-dwellings",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-water-aged-pipe-length",
-      "pageId": "ranking:public-water-aged-pipe-length",
-      "title": "法定耐用年数を経過した水道管路延長",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9112b58e-556c-429e-906f-45be48b63fd9/db7e75fb/20260703_resources_govdashboard_watersupply_table_02.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "a5799e2c5b6d49ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-water-aged-pipe-length",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:water-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "water-services"
-      ]
-    },
-    {
-      "metricKey": "public-water-pipe-aging-rate",
-      "pageId": "ranking:public-water-pipe-aging-rate",
-      "title": "水道管路の経年化率",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9112b58e-556c-429e-906f-45be48b63fd9/db7e75fb/20260703_resources_govdashboard_watersupply_table_02.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "a5799e2c5b6d49ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-water-pipe-aging-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:water-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "water-services"
-      ]
-    },
-    {
-      "metricKey": "public-water-pipe-length",
-      "pageId": "ranking:public-water-pipe-length",
-      "title": "水道管路の総延長",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9112b58e-556c-429e-906f-45be48b63fd9/db7e75fb/20260703_resources_govdashboard_watersupply_table_02.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "a5799e2c5b6d49ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-water-pipe-length",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:water-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "water-services"
-      ]
-    },
-    {
-      "metricKey": "public-water-pipe-renewal-rate",
-      "pageId": "ranking:public-water-pipe-renewal-rate",
-      "title": "水道管路の更新率",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9112b58e-556c-429e-906f-45be48b63fd9/db7e75fb/20260703_resources_govdashboard_watersupply_table_02.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "a5799e2c5b6d49ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-water-pipe-renewal-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:water-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "water-services"
-      ]
-    },
-    {
-      "metricKey": "public-water-renewed-pipe-length",
-      "pageId": "ranking:public-water-renewed-pipe-length",
-      "title": "年度内に更新した水道管路延長",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9112b58e-556c-429e-906f-45be48b63fd9/db7e75fb/20260703_resources_govdashboard_watersupply_table_02.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "a5799e2c5b6d49ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:water-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:public-water-renewed-pipe-length",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:water-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "water-services"
-      ]
-    },
-    {
-      "metricKey": "public-works-expenditure-ratio-pref-finance",
-      "pageId": "ranking:public-works-expenditure-ratio-pref-finance",
-      "title": "土木費割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0311201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0311201"
-        },
-        "derived": false,
-        "configHash": "17aca9e52cda991e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:expenditure-structure-comparison",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:public-works-expenditure-ratio-pref-finance",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-finance",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-finance"
-      ]
-    },
-    {
-      "metricKey": "public-works-expenses-prefecture",
-      "pageId": "ranking:public-works-expenses-prefecture",
-      "title": "土木費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D310308"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D310308"
-        },
-        "derived": false,
-        "configHash": "395d29446990b9a7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "per-capita-public-works-expenditure-pref-municipal",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:welfare-expenses-squeeze",
-          "kind": "blog"
-        },
-        {
-          "pageId": "product:data-p-04",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:public-works-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pudding-consumption-expenditure",
-      "pageId": "ranking:pudding-consumption-expenditure",
-      "title": "プリン消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010800070",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010800070",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "bab630f8919cc6a3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pudding-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "pumpkin-consumption-expenditure",
-      "pageId": "ranking:pumpkin-consumption-expenditure",
-      "title": "かぼちゃ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010513020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010513020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a1f779949c0ab707"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:aichi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:chiba-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:pumpkin-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pumpkin-consumption-expenditure",
           "kind": "ranking"
         }
       ],

@@ -14,9 +14,14 @@ export const lowBirthWeightBirthsUnder2500g: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003411564",
+    "cdCat01": "110",
+    "displayName": "人口動態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003411564",
+  },
+  "entities": ["prefecture", "city"],
   "years": "all",
   "yearFormat": "calendar",
   "visualization": {

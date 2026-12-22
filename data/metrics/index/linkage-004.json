@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "certified-child-center-count-integrated",
+      "pageId": "ranking:certified-child-center-count-integrated",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2541"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2541"
+        },
+        "derived": false,
+        "configHash": "2b68787a02e676f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-child-center-count-integrated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "certified-child-center-count-kindergarten-type",
+      "pageId": "ranking:certified-child-center-count-kindergarten-type",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2542"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2542"
+        },
+        "derived": false,
+        "configHash": "93007429e9560db2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-child-center-count-kindergarten-type",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "certified-child-center-count-local-discretion-type",
       "pageId": "ranking:certified-child-center-count-local-discretion-type",
       "title": "認定こども園数",
@@ -7707,118 +7777,6 @@
         },
         {
           "pageId": "ranking:clothing-footwear-expenditure-multi-person-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-footwear-expenditure-ratio-multi-person-households",
-      "pageId": "ranking:clothing-footwear-expenditure-ratio-multi-person-households",
-      "title": "被服及び履物費割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L02415"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0002070003",
-          "filters": {
-            "cdTab": "01",
-            "cdCat02": "03"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L02415"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0002070003",
-                "cdCat02": "03",
-                "cdTab": "01"
-              },
-              "axisRatio": {
-                "axis": "cat01",
-                "numeratorCodes": [
-                  "122"
-                ],
-                "denominatorCodes": [
-                  "059"
-                ]
-              },
-              "areaRemap": "kakei-capital-city"
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "28f3b6d41ad283f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:household-spending-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:clothing-footwear-expenditure-ratio-multi-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "clothing-footwear-expenditure-total",
-      "pageId": "ranking:clothing-footwear-expenditure-total",
-      "title": "被服及び履物費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050000000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050000000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "0f83fdcbdd7f35f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:clothing-footwear-expenditure-total-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:clothing-footwear-expenditure-total",
           "kind": "ranking"
         }
       ],

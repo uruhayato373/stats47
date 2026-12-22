@@ -2,6 +2,461 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "pollution-complaint-received-typical-7-count",
+      "pageId": "ranking:pollution-complaint-received-typical-7-count",
+      "title": "公害苦情受付件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K6103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K6103"
+        },
+        "derived": false,
+        "configHash": "ccdd5f9e0a15ef6d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaint-received-typical-7-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaint-resolved-count",
+      "pageId": "ranking:pollution-complaint-resolved-count",
+      "title": "公害苦情処理件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K6102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K6102"
+        },
+        "derived": false,
+        "configHash": "c4936cef60677200"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaint-resolved-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-carried-forward-handling-count",
+      "pageId": "ranking:pollution-complaints-carried-forward-handling-count",
+      "title": "公害苦情翌年度繰越処理件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610202"
+        },
+        "derived": false,
+        "configHash": "5a890bf5ddfd9b02"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-carried-forward-handling-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-carried-over-received-count",
+      "pageId": "ranking:pollution-complaints-carried-over-received-count",
+      "title": "公害苦情前年度繰越受付件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610102"
+        },
+        "derived": false,
+        "configHash": "7b26a426372e9645"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-carried-over-received-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-air",
+      "pageId": "ranking:pollution-complaints-count-air",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610301"
+        },
+        "derived": false,
+        "configHash": "0cabf8a738d75bc0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-air",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-ground-subsidence",
+      "pageId": "ranking:pollution-complaints-count-ground-subsidence",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610306"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610306"
+        },
+        "derived": false,
+        "configHash": "1e2e23c0f0a97433"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-ground-subsidence",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-noise",
+      "pageId": "ranking:pollution-complaints-count-noise",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610304"
+        },
+        "derived": false,
+        "configHash": "e8e6224a2d445e09"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-noise",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-odor",
+      "pageId": "ranking:pollution-complaints-count-odor",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610307"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610307"
+        },
+        "derived": false,
+        "configHash": "0fdabcb17f4a320e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-odor",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-soil",
+      "pageId": "ranking:pollution-complaints-count-soil",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610303"
+        },
+        "derived": false,
+        "configHash": "f4fbd99db0130d1a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-soil",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-vibration",
+      "pageId": "ranking:pollution-complaints-count-vibration",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610305"
+        },
+        "derived": false,
+        "configHash": "ca99787b6b247494"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-vibration",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-count-water",
+      "pageId": "ranking:pollution-complaints-count-water",
+      "title": "公害苦情件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610302"
+        },
+        "derived": false,
+        "configHash": "afe1c89c77f76c2f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-count-water",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-directly-handled-count",
+      "pageId": "ranking:pollution-complaints-directly-handled-count",
+      "title": "公害苦情直接処理件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610201"
+        },
+        "derived": false,
+        "configHash": "9ee0ad0e55f7892d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-directly-handled-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pollution-complaints-new-received-count",
+      "pageId": "ranking:pollution-complaints-new-received-count",
+      "title": "公害苦情新規受付件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K610101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K610101"
+        },
+        "derived": false,
+        "configHash": "46db674d186d4b2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pollution-complaints-new-received-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pollution-complaints-received-per-100k",
       "pageId": "ranking:pollution-complaints-received-per-100k",
       "title": "公害苦情受付件数",
@@ -3390,1117 +3845,6 @@
         },
         {
           "pageId": "ranking:population-aged-0-17",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-17-female",
-      "pageId": null,
-      "title": "0～17歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140702"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140702"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140702"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004",
-                  "005",
-                  "006",
-                  "007",
-                  "008",
-                  "009",
-                  "010",
-                  "011",
-                  "012",
-                  "013",
-                  "014",
-                  "015",
-                  "016",
-                  "017",
-                  "018"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "a30c0967bbb7c20c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-17-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-17-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-17-male",
-      "pageId": null,
-      "title": "0～17歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140701"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140701"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140701"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004",
-                  "005",
-                  "006",
-                  "007",
-                  "008",
-                  "009",
-                  "010",
-                  "011",
-                  "012",
-                  "013",
-                  "014",
-                  "015",
-                  "016",
-                  "017",
-                  "018"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "3cdd3227bcb7debc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-17-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-17-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-3",
-      "pageId": null,
-      "title": "0～3歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1404"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1404"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "0"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1404"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "d4d874940065792f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-3",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-3",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-3-female",
-      "pageId": null,
-      "title": "0～3歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140402"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140402"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140402"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "2d774b1810d00e5b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-3-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-3-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-3-male",
-      "pageId": null,
-      "title": "0～3歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140401"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140401"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140401"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "ad7b75c87fa9c97b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-3-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-3-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-5",
-      "pageId": null,
-      "title": "0～5歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1405"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1405"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "0"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1405"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004",
-                  "005",
-                  "006"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "b2a45e207661e86b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-5",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-5",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-5-female",
-      "pageId": null,
-      "title": "0～5歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140502"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140502"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140502"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004",
-                  "005",
-                  "006"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "72aa0950d6f2623b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-5-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-5-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-0-5-male",
-      "pageId": null,
-      "title": "0～5歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A140501"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A140501"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A140501"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "001",
-                  "002",
-                  "003",
-                  "004",
-                  "005",
-                  "006"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "b626cc8478d81977"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-0-5-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-0-5-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-10-13",
-      "pageId": null,
-      "title": "10～13歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1410"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1410"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "0"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1410"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "011",
-                  "012",
-                  "013",
-                  "014"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "1255e5219c2df9da"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-10-13",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-10-13",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-10-13-female",
-      "pageId": null,
-      "title": "10～13歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A141002"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A141002"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A141002"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "011",
-                  "012",
-                  "013",
-                  "014"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "8e74d40596b6cb26"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-10-13-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-10-13-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-10-13-male",
-      "pageId": null,
-      "title": "10～13歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A141001"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A141001"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A141001"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "011",
-                  "012",
-                  "013",
-                  "014"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "847769a55af43e16"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-10-13-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-10-13-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-12-14",
-      "pageId": null,
-      "title": "12～14歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1411"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1411"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "0"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1411"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "013",
-                  "014",
-                  "015"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "499feef7f615bb00"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-12-14",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-12-14",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-12-14-female",
-      "pageId": null,
-      "title": "12～14歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A141102"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A141102"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065943",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A141102"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065943",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_01"
-              },
-              "axisSum": {
-                "axis": "cat03",
-                "codes": [
-                  "013",
-                  "014",
-                  "015"
-                ]
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "0581adf336e21af4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-12-14-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-12-14-female",
           "kind": "ranking"
         }
       ],

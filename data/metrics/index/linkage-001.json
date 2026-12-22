@@ -5758,6 +5758,106 @@
       "themes": []
     },
     {
+      "metricKey": "arrivals-from-abroad",
+      "pageId": null,
+      "title": "国外からの転入者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003423029",
+          "filters": {
+            "cdTab": "15",
+            "cdCat01": "0",
+            "cdCat02": "63000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003423029",
+          "filters": {
+            "cdTab": "15",
+            "cdCat01": "0",
+            "cdCat02": "63000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003423029",
+          "cdCat01": "0",
+          "cdCat02": "63000",
+          "cdTab": "15"
+        },
+        "derived": false,
+        "configHash": "1e38edd87d94bc73"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "arrivals-from-abroad-foreign"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:arrivals-from-abroad",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:arrivals-from-abroad",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "arrivals-from-abroad-foreign",
+      "pageId": null,
+      "title": "国外からの転入者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003423029",
+          "filters": {
+            "cdTab": "15",
+            "cdCat01": "0",
+            "cdCat02": "65000"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003423029",
+          "filters": {
+            "cdTab": "15",
+            "cdCat01": "0",
+            "cdCat02": "65000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003423029",
+          "cdCat01": "0",
+          "cdCat02": "65000",
+          "cdTab": "15"
+        },
+        "derived": false,
+        "configHash": "109ff1aa95365ce9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:arrivals-from-abroad-foreign",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:arrivals-from-abroad-foreign",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "art-museum-count",
       "pageId": "ranking:art-museum-count",
       "title": "美術博物館数",
@@ -9682,272 +9782,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "average-length-of-stay",
-      "pageId": "ranking:average-length-of-stay",
-      "title": "平均在院日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004045406",
-          "filters": {
-            "cdTab": "310",
-            "cdCat01": "100",
-            "cdCat02": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004045406",
-          "cdCat01": "100",
-          "cdCat02": "100",
-          "cdTab": "310"
-        },
-        "derived": false,
-        "configHash": "eeae9b4bfa14dd0c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:average-length-of-stay-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:average-length-of-stay",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "average-life-expectancy-female-20",
-      "pageId": "ranking:average-life-expectancy-female-20",
-      "title": "平均余命",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0520202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0520202"
-        },
-        "derived": false,
-        "configHash": "241b317ca739d947"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:average-life-expectancy-female-20",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
     }
   ]
 }

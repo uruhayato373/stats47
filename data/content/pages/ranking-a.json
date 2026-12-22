@@ -1250,6 +1250,22 @@
       "published": true
     },
     {
+      "id": "ranking:arrivals-from-abroad",
+      "kind": "ranking",
+      "key": "arrivals-from-abroad",
+      "title": "国外からの転入者数",
+      "href": "/ranking/arrivals-from-abroad",
+      "published": false
+    },
+    {
+      "id": "ranking:arrivals-from-abroad-foreign",
+      "kind": "ranking",
+      "key": "arrivals-from-abroad-foreign",
+      "title": "国外からの転入者数",
+      "href": "/ranking/arrivals-from-abroad-foreign",
+      "published": false
+    },
+    {
       "id": "ranking:art-museum-count",
       "kind": "ranking",
       "key": "art-museum-count",
@@ -7200,6 +7216,22 @@
       "title": "百貨店・スーパー販売額",
       "href": "/ranking/department-supermarket-sales",
       "published": true
+    },
+    {
+      "id": "ranking:departures-abroad",
+      "kind": "ranking",
+      "key": "departures-abroad",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad",
+      "published": false
+    },
+    {
+      "id": "ranking:departures-abroad-foreign",
+      "kind": "ranking",
+      "key": "departures-abroad-foreign",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad-foreign",
+      "published": false
     },
     {
       "id": "ranking:dependent-population-index",

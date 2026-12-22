@@ -2,6 +2,850 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "statistical-discrepancy-nominal-h27",
+      "pageId": null,
+      "title": "統計上の不突合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C1325"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C1325"
+        },
+        "derived": false,
+        "configHash": "848e7ccae238ec75"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:statistical-discrepancy-nominal-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "steel-frame-dwellings",
+      "pageId": "ranking:steel-frame-dwellings",
+      "title": "鉄骨造住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1506"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1506"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1506"
+        },
+        "derived": false,
+        "configHash": "d5a2a93fc9e767f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:steel-frame-dwellings",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:steel-frame-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "steep-slope-special-warning-zone-count",
+      "pageId": "ranking:steep-slope-special-warning-zone-count",
+      "title": "急傾斜地崩壊の特別警戒区域数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c70ba9d36e19c3e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:steep-slope-special-warning-zone-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:landslide-exposure",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "landslide-exposure"
+      ]
+    },
+    {
+      "metricKey": "steep-slope-warning-zone-count",
+      "pageId": "ranking:steep-slope-warning-zone-count",
+      "title": "急傾斜地崩壊の警戒区域数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c70ba9d36e19c3e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:landslide-exposure",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:steep-slope-warning-zone-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:landslide-exposure",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "landslide-exposure"
+      ]
+    },
+    {
+      "metricKey": "stereo-cd-md-radio-ownership-multi-person-households-per-1000",
+      "pageId": null,
+      "title": "ステレオ・CDラジカセ所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010212",
+          "filters": {
+            "cdCat01": "#L03609"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010212",
+          "cdCat01": "#L03609"
+        },
+        "derived": false,
+        "configHash": "9d941f84729d07bf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stereo-cd-md-radio-ownership-multi-person-households-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stereo-cd-radio-cassette-ownership",
+      "pageId": "ranking:stereo-cd-radio-cassette-ownership",
+      "title": "耐久消費財所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5116"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5116"
+        },
+        "derived": false,
+        "configHash": "f61398c33a934134"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stereo-cd-radio-cassette-ownership",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stereo-ownership-all-households",
+      "pageId": "ranking:stereo-ownership-all-households",
+      "title": "ステレオ所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5105"
+        },
+        "derived": false,
+        "configHash": "a6aac8570b13fc70"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:stereo-ownership-all-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:stereo-ownership-all-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stillbirth-rate",
+      "pageId": "ranking:stillbirth-rate",
+      "title": "死産率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I07101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I07101"
+        },
+        "derived": false,
+        "configHash": "19379c54e32e722f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stillbirth-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stillbirths",
+      "pageId": "ranking:stillbirths",
+      "title": "死産数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A4270"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003411564",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A4270"
+        },
+        "derived": false,
+        "configHash": "c27575d291dc025d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:stillbirths",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:stillbirths",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stillbirths-after-22-weeks",
+      "pageId": "ranking:stillbirths-after-22-weeks",
+      "title": "死産数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A4271"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003411564",
+          "filters": {
+            "cdCat01": "180"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A4271"
+        },
+        "derived": false,
+        "configHash": "e1817d9b8f0deb74"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:stillbirths-after-22-weeks",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:stillbirths-after-22-weeks",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stimulant-control-arrestees",
+      "pageId": "ranking:stimulant-control-arrestees",
+      "title": "覚醒剤取締検挙人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K4304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K4304"
+        },
+        "derived": false,
+        "configHash": "97ab0e3181a8cffa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:stimulant-control-arrestees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stomach-cancer-screening-recipients-workplace",
+      "pageId": "ranking:stomach-cancer-screening-recipients-workplace",
+      "title": "胃がん検診受診者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I2601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I2601"
+        },
+        "derived": false,
+        "configHash": "c0e8c9e86ae7d8e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:stomach-cancer-screening-recipients-workplace",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stomach-medicine-consumption-expenditure",
+      "pageId": "ranking:stomach-medicine-consumption-expenditure",
+      "title": "胃腸薬消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "060100020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "060100020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "c07973a3a40f529c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stomach-medicine-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "strawberry-consumption-expenditure",
       "pageId": "ranking:strawberry-consumption-expenditure",
       "title": "いちご消費支出額",
@@ -8063,445 +8907,6 @@
       "consumers": [
         {
           "pageId": "ranking:tennis-court-count-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tennis-court-public",
-      "pageId": "ranking:tennis-court-public",
-      "title": "テニスコート数（公共）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010107",
-          "filters": {
-            "cdCat01": "G310208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010107",
-          "cdCat01": "G310208"
-        },
-        "derived": false,
-        "configHash": "3e3461e7eb801b3c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:tennis-court-public-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:tennis-court-public",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-employed-female",
-      "pageId": "ranking:tertiary-activity-avg-time-employed-female",
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010213",
-          "filters": {
-            "cdCat01": "#M0130206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010213",
-          "cdCat01": "#M0130206"
-        },
-        "derived": false,
-        "configHash": "e74b0ac6be0d4a51"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-employed-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-employed-male",
-      "pageId": "ranking:tertiary-activity-avg-time-employed-male",
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010213",
-          "filters": {
-            "cdCat01": "#M0130106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010213",
-          "cdCat01": "#M0130106"
-        },
-        "derived": false,
-        "configHash": "6844e9e574a561aa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-employed-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M3002"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M3002"
-        },
-        "derived": false,
-        "configHash": "eead2451231a802e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-15-24",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300210"
-        },
-        "derived": false,
-        "configHash": "9b528b02380b8941"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-15-24",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-25-34",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300220"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300220"
-        },
-        "derived": false,
-        "configHash": "56d20e0f31db2180"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-25-34",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-35-44",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300230"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300230"
-        },
-        "derived": false,
-        "configHash": "cd5df8000fd46c9b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-35-44",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-45-54",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300240"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300240"
-        },
-        "derived": false,
-        "configHash": "384720b51708fa22"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-45-54",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-55-64",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300250"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300250"
-        },
-        "derived": false,
-        "configHash": "fbafe536ad3f78cd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-55-64",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-65-74",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300260"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300260"
-        },
-        "derived": false,
-        "configHash": "d989518319cdbfec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-65-74",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-female-age-75plus",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300270"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300270"
-        },
-        "derived": false,
-        "configHash": "7a428ea4a8bac957"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-female-age-75plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-male",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M3001"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M3001"
-        },
-        "derived": false,
-        "configHash": "72d32f7e27bcc0f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "tertiary-activity-avg-time-female",
-        "tertiary-activity-avg-time-female-age-15-24",
-        "tertiary-activity-avg-time-female-age-25-34",
-        "tertiary-activity-avg-time-female-age-35-44",
-        "tertiary-activity-avg-time-female-age-45-54",
-        "tertiary-activity-avg-time-female-age-55-64",
-        "tertiary-activity-avg-time-female-age-65-74",
-        "tertiary-activity-avg-time-female-age-75plus",
-        "tertiary-activity-avg-time-male-age-15-24",
-        "tertiary-activity-avg-time-male-age-25-34",
-        "tertiary-activity-avg-time-male-age-35-44",
-        "tertiary-activity-avg-time-male-age-45-54",
-        "tertiary-activity-avg-time-male-age-55-64",
-        "tertiary-activity-avg-time-male-age-65-74",
-        "tertiary-activity-avg-time-male-age-75plus"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "tertiary-activity-avg-time-male-age-15-24",
-      "pageId": null,
-      "title": "3次活動の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M300110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M300110"
-        },
-        "derived": false,
-        "configHash": "047648c558c34a56"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:tertiary-activity-avg-time-male-age-15-24",
           "kind": "ranking"
         }
       ],

@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5816,
-    "activeMetrics": 5666,
-    "applicableMetrics": 5582,
-    "activeApplicableMetrics": 5439,
+    "metrics": 5829,
+    "activeMetrics": 5679,
+    "applicableMetrics": 5595,
+    "activeApplicableMetrics": 5452,
     "notApplicable": 234,
     "activeNotApplicable": 227,
-    "resolved": 5582,
+    "resolved": 5595,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5439,
+    "activeResolved": 5452,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -352,7 +352,7 @@
       "nta-annual-statistics": 10,
       "passenger-regional-flow-survey": 4,
       "patent-administration-annual-report": 7,
-      "patient-survey": 56,
+      "patient-survey": 59,
       "pension-insurance-annual-report": 16,
       "petroleum-sales-statistics": 1,
       "physician-survey": 20,
@@ -372,7 +372,7 @@
       "regional-child-welfare-business-survey": 2,
       "regional-health-promotion-report": 67,
       "religious-yearbook": 6,
-      "resident-registry-migration-report": 20,
+      "resident-registry-migration-report": 30,
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
       "road-statistics": 25,
@@ -4405,7 +4405,7 @@
     },
     {
       "surveyId": "patient-survey",
-      "rankingCount": 56,
+      "rankingCount": 59,
       "themeKeys": [
         "disability-support",
         "healthcare"
@@ -4743,7 +4743,7 @@
     },
     {
       "surveyId": "resident-registry-migration-report",
-      "rankingCount": 20,
+      "rankingCount": 30,
       "themeKeys": [
         "population-dynamics"
       ],
