@@ -1,16 +1,372 @@
 [
-  {
-    "id": "superseded-ksj-a51-a53-v24-20261229",
-    "notBefore": "2026-12-29",
-    "prefixes": [
-      "gis/mlit-ksj/A51/",
-      "gis/mlit-ksj/A53/",
-      "app/geo/datasets/A53/areas/4b1b8380709571fc71e8ae47cc9b8940f9f1a77af50fcf416f1ee1d1294cf6ab.bin",
-      "app/geo/datasets/A53/areas/48427935e5052e0b9ce02cdc4929aedbfa125c49d3b6fd0b379ad50b6aea29d9.bin",
-      "app/geo/datasets/A53/areas/4e3125b63b2adf5162a5bbd08679f7938249baf56fd8d0c08a967bd429cbef4c.bin",
-      "app/geo/datasets/A53/areas/d9d69c5aecd1e2568867189578a4a7aa9a9503498244a7eaf924b3d032287f92.bin",
-      "app/geo/datasets/A53/areas/6dc25a3f944ab49c964050806b4be8631467066e45ddea5314a997350bbefd5f.bin"
-    ],
-    "objects": []
-  }
+ {
+  "id": "superseded-ksj-a51-a53-v24-20261229",
+  "notBefore": "2026-12-29",
+  "prefixes": [
+   "gis/mlit-ksj/A51/24/",
+   "gis/mlit-ksj/A53/24/",
+   "app/geo/datasets/A53/areas/48427935e5052e0b9ce02cdc4929aedbfa125c49d3b6fd0b379ad50b6aea29d9.bin",
+   "app/geo/datasets/A53/areas/4b1b8380709571fc71e8ae47cc9b8940f9f1a77af50fcf416f1ee1d1294cf6ab.bin",
+   "app/geo/datasets/A53/areas/4e3125b63b2adf5162a5bbd08679f7938249baf56fd8d0c08a967bd429cbef4c.bin",
+   "app/geo/datasets/A53/areas/6dc25a3f944ab49c964050806b4be8631467066e45ddea5314a997350bbefd5f.bin",
+   "app/geo/datasets/A53/areas/d9d69c5aecd1e2568867189578a4a7aa9a9503498244a7eaf924b3d032287f92.bin"
+  ],
+  "objects": [
+   {
+    "key": "app/geo/datasets/A53/areas/48427935e5052e0b9ce02cdc4929aedbfa125c49d3b6fd0b379ad50b6aea29d9.bin",
+    "bytes": 2183056,
+    "etag": "\"c1bfc8c650cbfc2c3832bf4389a9e37a\""
+   },
+   {
+    "key": "app/geo/datasets/A53/areas/4b1b8380709571fc71e8ae47cc9b8940f9f1a77af50fcf416f1ee1d1294cf6ab.bin",
+    "bytes": 1008937,
+    "etag": "\"1ee01888330fe0881afb0cb4d3b7f066\""
+   },
+   {
+    "key": "app/geo/datasets/A53/areas/4e3125b63b2adf5162a5bbd08679f7938249baf56fd8d0c08a967bd429cbef4c.bin",
+    "bytes": 3442970,
+    "etag": "\"5e8e960e185cc91fb1cf868b537d35c8\""
+   },
+   {
+    "key": "app/geo/datasets/A53/areas/6dc25a3f944ab49c964050806b4be8631467066e45ddea5314a997350bbefd5f.bin",
+    "bytes": 408863,
+    "etag": "\"12f1d89e456a2e588aa44cd3f09ee9b8\""
+   },
+   {
+    "key": "app/geo/datasets/A53/areas/d9d69c5aecd1e2568867189578a4a7aa9a9503498244a7eaf924b3d032287f92.bin",
+    "bytes": 3589213,
+    "etag": "\"f5f222e42789876c28c9aaed25cfa6f9\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/11/data.topojson",
+    "bytes": 1443613,
+    "etag": "\"8a282650983e55199f726397069b117e\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/11/manifest.json",
+    "bytes": 1126,
+    "etag": "\"a845a29f342397c9e5a3511071c75d0d\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/13/data.topojson",
+    "bytes": 8790,
+    "etag": "\"062b42dd8f71b5321ba27a71f24a4580\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/13/manifest.json",
+    "bytes": 1120,
+    "etag": "\"605e7f50654a85a66605a1dc2c03ab0d\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/14/data.topojson",
+    "bytes": 74231,
+    "etag": "\"c2416ffad016ae065e38f75739a94664\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/14/manifest.json",
+    "bytes": 1125,
+    "etag": "\"b2c72ab11a01e50d42289a3a5f36477a\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/16/data.topojson",
+    "bytes": 28054,
+    "etag": "\"f4aea87ccb0de3031c77e6ce9c2bcfa3\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/16/manifest.json",
+    "bytes": 1121,
+    "etag": "\"4d68fbe79954fae181a3cabd8af3a1d5\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/18/data.topojson",
+    "bytes": 297518,
+    "etag": "\"0f32119b8e545defb85f3c04642c17ff\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/18/manifest.json",
+    "bytes": 1124,
+    "etag": "\"bf02b877d0833dcb354cbec2d9c07588\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/20/data.topojson",
+    "bytes": 85774,
+    "etag": "\"1e227e2289ef4b6a786308302c180962\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/20/manifest.json",
+    "bytes": 1122,
+    "etag": "\"1ce14270b5edd0991652b7c037f544c3\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/23/data.topojson",
+    "bytes": 92297,
+    "etag": "\"9d674775f60e0c31f6f5085f121ecd4f\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/23/manifest.json",
+    "bytes": 1122,
+    "etag": "\"acf129b484480e3bf4dafd14bcfdcb3e\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/34/data.topojson",
+    "bytes": 41633,
+    "etag": "\"b3f7002e8efdda3f8ecbaeb9d453ac5d\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/34/manifest.json",
+    "bytes": 1121,
+    "etag": "\"3dad79f75ce51d8315e764122ef9e7b8\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/40/data-001.topojson",
+    "bytes": 27661,
+    "etag": "\"8010b1b252d3d8567093c00ecc6d6ff5\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/40/data-002.topojson",
+    "bytes": 1760401,
+    "etag": "\"1aa62e12cb2cd8b29ce3dcb18dcccf43\""
+   },
+   {
+    "key": "gis/mlit-ksj/A51/24/40/manifest.json",
+    "bytes": 1263,
+    "etag": "\"46a9b56a8eee2e1bc4dae1a272c3a7e2\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/data-001.topojson",
+    "bytes": 527254,
+    "etag": "\"0c8e457c81e5bd051be9ee83685c8fdb\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/data-002.topojson",
+    "bytes": 1138728,
+    "etag": "\"ba3316efca571bff4d51709a70543413\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/data-003.topojson",
+    "bytes": 1629112,
+    "etag": "\"3999b89a689c3b6d2cbba77cf6a03ca7\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/data-004.topojson",
+    "bytes": 1253316,
+    "etag": "\"7bb3c229718f8726bbc88a076ac6d8a6\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/data-005.topojson",
+    "bytes": 367285,
+    "etag": "\"d1457cc5fe24f6eb5587354cff1ae0c3\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/82/manifest.json",
+    "bytes": 1691,
+    "etag": "\"99eeb54c11c9b862daa9216a3a39adba\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-001.topojson",
+    "bytes": 1646131,
+    "etag": "\"8924494366d8a8c8d499625d846ec68c\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-002.topojson",
+    "bytes": 1868833,
+    "etag": "\"5ea6f1665fddb42b45995048b4e6a0ab\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-003.topojson",
+    "bytes": 671471,
+    "etag": "\"3a35fd32dd92c8393d98151287209869\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-004.topojson",
+    "bytes": 1439160,
+    "etag": "\"b88ede4914c5b2339bd6bb708e9b90f4\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-005.topojson",
+    "bytes": 788673,
+    "etag": "\"63964ebd255627fdbd9d0eadc985f9e8\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-006.topojson",
+    "bytes": 1218857,
+    "etag": "\"0d8fbcbc0e630faebcbb8f460899ea67\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-007.topojson",
+    "bytes": 1845098,
+    "etag": "\"df8b0b25fea6e0772199a317472894e9\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/data-008.topojson",
+    "bytes": 1695364,
+    "etag": "\"8ae45e4a66891f704fe1af6ce4f9f057\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/84/manifest.json",
+    "bytes": 2099,
+    "etag": "\"fd5e57327fafa4ca4babe8b79658a01e\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/data-001.topojson",
+    "bytes": 1815058,
+    "etag": "\"c03bbe2d71ebe69d7507750abfa87bb8\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/data-002.topojson",
+    "bytes": 1384059,
+    "etag": "\"cb1321fd9804d8ee9535660beda4bed5\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/data-003.topojson",
+    "bytes": 2762487,
+    "etag": "\"2a808a076f15e66687f6d0660b3a0924\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/data-004.topojson",
+    "bytes": 2791298,
+    "etag": "\"95b6fa8f4f2e18141c2ea3a266556418\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/data-005.topojson",
+    "bytes": 1248301,
+    "etag": "\"4a8f0588db49aa801224afdf5f6a0aaa\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/85/manifest.json",
+    "bytes": 1696,
+    "etag": "\"b3175714ae12a9e360dbbc57dd0c423e\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/86/data.topojson",
+    "bytes": 1788892,
+    "etag": "\"f9f3df19f103f136e0b6fc4394a57b7a\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/86/manifest.json",
+    "bytes": 1150,
+    "etag": "\"d80817dd59a817030168ee44e07666ff\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/87/data-001.topojson",
+    "bytes": 1356878,
+    "etag": "\"8b24344efe7a53aa17a31a0f9e288e4b\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/87/data-002.topojson",
+    "bytes": 1725839,
+    "etag": "\"22219e3f0698c7d6f0ab4279b9f2003a\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/87/data-003.topojson",
+    "bytes": 135591,
+    "etag": "\"832e805589234e7567b2361be4083b6c\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/87/manifest.json",
+    "bytes": 1422,
+    "etag": "\"7b8f901539594bc360f9402721c45283\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/88/data-001.topojson",
+    "bytes": 1642310,
+    "etag": "\"b34256aefbd238ddfeee195fdfdd0cac\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/88/data-002.topojson",
+    "bytes": 1480161,
+    "etag": "\"27d2506ed36367f3715245a06739aaa2\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/88/data-003.topojson",
+    "bytes": 169241,
+    "etag": "\"d052cee851017733f31f6ff0bb8247d9\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/88/manifest.json",
+    "bytes": 1422,
+    "etag": "\"476624c9aac4d02f64e4abe422451bb3\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-001.topojson",
+    "bytes": 933796,
+    "etag": "\"e6db28da8f962a2973908cc0e046c6a4\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-002.topojson",
+    "bytes": 903408,
+    "etag": "\"349142dd0625ff5aaefa6df416a852f7\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-003.topojson",
+    "bytes": 1079007,
+    "etag": "\"76e441b39024277ec960f767454d5259\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-004.topojson",
+    "bytes": 934971,
+    "etag": "\"6ab626b1bb5370e41e4085cfb66f7fc6\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-005.topojson",
+    "bytes": 1035394,
+    "etag": "\"b59f3a5b4041b27d2d73e24bd3a299bf\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-006.topojson",
+    "bytes": 73582,
+    "etag": "\"80c1ff3a8b96c659ae812357e2c09934\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-007.topojson",
+    "bytes": 1260259,
+    "etag": "\"fb9f1d3b22aa168a0dcca15f4bc352e8\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-008.topojson",
+    "bytes": 1484704,
+    "etag": "\"9fec883a75d17bb3c7131386ca290373\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-009.topojson",
+    "bytes": 499517,
+    "etag": "\"16ecde6fc144cadfd094275a67494bcd\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-010.topojson",
+    "bytes": 710060,
+    "etag": "\"24f5839c662eb55b0fb1bc581f5bbddd\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-011.topojson",
+    "bytes": 449534,
+    "etag": "\"ca192e059f11fc2f48555cacaf300436\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-012.topojson",
+    "bytes": 594926,
+    "etag": "\"8c524991c53e05f665b6c47e6ab37fd1\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-013.topojson",
+    "bytes": 635280,
+    "etag": "\"9245ad0f031cf43c7c71fef56df4bfa0\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-014.topojson",
+    "bytes": 1100666,
+    "etag": "\"c0a5d2ce7f098a6a4c3100441b44724f\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/data-015.topojson",
+    "bytes": 814904,
+    "etag": "\"5b6749c36ad8a2db5d928e445e365949\""
+   },
+   {
+    "key": "gis/mlit-ksj/A53/24/89/manifest.json",
+    "bytes": 3030,
+    "etag": "\"db99327a346309da82afec00ff41523d\""
+   }
+  ]
+ }
 ]
