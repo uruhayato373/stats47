@@ -8,7 +8,9 @@
  * SOURCES.csv は、今の収録データと値が全県一致した指標だけ、出典の書き方 (調査名・表名・URL・加工式・注意事項) を今の台帳へそろえる。
  * 取得日は販売中の値を取った日のまま残す。今の収録データに無い指標の行は変えない。LICENSE-ja.txt は今の商品台帳の許諾範囲で作り直す。
  * 許諾範囲が販売中と違う商品は、PDF の出典と許諾のページも作り直す (先に販売中の PDF を描き直して一致を確かめる)。
- * それ以外 (data.csv・Excel・ほかの商品の PDF・PowerPoint のほかのスライド・グラフ) は販売中の版とバイト単位で同じまま収録する。
+ * PowerPoint は、Windows の実機確認で見つかった 4 点も直す (generators/pptx.ts と同じ関数・定数を使う):
+ * 一覧表の列幅・棒の値の小数の桁・見出しの文字サイズ・棒の並び (1 位を一番上)。値と文言は変えない。
+ * それ以外 (data.csv・Excel・ほかの商品の PDF・PowerPoint のほかの部分) は販売中の版とバイト単位で同じまま収録する。
  *
  * 県の取り違えを防ぐため、書き換える前に旧境界 (国土数値情報) から同じ図形を作り、販売中の図形と完全一致することを確かめる。
  * 塗り色も data.csv の値から計算し直して一致を確かめる。どれか 1 つでも外れたら、その商品の ZIP は書かない。
@@ -40,7 +42,7 @@ import { loadPackSnapshotDatasets } from "../../../packages/product-factory/src/
 import { PREFECTURES } from "../../../packages/product-factory/src/data/prefectures";
 import { serializeSourcesCsv, type SourceRow } from "../../../packages/product-factory/src/data/sources";
 import { buildDatabookPdf } from "../../../packages/product-factory/src/generators/databook-pdf";
-import { buildMapPoints, hex, type PptxPoint } from "../../../packages/product-factory/src/generators/pptx";
+import { barLabelFormat, buildMapPoints, hex, TABLE_COL_W, TITLE_FONT_SIZE, titleFontSize, type PptxPoint } from "../../../packages/product-factory/src/generators/pptx";
 import { renderChoroplethSvg } from "../../../packages/product-factory/src/generators/svg-map";
 import { renderLicenseText } from "../../../packages/product-factory/src/licenses/license-text";
 import {
@@ -162,6 +164,41 @@ function replaceSlide(xml: string, datasets: readonly Dataset[]): string {
   return `${out.slice(0, at)}／${PREFECTURE_BOUNDARY_SHORT}${out.slice(at)}`;
 }
 
+/** 決まった回数だけ置き換える。回数が違えば、想定と違う XML なので投げる。 */
+function swap(xml: string, from: string, to: string, times: number, what: string): string {
+  const parts = xml.split(from);
+  if (parts.length !== times + 1) throw new Error(`${what}: 置き換える箇所が ${times} でなく ${parts.length - 1}`);
+  return parts.join(to);
+}
+
+const grid = (cols: readonly number[]): string => `<a:tblGrid>${cols.map((w) => `<a:gridCol w="${Math.round(w * EMU)}"/>`).join("")}</a:tblGrid>`;
+const SOLD_GRID = grid([1.4, 0.65, 1.4, 0.65, 1.4, 0.65]);
+
+/** 見出しを 1 行に収まる文字サイズにし、一覧表の列を広げる。 */
+function fixSlideLayout(xml: string, name: string): { xml: string; title: boolean; table: boolean } {
+  let out = xml;
+  const at = `sz="${TITLE_FONT_SIZE * 100}"`;
+  const title = unescapeXml(xml.match(/<a:t>([^<]*)<\/a:t>/)?.[1] ?? "");
+  const size = titleFontSize(title);
+  const smaller = xml.includes(at) && size < TITLE_FONT_SIZE;
+  if (smaller) out = swap(out, at, `sz="${size * 100}"`, 2, `${name} 見出し`);
+  const table = xml.includes("<a:tbl>");
+  if (table) out = swap(out, SOLD_GRID, grid(TABLE_COL_W), 1, `${name} 一覧表`);
+  return { xml: out, title: smaller, table };
+}
+
+/** 棒の値を小数の桁まで出し、1 位を一番上にする。 */
+function fixChart(xml: string, name: string): { xml: string; decimals: boolean } {
+  if (!xml.includes('<c:barDir val="bar"/>')) throw new Error(`${name}: 横棒のグラフでない`);
+  const vals = [...(xml.match(/<c:val>[\s\S]*?<\/c:val>/)?.[0] ?? "").matchAll(/<c:v>([^<]*)<\/c:v>/g)].map((m) => Number(m[1]));
+  if (vals.length !== 10 || vals.some((v, i) => !Number.isFinite(v) || (i > 0 && v > vals[i - 1]))) throw new Error(`${name}: 値が大きい順の 10 件でない`);
+  const format = barLabelFormat(vals);
+  let out = swap(xml, '<c:numFmt formatCode="#,##0" sourceLinked="0"/>', `<c:numFmt formatCode="${format}" sourceLinked="0"/>`, 2, `${name} 値の書式`);
+  out = out.replace(/<c:catAx>[\s\S]*?<\/c:catAx>/, (ax) => swap(ax, '<c:orientation val="minMax"/>', '<c:orientation val="maxMin"/>', 1, `${name} 県名の軸`));
+  out = out.replace(/<c:valAx>[\s\S]*?<\/c:valAx>/, (ax) => swap(ax, '<c:crosses val="autoZero"/>', '<c:crosses val="max"/>', 1, `${name} 値の軸`));
+  return { xml: out, decimals: format !== "#,##0" };
+}
+
 /** 販売中の PNG を旧境界で描き直し、見た目が一致する指標を探す (代表の指標の特定)。 */
 async function findPrimary(datasets: readonly Dataset[], soldPng: Buffer): Promise<Dataset> {
   const small = async (b: Buffer): Promise<Buffer> => sharp(b).resize(400, 480, { fit: "fill" }).removeAlpha().raw().toBuffer();
@@ -259,13 +296,23 @@ async function rebuild(id: string, soldSha: string) {
   const changed = new Map<string, Buffer>();
 
   const ppt = await JSZip.loadAsync(await zip.file(pptN)!.async("nodebuffer"));
-  let slides = 0;
+  let [slides, titles, tables, charts, decimalCharts] = [0, 0, 0, 0, 0];
   for (const f of Object.values(ppt.files).filter((x) => /^ppt\/slides\/slide\d+\.xml$/.test(x.name))) {
     const xml = await f.async("string");
-    if (!xml.includes("<a:custGeom>")) continue;
-    ppt.file(f.name, replaceSlide(xml, datasets), { date: ZIP_DATE, createFolders: false });
-    slides += 1;
+    const map = xml.includes("<a:custGeom>");
+    const fixed = fixSlideLayout(map ? replaceSlide(xml, datasets) : xml, f.name);
+    if (map) slides += 1;
+    if (fixed.title) titles += 1;
+    if (fixed.table) tables += 1;
+    if (fixed.xml !== xml) ppt.file(f.name, fixed.xml, { date: ZIP_DATE, createFolders: false });
   }
+  for (const f of Object.values(ppt.files).filter((x) => /^ppt\/charts\/chart\d+\.xml$/.test(x.name))) {
+    const fixed = fixChart(await f.async("string"), f.name);
+    ppt.file(f.name, fixed.xml, { date: ZIP_DATE, createFolders: false });
+    charts += 1;
+    if (fixed.decimals) decimalCharts += 1;
+  }
+  if (tables !== slides || charts !== slides) throw new Error(`地図 ${slides} 枚に対して一覧表 ${tables} 枚・グラフ ${charts} 個`);
   if (slides === 0) throw new Error("地図スライドが無い");
   changed.set(pptN, await ppt.generateAsync({ type: "nodebuffer", compression: "DEFLATE", compressionOptions: { level: 9 } }));
 
@@ -304,7 +351,7 @@ async function rebuild(id: string, soldSha: string) {
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, `${id.toLowerCase()}-${version}.zip`);
   fs.writeFileSync(file, bytes);
-  return { id, baseSha256: soldSha, zip: path.relative(BASE, file), sha256: sha(bytes), bytes: bytes.length, soldBytes: sold.length, mapSlides: slides, sourcesRefreshed: sources.refreshed, sourcesKept: sources.kept, soldScope, scope, primary: `${primary.indicator}（${primary.year}）`, changed: [...changed.keys()], unchanged: names.filter((n) => !changed.has(n)) };
+  return { id, baseSha256: soldSha, zip: path.relative(BASE, file), sha256: sha(bytes), bytes: bytes.length, soldBytes: sold.length, mapSlides: slides, tables, charts, decimalCharts, smallerTitles: titles, sourcesRefreshed: sources.refreshed, sourcesKept: sources.kept, soldScope, scope, primary: `${primary.indicator}（${primary.year}）`, changed: [...changed.keys()], unchanged: names.filter((n) => !changed.has(n)) };
 }
 
 async function main(): Promise<void> {
@@ -316,7 +363,7 @@ async function main(): Promise<void> {
     try {
       const r = await rebuild(id, p._delivery.archive.sha256);
       report.push(r);
-      console.log(`${id}: 地図 ${r.mapSlides} 枚・代表 ${r.primary}・${(r.soldBytes / 1e6).toFixed(1)} → ${(r.bytes / 1e6).toFixed(1)} MB`);
+      console.log(`${id}: 地図・一覧表・グラフ ${r.mapSlides} 枚ずつ (小数のグラフ ${r.decimalCharts}・見出しを縮めた ${r.smallerTitles} 枚)・代表 ${r.primary}・${(r.soldBytes / 1e6).toFixed(1)} → ${(r.bytes / 1e6).toFixed(1)} MB`);
     } catch (e) {
       failures.push(`${id}: ${e instanceof Error ? e.message : String(e)}`);
     }
