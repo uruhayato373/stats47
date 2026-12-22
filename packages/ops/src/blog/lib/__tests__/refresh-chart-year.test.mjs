@@ -99,6 +99,19 @@ describe("rebuildChartData", () => {
     assert.deepEqual(notes, []);
   });
 
+  it("同じ値の県は同じ順位にし、次の県はその数だけ飛ばす", () => {
+    const partition = {
+      yearCode: "2025",
+      values: [
+        { areaCode: "05000", areaName: "秋田県", value: 141.4 },
+        { areaCode: "06000", areaName: "山形県", value: 140.9 },
+        { areaCode: "02000", areaName: "青森県", value: 141.4 },
+      ],
+    };
+    const { data } = rebuildChartData(rankingData, partition, { fromYear: "2018", toYear: "2025" });
+    assert.deepEqual(data.data.map((row) => row.rank), [1, 1, 3]);
+  });
+
   it("タイルマップの行 (rank なし) は同じ項目だけで作り直す", () => {
     const map = { ...rankingData, data: [{ pref: "北海道", areaName: "北海道", value: 800 }] };
     const { data } = rebuildChartData(map, partition2025, { fromYear: "2018", toYear: "2025" });
