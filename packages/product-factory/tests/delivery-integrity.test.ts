@@ -15,7 +15,7 @@ import { loadPackSnapshotDatasets } from "../src/data/pack-snapshot";
 import type { Dataset } from "../src/data/dataset";
 import { renderLicenseText } from "../src/licenses/license-text";
 import { buildDatabook } from "../src/build/build-databook";
-import { barLabelFormat, buildDatabookPptx, buildProductPptx, TABLE_COL_W, titleFontSize } from "../src/generators/pptx";
+import { barAxisMin, barLabelFormat, buildDatabookPptx, buildProductPptx, TABLE_COL_W, titleFontSize } from "../src/generators/pptx";
 import { syntheticGeometry } from "./helpers/synthetic-geometry";
 import { ALL_PRODUCTS } from "../src/catalog/products";
 import { JAPANESE_POPULATION_2024 } from "../src/data/datasets/japanese-population";
@@ -180,6 +180,8 @@ describe("不具合5: ランキング棒グラフは 1 位を一番上に描く"
       // "low" は反転した側を指し、横軸の数字がグラフの上に出る (2026-12-22 に Windows の PowerPoint で実測)
       expect(valAx).not.toContain('<c:tickLblPos val="low"/>');
       expect(valAx).toContain('<c:tickLblPos val="nextTo"/>');
+      // 横軸は 0 から。自動だと差の小さい指標で棒の長さの差が実際より大きく見える
+      expect(valAx).toContain('<c:min val="0"/>');
     }
   }
 
@@ -208,6 +210,11 @@ describe("不具合6: PowerPoint の表・棒の値・見出しが Windows の�
   it("棒の値は、値にある小数の桁まで表示する", () => {
     expect(barLabelFormat([270584874, 0])).toBe("#,##0");
     expect(barLabelFormat([0.548, 0.4, 1])).toBe("#,##0.000");
+  });
+
+  it("横軸は 0 から始め、負の値があるときだけ自動にする", () => {
+    expect(barAxisMin([99.8, 98.1, 0])).toBe(0);
+    expect(barAxisMin([3.2, -0.1])).toBeUndefined();
   });
 
   it("見出しは、短ければ 24pt のまま、長ければ 1 行の幅に収まる大きさになる", () => {

@@ -146,6 +146,11 @@ export function barLabelFormat(values: readonly number[]): string {
   return digits === 0 ? "#,##0" : `#,##0.${"0".repeat(digits)}`;
 }
 
+/** 横軸の最小値。自動に任せると、値の差が小さいグラフが途中から始まり、棒の長さの差が実際より大きく見える。負の値があるときだけ自動にする。 */
+export function barAxisMin(values: readonly number[]): 0 | undefined {
+  return values.every((v) => v >= 0) ? 0 : undefined;
+}
+
 function addBarChartSlide(pptx: PptxGenJS, ds: Dataset, title: string, subtitle: string, items: { code5: string; value: number }[]): void {
   const slide = pptx.addSlide();
   addTitle(slide, title, subtitle);
@@ -153,7 +158,8 @@ function addBarChartSlide(pptx: PptxGenJS, ds: Dataset, title: string, subtitle:
     x: 0.6, y: 1.4, w: 12.1, h: 5.4, barDir: "bar", showValue: true,
     ...TOP_RANK_FIRST_AXES,
     chartColors: [hex(SEMANTIC_COLORS.population)], catAxisLabelFontFace: JP_FONT, valAxisLabelFontFace: JP_FONT,
-    dataLabelFontFace: JP_FONT, dataLabelFormatCode: barLabelFormat(items.map((i) => i.value)), showLegend: false,
+    dataLabelFontFace: JP_FONT, dataLabelFormatCode: barLabelFormat(items.map((i) => i.value)),
+    valAxisMinVal: barAxisMin(items.map((i) => i.value)), showLegend: false,
   });
   addFooter(slide, ds);
 }
