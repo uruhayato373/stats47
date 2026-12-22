@@ -9,7 +9,7 @@ import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
 
-import { fetchCities, fetchPrefectures, to2DigitPrefCode } from '@stats47/area';
+import { fetchCities, fetchPrefectures, PREFECTURE_COUNT, to2DigitPrefCode } from '@stats47/area';
 import { SITE } from '@stats47/types';
 
 export const R2 = SITE.r2PublicBaseUrl;
@@ -171,16 +171,16 @@ export async function prefecturePoints(run: Run, dataId: 'P04' | 'P11' | 'P29', 
 
 // ---- メッシュ ---------------------------------------------------------------
 /** 3次 (8桁) と 2分の1 (9桁) メッシュの中心。 */
-export function meshCenter(code: string): [number, number] {
-  ensure(/^\d{4}[0-7]{2}\d{2}[1-4]?$/.test(code), `メッシュコード ${code}`);
-  let south = (Number(code.slice(0, 2)) * 2) / 3 + Number(code[4]) / 12 + Number(code[6]) / 120;
-  let west = 100 + Number(code.slice(2, 4)) + Number(code[5]) / 8 + Number(code[7]) / 80;
+export function meshCenter(meshCode: string): [number, number] {
+  ensure(/^\d{4}[0-7]{2}\d{2}[1-4]?$/.test(meshCode), `メッシュコード ${meshCode}`);
+  let south = (Number(meshCode.slice(0, 2)) * 2) / 3 + Number(meshCode[4]) / 12 + Number(meshCode[6]) / 120;
+  let west = 100 + Number(meshCode.slice(2, 4)) + Number(meshCode[5]) / 8 + Number(meshCode[7]) / 80;
   let w = 1 / 80;
   let h = 1 / 120;
-  if (code.length === 9) {
+  if (meshCode.length === 9) {
     w /= 2;
     h /= 2;
-    const q = Number(code[8]) - 1;
+    const q = Number(meshCode[8]) - 1;
     west += (q % 2) * w;
     south += Math.floor(q / 2) * h;
   }
@@ -302,7 +302,7 @@ export function aggregator() {
       return [...byCity].map(([key, { pref, sums }]) => {
         const code = key.split(':')[1]!;
         const spanning = code.includes('_');
-        const names = code.split('_').map((c) => CITY_NAMES.get(c.padEnd(5, '0')) ?? CITY_NAMES.get(c) ?? null);
+        const names = code.split('_').map((c) => CITY_NAMES.get(c) ?? null);
         return { pref, prefName: PREFS.find((p) => p.code === pref)!.name, code, name: spanning ? `複数市区町村にまたがる区画 (${code})` : (names[0] ?? `名称なし (${code})`), spanning, sums };
       }).sort((a, b) => a.code.localeCompare(b.code));
     },
@@ -337,7 +337,7 @@ export function chartData(
   run.write(`${name}-prefecture-rankings.json`, { label: spec.label, year: spec.year, unit: spec.unit, data });
   run.write(`${name}-prefecture-rankings.source.json`, source);
   if (spec.map !== false) {
-    run.check(`${name}: 地図は 47 県`, data.length === 47);
+    run.check(`${name}: 地図は 47 県`, data.length === PREFECTURE_COUNT);
     run.write(`${name}-tile-grid.json`, { title: spec.label, subtitle: spec.subtitle, unit: spec.unit, scheme: spec.scheme ?? 'Oranges', legendLabels: ['低い', '高い'], data });
     run.write(`${name}-tile-grid.source.json`, source);
   }
