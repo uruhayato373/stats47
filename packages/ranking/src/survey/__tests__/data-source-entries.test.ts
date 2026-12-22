@@ -113,6 +113,15 @@ describe('resolveMetricDataSources', () => {
     }
   });
 
+  // 未婚者割合は社会・人口統計体系の率をやめ、実数から作る (分母に配偶関係の不詳が残り、東京都が 1 位から 46 位へ落ちていた。2026-12-22)
+  it('率を cat01 の実数から作る指標も、分子の項目で原典の国勢調査へ解決する', () => {
+    const metric = METRICS_REGISTRY['unmarried-ratio-male-30-34'];
+    if (metric.source.kind !== 'estat') throw new Error('estat 指標ではない');
+    expect(metric.source.cdCat01).toBeUndefined();
+    expect(resolveMetricDataSources(metric, METRICS_REGISTRY).some(({ label }) => label.includes('国勢調査'))).toBe(true);
+    expect(metric.supplementalSources?.flatMap(({ years }) => years)).toEqual([2015, 2020, 2025]);
+  });
+
   it('calculated 指標は分子・分母の出典をたどって統合する', () => {
     const calculated = Object.values(METRICS_REGISTRY).find(
       (metric) => metric.source.kind === 'calculated'

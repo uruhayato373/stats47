@@ -17,6 +17,7 @@ import fs from "node:fs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { rankingR2Key } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -169,7 +170,7 @@ async function main() {
     unit: `${baseMeta.unit} × ${pair.unit || ""}`,
     label: scatter.title,
     source: fromGrounded
-      ? `r2:app/ranking/${BASE}/values.json (${pair.xYear}) × r2:app/ranking/${PAIR}/values.json (${pair.yYear})`
+      ? `r2:${rankingR2Key(BASE, "values")} (${pair.xYear}) × r2:${rankingR2Key(PAIR, "values")} (${pair.yYear})`
       : `r2:app/correlation/by-ranking-key-v2/${BASE}.json`,
     restore: `node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug ${SLUG} --base ${BASE} --pair ${PAIR} --data-name ${DATA_NAME}${EXCLUSION_REASON ? ` --exclusion-reason ${JSON.stringify(EXCLUSION_REASON)}` : ""}`,
     ...(excludedAreas.length > 0

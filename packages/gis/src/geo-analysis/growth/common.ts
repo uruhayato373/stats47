@@ -10,8 +10,9 @@ import * as os from 'node:os';
 import * as path from 'node:path';
 
 import { fetchCities, fetchPrefectures, to2DigitPrefCode } from '@stats47/area';
+import { SITE } from '@stats47/types';
 
-export const R2 = 'https://storage.stats47.jp';
+export const R2 = SITE.r2PublicBaseUrl;
 export const SCALE = 10_000;
 export const WORK = process.env.GEO_GROWTH_WORK ?? path.join(os.tmpdir(), 'stats47-geo-growth');
 // リポジトリのルートから実行する (district-change の生成と同じ)。
