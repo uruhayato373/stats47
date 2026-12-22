@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "per-capita-prefectural-income-h27",
+  "pair": "specific-health-checkup-participation-rate",
+  "xKey": "per-capita-prefectural-income-h27",
+  "yKey": "specific-health-checkup-participation-rate",
+  "pearsonR": 0.6503784976180618,
+  "partialRPopulation": null,
+  "unit": "千円 × ％",
+  "label": "1人当たり県民所得 と 特定健診受診率 の関係",
+  "source": "r2:app/ranking/per-capita-prefectural-income-h27/values.json (2021) × r2:app/ranking/specific-health-checkup-participation-rate/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug per-capita-prefectural-income-h27-vs-specific-health --base per-capita-prefectural-income-h27 --pair specific-health-checkup-participation-rate --data-name per-capita-prefectural-income-h27--specific-health-checkup-participation-rate",
+  "axes": {
+    "x": {
+      "metricKey": "per-capita-prefectural-income-h27",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "specific-health-checkup-participation-rate",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

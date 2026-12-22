@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "laspeyres-index-prefecture",
+  "pair": "male-scheduled-earnings",
+  "xKey": "laspeyres-index-prefecture",
+  "yKey": "male-scheduled-earnings",
+  "pearsonR": 0.5802190264978716,
+  "partialRPopulation": null,
+  "unit": "指数 × 千円",
+  "label": "ラスパイレス指数 と 男性所定内給与額 の関係",
+  "source": "r2:app/ranking/laspeyres-index-prefecture/values.json (2023) × r2:app/ranking/male-scheduled-earnings/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug laspeyres-index-prefecture-vs-male-scheduled-earnings --base laspeyres-index-prefecture --pair male-scheduled-earnings --data-name laspeyres-index-prefecture--male-scheduled-earnings",
+  "axes": {
+    "x": {
+      "metricKey": "laspeyres-index-prefecture",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "male-scheduled-earnings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

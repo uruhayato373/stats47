@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "foreign-resident-count-per-100k",
+  "pair": "census-population-change-rate-5y",
+  "xKey": "foreign-resident-count-per-100k",
+  "yKey": "census-population-change-rate-5y",
+  "pearsonR": 0.7028724159538181,
+  "partialRPopulation": null,
+  "unit": "人 × ％",
+  "label": "外国人人口 と 5年間の人口増減率 の関係",
+  "source": "r2:app/ranking/foreign-resident-count-per-100k/values.json (2020) × r2:app/ranking/census-population-change-rate-5y/values.json (2025)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug foreign-resident-count-per-100k-vs-census-population-change --base foreign-resident-count-per-100k --pair census-population-change-rate-5y --data-name foreign-resident-count-per-100k--census-population-change-rate-5y",
+  "axes": {
+    "x": {
+      "metricKey": "foreign-resident-count-per-100k",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "census-population-change-rate-5y",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

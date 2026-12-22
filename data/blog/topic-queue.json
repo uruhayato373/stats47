@@ -8540,8 +8540,10 @@
       "suggestedTitle": "所得が高い地域ほど、長生きか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male"
     },
     {
       "topicKey": "issue-f03",
@@ -8561,8 +8563,10 @@
       "suggestedTitle": "医療費が高い県は、病院のベッドが多い県か？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "general-hospital-bed-count-per-100k-vs-national-medical"
     },
     {
       "topicKey": "issue-f04",
@@ -8582,8 +8586,10 @@
       "suggestedTitle": "塩を多くとる県ほど、脳卒中で亡くなる人は多いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "salt-intake-male-age-adjusted-vs-deaths-cerebrovascular"
     },
     {
       "topicKey": "issue-f07",
@@ -8603,8 +8609,10 @@
       "suggestedTitle": "健診を受ける人が多い市ほど、医療費は低いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "specific-health-checkup-participation-rate-vs-national"
     },
     {
       "topicKey": "issue-e04",
@@ -8624,8 +8632,10 @@
       "suggestedTitle": "少人数学級は効果があるのか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "elementary-school-children-1-per-vs-academic-achievement"
     },
     {
       "topicKey": "issue-a04",
@@ -8645,8 +8655,10 @@
       "suggestedTitle": "女性が多く働く地域ほど、出生率は低いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "dual-income-household-ratio-vs-total-fertility-rate"
     },
     {
       "topicKey": "issue-d04",
@@ -8666,8 +8678,10 @@
       "suggestedTitle": "大学進学率が高い県ほど、所得は高いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "high-school-advancement-rate-vs-per-capita-prefectural"
     },
     {
       "topicKey": "issue-d07",
@@ -8687,8 +8701,10 @@
       "suggestedTitle": "公務員の給料は、その県の民間と比べて高いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "laspeyres-index-prefecture-vs-male-scheduled-earnings"
     },
     {
       "topicKey": "issue-b03",
@@ -8708,8 +8724,10 @@
       "suggestedTitle": "外国人が多い町は、人口の減り方がゆるいか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "foreign-resident-count-per-100k-vs-census-population-change"
     },
     {
       "topicKey": "issue-c04",
@@ -8729,8 +8747,10 @@
       "suggestedTitle": "空き家が多い地域ほど、犯罪は多いか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "vacant-housing-ratio-vs-penal-code-offenses-recognized-per"
     },
     {
       "topicKey": "issue-h10",
@@ -8750,8 +8770,10 @@
       "suggestedTitle": "新しい住宅が建ち続けている町は、人口が増えている町か？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "new-housing-construction-ratio-vs-census-population-change"
     },
     {
       "topicKey": "issue-j12",
@@ -8771,8 +8793,10 @@
       "suggestedTitle": "木の家が多い県は火事や地震に弱いのか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "wooden-housing-ratio-vs-building-fire-count-per-100"
     },
     {
       "topicKey": "issue-f14",
@@ -8792,8 +8816,10 @@
       "suggestedTitle": "所得の高い県ほど健康診断を受けるのか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "per-capita-prefectural-income-h27-vs-specific-health"
     },
     {
       "topicKey": "issue-e10",
@@ -8813,8 +8839,10 @@
       "suggestedTitle": "図書館が充実した町の子どもは、本を多く読むか？",
       "combinedScore": 0.9,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "library-count-per-million-vs-hobby-participation-rate"
     }
   ]
 }
