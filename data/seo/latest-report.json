@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "period": {
-    "periodStart": "2026-12-12",
-    "periodEnd": "2026-12-18",
+    "periodStart": "2026-12-13",
+    "periodEnd": "2026-12-19",
     "windowDays": 7
   },
-  "inputHash": "45570cb8c8e4bfcca07bbc038fe0845848948ccef5dcc98e4a33aac9d7227183",
+  "inputHash": "2594f858bbb644bf29586564f7d8483c22322b775166b5f8822a3ffea5521f21",
   "movements": [
     {
       "keyword": "藤沢市 人口",
@@ -27,22 +27,22 @@
       "change": 164.33333333333334
     },
     {
-      "keyword": "インバウンド 都 道府県",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 10,
-      "after": 97,
+      "keyword": "ゴミが多い県ランキング",
+      "targetPath": "/ranking/garbage-total-output",
+      "before": 91,
+      "after": 9,
       "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -87
+      "impressions": 2,
+      "change": 82
     },
     {
       "keyword": "空き家率",
       "targetPath": "/themes/living-housing",
-      "before": 19.6,
+      "before": 17.142857142857142,
       "after": 98,
-      "beforeImpressions": 10,
+      "beforeImpressions": 7,
       "impressions": 1,
-      "change": -78.4
+      "change": -80.85714285714286
     },
     {
       "keyword": "藤沢市 人口",
@@ -54,6 +54,15 @@
       "change": 78
     },
     {
+      "keyword": "インバウンド 県 別 ランキング",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 83,
+      "after": 6,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 77
+    },
+    {
       "keyword": "京都 人口",
       "targetPath": "/areas/26000/cities/26100",
       "before": 77,
@@ -61,15 +70,6 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": 67
-    },
-    {
-      "keyword": "公衆電話数",
-      "targetPath": "/blog/public-phone-count-per-1000-prefecture-gap",
-      "before": 3,
-      "after": 68,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -65
     },
     {
       "keyword": "青森市 人口",
@@ -81,15 +81,6 @@
       "change": -63
     },
     {
-      "keyword": "インバウンド 都 道府県 ランキング",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 69,
-      "after": 7,
-      "beforeImpressions": 3,
-      "impressions": 1,
-      "change": 62
-    },
-    {
       "keyword": "空き家率都道府県",
       "targetPath": "/municipalities/ranking/vacant-housing-ratio",
       "before": 67,
@@ -97,18 +88,27 @@
       "beforeImpressions": 1,
       "impressions": 2,
       "change": 62
+    },
+    {
+      "keyword": "奈良県最低賃金",
+      "targetPath": "/areas/29000/labor-wages",
+      "before": 71,
+      "after": 10,
+      "beforeImpressions": 1,
+      "impressions": 2,
+      "change": 61
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "地方交付税を最も受け取っている都道府県は？",
-    "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
-    "rank": 4.441451149425287,
-    "impressions": 2784,
-    "clicks": 10,
+    "keyword": "国宝が10以上ある県",
+    "targetPath": "/blog/national-treasure-important-cultural-property-prefecture",
+    "rank": 7.6395348837209305,
+    "impressions": 86,
+    "clicks": 0,
     "group": 5,
     "previousMethod": null,
-    "editableFile": "data/metrics/local-allocation-tax-ratio-pref-finance.ts"
+    "editableFile": null
   },
   "observing": [],
   "pendingPublication": [
