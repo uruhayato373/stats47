@@ -59,6 +59,10 @@ import { WATER_SUPPLY_ANNUAL_VOLUME_2022 } from "./water-supply-annual-volume";
 import { DISASTER_DAMAGE_AMOUNT_PER_PERSON_2023 } from "./disaster-damage-amount-per-person";
 import { NATURE_PARK_AREA_RATIO_2024 } from "./nature-park-area-ratio";
 import { BEEF_CONSUMPTION_EXPENDITURE_2024 } from "./beef-consumption-expenditure";
+import { BEEF_CONSUMPTION_QUANTITY_2025 } from "./beef-consumption-quantity";
+import { SCHEDULED_SALARY_MALE_2024 } from "./scheduled-salary-male";
+import { ROOM_UTILIZATION_RATE_2024 } from "./room-utilization-rate";
+import { RATIO_65_PLUS_2025 } from "./ratio-65-plus";
 
 const DATASET_REGISTRY: Readonly<Record<string, Dataset>> = {
   "total-population": TOTAL_POPULATION_2024,
@@ -116,6 +120,10 @@ const DATASET_REGISTRY: Readonly<Record<string, Dataset>> = {
   "disaster-damage-amount-per-person": DISASTER_DAMAGE_AMOUNT_PER_PERSON_2023,
   "nature-park-area-ratio": NATURE_PARK_AREA_RATIO_2024,
   "beef-consumption-expenditure": BEEF_CONSUMPTION_EXPENDITURE_2024,
+  "beef-consumption-quantity": BEEF_CONSUMPTION_QUANTITY_2025,
+  "scheduled-salary-male": SCHEDULED_SALARY_MALE_2024,
+  "room-utilization-rate": ROOM_UTILIZATION_RATE_2024,
+  "ratio-65-plus": RATIO_65_PLUS_2025,
 } as const;
 
 /** 実在する実データセット key の集合 (validator が誇大表示防止に使う)。 */

@@ -1,7 +1,7 @@
 ---
 type: theme-catalog-review
 date: 2026-11-14
-status: proposal-ready
+status: implemented-pending-release
 theme: labor-mobility
 supersedes: null
 tags: [theme-catalog, proposal, theme-page-review]
@@ -60,7 +60,7 @@ tags: [theme-catalog, proposal, theme-page-review]
 | 2 | `turnover` | 仕事を辞める人・変える人・変えたい人はどれくらいいるか | 離職率・転職率・就業異動率 (推移 1 枚)、非正規雇用者の転職希望割合 (2022 年・数値 1 枚) |
 | 3 | `family-and-employment-form` (新) | 共働きの世帯や非正規雇用で働く人は、どれくらいいるか | 共働き世帯割合 (推移 1 枚)、非正規雇用率 (2022 年・数値 1 枚) |
 | 4 | `working-hours-and-flexible-work` | 長時間労働が少なく、テレワークができる働き方か | 月間平均実労働時間 (男性・女性)・週 60 時間以上の雇用者割合・テレワーク率 (数値 1 枚・いまのまま) |
-| 5 | `regional-commute` (`work-style` を改題) | 地元で働けるか、市区町村の外へ通勤しているか | 昼夜間人口比率・他市区町村への通勤者比率 (推移 1 枚)、埋め込み `commute-flow` (図 1) |
+| 5 | `work-style` (`work-style` を改題) | 地元で働けるか、市区町村の外へ通勤しているか | 昼夜間人口比率・他市区町村への通勤者比率 (推移 1 枚)、埋め込み `commute-flow` (図 1) |
 
 章 3 の key はカタログの既存の key に合わせて実装時に決める (案の名前)。章 1 は検索語の多い失業率を先頭の指標にする。
 
@@ -121,10 +121,14 @@ tags: [theme-catalog, proposal, theme-page-review]
 - 確かめていない: 追加する 1 指標 (`dual-income-household-ratio`) は、このテーマの `selection` が無い。性別の参加のテーマに既存の `selection` があるので、出典を確かめたうえで `/backfill-theme-selection` の gate を通して書く。
 - 確かめていない: 埋め込み `commute-flow` が県のページで 1 枚の図として十分に表示されるかは、実装後に描画を見る (現行の章 3 にあるのと同じ部品で、挙動は変えない)。
 
+## 実装の記録 (2026-12-22)
+
+- 5 章の案のとおりカタログを手で直した。章 3 の key は `family-and-employment-form`、通勤の章の key は `work-style` から `work-style` に変えた。
+- 追加した共働き世帯割合の選定根拠は、`selection-backfill.mjs apply` の引用照合を通して書いた。
+- テスト `expansion-semantics.test.ts` の「カードに出る指標」から、外した非正規の 2 指標 (総数・継続就業希望割合) を除き、共働き世帯割合を足した。
+- 検証 (2026-12-22): `validate:catalog` error 0 (警告は 238 から 237。3 テーマの新しい警告は無し)、`generate:catalog --check`・件数の基準・依存ミラー・調査の分類・内訳の台帳・`metrics:check`・`content:check`、`packages/data-configs` の vitest 1593 件、`apps/web` の theme 関係と `src/__tests__` の vitest 780 件、`theme:quality:test`、品質警告の上限 (`--base origin/main`)、`data-configs`・`types`・`apps/web` の型検査が通った。
+- 未確認: 画面の描画とページの高さ (`measure-theme-weight.mjs`) は実行していない。公開日の実験の登録 (`metricScope: all-routes`) は本番に出した日に行う。
+
 ## 採用決定
 
-ユーザー承認待ち。判断が要る点:
-
-1. 共働き世帯の章を新設するか (性別の参加のテーマと指標が重なる。このテーマの読者の需要を優先してよいか)。
-2. 非正規雇用の章をなくし、転職希望を章 2、非正規雇用率を章 3 へ振り分けてよいか。残す場合は、章 3 を共働きだけにして、非正規の章を 1 つ戻す (章は 6 になり上限 5 を超えるので、通勤の章を外す)。
-3. 通勤の章に指標カードを足し、埋め込みの図と並べてよいか。市区町村を問う検索語 (昼夜間人口比率 ランキング 市区町村 74 回) は、このテーマでは答えられない。
+2026-12-22: オーナーが章立ての提案を採用した。非正規の章は無くし、通勤の章に指標カードを足した。

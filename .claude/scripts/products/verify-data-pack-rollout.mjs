@@ -33,6 +33,7 @@ const population = buildPopulation({ articles: inputs.articles, landings: inputs
 const licenses = JSON.parse(readFileSync(join(ROOT, datasetPath("products.licenses")), "utf8")).licenses;
 const packs = JSON.parse(readFileSync(join(ROOT, datasetPath("products.packs")), "utf8")).packs;
 const standalone = JSON.parse(readFileSync(join(ROOT, datasetPath("products.standalone-note")), "utf8")).products;
+const deliveryLedger = inputs.deliveries;
 
 const countsByProduct = Object.fromEntries(inputs.evidence.map((e) => [e.productId, e.included.flatMap((t) => [...t.matchAll(/(\d{1,4})\s*指標/g)].map((m) => Number(m[1])))]));
 
@@ -62,6 +63,19 @@ function verifyDrafts() {
     if (lp) {
       const r = checkLpNote({ lp, note, ctx });
       out.lpNote = { path: rel("lp.md"), sha256: sha(lp + (note ?? "")), sections: r.sections, failures: r.failures };
+    }
+    const revision = file("revision.md");
+    const cand = (deliveryLedger?.candidates ?? []).find((c) => c.subjectId === row.productId && c.kind === "revision");
+    if (cand || revision) {
+      const failures = [];
+      if (!revision) failures.push("改訂候補があるのに差分原稿 revision.md が無い");
+      else if (!cand) failures.push("差分原稿があるのに改訂候補が無い");
+      else {
+        if (!revision.includes(cand.candidateVersion)) failures.push(`候補版 ${cand.candidateVersion} の記載なし`);
+        for (const f of cand.files.filter((x) => x.origin === "added")) if (!revision.includes(f.path)) failures.push(`追加ファイル ${f.path} の記載なし`);
+        for (const line of revision.match(/`[^`]+\.(xlsx|csv|md|svg)`/g) ?? []) if (!cand.files.some((f) => `\`${f.path}\`` === line)) failures.push(`候補に無いファイル: ${line}`);
+      }
+      out.revision = { path: rel("revision.md"), sha256: sha(revision ?? ""), failures };
     }
     if (promo) {
       const r = checkPromo({ promo, ctx });

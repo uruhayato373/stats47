@@ -58,7 +58,7 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
     {
       "rankingKey": "day-time-population-ratio",
       "shortLabel": "昼夜間人口比率",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "day-time-population",
@@ -71,6 +71,11 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
       "role": "secondary"
     },
     {
+      "rankingKey": "dual-income-household-ratio",
+      "shortLabel": "共働き世帯割合",
+      "role": "secondary"
+    },
+    {
       "rankingKey": "nonregular-employees-count",
       "shortLabel": "非正規の職員・従業員数（15歳以上）",
       "role": "context"
@@ -78,7 +83,7 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
     {
       "rankingKey": "nonregular-continuation-wish-rate",
       "shortLabel": "非正規の継続就業希望割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "nonregular-job-change-wish-rate",
@@ -103,7 +108,7 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
     {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
-      "role": "context"
+      "role": "secondary"
     }
   ],
   "keywords": [

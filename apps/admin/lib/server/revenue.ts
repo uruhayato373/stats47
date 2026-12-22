@@ -5,6 +5,7 @@ import fs from "node:fs";
 import { KDP_LISTINGS } from "../../../../config/paths.mjs";
 import { isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
 import { readSurfaceWindow } from "@stats47/ops/metrics/decision-report.mjs";
+import { flaggedUnits, type UnitFlagCriteria } from "@stats47/ops/metrics/lib/adsense-unit-flags.mjs";
 import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE } from "@stats47/ops/metrics/lib/adsense-page-types.mjs";
 
 import {
@@ -148,12 +149,16 @@ function readBreakdowns(): RevenueSummary["breakdowns"] {
       const latest = rows
         .filter((r) => String(r.week) === latestWeek)
         .sort((a, b2) => Number(b2.earnings ?? 0) - Number(a.earnings ?? 0));
+      const flags =
+        b.file === "history-units.csv"
+          ? flaggedUnits(rows, readJson<UnitFlagCriteria>(datasetPath("adsense.unit-flag-criteria")))
+          : null;
       out.push({
         file: b.file,
         label: b.label,
         latestWeek,
-        columns: Object.keys(rows[0]),
-        rows: latest,
+        columns: flags ? ["基準", ...Object.keys(rows[0])] : Object.keys(rows[0]),
+        rows: flags ? latest.map((r) => ({ 基準: flags.has(String(r.code_slot)) ? "下回り" : "", ...r })) : latest,
       });
     }
     return out;

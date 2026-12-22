@@ -18,12 +18,17 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "nurses-in-medical-facilities-per-100k",
       "shortLabel": "看護師・准看護師数（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "general-hospital-count-per-100k",
       "shortLabel": "一般病院数（人口10万人当たり）",
-      "role": "context"
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "general-clinic-count-per-100k",
+      "shortLabel": "一般診療所数（人口10万人当たり）",
+      "role": "secondary"
     },
     {
       "rankingKey": "general-hospital-bed-count-per-100k",
@@ -88,7 +93,7 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "treatment-rate-mood-disorder-outpatient",
       "shortLabel": "気分障害の外来受療率（人口10万人当たり）",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "healthy-life-expectancy-male",
@@ -114,6 +119,11 @@ export const HEALTHCARE_SET: IndicatorSet = {
       "rankingKey": "infant-mortality-rate-per-1000-births",
       "shortLabel": "乳児死亡率",
       "role": "context"
+    },
+    {
+      "rankingKey": "neonatal-mortality-rate-per-1000-births",
+      "shortLabel": "新生児死亡率（出生千対）",
+      "role": "secondary"
     },
     {
       "rankingKey": "average-life-expectancy-female-20",
@@ -143,12 +153,12 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "medical-physicians-pediatrics",
       "shortLabel": "小児科の医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "medical-physicians-obstetrics-gynecology",
       "shortLabel": "産婦人科系の医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "medical-physicians-emergency-medicine",
@@ -163,27 +173,27 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "ambulance-transported-deaths",
       "shortLabel": "救急搬送人員（初診時死亡）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ambulance-transported-severe",
       "shortLabel": "救急搬送人員（重症）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ambulance-transported-moderate",
       "shortLabel": "救急搬送人員（中等症）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ambulance-transported-mild",
       "shortLabel": "救急搬送人員（軽症）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ambulance-transported-other",
       "shortLabel": "救急搬送人員（その他）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "annual-emergency-dispatches-per-1000",
@@ -203,7 +213,7 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "general-perinatal-center-count",
       "shortLabel": "総合周産期母子医療センター（2026年）",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "regional-perinatal-center-count",
@@ -213,22 +223,22 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "home-medical-visit-cases",
       "shortLabel": "訪問診療実施件数（2023年9月）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "home-nursing-visit-cases",
       "shortLabel": "訪問看護・指導実施件数（2023年9月）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "home-helper-users-per-office",
       "shortLabel": "訪問介護利用者数（1事業所当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "home-care-worker-annual-income",
       "shortLabel": "訪問介護従事者平均年収",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "life-expectancy-0-male",
@@ -248,7 +258,12 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "k6-score10plus-rate-12plus",
       "shortLabel": "K6が10点以上の割合（12歳以上・不詳除外）",
-      "role": "context"
+      "role": "secondary"
+    },
+    {
+      "rankingKey": "suicide-rate-per-100k",
+      "shortLabel": "自殺率（人口10万人当たり）",
+      "role": "secondary"
     },
     {
       "rankingKey": "municipal-mental-health-consultation-extended-persons",

@@ -40,6 +40,22 @@
       }
     },
     {
+      "rankingKey": "rented-housing-ratio",
+      "shortLabel": "借家比率",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "政府統計の総合窓口 e-Stat「指標計算式」H 居住（借家比率）",
+        "sourceUrl": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/H",
+        "surveyedAt": "2026-12-22",
+        "rationale": "社会生活統計指標は、借家比率を借家数を居住世帯のある住宅数で割った値として定義しており、持ち家比率と同じ分母で比べられる。持ち家と借家のどちらが多いかという問いに、持ち家比率と対にして答える。空き家率とは対象の住宅が異なる。",
+        "adoptionCriteria": [
+          "comparability",
+          "complementarity"
+        ],
+        "readerQuestion": "自分の県は借家に住む割合が高いのか。"
+      }
+    },
+    {
       "rankingKey": "floor-area-per-dwelling-owner",
       "shortLabel": "持ち家延べ面積（1住宅当たり）",
       "role": "secondary",
@@ -109,12 +125,17 @@
     {
       "rankingKey": "single-person-household-old-population-ratio",
       "shortLabel": "高齢単独世帯（一般世帯に対して）",
-      "role": "context",
+      "role": "secondary",
       "selection": {
-        "proposedBy": "全テーマ構成監査（既存統計・公開データの照合）",
-        "sourceUrl": "https://www.stat.go.jp/data/ssds/index.htm",
-        "surveyedAt": "2026-09-08",
-        "rationale": "高齢単身世帯の分母を含む解説は少子高齢化へ集約する。 主表示は「少子高齢化」へ集約する。関連指標としての導線は保持する。"
+        "proposedBy": "令和6年版 高齢社会白書 第1章第1節3「65歳以上の一人暮らしの者が増加傾向」（内閣府）",
+        "sourceUrl": "https://www8.cao.go.jp/kourei/whitepaper/w-2024/html/zenbun/s1_1_3.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "高齢社会白書は、65歳以上の一人暮らしの人が男女とも増える傾向にあることを示している。この指標は65歳以上の単独世帯が一般世帯に占める割合で、白書の人に対する割合とは分母が違うが、高齢の一人暮らしが地域にどれくらいあるかという世帯の章の問いに答える。",
+        "adoptionCriteria": [
+          "readerValue",
+          "complementarity"
+        ],
+        "readerQuestion": "自分の県は高齢の一人暮らしの世帯が多いのか。"
       }
     },
     {
@@ -452,12 +473,12 @@
     {
       "rankingKey": "average-persons-per-general-household",
       "shortLabel": "一般世帯の平均人員",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口 e-Stat「社会・人口統計体系 都道府県データ」社会生活統計指標 A 人口・世帯（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
         "surveyedAt": "2026-09-16",
-        "rationale": "社会・人口統計体系は都道府県別に「一般世帯の平均人員」を単位「人」で整備しており、世帯規模の地域差を同一基準で比較できる指標として位置付けている。持ち家・借家の1住宅当たり延べ面積と組み合わせることで、住戸の広さを世帯人員あたりの水準として読み替えられ、どれくらいの広さに住むかという章の問いを補強する。",
+        "rationale": "社会・人口統計体系は都道府県別に「一般世帯の平均人員」を単位「人」で整備しており、世帯規模の地域差を同一基準で比較できる指標として位置付けている。持ち家・借家の1住宅当たり延べ面積と組み合わせることで、住戸の広さを世帯人員あたりの水準として読み替えられ、住まいの広さを読むときの背景になる。",
         "adoptionCriteria": [
           "comparability",
           "complementarity"
@@ -469,7 +490,7 @@
     {
       "rankingKey": "housing-land-debt-per-household",
       "shortLabel": "住宅・土地のための負債（総世帯平均）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "2019年全国家計構造調査 家計資産・負債に関する結果 都道府県表（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003426515",
@@ -492,6 +513,22 @@
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
         "rationale": "家賃支出を既存テーマの独立章へ追加する。"
+      }
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "shortLabel": "民営家賃（3.3m²当たり月額）",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "政府統計の総合窓口 e-Stat「統計項目の定義」H 居住（3.3㎡当たり家賃、小売物価統計調査）",
+        "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+        "surveyedAt": "2026-12-22",
+        "rationale": "小売物価統計調査の民営家賃は、面積当たりにそろえた値なので、住戸の広さの違いを除いて家賃の水準を比べられる。世帯の支出額である家賃支出と並べて、家賃はどれくらいかという問いに答える。値は県庁所在都市のもので、県全体の家賃ではない。",
+        "adoptionCriteria": [
+          "comparability",
+          "complementarity"
+        ],
+        "readerQuestion": "面積当たりの家賃は、どれくらい上がってきたか。"
       }
     },
     {
@@ -649,9 +686,9 @@
   "sections": [
     {
       "key": "housing-stock",
-      "title": "空き家はどれくらいあり、持ち家はどれくらいか",
-      "concern": "近所に空き家が増えていないか、住まいが余っていないか知りたい。",
-      "description": "空き家率と持ち家率は対象となる住宅が異なります。両者を足して住宅全体の内訳にはできません。",
+      "title": "持ち家・借家・空き家はどれくらいか",
+      "concern": "持ち家と借家のどちらが多いか、近所に空き家が増えていないか知りたい。",
+      "description": "空き家率と、持ち家率・借家比率は対象となる住宅が異なります。持ち家率と借家比率は居住世帯のある住宅が分母なので、空き家率と足して住宅全体の内訳にはできません。",
       "metricGroupKeys": [
         "housing-stock"
       ],
@@ -660,100 +697,78 @@
       ]
     },
     {
-      "key": "dwelling-space",
-      "title": "どれくらいの広さに住んでいるか",
-      "concern": "今の住まいが全国と比べて狭くないか知りたい。",
-      "description": "持ち家と借家の1住宅当たりの延べ面積と、世帯の人数に応じた最低居住面積水準を満たす世帯の割合です。",
-      "metricGroupKeys": [
-        "dwelling-space-1"
-      ]
-    },
-    {
-      "key": "housing-cost-and-space",
-      "title": "家賃や住宅ローンの負担はどれくらいか",
-      "concern": "家賃や住宅ローンの負担が生活を圧迫していないか心配だ。",
-      "description": "住宅・土地のための負債は2019年の総世帯・1世帯当たりの値で、1年分だけです。",
-      "metricGroupKeys": [
-        "housing-cost-and-space-1",
-        "housing-cost-and-space-2"
-      ]
-    },
-    {
       "key": "households",
-      "title": "どんな世帯が暮らしているか",
+      "title": "一人暮らしや核家族の世帯はどれくらいいるか",
       "concern": "一人暮らしや少人数の世帯が増え、見守りが手薄にならないか気になる。",
-      "description": "単独世帯と核家族世帯の割合、一般世帯の平均人員は5年ごとの値です。",
+      "description": "単独世帯・核家族世帯・65歳以上の単独世帯の割合は、どれも一般世帯に占める割合で、国勢調査の5年ごとの値です。65歳以上の単独世帯の割合は、65歳以上の人のうち一人暮らしの人の割合ではありません。",
       "metricGroupKeys": [
-        "households"
+        "households",
+        "households-2"
       ]
     },
     {
       "key": "housing-construction-trends",
       "title": "新しい住宅はどれくらい建っているか",
       "concern": "新しい住宅の供給が地域の暮らしに合っているか知りたい。",
-      "description": "合計には持家・貸家・分譲住宅のほかに給与住宅も含むため、3つを足しても合計にはなりません。",
+      "description": "戸数は総数なので、人口の多い県ほど大きくなります。合計には持家・貸家・分譲住宅のほかに給与住宅も含むため、3つを足しても合計にはなりません。",
       "metricGroupKeys": [
         "housing-construction-trends-1"
+      ]
+    },
+    {
+      "key": "housing-cost-and-space",
+      "title": "家賃はどれくらいか",
+      "concern": "家賃が生活の負担にならないか心配だ。",
+      "description": "家賃支出は家計調査の二人以上の世帯の年間の支出額、民営家賃は小売物価統計調査の民営借家の3.3m²当たり1か月の家賃です。どちらも県庁所在市（東京都は区部）の値で、県全体の値ではありません。",
+      "metricGroupKeys": [
+        "housing-cost-and-space-1"
+      ]
+    },
+    {
+      "key": "dwelling-space",
+      "title": "どれくらいの広さの住まいに住んでいるか",
+      "concern": "今の住まいが全国と比べて狭くないか知りたい。",
+      "description": "持ち家と借家の1住宅当たりの延べ面積と、世帯の人数に応じた最低居住面積水準を満たす世帯の割合です。",
+      "metricGroupKeys": [
+        "dwelling-space-1"
       ]
     }
   ],
   "metricGroups": [
     {
       "key": "housing-stock",
-      "title": "空き家率と持ち家率",
+      "title": "空き家率・持ち家率・借家比率",
       "rankingKeys": [
         "vacant-housing-ratio",
-        "owner-occupied-housing-ratio"
+        "owner-occupied-housing-ratio",
+        "rented-housing-ratio"
       ],
       "defaultCheckedKeys": [
         "vacant-housing-ratio",
-        "owner-occupied-housing-ratio"
-      ]
-    },
-    {
-      "key": "dwelling-space-1",
-      "title": "住まいの広さ",
-      "rankingKeys": [
-        "floor-area-per-dwelling-owner",
-        "floor-area-per-dwelling-rented",
-        "household-ratio-above-minimum-housing-area"
-      ],
-      "defaultCheckedKeys": [
-        "floor-area-per-dwelling-owner",
-        "floor-area-per-dwelling-rented"
-      ]
-    },
-    {
-      "key": "housing-cost-and-space-1",
-      "title": "家賃支出",
-      "rankingKeys": [
-        "private-rent-consumption-expenditure"
-      ],
-      "defaultCheckedKeys": [
-        "private-rent-consumption-expenditure"
-      ]
-    },
-    {
-      "key": "housing-cost-and-space-2",
-      "title": "住宅・土地のための負債（総世帯平均）",
-      "rankingKeys": [
-        "housing-land-debt-per-household"
-      ],
-      "defaultCheckedKeys": [
-        "housing-land-debt-per-household"
+        "owner-occupied-housing-ratio",
+        "rented-housing-ratio"
       ]
     },
     {
       "key": "households",
-      "title": "一人暮らしと核家族、1世帯の人数",
+      "title": "一人暮らしと核家族",
       "rankingKeys": [
         "single-person-household-ratio",
-        "nuclear-family-households-ratio",
-        "average-persons-per-general-household"
+        "nuclear-family-households-ratio"
       ],
       "defaultCheckedKeys": [
         "single-person-household-ratio",
         "nuclear-family-households-ratio"
+      ]
+    },
+    {
+      "key": "households-2",
+      "title": "65歳以上の単独世帯",
+      "rankingKeys": [
+        "single-person-household-old-population-ratio"
+      ],
+      "defaultCheckedKeys": [
+        "single-person-household-old-population-ratio"
       ]
     },
     {
@@ -767,6 +782,31 @@
       ],
       "defaultCheckedKeys": [
         "new-housing-starts"
+      ]
+    },
+    {
+      "key": "housing-cost-and-space-1",
+      "title": "家賃支出と民営家賃",
+      "rankingKeys": [
+        "private-rent-consumption-expenditure",
+        "private-rental-housing-rent-per-3-3m2"
+      ],
+      "defaultCheckedKeys": [
+        "private-rent-consumption-expenditure",
+        "private-rental-housing-rent-per-3-3m2"
+      ]
+    },
+    {
+      "key": "dwelling-space-1",
+      "title": "住まいの広さ",
+      "rankingKeys": [
+        "floor-area-per-dwelling-owner",
+        "floor-area-per-dwelling-rented",
+        "household-ratio-above-minimum-housing-area"
+      ],
+      "defaultCheckedKeys": [
+        "floor-area-per-dwelling-owner",
+        "floor-area-per-dwelling-rented"
       ]
     }
   ]

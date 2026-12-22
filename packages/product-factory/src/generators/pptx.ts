@@ -63,8 +63,22 @@ export function buildMapPoints(geo: PrefectureGeometry): Map<string, PptxPoint[]
   return byCode;
 }
 
+const TITLE_W = 12.3; // インチ
+export const TITLE_FONT_SIZE = 24;
+const TITLE_MIN_FONT_SIZE = 12;
+
+/**
+ * 見出しが 1 行に収まる文字サイズ (pt)。pptxgenjs の fit: "shrink" は印を付けるだけで、PowerPoint は開いたときに縮めない。
+ * 全角 1em・半角 0.68em の概算で、左右の余白 0.1 インチずつを引いた幅の 97% に収める。
+ */
+export function titleFontSize(title: string): number {
+  const em = [...title].reduce((w, c) => w + (/[\u0020-\u007e\uff61-\uff9f]/.test(c) ? 0.68 : 1), 0);
+  const fit = Math.floor(((TITLE_W - 0.2) * 72 * 0.97) / em);
+  return Math.max(TITLE_MIN_FONT_SIZE, Math.min(TITLE_FONT_SIZE, fit));
+}
+
 export function addTitle(slide: PptxGenJS.Slide, title: string, subtitle?: string): void {
-  slide.addText(title, { x: 0.5, y: 0.3, w: 12.3, h: 0.6, fontSize: 24, fit: "shrink", bold: true, color: hex(BRAND.text), fontFace: JP_FONT });
+  slide.addText(title, { x: 0.5, y: 0.3, w: TITLE_W, h: 0.6, fontSize: titleFontSize(title), fit: "shrink", bold: true, color: hex(BRAND.text), fontFace: JP_FONT });
   if (subtitle) {
     slide.addText(subtitle, { x: 0.5, y: 0.92, w: 12.3, h: 0.4, fontSize: 13, color: hex(BRAND.subtext), fontFace: JP_FONT });
   }
@@ -122,8 +136,20 @@ function highlightColorMap(ds: Dataset, target: string): Map<string, string> {
 
 // 横棒は先頭の項目を一番下に描く。1 位から順に渡しているので、カテゴリ軸を反転して 1 位を一番上にする。
 // 反転すると値軸が上へ移るため、catAxisCrossesAt: "max" で値軸を一番下に残す。
+// 値軸の数字は、横棒の既定 ("low") のままだと反転した側 (グラフの上) に出るので、軸の隣 (nextTo) に置く。
 // pptxgenjs は実行時に両方を受け付けるが、型定義が 'minMax' / 'autoZero' だけなので型を広げて渡す。
-const TOP_RANK_FIRST_AXES = { catAxisOrientation: "maxMin", catAxisCrossesAt: "max" } as unknown as Pick<PptxGenJS.IChartOpts, "catAxisOrientation" | "catAxisCrossesAt">;
+const TOP_RANK_FIRST_AXES = { catAxisOrientation: "maxMin", catAxisCrossesAt: "max", valAxisLabelPos: "nextTo" } as unknown as Pick<PptxGenJS.IChartOpts, "catAxisOrientation" | "catAxisCrossesAt" | "valAxisLabelPos">;
+
+/** 棒の値の表示形式。既定の "#,##0" は小数を整数に丸めるので、値にある小数の桁数をそのまま出す。 */
+export function barLabelFormat(values: readonly number[]): string {
+  const digits = Math.max(0, ...values.map((v) => String(v).split(".")[1]?.length ?? 0));
+  return digits === 0 ? "#,##0" : `#,##0.${"0".repeat(digits)}`;
+}
+
+/** 横軸の最小値。自動に任せると、値の差が小さいグラフが途中から始まり、棒の長さの差が実際より大きく見える。負の値があるときだけ自動にする。 */
+export function barAxisMin(values: readonly number[]): 0 | undefined {
+  return values.every((v) => v >= 0) ? 0 : undefined;
+}
 
 function addBarChartSlide(pptx: PptxGenJS, ds: Dataset, title: string, subtitle: string, items: { code5: string; value: number }[]): void {
   const slide = pptx.addSlide();
@@ -132,7 +158,8 @@ function addBarChartSlide(pptx: PptxGenJS, ds: Dataset, title: string, subtitle:
     x: 0.6, y: 1.4, w: 12.1, h: 5.4, barDir: "bar", showValue: true,
     ...TOP_RANK_FIRST_AXES,
     chartColors: [hex(SEMANTIC_COLORS.population)], catAxisLabelFontFace: JP_FONT, valAxisLabelFontFace: JP_FONT,
-    dataLabelFontFace: JP_FONT, showLegend: false,
+    dataLabelFontFace: JP_FONT, dataLabelFormatCode: barLabelFormat(items.map((i) => i.value)),
+    valAxisMinVal: barAxisMin(items.map((i) => i.value)), showLegend: false,
   });
   addFooter(slide, ds);
 }
@@ -149,6 +176,9 @@ function addScatterSlide(pptx: PptxGenJS, ds: Dataset, title: string, subtitle: 
   ], { x: 0.8, y: 1.4, w: 11.7, h: 5.4, chartColors: [hex(SEMANTIC_COLORS.special)], catAxisLabelFontFace: JP_FONT, valAxisLabelFontFace: JP_FONT, showLegend: true, legendFontFace: JP_FONT });
   addFooter(slide, ds);
 }
+
+/** 一覧表の列幅 (インチ)。値の列が狭いと数字が折り返して表がスライドの下端を超えるので、スライドの幅いっぱいに取る。 */
+export const TABLE_COL_W: readonly number[] = [2.0, 2.1, 2.0, 2.1, 2.0, 2.1];
 
 function addTableSlide(pptx: PptxGenJS, ds: Dataset, title: string): void {
   const slide = pptx.addSlide();
@@ -170,7 +200,7 @@ function addTableSlide(pptx: PptxGenJS, ds: Dataset, title: string): void {
     }
     rows.push(row);
   }
-  slide.addTable(rows, { x: 0.5, y: 1.4, w: 12.3, colW: [1.4, 0.65, 1.4, 0.65, 1.4, 0.65], fontSize: 10, border: { type: "solid", color: "d1d5db", pt: 0.5 } });
+  slide.addTable(rows, { x: 0.5, y: 1.4, w: 12.3, colW: [...TABLE_COL_W], fontSize: 10, border: { type: "solid", color: "d1d5db", pt: 0.5 } });
   addFooter(slide, ds);
 }
 

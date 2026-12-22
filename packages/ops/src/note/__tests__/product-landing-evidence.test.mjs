@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import JSZip from 'jszip';
 import { inspectLandingArchive, selectLandingMetric, sha256 } from '../lib/product-landing-evidence.mjs';
+import { BOUNDARY_SURVEY_NAME } from '../../products/lib/pack-evidence.mjs';
 import { PREF_AREA_CODES } from '../../../../area/mirror/prefectures.cjs';
 
 const csv = (rows) => '\uFEFF' + rows.map((row) => row.map((cell) => `"${String(cell).replace(/"/g, '""')}"`).join(',')).join('\r\n');
@@ -57,4 +58,12 @@ test('a published ZIP with one enclosing folder retains the same delivery eviden
   const result = await inspectLandingArchive(bytes, { bytes: bytes.length, sha256: sha256(bytes) }, f.delivery);
   assert.deepEqual(result.files, ['SOURCES.csv', 'data.csv']);
   assert.equal(selectLandingMetric(result, 'sample').rows.length, 47);
+});
+
+test('the map boundary source row is not an indicator, but any other extra source row still stops generation', async () => {
+  const boundary = { 調査名: BOUNDARY_SURVEY_NAME, 表名: '境界データ', 年: '2020', 単位: '-', URL: 'https://www.e-stat.go.jp/gis', 加工式: '結合' };
+  const f = await fixture((rows, sources) => { sources.push(boundary); });
+  assert.equal((await inspectLandingArchive(f.bytes, f.archive, f.delivery)).metrics.length, 1);
+  const extra = await fixture((rows, sources) => { sources.push({ ...boundary, 調査名: '別の調査' }); });
+  await assert.rejects(inspectLandingArchive(extra.bytes, extra.archive, extra.delivery), /指標数/);
 });

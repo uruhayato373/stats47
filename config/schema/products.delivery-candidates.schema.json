@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "products.delivery-candidates",
+  "type": "object",
+  "required": ["schemaVersion", "description", "revision", "generatedAt", "prototypesGeneratedAt", "candidates"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "description": { "type": "string" },
+    "revision": { "type": "string", "pattern": "^candidate-\\d{8}T\\d{4}Z$" },
+    "generatedAt": { "type": "string" },
+    "prototypesGeneratedAt": { "type": "string" },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["subjectId", "kind", "candidateVersion", "baseVersion", "zip", "files", "required", "workbooks", "checks", "failures", "passed", "buyerImpact", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "subjectId": { "type": "string" },
+          "kind": { "enum": ["revision", "cross-new"] },
+          "title": { "type": "string" },
+          "candidateVersion": { "type": "string" },
+          "baseVersion": { "type": ["string", "null"] },
+          "zip": { "type": "object", "required": ["path", "sha256", "bytes"], "additionalProperties": false, "properties": { "path": { "type": "string" }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }, "bytes": { "type": "integer", "minimum": 1 } } },
+          "files": { "type": "array", "items": { "type": "object", "required": ["path", "bytes", "sha256", "origin"], "additionalProperties": false, "properties": { "path": { "type": "string" }, "bytes": { "type": "integer", "minimum": 0 }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }, "origin": { "enum": ["base", "added"] } } } },
+          "required": { "type": "array", "items": { "type": "string" } },
+          "workbooks": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "bundles": { "type": "array", "items": { "type": "string" } },
+          "lineage": { "type": "array", "items": { "type": "object" } },
+          "restore": { "type": "object", "required": ["bucket", "key", "sha256"], "additionalProperties": false, "properties": { "bucket": { "type": "string" }, "key": { "type": "string" }, "sha256": { "type": "string" } } },
+          "checks": { "type": "integer", "minimum": 1 },
+          "failures": { "type": "array", "items": { "type": "string" } },
+          "passed": { "type": "boolean" },
+          "buyerImpact": { "type": "string" },
+          "status": { "enum": ["candidate", "device-verified", "approved", "published", "withdrawn"] }
+        }
+      }
+    }
+  }
+}

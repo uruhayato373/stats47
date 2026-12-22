@@ -1,0 +1,383 @@
+{
+  "version": "v5-20261222-boundary-r5",
+  "packs": [
+    {
+      "id": "P-01",
+      "baseSha256": "d660e1a968a82d4b9073d1e681038ba9ab772f2eda97f1e0b133e2e01935e933",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-01/p-01-v5-20261222-boundary-r5.zip",
+      "sha256": "875a00e874e5cece05fd72d897deb99493827130b28a0bf6d1c5619ae91544bd",
+      "bytes": 5108193,
+      "soldBytes": 10208853,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 21,
+      "smallerTitles": 7,
+      "sourcesRefreshed": 105,
+      "sourcesKept": 29,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "product.xlsx",
+        "data.csv",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-02",
+      "baseSha256": "c67013355f3e07aca14f5989e947ea63f574bae97eea4916b36d687b10467974",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-02/p-02-v5-20261222-boundary-r5.zip",
+      "sha256": "a79dafbd10afc1e86754a7539cc7ba590747474b901452b9fad71a3596f22b9f",
+      "bytes": 4948981,
+      "soldBytes": 10072977,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 26,
+      "smallerTitles": 10,
+      "sourcesRefreshed": 99,
+      "sourcesKept": 8,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "有効求人倍率（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-03",
+      "baseSha256": "4b799e3f4922e079853dab2e4c02fca6e9cf830d19b66b89408559ef07b31ac1",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-03/p-03-v5-20261222-boundary-r5.zip",
+      "sha256": "38f4479af0c60779a434f2d07f02aed38c712720716e89a924b9b34d450b3a4c",
+      "bytes": 4661695,
+      "soldBytes": 9769834,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 6,
+      "smallerTitles": 0,
+      "sourcesRefreshed": 44,
+      "sourcesKept": 0,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "延べ宿泊者数（2024）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-04",
+      "baseSha256": "d9b9b654d9506084e1170782dd5f99dc7e5655a676a914b9bcca286828d60fc3",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-04/p-04-v5-20261222-boundary-r5.zip",
+      "sha256": "66584354203794d8d326b406f152ee77e3cac97d20d5ecb6b5673e459f77ed40",
+      "bytes": 5091308,
+      "soldBytes": 10192410,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 6,
+      "smallerTitles": 3,
+      "sourcesRefreshed": 113,
+      "sourcesKept": 6,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "財政力指数（都道府県財政）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-05",
+      "baseSha256": "530abeb1677f3b768d8067d4428f4d28111b7dd2c16ab4cbf116ba08aa34afd0",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-05/p-05-v5-20261222-boundary-r5.zip",
+      "sha256": "60440525ee84ad45976dd67284395a93ce841d108bc0a14135adfb12cdbbcd1b",
+      "bytes": 5633200,
+      "soldBytes": 10734585,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 20,
+      "smallerTitles": 10,
+      "sourcesRefreshed": 229,
+      "sourcesKept": 8,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "医療施設に従事する医師数（人口10万人当たり）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-06",
+      "baseSha256": "fec123fa91cc886e7fc03607b11cca31d78f96dae8dceb499a5476e116630114",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-06/p-06-v5-20261222-boundary-r5.zip",
+      "sha256": "fdd90f517bc34a9738a93cc78f9190174d2ff295fef10a1d87f78c5bba88249c",
+      "bytes": 5609806,
+      "soldBytes": 10729980,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 22,
+      "smallerTitles": 7,
+      "sourcesRefreshed": 238,
+      "sourcesKept": 6,
+      "soldScope": "授業・配布範囲を教育機関内に限定",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "高等学校卒業者の進学率（2023）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt",
+        "databook.pdf"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx"
+      ]
+    },
+    {
+      "id": "P-07",
+      "baseSha256": "f3d64146d4b59041844b1e1951af36076136cc052a983046991c084307fe40ab",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-07/p-07-v5-20261222-boundary-r5.zip",
+      "sha256": "f50a33858482a461a1b2390902bb7f74f2d86a1b13182edb008d34bf34844227",
+      "bytes": 4821336,
+      "soldBytes": 9932503,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 23,
+      "smallerTitles": 13,
+      "sourcesRefreshed": 57,
+      "sourcesKept": 19,
+      "soldScope": "購入者本人のみ利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "消費者物価地域差指数（総合）（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt",
+        "databook.pdf"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx"
+      ]
+    },
+    {
+      "id": "P-08",
+      "baseSha256": "c8b621732235b120e4985adaa784ad75495eb08dac842aa5e21acd83f6010ccb",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-08/p-08-v5-20261222-boundary-r5.zip",
+      "sha256": "6e653690dc39384f68a1c0571da00d562e3599709d210da3c32887a9d2b354d7",
+      "bytes": 4799381,
+      "soldBytes": 9903237,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 20,
+      "smallerTitles": 20,
+      "sourcesRefreshed": 64,
+      "sourcesKept": 5,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "商業年間商品販売額（卸売業＋小売業）（2022）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-09",
+      "baseSha256": "4077bc2a3098b05f2c3be8469444518cb6b7b1deb5df2978e8578e6e501509a1",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-09/p-09-v5-20261222-boundary-r5.zip",
+      "sha256": "9123e33d34c2e1eb6f776b0250eed3b94344d23e95ba3e0cb6a445fc4a540650",
+      "bytes": 5136091,
+      "soldBytes": 10229618,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 20,
+      "smallerTitles": 10,
+      "sourcesRefreshed": 119,
+      "sourcesKept": 13,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "製造品出荷額等（2023）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-10",
+      "baseSha256": "5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-10/p-10-v5-20261222-boundary-r5.zip",
+      "sha256": "e8967c1a6ee9cfa3444b827aefd006746338d8191057a6196ae051678c37a695",
+      "bytes": 5612125,
+      "soldBytes": 10713676,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 15,
+      "smallerTitles": 18,
+      "sourcesRefreshed": 220,
+      "sourcesKept": 10,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "下水道普及率（2012－）（2021）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-11",
+      "baseSha256": "137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-11/p-11-v5-20261222-boundary-r5.zip",
+      "sha256": "e0d1c64b17715adfbbf0151d2ba95a0e2fc38af85c3e32529c58ba12164d94d3",
+      "bytes": 4509085,
+      "soldBytes": 9510267,
+      "mapSlides": 28,
+      "tables": 28,
+      "charts": 28,
+      "decimalCharts": 17,
+      "smallerTitles": 0,
+      "sourcesRefreshed": 22,
+      "sourcesKept": 6,
+      "soldScope": "クライアント納品物 (記事・資料・動画) への組み込み可",
+      "scope": "クライアント納品物 (記事・資料・動画) への組み込み可",
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "assets/choropleth-map.svg",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-12",
+      "baseSha256": "833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-12/p-12-v5-20261222-boundary-r5.zip",
+      "sha256": "9a210c31438987e2a4af308d17d5c233af5ad7d5dd8561957beeda737bbcb328",
+      "bytes": 15119131,
+      "soldBytes": 20454473,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 15,
+      "smallerTitles": 33,
+      "sourcesRefreshed": 1284,
+      "sourcesKept": 789,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "総人口（2025）",
+      "changed": [
+        "product.pptx",
+        "assets/choropleth-map.png",
+        "assets/choropleth-map.svg",
+        "SOURCES.csv",
+        "LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "data.csv",
+        "product.xlsx",
+        "databook.pdf"
+      ]
+    },
+    {
+      "id": "P-14",
+      "baseSha256": "404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d",
+      "zip": ".local/data-packs/_candidates/v5-20261222-boundary-r5/P-14/p-14-v5-20261222-boundary-r5.zip",
+      "sha256": "67f7deba353d9dfd0ae8d0b32bdd8c65efe623f49a9ea20510c6910b46aaa108",
+      "bytes": 8827282,
+      "soldBytes": 13928692,
+      "mapSlides": 30,
+      "tables": 30,
+      "charts": 30,
+      "decimalCharts": 4,
+      "smallerTitles": 90,
+      "sourcesRefreshed": 0,
+      "sourcesKept": 832,
+      "soldScope": "購入した 1 法人内での業務利用可",
+      "scope": "購入した 1 法人内での業務利用可",
+      "primary": "牛肉消費支出額（都道府県庁所在市の二人以上世帯の年間牛肉消費支出額）（2025）",
+      "changed": [
+        "P-14/product.pptx",
+        "P-14/assets/choropleth-map.png",
+        "P-14/SOURCES.csv",
+        "P-14/LICENSE-ja.txt"
+      ],
+      "unchanged": [
+        "P-14/product.xlsx",
+        "P-14/data.csv",
+        "P-14/databook.pdf"
+      ]
+    }
+  ]
+}

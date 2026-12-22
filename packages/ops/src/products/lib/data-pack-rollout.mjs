@@ -78,6 +78,7 @@ export function buildPopulation({ articles, landings, evidence, ledgerProducts }
       title: article.title,
       priceYen: article.priceJpy ?? null,
       noteId: article.noteUrl ? article.noteUrl.split("/").pop() : null,
+      publishedOn: article.publishedAt ?? null,
       productId: landing?.productId ?? null,
       displayTitle: landing?.displayTitle ?? null,
       use: landing?.useCases?.[0]?.title ?? null,
@@ -182,7 +183,8 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       if (stopped) return cell("stopped", "商品群の構えが停止。点検と停止理由まで");
       if (!item) return cell("incomplete", "原稿の検査記録なし");
       if (item.failures?.length) return cell("incomplete", `照合の不一致: ${item.failures.join(",")}`);
-      return cell("awaiting-approval", `非公開原稿 ${item.sections} 項目を販売版と照合済み。公開は個別承認`, { sha256: item.sha256 });
+      if (kind === "lpNote" && d.revision?.failures?.length) return cell("incomplete", `改訂の差分原稿の不一致: ${d.revision.failures.join(",")}`);
+      return cell("awaiting-approval", `非公開原稿 ${item.sections} 項目を販売版と照合済み${kind === "lpNote" && d.revision ? "・改訂の差分原稿を候補の収録一覧と照合済み" : ""}。公開は個別承認`, { sha256: item.sha256 });
     };
     phases.P5 = draftCell("lpNote");
     const r = routes.get(id);
@@ -220,6 +222,8 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       profit.contributionYen = profit.netRevenueYen - profit.supportCostYen - profit.fixedCostYen;
       profit.verdict = profit.contributionYen >= 0 ? "固定費を回収" : `固定費まで ${-profit.contributionYen} 円`;
     }
+    const deliveryRow = (sources.deliveries?.candidates ?? []).find((x) => x.subjectId === id) ?? null;
+    const stages = salesStages({ row, proto: p, delivery: deliveryRow, soldDelivery: sources.soldDeliveries?.[id] ?? null, measure: m, profit, stance: strategy.lines.find((l) => l.id === row.line)?.stance, deviceChecks: sources.deviceChecks, deviceExclusions: sources.deviceExclusions });
     const settled = PHASES.every((ph) => SETTLED.has(phases[ph.id].status));
     return {
       productId: id,
@@ -233,9 +237,92 @@ export function buildMatrix({ population, strategy, sources, hourlyYen }) {
       priority: design?.improvement?.priority ?? null,
       nextAction: nextAction(phases),
       phases,
+      stages,
       accepted: settled,
     };
   });
+}
+
+/** 納品候補に要る実機確認の環境。追加した物の種類から決める (台帳に手で書かない) */
+export const DEVICE_ENVIRONMENTS = { "excel-win": "Excel 365 (Windows)", "excel-mac": "Excel 365 (Mac)", powerpoint: "PowerPoint 365", qgis: "QGIS" };
+export function requiredEnvironments(candidate) {
+  const added = (candidate?.files ?? []).filter((f) => f.origin === "added").map((f) => f.path);
+  const envs = [];
+  if (added.some((p) => p.endsWith(".xlsx"))) envs.push("excel-win", "excel-mac");
+  if (added.some((p) => p.endsWith(".svg"))) envs.push("powerpoint");
+  if (added.some((p) => /(^|\/)gis\//.test(p))) envs.push("qgis");
+  return envs;
+}
+
+/**
+ * 実機確認の判定。台帳 products.delivery-device-checks の記録のうち、候補の ZIP の SHA-256 が同じものだけを使う
+ * (作り直した候補には前の確認を引き継がない)。環境ごとに最後の記録を採り、全環境が pass なら確認済み。
+ */
+export function deviceStatus(candidate, checks, exclusions = []) {
+  if (!candidate) return { reached: false, basis: "納品候補なし", missing: [], failed: [] };
+  const excluded = exclusions.find((x) => x.subjectId === candidate.subjectId);
+  if (excluded) return { reached: false, excluded: true, basis: `対象外 (${excluded.decidedOn}): ${excluded.reason}`, missing: [], failed: [] };
+  const envs = requiredEnvironments(candidate);
+  const mine = (checks ?? []).filter((c) => c.subjectId === candidate.subjectId && c.zipSha256 === candidate.zip.sha256);
+  const latest = (env) => mine.filter((c) => c.environment === env).sort((a, b) => a.checkedOn.localeCompare(b.checkedOn)).at(-1);
+  const missing = envs.filter((e) => !latest(e));
+  const failed = envs.filter((e) => latest(e)?.result === "fail");
+  const reached = envs.length > 0 && missing.length === 0 && failed.length === 0;
+  const name = (e) => DEVICE_ENVIRONMENTS[e];
+  const basis = reached
+    ? `${envs.map(name).join("・")} で確認 (${envs.map((e) => latest(e).checkedOn).sort().at(-1)})`
+    : [failed.length ? `不合格: ${failed.map(name).join("・")}` : null, missing.length ? `未確認: ${missing.map(name).join("・")}` : null].filter(Boolean).join(" / ");
+  return { reached, basis, missing, failed };
+}
+
+/** 販売の段階 (DATA-PACK-ROLLOUT-01 PHASE 21)。検査に合格しただけでは「販売中」「受取確認済み」「採算確認済み」にしない */
+export const SALES_STAGES = [
+  ["prototype", "非公開試作"],
+  ["real-data", "実データ検証済み"],
+  ["deliverable", "販売用納品物完成"],
+  ["device", "実機確認済み"],
+  ["approval", "公開承認"],
+  ["on-sale", "販売中"],
+  ["buyer-receipt", "購入者側の受取確認済み"],
+  ["observing", "効果観測中"],
+  ["profitable", "採算確認済み"],
+];
+
+/**
+ * 版ごとの段階。reached は true / false (根拠つき)。最後に連続して true の段階が現在地。
+ * sold = 販売中の版 (note に添付済み)、candidate = 納品候補 (未公開)。
+ * judgement = 改善・停止・保留 (商品群の構え) は段階とは別に持つ。
+ */
+export function salesStages({ row, proto, delivery, soldDelivery, measure, profit, stance, deviceChecks = [], deviceExclusions = [] }) {
+  const st = (id, reached, basis) => ({ id, label: SALES_STAGES.find(([k]) => k === id)[1], reached, basis });
+  const observed = measure?.salesCoverage === "covered";
+  const profitable = profit?.contributionYen !== null && profit?.contributionYen !== undefined && profit.contributionYen >= 0;
+  const profitStage = st("profitable", profitable, profit?.contributionYen === null || profit?.contributionYen === undefined ? "販売数が欠測で判定しない" : profit.verdict);
+  const sold = [
+    st("prototype", true, "販売中の版は試作の段階を経ずに公開済み (2026-10)"),
+    st("real-data", Boolean(soldDelivery), soldDelivery ? `固定版 ${soldDelivery.version} の SHA を台帳と照合` : "販売中の版の照合記録なし"),
+    st("deliverable", Boolean(soldDelivery), soldDelivery ? `添付 ZIP ${soldDelivery.sha256.slice(0, 12)}…` : "添付 ZIP の記録なし"),
+    st("device", soldDelivery?.officeValidation === "verified", soldDelivery?.officeValidation === "verified" ? `Office 実機 ${soldDelivery.verifiedAt ?? ""} (Windows)` : `Office 実機 ${soldDelivery?.officeValidation ?? "記録なし"}`),
+    st("approval", true, "公開済み"),
+    st("on-sale", row.noteId !== null, row.noteId ? `note ${row.noteId} (${row.publishedOn ?? "公開日不明"})` : "販売記事なし"),
+    st("buyer-receipt", false, "購入者アカウントでの受取の記録なし"),
+    st("observing", observed, observed ? `販売数 ${measure.units} 件 (${measure.salesPeriod})` : "販売数が欠測"),
+    profitStage,
+  ];
+  const c = delivery;
+  const candidate = [
+    st("prototype", Boolean(proto?.passed), proto ? `${proto.kind} 検算 ${proto.checks} 件${proto.passed ? "" : "・不合格"}` : "試作なし"),
+    st("real-data", proto?.dataMode === "real", proto ? (proto.dataMode === "real" ? "実データ" : `入力が ${proto.dataMode}`) : "試作なし"),
+    st("deliverable", Boolean(c?.passed), c ? `${c.candidateVersion}・${c.files.length} ファイル・検査 ${c.checks} 件${c.passed ? "" : `・不合格 ${c.failures.length}`}` : "納品候補なし"),
+    (() => { const d = deviceStatus(c, deviceChecks, deviceExclusions); return st("device", d.reached, d.basis); })(),
+    st("approval", ["approved", "published"].includes(c?.status), "販売添付の差し替えは運営者の承認が要る"),
+    st("on-sale", c?.status === "published", "未公開"),
+    st("buyer-receipt", false, "未公開"),
+    st("observing", false, "未公開"),
+    st("profitable", false, "未公開"),
+  ];
+  const current = (list) => { let last = null; for (const x of list) { if (!x.reached) break; last = x; } return last ? last.label : "未着手"; };
+  return { sold, candidate, soldStage: current(sold), candidateStage: current(candidate), judgement: { "price-test": "改善 (価格の実験中)", keep: "継続", hold: "保留", stop: "停止" }[stance] ?? "未分類" };
 }
 
 function nextAction(phases) {

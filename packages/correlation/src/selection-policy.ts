@@ -29,6 +29,12 @@ export function isCrossGrainPair(aIsCapitalCityValue: boolean, bIsCapitalCityVal
   return policy.excludeCrossGrain && aIsCapitalCityValue !== bIsCapitalCityValue;
 }
 
+/** 単位の違う相手を、そのページの一覧から外すか。県庁所在市の値のページは方針で県全体の指標を許す */
+export function isCrossGrainExcludedFor(pageIsCapitalCityValue: boolean, partnerIsCapitalCityValue: boolean): boolean {
+  if (pageIsCapitalCityValue && policy.capitalCityPagesAllowCrossGrain) return false;
+  return isCrossGrainPair(pageIsCapitalCityValue, partnerIsCapitalCityValue);
+}
+
 /** ほぼ同じデータの組か (同じ主出典の調査で、score が閾値以上。訪問者数と同じ調査の回答数など) */
 export function isNearDuplicatePair(sharesPrimarySurvey: boolean, score: number): boolean {
   return sharesPrimarySurvey && Math.abs(score) >= policy.nearDuplicate.sameSurveyMinAbsR;

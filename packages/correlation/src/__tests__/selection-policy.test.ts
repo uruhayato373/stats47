@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CORRELATION_SELECTION_POLICY as policy, correlationIdentity, isCrossGrainPair, isNearDuplicatePair, selectCorrelationGroups } from '../selection-policy';
+import { CORRELATION_SELECTION_POLICY as policy, correlationIdentity, isCrossGrainExcludedFor, isCrossGrainPair, isNearDuplicatePair, selectCorrelationGroups } from '../selection-policy';
 
 describe('相関の正負別選定', () => {
   it('強い正相関が多数あっても負相関の枠を奪わない', () => {
@@ -28,6 +28,13 @@ describe('意味の薄い組を外す規則', () => {
     expect(isCrossGrainPair(false, true)).toBe(policy.excludeCrossGrain);
     expect(isCrossGrainPair(true, true)).toBe(false);
     expect(isCrossGrainPair(false, false)).toBe(false);
+  });
+
+  it('県庁所在市の値のページは県全体の指標を出し、県全体の指標のページには家計調査の品目を出さない', () => {
+    expect(isCrossGrainExcludedFor(true, false)).toBe(false);
+    expect(isCrossGrainExcludedFor(false, true)).toBe(true);
+    expect(isCrossGrainExcludedFor(true, true)).toBe(false);
+    expect(isCrossGrainExcludedFor(false, false)).toBe(false);
   });
 
   it('同じ主出典の調査で閾値以上の組だけを、ほぼ同じデータとして外す', () => {

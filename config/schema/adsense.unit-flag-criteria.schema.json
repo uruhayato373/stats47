@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AdSense のユニットに「基準を下回った」印を付ける条件",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "decidedAt", "action", "consecutiveWeeks", "minImpressions", "maxViewability", "maxRpmRatioToMedian"],
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "decidedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "action": { "const": "mark-only", "description": "印を付けるだけ。枠は自動で外さない" },
+    "consecutiveWeeks": { "type": "integer", "minimum": 1, "description": "直近の何週続けて当たったら印を付けるか" },
+    "minImpressions": { "type": "integer", "minimum": 1, "description": "週の表示がこれ未満のユニットは判定しない" },
+    "maxViewability": { "type": "number", "exclusiveMinimum": 0, "maximum": 1, "description": "視認率がこれ未満" },
+    "maxRpmRatioToMedian": { "type": "number", "exclusiveMinimum": 0, "maximum": 1, "description": "1,000 表示収益が、同じ週の判定対象ユニットの中央値のこの割合以下" }
+  }
+}
