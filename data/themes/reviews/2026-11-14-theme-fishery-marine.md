@@ -116,10 +116,10 @@ tags: [theme-catalog, proposal, theme-page-review]
 - `validate:catalog` は error 0 (fishery-marine の警告は 0)。品質警告の縮小専用の上限 (`check-quality-warning-ratchet.cjs --base origin/main`) は増加なしで通った。
 - `generate:catalog --check`・カタログ件数の基準・依存ミラー・調査の分類 (`audit-survey-taxonomy --offline --check`)・内訳の台帳・`metrics:check`・`content:check`、`packages/data-configs` の vitest 1545 件、`apps/web` の theme 関係と `src/__tests__` の vitest 766 件、`theme:quality:test` が通った。落ちたテストは無く、テストの書き換えは無い。
 - 2026-12-17: localhost の全国・北海道・奈良を幅 390 と 1280 で `measure-theme-weight.mjs` にかけ、違反は 0 件。県のページは 5 章とも出る。全国のページは、公式の全国の値がある指標だけを出す決まりのため、魚種別と家庭の購入の 2 章が出ず 3 章になる。
-- 未確認: 公開日の実験の登録 (`metricScope: all-routes`)。
+- 本番反映: 2026-12-17 (`a6032246e`)。実験 `THEME-STRUCTURE-20261217-fishery-marine` を `metricScope: all-routes` で登録した (`data/themes/experiments.json`)。
 
 ## 採用決定
 
 2026-11-14 オーナーの指示 (提案は基本的に承認する) により採用。実験の判定が出た 2026-12-16 に実装した。同日、ページ契約 (2026-12-12) を優先する判断を受け、構成を契約の範囲に収めた (上の「提案と違えた点」)。
-実装: カタログを手で直した (`apply-design.ts --approved` は使っていない)。公開日に実験を `metricScope: all-routes` で登録する。
-2026-12-17: オーナーが 5 章の構成を採用し、次の本番反映に含めると決めた。
+実装: カタログを手で直した (`apply-design.ts --approved` は使っていない)。
+2026-12-17: オーナーが 5 章の構成を採用し、同日に本番へ反映した。`status` は提案の状態の決まり (`theme-proposal-format.md`: `implemented-pending-release` で止め、公開後は実験が持つ) に従って変えていない。

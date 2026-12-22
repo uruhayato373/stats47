@@ -10,8 +10,8 @@ describe('拡充テーマの地域・母集団・分母', () => {
       expect(catalog.metrics.find(metric => metric.rankingKey === key)?.role).toBe('context');
       expect(catalog.metricGroups?.some(group => group.rankingKeys.includes(key))).toBe(false);
     }
-    // 2026-12-12 に心の健康の章を全指標へ回した (ページの契約の 5 章に収めるため)。割合は指標として残す
-    expect(catalog.metrics.some(metric => metric.rankingKey === 'k6-score10plus-rate-12plus')).toBe(true);
+    // 2026-12-22 に心の健康の章を戻した (在宅の章と入れ替え)。カードに出すのは割合で、推計人数は出さない
+    expect(catalog.metricGroups?.some(group => group.rankingKeys.includes('k6-score10plus-rate-12plus'))).toBe(true);
   });
   it('県別テーマに市区町村専用の指標を混入しない', () => {
     for (const catalog of Object.values(THEME_CATALOGS)) {
@@ -26,10 +26,9 @@ describe('拡充テーマの地域・母集団・分母', () => {
     const expected: Record<string, string[]> = {
       // aging-society は 2026-12-12 の作り直し (オーナー承認の見本) で就業の章を外し、高齢者の就業率は context (全指標とランキング) へ回した
       'education-culture': ['high-school-advancement-rate'],
-      'labor-mobility': [
-        'non-regular-employment-rate', 'nonregular-employees-count',
-        'nonregular-continuation-wish-rate', 'nonregular-job-change-wish-rate',
-      ],
+      // 2026-12-22 に非正規の章をやめ、非正規雇用率は共働きの章、転職希望は離職・転職の章へ移した。
+      // 総数 (人数) と継続就業希望は context (全指標とランキング) へ回した
+      'labor-mobility': ['non-regular-employment-rate', 'nonregular-job-change-wish-rate', 'dual-income-household-ratio'],
       'population-dynamics': ['future-population', 'future-population-change-rate-2050'],
     };
     for (const [theme, keys] of Object.entries(expected)) {

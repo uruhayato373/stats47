@@ -413,10 +413,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "work-style",
+            "sectionKey": "regional-commute",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
-            "href": "/themes/labor-mobility#theme-section-work-style"
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-regional-commute"
           }
         ],
         "figures": [
@@ -435,10 +435,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "work-style",
+            "sectionKey": "regional-commute",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
-            "href": "/themes/labor-mobility#theme-section-work-style"
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-regional-commute"
           }
         ],
         "figures": [
@@ -1805,10 +1805,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "work-style",
+            "sectionKey": "regional-commute",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
-            "href": "/themes/labor-mobility#theme-section-work-style"
+            "sectionTitle": "地元で働けるか、市区町村の外へ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-regional-commute"
           }
         ],
         "figures": [

@@ -3,6 +3,8 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { flaggedUnits } from "../lib/adsense-unit-flags.mjs";
 import {
   REPORT_JOBS,
   jobByName,
@@ -429,4 +431,18 @@ test("units-platforms: 枠 × 端末の job と履歴の対応がある (ADSENSE
   });
   assert.equal(r.code, "ca-pub-9055416085403520:8897913786");
   assert.equal(r.platform, "Desktop");
+});
+
+test("ユニットの印は、決めた週数すべてで視認率と収益の両方が基準を下回ったものだけに付ける", () => {
+  const criteria = JSON.parse(readFileSync(new URL("../../../../../data/adsense/unit-flag-criteria.json", import.meta.url)));
+  const row = (week, code_slot, impressions, impressions_rpm, viewability) =>
+    ({ week, code_slot, match_status: "matched", impressions, impressions_rpm, viewability });
+  const weekRows = (w, weakRpm) => [
+    row(w, "WEAK", 400, weakRpm, 0.3), row(w, "GOOD_A", 400, 20, 0.7), row(w, "GOOD_B", 400, 22, 0.7),
+    row(w, "UNSEEN_BUT_EARNS", 400, 25, 0.3), row(w, "FEW", 50, 1, 0.1),
+  ];
+  const weeks = ["2026-W47", "2026-W48", "2026-W49", "2026-W50"];
+  assert.deepEqual([...flaggedUnits(weeks.flatMap((w) => weekRows(w, 5)), criteria)], ["WEAK"]);
+  assert.equal(flaggedUnits(weeks.flatMap((w, i) => weekRows(w, i === 1 ? 20 : 5)), criteria).size, 0);
+  assert.equal(flaggedUnits(weeks.slice(1).flatMap((w) => weekRows(w, 5)), criteria).size, 0);
 });

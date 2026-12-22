@@ -1,7 +1,7 @@
 ---
 type: theme-catalog-review
 date: 2026-11-14
-status: proposal-ready
+status: implemented-pending-release
 theme: healthcare
 supersedes: null
 tags: [theme-catalog, proposal, theme-page-review]
@@ -126,13 +126,15 @@ tags: [theme-catalog, proposal, theme-page-review]
 - 確かめていない: 追加する 3 指標 (診療所・新生児死亡率・自殺率) は `selection` が無い。役割を上げる 4 指標 (病院数・周産期センター・気分障害・K6) は既存の `selection` がある。3 指標の根拠は実装前に `/backfill-theme-selection` の gate を通して書く。
 - 確かめた: 追加 3 指標のうち `suicide-rate-per-100k` と `neonatal-mortality-rate-per-1000-births` の定義に `description` は無い。この案は図を使わないので不要 (図に出すときに要る)。
 
+## 実装の記録 (2026-12-22)
+
+- 5 章の案のとおりカタログを手で直した。新しい章の key は `mental-health-support`。在宅の章 (`home-care-and-nursing`) は無くした。
+- 追加した 3 指標 (一般診療所数・新生児死亡率・自殺率) の選定根拠は、`selection-backfill.mjs apply` の引用照合を通して書いた。
+- テスト `expansion-semantics.test.ts` の K6 の確認を、心の健康の章に割合が出ることの確認に改めた。
+- 案に無い点: 章の説明文を新しい構成に合わせて書いた。テーマの説明文 (`description`・検索結果の説明に使う) は変えていないので「入院利用と費用」が残る。
+- 検証 (2026-12-22): `validate:catalog` error 0 (警告は 238 から 237。3 テーマの新しい警告は無し)、`generate:catalog --check`・件数の基準・依存ミラー・調査の分類・内訳の台帳・`metrics:check`・`content:check`、`packages/data-configs` の vitest 1593 件、`apps/web` の theme 関係と `src/__tests__` の vitest 780 件、`theme:quality:test`、品質警告の上限 (`--base origin/main`)、`data-configs`・`types`・`apps/web` の型検査が通った。
+- 未確認: 画面の描画とページの高さ (`measure-theme-weight.mjs`) は実行していない。公開日の実験の登録 (`metricScope: all-routes`) は本番に出した日に行う。
+
 ## 採用決定
 
-ユーザー承認待ち。判断が要る点:
-
-1. 在宅の章を外して心の健康の章を足すか (在宅の指標は `long-term-care` とランキングのページへ回す)。
-2. 看護師数と小児科・産婦人科の医師数をカードから外してよいか。外さない場合は、章 1 の数値タイルが 5 個になるので病床を外す。
-3. 自殺率を医療のテーマで見せてよいか (安全のテーマにも context である。重ねるなら、どちらが主か)。
-4. 章 5 の 4 個目に精神科の平均在院日数 (`psychiatric-hospital-avg-length-of-stay`) を足すか。
-
-1 つ目の判断は、いまの 5 章を残す案 (在宅を残し心の健康を外す) との比較になる。根拠は検索語の回数 (785 + 557 回 対 14 回) だけで、在宅は読者が居ないのではなく検索語に出ていないだけの可能性が残る。
+2026-12-22: オーナーが章立ての提案を採用した。案の表の範囲で実装した。章 5 の 4 個目 (精神科の平均在院日数) は「収まる案」に含まれないので足していない。

@@ -155,12 +155,12 @@
     {
       "rankingKey": "day-time-population-ratio",
       "shortLabel": "昼夜間人口比率",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "政府統計の総合窓口(e-Stat)「指標計算式」A 人口・世帯 A6108「昼夜間人口比率」",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/A",
         "surveyedAt": "2026-09-16",
-        "rationale": "e-Statの指標計算式ページはA6108コードを昼夜間人口比率として定義しており、国勢調査の常住人口に対する通勤・通学による流入出を反映した指標であることを示す。この比率は「通勤通学と昼間人口」章で、就業地としての中心性や通勤流動の地域差を捉える中心指標として機能する。",
+        "rationale": "e-Statの指標計算式ページはA6108コードを昼夜間人口比率として定義しており、国勢調査の常住人口に対する通勤・通学による流入出を反映した指標であることを示す。この比率は通勤の章で、就業地としての中心性や通勤流動の地域差を捉える中心指標として機能する。",
         "adoptionCriteria": [
           "representativeness",
           "comparability"
@@ -188,7 +188,7 @@
         "proposedBy": "平成27年版男女共同参画白書 第1部 コラム「地域における男女の仕事と暮らし」（内閣府男女共同参画局）",
         "sourceUrl": "https://www.gender.go.jp/about_danjo/whitepaper/h27/zentai/html/honpen/b1_s00_03.html",
         "surveyedAt": "2026-09-16",
-        "rationale": "この白書は総務省「就業構造基本調査」を用いて、有業者に占める正規雇用割合（裏返せば非正規雇用割合）が都道府県によって10ポイント以上開くことを示している。これは非正規雇用率が地域間で大きく異なる代表的な指標であることを裏付け、「非正規雇用と雇用の安定性」章での都道府県比較の根拠となる。",
+        "rationale": "この白書は総務省「就業構造基本調査」を用いて、有業者に占める正規雇用割合（裏返せば非正規雇用割合）が都道府県によって10ポイント以上開くことを示している。これは非正規雇用率が地域間で大きく異なる代表的な指標であることを裏付け、共働きと雇用の形の章での都道府県比較の根拠となる。",
         "adoptionCriteria": [
           "representativeness",
           "comparability",
@@ -196,6 +196,22 @@
         ],
         "readerQuestion": "自分の県の非正規雇用率は全国的に見て高い方か低い方か。",
         "targetReaderOrDecision": "地域の雇用の安定性を比較したい読者・自治体の雇用政策担当者。"
+      }
+    },
+    {
+      "rankingKey": "dual-income-household-ratio",
+      "shortLabel": "共働き世帯割合",
+      "role": "secondary",
+      "selection": {
+        "proposedBy": "政府統計の総合窓口 e-Stat「指標計算式」F 労働（共働き世帯割合）",
+        "sourceUrl": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/F",
+        "surveyedAt": "2026-12-22",
+        "rationale": "社会生活統計指標は、共働き世帯割合を共働き世帯数を一般世帯数で割った値として定義している。自分の県で共働きがどれくらい一般的かという働き方の形の問いに直接答える。分母は一般世帯全体なので、夫婦のいる世帯に占める割合ではない。",
+        "adoptionCriteria": [
+          "readerValue",
+          "comparability"
+        ],
+        "readerQuestion": "自分の県は共働きの世帯が多いのか。"
       }
     },
     {
@@ -218,7 +234,7 @@
     {
       "rankingKey": "nonregular-continuation-wish-rate",
       "shortLabel": "非正規の継続就業希望割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "平成18年度 年次経済財政報告（経済財政白書）第1節「雇用の変化とその影響」（内閣府）",
         "sourceUrl": "https://www5.cao.go.jp/j-j/wp/wp-je06/06-00301.html",
@@ -296,12 +312,12 @@
     {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
-      "role": "context",
+      "role": "secondary",
       "selection": {
         "proposedBy": "令和2年国勢調査 従業地・通学地による人口・就業状態等集計結果 結果の概要（総務省統計局）",
         "sourceUrl": "https://www.stat.go.jp/data/kokusei/2020/kekka/pdf/outline_04.pdf",
         "surveyedAt": "2026-09-16",
-        "rationale": "国勢調査の結果概要は、他市区町村・他県への通勤通学者比率を都道府県間で比較し、大都市圏近郊の県で顕著に高いことを示す代表的な地域指標として扱っている。この比率は職住が同一市区町村内で完結しない働き方の広がりを表し、通勤・昼間人口の章で就業異動や職業紹介圏の広さを読み解く土台になる。",
+        "rationale": "国勢調査の結果概要は、他市区町村・他県への通勤通学者比率を都道府県間で比較し、大都市圏近郊の県で顕著に高いことを示す代表的な地域指標として扱っている。この比率は職住が同一市区町村内で完結しない働き方の広がりを表し、通勤の章で就業異動や職業紹介圏の広さを読み解く土台になる。",
         "adoptionCriteria": [
           "representativeness",
           "comparability"
@@ -362,60 +378,67 @@
   "sections": [
     {
       "key": "job-market",
-      "title": "求人・求職と職業紹介",
+      "title": "自分の県は仕事が見つかりやすいか",
       "description": "求人倍率、失業率、公共職業安定所の就職率は対象と年が異なります。別年の数値を同時点の需給や収支として計算しません。",
       "metricGroupKeys": [
         "job-market-1"
-      ]
+      ],
+      "concern": "自分の県で仕事を探したら見つかりやすいのか知りたい。"
     },
     {
       "key": "turnover",
-      "title": "離職と転職",
-      "description": "離職率と転職率は母集団・期間が異なります。同じ人の流入と流出を示す組合せではありません。",
+      "title": "仕事を辞める人・変える人・変えたい人はどれくらいいるか",
+      "description": "離職率と転職率は母集団・期間が異なります。同じ人の流入と流出を示す組合せではありません。転職希望割合は非正規の職員・従業員が対象の、2022年の値です。",
       "metricGroupKeys": [
-        "turnover"
-      ]
-    },
-    {
-      "key": "work-style",
-      "title": "住んでいる市区町村の外へどれだけ通勤しているか",
-      "description": "働き方と昼夜間人口を確認します。昼夜間人口比率には通勤だけでなく通学も含まれます。",
-      "metricGroupKeys": [],
-      "embeddedSectionKeys": [
-        "commute-flow"
+        "turnover",
+        "turnover-2"
       ],
-      "concern": "地元に就職先が少なく長時間の広域通勤を余儀なくされていないか気になります。"
+      "concern": "仕事を辞めたり変えたりする人がどれくらいいるのか知りたい。"
     },
     {
-      "key": "non-regular-employment-conditions",
-      "title": "非正規雇用の割合や働き手ごとの就業希望はどうなっているか",
-      "concern": "非正規雇用が多く雇用が不安定でキャリア変更の希望が叶うか心配です。",
+      "key": "family-and-employment-form",
+      "title": "共働きの世帯や非正規雇用で働く人は、どれくらいいるか",
+      "concern": "共働きや非正規雇用という働き方が、自分の県でどれくらい一般的なのか知りたい。",
+      "description": "共働き世帯割合は、夫と妻がともに就業者の世帯の数を一般世帯数で割った値です。分母には夫婦のいない世帯も含みます。国勢調査の5年ごとの値で2020年まで、非正規雇用率は2022年の値です。",
       "metricGroupKeys": [
-        "non-regular-employment-conditions-1"
+        "family-and-employment-form-1",
+        "family-and-employment-form-2"
       ]
     },
     {
       "key": "working-hours-and-flexible-work",
-      "title": "長時間労働の是正やテレワークなど柔軟な働き方は進んでいるか",
+      "title": "長時間労働が少なく、テレワークができる働き方か",
       "concern": "過度な長時間労働で健康を害さないかや柔軟な働き方が選べるか不安です。",
       "metricGroupKeys": [
         "working-hours-and-flexible-work-1"
       ],
       "description": "月間平均実労働時間は2024年まで、週60時間以上の雇用者割合とテレワーク率は2022年の値です。"
+    },
+    {
+      "key": "regional-commute",
+      "title": "地元で働けるか、市区町村の外へ通勤しているか",
+      "concern": "地元に就職先が少なく長時間の広域通勤を余儀なくされていないか気になります。",
+      "description": "昼夜間人口比率には通勤だけでなく通学も含まれます。どちらも国勢調査の2020年までの値です。",
+      "metricGroupKeys": [
+        "regional-commute-1"
+      ],
+      "embeddedSectionKeys": [
+        "commute-flow"
+      ]
     }
   ],
   "metricGroups": [
     {
       "key": "job-market-1",
-      "title": "有効求人倍率・失業率・就職率",
+      "title": "失業率・有効求人倍率・就職率",
       "rankingKeys": [
-        "active-job-opening-ratio",
         "unemployment-rate",
+        "active-job-opening-ratio",
         "employment-rate"
       ],
       "defaultCheckedKeys": [
-        "active-job-opening-ratio",
-        "unemployment-rate"
+        "unemployment-rate",
+        "active-job-opening-ratio"
       ]
     },
     {
@@ -432,13 +455,31 @@
       ]
     },
     {
-      "key": "non-regular-employment-conditions-1",
-      "title": "非正規雇用の割合と、続けたい・転職したい人の割合（2022年）",
+      "key": "turnover-2",
+      "title": "非正規で働く人の転職希望（2022年）",
       "rankingKeys": [
-        "non-regular-employment-rate",
-        "nonregular-employees-count",
-        "nonregular-continuation-wish-rate",
         "nonregular-job-change-wish-rate"
+      ],
+      "defaultCheckedKeys": [
+        "nonregular-job-change-wish-rate"
+      ],
+      "view": "tiles"
+    },
+    {
+      "key": "family-and-employment-form-1",
+      "title": "共働き世帯割合",
+      "rankingKeys": [
+        "dual-income-household-ratio"
+      ],
+      "defaultCheckedKeys": [
+        "dual-income-household-ratio"
+      ]
+    },
+    {
+      "key": "family-and-employment-form-2",
+      "title": "非正規雇用率（2022年）",
+      "rankingKeys": [
+        "non-regular-employment-rate"
       ],
       "defaultCheckedKeys": [
         "non-regular-employment-rate"
@@ -458,6 +499,18 @@
         "monthly-average-actual-working-hours-male"
       ],
       "view": "tiles"
+    },
+    {
+      "key": "regional-commute-1",
+      "title": "昼夜間人口比率と他市区町村への通勤",
+      "rankingKeys": [
+        "day-time-population-ratio",
+        "commuter-ratio-to-other-municipalities"
+      ],
+      "defaultCheckedKeys": [
+        "day-time-population-ratio",
+        "commuter-ratio-to-other-municipalities"
+      ]
     }
   ]
 }
