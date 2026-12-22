@@ -60,6 +60,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 公開前の審査 (blog-critic) で見つけた課題: (1) 指標 hobby-participation-rate-reading の定義に「10歳以上・マンガを除く」が無い (e-Stat 0003456573 の項目名は「趣味としての読書（マンガを除く）」) (2) 県民所得・課税対象所得の記事で図は万円・本文は千円になり、quality-gate は通る。3本は本文を直すが、図と本文の単位の食い違いを止める検査は無い
 - **観測 (2026-12-22)** 2026-12-22 公開前の審査で見つけた課題: 記事の図は大きい値を「17.0万g」のように小数第1位の万単位へ丸めるため、生鮮野菜の図では1位と2位が同じ表示になる。本文は g・円で書くので単位もそろわない。図の側で桁を増やすか元の単位で描くかを決める
 - **観測 (2026-12-22)** 2026-12-22 P1: food-consumption-prefecture-battle は1文に複数の品目の順位が入り、照合の食い違いが24件残って自動では直らない。今回の公開から外し、公開版は2024年までの値のまま。図は2025年の値で作り直せることを確認済みなので、次に着手するときは品目ごとに節を分けて書き直す。家計調査の品目の範囲 (鉄道運賃は定期代を除く、他の生鮮肉はもつ・タンを含む、食パンはロールパンを含む) が指標の note に無く、本文の誤りのもとになっている
+- **観測 (2026-12-22)** 2026-12-22 製造業の3本 (manufacturing-aichi-dominance / manufacturing-productivity / manufacturing-labor-productivity-pref) は内容が重なり、大分県の1人当たり出荷額が 8,547万円 (2023年の公式指標) と 8,738万円 (2024年の計算値) の2通りで出る。統合候補に加える。着工新設住宅比率 (new-housing-construction-ratio) は分母の説明が指標の定義に無い
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1454,6 +1455,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** #1355 の原因を全記事の図 979 件で探し、同じ食い違いがもう 1 件あった: 公開中の prefectural-debt-future-burden の図 data/burden-score-top-bottom は、見出しが「将来負担スコア 上位10・下位10」なのに、絵と source.json は地方債現在高の割合 (local-debt-current-ratio、2026-06-23 生成)。次: 本文の将来負担スコアの定義から図を作り直し、審査の後に公開の承認を取る。完了条件: 図・データ・source.json・本文の上位が一致する
 - **観測 (2026-12-17)** 市区町村ランキング manufacturing-shipment-amount の解説と FAQ (R2 の ai-content.json) が、対象を「従業者4人以上の事業所」と書いている。2021 年以降の値は全事業所が対象。次: 解説と FAQ の該当の文だけを直し、R2 の上書きの承認を取る
 - **観測 (2026-12-19)** 2026-12-19 週次監査 blog-remediation の chart-axes が 0 → 4。公開中の散布図 4 枚に source.json の axes が無い (fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter・manufacturing-strength-factory-size/workforce-productivity-scatter・vacant-houses-population-decline の population-vs-abandoned-vacancy-scatter と population-vs-rental-vacancy-scatter)。ほかに low-birthweight-rate-prefecture-gap の時系列の図 1 枚が指標の今の値と違う。直すには generate-article-charts で作り直して R2 の記事データを上書きする (承認が要る)。再現: npx tsx .claude/scripts/blog/audit-chart-axes.ts
+- **観測 (2026-12-22)** 2026-12-22 図の年の更新 (refresh-chart-year) で見つけた穴: (1) 図の source.json の rankingKey が本文・alt の指標と違っても止まらない (中華そばの図が生うどん・そば、労働生産性の図が出荷額の総額。2本とも修正済み)。alt と label の照合を quality-gate に足す。(2) 取り直した値の unit が元の data の unit と違っても元の unit を残す (実収入が 80,398万円 と表示。修正済み)。rebuildChartData で unit の不一致を止める。(3) 本文に残る「[仮説]」「実データ」「data」と、書き手向けの制約文を gate が検出しない
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
