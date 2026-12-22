@@ -192,8 +192,8 @@ for (const a of NOTE_ARTICLES) {
     errors.push(`${a.key}: noteUrl が stats47 公開記事URL形式ではない (${a.noteUrl})`);
   }
 
-  // 6. isPaid=true は priceJpy>0 が望ましい (warn)
-  if (a.isPaid && (!a.priceJpy || a.priceJpy <= 0))
+  // 会員限定記事は購読料に含まれるため、記事単体の販売価格は持たない。
+  if (a.isPaid && a.vertical !== 'membership' && (!a.priceJpy || a.priceJpy <= 0))
     warns.push(`${a.key}: isPaid=true だが priceJpy 未設定`);
 
   // 7. ranking target のキー実在 (error。2026-10-26 に warn から上げた: 公開記事の誘導先が無いランキングを
