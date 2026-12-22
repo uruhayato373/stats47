@@ -8796,27 +8796,6 @@
       "priority": 90
     },
     {
-      "topicKey": "issue-a11",
-      "archetype": "B",
-      "metricKeys": [
-        "sex-ratio-age-20-39",
-        "unmarried-ratio-male-30-34"
-      ],
-      "label": "男女の人数の偏りは、結婚の少なさと関係するか",
-      "source": "issue-ledger",
-      "scores": {},
-      "evidence": {
-        "issue": "issue:A11",
-        "answerability": "relation",
-        "pitfall": "若い男性が多い工業の町・女性が多い都市を対比"
-      },
-      "suggestedTitle": "男女の人数の偏りは、結婚の少なさと関係するか？",
-      "combinedScore": 0.9,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
-    },
-    {
       "topicKey": "issue-e10",
       "archetype": "B",
       "metricKeys": [

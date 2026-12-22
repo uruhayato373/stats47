@@ -69,8 +69,8 @@ function groundedRanking(key) {
 }
 
 /**
- * snapshot は指標ごとに上位の相関しか持たないので、相関の弱い組は載っていない。
- * 「関係は見えなかった」も問いへの答えになるため、記事のランキング図と同じ接地済みの値から計算する。
+ * 記事のランキング図と同じ接地済みの値から計算する。順位図と散布図の年が必ずそろい、
+ * snapshot に載らない相関の弱い組 (「関係は見えなかった」も問いへの答え) も扱える。
  */
 function pairFromGrounded() {
   const a = groundedRanking(BASE);
@@ -115,7 +115,9 @@ async function main() {
     process.exit(1);
   }
   const pairs = res.ok ? Object.values((await res.json()).groups ?? {}).flat() : [];
-  const pair = pairs.find((p) => p.rankingKey === PAIR) ?? pairFromGrounded();
+  // 記事のランキング図が接地済みなら、散布図もその値から作る。snapshot は年の選び方が違い、
+  // 同じ記事の順位図 (2023年) と散布図 (2022年) が食い違ったため (2026-12-22)
+  const pair = pairFromGrounded() ?? pairs.find((p) => p.rankingKey === PAIR);
   if (!pair) {
     console.error(`[error] ペアが無い: base=${BASE} pair=${PAIR}。利用可能: ${pairs.map((p) => p.rankingKey).slice(0, 10).join(", ")}`);
     process.exit(1);
