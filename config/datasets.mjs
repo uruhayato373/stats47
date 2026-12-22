@@ -1015,6 +1015,7 @@ export const DATASETS = [
     refs: [{ field: "datasets.$keys", to: "geo.ksj-datasets", key: "datasets.$keys" }],
   }),
   d("geo.ksj-license-retention", "data/geo/ksj/license-retention-20260905.json", "evidence", "data", "data", "利用条件の是正 (2026-09-05) で撤去を承認した R2 の KSJ オブジェクトの記録 (対象ごとの prefix とキー・バイト数・ETag。撤去の前に全件の一致を求める)。読み込みは packages/r2-storage/src/scripts/lib/license-retention.ts"),
+  d("geo.ksj-superseded-v24-retention", "data/geo/ksj/superseded-v24-retention-20261229.json", "evidence", "data", "data", "版 25 へ替えた A51・A53 の旧版 24 の R2 オブジェクトの記録 (2026-12-22 オーナー承認・削除日 2026-12-29 JST。キー・バイト数・ETag の全件一致を求めてから消す)。読み込みは packages/r2-storage/src/scripts/lib/license-retention.ts"),
   d("geo.infra-history-networks", "data/geo/infra-history/networks.json", "ledger", "data", "data", "交通網の変遷ページ (/geo/history/<key>) の台帳 (原典の版・SHA-256・使い方・公開の状態と了承の根拠・年の範囲・注意書き。並びがページの順。利用条件と公式ページの URL は geo.ksj-datasets、種別と色は geo.ksj-classifications、属性名は geo.ksj-attributes の役割から結ぶ。notes は判断の記録)。読み込みは packages/gis/src/infra-history/networks.ts", {
     schema: "config/schema/geo.infra-history-networks.schema.json",
     refs: [

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
-import { assertUnchangedRetentionInventory, LICENSE_RETENTION_TARGETS } from '../license-retention';
+import { assertRetentionDateReached, assertUnchangedRetentionInventory, LICENSE_RETENTION_TARGETS } from '../license-retention';
 
 const expected = [{ key: 'app/stats/dam-count/values.json', bytes: 12, etag: 'original' }];
 
@@ -30,9 +30,9 @@ describe('approved license remediation deletion boundary', () => {
   });
 
   it('pins the approved raw, retired rankings, obsolete sidecars and three blogs only', () => {
-    expect(LICENSE_RETENTION_TARGETS.map((target) => target.objects.length)).toEqual([435, 125, 2, 53, 1, 3, 1, 1399, 19, 718]);
+    expect(LICENSE_RETENTION_TARGETS.map((target) => target.objects.length)).toEqual([435, 125, 2, 53, 1, 3, 1, 1399, 19, 718, 71]);
     expect(LICENSE_RETENTION_TARGETS.map((target) => target.objects.reduce((sum, object) => sum + object.bytes, 0)))
-      .toEqual([48973241, 2111153, 19632, 2408761, 9100, 21052, 15317, 1044374, 36317, 2842515]);
+      .toEqual([48973241, 2111153, 19632, 2408761, 9100, 21052, 15317, 1044374, 36317, 2842515, 61415170]);
     const rawIds = new Set(LICENSE_RETENTION_TARGETS[0].objects.map((object) => object.key.split('/')[2]));
     expect([...rawIds].sort()).toEqual(['C02', 'C09', 'C23', 'P03', 'P12', 'P13', 'P17', 'P18', 'P35', 'W01', 'W05']);
     const retired = ['dam-count', 'hydroelectric-power-plant-count', 'thermal-power-plant-count',
@@ -64,6 +64,16 @@ describe('approved license remediation deletion boundary', () => {
       for (const object of target.objects) {
         expect(target.prefixes.some((prefix) => prefix.endsWith('/') ? object.key.startsWith(prefix) : object.key === prefix)).toBe(true);
       }
+    }
+  });
+  it('旧版 24 の撤去は、承認日 (JST) より前に消せず、今の台帳が使う表示用ファイルを含まない', () => {
+    const target = LICENSE_RETENTION_TARGETS.find((item) => item.id === 'superseded-ksj-a51-a53-v24-20261229')!;
+    expect(() => assertRetentionDateReached(target.notBefore, new Date('2026-12-28T14:59:59Z'))).toThrow();
+    expect(() => assertRetentionDateReached(target.notBefore, new Date('2026-12-28T15:00:00Z'))).not.toThrow();
+    const pages = readFileSync(path.resolve(__dirname, '../../../../../../data/geo/source-pages/pages.json'), 'utf8');
+    for (const { key } of target.objects) {
+      expect(key).toMatch(/^(gis\/mlit-ksj\/A5[13]\/24\/|app\/geo\/datasets\/A53\/areas\/)/);
+      if (key.startsWith('app/')) expect(pages).not.toContain(path.basename(key, '.bin'));
     }
   });
   it('checks out the dispatch revision rather than unrelated develop changes', () => {

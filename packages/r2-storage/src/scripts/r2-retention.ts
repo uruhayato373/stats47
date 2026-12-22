@@ -23,6 +23,7 @@ import { formatBytes } from "../lib/utils/format-bytes";
 import { assertR2WriteAllowed } from "./_assert-ci-write";
 import {
   LICENSE_RETENTION_TARGETS,
+  assertRetentionDateReached,
   assertUnchangedRetentionInventory,
   listLicenseRetentionObjects,
 } from "./lib/license-retention";
@@ -310,7 +311,13 @@ async function main(): Promise<void> {
       (process.env.CLOUDFLARE_R2_BUCKET_NAME && process.env.CLOUDFLARE_R2_BUCKET_NAME !== SITE.r2Bucket)) {
       throw new Error("License retention requires remote stats47 bucket, not local/other-site data");
     }
+    if (apply) assertRetentionDateReached(exactTarget.notBefore);
     const actual = await listLicenseRetentionObjects(exactTarget.prefixes);
+    // 試行では、台帳と違う実物をキー・バイト数・ETag で出し、承認前の照合に使えるようにする
+    if (!apply) {
+      const known = new Set(exactTarget.objects.map((object) => JSON.stringify(object)));
+      for (const object of actual) if (!known.has(JSON.stringify(object))) console.log(`UNLISTED ${JSON.stringify(object)}`);
+    }
     assertUnchangedRetentionInventory(exactTarget.objects, actual);
     console.log(JSON.stringify({ target: exactTarget.id, mode: apply ? "apply" : "dry-run",
       objects: actual.length, bytes: actual.reduce((sum, object) => sum + object.bytes, 0),

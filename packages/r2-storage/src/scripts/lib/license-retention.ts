@@ -3,6 +3,7 @@ import { ListObjectsV2Command } from '@aws-sdk/client-s3';
 import { getS3Client } from '../../lib/clients/get-s3-client';
 import inventory from '../../../../../data/geo/ksj/license-retention-20260905.json';
 import blogPublicPrivateFiles from '../../../../../data/blog/public-private-files-retention-20261116.json';
+import supersededGeoFiles from '../../../../../data/geo/ksj/superseded-v24-retention-20261229.json';
 import { SITE } from '@stats47/types';
 
 export interface RetentionObject {
@@ -15,8 +16,20 @@ export interface RetentionObject {
  * Immutable approved objects, not a user-supplied prefix or manifest.
  * 先頭は KSJ の利用条件の撤去 (r2-retention.ts が [0] を KSJ として読む)。後ろはキー単位で消すほかの承認済みの一覧:
  * blog-public-private-files-20261116 = 公開 R2 に残った記事の審査記録・prompt (2026-11-16 オーナー承認。控えは Google Drive の stats47/ブログ/公開R2から外した審査記録とprompt/2026-11-16)。
+ * superseded-ksj-a51-a53-v24-20261229 = 版 25 へ替えた A51・A53 の旧版 24 (2026-12-22 オーナー承認。2026-12-29 (JST) より前は消せない)。
  */
-export const LICENSE_RETENTION_TARGETS = [...inventory, ...blogPublicPrivateFiles];
+export const LICENSE_RETENTION_TARGETS: {
+  id: string;
+  prefixes: string[];
+  objects: RetentionObject[];
+  /** 承認された削除日 (JST)。これより前の --apply は止める */
+  notBefore?: string;
+}[] = [...inventory, ...blogPublicPrivateFiles, ...supersededGeoFiles];
+
+export function assertRetentionDateReached(notBefore: string | undefined, now = new Date()): void {
+  const today = new Date(now.getTime() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  if (notBefore && today < notBefore) throw new Error(`Retention approved for ${notBefore} (JST) or later; today is ${today}`);
+}
 
 export function assertUnchangedRetentionInventory(
   expected: readonly RetentionObject[],
