@@ -61,7 +61,7 @@
     "removedResolvedBlogCharts": 11
   },
   "theme": {
-    "minResolvedMetricGroups": 296,
+    "minResolvedMetricGroups": 297,
     "minMetricGroupCoveragePct": 100,
     "maxMissingLineageMetricGroups": 0,
     "minResolvedCharts": 34,
@@ -1222,6 +1222,32 @@
         "regional-transport/car-use",
         "regional-transport/commute-mode",
         "regional-transport/drivers"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "reason": "医療・労働移動・住まいをオーナー採用の章立てへ替え、カードを統合・入れ替えた (THEME-PAGE-REVIEW-HELD-01)。",
+      "previousResolvedCharts": 34,
+      "removedResolvedChartKeys": [],
+      "addedResolvedChartKeys": [],
+      "previousResolvedMetricGroups": 296,
+      "removedResolvedMetricGroupKeys": [
+        "healthcare/emergency-medical-care-3",
+        "healthcare/home-care-and-nursing-1",
+        "healthcare/home-care-and-nursing-3",
+        "labor-mobility/non-regular-employment-conditions-1",
+        "living-housing/housing-cost-and-space-2"
+      ],
+      "addedResolvedMetricGroupKeys": [
+        "healthcare/mental-health-support-7",
+        "healthcare/mental-health-support-8",
+        "healthcare/perinatal-and-pediatric-care-7",
+        "healthcare/supply-7",
+        "labor-mobility/family-and-employment-form-1",
+        "labor-mobility/family-and-employment-form-2",
+        "labor-mobility/regional-commute-1",
+        "labor-mobility/turnover-2",
+        "living-housing/households-2"
       ]
     }
   ]
