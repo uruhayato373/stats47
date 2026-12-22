@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-22
- * 件数: blog 981 / tag 74 / survey 166
+ * 件数: blog 981 / tag 74 / survey 171
  */
 
 export interface SitemapBlogEntry {
@@ -1136,6 +1136,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "flood-statistics",
   "food-poisoning-statistics",
   "foreign-residents-statistics",
+  "forest-pest-damage",
   "forestry-output-statistics",
   "forestry-statistics-handbook",
   "freight-regional-flow-survey",
@@ -1143,6 +1144,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "health-admin-report",
   "health-insurance-annual-report",
   "health-insurance-society-annual-report",
+  "hilly-area-direct-payment-report",
   "hospital-report",
   "household-survey",
   "housing-finance-user-survey",
@@ -1161,6 +1163,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "late-elderly-medical-annual-report",
   "life-insurance-business-statistics",
   "life-tables",
+  "livestock-distribution-survey",
   "livestock-statistics",
   "local-consumer-administration-status-survey",
   "local-cultural-administration-survey",
@@ -1252,8 +1255,10 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "waterworks-statistics",
   "weather-statistics",
   "welfare-admin-report",
+  "wildlife-resource-use-survey",
   "wind-power-deployment-statistics",
   "wood-supply-demand-report",
+  "woody-biomass-energy-survey",
   "workers-compensation-annual-report",
   "workplace-accident-survey",
 ];
