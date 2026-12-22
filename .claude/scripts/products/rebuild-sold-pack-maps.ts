@@ -9,7 +9,7 @@
  * 取得日は販売中の値を取った日のまま残す。今の収録データに無い指標の行は変えない。LICENSE-ja.txt は今の商品台帳の許諾範囲で作り直す。
  * 許諾範囲が販売中と違う商品は、PDF の出典と許諾のページも作り直す (先に販売中の PDF を描き直して一致を確かめる)。
  * PowerPoint は、Windows の実機確認で見つかった 4 点も直す (generators/pptx.ts と同じ関数・定数を使う):
- * 一覧表の列幅・棒の値の小数の桁・見出しの文字サイズ・棒の並び (1 位を一番上)。値と文言は変えない。
+ * 一覧表の列幅・棒の値の小数の桁・見出しの文字サイズ・棒の並び (1 位を一番上・横軸の数字は下)。値と文言は変えない。
  * それ以外 (data.csv・Excel・ほかの商品の PDF・PowerPoint のほかの部分) は販売中の版とバイト単位で同じまま収録する。
  *
  * 県の取り違えを防ぐため、書き換える前に旧境界 (国土数値情報) から同じ図形を作り、販売中の図形と完全一致することを確かめる。
@@ -195,7 +195,10 @@ function fixChart(xml: string, name: string): { xml: string; decimals: boolean }
   const format = barLabelFormat(vals);
   let out = swap(xml, '<c:numFmt formatCode="#,##0" sourceLinked="0"/>', `<c:numFmt formatCode="${format}" sourceLinked="0"/>`, 2, `${name} 値の書式`);
   out = out.replace(/<c:catAx>[\s\S]*?<\/c:catAx>/, (ax) => swap(ax, '<c:orientation val="minMax"/>', '<c:orientation val="maxMin"/>', 1, `${name} 県名の軸`));
-  out = out.replace(/<c:valAx>[\s\S]*?<\/c:valAx>/, (ax) => swap(ax, '<c:crosses val="autoZero"/>', '<c:crosses val="max"/>', 1, `${name} 値の軸`));
+  out = out.replace(/<c:valAx>[\s\S]*?<\/c:valAx>/, (ax) => swap(
+    swap(ax, '<c:crosses val="autoZero"/>', '<c:crosses val="max"/>', 1, `${name} 値の軸`),
+    '<c:tickLblPos val="low"/>', '<c:tickLblPos val="nextTo"/>', 1, `${name} 値の軸のラベル`,
+  ));
   return { xml: out, decimals: format !== "#,##0" };
 }
 

@@ -136,8 +136,9 @@ function highlightColorMap(ds: Dataset, target: string): Map<string, string> {
 
 // 横棒は先頭の項目を一番下に描く。1 位から順に渡しているので、カテゴリ軸を反転して 1 位を一番上にする。
 // 反転すると値軸が上へ移るため、catAxisCrossesAt: "max" で値軸を一番下に残す。
+// 値軸の数字は、横棒の既定 ("low") のままだと反転した側 (グラフの上) に出るので、軸の隣 (nextTo) に置く。
 // pptxgenjs は実行時に両方を受け付けるが、型定義が 'minMax' / 'autoZero' だけなので型を広げて渡す。
-const TOP_RANK_FIRST_AXES = { catAxisOrientation: "maxMin", catAxisCrossesAt: "max" } as unknown as Pick<PptxGenJS.IChartOpts, "catAxisOrientation" | "catAxisCrossesAt">;
+const TOP_RANK_FIRST_AXES = { catAxisOrientation: "maxMin", catAxisCrossesAt: "max", valAxisLabelPos: "nextTo" } as unknown as Pick<PptxGenJS.IChartOpts, "catAxisOrientation" | "catAxisCrossesAt" | "valAxisLabelPos">;
 
 /** 棒の値の表示形式。既定の "#,##0" は小数を整数に丸めるので、値にある小数の桁数をそのまま出す。 */
 export function barLabelFormat(values: readonly number[]): string {

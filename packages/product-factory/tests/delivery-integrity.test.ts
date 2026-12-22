@@ -177,6 +177,9 @@ describe("不具合5: ランキング棒グラフは 1 位を一番上に描く"
       expect(valAx).toContain('<c:orientation val="minMax"/>');
       // 反転すると値軸が上に移るため、一番下 (最後のカテゴリ側) に固定する
       expect(valAx).toContain('<c:crosses val="max"/>');
+      // "low" は反転した側を指し、横軸の数字がグラフの上に出る (2026-12-22 に Windows の PowerPoint で実測)
+      expect(valAx).not.toContain('<c:tickLblPos val="low"/>');
+      expect(valAx).toContain('<c:tickLblPos val="nextTo"/>');
     }
   }
 
