@@ -408,6 +408,10 @@
                 "surveyedAt": "2026-10-09",
                 "rationale": "総合物価の差を最も大きく動かす住居費の水準を全国=100で読む"
               }
+            },
+            {
+              "rankingKey": "road-traffic-congestion",
+              "shortLabel": "一般道路の混雑度"
             }
           ]
         }
@@ -995,6 +999,10 @@
             {
               "rankingKey": "disaster-damage-amount-per-person",
               "shortLabel": "1人当たり災害被害額"
+            },
+            {
+              "rankingKey": "heatstroke-emergency-transports-per-100k",
+              "shortLabel": "熱中症の救急搬送(10万人当たり)"
             }
           ]
         },

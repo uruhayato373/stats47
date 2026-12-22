@@ -379,7 +379,11 @@
         "education-cost-all-households",
         "library-staff",
         "aquarium-count",
-        "zoo-count"
+        "zoo-count",
+        "national-assessment-elementary-mathematics-correct-rate",
+        "national-assessment-junior-high-mathematics-correct-rate",
+        "national-assessment-elementary-self-esteem-rate",
+        "national-assessment-junior-high-self-esteem-rate"
       ]
     },
     {
@@ -500,7 +504,8 @@
         "main-road-length-per-km2",
         "maritime-import-export-cargo",
         "port-count",
-        "airport-count"
+        "airport-count",
+        "road-heavy-vehicle-share"
       ]
     },
     {
@@ -1528,7 +1533,9 @@
         "main-road-length-per-km2",
         "municipal-road-paving-rate",
         "traffic-accident-count-per-1000-km",
-        "road-general-prefectural-length"
+        "road-general-prefectural-length",
+        "road-traffic-congestion",
+        "road-peak-travel-speed"
       ]
     },
     {
@@ -1584,7 +1591,8 @@
         "tsunami-evacuation-building-count",
         "tsunami-evacuation-tower-count",
         "disaster-relief-expenses-prefecture",
-        "consumer-consultation-accepted-cases"
+        "consumer-consultation-accepted-cases",
+        "heatstroke-emergency-transports-per-100k"
       ]
     },
     {

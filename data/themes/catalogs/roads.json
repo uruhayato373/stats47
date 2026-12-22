@@ -262,6 +262,28 @@
       "rankingKey": "road-general-prefectural-length",
       "shortLabel": "道路実延長（一般都道府県道）（一般都道府県道のみ）",
       "role": "context"
+    },
+    {
+      "rankingKey": "road-traffic-congestion",
+      "shortLabel": "一般道路の混雑度",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国土交通省「令和3年度 全国道路・街路交通情勢調査」",
+        "sourceUrl": "https://www.mlit.go.jp/road/census/r3/",
+        "surveyedAt": "2026-12-22",
+        "rationale": "道路の長さと密度に、どれだけ混んでいるかを補う。2021年度の1時点なので推移には使わず、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "road-peak-travel-speed",
+      "shortLabel": "混雑時の旅行速度",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国土交通省「令和3年度 全国道路・街路交通情勢調査」",
+        "sourceUrl": "https://www.mlit.go.jp/road/census/r3/",
+        "surveyedAt": "2026-12-22",
+        "rationale": "混雑度と合わせて、朝夕の走りやすさを補う。2021年度の1時点なので推移には使わず、詳細索引に置く。"
+      }
     }
   ],
   "charts": [],

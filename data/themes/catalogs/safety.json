@@ -680,6 +680,17 @@
         "readerQuestion": "自分の住む都道府県では消費生活相談の件数が増えているのか減っているのか。",
         "targetReaderOrDecision": "消費者行政担当者や住民が消費者被害の動向を把握する際の参考情報。"
       }
+    },
+    {
+      "rankingKey": "heatstroke-emergency-transports-per-100k",
+      "shortLabel": "熱中症の救急搬送 (人口10万人当たり)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "総務省消防庁「熱中症による救急搬送人員」",
+        "sourceUrl": "https://www.fdma.go.jp/disaster/heatstroke/post4.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "暮らしの安全のうち、暑さによる救急搬送を補う。搬送した県で数えた値で、住民の発症率とは読まない。"
+      }
     }
   ],
   "charts": [],

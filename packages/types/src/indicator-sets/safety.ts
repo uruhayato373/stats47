@@ -239,6 +239,11 @@ export const SAFETY_SET: IndicatorSet = {
       "rankingKey": "consumer-consultation-accepted-cases",
       "shortLabel": "消費生活相談受付件数（年度）",
       "role": "context"
+    },
+    {
+      "rankingKey": "heatstroke-emergency-transports-per-100k",
+      "shortLabel": "熱中症の救急搬送 (人口10万人当たり)",
+      "role": "context"
     }
   ],
   "keywords": [

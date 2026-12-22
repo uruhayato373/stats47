@@ -2654,6 +2654,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:heatstroke-emergency-transports-per-100k",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:heatstroke-emergency-transports",
       "to": "theme:climate",
       "relation": "contains"
@@ -3884,7 +3889,17 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:national-assessment-elementary-mathematics-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:national-assessment-elementary-reading-like-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-elementary-self-esteem-rate",
       "to": "theme:education-culture",
       "relation": "contains"
     },
@@ -3895,6 +3910,16 @@
     },
     {
       "from": "ranking:national-assessment-elementary-tutoring-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-junior-high-mathematics-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-junior-high-self-esteem-rate",
       "to": "theme:education-culture",
       "relation": "contains"
     },
@@ -5009,6 +5034,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:road-heavy-vehicle-share",
+      "to": "theme:freight-logistics",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:road-length-per-km2",
       "to": "theme:roads",
       "relation": "contains"
@@ -5024,6 +5054,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:road-peak-travel-speed",
+      "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:road-prefectural-route-length",
       "to": "theme:roads",
       "relation": "contains"
@@ -5035,6 +5070,11 @@
     },
     {
       "from": "ranking:road-total-length",
+      "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:road-traffic-congestion",
       "to": "theme:roads",
       "relation": "contains"
     },

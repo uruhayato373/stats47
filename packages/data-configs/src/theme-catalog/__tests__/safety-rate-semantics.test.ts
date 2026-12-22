@@ -43,6 +43,8 @@ const chapterExtensionKeys = [
   'individual-evacuation-plan-listed-persons', 'individual-evacuation-plan-covered-persons',
   'tsunami-evacuation-building-count', 'tsunami-evacuation-tower-count', 'disaster-relief-expenses-prefecture',
   'consumer-consultation-accepted-cases',
+  // 2026-12-22 追加。人口10万人当たりは指標の subtitle とテーマの短い名前の両方に書いてある
+  'heatstroke-emergency-transports-per-100k',
 ];
 
 /** 人口・面積で割る選択肢だけ (series は割り算をしないので除く) */

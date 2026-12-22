@@ -219,6 +219,26 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
       "rankingKey": "zoo-count",
       "shortLabel": "登録・相当動物園数（登録博物館と博物館相当施設の合計（博物館類似施設を除く））",
       "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-mathematics-correct-rate",
+      "shortLabel": "小学生の算数の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-mathematics-correct-rate",
+      "shortLabel": "中学生の数学の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-self-esteem-rate",
+      "shortLabel": "自分によいところがあると思う小学生",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-self-esteem-rate",
+      "shortLabel": "自分によいところがあると思う中学生",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -49,6 +49,11 @@ export const FREIGHT_LOGISTICS_SET: IndicatorSet = {
       "rankingKey": "airport-count",
       "shortLabel": "空港数",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "road-heavy-vehicle-share",
+      "shortLabel": "大型車混入率",
+      "role": "context"
     }
   ],
   "keywords": [
