@@ -641,3 +641,5 @@
 {"key":"449b8880f8948af5","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"causal","summary":"都市の大きさや仕事の多さは、この集計で調べていません。"}
 {"key":"be9dad7d81304380","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"source","summary":"Geo分析標準が公開ページに求める取得日がありません。"}
 {"key":"fdda2e1bd0947300","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"structure","summary":"型Hと Geo分析標準が求める「入力から集計までの手順と保存則」が本文にありません。"}
+{"key":"8543eac894ee9d57","date":"2026-12-22","slug":"geo-flood-zone-hospitals-schools","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"year","summary":"2枚の順位の図は「2025年」と表示しますが、2025年度なのは浸水想定区域の地図だけで、病院は2020年度、学校は2023年度の位置です。"}
+{"key":"eca474c043d59e0f","date":"2026-12-22","slug":"geo-flood-zone-hospitals-schools","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"causal","summary":"県の差に地図化した川の範囲が混じる注意が、学校の地図の下の1か所だけで、まとめの順位には付いていません。"}
