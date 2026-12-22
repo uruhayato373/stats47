@@ -285,23 +285,6 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (目標に届いていない): 12-05 (generatedAt 12-04T23:28Z, queriesWeek 2026-W47) も 12-12 (12-11T23:28Z, W48) も results 10 件すべて status=error、エラーは『Error: 'notebooklm' not found. Install notebooklm CLI or symlink...』。合格案 (採れる案) は 2 週とも 0 件。 / 残り: notebooklm CLI を見つけられない原因 (PATH か symlink) の解消、または『採れる案が無ければレーンを土曜バッチから外すか決める』の判断 (オーナー)。8 週後 (2027-01-30) の比較は案が 0 件のままでは成立しない / 次に見る日: 2026-12-19 (次の土曜バッチで CLI が直ったかを見る。直らなければ外す判断をオーナーへ)
 - **観測 (2026-12-15)** 2026-12-15: 失敗の原因は、この Mac に `~/bin/notebooklm` が無いこと (ls で確認)。入れ直すか、土曜の処理から外すかをオーナーが決める
 
-### [NOTE-KML-FUNNEL-01] note の KML 記事の末尾を、stats47 の地図用ダウンロードへの案内に替える
-タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-17] [領域:チャネル] [期日:2026-12-26] [待ち:観測] [待ち:ログイン]
-
-- **2026-11-30 の棚卸しで annual へ移した**: GA4 snapshot に campaign 列が無い (11-25)。sessionCampaignName 付きの取得の後に判定する
-
-- **済 (2026-10-18)**: 本文に stats47 の KML ダウンロードの節を足し、有料カード 3 枚と GIS 入門のカードを外して H-02 のカードにした (PUT `free_body` の差し替えのみ、添付・画像は再アップロードなし)。R2 の原稿 (draft.md) も同じ差分で保存した。
-- **次**: ① 反映日 (2026-10-18) から 4 週の note → stats47 の送客 (`utm_source=note`) を測る ② 本文で配っている `総人口_2023.kml` の出典表記 (境界の国土数値情報) を確かめる ③ H-01 が公開されたら次に読む記事を H-01 にするか決める。
-- **再発の注意**: `update-published-navigation.mjs` を `--all-free` やこの記事の `--slug` で回すと、同じ無料マガジン (koumuin-gis) の有料記事カードを `chooseDatasetArticles` が付け直す。この記事を除外する仕組みは無いので、回す前に対象から外す。記事台帳の `nextBestArticle` もあわせて設定する。
-- **停止条件・禁止**: note の編集はオーナー承認の後 (操作は保存済みセッションで agent が行う)。有料記事への導線は外すだけで、記事自体は消さない。
-- **完了条件**: 末尾の案内が替わり、4 週の note → stats47 の送客 (`utm_source=note`) を記録した。
-- **棚卸し (2026-11-22)**: GA4 の snapshot の note.com からの流入は W42 369・W43 389・W44 369・W45 342・W46 323 セッションと単調に減っている。ただし snapshot に `utm_source` の列が無く、KML 記事の分を切り分けられない。次は GA4 API で `sessionSource`・`sessionCampaignName` 付きの 4 週分を取り、R2 の原稿で KML の出典表記を確かめる。
-- **観測 (2026-11-25)**: `data/ga4/snapshots/` の週次の記録は sessionSource までで campaign の列が無く、KML 記事だけの送客は切り分けられない (note.com 全体は W46 で 323 セッション)。`sessionCampaignName` 付きの取得が要る。
-- **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): GA4 snapshot の product-inbound.csv に sessionCampaignName 列が入った (W44 以降)。source=note・campaign=note_article の合計は W44 2・W45 0・W46 0・W47 1・W48 2・W49 5 セッションで、manualAdContent は n94cd84139a45 (d-kakei-spending-personality) と n2f50bb479647 (b-kakei-gyoza-counting) だけで、KML 記事 (h-howto-mymaps-kml) 由来の行は無い。note.com からの全体は W46 323・W47 295・W48 307・W49 373 セッション。 / 残り: KML 記事経由の送客が 4 週分で 0 件という結果の記録 (カードへ)、本文の出典表記 (国土数値情報) の確認、H-01 を次記事にするかの判断 / 次に見る日: 2026-12-19 (W50 の snapshot で 4 週分 (W47〜W50) の KML 経由が揃う)
-- **観測 (2026-12-22)** 2026-12-22 照合: 10-18〜11-14 の note campaign は 0 行だが、公開中の KML 記事のリンクに utm が無く送客 0 の証拠にならない。utm を付けて測り直すか、測定不能で閉じるかはオーナー判断。
-- **観測 (2026-12-22)** 2026-12-22 オーナー承認: 末尾の stats47 リンクに utm (note_article・n0c132ee7d825) を付けて測り直す。試走は置換 1 件で成功。note のログインが切れて本実行は未実施 (npm run auth:recover -- note の後に update-note-body-text.mjs --key h-howto-mymaps-kml を --commit)
-- **変更 (2026-12-22)** 2026-12-22 承認済み。note の再ログイン待ち
-
 ### [GSC-SITEMAP-LASTMOD-01] サイトマップ掲載条件と実更新日時の整合を検査する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-16] [領域:サイト] [待ち:観測] [期日:2026-12-26]
 
@@ -744,6 +727,25 @@ updated: 2026-11-25
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。品質キューは 12-11 のまま、ranking-integrity は失敗、週次の件数推移が無い。
 
 ## 2027-01
+
+### [NOTE-KML-FUNNEL-01] note の KML 記事の末尾を、stats47 の地図用ダウンロードへの案内に替える
+タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-17] [領域:チャネル] [期日:2027-01-23] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: GA4 snapshot に campaign 列が無い (11-25)。sessionCampaignName 付きの取得の後に判定する
+
+- **済 (2026-10-18)**: 本文に stats47 の KML ダウンロードの節を足し、有料カード 3 枚と GIS 入門のカードを外して H-02 のカードにした (PUT `free_body` の差し替えのみ、添付・画像は再アップロードなし)。R2 の原稿 (draft.md) も同じ差分で保存した。
+- **次**: ① 反映日 (2026-10-18) から 4 週の note → stats47 の送客 (`utm_source=note`) を測る ② 本文で配っている `総人口_2023.kml` の出典表記 (境界の国土数値情報) を確かめる ③ H-01 が公開されたら次に読む記事を H-01 にするか決める。
+- **再発の注意**: `update-published-navigation.mjs` を `--all-free` やこの記事の `--slug` で回すと、同じ無料マガジン (koumuin-gis) の有料記事カードを `chooseDatasetArticles` が付け直す。この記事を除外する仕組みは無いので、回す前に対象から外す。記事台帳の `nextBestArticle` もあわせて設定する。
+- **停止条件・禁止**: note の編集はオーナー承認の後 (操作は保存済みセッションで agent が行う)。有料記事への導線は外すだけで、記事自体は消さない。
+- **完了条件**: 末尾の案内が替わり、4 週の note → stats47 の送客 (`utm_source=note`) を記録した。
+- **棚卸し (2026-11-22)**: GA4 の snapshot の note.com からの流入は W42 369・W43 389・W44 369・W45 342・W46 323 セッションと単調に減っている。ただし snapshot に `utm_source` の列が無く、KML 記事の分を切り分けられない。次は GA4 API で `sessionSource`・`sessionCampaignName` 付きの 4 週分を取り、R2 の原稿で KML の出典表記を確かめる。
+- **観測 (2026-11-25)**: `data/ga4/snapshots/` の週次の記録は sessionSource までで campaign の列が無く、KML 記事だけの送客は切り分けられない (note.com 全体は W46 で 323 セッション)。`sessionCampaignName` 付きの取得が要る。
+- **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): GA4 snapshot の product-inbound.csv に sessionCampaignName 列が入った (W44 以降)。source=note・campaign=note_article の合計は W44 2・W45 0・W46 0・W47 1・W48 2・W49 5 セッションで、manualAdContent は n94cd84139a45 (d-kakei-spending-personality) と n2f50bb479647 (b-kakei-gyoza-counting) だけで、KML 記事 (h-howto-mymaps-kml) 由来の行は無い。note.com からの全体は W46 323・W47 295・W48 307・W49 373 セッション。 / 残り: KML 記事経由の送客が 4 週分で 0 件という結果の記録 (カードへ)、本文の出典表記 (国土数値情報) の確認、H-01 を次記事にするかの判断 / 次に見る日: 2026-12-19 (W50 の snapshot で 4 週分 (W47〜W50) の KML 経由が揃う)
+- **観測 (2026-12-22)** 2026-12-22 照合: 10-18〜11-14 の note campaign は 0 行だが、公開中の KML 記事のリンクに utm が無く送客 0 の証拠にならない。utm を付けて測り直すか、測定不能で閉じるかはオーナー判断。
+- **観測 (2026-12-22)** 2026-12-22 オーナー承認: 末尾の stats47 リンクに utm (note_article・n0c132ee7d825) を付けて測り直す。試走は置換 1 件で成功。note のログインが切れて本実行は未実施 (npm run auth:recover -- note の後に update-note-body-text.mjs --key h-howto-mymaps-kml を --commit)
+- **変更 (2026-12-22)** 2026-12-22 承認済み。note の再ログイン待ち
+- **観測 (2026-12-22)** 2026-12-22 公開中の n0c132ee7d825 の stats47 リンクに utm (note / note_article) を付けた (公開 API で読み戻し済み。本文以外は不変)。R2 の原稿 draft.md は未更新。4 週後に product-inbound の KML 記事の行を読み、0 でも件数として記録して閉じる
+- **変更 (2026-12-22)** 2026-12-22 utm を付けたので、反映日から 4 週の送客を測る
 
 ### [CORRELATION-SELECTION-VERIFY-01] 相関の選び方の規則 (2026-11-26) を本番の作り直し後に確かめる
 タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-26] [領域:サイト] [待ち:観測] [期日:2027-01-09]
