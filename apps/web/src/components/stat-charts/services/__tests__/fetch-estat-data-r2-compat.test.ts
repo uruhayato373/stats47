@@ -81,6 +81,18 @@ describe('legacy stat params — MetricConfigから正典R2へ解決', () => {
     ).toEqual(['13000', '28000', '00000']);
   });
 
+  // 2026-12-23: 未婚者割合の出典を差し替えたら旧パラメータから引けなくなり、人口の比較ページが 500 になった
+  it.each([
+    ['#A0410401', 'unmarried-ratio-male-25-29'],
+    ['#A0410501', 'unmarried-ratio-male-30-34'],
+    ['#A0410502', 'unmarried-ratio-female-30-34'],
+    ['#A0410802', 'unmarried-ratio-female-45-49'],
+  ])('出典を差し替えた未婚者割合も旧パラメータ %s から引ける', async (cdCat01, metricKey) => {
+    const result = await fetchEstatData('28000', { statsDataId: '0000010201', cdCat01 });
+    expect(readStatsValues).toHaveBeenCalledWith(metricKey, 'prefecture');
+    expect(result).toMatchObject({ data: [{ areaCode: '28000', metricKey }] });
+  });
+
   it('MetricConfigへ解決できないparameterは外部APIへfallbackしない', async () => {
     const result = await fetchEstatData('28000', {
       statsDataId: 'unknown',

@@ -31,6 +31,22 @@ function recipeKey(params: LegacyStatParams): string {
     .join('&');
 }
 
+/**
+ * 出典を差し替えた指標の旧パラメータ。旧 page_components はこの番号で図を指定したままなので、
+ * 差し替え後の指標へ引き継ぐ (2026-12-23: 未婚者割合の分母を直したとき、人口の比較ページが 500 になった)。
+ */
+const MOVED_RECIPES: readonly (readonly [LegacyStatParams, string])[] = (
+  ['25-29', '30-34', '35-39', '40-44', '45-49'] as const
+).flatMap((age, index) =>
+  (['male', 'female'] as const).map(
+    (sex, sexIndex) =>
+      [
+        { statsDataId: '0000010201', cdCat01: `#A0410${index + 4}0${sexIndex + 1}` },
+        `unmarried-ratio-${sex}-${age}`,
+      ] as const
+  )
+);
+
 const metricKeysByRecipe = (() => {
   const byRecipe = new Map<string, string[]>();
   for (const config of Object.values(METRICS_REGISTRY)) {
@@ -43,6 +59,10 @@ const metricKeysByRecipe = (() => {
     const keys = byRecipe.get(key) ?? [];
     keys.push(config.key);
     byRecipe.set(key, keys);
+  }
+  for (const [params, metricKey] of MOVED_RECIPES) {
+    const key = recipeKey(params);
+    byRecipe.set(key, [...(byRecipe.get(key) ?? []), metricKey]);
   }
   for (const keys of byRecipe.values()) {
     keys.sort((left, right) => {

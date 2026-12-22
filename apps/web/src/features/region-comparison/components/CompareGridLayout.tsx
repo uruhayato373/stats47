@@ -1,5 +1,7 @@
 import { Fragment, Suspense, type ReactNode } from "react";
 
+import { logger } from "@stats47/logger";
+
 import { ChartLoadingCard, type DashboardComponent, type DashboardComponentType } from "@/components/stat-charts";
 import { DashboardComponentRenderer, computeSharedYDomain, type PageComponent } from "@/components/stat-charts/server";
 import { resolveChartSourceLinks } from "@/components/stat-charts/utils/resolveChartSourceLinks";
@@ -85,7 +87,11 @@ export async function CompareGridLayout({ regions, components, middleInsert }: C
         comp.componentType as DashboardComponentType,
         comp.componentProps,
         areaCodes,
-      );
+      ).catch((error: unknown) => {
+        // 1 つの図の失敗でページ全体を落とさない。その図は自分でも同じ軸を計算し、エラー表示になる
+        logger.error({ error, componentKey: comp.componentKey }, "比較チャートの共有 Y 軸を計算できません");
+        return undefined;
+      });
       return { id: comp.componentKey, domain };
     }),
   );
