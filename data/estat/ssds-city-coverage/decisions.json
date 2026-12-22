@@ -551,8 +551,9 @@
    "title": "小売業事業所数",
    "latestYear": 2021,
    "municipalities": 1741,
-   "decision": "candidate",
-   "reason": "2021年・1,741 市区町村。小売業の年間商品販売額が公開済みで、事業所数だけが欠けている",
+   "decision": "hold",
+   "reason": "2021年・1,741 市区町村。公開中の都道府県版 (retail-establishments-by-prefecture、表 0004003256) とは集計の範囲が違い、2021年の県の値は 47 県とも一致しない (北海道 36,771 と 31,345)。同じ題名で並べると読み手が取り違える (2026-12-22 に照合)",
+   "recheck": "2 つの事業所数の範囲の違いを題名で書き分けるか、都道府県版を社会・人口統計体系に揃えるかを決めたとき",
    "surveyId": "economic-census-activity",
    "theme": "retail-commerce"
   },

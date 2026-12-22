@@ -313,6 +313,257 @@
         "condition": "非公開 R2 の表 0000010108 の写しを読める環境で、2013・2018・2023 の欠測県と値の理由 (秘匿・該当なし) を特定。最終年が47県そろえば independent、そろわなければ年の古い県版は作らない",
         "command": "npm run estat:expansion-audit"
       }
+    },
+    {
+      "id": "0000010101|A110101",
+      "title": "総人口（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "total-population-male"
+      ],
+      "reason": "既存の県版 total-population-male と同じ量。市区町村版 total-population-male-city の県版追加にはしない",
+      "auditIssues": [
+        "県の完全年が古い",
+        "補完年の県の値を確認",
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A110101 総人口（男）・人・国勢調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A110102",
+      "title": "総人口（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "total-population-female"
+      ],
+      "reason": "既存の県版 total-population-female と同じ量。市区町村版 total-population-female-city の県版追加にはしない",
+      "auditIssues": [
+        "県の完全年が古い",
+        "補完年の県の値を確認",
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A110102 総人口（女）・人・国勢調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A1501",
+      "title": "－1歳人口",
+      "decision": "hold",
+      "reason": "定義ページは『－１歳人口は収集中止』とだけ書き、何を数えたかの定義が無い。収録は 1980〜2005 年で終わっている。内容を説明できない指標は載せない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A1501 は収集中止。蓄積は 1980〜2005 年"
+        }
+      ],
+      "recheck": {
+        "condition": "『－1歳人口』の定義を一次資料で確かめられたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J4206",
+      "title": "全国健康保険協会管掌健康保険1人当たり医療費の地域差指数",
+      "decision": "hold",
+      "reason": "定義は全国を 1 とする指数だが、収録値は全国だけ 1.000 で、県は 2009〜2023 年の全年とも 0.046 や -0.087 など差の形をしている。値の意味を確かめるまで載せない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J4206 は全国を 1 とした指数"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "県の値は 0 の前後、全国は 1.000"
+        }
+      ],
+      "recheck": {
+        "condition": "全国健康保険協会の事業年報で、県の値が『指数 − 1』かどうかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010111|K1104",
+      "title": "消防団・分団数",
+      "decision": "hold",
+      "reason": "消防団数 (K110401) と分団数 (K110402) の合計で、階層の違う 2 つを足した数。内訳の 2 項目を別の指標として載せるので、合計は載せない",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-22",
+          "note": "K1104 消防団・分団数。内訳は K110401 消防団数と K110402 分団数"
+        }
+      ],
+      "recheck": {
+        "condition": "団と分団の合計を使う指標の要望が出たら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3301",
+      "title": "新規学卒者求職者数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 9 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3301 新規学卒者求職者数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 9"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3311",
+      "title": "新規学卒者求人数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 14 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3311 新規学卒者求人数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 14"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3321",
+      "title": "新規学卒者就職者数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 12 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3321 新規学卒者就職者数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 12"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010107|G4101",
+      "title": "重要文化財指定件数",
+      "decision": "merge",
+      "mergeInto": [
+        "important-cultural-property-count"
+      ],
+      "reason": "既存の important-cultural-property-count が、同じ文化庁の指定件数を原典から直接、より新しい時点 (2026-12-01) で載せている。同じ量の指標を増やさない。過去の推移が要るときは、既存の指標に SSDS の 1975〜2024 年を足す案として扱う",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/G",
+          "retrievedAt": "2026-12-22",
+          "note": "G4101・件・1月1日・文化財指定等の件数"
+        },
+        {
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+          "retrievedAt": "2026-12-22",
+          "note": "2024-01-01 の全国 13,437 件・2025-01-01 の 13,498 件が SSDS の 2023・2024 年と一致 (Web アーカイブで確認)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G4102",
+      "title": "史跡名勝天然記念物指定件数",
+      "decision": "merge",
+      "mergeInto": [
+        "historic-site-scenic-natural-monument-count"
+      ],
+      "reason": "既存の historic-site-scenic-natural-monument-count が、同じ文化庁の指定件数を原典から直接、より新しい時点 (2026-12-01) で載せている。同じ量の指標を増やさない。過去の推移が要るときは、既存の指標に SSDS の 1975〜2024 年を足す案として扱う",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/G",
+          "retrievedAt": "2026-12-22",
+          "note": "G4102・件・1月1日・文化財指定等の件数"
+        },
+        {
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+          "retrievedAt": "2026-12-22",
+          "note": "2024-01-01 の全国 3,239 件・2025-01-01 の 3,260 件が SSDS の 2023・2024 年と一致 (Web アーカイブで確認)"
+        }
+      ]
+    },
+    {
+      "id": "0000010111|K1102",
+      "title": "消防職員数",
+      "decision": "hold",
+      "reason": "公開中の fire-department-employees (消防部門職員数、D1203) と題材が重なる。原典が違うので 47 県とも値は一致しないが、差は 2023 年で最大 4.8%、2024 年で最大 4.5% に収まる。ほぼ同じ順位の指標を 2 つ並べない",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-22",
+          "note": "K1102 消防職員・4月1日・消防白書"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010104",
+          "retrievedAt": "2026-12-22",
+          "note": "D1203 の全国 163,802 人 (2023 年) に対し K1102 は 167,861 人"
+        }
+      ],
+      "recheck": {
+        "condition": "消防白書の職員数を使う理由 (消防団員数との同じ原典での比較など) ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
     }
   ],
   "indicatorCandidates": [

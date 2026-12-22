@@ -2,6 +2,2199 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "hobby-participation-rate-pachinko",
+      "pageId": "ranking:hobby-participation-rate-pachinko",
+      "title": "パチンコの行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "31"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "31"
+        },
+        "derived": false,
+        "configHash": "b182534359d91dee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:pachinko-participation-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-pachinko",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:daily-time-use",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "daily-time-use"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-painting",
+      "pageId": "ranking:hobby-participation-rate-painting",
+      "title": "絵画・彫刻の制作の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "23"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "23"
+        },
+        "derived": false,
+        "configHash": "e7eeb46e4c58a68d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-painting",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-photography",
+      "pageId": "ranking:hobby-participation-rate-photography",
+      "title": "写真の撮影・プリントの行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "25"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "25"
+        },
+        "derived": false,
+        "configHash": "5c9fee3c7ce04697"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-photography",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-popular-music",
+      "pageId": "ranking:hobby-participation-rate-popular-music",
+      "title": "ポピュラー音楽鑑賞の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "07"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "07"
+        },
+        "derived": false,
+        "configHash": "a5137f248dd40d9f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hobby-participation-rate-popular-music",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hobby-participation-rate-pottery",
+      "pageId": "ranking:hobby-participation-rate-pottery",
+      "title": "陶芸・工芸の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "24"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "24"
+        },
+        "derived": false,
+        "configHash": "147ad43177e0ab48"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hobby-participation-rate-pottery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hobby-participation-rate-reading",
+      "pageId": "ranking:hobby-participation-rate-reading",
+      "title": "趣味としての読書の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "27"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "27"
+        },
+        "derived": false,
+        "configHash": "3dbc0482da5a15e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:hobby-participation-rate-reading-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-reading",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-sewing",
+      "pageId": "ranking:hobby-participation-rate-sewing",
+      "title": "和裁・洋裁の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "18"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "18"
+        },
+        "derived": false,
+        "configHash": "aaf271ac56d55cff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hobby-participation-rate-sewing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hobby-participation-rate-shogi",
+      "pageId": "ranking:hobby-participation-rate-shogi",
+      "title": "将棋の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "30"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "30"
+        },
+        "derived": false,
+        "configHash": "e460003e37a37999"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-shogi",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-sports-spectating",
+      "pageId": "ranking:hobby-participation-rate-sports-spectating",
+      "title": "スポーツ観覧の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "01"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "01"
+        },
+        "derived": false,
+        "configHash": "50adebd6a2cb9765"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:sports-spectating-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-sports-spectating",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:sports-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "sports-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-tea-ceremony",
+      "pageId": "ranking:hobby-participation-rate-tea-ceremony",
+      "title": "茶道の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "17"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "17"
+        },
+        "derived": false,
+        "configHash": "b67b4d4bddd04cca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:hobby-participation-rate-tea-ceremony-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-tea-ceremony",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-theater",
+      "pageId": "ranking:hobby-participation-rate-theater",
+      "title": "演芸・演劇・舞踊鑑賞の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "03"
+        },
+        "derived": false,
+        "configHash": "d674ecb060c1ea9b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:hobby-participation-rate-theater",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:education-culture",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation",
+        "education-culture"
+      ]
+    },
+    {
+      "metricKey": "hobby-participation-rate-theme-parks",
+      "pageId": "ranking:hobby-participation-rate-theme-parks",
+      "title": "遊園地・動植物園・水族館の行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003456573",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "99000",
+            "cdCat03": "33"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003456573",
+          "cdCat01": "0",
+          "cdCat02": "99000",
+          "cdCat03": "33"
+        },
+        "derived": false,
+        "configHash": "92696b4d1f8b28e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hobby-participation-rate-theme-parks",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hobby-participation-rate-video-games",
       "pageId": "ranking:hobby-participation-rate-video-games",
       "title": "ゲームの行動者率",
@@ -9509,1441 +11702,6 @@
       "themes": [
         "public-assistance"
       ]
-    },
-    {
-      "metricKey": "households-with-65plus-relatives-only",
-      "pageId": "ranking:households-with-65plus-relatives-only",
-      "title": "65歳以上の世帯員のいる親族のみの世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A811101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A811101"
-        },
-        "derived": false,
-        "configHash": "4cdd96a77f99051c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:households-with-65plus-relatives-only",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "households-with-elderly-members",
-      "pageId": "ranking:households-with-elderly-members",
-      "title": "65歳以上の世帯員のいる世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A8111"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A8111"
-        },
-        "derived": false,
-        "configHash": "2935eb8e8a4c88d9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:households-with-elderly-members",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "households-with-non-relatives",
-      "pageId": null,
-      "title": "非親族を含む世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A810104"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065903",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "0",
-            "cdCat02": "2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A810104"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065903",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "d2b37825d92d8d54"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:households-with-non-relatives",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:households-with-non-relatives",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housekeeping-service-consumption-expenditure",
-      "pageId": "ranking:housekeeping-service-consumption-expenditure",
-      "title": "家事代行料消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "040600010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "040600010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "522577556f493166"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housekeeping-service-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housework-avg-time-female",
-      "pageId": "ranking:housework-avg-time-female",
-      "title": "家事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M240200"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M240200"
-        },
-        "derived": false,
-        "configHash": "aa73ac12a76a0c11"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:housework-avg-time-female",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:daily-time-use",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:gender-participation",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "daily-time-use",
-        "gender-participation"
-      ]
-    },
-    {
-      "metricKey": "housework-avg-time-male",
-      "pageId": "ranking:housework-avg-time-male",
-      "title": "家事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M240100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M240100"
-        },
-        "derived": false,
-        "configHash": "2456498d57e0296e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:housework-avg-time-male",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:daily-time-use",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:gender-participation",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "daily-time-use",
-        "gender-participation"
-      ]
-    },
-    {
-      "metricKey": "housework-durables-group-consumption-expenditure",
-      "pageId": "ranking:housework-durables-group-consumption-expenditure",
-      "title": "家事用耐久財消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "040110000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "040110000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "367830806effa833"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housework-durables-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-budget-share-kakei",
-      "pageId": "ranking:housing-budget-share-kakei",
-      "title": "消費支出に占める住居の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0002070003",
-          "filters": {
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0002070003",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city",
-          "axisRatio": {
-            "axis": "cat01",
-            "numeratorCodes": [
-              "102"
-            ],
-            "denominatorCodes": [
-              "059"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "70a61c9e12687f79"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:housing-budget-share-kakei-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:housing-budget-share-kakei",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "housing-charges-consumption-expenditure",
-      "pageId": "ranking:housing-charges-consumption-expenditure",
-      "title": "住宅関係負担費消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100370020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100370020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e739e87512f9738a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-charges-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-cost-all-households",
-      "pageId": "ranking:housing-cost-all-households",
-      "title": "住居費（全世帯）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L320102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L320102"
-        },
-        "derived": false,
-        "configHash": "2f6abb8847c7bde3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:housing-cost-all-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:housing-cost-all-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-demolition-count",
-      "pageId": "ranking:housing-demolition-count",
-      "title": "除却住宅戸数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1901"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1901"
-        },
-        "derived": false,
-        "configHash": "6c360e143de3cee7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-demolition-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-expenditure-multi-person-households-kakei",
-      "pageId": "ranking:housing-expenditure-multi-person-households-kakei",
-      "title": "住居費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L322102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L322102"
-        },
-        "derived": false,
-        "configHash": "e57a34a6091d477d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:housing-expenditure-multi-person-households-kakei",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:housing-expenditure-multi-person-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

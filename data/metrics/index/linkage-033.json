@@ -2,6 +2,454 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "ordinary-households-nearest-elderly-day-service-500-1000m",
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
+      "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2917"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2917"
+        },
+        "derived": false,
+        "configHash": "9b1570f42773e087"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-elderly-day-service-under-250m",
+      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-under-250m",
+      "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2915"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2915"
+        },
+        "derived": false,
+        "configHash": "387705c20dd4b5c1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-elderly-day-service-under-250m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-elderly-day-service-under-250m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-nursery-100-200m",
+      "pageId": "ranking:ordinary-households-nearest-nursery-100-200m",
+      "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2906"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2906"
+        },
+        "derived": false,
+        "configHash": "eecfc8f2ad46aaad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-nursery-100-200m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-nursery-100-200m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-nursery-1000m-plus",
+      "pageId": "ranking:ordinary-households-nearest-nursery-1000m-plus",
+      "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2909"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2909"
+        },
+        "derived": false,
+        "configHash": "07ac05ad810f1a06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-nursery-1000m-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-nursery-1000m-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-nursery-200-500m",
+      "pageId": "ranking:ordinary-households-nearest-nursery-200-500m",
+      "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2907"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2907"
+        },
+        "derived": false,
+        "configHash": "597e98c79c241268"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-nursery-200-500m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-nursery-200-500m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-nursery-500-1000m",
+      "pageId": "ranking:ordinary-households-nearest-nursery-500-1000m",
+      "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2908"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2908"
+        },
+        "derived": false,
+        "configHash": "b1a6d628b7dd1cb3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-nursery-500-1000m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-nursery-500-1000m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-nearest-nursery-under-100m",
+      "pageId": "ranking:ordinary-households-nearest-nursery-under-100m",
+      "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2905"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2905"
+        },
+        "derived": false,
+        "configHash": "f65d65192e6809e2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:ordinary-households-nearest-nursery-under-100m",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:ordinary-households-nearest-nursery-under-100m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-owning-current-site",
+      "pageId": "ranking:ordinary-households-owning-current-site",
+      "title": "現住居敷地所有普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3801"
+        },
+        "derived": false,
+        "configHash": "94a6a567a4849238"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-households-owning-current-site",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-owning-other-dwelling",
+      "pageId": "ranking:ordinary-households-owning-other-dwelling",
+      "title": "現住居以外の住宅所有普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3804"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3804"
+        },
+        "derived": false,
+        "configHash": "cb8a551ec79d3b85"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-households-owning-other-dwelling",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-owning-other-residential-land",
+      "pageId": "ranking:ordinary-households-owning-other-residential-land",
+      "title": "現住居敷地以外の宅地など所有普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3802"
+        },
+        "derived": false,
+        "configHash": "10ed90440422bbd7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-households-owning-other-residential-land",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-owning-other-residential-land-non-owner-occupied",
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
+      "title": "現住居敷地以外の宅地など所有普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380202"
+        },
+        "derived": false,
+        "configHash": "86ba057aeba8a369"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-households-owning-other-residential-land-non-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-households-owning-other-residential-land-owner-occupied",
+      "pageId": "ranking:ordinary-households-owning-other-residential-land-owner-occupied",
+      "title": "現住居敷地以外の宅地など所有普通世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H380201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H380201"
+        },
+        "derived": false,
+        "configHash": "2dbc242101a0b686"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-households-owning-other-residential-land-owner-occupied",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-households-sharing-dwelling",
       "pageId": "ranking:ordinary-households-sharing-dwelling",
       "title": "住宅に同居の普通世帯数",
@@ -4831,468 +5279,6 @@
       "consumers": [
         {
           "pageId": "ranking:other-medicine-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-member-employment-income-worker-households",
-      "pageId": "ranking:other-member-employment-income-worker-households",
-      "title": "他の世帯員の勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L4111013"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L4111013"
-        },
-        "derived": false,
-        "configHash": "574d6c6dd2dba578"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:other-member-employment-income-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:other-member-employment-income-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-member-income-annual-income",
-      "pageId": "ranking:other-member-income-annual-income",
-      "title": "他の世帯員収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L761103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L761103"
-        },
-        "derived": false,
-        "configHash": "0cecfbfe8bb41e21"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:other-member-income-annual-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:other-member-income-annual-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-mens-clothing-consumption-expenditure",
-      "pageId": "ranking:other-mens-clothing-consumption-expenditure",
-      "title": "他の男子用洋服消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050210060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050210060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "258f4858f80a5c63"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-mens-clothing-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-mens-shirt-consumption-expenditure",
-      "pageId": "ranking:other-mens-shirt-consumption-expenditure",
-      "title": "他の男子用シャツ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050310020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050310020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "5f1a2499ab9f3e8e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:other-mens-shirt-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-mens-shirt-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-mens-shirt-consumption-quantity",
-      "pageId": "ranking:other-mens-shirt-consumption-quantity",
-      "title": "他の男子用シャツ購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "050310020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "050310020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "576acd08c2eb4803"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-mens-shirt-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-misc-expense-consumption-expenditure",
-      "pageId": "ranking:other-misc-expense-consumption-expenditure",
-      "title": "他の諸雑費のその他消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100150110",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100150110",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e516de1dcf29f9e2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-misc-expense-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-miscellaneous-group-consumption-expenditure",
-      "pageId": "ranking:other-miscellaneous-group-consumption-expenditure",
-      "title": "他の諸雑費消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100150000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100150000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "860c08d73c356798"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-miscellaneous-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-mushroom-consumption-expenditure",
-      "pageId": "ranking:other-mushroom-consumption-expenditure",
-      "title": "他のきのこ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010513100",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010513100",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "5e3b23d91dbaf0f2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:other-mushroom-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-mushroom-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-mushroom-consumption-quantity",
-      "pageId": "ranking:other-mushroom-consumption-quantity",
-      "title": "他のきのこ消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010513100",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010513100",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "1f81d148353044db"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:other-mushroom-consumption-quantity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-mushroom-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-non-savings-insurance-consumption-expenditure",
-      "pageId": "ranking:other-non-savings-insurance-consumption-expenditure",
-      "title": "他の非貯蓄型保険料消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100150070",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100150070",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "97ba54e0e845e7d3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-non-savings-insurance-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-noodle-dining-consumption-expenditure",
-      "pageId": "ranking:other-noodle-dining-consumption-expenditure",
-      "title": "他の麺類外食消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "011211030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "011211030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "10a71f2bd2c6d874"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:other-noodle-dining-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-noodle-dining-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-noodles-consumption-expenditure",
-      "pageId": "ranking:other-noodles-consumption-expenditure",
-      "title": "他の麺類消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010130070",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010130070",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "d7898620ef32a6e3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:kagawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-noodles-consumption-expenditure",
           "kind": "ranking"
         }
       ],

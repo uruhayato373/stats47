@@ -2,6 +2,344 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-revenue-municipal",
+      "pageId": "ranking:general-revenue-municipal",
+      "title": "一般財源",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D2209"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D2209"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D2209"
+        },
+        "derived": false,
+        "configHash": "2f49e4c6f8f5d309"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:general-revenue-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:general-revenue-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-revenue-ratio-pref-finance",
+      "pageId": "ranking:general-revenue-ratio-pref-finance",
+      "title": "一般財源の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D0140301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D0140301"
+        },
+        "derived": false,
+        "configHash": "329bbdf0b16d1b43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-revenue-ratio-pref-finance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-supermarkets",
+      "pageId": "ranking:general-supermarkets",
+      "title": "総合スーパー数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H610501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H610501"
+        },
+        "derived": false,
+        "configHash": "e2d06ad85d762283"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-supermarkets",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-ward-bed-count",
+      "pageId": "ranking:general-ward-bed-count",
+      "title": "一般病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521150"
+        },
+        "derived": false,
+        "configHash": "63c05f65329ef912"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-ward-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-warehouse-annual-inbound",
+      "pageId": "ranking:general-warehouse-annual-inbound",
+      "title": "普通営業倉庫年間入庫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3713"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3713"
+        },
+        "derived": false,
+        "configHash": "a1a2cd97ff5cc59c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-warehouse-annual-inbound",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geothermal-power-plant-count",
+      "pageId": null,
+      "title": "地熱発電施設数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "ksjDataId": "P03",
+          "ksjVersion": "13"
+        },
+        "fetcherKey": "mlit_ksj",
+        "configHash": "4ea62d6c9c854fc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:geothermal-power-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geriatric-health-facility-assistant-nurse-count",
+      "pageId": "ranking:geriatric-health-facility-assistant-nurse-count",
+      "title": "介護老人保健施設准看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I6502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I6502"
+        },
+        "derived": false,
+        "configHash": "abf57f2c85fd7b5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:geriatric-health-facility-assistant-nurse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geriatric-health-facility-capacity",
+      "pageId": "ranking:geriatric-health-facility-capacity",
+      "title": "介護老人保健施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5512"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020209",
+          "filters": {
+            "cdCat01": "I5512"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5512"
+        },
+        "derived": false,
+        "configHash": "f4fe6b0a9f258661"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:geriatric-health-facility-capacity",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:geriatric-health-facility-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geriatric-health-facility-count",
+      "pageId": "ranking:geriatric-health-facility-count",
+      "title": "介護老人保健施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5511"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020209",
+          "filters": {
+            "cdCat01": "I5511"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5511"
+        },
+        "derived": false,
+        "configHash": "08b419f99050f6c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:geriatric-health-facility-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:geriatric-health-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "geriatric-health-facility-nurse-count",
       "pageId": "ranking:geriatric-health-facility-nurse-count",
       "title": "介護老人保健施設看護師数",
@@ -5504,306 +5842,6 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-finance-insurance-h23",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-finance-insurance-h27",
-      "pageId": null,
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C112210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C112210"
-        },
-        "derived": false,
-        "configHash": "09b944b81b7f340b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-finance-insurance-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-fisheries-h17",
-      "pageId": "ranking:gross-prefectural-product-fisheries-h17",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C110204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C110204"
-        },
-        "derived": false,
-        "configHash": "e8120a65a5fbf19e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-fisheries-h17",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-fisheries-h23",
-      "pageId": "ranking:gross-prefectural-product-fisheries-h23",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C111204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C111204"
-        },
-        "derived": false,
-        "configHash": "1ce66c26709ea435"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-fisheries-h23",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-fisheries-h27",
-      "pageId": null,
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C112204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C112204"
-        },
-        "derived": false,
-        "configHash": "fdd643ff8b33c48c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-fisheries-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-forestry-h23",
-      "pageId": "ranking:gross-prefectural-product-forestry-h23",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C111203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C111203"
-        },
-        "derived": false,
-        "configHash": "b8225efd993fd88a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-forestry-h23",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-forestry-h27",
-      "pageId": null,
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C112203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C112203"
-        },
-        "derived": false,
-        "configHash": "37d2342c784935f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-forestry-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-government-service-producers",
-      "pageId": "ranking:gross-prefectural-product-government-service-producers",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C1103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C1103"
-        },
-        "derived": false,
-        "configHash": "084afacc83f4a937"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-government-service-producers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-government-service-producers-electricity-gas-water",
-      "pageId": "ranking:gross-prefectural-product-government-service-producers-electricity-gas-water",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C110301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C110301"
-        },
-        "derived": false,
-        "configHash": "07ad1b713f212462"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-government-service-producers-electricity-gas-water",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-government-service-producers-public-administration",
-      "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C110303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C110303"
-        },
-        "derived": false,
-        "configHash": "a2c27193f0daaf24"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
           "kind": "ranking"
         }
       ],

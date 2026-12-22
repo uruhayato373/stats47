@@ -2,6 +2,1029 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "population-aged-40-plus",
+      "pageId": null,
+      "title": "40歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1415"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1415"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1415"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "80e4048a0a4438b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-40-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-40-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-40-plus-female",
+      "pageId": null,
+      "title": "40歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141502"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141502"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141502"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "065ea45628623281"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-40-plus-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-40-plus-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-40-plus-male",
+      "pageId": null,
+      "title": "40歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141501"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141501"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141501"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fb14412c953e0e37"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-40-plus-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-40-plus-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-5",
+      "pageId": null,
+      "title": "5歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1403"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1403"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1403"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cdf89453f6173bae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-5",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-5",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-5-female",
+      "pageId": null,
+      "title": "5歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A140302"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A140302"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A140302"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "260b294b7ac203ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-5-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-5-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-5-male",
+      "pageId": null,
+      "title": "5歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A140301"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A140301"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A140301"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bf5e1661ae0ef0dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-5-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-5-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-6-11",
+      "pageId": null,
+      "title": "6～11歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1409"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1409"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1409"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "abfc9a1d255a089e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-6-11",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-6-11",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-6-11-female",
+      "pageId": null,
+      "title": "6～11歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A140902"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A140902"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A140902"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "127faab59ee583b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-6-11-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-6-11-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-6-11-male",
+      "pageId": null,
+      "title": "6～11歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A140901"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A140901"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A140901"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f4a2851d2c2f1f4e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-6-11-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-6-11-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-60-plus",
+      "pageId": null,
+      "title": "60歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1416"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1416"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1416"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "06b8d0dc220a6d47"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-60-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-60-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-60-plus-female",
+      "pageId": null,
+      "title": "60歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141602"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141602"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141602"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "629d5ec4bd05fd6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-60-plus-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-60-plus-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-60-plus-male",
+      "pageId": null,
+      "title": "60歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141601"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141601"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141601"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e89ed4ce3961b771"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-60-plus-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-60-plus-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-aged-65-plus",
       "pageId": null,
       "title": "65歳以上人口",
@@ -81,6 +1104,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A130302"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A130302"
@@ -103,7 +1133,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A130302"
         },
         "ops": {
@@ -123,7 +1153,7 @@
           ]
         },
         "derived": true,
-        "configHash": "2cd254502a3b206b"
+        "configHash": "0aae98c816042ba3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -150,6 +1180,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A130301"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A130301"
@@ -172,7 +1209,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A130301"
         },
         "ops": {
@@ -192,7 +1229,7 @@
           ]
         },
         "derived": true,
-        "configHash": "54f47eee355b1809"
+        "configHash": "7c0ba0f6840f2a51"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -219,6 +1256,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1417"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A1417"
@@ -240,7 +1284,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A1417"
         },
         "ops": {
@@ -271,7 +1315,7 @@
           ]
         },
         "derived": true,
-        "configHash": "45441d14df97fe47"
+        "configHash": "7ea0f9ac30dd7c1f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -298,6 +1342,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141702"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A141702"
@@ -319,7 +1370,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A141702"
         },
         "ops": {
@@ -350,7 +1401,7 @@
           ]
         },
         "derived": true,
-        "configHash": "eb15a9805d037d23"
+        "configHash": "f81ec898a2507e3b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -377,6 +1428,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141701"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A141701"
@@ -398,7 +1456,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A141701"
         },
         "ops": {
@@ -429,7 +1487,7 @@
           ]
         },
         "derived": true,
-        "configHash": "248e93e23b63b219"
+        "configHash": "6dbfb2aa96d6fa01"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -456,6 +1514,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1419"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A1419"
@@ -478,7 +1543,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A1419"
         },
         "ops": {
@@ -498,7 +1563,7 @@
           ]
         },
         "derived": true,
-        "configHash": "140640932f6e70cc"
+        "configHash": "468187ebc29a1784"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -525,6 +1590,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141902"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A141902"
@@ -547,7 +1619,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A141902"
         },
         "ops": {
@@ -567,7 +1639,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6220a9efc130c9d4"
+        "configHash": "a3c7a4e7553c7fec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -594,6 +1666,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141901"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A141901"
@@ -616,7 +1695,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A141901"
         },
         "ops": {
@@ -636,7 +1715,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e86bbdc1de3415ea"
+        "configHash": "33e512a96b603ef2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -663,6 +1742,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1418"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A1418"
@@ -684,7 +1770,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A1418"
         },
         "ops": {
@@ -713,7 +1799,7 @@
           ]
         },
         "derived": true,
-        "configHash": "edd3468288e0a629"
+        "configHash": "e544188ad2c54081"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -894,6 +1980,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1420"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A1420"
@@ -916,7 +2009,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A1420"
         },
         "ops": {
@@ -936,7 +2029,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1224c8787b34d433"
+        "configHash": "371b2690ded5244b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -963,6 +2056,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A142002"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A142002"
@@ -985,7 +2085,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A142002"
         },
         "ops": {
@@ -1005,7 +2105,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3049328417f43b27"
+        "configHash": "175350dc9e99369f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1032,6 +2132,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A142001"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A142001"
@@ -1054,7 +2161,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A142001"
         },
         "ops": {
@@ -1074,7 +2181,7 @@
           ]
         },
         "derived": true,
-        "configHash": "72bd7926f548e091"
+        "configHash": "6eaa5b2e451136b9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1170,6 +2277,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A130102"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A130102"
@@ -1192,7 +2306,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A130102"
         },
         "ops": {
@@ -1212,7 +2326,7 @@
           ]
         },
         "derived": true,
-        "configHash": "0d8dad843ff20347"
+        "configHash": "dcf3107c52c8981f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1239,6 +2353,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A130101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A130101"
@@ -1261,7 +2382,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A130101"
         },
         "ops": {
@@ -1281,7 +2402,7 @@
           ]
         },
         "derived": true,
-        "configHash": "79ae931e8beec289"
+        "configHash": "d4eab126dc3e8ef1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8889,621 +10010,6 @@
       "themes": [
         "local-government-digital"
       ]
-    },
-    {
-      "metricKey": "prefectural-tax-assessed-amount",
-      "pageId": "ranking:prefectural-tax-assessed-amount",
-      "title": "都道府県税徴収決定済額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D430102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D430102"
-        },
-        "derived": false,
-        "configHash": "778799fb155d13b8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prefectural-tax-assessed-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prefectural-tax-collected-amount",
-      "pageId": "ranking:prefectural-tax-collected-amount",
-      "title": "都道府県税収納済額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D430202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D430202"
-        },
-        "derived": false,
-        "configHash": "c53b6e80bc9c7133"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prefectural-tax-collected-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prefecture-designated-cultural-property-count",
-      "pageId": "ranking:prefecture-designated-cultural-property-count",
-      "title": "都道府県指定等文化財件数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/chiho_shitei/todofuken.html"
-        },
-        "fetcherKey": "manual",
-        "configHash": "1e65a9c8b4a13943"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:education-culture",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:prefecture-designated-cultural-property-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:prefecture-designated-cultural-property-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:education-culture",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "education-culture"
-      ]
-    },
-    {
-      "metricKey": "pregnancy-notification-count",
-      "pageId": "ranking:pregnancy-notification-count",
-      "title": "妊娠の届出数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2201"
-        },
-        "derived": false,
-        "configHash": "05f030ec8dc2662f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:pregnancy-notification-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-health-guidance-count-municipality",
-      "pageId": "ranking:prenatal-health-guidance-count-municipality",
-      "title": "妊婦保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I221121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I221121"
-        },
-        "derived": false,
-        "configHash": "b8a520f854daa243"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-health-guidance-count-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-health-guidance-count",
-      "pageId": "ranking:prenatal-postnatal-health-guidance-count",
-      "title": "妊産婦保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2211"
-        },
-        "derived": false,
-        "configHash": "713fee4ba5997694"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-health-guidance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-health-guidance-count-health-center",
-      "pageId": "ranking:prenatal-postnatal-health-guidance-count-health-center",
-      "title": "妊産婦保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I221110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I221110"
-        },
-        "derived": false,
-        "configHash": "88a0d5500b647d53"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-health-guidance-count-health-center",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-health-guidance-count-municipality",
-      "pageId": "ranking:prenatal-postnatal-health-guidance-count-municipality",
-      "title": "妊産婦保健指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I221120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I221120"
-        },
-        "derived": false,
-        "configHash": "175ef3311761008e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-health-guidance-count-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-home-visit-count",
-      "pageId": "ranking:prenatal-postnatal-home-visit-count",
-      "title": "妊産婦訪問指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2221"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2221"
-        },
-        "derived": false,
-        "configHash": "520baede2e97f6cd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-home-visit-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-home-visit-count-health-center",
-      "pageId": "ranking:prenatal-postnatal-home-visit-count-health-center",
-      "title": "妊産婦訪問指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I222110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I222110"
-        },
-        "derived": false,
-        "configHash": "e538b7e1b05f9f3e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-home-visit-count-health-center",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prenatal-postnatal-home-visit-count-municipality",
-      "pageId": "ranking:prenatal-postnatal-home-visit-count-municipality",
-      "title": "妊産婦訪問指導数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I222120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I222120"
-        },
-        "derived": false,
-        "configHash": "8b01a7c0be597423"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prenatal-postnatal-home-visit-count-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prepared-foods-group-consumption-expenditure",
-      "pageId": "ranking:prepared-foods-group-consumption-expenditure",
-      "title": "調理食品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010900000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010900000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "802999ced2a9b579"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:prepared-foods-group-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:prepared-foods-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

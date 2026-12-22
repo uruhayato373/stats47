@@ -762,6 +762,14 @@
       "published": true
     },
     {
+      "id": "ranking:ambulance-vehicle-count",
+      "kind": "ranking",
+      "key": "ambulance-vehicle-count",
+      "title": "救急自動車数",
+      "href": "/ranking/ambulance-vehicle-count",
+      "published": false
+    },
+    {
       "id": "ranking:amusement-industry-employees",
       "kind": "ranking",
       "key": "amusement-industry-employees",
@@ -3704,6 +3712,14 @@
       "title": "教会数",
       "href": "/ranking/church-count",
       "published": true
+    },
+    {
+      "id": "ranking:city-and-ward-count",
+      "kind": "ranking",
+      "key": "city-and-ward-count",
+      "title": "市区数",
+      "href": "/ranking/city-and-ward-count",
+      "published": false
     },
     {
       "id": "ranking:city-gas-consumption-expenditure",

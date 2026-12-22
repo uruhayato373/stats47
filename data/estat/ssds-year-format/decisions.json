@@ -255,6 +255,36 @@
       "survey": "商業統計調査",
       "yearFormat": "calendar",
       "evidence": "2026-12-21 に経済産業省の概況資料で表題「平成19年商業統計調査」(年で呼ぶ) を確認 (https://www.meti.go.jp/statistics/tyo/syougyo/result-2/h19/pdf/gaikyo2.pdf)。期間は 調査日"
+    },
+    {
+      "survey": "消防白書",
+      "yearFormat": "fiscal",
+      "evidence": "定義ページ K (https://www.e-stat.go.jp/koumoku/koumoku_teigi/K、2026-12-22 取得) の注意事項が、消防の項目の年を「平成23年度」「平成24年度」と年度で呼ぶ。期間は 4月1日 (その年度の初日)"
+    },
+    {
+      "survey": "消防年報",
+      "yearFormat": "fiscal",
+      "evidence": "定義ページ K (https://www.e-stat.go.jp/koumoku/koumoku_teigi/K、2026-12-22 取得) の注意事項が、消防の項目の年を「平成23年度」「平成24年度」と年度で呼ぶ。期間は 4月1日 (その年度の初日)"
+    },
+    {
+      "survey": "救急・救助の現況",
+      "yearFormat": "fiscal",
+      "evidence": "期間は 4月1日 で、年度の初日。同じ消防庁の 4月1日 時点の項目 (消防白書・消防年報) を定義ページ K (https://www.e-stat.go.jp/koumoku/koumoku_teigi/K、2026-12-22 取得) が年度で呼ぶのに合わせる。救急自動車数そのものに年度の注記は無く、消防白書・消防年報より根拠は弱い。暦年計の項目 (救急出動件数など) は期間で暦年に決まるので、この行の影響を受けない"
+    },
+    {
+      "survey": "新規学卒者（高校・中学）の職業紹介状況",
+      "yearFormat": "fiscal",
+      "evidence": "SSDS の 2008 年の高校の求人 323,000 人・求職 175,684 人が、厚生労働省の平成21年3月卒の値と一致し、2014 年分まで同じ対応 (https://www.mhlw.go.jp/content/11800000/001228700.pdf、2026-12-22 取得)。卒業年の前年を年とするので年度"
+    },
+    {
+      "survey": "文化財指定等の件数",
+      "yearFormat": "fiscal",
+      "evidence": "期間は 1月1日。SSDS の 2023 年の重要文化財 13,437 件・史跡等 3,239 件は文化庁の 2024年1月1日 現在、2024 年の 13,498 件・3,260 件は 2025年1月1日 現在の値と一致 (https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html の Web アーカイブ、2026-12-22 取得)。年度の中の 1月1日 を、その年度の値として収録している"
+    },
+    {
+      "survey": "全国地方公共団体コード",
+      "yearFormat": "fiscal",
+      "evidence": "期間は 4月1日 で、年度の初日。SSDS の 2005 年の全国計 2,418 は 2005年4月1日 の市町村 2,395 と特別区 23 の計、2006 年の 1,843 は 1,820 と 23 の計に当たる (2026-12-22 に収録値を確認。市町村数の内訳は一般に知られた値で、一次資料の取得はしていない)"
     }
   ],
   "itemOverrides": [
@@ -408,52 +438,12 @@
   ],
   "undetermined": [
     {
-      "key": "fire-department-branch-count-per-100-km2",
-      "reason": "K1104 期間「4月1日」(消防白書) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-department-count-per-100-km2",
-      "reason": "K1101 期間「4月1日」(消防白書) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-department-emergency-car-count-per-100k",
-      "reason": "K1209 期間「4月1日」(救急・救助の現況) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-department-member-count-per-100-thousand-people",
-      "reason": "K1103 期間「4月1日」(消防年報) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-department-pump-car-count-per-100-thousand-people",
-      "reason": "K1106 期間「4月1日」(消防年報) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-department-water-count-per-100-thousand-people",
-      "reason": "K1107 期間「4月1日」(消防年報) は年度か暦年か決まらない"
-    },
-    {
-      "key": "fire-related-personnel-count-per-100k",
-      "reason": "K1103 期間「4月1日」(消防年報) は年度か暦年か決まらない、K1105 期間「4月1日」(消防白書) は年度か暦年か決まらない"
-    },
-    {
-      "key": "high-school-new-graduates-employment-rate",
-      "reason": "F3322 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない、F3302 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない"
-    },
-    {
-      "key": "high-school-new-graduates-job-opening-ratio",
-      "reason": "F3312 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない、F3302 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない"
-    },
-    {
       "key": "kindergarten-education-diffusion-rate",
       "reason": "指標 #E0910101 が指標計算式のページに無い"
     },
     {
       "key": "maximum-snow-depth",
       "reason": "B4110 期間「寒候期」(調査名なし) は年度か暦年か決まらない"
-    },
-    {
-      "key": "municipality-count",
-      "reason": "D110101 期間「4月1日」(全国地方公共団体コード) は年度か暦年か決まらない"
     },
     {
       "key": "number-of-individual-fishery-management",

@@ -458,6 +458,14 @@
       "published": true
     },
     {
+      "id": "ranking:fire-cistern-count",
+      "kind": "ranking",
+      "key": "fire-cistern-count",
+      "title": "防火水槽数",
+      "href": "/ranking/fire-cistern-count",
+      "published": false
+    },
+    {
       "id": "ranking:fire-damage-amount",
       "kind": "ranking",
       "key": "fire-damage-amount",
@@ -616,6 +624,14 @@
       "title": "火災・地震保険料消費支出額",
       "href": "/ranking/fire-earthquake-insurance-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:fire-hydrant-count",
+      "kind": "ranking",
+      "key": "fire-hydrant-count",
+      "title": "消火栓数",
+      "href": "/ranking/fire-hydrant-count",
+      "published": false
     },
     {
       "id": "ranking:fire-incident-count",
@@ -802,6 +818,14 @@
       "published": false
     },
     {
+      "id": "ranking:fire-pump-vehicle-count",
+      "kind": "ranking",
+      "key": "fire-pump-vehicle-count",
+      "title": "消防ポンプ自動車等現有数",
+      "href": "/ranking/fire-pump-vehicle-count",
+      "published": false
+    },
+    {
       "id": "ranking:fire-related-personnel-count-per-100k",
       "kind": "ranking",
       "key": "fire-related-personnel-count-per-100k",
@@ -816,6 +840,30 @@
       "title": "消防費",
       "href": "/ranking/fire-service-expense-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:fire-service-officers",
+      "kind": "ranking",
+      "key": "fire-service-officers",
+      "title": "消防吏員数",
+      "href": "/ranking/fire-service-officers",
+      "published": false
+    },
+    {
+      "id": "ranking:fire-station-count",
+      "kind": "ranking",
+      "key": "fire-station-count",
+      "title": "消防本部・署数",
+      "href": "/ranking/fire-station-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fire-water-source-count",
+      "kind": "ranking",
+      "key": "fire-water-source-count",
+      "title": "消防水利数",
+      "href": "/ranking/fire-water-source-count",
+      "published": false
     },
     {
       "id": "ranking:firefighting-expenditure-ratio-pref-municipal",
@@ -2496,6 +2544,14 @@
       "title": "炊事用ガス器具消費支出額",
       "href": "/ranking/gas-cooking-appliance-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:gas-station-count",
+      "kind": "ranking",
+      "key": "gas-station-count",
+      "title": "給油所数",
+      "href": "/ranking/gas-station-count",
+      "published": false
     },
     {
       "id": "ranking:gas-station-count-per-100km",
@@ -5858,6 +5914,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-new-graduates-employed",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-employed",
+      "title": "新規学卒者就職者数",
+      "href": "/ranking/high-school-new-graduates-employed",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-new-graduates-employment-rate",
       "kind": "ranking",
       "key": "high-school-new-graduates-employment-rate",
@@ -5872,6 +5936,22 @@
       "title": "高等学校新規卒業者の求人倍率",
       "href": "/ranking/high-school-new-graduates-job-opening-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-new-graduates-job-openings",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-job-openings",
+      "title": "新規学卒者求人数",
+      "href": "/ranking/high-school-new-graduates-job-openings",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-new-graduates-job-seekers",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-job-seekers",
+      "title": "新規学卒者求職者数",
+      "href": "/ranking/high-school-new-graduates-job-seekers",
+      "published": false
     },
     {
       "id": "ranking:high-school-part-time-course-education-cost-per-student",

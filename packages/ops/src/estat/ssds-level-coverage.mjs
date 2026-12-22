@@ -122,3 +122,14 @@ export function compareWithBaseline(gaps, baselineKeys) {
 export function prefPairToCityMetric(gaps) {
   return new Map(gaps.filter((g) => !g.duplicateOf).map((g) => [pairOf(g.prefStatsDataId, g.prefCat01), g.key]));
 }
+
+/**
+ * 県版の追加候補について、県の表の最新年が指標の終わりの年に届かないときの指摘を返す (届いていれば null)。
+ * 終わりの年を補助の出典 (supplementalSources) が受け持つ指標は、県の表が古いのではなく、
+ * 補助の表に県の値があるかを確かめる必要がある (2025 年国勢調査の 86 件を「県の完全年が古い」と誤って止めていた)。
+ */
+export function prefectureYearIssue(latestFull, metric) {
+  if (Number(latestFull) >= metric.years.to) return null;
+  const supplemented = (metric.supplementalSources ?? []).some((s) => s.years.includes(metric.years.to));
+  return supplemented ? "補完年の県の値を確認" : "県の完全年が古い";
+}

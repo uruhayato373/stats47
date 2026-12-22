@@ -176,10 +176,12 @@ test("判定: 年度で呼ぶ調査 (学校基本調査・学校保健統計調�
 });
 
 test("判定: 期間が年度でも暦年でもなく、調査の呼び方も確かめられていない項目は決めない", () => {
-  // 消防白書 (4月1日) は「令和7年版」と刊行の年で呼ぶだけで、値の年の呼び方が決まらない
-  const verdict = decide("0000010111", "K1104");
+  // 最深積雪の期間「寒候期」は年をまたぎ、定義ページに調査名も無いので、値の年の呼び方が決まらない
+  const verdict = decide("0000010102", "B4110");
   assert.equal(verdict.yearFormat, null);
-  assert.match(verdict.reason, /4月1日/);
+  assert.match(verdict.reason, /寒候期/);
+  // 消防白書 (4月1日) は、定義ページの注意事項が「平成23年度」と呼ぶことを 2026-12-22 に確かめたので年度に決まる
+  assert.equal(decide("0000010111", "K1104").yearFormat, "fiscal");
   // 軽自動車数 (7月1日) は期間では決まらないが、市町村税課税状況等の調の表題が「令和６年度」なので年度に決まる
   assert.equal(decide("0000010108", "H7207").yearFormat, "fiscal");
   const unnamed = buildRules({ ...decisions, surveyNaming: decisions.surveyNaming.filter((row) => row.survey !== "市町村税課税状況等の調") });
@@ -230,7 +232,7 @@ test("判定: 定義ページの期間が誤っている項目は、理由付き
 
 test("判定: 複数の符号から計算する指標は、全部の符号で決める", () => {
   assert.equal(decide("0000010101", ["A811105", "A1303"]).yearFormat, "calendar");
-  assert.equal(decide("0000010101", ["A1101", "K1104"]).yearFormat, null);
+  assert.equal(decide("0000010101", ["A1101", "B4110"]).yearFormat, null);
 });
 
 const METRICS = [
@@ -268,12 +270,12 @@ test("検査: 逆向きの誤り (年度の指標を暦年にする) と yearFor
 });
 
 test("検査: 判定できない指標は、理由付きの一覧に無ければ落とす (どちらかへ黙って倒さない)", () => {
-  const metrics = [...METRICS, { key: "fire-brigade-count", statsDataId: "0000010111", cdCat01: "K1104", yearFormat: "calendar" }];
-  assert.deepEqual(checkSsdsYearFormats(metrics, index, NO_UNDETERMINED).errors.map((error) => [error.code, error.key]), [["UNDETERMINED_UNLISTED", "fire-brigade-count"]]);
-  const listed = { ...decisions, undetermined: [{ key: "fire-brigade-count", reason: "期間「4月1日」は年度か暦年か決まらない" }] };
+  const metrics = [...METRICS, { key: "snow-depth-probe", statsDataId: "0000010102", cdCat01: "B4110", yearFormat: "calendar" }];
+  assert.deepEqual(checkSsdsYearFormats(metrics, index, NO_UNDETERMINED).errors.map((error) => [error.code, error.key]), [["UNDETERMINED_UNLISTED", "snow-depth-probe"]]);
+  const listed = { ...decisions, undetermined: [{ key: "snow-depth-probe", reason: "期間「寒候期」は年度か暦年か決まらない" }] };
   const result = checkSsdsYearFormats(metrics, index, listed);
   assert.deepEqual(result.errors, []);
-  assert.deepEqual(result.undetermined.map((row) => row.key), ["fire-brigade-count"]);
+  assert.deepEqual(result.undetermined.map((row) => row.key), ["snow-depth-probe"]);
 });
 
 test("検査: 一覧は縮小専用。決まるようになった指標・消えた指標・上限超えを落とす", () => {
@@ -281,8 +283,8 @@ test("検査: 一覧は縮小専用。決まるようになった指標・消え
   assert.deepEqual(checkSsdsYearFormats(METRICS, index, stale).errors.map((error) => [error.code, error.key]), [["STALE_UNDETERMINED", "total-population"]]);
   const unknown = { ...decisions, undetermined: [{ key: "no-such-metric", reason: "消えた指標" }] };
   assert.deepEqual(checkSsdsYearFormats(METRICS, index, unknown).errors.map((error) => [error.code, error.key]), [["UNKNOWN_KEY", "no-such-metric"]]);
-  const metrics = [...METRICS, { key: "fire-brigade-count", statsDataId: "0000010111", cdCat01: "K1104", yearFormat: "calendar" }];
-  const listed = { ...decisions, undetermined: [{ key: "fire-brigade-count", reason: "期間「4月1日」は年度か暦年か決まらない" }] };
+  const metrics = [...METRICS, { key: "snow-depth-probe", statsDataId: "0000010102", cdCat01: "B4110", yearFormat: "calendar" }];
+  const listed = { ...decisions, undetermined: [{ key: "snow-depth-probe", reason: "期間「寒候期」は年度か暦年か決まらない" }] };
   assert.deepEqual(checkSsdsYearFormats(metrics, index, listed, { ceiling: 0 }).errors.map((error) => error.code), ["OVER_CEILING"]);
 });
 
@@ -322,11 +324,11 @@ test("生成器: 年の区切りを固定の fiscal ではなく、出典の期�
 test("生成器: 年の区切りが決まらない指標は書かずに止まる", () => {
   const result = runGenerator([
     spec({ statsDataId: "0000010101", cdCat01: "A1101", key: "zz-year-format-probe-census", title: "年の区切りの検査用の指標その一" }),
-    spec({ statsDataId: "0000010111", cdCat01: "K1104", key: "zz-year-format-probe-unknown", title: "年の区切りの検査用の指標その三" }),
+    spec({ statsDataId: "0000010102", cdCat01: "B4110", key: "zz-year-format-probe-unknown", title: "年の区切りの検査用の指標その三" }),
   ]);
   assert.equal(result.status, 1);
   assert.equal(yearFormatOf(result.stdout, "zz-year-format-probe-unknown"), null);
-  assert.match(result.stdout + result.stderr, /zz-year-format-probe-unknown[\s\S]*4月1日/);
+  assert.match(result.stdout + result.stderr, /zz-year-format-probe-unknown[\s\S]*寒候期/);
   // 決まる指標まで巻き添えで止めない
   assert.equal(yearFormatOf(result.stdout, "zz-year-format-probe-census"), "calendar");
 });

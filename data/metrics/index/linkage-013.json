@@ -2,6 +2,84 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employees-non-agriculture",
+      "pageId": "ranking:employees-non-agriculture",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220705"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220705"
+        },
+        "derived": false,
+        "configHash": "203b924b60790620"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employees-non-agriculture",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:employees-non-agriculture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-non-agriculture-excl-public",
+      "pageId": "ranking:employees-non-agriculture-excl-public",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220706"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220706"
+        },
+        "derived": false,
+        "configHash": "c912d05408e84b57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employees-non-agriculture-excl-public",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:employees-non-agriculture-excl-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-other-services",
       "pageId": "ranking:employees-other-services",
       "title": "従業者数",
@@ -6301,80 +6379,6 @@
       "consumers": [
         {
           "pageId": "ranking:establishments-private-size-100-299",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "establishments-private-size-300plus",
-      "pageId": "ranking:establishments-private-size-300plus",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210807"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210807"
-        },
-        "derived": false,
-        "configHash": "d1760c958f8af7f6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:establishments-private-size-300plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "establishments-professional-scientific-technical",
-      "pageId": "ranking:establishments-professional-scientific-technical",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210718"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210718"
-        },
-        "derived": false,
-        "configHash": "6ebc4892afc0d8d5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:establishments-professional-scientific-technical",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:establishments-professional-scientific-technical",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-agriculture-upto2005",
+      "pageId": "ranking:employed-persons-agriculture-upto2005",
+      "title": "就業者数（農業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2315"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2315"
+        },
+        "derived": false,
+        "configHash": "0febc0703377ba0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-agriculture-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-by-workplace-agriculture-upto2005",
+      "pageId": "ranking:employed-persons-by-workplace-agriculture-upto2005",
+      "title": "従業地による就業者数（農業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F280115"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F280115"
+        },
+        "derived": false,
+        "configHash": "e70e726261d093b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-by-workplace-agriculture-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-by-workplace-compound-services-upto2005",
       "pageId": "ranking:employed-persons-by-workplace-compound-services-upto2005",
       "title": "従業地による就業者数（複合サービス事業）",
@@ -4019,84 +4089,6 @@
       "consumers": [
         {
           "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-non-agriculture",
-      "pageId": "ranking:employees-non-agriculture",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220705"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220705"
-        },
-        "derived": false,
-        "configHash": "203b924b60790620"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-non-agriculture",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-non-agriculture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-non-agriculture-excl-public",
-      "pageId": "ranking:employees-non-agriculture-excl-public",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220706"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220706"
-        },
-        "derived": false,
-        "configHash": "c912d05408e84b57"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-non-agriculture-excl-public",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-non-agriculture-excl-public",
           "kind": "ranking"
         }
       ],

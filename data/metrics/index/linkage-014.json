@@ -2,6 +2,80 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "establishments-private-size-300plus",
+      "pageId": "ranking:establishments-private-size-300plus",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210807"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210807"
+        },
+        "derived": false,
+        "configHash": "d1760c958f8af7f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:establishments-private-size-300plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "establishments-professional-scientific-technical",
+      "pageId": "ranking:establishments-professional-scientific-technical",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210718"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210718"
+        },
+        "derived": false,
+        "configHash": "6ebc4892afc0d8d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:establishments-professional-scientific-technical",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:establishments-professional-scientific-technical",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "establishments-public-administration-other",
       "pageId": "ranking:establishments-public-administration-other",
       "title": "事業所数",
@@ -5183,6 +5257,41 @@
       "themes": []
     },
     {
+      "metricKey": "fire-cistern-count",
+      "pageId": null,
+      "title": "防火水槽数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K1109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K1109"
+        },
+        "derived": false,
+        "configHash": "e6c80e7943a9e4e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-cistern-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-damage-amount",
       "pageId": "ranking:fire-damage-amount",
       "title": "火災損害額",
@@ -7235,6 +7344,41 @@
       ]
     },
     {
+      "metricKey": "fire-hydrant-count",
+      "pageId": null,
+      "title": "消火栓数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K1108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K1108"
+        },
+        "derived": false,
+        "configHash": "0a8d0de80d559033"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-hydrant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-incident-count",
       "pageId": "ranking:fire-incident-count",
       "title": "出火件数",
@@ -7530,144 +7674,6 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-claims-received-per-1000-households-alt",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-insurance-housing-general-claims-paid-amount",
-      "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount",
-      "title": "火災保険住宅物件・一般物件保険金支払金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2216"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2216"
-        },
-        "derived": false,
-        "configHash": "953bb33f4dae4660"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-insurance-housing-general-claims-paid-amount-1-year",
-      "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount-1-year",
-      "title": "火災保険住宅物件・一般物件保険金支払金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2208"
-        },
-        "derived": false,
-        "configHash": "f470bc8a2854b619"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount-1-year",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-insurance-housing-general-claims-paid-count",
-      "pageId": "ranking:fire-insurance-housing-general-claims-paid-count",
-      "title": "火災保険住宅物件・一般物件保険金支払件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2214"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2214"
-        },
-        "derived": false,
-        "configHash": "065a9e556b836696"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-insurance-housing-general-claims-paid-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-insurance-housing-general-claims-paid-count-1-year",
-      "pageId": "ranking:fire-insurance-housing-general-claims-paid-count-1-year",
-      "title": "火災保険住宅物件・一般物件保険金支払件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2206"
-        },
-        "derived": false,
-        "configHash": "e96f69641e1819c7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-insurance-housing-general-claims-paid-count-1-year",
           "kind": "ranking"
         }
       ],

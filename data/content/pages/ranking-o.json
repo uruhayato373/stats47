@@ -13874,6 +13874,14 @@
       "published": true
     },
     {
+      "id": "ranking:town-and-village-count",
+      "kind": "ranking",
+      "key": "town-and-village-count",
+      "title": "町村数",
+      "href": "/ranking/town-and-village-count",
+      "published": false
+    },
+    {
       "id": "ranking:toys-group-consumption-expenditure",
       "kind": "ranking",
       "key": "toys-group-consumption-expenditure",
@@ -15863,6 +15871,30 @@
       "key": "volunteer-activity-international-cooperation-15plus",
       "title": "国際協力に関係したボランティア活動行動者率",
       "href": "/ranking/volunteer-activity-international-cooperation-15plus",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-fire-corps-branch-count",
+      "kind": "ranking",
+      "key": "volunteer-fire-corps-branch-count",
+      "title": "消防分団数",
+      "href": "/ranking/volunteer-fire-corps-branch-count",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-fire-corps-count",
+      "kind": "ranking",
+      "key": "volunteer-fire-corps-count",
+      "title": "消防団数",
+      "href": "/ranking/volunteer-fire-corps-count",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-firefighters",
+      "kind": "ranking",
+      "key": "volunteer-firefighters",
+      "title": "消防団員数",
+      "href": "/ranking/volunteer-firefighters",
       "published": false
     },
     {

@@ -100,6 +100,7 @@ import { ambulanceTransportedModerate } from "../../../data/metrics/ambulance-tr
 import { ambulanceTransportedOther } from "../../../data/metrics/ambulance-transported-other";
 import { ambulanceTransportedPersons } from "../../../data/metrics/ambulance-transported-persons";
 import { ambulanceTransportedSevere } from "../../../data/metrics/ambulance-transported-severe";
+import { ambulanceVehicleCount } from "../../../data/metrics/ambulance-vehicle-count";
 import { amusementIndustryEmployees } from "../../../data/metrics/amusement-industry-employees";
 import { amusementIndustryEstablishments } from "../../../data/metrics/amusement-industry-establishments";
 import { amusementIndustryNetValueAdded } from "../../../data/metrics/amusement-industry-net-value-added";
@@ -468,6 +469,7 @@ import { christianBelieversCount } from "../../../data/metrics/christian-believe
 import { chuhaiConsumptionExpenditure } from "../../../data/metrics/chuhai-consumption-expenditure";
 import { chuhaiConsumptionQuantity } from "../../../data/metrics/chuhai-consumption-quantity";
 import { churchCount } from "../../../data/metrics/church-count";
+import { cityAndWardCount } from "../../../data/metrics/city-and-ward-count";
 import { cityGasConsumptionExpenditure } from "../../../data/metrics/city-gas-consumption-expenditure";
 import { cityGasMeterCount } from "../../../data/metrics/city-gas-meter-count";
 import { cityGasMeters } from "../../../data/metrics/city-gas-meters";
@@ -1472,6 +1474,7 @@ import { financialLiteracyCorrectRate } from "../../../data/metrics/financial-li
 import { fireAffectedHouseholds } from "../../../data/metrics/fire-affected-households";
 import { fireAffectedPersonsCount } from "../../../data/metrics/fire-affected-persons-count";
 import { fireCasualties } from "../../../data/metrics/fire-casualties";
+import { fireCisternCount } from "../../../data/metrics/fire-cistern-count";
 import { fireDamageAmount } from "../../../data/metrics/fire-damage-amount";
 import { fireDamageCasualtiesPerAccident } from "../../../data/metrics/fire-damage-casualties-per-accident";
 import { fireDamageCasualtiesPerPopulation } from "../../../data/metrics/fire-damage-casualties-per-population";
@@ -1492,6 +1495,7 @@ import { fireDispatchForBuildingFireCountPer100k } from "../../../data/metrics/f
 import { fireDispatchPersonnelFire } from "../../../data/metrics/fire-dispatch-personnel-fire";
 import { fireDispatchPersonnelTotal } from "../../../data/metrics/fire-dispatch-personnel-total";
 import { fireEarthquakeInsuranceConsumptionExpenditure } from "../../../data/metrics/fire-earthquake-insurance-consumption-expenditure";
+import { fireHydrantCount } from "../../../data/metrics/fire-hydrant-count";
 import { fireIncidentCount } from "../../../data/metrics/fire-incident-count";
 import { fireInsuranceAmountReceivedPerContractAlt } from "../../../data/metrics/fire-insurance-amount-received-per-contract-alt";
 import { fireInsuranceAmountReceivedPerContract } from "../../../data/metrics/fire-insurance-amount-received-per-contract";
@@ -1515,8 +1519,12 @@ import { fireInsuranceNewContractInsuredAmount } from "../../../data/metrics/fir
 import { fireInsuranceNewContractsPer1000HouseholdsAlt } from "../../../data/metrics/fire-insurance-new-contracts-per-1000-households-alt";
 import { fireInsuranceNewContractsPer1000Households } from "../../../data/metrics/fire-insurance-new-contracts-per-1000-households";
 import { fireInsuranceNewContracts } from "../../../data/metrics/fire-insurance-new-contracts";
+import { firePumpVehicleCount } from "../../../data/metrics/fire-pump-vehicle-count";
 import { fireRelatedPersonnelCountPer100k } from "../../../data/metrics/fire-related-personnel-count-per-100k";
 import { fireServiceExpenseMunicipal } from "../../../data/metrics/fire-service-expense-municipal";
+import { fireServiceOfficers } from "../../../data/metrics/fire-service-officers";
+import { fireStationCount } from "../../../data/metrics/fire-station-count";
+import { fireWaterSourceCount } from "../../../data/metrics/fire-water-source-count";
 import { firefightingExpenditureRatioPrefMunicipal } from "../../../data/metrics/firefighting-expenditure-ratio-pref-municipal";
 import { firefightingExpensesPrefecture } from "../../../data/metrics/firefighting-expenses-prefecture";
 import { fireproofWoodenDwellings } from "../../../data/metrics/fireproof-wooden-dwellings";
@@ -1728,6 +1736,7 @@ import { gardeningSuppliesConsumptionExpenditure } from "../../../data/metrics/g
 import { gasConsumptionExpenditure } from "../../../data/metrics/gas-consumption-expenditure";
 import { gasCookingApplianceConsumptionExpenditure } from "../../../data/metrics/gas-cooking-appliance-consumption-expenditure";
 import { gasStationCountPer100km } from "../../../data/metrics/gas-station-count-per-100km";
+import { gasStationCount } from "../../../data/metrics/gas-station-count";
 import { gasolineConsumptionExpenditure } from "../../../data/metrics/gasoline-consumption-expenditure";
 import { gasolineConsumptionQuantity } from "../../../data/metrics/gasoline-consumption-quantity";
 import { gasolineSalesVolume } from "../../../data/metrics/gasoline-sales-volume";
@@ -2147,8 +2156,11 @@ import { highSchoolGraduatesJobRatio } from "../../../data/metrics/high-school-g
 import { highSchoolGraduatesOutOfPrefectureJobRatio } from "../../../data/metrics/high-school-graduates-out-of-prefecture-job-ratio";
 import { highSchoolGraduatesWishingToAdvanceNewGraduates } from "../../../data/metrics/high-school-graduates-wishing-to-advance-new-graduates";
 import { highSchoolGraduates } from "../../../data/metrics/high-school-graduates";
+import { highSchoolNewGraduatesEmployed } from "../../../data/metrics/high-school-new-graduates-employed";
 import { highSchoolNewGraduatesEmploymentRate } from "../../../data/metrics/high-school-new-graduates-employment-rate";
 import { highSchoolNewGraduatesJobOpeningRatio } from "../../../data/metrics/high-school-new-graduates-job-opening-ratio";
+import { highSchoolNewGraduatesJobOpenings } from "../../../data/metrics/high-school-new-graduates-job-openings";
+import { highSchoolNewGraduatesJobSeekers } from "../../../data/metrics/high-school-new-graduates-job-seekers";
 import { highSchoolPartTimeCourseEducationCostPerStudent } from "../../../data/metrics/high-school-part-time-course-education-cost-per-student";
 import { highSchoolStudentsCorrespondence } from "../../../data/metrics/high-school-students-correspondence";
 import { highSchoolStudentsDaytimeCourse } from "../../../data/metrics/high-school-students-daytime-course";
@@ -4979,6 +4991,7 @@ import { totalRevenuePrefecture } from "../../../data/metrics/total-revenue-pref
 import { totalWasteSelfTreated } from "../../../data/metrics/total-waste-self-treated";
 import { tourismResourceCount } from "../../../data/metrics/tourism-resource-count";
 import { towelConsumptionExpenditure } from "../../../data/metrics/towel-consumption-expenditure";
+import { townAndVillageCount } from "../../../data/metrics/town-and-village-count";
 import { toysGroupConsumptionExpenditure } from "../../../data/metrics/toys-group-consumption-expenditure";
 import { trademarkApplicationCount } from "../../../data/metrics/trademark-application-count";
 import { trademarkRegistrationCount } from "../../../data/metrics/trademark-registration-count";
@@ -5228,6 +5241,9 @@ import { voluntaryCarInsuranceRateVehicle } from "../../../data/metrics/voluntar
 import { volunteerActivityAnnualParticipationRate10plus } from "../../../data/metrics/volunteer-activity-annual-participation-rate-10plus";
 import { volunteerActivityAnnualParticipationRate15plus } from "../../../data/metrics/volunteer-activity-annual-participation-rate-15plus";
 import { volunteerActivityInternationalCooperation15plus } from "../../../data/metrics/volunteer-activity-international-cooperation-15plus";
+import { volunteerFireCorpsBranchCount } from "../../../data/metrics/volunteer-fire-corps-branch-count";
+import { volunteerFireCorpsCount } from "../../../data/metrics/volunteer-fire-corps-count";
+import { volunteerFirefighters } from "../../../data/metrics/volunteer-firefighters";
 import { voterListRegistrants } from "../../../data/metrics/voter-list-registrants";
 import { voterTurnoutCityAssembly } from "../../../data/metrics/voter-turnout-city-assembly";
 import { voterTurnoutCouncilDistrict } from "../../../data/metrics/voter-turnout-council-district";
@@ -5474,6 +5490,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "ambulance-transported-other": ambulanceTransportedOther,
   "ambulance-transported-persons": ambulanceTransportedPersons,
   "ambulance-transported-severe": ambulanceTransportedSevere,
+  "ambulance-vehicle-count": ambulanceVehicleCount,
   "amusement-industry-employees": amusementIndustryEmployees,
   "amusement-industry-establishments": amusementIndustryEstablishments,
   "amusement-industry-net-value-added": amusementIndustryNetValueAdded,
@@ -5842,6 +5859,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "chuhai-consumption-expenditure": chuhaiConsumptionExpenditure,
   "chuhai-consumption-quantity": chuhaiConsumptionQuantity,
   "church-count": churchCount,
+  "city-and-ward-count": cityAndWardCount,
   "city-gas-consumption-expenditure": cityGasConsumptionExpenditure,
   "city-gas-meter-count": cityGasMeterCount,
   "city-gas-meters": cityGasMeters,
@@ -6846,6 +6864,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "fire-affected-households": fireAffectedHouseholds,
   "fire-affected-persons-count": fireAffectedPersonsCount,
   "fire-casualties": fireCasualties,
+  "fire-cistern-count": fireCisternCount,
   "fire-damage-amount": fireDamageAmount,
   "fire-damage-casualties-per-accident": fireDamageCasualtiesPerAccident,
   "fire-damage-casualties-per-population": fireDamageCasualtiesPerPopulation,
@@ -6866,6 +6885,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "fire-dispatch-personnel-fire": fireDispatchPersonnelFire,
   "fire-dispatch-personnel-total": fireDispatchPersonnelTotal,
   "fire-earthquake-insurance-consumption-expenditure": fireEarthquakeInsuranceConsumptionExpenditure,
+  "fire-hydrant-count": fireHydrantCount,
   "fire-incident-count": fireIncidentCount,
   "fire-insurance-amount-received-per-contract-alt": fireInsuranceAmountReceivedPerContractAlt,
   "fire-insurance-amount-received-per-contract": fireInsuranceAmountReceivedPerContract,
@@ -6889,8 +6909,12 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "fire-insurance-new-contracts-per-1000-households-alt": fireInsuranceNewContractsPer1000HouseholdsAlt,
   "fire-insurance-new-contracts-per-1000-households": fireInsuranceNewContractsPer1000Households,
   "fire-insurance-new-contracts": fireInsuranceNewContracts,
+  "fire-pump-vehicle-count": firePumpVehicleCount,
   "fire-related-personnel-count-per-100k": fireRelatedPersonnelCountPer100k,
   "fire-service-expense-municipal": fireServiceExpenseMunicipal,
+  "fire-service-officers": fireServiceOfficers,
+  "fire-station-count": fireStationCount,
+  "fire-water-source-count": fireWaterSourceCount,
   "firefighting-expenditure-ratio-pref-municipal": firefightingExpenditureRatioPrefMunicipal,
   "firefighting-expenses-prefecture": firefightingExpensesPrefecture,
   "fireproof-wooden-dwellings": fireproofWoodenDwellings,
@@ -7102,6 +7126,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "gas-consumption-expenditure": gasConsumptionExpenditure,
   "gas-cooking-appliance-consumption-expenditure": gasCookingApplianceConsumptionExpenditure,
   "gas-station-count-per-100km": gasStationCountPer100km,
+  "gas-station-count": gasStationCount,
   "gasoline-consumption-expenditure": gasolineConsumptionExpenditure,
   "gasoline-consumption-quantity": gasolineConsumptionQuantity,
   "gasoline-sales-volume": gasolineSalesVolume,
@@ -7521,8 +7546,11 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "high-school-graduates-out-of-prefecture-job-ratio": highSchoolGraduatesOutOfPrefectureJobRatio,
   "high-school-graduates-wishing-to-advance-new-graduates": highSchoolGraduatesWishingToAdvanceNewGraduates,
   "high-school-graduates": highSchoolGraduates,
+  "high-school-new-graduates-employed": highSchoolNewGraduatesEmployed,
   "high-school-new-graduates-employment-rate": highSchoolNewGraduatesEmploymentRate,
   "high-school-new-graduates-job-opening-ratio": highSchoolNewGraduatesJobOpeningRatio,
+  "high-school-new-graduates-job-openings": highSchoolNewGraduatesJobOpenings,
+  "high-school-new-graduates-job-seekers": highSchoolNewGraduatesJobSeekers,
   "high-school-part-time-course-education-cost-per-student": highSchoolPartTimeCourseEducationCostPerStudent,
   "high-school-students-correspondence": highSchoolStudentsCorrespondence,
   "high-school-students-daytime-course": highSchoolStudentsDaytimeCourse,
@@ -10353,6 +10381,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "total-waste-self-treated": totalWasteSelfTreated,
   "tourism-resource-count": tourismResourceCount,
   "towel-consumption-expenditure": towelConsumptionExpenditure,
+  "town-and-village-count": townAndVillageCount,
   "toys-group-consumption-expenditure": toysGroupConsumptionExpenditure,
   "trademark-application-count": trademarkApplicationCount,
   "trademark-registration-count": trademarkRegistrationCount,
@@ -10602,6 +10631,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "volunteer-activity-annual-participation-rate-10plus": volunteerActivityAnnualParticipationRate10plus,
   "volunteer-activity-annual-participation-rate-15plus": volunteerActivityAnnualParticipationRate15plus,
   "volunteer-activity-international-cooperation-15plus": volunteerActivityInternationalCooperation15plus,
+  "volunteer-fire-corps-branch-count": volunteerFireCorpsBranchCount,
+  "volunteer-fire-corps-count": volunteerFireCorpsCount,
+  "volunteer-firefighters": volunteerFirefighters,
   "voter-list-registrants": voterListRegistrants,
   "voter-turnout-city-assembly": voterTurnoutCityAssembly,
   "voter-turnout-council-district": voterTurnoutCouncilDistrict,

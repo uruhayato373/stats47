@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5215,
-    "activeMetrics": 5070,
-    "applicableMetrics": 4995,
-    "activeApplicableMetrics": 4852,
-    "notApplicable": 220,
-    "activeNotApplicable": 218,
-    "resolved": 4995,
+    "metrics": 5315,
+    "activeMetrics": 5170,
+    "applicableMetrics": 5088,
+    "activeApplicableMetrics": 4945,
+    "notApplicable": 227,
+    "activeNotApplicable": 225,
+    "resolved": 5088,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4852,
+    "activeResolved": 4945,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -59,6 +59,7 @@
       "employees-pension-transitional-survivor-beneficiary-count",
       "family-case-count-mediation",
       "family-case-count-total",
+      "fire-cistern-count",
       "fire-department-dispatch-count-per-100-thousand-people",
       "fire-department-member-count-per-100-thousand-people",
       "fire-department-pump-car-count-per-100-thousand-people",
@@ -69,6 +70,10 @@
       "fire-dispatch-for-building-fire-count-per-100k",
       "fire-dispatch-personnel-fire",
       "fire-dispatch-personnel-total",
+      "fire-hydrant-count",
+      "fire-pump-vehicle-count",
+      "fire-service-officers",
+      "fire-water-source-count",
       "fishing-port-count-ksj",
       "fit-fip-installed-capacity",
       "fit-fip-new-approved-installed-capacity",
@@ -85,6 +90,8 @@
       "furusato-return-gift-shipping-cost-prefecture",
       "furusato-tax-deduction-municipal-prefecture",
       "furusato-tax-deduction-prefectural-prefecture",
+      "gas-station-count",
+      "gas-station-count-per-100km",
       "general-passport-issuance-count",
       "general-perinatal-center-count",
       "government-managed-health-insurance-benefit-amount-dependents",
@@ -251,7 +258,7 @@
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 42,
-      "census": 430,
+      "census": 514,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
@@ -267,7 +274,7 @@
       "economic-census-basic": 72,
       "economic-structure-survey": 17,
       "electricity-business-statistics": 3,
-      "emergency-rescue-status": 11,
+      "emergency-rescue-status": 12,
       "employment-insurance-annual-report": 14,
       "employment-structure-survey": 47,
       "employment-trends-survey": 1,
@@ -275,7 +282,7 @@
       "factory-location-survey": 3,
       "farmland-transfer-conversion-report": 1,
       "financial-literacy-survey": 1,
-      "fire-annual-report": 21,
+      "fire-annual-report": 25,
       "fishery-aquaculture-production": 21,
       "fishery-census": 10,
       "fixed-asset-tax-land-statistics": 12,
@@ -298,7 +305,7 @@
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 39,
       "japan-post-statistics": 10,
-      "job-placement-statistics": 19,
+      "job-placement-statistics": 22,
       "junior-high-athletics-membership-survey": 10,
       "kakei-chousa": 853,
       "labor-dispute-statistics": 3,
@@ -315,6 +322,7 @@
       "local-election-statistics": 2,
       "local-finance": 207,
       "local-gov-staffing-survey": 8,
+      "local-government-code": 2,
       "local-government-gender-equality-policy-status": 2,
       "local-public-employee-salary": 10,
       "local-public-enterprise-accounts-survey": 5,
@@ -347,7 +355,7 @@
       "petroleum-sales-statistics": 1,
       "physician-survey": 20,
       "police-statistics": 49,
-      "population-estimates": 39,
+      "population-estimates": 66,
       "population-projection": 2,
       "population-research": 2,
       "port-statistics": 9,
@@ -365,7 +373,7 @@
       "resident-registry-migration-report": 12,
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
-      "road-statistics": 26,
+      "road-statistics": 25,
       "school-basic-survey": 231,
       "school-health-survey": 12,
       "school-ict-environment-survey": 18,
@@ -2669,7 +2677,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 430,
+      "rankingCount": 514,
       "themeKeys": [
         "aging-society",
         "construction-industry",
@@ -3038,7 +3046,7 @@
     },
     {
       "surveyId": "emergency-rescue-status",
-      "rankingCount": 11,
+      "rankingCount": 12,
       "themeKeys": [
         "healthcare",
         "safety"
@@ -3125,7 +3133,7 @@
     },
     {
       "surveyId": "fire-annual-report",
-      "rankingCount": 21,
+      "rankingCount": 25,
       "themeKeys": [
         "safety"
       ],
@@ -3420,7 +3428,7 @@
     },
     {
       "surveyId": "job-placement-statistics",
-      "rankingCount": 19,
+      "rankingCount": 22,
       "themeKeys": [
         "disability-support",
         "labor-mobility",
@@ -4054,7 +4062,7 @@
     },
     {
       "surveyId": "local-government-code",
-      "rankingCount": 0,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -4467,7 +4475,7 @@
     },
     {
       "surveyId": "population-estimates",
-      "rankingCount": 39,
+      "rankingCount": 66,
       "themeKeys": [
         "aging-society",
         "living-housing",
@@ -4792,7 +4800,7 @@
     },
     {
       "surveyId": "road-statistics",
-      "rankingCount": 26,
+      "rankingCount": 25,
       "themeKeys": [
         "freight-logistics",
         "roads"

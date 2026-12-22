@@ -12,11 +12,11 @@ const metricKeys = new Set(fs.readdirSync(new URL('../../../../../data/metrics/'
 const ctx = { queueIds: new Set(queue.map(e => e.id)), audit, metricKeys, verifiedProposal,
   settledIds: new Set(queue.filter(e => e.status !== 'candidate').map(e => e.id)) };
 
-test('SSDS の例外 11 件が統合・独立・保留のどれかに分類され、実データの検査と矛盾しない', () => {
-  assert.equal(ledger.decisions.length, 11);
+test('SSDS の例外 22 件が統合・独立・保留のどれかに分類され、実データの検査と矛盾しない', () => {
+  assert.equal(ledger.decisions.length, 22);
   assert.deepEqual(validateLedger(ledger, ctx), []);
   const count = d => ledger.decisions.filter(x => x.decision === d).length;
-  assert.deepEqual([count('merge'), count('independent'), count('hold')], [6, 2, 3]);
+  assert.deepEqual([count('merge'), count('independent'), count('hold')], [10, 2, 10]);
 });
 
 test('統合先は実在する県版キーで、保留は再検査条件を持つ', () => {
@@ -48,7 +48,7 @@ test('単位の表記差は台帳が確かめた独立候補で、観測値と�
 
 test('統合先あり・保留の候補は、検査を通っても次バッチに出ない', () => {
   const held = excludedIds(ledger);
-  assert.equal(held.size, 9);
+  assert.equal(held.size, 20);
   const pilot = { category: 'population', status: 'measured', trackedSince: '2026-12-15',
     gsc: { periodStart: '2026-12-16', week: '2027-W02', impressions: 1 } };
   const gap = { category: 'population', status: 'candidate', id: 'p|A', statsDataId: 'p', levelGap: true, cityMetricKey: 'x' };
@@ -73,7 +73,11 @@ test('市町村財政は、市区町村の合計と突き合わせた項目だ�
   const heldId = ledger.finance.items.find(f => f.decision === 'hold').id;
   const dropped = structuredClone(ledger);
   dropped.finance.items = dropped.finance.items.filter(f => f.id !== heldId);
-  assert.ok(validateLedger(dropped, ctx).includes(`財政 ${heldId}: 未分類`));
+  // 保留の 5 件はキューの取り下げ (withdrawn) に移り、検査を作り直すと結果に載らない。検査の指摘が付いた場合を作って確かめる
+  const flagged = structuredClone(audit);
+  flagged.checks[heldId] = { year: '2023', surveys: [], issues: ['県集計の純計・総計を確認'], cityKey: null };
+  assert.ok(validateLedger(dropped, { ...ctx, audit: flagged }).includes(`財政 ${heldId}: 未分類`));
+  assert.ok(!validateLedger(ledger, { ...ctx, audit: flagged }).includes(`財政 ${heldId}: 未分類`));
 });
 
 test('定義にして公開した (候補でなくなった) 項目は検査結果が無くてよいが、候補のままなら検査結果を要る', () => {

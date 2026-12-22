@@ -2,6 +2,45 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "book-magazine-retail-annual-sales",
+      "pageId": "ranking:book-magazine-retail-annual-sales",
+      "title": "書籍・雑誌小売業年間商品販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G5109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G5109"
+        },
+        "ops": {
+          "valueScale": 1000000
+        },
+        "derived": true,
+        "configHash": "c2fc690587bf705a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "book-magazine-retail-annual-sales-per-capita",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:book-magazine-retail-annual-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "book-magazine-retail-annual-sales-per-capita",
       "pageId": null,
       "title": "書籍・雑誌小売業年間商品販売額",
@@ -10472,424 +10511,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "certified-childcare-center-count-per-100k-0-5",
-      "pageId": "ranking:certified-childcare-center-count-per-100k-0-5",
-      "title": "認定こども園数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0110106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0110106"
-        },
-        "derived": false,
-        "configHash": "3ca425fcf6e2fd27"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "product:data-p-06",
-          "kind": "product"
-        },
-        {
-          "pageId": "ranking:certified-childcare-center-count-per-100k-0-5",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:childcare-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "childcare-services"
-      ]
     }
   ]
 }

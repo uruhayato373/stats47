@@ -14,6 +14,7 @@ import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
 import { financeNote, unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
+import { prefectureYearIssue } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
 import { baseItemTwin, distinctTitleKey, hasBasisQualifier, indexAliasedExisting, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
@@ -141,7 +142,8 @@ const candidates = pending.map(x => {
     // ｍ2 と m²、ｔ と t の表記差は許す。倍率や分母の違いは換算せず保留する。
     if ((!o.unit || units.parseUnit(o.unit).normalized !== units.parseUnit(m.unit).normalized) &&
         !unitAccepted(exceptions, x.id, o.unit, m.unit)) reasons.push("単位差異");
-    if (Number(o.latestFull) < m.years.to) reasons.push("県の完全年が古い");
+    const yearIssue = prefectureYearIssue(o.latestFull, m);
+    if (yearIssue) reasons.push(yearIssue);
     if (m.seriesEnd) reasons.push("系列終了");
   }
   const review = [];

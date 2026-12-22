@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
+import sourceNames from '../../../../data/surveys/master/source-names.json';
 import surveys from '../../../../data/surveys/master/surveys.json';
 import { DISPLAYNAME_TO_SURVEY, STATS_DATA_ID_TO_SURVEY_OVERRIDE } from './displayname-to-survey';
 import {
@@ -23,9 +24,12 @@ describe('出典名と調査の対応表 (surveys.source-names)', () => {
     expect(both).toEqual([]);
   });
 
-  it('cdCat01 の手当ては、すべて known / proposed で解決できる原典名を指す', () => {
+  it('cdCat01 の手当ては、すべて調査として解決できるか、行政業務の資料 (administrativeSources) として登録済みの原典名を指す', () => {
     for (const [code, names] of Object.entries(CDCAT01_SOURCE_OVERRIDE)) {
-      for (const name of names) expect(resolveSurveyId(name), `${code}: ${name}`).not.toBeNull();
+      for (const name of names) {
+        if (name in sourceNames.administrativeSources) continue;
+        expect(resolveSurveyId(name), `${code}: ${name}`).not.toBeNull();
+      }
     }
   });
 
