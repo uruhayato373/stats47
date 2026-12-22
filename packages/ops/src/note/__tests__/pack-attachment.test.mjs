@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { attachments, attachmentUrl, maskAttachments, parseUpload, replaceAttachment, replaceOnce, replaceSampleImage } from "../lib/pack-attachment.mjs";
+import { attachments, attachmentUrl, maskAttachments, parseUpload, replaceAttachment, replaceOnce, replaceSampleImage, describePackContents } from "../lib/pack-attachment.mjs";
 
 const embed = (name, hash) => `<a href="https://note.com/api/v2/attachments/download/${hash}"><strong>${name}</strong> 9 MB</a>`;
 const figure = (name) => `<figure name="f1" id="f1" embedded-service="attachment" embedded-content-key="embold">${embed(name, "aa11")}</figure>`;
@@ -45,4 +45,16 @@ test("照合は添付の中の HTML の整形を無視し、添付の取り違�
   assert.equal(maskAttachments(sent), maskAttachments(sent.replace("<strong>", "<strong> ")));
   assert.notEqual(maskAttachments(sent), maskAttachments(sent.replace("embold", "embother")));
   assert.notEqual(maskAttachments(sent), maskAttachments(sent.replace("<p>a", "<p>b")));
+});
+
+test("ZIP の中身の説明は、指標名・行数を実物に合わせ、当たらない本文では止まる", () => {
+  const free = "<p>出典台帳（SOURCES.csv）：1,000行。調査名</p>";
+  const pay = "<p>assets/choropleth-map.png：見本に使った地図の画像です。</p>";
+  const p = { id: "P-01", mapTitle: "総人口（男）（2025）", indicators: 1000 };
+  const next = describePackContents({ free, pay }, p);
+  assert.equal(next.free, "<p>出典台帳（SOURCES.csv）：1,001行（うち1行は地図の境界の出典）。調査名</p>");
+  assert.equal(next.pay, "<p>assets/choropleth-map.png：「総人口（男）」（2025年）の県別地図のPNG画像です。</p>");
+  assert.throws(() => describePackContents(next, p), /直す文/); // 二重に直さない
+  assert.throws(() => describePackContents({ free, pay: "" }, p), /直す文/);
+  assert.equal(describePackContents({ free, pay }, { ...p, id: "P-02" }).pay, pay); // 同じ指標の商品の文は変えない
 });

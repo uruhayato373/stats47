@@ -3,9 +3,11 @@
  * 販売中のデータ集の添付 ZIP を、本文を貼り直さずに差し替える。書き込みは --commit のときだけ。
  *   store  : 候補 ZIP を非公開 R2 (note/product-archives/) へ保存し、読み戻して SHA を照合する
  *   update : 公開中の記事の添付・見本の地図・許諾の文だけを替え、公開後に添付をダウンロードして SHA を照合する
+ *            ZIP の中身を説明する文 (describePackContents) も同時に直す
+ *   text   : 添付を替え終えた記事で、ZIP の中身を説明する文だけを直す (アップロードはしない)
  *   verify : 公開中の記事が候補 ZIP になっているかを読むだけで確かめる
  *   record : verify と同じ確認に通った商品だけ、納品の台帳 (products.note-pack-deliveries) を新しい版へ進める
- * 使い方: node .claude/scripts/note/replace-pack-attachments.mjs <store|update|verify|record> --report <作り直しの記録.json> --packs P-03,P-06 [--office-verified <record: Office の実機確認日>] [--commit] [--root <本体の checkout>]
+ * 使い方: node .claude/scripts/note/replace-pack-attachments.mjs <store|update|text|verify|record> --report <作り直しの記録.json> --packs P-03,P-06 [--office-verified <record: Office の実機確認日>] [--commit] [--root <本体の checkout>]
  * note の添付は 1 日 10 回まで。アップロードの応答は一時領域に控え、やり直しで枠を使わない。1 本でも失敗したら止まる。
  */
 import { createHash } from "node:crypto";
@@ -18,14 +20,14 @@ import dotenv from "dotenv";
 import JSZip from "jszip";
 import { datasetPath } from "../../../config/datasets.mjs";
 import { assertDatasetShape } from "../../../packages/ops/src/datasets/dataset-shape.mjs";
-import { attachments, attachmentUrl, maskAttachments, parseUpload, replaceAttachment, replaceOnce, replaceSampleImage } from "../../../packages/ops/src/note/lib/pack-attachment.mjs";
+import { attachments, attachmentUrl, describePackContents, maskAttachments, parseUpload, replaceAttachment, replaceOnce, replaceSampleImage } from "../../../packages/ops/src/note/lib/pack-attachment.mjs";
 
 const HERE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 const { values: opt, positionals: [mode] } = parseArgs({ allowPositionals: true, options: {
   report: { type: "string" }, packs: { type: "string" }, commit: { type: "boolean", default: false }, root: { type: "string", default: HERE },
   "office-verified": { type: "string" },
 } });
-if (!["store", "update", "verify", "record"].includes(mode) || !opt.report || !opt.packs || (mode === "record" && !/^\d{4}-\d{2}-\d{2}$/.test(opt["office-verified"] ?? ""))) throw new Error("使い方はファイル先頭のコメントを参照");
+if (!["store", "update", "text", "verify", "record"].includes(mode) || !opt.report || !opt.packs || (mode === "record" && !/^\d{4}-\d{2}-\d{2}$/.test(opt["office-verified"] ?? ""))) throw new Error("使い方はファイル先頭のコメントを参照");
 // 認証 (.env.local) と note のプロファイル (.local) は本体の checkout にだけある。作業用 worktree からは --root で指す。
 const fromRoot = (file) => import(pathToFileURL(path.join(opt.root, file)).href);
 const readJson = (file) => JSON.parse(fs.readFileSync(path.resolve(HERE, file), "utf8"));
@@ -51,7 +53,7 @@ function target(id) {
   const file = path.join(opt.root, ".local/data-packs/_candidates", version, id, path.basename(pack.zip));
   const bytes = fs.readFileSync(file);
   if (sha256(bytes) !== pack.sha256 || bytes.length !== pack.bytes) throw new Error(`${id}: 候補 ZIP が記録と違う`);
-  return { id, file, bytes, sha: pack.sha256, fileName: `${id}-${version}.zip`, key: `note/product-archives/${id}/${version}/${pack.sha256}.zip` };
+  return { id, mapTitle: pack.primary, indicators: deliveries[id]._delivery.indicatorCount, file, bytes, sha: pack.sha256, fileName: `${id}-${version}.zip`, key: `note/product-archives/${id}/${version}/${pack.sha256}.zip` };
 }
 const packs = opt.packs.split(",").map(target);
 
@@ -152,12 +154,38 @@ async function onNote() {
     return { failed: Object.keys(checks).filter((k) => !checks[k]), count: Object.keys(checks).length };
   }
 
-  async function update(p, article, noteKey) {
+  /** 書き込みの前に、公開状態・所有者・価格を確かめて今の本文を控える。 */
+  async function current(p, article, noteKey) {
     const published = await patch.fetchOwnerNote(ctx, noteKey);
     if (published.status !== "published" || published.user?.urlname !== "stats47") throw new Error("公開状態か所有者が違う");
     if (Number(published.price) !== Number(article.priceJpy)) throw new Error(`価格が台帳と違う (${published.price})`);
     fs.writeFileSync(path.join(STATE, `${p.id}-before-${Date.now()}.json`), JSON.stringify(published));
-    const before = patch.splitPublishedBody(String(published.body), published.separator);
+    return { published, before: patch.splitPublishedBody(String(published.body), published.separator) };
+  }
+
+  async function publish(p, article, noteKey, published, { free, pay }) {
+    await patch.publishEditedBody(ctx, noteKey, published, { freeBody: free, payBody: pay, separator: published.separator });
+    const expected = { name: published.name, tags: published.hashtag_notes?.length, free, pay };
+    let result;
+    for (let i = 0; i < 6; i += 1) {
+      await new Promise((r) => setTimeout(r, 2_000));
+      result = await check(p, article, noteKey, expected);
+      if (!result.failed.length) break;
+    }
+    if (result.failed.length) throw new Error(`公開後の確認で不一致: ${result.failed.join(", ")}`);
+    console.log(`${p.id}: 公開した・公開後の確認 ${result.count} 項目 ok ${article.noteUrl}`);
+  }
+
+  async function text(p, article, noteKey) {
+    const { published, before } = await current(p, article, noteKey);
+    if (!before.pay.includes(p.fileName)) throw new Error("添付がまだ新しい版でない (先に update)");
+    const next = describePackContents(before, p);
+    if (!opt.commit) { console.log(`${p.id}: dry-run ok`); return; }
+    await publish(p, article, noteKey, published, next);
+  }
+
+  async function update(p, article, noteKey) {
+    const { published, before } = await current(p, article, noteKey);
     const oldName = `${p.id}-${path.basename(deliveries[p.id]._delivery.artifactDirectory)}.zip`;
     const fix = LICENSE_FIXES[p.id];
     const compose = (native, image) => {
@@ -167,7 +195,7 @@ async function onNote() {
         free = replaceOnce(free, `「${fix.scope}」`, `「${LICENSE}」`);
         pay = replaceOnce(replaceOnce(pay, `「${fix.name}」`, "「1 法人ライセンス」"), `「${fix.scope}」`, `「${LICENSE}」`);
       }
-      return { free, pay };
+      return describePackContents({ free, pay }, p);
     };
     // アップロードの前に、仮の値で全部の置き換えが 1 か所ずつ当たることを確かめる (枠を無駄にしない)
     const png = samplePng(p);
@@ -187,17 +215,7 @@ async function onNote() {
     const stored = await download(attachmentUrl(native.html));
     if (sha256(stored) !== p.sha) throw new Error("アップロードした添付の SHA が候補と違う (記事は未変更)");
     const image = png && await once(`${p.id}-${sha256(fs.readFileSync(png)).slice(0, 12)}-png`, () => patch.uploadImage(ctx, png));
-    const { free, pay } = compose(native, image && { url: image.uploadedUrl, width: image.width, height: image.height });
-    await patch.publishEditedBody(ctx, noteKey, published, { freeBody: free, payBody: pay, separator: published.separator });
-    const expected = { name: published.name, tags: published.hashtag_notes?.length, free, pay };
-    let result;
-    for (let i = 0; i < 6; i += 1) {
-      await new Promise((r) => setTimeout(r, 2_000));
-      result = await check(p, article, noteKey, expected);
-      if (!result.failed.length) break;
-    }
-    if (result.failed.length) throw new Error(`公開後の確認で不一致: ${result.failed.join(", ")}`);
-    console.log(`${p.id}: 差し替えた・公開後の確認 ${result.count} 項目 ok ${article.noteUrl}`);
+    await publish(p, article, noteKey, published, compose(native, image && { url: image.uploadedUrl, width: image.width, height: image.height }));
   }
 
   try {
@@ -207,6 +225,7 @@ async function onNote() {
       if (!article) throw new Error(`${p.id}: 記事が台帳に無い`);
       const noteKey = article.noteUrl.split("/n/")[1];
       try {
+        if (mode === "text") { await text(p, article, noteKey); continue; }
         if (mode === "update") { await update(p, article, noteKey); continue; }
         const { failed, count } = await check(p, article, noteKey);
         console.log(`${p.id}: ${failed.length ? `不一致 ${failed.join(", ")}` : `${count} 項目 ok`}`);
