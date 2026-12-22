@@ -447,7 +447,7 @@
     },
     {
       "metricKey": "media-annual-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:media-annual-participation-rate",
       "title": "テレビ・ラジオ・新聞・雑誌行動者率",
       "sources": [
         {
@@ -482,7 +482,7 @@
     },
     {
       "metricKey": "media-annual-participation-rate-female",
-      "pageId": null,
+      "pageId": "ranking:media-annual-participation-rate-female",
       "title": "テレビ・ラジオ・新聞・雑誌行動者率",
       "sources": [
         {
@@ -514,7 +514,7 @@
     },
     {
       "metricKey": "media-annual-participation-rate-male",
-      "pageId": null,
+      "pageId": "ranking:media-annual-participation-rate-male",
       "title": "テレビ・ラジオ・新聞・雑誌行動者率",
       "sources": [
         {
@@ -546,7 +546,7 @@
     },
     {
       "metricKey": "media-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:media-avg-time-female",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "sources": [
         {
@@ -578,7 +578,7 @@
     },
     {
       "metricKey": "media-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:media-avg-time-male",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "sources": [
         {
@@ -1766,7 +1766,7 @@
     },
     {
       "metricKey": "median-age",
-      "pageId": null,
+      "pageId": "ranking:median-age",
       "title": "年齢中位数",
       "sources": [
         {
@@ -1840,7 +1840,7 @@
     },
     {
       "metricKey": "medical-care-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:medical-care-avg-time-female",
       "title": "受診・療養の平均時間",
       "sources": [
         {
@@ -1872,7 +1872,7 @@
     },
     {
       "metricKey": "medical-care-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:medical-care-avg-time-female-nonworking",
       "title": "受診・療養の平均時間",
       "sources": [
         {
@@ -1904,7 +1904,7 @@
     },
     {
       "metricKey": "medical-care-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:medical-care-avg-time-male",
       "title": "受診・療養の平均時間",
       "sources": [
         {
@@ -2135,7 +2135,7 @@
     },
     {
       "metricKey": "medical-care-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:medical-care-avg-time-male-employed",
       "title": "受診・療養の平均時間",
       "sources": [
         {
@@ -2167,7 +2167,7 @@
     },
     {
       "metricKey": "medical-care-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:medical-care-avg-time-male-nonworking",
       "title": "受診・療養の平均時間",
       "sources": [
         {

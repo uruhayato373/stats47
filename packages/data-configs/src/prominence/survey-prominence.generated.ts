@@ -301,7 +301,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "census": {
-    "categoryKey": "laborwage",
+    "categoryKey": "population",
     "representatives": [
       {
         "rankingKey": "unmarried-ratio-male-40-44",
@@ -925,6 +925,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "forest-pest-damage": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "oak-wilt-damage-volume",
+        "title": "ナラ枯れの被害量",
+        "readerLabel": "ナラ枯れの被害量",
+        "subtitle": "民有林と国有林の合計"
+      },
+      {
+        "rankingKey": "pine-wilt-damage-volume",
+        "title": "松くい虫の被害量",
+        "readerLabel": "松くい虫の被害量",
+        "subtitle": "民有林と国有林の合計"
+      }
+    ]
+  },
   "forestry-output-statistics": {
     "categoryKey": "agriculture",
     "representatives": [
@@ -1060,6 +1077,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "全国保険協会管掌健康保険受診率",
         "readerLabel": "全国保険協会管掌健康保険受診率",
         "subtitle": "被保険者千人当たり"
+      }
+    ]
+  },
+  "hilly-area-direct-payment-report": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "hilly-area-direct-payment-area",
+        "title": "中山間地域の直接支払の交付面積",
+        "readerLabel": "中山間地域の直接支払の交付面積",
+        "subtitle": "協定にもとづく農用地"
       }
     ]
   },
@@ -1417,6 +1445,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "livestock-distribution-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "hen-egg-production",
+        "title": "鶏卵の生産量",
+        "readerLabel": "鶏卵の生産量",
+        "subtitle": "年計"
+      },
+      {
+        "rankingKey": "pig-slaughter-count",
+        "title": "豚のと畜頭数",
+        "readerLabel": "豚のと畜頭数",
+        "subtitle": "年計"
+      }
+    ]
+  },
   "livestock-statistics": {
     "categoryKey": "agriculture",
     "representatives": [
@@ -1571,6 +1616,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "municipality-count",
         "title": "市町村数",
         "readerLabel": "市町村数"
+      },
+      {
+        "rankingKey": "city-and-ward-count",
+        "title": "市区数",
+        "readerLabel": "市区数"
+      },
+      {
+        "rankingKey": "town-and-village-count",
+        "title": "町村数",
+        "readerLabel": "町村数"
       }
     ]
   },
@@ -2733,7 +2788,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "social-life-basic-survey": {
-    "categoryKey": "educationsports",
+    "categoryKey": "laborwage",
     "representatives": [
       {
         "rankingKey": "sports-participation-rate-walking",
@@ -3159,6 +3214,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "wildlife-resource-use-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "deer-processed-count",
+        "title": "食肉処理施設で解体したシカの頭数",
+        "readerLabel": "食肉処理施設で解体したシカの頭数",
+        "subtitle": "ジビエ利用"
+      },
+      {
+        "rankingKey": "game-meat-utilization",
+        "title": "ジビエの利用量",
+        "readerLabel": "ジビエの利用量",
+        "subtitle": "食肉処理施設"
+      }
+    ]
+  },
   "wind-power-deployment-statistics": {
     "categoryKey": "energy",
     "representatives": [
@@ -3194,6 +3266,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "sawmill-count",
         "title": "製材工場数",
         "readerLabel": "製材工場数"
+      }
+    ]
+  },
+  "woody-biomass-energy-survey": {
+    "categoryKey": "energy",
+    "representatives": [
+      {
+        "rankingKey": "woody-biomass-chip-use",
+        "title": "燃料に使った木材チップの量",
+        "readerLabel": "燃料に使った木材チップの量",
+        "subtitle": "木質バイオマスのエネルギー利用"
       }
     ]
   },

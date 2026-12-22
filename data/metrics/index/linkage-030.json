@@ -1837,7 +1837,7 @@
     },
     {
       "metricKey": "mammography-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:mammography-hospital-count",
       "title": "マンモグラフィーの検査をする病院数",
       "sources": [
         {
@@ -8708,7 +8708,7 @@
     },
     {
       "metricKey": "married-population-female",
-      "pageId": null,
+      "pageId": "ranking:married-population-female",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8740,7 +8740,7 @@
     },
     {
       "metricKey": "married-population-female-age-20-24",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-20-24",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8772,7 +8772,7 @@
     },
     {
       "metricKey": "married-population-female-age-25-29",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-25-29",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8804,7 +8804,7 @@
     },
     {
       "metricKey": "married-population-female-age-30-34",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-30-34",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8836,7 +8836,7 @@
     },
     {
       "metricKey": "married-population-female-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-35-39",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8868,7 +8868,7 @@
     },
     {
       "metricKey": "married-population-female-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-40-44",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8900,7 +8900,7 @@
     },
     {
       "metricKey": "married-population-female-age-45-49",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-45-49",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8932,7 +8932,7 @@
     },
     {
       "metricKey": "married-population-female-age-50-54",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-50-54",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8964,7 +8964,7 @@
     },
     {
       "metricKey": "married-population-female-age-55-59",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-55-59",
       "title": "有配偶人口",
       "sources": [
         {
@@ -8996,7 +8996,7 @@
     },
     {
       "metricKey": "married-population-female-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-60-64",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9028,7 +9028,7 @@
     },
     {
       "metricKey": "married-population-female-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-65-69",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9060,7 +9060,7 @@
     },
     {
       "metricKey": "married-population-female-age-70-74",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-70-74",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9092,7 +9092,7 @@
     },
     {
       "metricKey": "married-population-female-age-75-79",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-75-79",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9124,7 +9124,7 @@
     },
     {
       "metricKey": "married-population-female-age-80-84",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-80-84",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9156,7 +9156,7 @@
     },
     {
       "metricKey": "married-population-female-age-85plus",
-      "pageId": null,
+      "pageId": "ranking:married-population-female-age-85plus",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9188,7 +9188,7 @@
     },
     {
       "metricKey": "married-population-male",
-      "pageId": null,
+      "pageId": "ranking:married-population-male",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9445,7 +9445,7 @@
     },
     {
       "metricKey": "married-population-male-age-20-24",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-20-24",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9477,7 +9477,7 @@
     },
     {
       "metricKey": "married-population-male-age-25-29",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-25-29",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9509,7 +9509,7 @@
     },
     {
       "metricKey": "married-population-male-age-30-34",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-30-34",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9541,7 +9541,7 @@
     },
     {
       "metricKey": "married-population-male-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-35-39",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9573,7 +9573,7 @@
     },
     {
       "metricKey": "married-population-male-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-40-44",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9605,7 +9605,7 @@
     },
     {
       "metricKey": "married-population-male-age-45-49",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-45-49",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9637,7 +9637,7 @@
     },
     {
       "metricKey": "married-population-male-age-50-54",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-50-54",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9669,7 +9669,7 @@
     },
     {
       "metricKey": "married-population-male-age-55-59",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-55-59",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9701,7 +9701,7 @@
     },
     {
       "metricKey": "married-population-male-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-60-64",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9733,7 +9733,7 @@
     },
     {
       "metricKey": "married-population-male-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-65-69",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9765,7 +9765,7 @@
     },
     {
       "metricKey": "married-population-male-age-70-74",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-70-74",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9797,7 +9797,7 @@
     },
     {
       "metricKey": "married-population-male-age-75-79",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-75-79",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9829,7 +9829,7 @@
     },
     {
       "metricKey": "married-population-male-age-80-84",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-80-84",
       "title": "有配偶人口",
       "sources": [
         {
@@ -9861,7 +9861,7 @@
     },
     {
       "metricKey": "married-population-male-age-85plus",
-      "pageId": null,
+      "pageId": "ranking:married-population-male-age-85plus",
       "title": "有配偶人口",
       "sources": [
         {

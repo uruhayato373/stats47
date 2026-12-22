@@ -2932,7 +2932,7 @@
     },
     {
       "metricKey": "scheduled-working-hours-female",
-      "pageId": null,
+      "pageId": "ranking:scheduled-working-hours-female",
       "title": "所定内実労働時間数",
       "sources": [
         {
@@ -2964,7 +2964,7 @@
     },
     {
       "metricKey": "scheduled-working-hours-male",
-      "pageId": null,
+      "pageId": "ranking:scheduled-working-hours-male",
       "title": "所定内実労働時間数",
       "sources": [
         {
@@ -3657,7 +3657,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-female",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -3689,7 +3689,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-female-employed",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-female-employed",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -3721,7 +3721,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-female-nonworking",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -3753,7 +3753,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-male",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -3985,7 +3985,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-male-employed",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -4017,7 +4017,7 @@
     },
     {
       "metricKey": "schoolwork-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-avg-time-male-nonworking",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -4903,7 +4903,7 @@
     },
     {
       "metricKey": "seafood-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:seafood-processing-plant-count",
       "title": "水産加工場の数",
       "sources": [
         {
@@ -5135,7 +5135,7 @@
     },
     {
       "metricKey": "seafood-processing-workers",
-      "pageId": null,
+      "pageId": "ranking:seafood-processing-workers",
       "title": "水産加工場で働く人の数",
       "sources": [
         {
@@ -6514,7 +6514,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6546,7 +6546,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-15-24",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-15-24",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6578,7 +6578,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-25-34",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-25-34",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6610,7 +6610,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-35-44",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-35-44",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6642,7 +6642,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-45-54",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-45-54",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6674,7 +6674,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-55-64",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-55-64",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6706,7 +6706,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-65-74",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-65-74",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6738,7 +6738,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-female-age-75plus",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-female-age-75plus",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6770,7 +6770,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6818,7 +6818,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-15-24",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-15-24",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6850,7 +6850,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-25-34",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-25-34",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6882,7 +6882,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-35-44",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-35-44",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6914,7 +6914,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-45-54",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-45-54",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6946,7 +6946,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-55-64",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-55-64",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6978,7 +6978,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-65-74",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-65-74",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -7010,7 +7010,7 @@
     },
     {
       "metricKey": "secondary-activity-avg-time-male-age-75plus",
-      "pageId": null,
+      "pageId": "ranking:secondary-activity-avg-time-male-age-75plus",
       "title": "2次活動の平均時間",
       "sources": [
         {

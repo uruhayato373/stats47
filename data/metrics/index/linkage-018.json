@@ -6891,7 +6891,7 @@
     },
     {
       "metricKey": "game-meat-utilization",
-      "pageId": null,
+      "pageId": "ranking:game-meat-utilization",
       "title": "ジビエの利用量",
       "sources": [
         {
@@ -8318,7 +8318,7 @@
     },
     {
       "metricKey": "gas-station-count",
-      "pageId": null,
+      "pageId": "ranking:gas-station-count",
       "title": "給油所数",
       "sources": [
         {

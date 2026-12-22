@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "primary-emergency-pediatric-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:primary-emergency-pediatric-hospital-count",
       "title": "夜間・休日に軽症の子どもを診る病院数",
       "sources": [
         {
@@ -5446,7 +5446,7 @@
     },
     {
       "metricKey": "production-process-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:production-process-worker-rate",
       "title": "生産工程の仕事に就く人の割合",
       "sources": [
         {
@@ -5906,7 +5906,7 @@
     },
     {
       "metricKey": "professional-technical-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-worker-rate",
       "title": "専門的・技術的職業に就く人の割合",
       "sources": [
         {

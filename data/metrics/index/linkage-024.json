@@ -267,7 +267,7 @@
     },
     {
       "metricKey": "home-visit-medical-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:home-visit-medical-clinic-count",
       "title": "訪問診療をする診療所数",
       "sources": [
         {
@@ -1672,7 +1672,7 @@
     },
     {
       "metricKey": "hospital-delivery-cases",
-      "pageId": null,
+      "pageId": "ranking:hospital-delivery-cases",
       "title": "病院の分娩件数",
       "sources": [
         {
@@ -1978,7 +1978,7 @@
     },
     {
       "metricKey": "hospital-dialysis-machine-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-dialysis-machine-count",
       "title": "人工透析の装置の台数",
       "sources": [
         {
@@ -2214,7 +2214,7 @@
     },
     {
       "metricKey": "hospital-home-dental-acceptance-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-home-dental-acceptance-rate",
       "title": "歯科の訪問診療を受け入れる病院の割合",
       "sources": [
         {
@@ -2632,7 +2632,7 @@
     },
     {
       "metricKey": "hospital-sick-child-daycare-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-sick-child-daycare-count",
       "title": "職員向けの病児保育がある病院数",
       "sources": [
         {
@@ -9397,7 +9397,7 @@
     },
     {
       "metricKey": "households-with-non-relatives",
-      "pageId": null,
+      "pageId": "ranking:households-with-non-relatives",
       "title": "非親族を含む世帯数",
       "sources": [
         {

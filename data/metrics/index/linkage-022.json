@@ -4539,7 +4539,7 @@
     },
     {
       "metricKey": "health-checkup-rate-20plus",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-rate-20plus",
       "title": "健診や人間ドックを受けた人の割合",
       "sources": [
         {
@@ -8889,7 +8889,7 @@
     },
     {
       "metricKey": "hen-egg-production",
-      "pageId": null,
+      "pageId": "ranking:hen-egg-production",
       "title": "鶏卵の生産量",
       "sources": [
         {

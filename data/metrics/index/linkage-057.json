@@ -3119,7 +3119,7 @@
     },
     {
       "metricKey": "volunteer-fire-corps-branch-count",
-      "pageId": null,
+      "pageId": "ranking:volunteer-fire-corps-branch-count",
       "title": "消防分団数",
       "sources": [
         {
@@ -3348,7 +3348,7 @@
     },
     {
       "metricKey": "volunteer-fire-corps-count",
-      "pageId": null,
+      "pageId": "ranking:volunteer-fire-corps-count",
       "title": "消防団数",
       "sources": [
         {
@@ -3577,7 +3577,7 @@
     },
     {
       "metricKey": "volunteer-firefighters",
-      "pageId": null,
+      "pageId": "ranking:volunteer-firefighters",
       "title": "消防団員数",
       "sources": [
         {

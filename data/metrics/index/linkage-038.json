@@ -695,7 +695,7 @@
     },
     {
       "metricKey": "outpatients-treated-outside-prefecture-rate",
-      "pageId": null,
+      "pageId": "ranking:outpatients-treated-outside-prefecture-rate",
       "title": "県外の病院や診療所に通っている患者の割合",
       "sources": [
         {
@@ -3072,7 +3072,7 @@
     },
     {
       "metricKey": "paid-nursing-home-staff",
-      "pageId": null,
+      "pageId": "ranking:paid-nursing-home-staff",
       "title": "有料老人ホーム従事者数",
       "sources": [
         {
@@ -3301,7 +3301,7 @@
     },
     {
       "metricKey": "painless-delivery-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:painless-delivery-hospital-count",
       "title": "無痛分娩を行った病院数",
       "sources": [
         {
@@ -3537,7 +3537,7 @@
     },
     {
       "metricKey": "palliative-care-ward-bed-count",
-      "pageId": null,
+      "pageId": "ranking:palliative-care-ward-bed-count",
       "title": "緩和ケア病棟の病床数",
       "sources": [
         {
@@ -4849,7 +4849,7 @@
     },
     {
       "metricKey": "patent-attorney-count",
-      "pageId": null,
+      "pageId": "ranking:patent-attorney-count",
       "title": "弁理士の人数",
       "sources": [
         {

@@ -1335,7 +1335,7 @@
     },
     {
       "metricKey": "pig-slaughter-count",
-      "pageId": null,
+      "pageId": "ranking:pig-slaughter-count",
       "title": "豚のと畜頭数",
       "sources": [
         {
@@ -1817,7 +1817,7 @@
     },
     {
       "metricKey": "pine-wilt-damage-volume",
-      "pageId": null,
+      "pageId": "ranking:pine-wilt-damage-volume",
       "title": "松くい虫の被害量",
       "sources": [
         {

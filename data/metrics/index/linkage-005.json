@@ -1914,7 +1914,7 @@
     },
     {
       "metricKey": "colorectal-cancer-screening-rate-40plus",
-      "pageId": null,
+      "pageId": "ranking:colorectal-cancer-screening-rate-40plus",
       "title": "大腸がん検診を受けた人の割合",
       "sources": [
         {
@@ -4050,7 +4050,7 @@
     },
     {
       "metricKey": "commute-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:commute-avg-time-female",
       "title": "通勤・通学の平均時間",
       "sources": [
         {
@@ -4082,7 +4082,7 @@
     },
     {
       "metricKey": "commute-avg-time-female-employed",
-      "pageId": null,
+      "pageId": "ranking:commute-avg-time-female-employed",
       "title": "通勤・通学の平均時間",
       "sources": [
         {
@@ -4114,7 +4114,7 @@
     },
     {
       "metricKey": "commute-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:commute-avg-time-male",
       "title": "通勤・通学の平均時間",
       "sources": [
         {
@@ -4344,7 +4344,7 @@
     },
     {
       "metricKey": "commute-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:commute-avg-time-male-employed",
       "title": "通勤・通学の平均時間",
       "sources": [
         {

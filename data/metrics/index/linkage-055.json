@@ -1657,7 +1657,7 @@
     },
     {
       "metricKey": "travel-annual-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:travel-annual-participation-rate",
       "title": "旅行行動者率",
       "sources": [
         {
@@ -1886,7 +1886,7 @@
     },
     {
       "metricKey": "travel-annual-participation-rate-female",
-      "pageId": null,
+      "pageId": "ranking:travel-annual-participation-rate-female",
       "title": "旅行行動者率",
       "sources": [
         {
@@ -1918,7 +1918,7 @@
     },
     {
       "metricKey": "travel-annual-participation-rate-male",
-      "pageId": null,
+      "pageId": "ranking:travel-annual-participation-rate-male",
       "title": "旅行行動者率",
       "sources": [
         {
@@ -2024,7 +2024,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-female",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {
@@ -2056,7 +2056,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-female-employed",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-female-employed",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {
@@ -2088,7 +2088,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-female-nonworking",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {
@@ -2120,7 +2120,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-male",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {
@@ -2158,7 +2158,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-male-employed",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {
@@ -2190,7 +2190,7 @@
     },
     {
       "metricKey": "travel-excluding-commute-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:travel-excluding-commute-avg-time-male-nonworking",
       "title": "移動の平均時間（通勤・通学を除く）",
       "sources": [
         {

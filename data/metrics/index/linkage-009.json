@@ -522,7 +522,7 @@
     },
     {
       "metricKey": "department-supermarket-apparel-sales",
-      "pageId": null,
+      "pageId": "ranking:department-supermarket-apparel-sales",
       "title": "百貨店・スーパーの衣料品の販売額",
       "sources": [
         {
@@ -1040,7 +1040,7 @@
     },
     {
       "metricKey": "department-supermarket-food-sales",
-      "pageId": null,
+      "pageId": "ranking:department-supermarket-food-sales",
       "title": "百貨店・スーパーの飲食料品の販売額",
       "sources": [
         {
@@ -1312,7 +1312,7 @@
     },
     {
       "metricKey": "departures-abroad",
-      "pageId": null,
+      "pageId": "ranking:departures-abroad",
       "title": "国外への転出者数",
       "sources": [
         {
@@ -1557,7 +1557,7 @@
     },
     {
       "metricKey": "departures-abroad-foreign",
-      "pageId": null,
+      "pageId": "ranking:departures-abroad-foreign",
       "title": "国外への転出者数",
       "sources": [
         {
@@ -6787,7 +6787,7 @@
     },
     {
       "metricKey": "divorced-population-female",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female",
       "title": "離別人口",
       "sources": [
         {
@@ -6819,7 +6819,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-15-19",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-15-19",
       "title": "離別人口",
       "sources": [
         {
@@ -6851,7 +6851,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-20-24",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-20-24",
       "title": "離別人口",
       "sources": [
         {
@@ -6883,7 +6883,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-25-29",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-25-29",
       "title": "離別人口",
       "sources": [
         {
@@ -6915,7 +6915,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-30-34",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-30-34",
       "title": "離別人口",
       "sources": [
         {
@@ -6947,7 +6947,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-35-39",
       "title": "離別人口",
       "sources": [
         {
@@ -6979,7 +6979,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-40-44",
       "title": "離別人口",
       "sources": [
         {
@@ -7011,7 +7011,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-40-49",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-40-49",
       "title": "離別人口",
       "sources": [
         {
@@ -7043,7 +7043,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-45-49",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-45-49",
       "title": "離別人口",
       "sources": [
         {
@@ -7075,7 +7075,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-50-54",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-50-54",
       "title": "離別人口",
       "sources": [
         {
@@ -7107,7 +7107,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-50-59",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-50-59",
       "title": "離別人口",
       "sources": [
         {
@@ -7139,7 +7139,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-55-59",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-55-59",
       "title": "離別人口",
       "sources": [
         {
@@ -7171,7 +7171,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-60-64",
       "title": "離別人口",
       "sources": [
         {
@@ -7203,7 +7203,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-65-69",
       "title": "離別人口",
       "sources": [
         {
@@ -7235,7 +7235,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-70-74",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-70-74",
       "title": "離別人口",
       "sources": [
         {
@@ -7267,7 +7267,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-75-79",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-75-79",
       "title": "離別人口",
       "sources": [
         {
@@ -7299,7 +7299,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-80-84",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-80-84",
       "title": "離別人口",
       "sources": [
         {
@@ -7331,7 +7331,7 @@
     },
     {
       "metricKey": "divorced-population-female-age-85plus",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-female-age-85plus",
       "title": "離別人口",
       "sources": [
         {
@@ -7363,7 +7363,7 @@
     },
     {
       "metricKey": "divorced-population-male",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male",
       "title": "離別人口",
       "sources": [
         {
@@ -7432,7 +7432,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-15-19",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-15-19",
       "title": "離別人口",
       "sources": [
         {
@@ -7464,7 +7464,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-20-24",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-20-24",
       "title": "離別人口",
       "sources": [
         {
@@ -7496,7 +7496,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-25-29",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-25-29",
       "title": "離別人口",
       "sources": [
         {
@@ -7528,7 +7528,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-30-34",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-30-34",
       "title": "離別人口",
       "sources": [
         {
@@ -7560,7 +7560,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-35-39",
       "title": "離別人口",
       "sources": [
         {
@@ -7592,7 +7592,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-40-44",
       "title": "離別人口",
       "sources": [
         {
@@ -7624,7 +7624,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-40-49",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-40-49",
       "title": "離別人口",
       "sources": [
         {
@@ -7656,7 +7656,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-45-49",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-45-49",
       "title": "離別人口",
       "sources": [
         {
@@ -7688,7 +7688,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-50-54",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-50-54",
       "title": "離別人口",
       "sources": [
         {
@@ -7720,7 +7720,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-50-59",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-50-59",
       "title": "離別人口",
       "sources": [
         {
@@ -7752,7 +7752,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-55-59",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-55-59",
       "title": "離別人口",
       "sources": [
         {
@@ -7784,7 +7784,7 @@
     },
     {
       "metricKey": "divorced-population-male-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:divorced-population-male-age-60-64",
       "title": "離別人口",
       "sources": [
         {

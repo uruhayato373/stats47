@@ -1599,7 +1599,7 @@
     },
     {
       "metricKey": "socializing-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-female",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -1631,7 +1631,7 @@
     },
     {
       "metricKey": "socializing-avg-time-female-employed",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-female-employed",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -1663,7 +1663,7 @@
     },
     {
       "metricKey": "socializing-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-female-nonworking",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -1695,7 +1695,7 @@
     },
     {
       "metricKey": "socializing-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-male",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -1927,7 +1927,7 @@
     },
     {
       "metricKey": "socializing-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-male-employed",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -1959,7 +1959,7 @@
     },
     {
       "metricKey": "socializing-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:socializing-avg-time-male-nonworking",
       "title": "交際・付き合いの平均時間",
       "sources": [
         {
@@ -4341,7 +4341,7 @@
     },
     {
       "metricKey": "special-nursing-home-residents",
-      "pageId": null,
+      "pageId": "ranking:special-nursing-home-residents",
       "title": "介護老人福祉施設在所者数",
       "sources": [
         {
@@ -4570,7 +4570,7 @@
     },
     {
       "metricKey": "special-nursing-home-staff",
-      "pageId": null,
+      "pageId": "ranking:special-nursing-home-staff",
       "title": "介護老人福祉施設従事者数",
       "sources": [
         {
@@ -6339,7 +6339,7 @@
     },
     {
       "metricKey": "sports-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:sports-avg-time-female-nonworking",
       "title": "スポーツの平均時間",
       "sources": [
         {
@@ -6371,7 +6371,7 @@
     },
     {
       "metricKey": "sports-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:sports-avg-time-male",
       "title": "スポーツの平均時間",
       "sources": [
         {
@@ -6601,7 +6601,7 @@
     },
     {
       "metricKey": "sports-avg-time-male-employed",
-      "pageId": null,
+      "pageId": "ranking:sports-avg-time-male-employed",
       "title": "スポーツの平均時間",
       "sources": [
         {
@@ -6633,7 +6633,7 @@
     },
     {
       "metricKey": "sports-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:sports-avg-time-male-nonworking",
       "title": "スポーツの平均時間",
       "sources": [
         {

@@ -1121,7 +1121,7 @@
     },
     {
       "metricKey": "fire-cistern-count",
-      "pageId": null,
+      "pageId": "ranking:fire-cistern-count",
       "title": "防火水槽数",
       "sources": [
         {
@@ -3208,7 +3208,7 @@
     },
     {
       "metricKey": "fire-hydrant-count",
-      "pageId": null,
+      "pageId": "ranking:fire-hydrant-count",
       "title": "消火栓数",
       "sources": [
         {
@@ -4022,7 +4022,7 @@
     },
     {
       "metricKey": "fire-pump-vehicle-count",
-      "pageId": null,
+      "pageId": "ranking:fire-pump-vehicle-count",
       "title": "消防ポンプ自動車等現有数",
       "sources": [
         {
@@ -4136,7 +4136,7 @@
     },
     {
       "metricKey": "fire-service-officers",
-      "pageId": null,
+      "pageId": "ranking:fire-service-officers",
       "title": "消防吏員数",
       "sources": [
         {
@@ -4171,7 +4171,7 @@
     },
     {
       "metricKey": "fire-station-count",
-      "pageId": null,
+      "pageId": "ranking:fire-station-count",
       "title": "消防本部・署数",
       "sources": [
         {
@@ -4400,7 +4400,7 @@
     },
     {
       "metricKey": "fire-water-source-count",
-      "pageId": null,
+      "pageId": "ranking:fire-water-source-count",
       "title": "消防水利数",
       "sources": [
         {

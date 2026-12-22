@@ -4450,7 +4450,7 @@
     },
     {
       "metricKey": "japanese-population-female",
-      "pageId": null,
+      "pageId": "ranking:japanese-population-female",
       "title": "女性の日本人人口",
       "sources": [
         {
@@ -4526,7 +4526,7 @@
     },
     {
       "metricKey": "japanese-population-male",
-      "pageId": null,
+      "pageId": "ranking:japanese-population-male",
       "title": "男性の日本人人口",
       "sources": [
         {

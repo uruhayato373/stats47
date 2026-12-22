@@ -491,7 +491,7 @@
     },
     {
       "metricKey": "work-avg-time-female",
-      "pageId": null,
+      "pageId": "ranking:work-avg-time-female",
       "title": "仕事の平均時間",
       "sources": [
         {
@@ -523,7 +523,7 @@
     },
     {
       "metricKey": "work-avg-time-female-nonworking",
-      "pageId": null,
+      "pageId": "ranking:work-avg-time-female-nonworking",
       "title": "仕事の平均時間",
       "sources": [
         {
@@ -555,7 +555,7 @@
     },
     {
       "metricKey": "work-avg-time-male",
-      "pageId": null,
+      "pageId": "ranking:work-avg-time-male",
       "title": "仕事の平均時間",
       "sources": [
         {
@@ -785,7 +785,7 @@
     },
     {
       "metricKey": "work-avg-time-male-nonworking",
-      "pageId": null,
+      "pageId": "ranking:work-avg-time-male-nonworking",
       "title": "仕事の平均時間",
       "sources": [
         {

@@ -4511,7 +4511,7 @@
     },
     {
       "metricKey": "elderly-couple-households",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-households",
       "title": "高齢夫婦のみの世帯数",
       "sources": [
         {
@@ -5374,7 +5374,7 @@
     },
     {
       "metricKey": "elderly-driver-training-70-74",
-      "pageId": null,
+      "pageId": "ranking:elderly-driver-training-70-74",
       "title": "高齢者講習の受講者数",
       "sources": [
         {
@@ -5406,7 +5406,7 @@
     },
     {
       "metricKey": "elderly-driver-training-75plus",
-      "pageId": null,
+      "pageId": "ranking:elderly-driver-training-75plus",
       "title": "高齢者講習の受講者数",
       "sources": [
         {
@@ -6905,7 +6905,7 @@
     },
     {
       "metricKey": "elderly-public-assistance-recipients-age-65plus",
-      "pageId": null,
+      "pageId": "ranking:elderly-public-assistance-recipients-age-65plus",
       "title": "生活保護被保護高齢者数",
       "sources": [
         {

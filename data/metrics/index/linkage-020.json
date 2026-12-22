@@ -803,7 +803,7 @@
     },
     {
       "metricKey": "general-household-members-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:general-household-members-in-dwellings",
       "title": "住宅に住む一般世帯人員",
       "sources": [
         {
@@ -875,7 +875,7 @@
     },
     {
       "metricKey": "general-household-members-outside-dwellings",
-      "pageId": null,
+      "pageId": "ranking:general-household-members-outside-dwellings",
       "title": "住宅以外に住む一般世帯人員",
       "sources": [
         {
@@ -1218,7 +1218,7 @@
     },
     {
       "metricKey": "general-households-in-dwellings",
-      "pageId": null,
+      "pageId": "ranking:general-households-in-dwellings",
       "title": "住宅に住む一般世帯数",
       "sources": [
         {
@@ -1290,7 +1290,7 @@
     },
     {
       "metricKey": "general-households-outside-dwellings",
-      "pageId": null,
+      "pageId": "ranking:general-households-outside-dwellings",
       "title": "住宅以外に住む一般世帯数",
       "sources": [
         {
@@ -2821,7 +2821,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-residents",
       "title": "介護老人保健施設在所者数",
       "sources": [
         {
@@ -3050,7 +3050,7 @@
     },
     {
       "metricKey": "geriatric-health-facility-staff",
-      "pageId": null,
+      "pageId": "ranking:geriatric-health-facility-staff",
       "title": "介護老人保健施設従事者数",
       "sources": [
         {
@@ -4791,7 +4791,7 @@
     },
     {
       "metricKey": "good-self-rated-health-rate-6plus",
-      "pageId": null,
+      "pageId": "ranking:good-self-rated-health-rate-6plus",
       "title": "自分の健康をよい・まあよいと感じる人の割合",
       "sources": [
         {

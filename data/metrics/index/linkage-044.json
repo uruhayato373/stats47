@@ -777,7 +777,7 @@
     },
     {
       "metricKey": "protective-facility-capacity",
-      "pageId": null,
+      "pageId": "ranking:protective-facility-capacity",
       "title": "保護施設定員数",
       "sources": [
         {
@@ -1053,7 +1053,7 @@
     },
     {
       "metricKey": "protective-facility-residents",
-      "pageId": null,
+      "pageId": "ranking:protective-facility-residents",
       "title": "保護施設在所者数",
       "sources": [
         {
@@ -1282,7 +1282,7 @@
     },
     {
       "metricKey": "protective-facility-staff",
-      "pageId": null,
+      "pageId": "ranking:protective-facility-staff",
       "title": "保護施設従事者数",
       "sources": [
         {

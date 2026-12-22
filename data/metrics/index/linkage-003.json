@@ -2097,7 +2097,7 @@
     },
     {
       "metricKey": "breast-cancer-screening-rate-40plus-female",
-      "pageId": null,
+      "pageId": "ranking:breast-cancer-screening-rate-40plus-female",
       "title": "乳がん検診を受けた人の割合",
       "sources": [
         {
@@ -9917,7 +9917,7 @@
     },
     {
       "metricKey": "care-home-yogo-staff",
-      "pageId": null,
+      "pageId": "ranking:care-home-yogo-staff",
       "title": "養護老人ホーム従事者数",
       "sources": [
         {

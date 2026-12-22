@@ -1327,7 +1327,7 @@
     },
     {
       "metricKey": "icu-bed-count",
-      "pageId": null,
+      "pageId": "ranking:icu-bed-count",
       "title": "ICUの病床数",
       "sources": [
         {
@@ -8330,7 +8330,7 @@
     },
     {
       "metricKey": "inpatients-from-outside-prefecture-rate",
-      "pageId": null,
+      "pageId": "ranking:inpatients-from-outside-prefecture-rate",
       "title": "県外から入院している患者の割合",
       "sources": [
         {
@@ -8637,7 +8637,7 @@
     },
     {
       "metricKey": "inpatients-treated-outside-prefecture-rate",
-      "pageId": null,
+      "pageId": "ranking:inpatients-treated-outside-prefecture-rate",
       "title": "県外の病院や診療所に入院している患者の割合",
       "sources": [
         {
@@ -9215,7 +9215,7 @@
     },
     {
       "metricKey": "institutional-household-members",
-      "pageId": null,
+      "pageId": "ranking:institutional-household-members",
       "title": "施設等の世帯人員数",
       "sources": [
         {
@@ -9287,7 +9287,7 @@
     },
     {
       "metricKey": "institutional-households",
-      "pageId": null,
+      "pageId": "ranking:institutional-households",
       "title": "施設等の世帯数",
       "sources": [
         {

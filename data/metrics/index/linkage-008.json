@@ -4628,7 +4628,7 @@
     },
     {
       "metricKey": "deer-processed-count",
-      "pageId": null,
+      "pageId": "ranking:deer-processed-count",
       "title": "食肉処理施設で解体したシカの頭数",
       "sources": [
         {
@@ -7309,7 +7309,7 @@
     },
     {
       "metricKey": "dental-ct-clinic-rate",
-      "pageId": null,
+      "pageId": "ranking:dental-ct-clinic-rate",
       "title": "歯科用CTがある歯科診療所の割合",
       "sources": [
         {
@@ -7953,7 +7953,7 @@
     },
     {
       "metricKey": "dental-home-visit-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:dental-home-visit-clinic-count",
       "title": "自宅への訪問診療をする歯科診療所数",
       "sources": [
         {
@@ -8501,7 +8501,7 @@
     },
     {
       "metricKey": "dental-implant-clinic-rate",
-      "pageId": null,
+      "pageId": "ranking:dental-implant-clinic-rate",
       "title": "インプラント手術をする歯科診療所の割合",
       "sources": [
         {

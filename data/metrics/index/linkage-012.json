@@ -112,7 +112,7 @@
     },
     {
       "metricKey": "elderly-single-households",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households",
       "title": "65歳以上世帯員の単独世帯数",
       "sources": [
         {
@@ -190,7 +190,7 @@
     },
     {
       "metricKey": "elderly-single-households-female",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-female",
       "title": "65歳以上世帯員の単独世帯数",
       "sources": [
         {
@@ -266,7 +266,7 @@
     },
     {
       "metricKey": "elderly-single-households-in-dwellings-age-65plus",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-in-dwellings-age-65plus",
       "title": "住宅に住む高齢単身世帯数",
       "sources": [
         {
@@ -494,7 +494,7 @@
     },
     {
       "metricKey": "elderly-single-households-male",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-male",
       "title": "65歳以上世帯員の単独世帯数",
       "sources": [
         {
@@ -570,7 +570,7 @@
     },
     {
       "metricKey": "elderly-single-households-not-in-labor-force-female",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-not-in-labor-force-female",
       "title": "65歳以上の単身者世帯（非労働力人口）",
       "sources": [
         {
@@ -602,7 +602,7 @@
     },
     {
       "metricKey": "elderly-single-households-not-in-labor-force-male",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-not-in-labor-force-male",
       "title": "65歳以上の単身者世帯（非労働力人口）",
       "sources": [
         {
@@ -637,7 +637,7 @@
     },
     {
       "metricKey": "elderly-single-households-unemployed-female",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-unemployed-female",
       "title": "65歳以上の単身者世帯（完全失業者数）",
       "sources": [
         {
@@ -669,7 +669,7 @@
     },
     {
       "metricKey": "elderly-single-households-unemployed-male",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-households-unemployed-male",
       "title": "65歳以上の単身者世帯（完全失業者数）",
       "sources": [
         {

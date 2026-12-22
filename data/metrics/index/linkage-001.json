@@ -6147,7 +6147,7 @@
     },
     {
       "metricKey": "arrivals-from-abroad",
-      "pageId": null,
+      "pageId": "ranking:arrivals-from-abroad",
       "title": "国外からの転入者数",
       "sources": [
         {
@@ -6392,7 +6392,7 @@
     },
     {
       "metricKey": "arrivals-from-abroad-foreign",
-      "pageId": null,
+      "pageId": "ranking:arrivals-from-abroad-foreign",
       "title": "国外からの転入者数",
       "sources": [
         {
