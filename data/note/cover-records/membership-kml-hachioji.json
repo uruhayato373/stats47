@@ -12,5 +12,51 @@
       "evidence": "docs/31_note記事原稿/membership/membership-kml-hachioji/draft.md 本文確認2026-12-22。八王子市の学校209件（2023年度）と公示地価147件（2026年）のKMLを、Googleマイマップの別々のレイヤに取り込む手順。PCでの取り込みとレイヤごとの色分けは2026-12-22に実測。スマホ実機は未確認のため画面の完成図は描かない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "06324aa5d2f5527f9fb936213f2e88ea3884ec482ff62f23dfe397ee02d8e183",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/membership-kml-hachioji/revisions/06324aa5d2f5527f9fb936213f2e88ea3884ec482ff62f23dfe397ee02d8e183.png"
+      },
+      "bytes": 2126935,
+      "id": "06324aa5d2f5527f9fb936213f2e88ea3884ec482ff62f23dfe397ee02d8e183",
+      "kind": "candidate",
+      "version": "pop-NCP-007-v4-07dec87a320b",
+      "createdAt": "2026-12-22T06:27:20.352Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "49af6fc3a079e07c7b25abcaa50026d045ec82a1a34f3f9cba28b359a5a18aa7"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "2026-12-22 本人がチャットで採用を承認 (「推奨案で採用」)。原寸と幅320pxで5行の文言・誤字・文字切れなし、人物・地図・ロゴの描き込みなしを確認済み",
+        "reviewedAt": "2026-12-22T06:27:29.971Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "49af6fc3a079e07c7b25abcaa50026d045ec82a1a34f3f9cba28b359a5a18aa7",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/membership-kml-hachioji/inputs/49af6fc3a079e07c7b25abcaa50026d045ec82a1a34f3f9cba28b359a5a18aa7.json"
+          },
+          "bytes": 9306
+        },
+        "production": {
+          "id": "NCI-00519",
+          "policyId": "NCP-007",
+          "policyVersion": 4,
+          "planSha256": "07dec87a320b576e6bdc6b88fd0c8ccb7f23cac702558adb89a47de6a2c6fb3b"
+        }
+      }
+    }
+  ]
 }
