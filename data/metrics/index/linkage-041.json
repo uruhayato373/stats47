@@ -2,6 +2,425 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "population-aged-12-14-male",
+      "pageId": null,
+      "title": "12～14歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141101"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141101"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141101"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "013",
+                  "014",
+                  "015"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d54e9487f3c5b908"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-12-14-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-12-14-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-14-19",
+      "pageId": null,
+      "title": "14～19歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1412"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1412"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1412"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4247d997c7a3a0a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-14-19",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-14-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-14-19-female",
+      "pageId": null,
+      "title": "14～19歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141202"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141202"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141202"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "16a9ae67f18a0468"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-14-19-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-14-19-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-14-19-male",
+      "pageId": null,
+      "title": "14～19歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A141201"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A141201"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A141201"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fb0076bf76e3d3e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-14-19-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-14-19-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "population-aged-15-17",
+      "pageId": null,
+      "title": "15～17歳人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1413"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1413"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1413"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4bb5346a7e59fd7d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-15-17",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-15-17",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-aged-15-17-female",
       "pageId": null,
       "title": "15～17歳人口",
@@ -7995,913 +8414,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "prefectural-assembly-female-share",
-      "pageId": "ranking:prefectural-assembly-female-share",
-      "title": "都道府県議会議員に占める女性の割合",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.gender.go.jp/research/kenkyu/suishinjokyo/2025/pdf/rep/21-1.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "bb44afe5a6b9805a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:gender-participation",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:prefectural-assembly-female-share",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:gender-participation",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "gender-participation"
-      ]
-    },
-    {
-      "metricKey": "prefectural-assembly-members",
-      "pageId": "ranking:prefectural-assembly-members",
-      "title": "都道府県議会議員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D1210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D1210"
-        },
-        "derived": false,
-        "configHash": "a585fbbd97531542"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:prefectural-assembly-members",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "prefectural-auto-environment-tax-application-count",
-      "pageId": "ranking:prefectural-auto-environment-tax-application-count",
-      "title": "自動車税環境性能割の申告納付の申請総件数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.soumu.go.jp/main_content/001048599.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "b74aa25a458bda81"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:prefectural-auto-environment-tax-application-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-government-digital",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-government-digital"
-      ]
-    },
-    {
-      "metricKey": "prefectural-auto-environment-tax-online-application-count",
-      "pageId": "ranking:prefectural-auto-environment-tax-online-application-count",
-      "title": "自動車税環境性能割の申告納付のオンライン申請件数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.soumu.go.jp/main_content/001048599.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "b74aa25a458bda81"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:prefectural-auto-environment-tax-online-application-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-government-digital",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-government-digital"
-      ]
-    },
-    {
-      "metricKey": "prefectural-auto-environment-tax-online-application-rate",
-      "pageId": "ranking:prefectural-auto-environment-tax-online-application-rate",
-      "title": "自動車税環境性能割の申告納付のオンライン申請率",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.soumu.go.jp/main_content/001048599.zip"
-        },
-        "fetcherKey": "manual",
-        "configHash": "b74aa25a458bda81"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-government-digital",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:prefectural-auto-environment-tax-online-application-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-government-digital",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-government-digital"
-      ]
     }
   ]
 }

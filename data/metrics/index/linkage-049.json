@@ -2,6 +2,176 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "service-industry-sales-other-services",
+      "pageId": "ranking:service-industry-sales-other-services",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630108"
+        },
+        "derived": false,
+        "configHash": "a8ad41352c344296"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-other-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-professional-scientific-technical",
+      "pageId": "ranking:service-industry-sales-professional-scientific-technical",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630103"
+        },
+        "derived": false,
+        "configHash": "902498a2c3af9619"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-professional-scientific-technical",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-real-estate-leasing",
+      "pageId": "ranking:service-industry-sales-real-estate-leasing",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630102"
+        },
+        "derived": false,
+        "configHash": "1e36608fd2bcba04"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-real-estate-leasing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-total",
+      "pageId": "ranking:service-industry-sales-total",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C6301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C6301"
+        },
+        "derived": false,
+        "configHash": "af783fa5c10ff8ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-industry-sales-transport-postal",
+      "pageId": "ranking:service-industry-sales-transport-postal",
+      "title": "サービス産業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C630101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C630101"
+        },
+        "derived": false,
+        "configHash": "ffb409b8a59c6c43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:service-industry-sales-transport-postal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "service-workers-from2010",
       "pageId": "ranking:service-workers-from2010",
       "title": "サービス職業従事者数",
@@ -7733,950 +7903,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-age-55plus",
-      "pageId": null,
-      "title": "母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A840205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A840205"
-        },
-        "derived": false,
-        "configHash": "771f3b9edb62ea0d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:single-mother-households-age-55plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-mother-households-income-100to199",
-      "pageId": "ranking:single-mother-households-income-100to199",
-      "title": "所得100〜199万円の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008606",
-          "filters": {
-            "cdTab": "003-2022",
-            "cdCat01": "2"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008606",
-          "cdCat01": "2",
-          "cdTab": "003-2022"
-        },
-        "derived": false,
-        "configHash": "2064f9ef598a4c32"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-income-100to199",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
-    },
-    {
-      "metricKey": "single-mother-households-income-200to299",
-      "pageId": "ranking:single-mother-households-income-200to299",
-      "title": "所得200〜299万円の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008606",
-          "filters": {
-            "cdTab": "003-2022",
-            "cdCat01": "3"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008606",
-          "cdCat01": "3",
-          "cdTab": "003-2022"
-        },
-        "derived": false,
-        "configHash": "f3b306f0289673c3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-income-200to299",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
-    },
-    {
-      "metricKey": "single-mother-households-income-300to399",
-      "pageId": "ranking:single-mother-households-income-300to399",
-      "title": "所得300〜399万円の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008606",
-          "filters": {
-            "cdTab": "003-2022",
-            "cdCat01": "4"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008606",
-          "cdCat01": "4",
-          "cdTab": "003-2022"
-        },
-        "derived": false,
-        "configHash": "9c1709618094a064"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-income-300to399",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
-    },
-    {
-      "metricKey": "single-mother-households-income-400to499",
-      "pageId": "ranking:single-mother-households-income-400to499",
-      "title": "所得400〜499万円の母子世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008606",
-          "filters": {
-            "cdTab": "003-2022",
-            "cdCat01": "5"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008606",
-          "cdCat01": "5",
-          "cdTab": "003-2022"
-        },
-        "derived": false,
-        "configHash": "5c4c081a3f2babb5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:single-parent-households",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:single-mother-households-income-400to499",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:single-parent-households",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "single-parent-households"
-      ]
     }
   ]
 }

@@ -1,6 +1,7 @@
 import { statsR2Key } from "../../../r2-storage/mirror/r2-keys.mjs";
 /**
  * 第 11 回 NDB オープンデータ「特定健診 標準的な質問票」の都道府県別表から、設問ごとの回答割合を取り込む。
+ * 同じ回の検査値の分布 (BMI・HbA1c) から、基準以上の人の割合も取り込む (EXAMINATIONS)。
  *
  * 使い方: node --import tsx .claude/scripts/themes/ingest-ndb-questionnaire.mjs [--write-local]
  *   --write-local を付けると 観測値の置き場 に書く (R2 へは上げない)。
@@ -55,6 +56,12 @@ export const QUESTIONS = {
   'health-checkup-blood-pressure-medication-rate': {
     question: 1, titlePattern: /現在、血圧を下げる薬を使用しているか/, answers: ['はい', 'いいえ'], numerator: ['はい'],
   },
+  'health-checkup-glucose-medication-rate': {
+    question: 2, titlePattern: /血糖を下げる薬又はインスリン注射を使用しているか/, answers: ['はい', 'いいえ'], numerator: ['はい'],
+  },
+  'health-checkup-lipid-medication-rate': {
+    question: 3, titlePattern: /コレステロールや中性脂肪を下げる薬を使用しているか/, answers: ['はい', 'いいえ'], numerator: ['はい'],
+  },
   'health-checkup-smoking-rate': {
     question: 8, titlePattern: /現在、たばこを習慣的に吸っている/, answers: ['はい', 'いいえ'], numerator: ['はい'],
   },
@@ -83,6 +90,25 @@ export const QUESTIONS = {
     question: 20, titlePattern: /睡眠で休養が十分とれている/, answers: ['はい', 'いいえ'], numerator: ['はい'],
   },
 };
+
+/**
+ * 検査値の階層別の人数。bins は原典の B 列に並ぶ順で、numerator は割合の分子にする階層。
+ * 年齢別のセルは 10 未満が秘匿されるので使わず、秘匿の無い男女それぞれの中計だけを足す。
+ */
+export const EXAMINATIONS = {
+  'health-checkup-bmi-25-plus-rate': {
+    examination: 'BMI', sheet: 'BMI', member: 'BMI',
+    bins: ['40.0以上', '35.0以上40.0未満', '30.0以上35.0未満', '25.0以上30.0未満', '20.0以上25.0未満', '18.5以上20.0未満', '18.5未満'],
+    numerator: ['40.0以上', '35.0以上40.0未満', '30.0以上35.0未満', '25.0以上30.0未満'],
+  },
+  'health-checkup-hba1c-65-plus-rate': {
+    examination: 'HbA1C', sheet: 'HbA1C', member: 'HbA1C',
+    bins: ['8.4以上', '8.0以上8.4未満', '6.5以上8.0未満', '6.0以上6.5未満', '5.6以上6.0未満', '5.6未満'],
+    numerator: ['8.4以上', '8.0以上8.4未満', '6.5以上8.0未満'],
+  },
+};
+
+export const examinationMemberOf = (spec) => `07_特定健診_検査項目/${spec.member}　都道府県別性年齢階級別分布.xlsx`;
 
 const toFullWidth = (n) => String(n).replace(/\d/g, (d) => FULL_WIDTH_DIGITS[Number(d)]);
 
@@ -142,15 +168,55 @@ export function extractQuestion(sheet, spec) {
   return { rows, unknownGeography: observations.at(-1) };
 }
 
+/** 検査値の分布の 1 シートから 47 都道府県の、基準以上の人の割合を取り出す */
+export function extractExamination(sheet, spec) {
+  const cell = (row, col) => sheet.getCell(row, col).value;
+  const heading = String(cell(1, 1));
+  assert.ok(heading.includes(`特定健診（${spec.examination})`), 'NDB examination name drift');
+  assert.ok(heading.includes(`：${YEAR_NAME}`), 'NDB data year drift');
+  const columns = Object.values(SEX_COLUMNS);
+  for (const { first, subtotal } of columns) {
+    AGE_CLASSES.forEach((label, i) => assert.equal(cell(HEADER_ROW, first + i), label, 'NDB age class header drift'));
+    assert.equal(cell(HEADER_ROW, subtotal), '中計', 'NDB subtotal header drift');
+  }
+  assert.ok(spec.numerator.length > 0 && spec.numerator.every((bin) => spec.bins.includes(bin)), 'numerator must be bins');
+
+  const names = [...prefectures.map((p) => p.prefName), UNKNOWN_GEOGRAPHY];
+  const observations = names.map((name, index) => {
+    let numerator = 0;
+    let denominator = 0;
+    spec.bins.forEach((bin, offset) => {
+      const row = FIRST_DATA_ROW + index * spec.bins.length + offset;
+      assert.equal(cell(row, 1), name, 'NDB geographic row drift');
+      assert.equal(String(cell(row, 2)), bin, 'NDB bin row drift');
+      for (const { first, subtotal } of columns) {
+        const total = cell(row, subtotal);
+        assert.ok(typeof total === 'number' && Number.isSafeInteger(total) && total >= MIN_PUBLISHED_COUNT, 'NDB suppressed or invalid count');
+        const byAge = AGE_CLASSES.map((_, i) => cell(row, first + i));
+        if (byAge.every((value) => typeof value === 'number')) assert.equal(byAge.reduce((a, b) => a + b, 0), total, 'NDB age subtotal');
+        denominator += total;
+        if (spec.numerator.includes(bin)) numerator += total;
+      }
+    });
+    const value = (numerator / denominator) * 100;
+    assert.ok(value > 0 && value < 100, 'NDB share out of range');
+    return { areaCode: index < prefectures.length ? prefectures[index].prefCode : null, areaName: name, numerator, denominator, value };
+  });
+  const endRow = FIRST_DATA_ROW + names.length * spec.bins.length;
+  assert.ok(!names.includes(String(cell(endRow, 1) ?? '')), 'NDB unexpected extra geographic rows');
+  return { rows: observations.slice(0, prefectures.length), unknownGeography: observations.at(-1) };
+}
+
 /** 指標定義と、このスクリプトの設問表が同じものを指していることを確かめる */
 export function assertConfigMatches(key, config, spec) {
+  const member = spec.bins ? examinationMemberOf(spec) : archiveMemberOf(spec.question);
   // 公開 (isActive) は問わない。R2 に値を上げる前は非公開のまま取り込めるようにする
   // (値の無い公開中の指標は、空のランキングページとして配信されてしまう)
   assert.ok(config, `Register config first: ${key}`);
   assert.equal(config.source.kind, 'external');
   assert.equal(config.source.fetcherKey, 'manual');
-  assert.equal(config.source.config.archiveMember, archiveMemberOf(spec.question), `archiveMember drift: ${key}`);
-  assert.equal(config.source.config.provenance.table, archiveMemberOf(spec.question), `provenance.table drift: ${key}`);
+  assert.equal(config.source.config.archiveMember, member, `archiveMember drift: ${key}`);
+  assert.equal(config.source.config.provenance.table, member, `provenance.table drift: ${key}`);
   assert.equal(config.unit, '％', `Metric unit drift: ${key}`);
   assert.deepEqual(config.years, { from: DATA_YEAR, to: DATA_YEAR }, `Metric years drift: ${key}`);
   assert.equal(config.yearFormat, 'fiscal', `Metric year semantics drift: ${key}`);
@@ -159,7 +225,7 @@ export function assertConfigMatches(key, config, spec) {
 }
 
 async function loadArchive(source, directory) {
-  const path = join(directory, 'ndb11-questionnaire.zip');
+  const path = join(directory, `ndb11-${source.sha256.slice(0, 12)}.zip`);
   let bytes;
   try {
     bytes = await readFile(path);
@@ -190,29 +256,33 @@ export async function main() {
     },
   });
 
-  const entries = Object.entries(QUESTIONS).map(([key, spec]) => {
+  const entries = Object.entries({ ...QUESTIONS, ...EXAMINATIONS }).map(([key, spec]) => {
     const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assertConfigMatches(key, config, spec);
     return { key, spec, config };
   });
-  const archives = new Set(entries.map(({ config }) => `${config.source.config.provenance.url} ${config.source.config.provenance.sha256}`));
-  assert.equal(archives.size, 1, 'All questionnaire metrics must read the same archive');
-  const { url, sha256 } = entries[0].config.source.config.provenance;
-
-  const zip = await JSZip.loadAsync(await loadArchive({ url, sha256 }, resolve(options['source-dir'])));
+  // 質問票と検査項目は別の zip。同じ zip は 1 回だけ取る
+  const archives = new Map();
+  for (const { config } of entries) {
+    const { url, sha256 } = config.source.config.provenance;
+    if (!archives.has(sha256)) archives.set(sha256, { url, sha256 });
+  }
+  assert.equal(archives.size, 2, 'Metrics must read the questionnaire and examination archives');
+  const zips = new Map();
+  for (const source of archives.values()) zips.set(source.sha256, await JSZip.loadAsync(await loadArchive(source, resolve(options['source-dir']))));
   const generatedAt = new Date().toISOString();
   const files = [];
   const series = [];
   for (const { key, spec, config } of entries) {
     const member = config.source.config.archiveMember;
-    const bytes = await zip.file(member)?.async('nodebuffer');
+    const bytes = await zips.get(config.source.config.provenance.sha256).file(member)?.async('nodebuffer');
     assert.ok(bytes, `NDB archive member missing: ${member}`);
     assert.equal(sha(bytes), config.source.config.memberSha256, `NDB archive member changed: ${key}`);
     const workbook = new Excel.Workbook();
     await workbook.xlsx.load(/** @type {any} */ (bytes));
-    const sheet = workbook.getWorksheet('質問項目');
+    const sheet = workbook.getWorksheet(spec.bins ? spec.sheet : '質問項目');
     assert.ok(sheet, 'NDB sheet missing');
-    const { rows, unknownGeography } = extractQuestion(sheet, spec);
+    const { rows, unknownGeography } = spec.bins ? extractExamination(sheet, spec) : extractQuestion(sheet, spec);
 
     const payload = parseStatsValuesPayload({
       metricKey: key,
@@ -233,7 +303,7 @@ export async function main() {
     const sorted = [...rows].sort((a, b) => b.value - a.value);
     series.push({
       metricKey: key,
-      question: spec.question,
+      ...(spec.bins ? { examination: spec.examination } : { question: spec.question }),
       year: DATA_YEAR,
       unit: config.unit,
       prefectures: rows.length,
@@ -258,7 +328,7 @@ export async function main() {
     status: 'PASS',
     generatedAt,
     localStaged: options['write-local'],
-    source: { url, sha256 },
+    sources: [...archives.values()],
     metrics: series.length,
     rows: series.reduce((n, s) => n + s.prefectures, 0),
     files: files.map(({ content, ...file }) => file),

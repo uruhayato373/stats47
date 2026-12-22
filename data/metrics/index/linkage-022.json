@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "health-checkup-bmi-25-plus-rate",
+      "pageId": null,
+      "title": "BMIが25以上の人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711940.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "63a6c9e41d299317"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-bmi-25-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-breakfast-skipping-rate",
       "pageId": "ranking:health-checkup-breakfast-skipping-rate",
       "title": "朝食欠食が週3回以上の割合",
@@ -405,6 +429,54 @@
       "themes": []
     },
     {
+      "metricKey": "health-checkup-glucose-medication-rate",
+      "pageId": null,
+      "title": "血糖を下げる薬やインスリン注射を使っている人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711941.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "442123256f8d169e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-glucose-medication-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-checkup-hba1c-65-plus-rate",
+      "pageId": null,
+      "title": "HbA1cが6.5%以上の人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711940.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "63a6c9e41d299317"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-hba1c-65-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-late-dinner-rate",
       "pageId": "ranking:health-checkup-late-dinner-rate",
       "title": "就寝前2時間以内の夕食が週3回以上の割合",
@@ -621,6 +693,30 @@
       "themes": [
         "health-checkups"
       ]
+    },
+    {
+      "metricKey": "health-checkup-lipid-medication-rate",
+      "pageId": null,
+      "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/12400000/001711941.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "442123256f8d169e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-lipid-medication-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "health-checkup-rate-lifestyle-diseases",
@@ -7722,140 +7818,6 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-students-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-male",
-      "pageId": null,
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E450101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E450101"
-        },
-        "derived": false,
-        "configHash": "af109c5c17f5507f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-national",
-      "pageId": "ranking:high-school-students-national",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E4511"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E4511"
-        },
-        "derived": false,
-        "configHash": "1561215e612ac001"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-national",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-part-time-course",
-      "pageId": "ranking:high-school-students-part-time-course",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E450120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E450120"
-        },
-        "derived": false,
-        "configHash": "5bb3bc3743ac8048"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-part-time-course",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-students-per-teacher",
-      "pageId": "ranking:high-school-students-per-teacher",
-      "title": "高等学校生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0510303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0510303"
-        },
-        "derived": false,
-        "configHash": "743ec2bb8a34c794"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-students-per-teacher",
           "kind": "ranking"
         }
       ],

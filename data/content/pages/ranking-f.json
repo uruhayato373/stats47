@@ -5306,6 +5306,14 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-bmi-25-plus-rate",
+      "kind": "ranking",
+      "key": "health-checkup-bmi-25-plus-rate",
+      "title": "BMIが25以上の人の割合",
+      "href": "/ranking/health-checkup-bmi-25-plus-rate",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-breakfast-skipping-rate",
       "kind": "ranking",
       "key": "health-checkup-breakfast-skipping-rate",
@@ -5370,12 +5378,36 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-glucose-medication-rate",
+      "kind": "ranking",
+      "key": "health-checkup-glucose-medication-rate",
+      "title": "血糖を下げる薬やインスリン注射を使っている人の割合",
+      "href": "/ranking/health-checkup-glucose-medication-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:health-checkup-hba1c-65-plus-rate",
+      "kind": "ranking",
+      "key": "health-checkup-hba1c-65-plus-rate",
+      "title": "HbA1cが6.5%以上の人の割合",
+      "href": "/ranking/health-checkup-hba1c-65-plus-rate",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-late-dinner-rate",
       "kind": "ranking",
       "key": "health-checkup-late-dinner-rate",
       "title": "就寝前2時間以内の夕食が週3回以上の割合",
       "href": "/ranking/health-checkup-late-dinner-rate",
       "published": true
+    },
+    {
+      "id": "ranking:health-checkup-lipid-medication-rate",
+      "kind": "ranking",
+      "key": "health-checkup-lipid-medication-rate",
+      "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
+      "href": "/ranking/health-checkup-lipid-medication-rate",
+      "published": false
     },
     {
       "id": "ranking:health-checkup-rate-lifestyle-diseases",

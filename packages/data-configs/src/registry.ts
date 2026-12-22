@@ -2205,6 +2205,7 @@ import { headEmploymentIncomeWorkerHouseholds } from "../../../data/metrics/head
 import { healthCenterEnvironmentalInspectionGuidanceCount } from "../../../data/metrics/health-center-environmental-inspection-guidance-count";
 import { healthCenterExpensesPrefecture } from "../../../data/metrics/health-center-expenses-prefecture";
 import { healthCheckupBloodPressureMedicationRate } from "../../../data/metrics/health-checkup-blood-pressure-medication-rate";
+import { healthCheckupBmi25PlusRate } from "../../../data/metrics/health-checkup-bmi-25-plus-rate";
 import { healthCheckupBreakfastSkippingRate } from "../../../data/metrics/health-checkup-breakfast-skipping-rate";
 import { healthCheckupConsumptionExpenditure } from "../../../data/metrics/health-checkup-consumption-expenditure";
 import { healthCheckupDailyActivityRate } from "../../../data/metrics/health-checkup-daily-activity-rate";
@@ -2213,7 +2214,10 @@ import { healthCheckupDailySnackingRate } from "../../../data/metrics/health-che
 import { healthCheckupExerciseHabitRate } from "../../../data/metrics/health-checkup-exercise-habit-rate";
 import { healthCheckupFastEatingRate } from "../../../data/metrics/health-checkup-fast-eating-rate";
 import { healthCheckupFastWalkingRate } from "../../../data/metrics/health-checkup-fast-walking-rate";
+import { healthCheckupGlucoseMedicationRate } from "../../../data/metrics/health-checkup-glucose-medication-rate";
+import { healthCheckupHba1c65PlusRate } from "../../../data/metrics/health-checkup-hba1c-65-plus-rate";
 import { healthCheckupLateDinnerRate } from "../../../data/metrics/health-checkup-late-dinner-rate";
+import { healthCheckupLipidMedicationRate } from "../../../data/metrics/health-checkup-lipid-medication-rate";
 import { healthCheckupRateLifestyleDiseases } from "../../../data/metrics/health-checkup-rate-lifestyle-diseases";
 import { healthCheckupRecipientsHealthCenterGeneral } from "../../../data/metrics/health-checkup-recipients-health-center-general";
 import { healthCheckupRecipientsHealthCenterInfant } from "../../../data/metrics/health-checkup-recipients-health-center-infant";
@@ -3925,6 +3929,7 @@ import { pharmacyCountPer100km2 } from "../../../data/metrics/pharmacy-count-per
 import { pharmacyCount } from "../../../data/metrics/pharmacy-count";
 import { pharmacyFreeMunicipalityCount } from "../../../data/metrics/pharmacy-free-municipality-count";
 import { pharmacyPharmacistCount } from "../../../data/metrics/pharmacy-pharmacist-count";
+import { pharmacySundayOpeningRegisteredPer100k } from "../../../data/metrics/pharmacy-sunday-opening-registered-per-100k";
 import { photoPrintingConsumptionExpenditure } from "../../../data/metrics/photo-printing-consumption-expenditure";
 import { physicalDisabilityCertificatesHearingBalance } from "../../../data/metrics/physical-disability-certificates-hearing-balance";
 import { physicalDisabilityCertificatesInternal } from "../../../data/metrics/physical-disability-certificates-internal";
@@ -8091,6 +8096,7 @@ const METRICS: readonly MetricConfig[] = [
   healthCenterEnvironmentalInspectionGuidanceCount,
   healthCenterExpensesPrefecture,
   healthCheckupBloodPressureMedicationRate,
+  healthCheckupBmi25PlusRate,
   healthCheckupBreakfastSkippingRate,
   healthCheckupConsumptionExpenditure,
   healthCheckupDailyActivityRate,
@@ -8099,7 +8105,10 @@ const METRICS: readonly MetricConfig[] = [
   healthCheckupExerciseHabitRate,
   healthCheckupFastEatingRate,
   healthCheckupFastWalkingRate,
+  healthCheckupGlucoseMedicationRate,
+  healthCheckupHba1c65PlusRate,
   healthCheckupLateDinnerRate,
+  healthCheckupLipidMedicationRate,
   healthCheckupRateLifestyleDiseases,
   healthCheckupRecipientsHealthCenterGeneral,
   healthCheckupRecipientsHealthCenterInfant,
@@ -9811,6 +9820,7 @@ const METRICS: readonly MetricConfig[] = [
   pharmacyCount,
   pharmacyFreeMunicipalityCount,
   pharmacyPharmacistCount,
+  pharmacySundayOpeningRegisteredPer100k,
   photoPrintingConsumptionExpenditure,
   physicalDisabilityCertificatesHearingBalance,
   physicalDisabilityCertificatesInternal,
