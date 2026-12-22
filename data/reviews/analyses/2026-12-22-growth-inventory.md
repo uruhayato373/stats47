@@ -65,8 +65,8 @@ tasks: [BLOG-GROWTH-2026-01, SEARCH-EXISTING-PAGES-01, GEO-UNUSED-DATA-CONTENT-0
 |`minimum-wage-increase-rate-prefecture-gap`|0 / 13|`minimum-wage-gap-regional-economy`|0 / 7|
 |`professor-income-prefecture-gap`|6 / 305|`university-professor-annual-income-prefecture-gap`|0 / 0|
 |`peach-expenditure-ranking`|2 / 124|`peach-consumption-expenditure-prefecture-gap`|0 / 31|
-|`public-phone-count-prefecture-gap`|2 / 137|`public-phone-count`|8 / 618|
-|`pachinko-education-cost`|1 / 132|`pachinko-shop-density-per-10k-vs-high-school-education-cost`|3 / 121|
+|`public-phone-count`|8 / 618|`public-phone-count-prefecture-gap`|2 / 137|
+|`pachinko-shop-density-per-10k-vs-high-school-education-cost`|3 / 121|`pachinko-education-cost`|1 / 132|
 
 ## 採用と見送り
 
