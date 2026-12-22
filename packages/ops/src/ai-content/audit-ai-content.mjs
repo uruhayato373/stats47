@@ -58,6 +58,8 @@ const R2_PUBLIC = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_ORIGIN;
 
 // --- ルール定数 (プロンプトと同期。変更時は ranking-content-prompt.ts も確認) ---
 const NG_WORDS = ["ワースト", "ベスト", "激減", "急増", "衝撃"];
+// 生成の指示の側の言葉。読者には意味が通らない (2026-12-22 の抜き取り審査で 195 件中 10 件に混入)
+const INTERNAL_WORDING_RE = /提供データ|提供された(?:データ|値|数値)|与えられた(?:データ|値)|計算済み|プロンプト|照合表|指標の限定/;
 const FAQ_SPECULATION = [
   "と考えられます", "と思われます", "でしょう", "かもしれません",
   "と推測", "の可能性があります", "と見られます",
@@ -315,6 +317,11 @@ export function auditRow(row, options = {}) {
         `都・道・府を含む集合を「県」で数えている ${bad.length} 件 (「都道府県」か「道県」「都府県」と書く)。例: ${bad.slice(0, 3).join(" / ")}`,
       );
     }
+  }
+
+  for (const [label, text] of [["faq", faq], ["insights", insights], ["regionalAnalysis", regionalAnalysis]]) {
+    const hit = typeof text === "string" ? text.match(INTERNAL_WORDING_RE) : null;
+    if (hit) add("blocker", "internal-wording", `${label}: 生成の指示の側の言葉「${hit[0]}」が本文に出ている`);
   }
 
   // 主張の照合 (限定語・1 位と最下位の倍率・平均との上下)。判定の理由は claim-audit.mjs の冒頭
