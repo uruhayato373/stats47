@@ -3,8 +3,8 @@ title: 静岡県の財政指標は市町でどこまで割れているのか
 seoTitle: "静岡県の市町村別 財政力指数と実質公債費比率の差を比較"
 description: 同じ静岡県でも、財政力指数は最高の長泉町が1.16、最低の松崎町と西伊豆町が0.26と大きく開いています。35市町の財政力指数と実質公債費比率を並べ、県内の差の大きさと位置を整理します。
 slug: shizuoka-municipal-finance
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

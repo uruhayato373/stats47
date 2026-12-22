@@ -6,7 +6,7 @@ description: "自動車を含む輸送用機械の出荷額は、愛知県だけ
 category: miningindustry
 archetype: A
 tags: [製造業, 産業構造変化]
-published: false
+published: true
 publishedAt: 2026-06-07
 updatedAt: 2026-12-16
 ---

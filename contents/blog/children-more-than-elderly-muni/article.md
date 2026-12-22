@@ -12,9 +12,9 @@ tags:
   - 人口構造
   - 市区町村
   - 国勢調査
-publishedAt: 2026-12-17
+publishedAt: 2026-12-22
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/children-more-than-elderly-muni/og.png
 ---
 

@@ -12,7 +12,7 @@ tags:
   - 消費量
 publishedAt: 2026-04-27
 updatedAt: "2026-12-16"
-published: false
+published: true
 archetype: D2
 ---
 

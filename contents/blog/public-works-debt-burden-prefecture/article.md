@@ -12,9 +12,9 @@ tags:
   - 地方債
   - 将来負担比率
   - 地方交付税
-publishedAt: 2026-12-17
+publishedAt: 2026-12-22
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/public-works-debt-burden-prefecture/og.png
 ---
 

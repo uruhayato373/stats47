@@ -3,8 +3,8 @@ title: 北海道の人は東京圏へどれだけ流れるのか
 seoTitle: "北海道の人口移動 2025年 相手県別の純移動と東京圏への流れ"
 description: 転出が転入を上回り続ける北海道で、人はどの県へ向かい、どの県から来ているのでしょうか。2025年の相手県別の純移動から、東京圏と東北の向きの違いを読み解きます。
 slug: hokkaido-migration-flow
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 
