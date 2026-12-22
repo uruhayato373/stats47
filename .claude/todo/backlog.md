@@ -1457,6 +1457,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 市区町村ランキング manufacturing-shipment-amount の解説と FAQ (R2 の ai-content.json) が、対象を「従業者4人以上の事業所」と書いている。2021 年以降の値は全事業所が対象。次: 解説と FAQ の該当の文だけを直し、R2 の上書きの承認を取る
 - **観測 (2026-12-19)** 2026-12-19 週次監査 blog-remediation の chart-axes が 0 → 4。公開中の散布図 4 枚に source.json の axes が無い (fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter・manufacturing-strength-factory-size/workforce-productivity-scatter・vacant-houses-population-decline の population-vs-abandoned-vacancy-scatter と population-vs-rental-vacancy-scatter)。ほかに low-birthweight-rate-prefecture-gap の時系列の図 1 枚が指標の今の値と違う。直すには generate-article-charts で作り直して R2 の記事データを上書きする (承認が要る)。再現: npx tsx .claude/scripts/blog/audit-chart-axes.ts
 - **観測 (2026-12-22)** 2026-12-22 図の年の更新 (refresh-chart-year) で見つけた穴: (1) 図の source.json の rankingKey が本文・alt の指標と違っても止まらない (中華そばの図が生うどん・そば、労働生産性の図が出荷額の総額。2本とも修正済み)。alt と label の照合を quality-gate に足す。(2) 取り直した値の unit が元の data の unit と違っても元の unit を残す (実収入が 80,398万円 と表示。修正済み)。rebuildChartData で unit の不一致を止める。(3) 本文に残る「[仮説]」「実データ」「data」と、書き手向けの制約文を gate が検出しない
+- **観測 (2026-12-22)** 2026-12-22 本文の機械検査 STATS_TABLE_UNVERIFIED が、e-Gov の法令 URL の番号 (laws.e-gov.go.jp/law/333CO0000000189) の数字10桁を統計表 ID と取り違えて止める。geo-school-distance-children は法令へのリンクを外して回避した。URL の中の番号を対象から外す
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]

@@ -627,3 +627,17 @@
 {"key":"2b17a7878aeb975d","date":"2026-12-22","slug":"white-bread-consumption-quantity-prefecture-gap","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"definition","summary":"前回の指摘が残っています。"}
 {"key":"435de8e58bfa36d4","date":"2026-12-22","slug":"designated-difficult-disease-prefecture-gap","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"chart-text","summary":"前回の指摘が残っています。"}
 {"key":"88a9e3c34fa21246","date":"2026-12-22","slug":"designated-difficult-disease-prefecture-gap","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"causal","summary":"「診断体制の影響ではなく」は確かめていない否定で、後半は同じことを言い換えています。"}
+{"key":"589599d343d5fde5","date":"2026-12-22","slug":"geo-car-free-elderly","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"source","summary":"Geo分析標準が公開ページに求める取得日がありません。"}
+{"key":"c5c5b505c6b22465","date":"2026-12-22","slug":"geo-car-free-elderly","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"structure","summary":"型Hと Geo分析標準が求める「入力から集計までの手順と保存則」が本文にありません。"}
+{"key":"e65fbbb098d69a9b","date":"2026-12-22","slug":"geo-medical-access-2050","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"definition","summary":"仮定は病院と診療所の両方が閉じないことです。"}
+{"key":"ae9408bf363eb49d","date":"2026-12-22","slug":"geo-medical-access-2050","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"definition","summary":"病院だけに絞った結果を「近くに医療機関がない」と書くと、診療所もないように読めます。"}
+{"key":"46d26341d3af4154","date":"2026-12-22","slug":"geo-medical-access-2050","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"source","summary":"Geo分析標準が公開ページに求める取得日がありません。"}
+{"key":"a5c6ee29cd680b75","date":"2026-12-22","slug":"geo-medical-access-2050","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"structure","summary":"型Hと Geo分析標準が求める「入力から集計までの手順と保存則」が本文にありません。"}
+{"key":"f6f028abe60aaa3f","date":"2026-12-22","slug":"geo-school-distance-children","mode":"expert","verdict":"REVISE","severity":"BLOCK","type":"source","summary":"「公立学校の施設費に関する法律の施行令」という法令ではありません。"}
+{"key":"8cddb1b29db8e94f","date":"2026-12-22","slug":"geo-school-distance-children","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"source","summary":"Geo分析標準が公開ページに求める取得日がありません。"}
+{"key":"4d874d0abf81c556","date":"2026-12-22","slug":"geo-school-distance-children","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"structure","summary":"型Hと Geo分析標準が求める「入力から集計までの手順と保存則」が本文にありません。"}
+{"key":"dd98413d5fed9d2c","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"BLOCK","type":"definition","summary":"区域外の108,202,411人と14.8%減は、指定区域のない23都府県を含む全国の値です。"}
+{"key":"31afd591c04dd106","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"correlation","summary":"逆転した県の区域外は人口がごくわずかです。"}
+{"key":"449b8880f8948af5","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"causal","summary":"都市の大きさや仕事の多さは、この集計で調べていません。"}
+{"key":"be9dad7d81304380","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"source","summary":"Geo分析標準が公開ページに求める取得日がありません。"}
+{"key":"fdda2e1bd0947300","date":"2026-12-22","slug":"geo-snow-area-population-2050","mode":"expert","verdict":"REVISE","severity":"MAJOR","type":"structure","summary":"型Hと Geo分析標準が求める「入力から集計までの手順と保存則」が本文にありません。"}

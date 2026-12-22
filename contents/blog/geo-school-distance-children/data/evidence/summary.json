@@ -1,0 +1,85 @@
+{
+  "national": {
+    "age5to9_2025": 4548260,
+    "age5to9_2050": 3483507,
+    "esFar4km_2025": 16020,
+    "esFar4km_2050": 9072,
+    "esFarPct_2025": 0.4,
+    "esFarPct_2050": 0.3,
+    "age10to14_2025": 5131783,
+    "age10to14_2050": 3710459,
+    "jhFar6km_2025": 17370,
+    "jhFar6km_2050": 8183,
+    "jhFarPct_2025": 0.3,
+    "jhFarPct_2050": 0.2
+  },
+  "sensitivity": [
+    {
+      "line": "es4",
+      "schools": "es",
+      "metres": 4000,
+      "ages": "0509",
+      "far2025": 16020,
+      "farPct2025": 0.4,
+      "far2050": 9072,
+      "farPct2050": 0.3
+    },
+    {
+      "line": "es2",
+      "schools": "es",
+      "metres": 2000,
+      "ages": "0509",
+      "far2025": 93780,
+      "farPct2025": 2.1,
+      "far2050": 60139,
+      "farPct2050": 1.7
+    },
+    {
+      "line": "es4all",
+      "schools": "esAll",
+      "metres": 4000,
+      "ages": "0509",
+      "far2025": 15958,
+      "farPct2025": 0.4,
+      "far2050": 9025,
+      "farPct2050": 0.3
+    },
+    {
+      "line": "jh6",
+      "schools": "jh",
+      "metres": 6000,
+      "ages": "1014",
+      "far2025": 17370,
+      "farPct2025": 0.3,
+      "far2050": 8183,
+      "farPct2050": 0.2
+    },
+    {
+      "line": "jh3",
+      "schools": "jh",
+      "metres": 3000,
+      "ages": "1014",
+      "far2025": 142273,
+      "farPct2025": 2.8,
+      "far2050": 76698,
+      "farPct2050": 2.1
+    },
+    {
+      "line": "jh6all",
+      "schools": "jhAll",
+      "metres": 6000,
+      "ages": "1014",
+      "far2025": 17016,
+      "farPct2025": 0.3,
+      "far2050": 7995,
+      "farPct2050": 0.2
+    }
+  ],
+  "counts": {
+    "p29Features": 56807,
+    "closedExcluded": 0,
+    "publicElementary": 18872,
+    "publicJuniorHigh": 9334,
+    "populatedCells": 466792
+  }
+}

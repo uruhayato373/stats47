@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "豪雪地帯の区分と1km区画の人口を重ねた独自の派生値。統計調査の集計表ではない。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-snow-area-population-2050)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "evidence/summary.json の区分別人口 (2020年・2050年) から減少率を計算",
+  "label": "2050年までの人口の減少率",
+  "year": "2050",
+  "unit": "%"
+}

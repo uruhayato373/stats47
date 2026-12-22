@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "指定のある県 = 公開中の分析と同じ 24 県",
+      "ok": true
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "PTN_2020: 特別豪雪+豪雪+区域外 = 全人口",
+      "ok": true
+    },
+    {
+      "name": "PTN_2050: 特別豪雪+豪雪+区域外 = 全人口",
+      "ok": true
+    },
+    {
+      "name": "PTC_2025: 特別豪雪+豪雪+区域外 = 全人口",
+      "ok": true
+    },
+    {
+      "name": "PTC_2050: 特別豪雪+豪雪+区域外 = 全人口",
+      "ok": true
+    },
+    {
+      "name": "PTN_2025: 特別豪雪+豪雪+区域外 = 全人口",
+      "ok": true
+    },
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "公開中の 250m の割合との差が全県 3 ポイント以内",
+      "ok": true,
+      "detail": {
+        "maxDiff": 2.5,
+        "worst": [
+          {
+            "pref": "01",
+            "prefName": "北海道",
+            "share250mPublished": 99.8,
+            "share1km": 98.7,
+            "diffPoint": -1.1
+          },
+          {
+            "pref": "02",
+            "prefName": "青森県",
+            "share250mPublished": 99.5,
+            "share1km": 98,
+            "diffPoint": -1.5
+          },
+          {
+            "pref": "16",
+            "prefName": "富山県",
+            "share250mPublished": 99.8,
+            "share1km": 98.4,
+            "diffPoint": -1.4
+          },
+          {
+            "pref": "17",
+            "prefName": "石川県",
+            "share250mPublished": 99.7,
+            "share1km": 98.4,
+            "diffPoint": -1.3
+          },
+          {
+            "pref": "18",
+            "prefName": "福井県",
+            "share250mPublished": 99.7,
+            "share1km": 98.5,
+            "diffPoint": -1.2
+          },
+          {
+            "pref": "31",
+            "prefName": "鳥取県",
+            "share250mPublished": 99.6,
+            "share1km": 97.1,
+            "diffPoint": -2.5
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -2054,6 +2054,11 @@
       "id": "blog:geo-car-free-elderly",
       "type": "type:reference",
       "reason": "駅かバス停と医療機関が近い75歳以上の割合を県別に示す。問い L03 の答えのページは geo:population-public-facility-access にある"
+    },
+    {
+      "id": "blog:geo-flood-zone-hospitals-schools",
+      "type": "type:reference",
+      "reason": "洪水浸水想定区域にある病院と学校の割合を県別に示す。問いの台帳に結びつかない"
     }
   ]
 }
