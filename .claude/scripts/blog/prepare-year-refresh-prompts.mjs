@@ -25,7 +25,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const OUTBOX = path.join(ROOT, "contents/blog");
-const MAX_OTHER_JSON_CHARS = 2000;
+const MAX_OTHER_JSON_CHARS = 8000;
 
 const args = process.argv.slice(2);
 const slugsArg = args[args.indexOf("--slugs") + 1];
