@@ -675,6 +675,20 @@ updated: 2026-11-25
 
 ## 2027-01
 
+### [GEO-DATASET-CRAWL-01] GIS個別ページの検索用データと地図を本番反映後に全件巡回する
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト] [期日:2027-01-19] [待ち:観測]
+
+- **担当工程** [S] `gsc-analyst` 公開後に npm run geo:rollout -- --production で各URLのHTML・正規URL・Dataset・地図入力を確認する。
+- **順序** 公開判断はリリース担当。次に実表示と除外数をモバイル幅で記録。公開後28日のGSC・GA4は保存済み記録から同一URLで比較。
+- **停止・完了条件** 異常は --id=対象ID で再現し、該当する品質票へ戻す。全URLが正常で実際の表示と計測状況を記録。200のみで完了扱いにしない。
+- **対象** geo.source-pages の rollout と npm run geo:rollout が示すこのIDの対象。
+- **起票元** 2026-12-21-kml-rollout
+- **観測 (2026-12-21)** ローカルで代表50ページのHTML・canonical・Datasetと390px幅の地物描画を検査。失敗0、一部除外26。本番反映後に同条件で全件を再照合する。
+- **観測 (2026-12-21)** 12/21 codex/geo-areas1221 (380274bbc) を手元の dev:web と実R2で巡回 (npm run geo:rollout -- --local=http://127.0.0.1:3000 --render)。50ページ中49描画確認・A31a保留表示1・失敗0。canonical・Dataset・390px横はみ出しも検査済。本番は未反映。再開条件: PR #1470 が閉じた後に、オーナーの指示で専用枝を develop へ統合し、main への反映後に npm run geo:rollout -- --production --render を実行する
+- **観測 (2026-12-22)** 12:36 JST 本番 (main af1a067c1) を a8bea59b4 の `npm run geo:rollout -- --production` で巡回。HTML 48/50 合格、A51・A53 は HTTP 200 でも「Dataset/表示入力」で失敗。公開 R2 の両 item.json は版 25、本番の一覧は準備中 2 種類。GEO-YEAREND-2026-01 の 1・8 で配信経路を確認し、同コマンドに `--id=A51` と `--id=A53` を個別に付けて再検査後、全件を `--production --render` で描画確認する。
+- **観測 (2026-12-22)** 12/22 本番反映後 (PR 1475・main dfb537e5b・deploy run 50982289678 成功) に全件巡回: npm run geo:rollout -- --production --render を wave 1〜6 で実行し 50/50 描画確認・失敗0 (390px)。/geo/layers の内部リンク50件・sitemap 50件・欠け0。計測は geo_source_view と file_download の送信を本番で確認 (検査の送信は遮断)。配布32種すべてでKMLを保存し XML を検査、座標異常0・壊れた環0・出典と利用条件あり。残り: 28日後 (2027-01-19) に保存済み記録から同一URLで GSC・GA4 を比較する
+- **変更 (2026-12-22)** 本番50件の巡回は合格。残りは28日後の観測
+
 ### [THEME-PAGE-REVIEW-HELD-01] 測定中の実験がある 17 テーマの提案を、判定を踏まえて採否を決めて実装する
 タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run validate:catalog --workspace=@stats47/data-configs] [起票:2026-11-14] [領域:サイト] [期日:2027-01-07] [待ち:観測]
 
