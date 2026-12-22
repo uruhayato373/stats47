@@ -13,7 +13,7 @@ SNS 投稿状態、Geo契約、画像資産、ブログ SVG、調査カタログ
 
 `/strategy/growth` は [基準分析](../../data/reviews/analyses/2026-12-23-adsense-tenfold.md) の施策 A01〜A74 と URL U001〜U136 を照合する読み取り画面。工程の期日は初回判断の目安。URL は減少群から1月18日まで、残りは1月末までに照合する。原票の実行状態は backlog・annual、改善の採否は improvements、広告の試験条件は実験台帳を引き続き使う。ここでは対象ごとの証拠と判断の履歴を足す。見送りを成功に含めない。
 
-1. `npm run growth:track` で期日順の先頭10件、`-- --all` で未決全件、`-- --id A41` で根拠と履歴を見る。週次監査が保存済みの4週を再集計し、`data/business/growth-weekly.json` に観測を追記する。同日同内容の再実行は重複しない。週次取得の欠測時は採否を保留する。
+1. `npm run growth:track` で期日順の先頭10件、`-- --all` で未決全件、`-- --id A41` で根拠と履歴を見る。週次監査が保存済みの4週を再集計し、`data/business/growth-weekly.json` に観測を追記する。同日の再実行では当日分の集計を更新し、個別の判断履歴はすべて残す。週次取得の欠測時は採否を保留する。
 2. Claude Code への依頼文は `npm run -s growth:track -- prompt --id A41` で1件ずつ出す。集計はコマンドで済ませ、担当エージェントと effort は既存の定義に従う。親だけが記録する。原票と実際の差分を確認し、次の例の値を置き換える。確認後に `--dry-run` を外す。記録先は `data/business/growth.json`。判断と原票の更新を同じ変更として残す。
 
 ```sh

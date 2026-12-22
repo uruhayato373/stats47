@@ -98,6 +98,24 @@
       "decision": "共働き世帯の97件減のうちCTRで約60件減。平均順位も変化した。",
       "next": "同一順位帯で世帯の定義と検索意図を確認",
       "due": "2026-12-26"
+    },
+    {
+      "id": "A41",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7 / f4b8b6947・ba811cf2f",
+      "decision": "教育×GISの2本の県別集計と機械検査を確認。現稿に対応する審査の照合と公開は未完。",
+      "next": "教育×GISの同一原稿を再確認し、群馬・栃木の比較と図の年を審査へ渡す",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "A32",
+      "date": "2026-12-23",
+      "state": "blocked",
+      "evidence": "BLOG-GROWTH-2026-01 / data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "教育×GISの2記事は公開一覧に未掲載でHTTP 410。原稿の公開設定だけで公開済みに数えない。",
+      "next": "一括公開の工程を照合し、公開後に一覧・200・正規URLを再検査",
+      "due": "2026-12-31"
     }
   ]
 }

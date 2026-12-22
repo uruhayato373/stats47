@@ -88,7 +88,9 @@ function run() {
     return;
   }
   if (command === 'snapshot') {
-    if (JSON.stringify(history.at(-1)) !== JSON.stringify(s)) write('business.growth-weekly', [...history, s]);
+    // 同日中の再検査は最後の集計にまとめる。個々の判断は growth.json の events にすべて残す。
+    const rows = [...history.filter((entry) => entry.date !== today), s];
+    if (JSON.stringify(history) !== JSON.stringify(rows)) write('business.growth-weekly', rows);
   } else if (command !== 'status') throw Error('status / prompt / record / snapshot');
   if (opt.json || item) return console.log(JSON.stringify(item ?? board, null, 2));
   const order = (a, b) =>

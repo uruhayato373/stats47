@@ -89,6 +89,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 製造業の3本 (manufacturing-aichi-dominance / manufacturing-productivity / manufacturing-labor-productivity-pref) は内容が重なり、大分県の1人当たり出荷額が 8,547万円 (2023年の公式指標) と 8,738万円 (2024年の計算値) の2通りで出る。統合候補に加える。着工新設住宅比率 (new-housing-construction-ratio) は分母の説明が指標の定義に無い
 - **観測 (2026-12-22)** 2026-12-22 公開後にやること: 問いから書いた14本を data/content/issue-links.json に answers で足す (公開してページの台帳に載る前に足すと check-datasets が参照切れで落ちる)。対応は topic-queue.json の topicKey が issue- で始まる行の evidence.issue と published_slug。足すと型は論文型に変わる。問い L03 (老後に車なしで暮らせる町) の答えは今 geo:population-public-facility-access (役場・集会所への距離) で、公開後に blog:geo-car-free-elderly へ替えるかを決める
 - **観測 (2026-12-23)** 教育×GISは既存の距離・浸水2稿の版を先に確認。群馬・栃木の比較と記事冒頭案は data/reviews/analyses/2026-12-23-adsense-tenfold.md §7。重複公開を避け、年度末 A41 に審査・公開先を残す。
+- **観測 (2026-12-23)** A32・A41の配信照合。geo-school-distance-children と geo-flood-zone-hospitals-schools は現稿で機械検査通過、審査記録はPASSだが articleSha256 と現稿の shasum -a 256 が不一致。現稿を再確認し必要な再審査を行う。12/23の本番GETは共に410、公開一覧991本に未掲載。一括公開時に200・正規URLを確認するまで教育表からつながない。詳細は12/23の収益分析§7。
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
