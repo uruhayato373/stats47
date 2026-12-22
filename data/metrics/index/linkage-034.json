@@ -2355,6 +2355,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:new-housing-construction-ratio-vs-census-population-change",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:new-housing-construction-ratio",
           "kind": "ranking"
         }

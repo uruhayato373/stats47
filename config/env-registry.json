@@ -533,6 +533,13 @@
       ]
     },
     {
+      "name": "GEO_GROWTH_WORK",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "GH_SECRETS_PAT",
       "visibility": "secret",
       "contexts": [

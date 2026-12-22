@@ -48,6 +48,36 @@
       "lastReason": "gemini-daily",
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
+    },
+    "part-time-workers": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-22",
+      "firstFailedAt": "2026-12-22"
+    },
+    "minicar-count": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-22",
+      "firstFailedAt": "2026-12-22"
+    },
+    "avg-savings-rate-worker-households": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-22",
+      "firstFailedAt": "2026-12-22"
+    },
+    "gender-wage-gap": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-22",
+      "firstFailedAt": "2026-12-22"
+    },
+    "urbanization-control-area-city": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-22",
+      "firstFailedAt": "2026-12-22"
     }
   }
 }

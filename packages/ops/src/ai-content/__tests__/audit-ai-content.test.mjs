@@ -30,6 +30,13 @@ test("pref-countは実データ件数と生成件数が違えば警告する", (
   assert.equal(result.warns.some((finding) => finding.code === "pref-count"), true);
 });
 
+test("生成の指示の側の言葉が本文に出ていれば止める", () => {
+  const row = rowWithCommentary(47);
+  assert.equal(auditRow(row).blockers.some((f) => f.code === "internal-wording"), false);
+  row.insights += "これらの関係は提供データのみからは確認できません。";
+  assert.equal(auditRow(row).blockers.some((f) => f.code === "internal-wording"), true);
+});
+
 // 県別解説はサイトに表示していないので 2026-12-08 から生成しない。空でも公開を止めない
 test("県別解説が無い行は県別解説の検査で止めない", () => {
   const row = rowWithCommentary(0);

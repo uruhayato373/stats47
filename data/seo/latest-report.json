@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "period": {
-    "periodStart": "2026-12-13",
-    "periodEnd": "2026-12-19",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-20",
     "windowDays": 7
   },
-  "inputHash": "f43e49cf8650b47b2b2e40e2341e8e72d1b692a7217c253a7e8f9c41fe491fce",
+  "inputHash": "c6f46546827fb0a25b65dabf07f80c73dfa5713655c447250046117fdd4b215b",
   "movements": [
     {
       "keyword": "藤沢市 人口",
@@ -63,6 +63,15 @@
       "change": 77
     },
     {
+      "keyword": "薬局数",
+      "targetPath": "/blog/pharmacy-count-prefecture-ranking",
+      "before": 9,
+      "after": 82,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -73
+    },
+    {
       "keyword": "京都 人口",
       "targetPath": "/areas/26000/cities/26100",
       "before": 77,
@@ -72,6 +81,15 @@
       "change": 67
     },
     {
+      "keyword": "可住地面積",
+      "targetPath": "/municipalities/ranking/habitable-area",
+      "before": 69,
+      "after": 4,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 65
+    },
+    {
       "keyword": "青森市 人口",
       "targetPath": "/areas/02000/cities/02201",
       "before": 10,
@@ -79,32 +97,14 @@
       "beforeImpressions": 1,
       "impressions": 3,
       "change": -63
-    },
-    {
-      "keyword": "空き家率都道府県",
-      "targetPath": "/municipalities/ranking/vacant-housing-ratio",
-      "before": 67,
-      "after": 5,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 62
-    },
-    {
-      "keyword": "奈良県最低賃金",
-      "targetPath": "/areas/29000/labor-wages",
-      "before": 71,
-      "after": 10,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 61
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "国宝が10以上ある県",
     "targetPath": "/blog/national-treasure-important-cultural-property-prefecture",
-    "rank": 7.6395348837209305,
-    "impressions": 86,
+    "rank": 7.808080808080808,
+    "impressions": 99,
     "clicks": 0,
     "group": 5,
     "previousMethod": null,

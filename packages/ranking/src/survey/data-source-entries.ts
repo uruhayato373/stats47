@@ -10,7 +10,7 @@
  * 正典: `.claude/rules/survey-linkage-standards.md` §2
  */
 import { buildEstatTableUrl, getReferenceDataSource, mergeDataSourceEntries } from '@stats47/data-configs/data-source';
-import { isSsdsStatsDataId, resolveProvenanceByParams, resolveSourceProvenance } from '@stats47/data-configs/provenance';
+import { isSsdsStatsDataId, provenanceCat01, resolveProvenanceByParams, resolveSourceProvenance } from '@stats47/data-configs/provenance';
 import { resolveSurveyId as resolveSurveyIdBySourceName } from '@stats47/data-configs/source-name-to-survey';
 import type { DataSourceEntry, MetricConfig, MetricRegistry, ProvenanceSurvey, SourceAttribution } from '@stats47/data-configs';
 
@@ -138,7 +138,7 @@ export function resolveMetricDataSources(
   }
   const source = metric.source;
   if (source.kind === 'estat') {
-    return estatEntries(source.statsDataId, source.cdCat01, source.displayName);
+    return estatEntries(source.statsDataId, provenanceCat01(source), source.displayName);
   }
   if (source.kind === 'calculated') return [];
   const link = httpUrl(source.url);
@@ -172,8 +172,10 @@ export function resolveRankingItemDataSources(input: {
   const config = input.sourceConfig;
   const statsDataId = config?.recipe.estatParams?.statsDataId;
   if (statsDataId) {
-    const cdCat01 =
-      nonEmpty(config?.recipe.estatParams?.cdCat01);
+    const cdCat01 = provenanceCat01({
+      cdCat01: nonEmpty(config?.recipe.estatParams?.cdCat01),
+      axisRatio: config?.recipe.ops?.axisRatio,
+    });
     // 一部の年を補助の出典 (supplementalSources) から取る指標は、その表も「どの年の値か」を添えて並べる。
     // 主の出典だけを出すと、補助の年の値の出典を読者が取り違える (METRIC-SUPPLEMENTAL-SOURCE-DISPLAY-01)
     const supplements = (config?.recipe.ops?.supplements ?? []).flatMap((supplement) => {

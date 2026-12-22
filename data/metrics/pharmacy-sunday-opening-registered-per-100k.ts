@@ -65,5 +65,5 @@ export const pharmacySundayOpeningRegisteredPer100k: MetricConfig = {
   },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "薬局が都道府県へ報告した施設情報の登録を集計したもので、独立した統計調査ではない。",
-  "isActive": false
+  "isActive": true
 };

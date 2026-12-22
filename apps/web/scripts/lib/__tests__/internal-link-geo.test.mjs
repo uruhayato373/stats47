@@ -59,3 +59,11 @@ test('廃止した /correlation へのリンクは、カードも文字のリン
   assert.equal(lintInternalLinks('<source-link href="/correlation?x=a&y=b">相関</source-link>').blockers.length, 1);
   assert.equal(lintInternalLinks('[相関](/correlation?x=a&y=b)').blockers.length, 1);
 });
+
+test('単体 GIS ページは、原典ページの台帳にある dataId だけを実在として扱う', () => {
+  const ok = lintInternalLinks('<source-link href="/geo/datasets/P04">医療機関の位置</source-link>');
+  assert.equal(ok.blockers.length, 0);
+  for (const path of ['/geo/datasets/NO-SUCH', '/geo/datasets', '/geo/datasets/P04/extra']) {
+    assert.equal(lintInternalLinks(`[検証](${path})`).blockers.length, 1, path);
+  }
+});

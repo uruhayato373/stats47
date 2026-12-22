@@ -8,6 +8,10 @@ import { buildRegionRankText } from "./region-rank-text";
 
 export interface RankingContentInput {
   rankingName: string;
+  /** 指標の限定 (副題。「女」「民営・小売業」など)。渡さないと、女性だけの値を全体の就業者数として書く (2026-12-22 抜き取り審査) */
+  scope?: string;
+  /** 指標の定義文 (ある指標だけ) */
+  definition?: string;
   unit: string;
   yearCode: string;
   /** 表示用の年ラベル (例: "2023年" / "2023年度")。metric の yearFormat を反映した R2 item の latestYear.yearName */
@@ -31,6 +35,25 @@ export interface RankingContentInput {
    * (県数や平均の上下は元の値で決める)。換算しない指標は省略する。
    */
   display?: RankingValueDisplay | null;
+}
+
+/**
+ * 限定・定義・集計値。生成と意味レビューの両方に同じ文を渡す。
+ * 倍率と差は丸めない観測値から計算する (モデルに計算させると、丸めた表示値を割って 87.1 倍を約 113 倍と書いた)。
+ */
+export function buildIndicatorFacts(input: RankingContentInput): string {
+  const shown = (value: number) => formatInputValue(value, input.unit, input.display);
+  const lines: string[] = [];
+  if (input.scope) lines.push(`- 指標の限定: ${input.scope}（値はこの範囲だけのもの。全体の値ではない）`);
+  if (input.definition) lines.push(`- 指標の定義: ${input.definition}`);
+  if (input.min > 0) {
+    const ratio = input.max / input.min;
+    const text = ratio.toLocaleString("ja-JP", { maximumFractionDigits: ratio < 10 ? 2 : 1 });
+    lines.push(`- 1位は最下位の ${text}倍`);
+  }
+  // 割合どうしの差は「%」でなく「ポイント」で書く
+  lines.push(`- 1位と最下位の差: ${shown(input.max - input.min).replace(/[%％]$/, "ポイント")}`);
+  return lines.join("\n");
 }
 
 /** 値に単位を付けて書く。表示単位がある指標は、画面の表と同じ単位と小数桁で書く */
@@ -124,11 +147,14 @@ ${options.extraContext}
    - NG:「愛知県（746.0万人）が4位」「石川県（2.5人、31位）」
    - NG:「受療率（人口10万対）」「支出額（2人以上の世帯）」← 単位・対象の注記でも括弧に数字が入れば同じく違反
    - OK:「愛知県は4位」「石川県は31位で${averageLabel}をやや下回る」「人口10万人あたりの受療率」「2人以上の世帯の支出額」
-   - 許容されるのは「（2020年度）」のような年度表記と「（出典…）」のみ。詳細は末尾の文体ルール参照${extraContextSection}
+   - 許容されるのは「（2020年度）」のような年度表記と「（出典…）」のみ。詳細は末尾の文体ルール参照
+6. **指標の限定を必ず書く**: 「指標の限定」がある指標では、FAQ のすべての question と、FAQ の 1 問目と 2 問目の answer、insights の最初の項目に、限定を自然な日本語で入れる（例: 限定が「女」なら「女性の就業者数」、「民営・小売業」なら「民営の小売業の事業所数」）。限定を落とすと、全体の値と誤読される
+7. **計算と数え上げをしない**: 倍率と差は、下の「ランキングデータ」にある計算済みの値をそのまま書く。表示された値を割ったり引いたりして新しい倍率・差を作らない。「◯万人以上の県は◯県」のように自分で数えた件数を書かない${extraContextSection}
 
 ## ランキングデータ（全${input.totalCount}都道府県）
 
 - 指標: ${input.rankingName}
+${buildIndicatorFacts(input)}
 - 単位: ${unit}
 - 年: ${input.yearName}
 - ${averageLabel}: ${shown(input.average)}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
@@ -198,12 +224,17 @@ ${regionMapText}${regionRankSection}
 - **個別都道府県の数値列挙は禁止**。数値はチャート・テーブルで確認できるため、テキストでは集計・比較から導かれるパターンや傾向のみ記述する
 - 書くべき内容の例:
   - 上位5都道府県の値の合計が全体の何%を占めるか（集中度）。**値を足して意味がある総数の指標（件数・人数・金額の合計）に限る**。率・割合・1人あたり・平均・指数の指標では合計に意味がないので書かない
-  - 1位と47位の倍率（格差の大きさ）
-  - 中位帯の厚み（平均付近にいくつの都道府県が集まるか、分布は偏っているか）
+  - 1位と47位の倍率（「ランキングデータ」にある倍率をそのまま使う）
+  - 分布の偏り（平均を上回る数と下回る数の差から分かること）
   - 上位県・下位県に共通する地理的特徴（太平洋側/日本海側、都市部/地方部 等）
 - **regionalAnalysis と同じ結論を別の言葉で繰り返さない**。「どの地方が高く、どの地方が低いか」は
   regionalAnalysis の担当。insights は地方単位ではなく、全国横断の集計・分布・格差の読みに徹する
 - 「なぜそうなるか」の因果は書かない。「〜という傾向が見られます」で止める
+- 最初の項目で、この指標が何を数えた値かを1文で書く（限定と定義から書き、データに無い説明は足さない）
+- 数が大きいことを良い・悪いと読ませない。比率の指標は、高いことが何を表すかを定義の範囲で書く
+- 「提供データ」「計算済みの値」「指標の限定」など、この指示の中の言葉を本文に書かない
+- 上位5都道府県の割合は、値を示せるときだけ書く。「大きな割合を占める」とだけ書かない
+- 一度読んで意味が通る文だけを書く。同じ文の中で主語と述語が食い違う文や、「平均には届いていないが最下位」のように前後がつながらない対比は書かない
 
 ### FAQ のルール
 

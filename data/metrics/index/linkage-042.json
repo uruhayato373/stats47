@@ -698,7 +698,19 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:aichi-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ehime-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-migration-flow",
           "kind": "blog"
         },
         {
@@ -718,6 +730,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:miyagi-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:nagano-migration-flow",
           "kind": "blog"
         },
@@ -731,6 +747,10 @@
         },
         {
           "pageId": "blog:osaka-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-migration-flow",
           "kind": "blog"
         },
         {
@@ -1342,6 +1362,10 @@
         },
         {
           "pageId": "blog:chicken-consumption-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chicken-consumption-quantity",
           "kind": "blog"
         },
         {
@@ -6528,10 +6552,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:per-capita-income-gap",
-          "kind": "blog"
-        },
         {
           "pageId": "ranking:prefectural-income-growth-rate-h27",
           "kind": "ranking"

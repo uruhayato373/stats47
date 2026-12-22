@@ -25,7 +25,6 @@
     "@stats47/gis": "*",
     "@stats47/r2-storage": "*",
     "ajv": "^6.15.0",
-    "cheerio": "^1.2.0",
     "csv-parse": "^7.0.2",
     "d3-geo": "^3.1.1",
     "d3-scale": "^4.0.2",
@@ -50,6 +49,7 @@
     "unzipper": "^0.12"
   },
   "devDependencies": {
+    "cheerio": "^1.2.0",
     "fflate": "^0.8.3",
     "yaml": "^2.9.1"
   }

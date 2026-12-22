@@ -57,6 +57,11 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'information-private-establishments-prefecture-gap': 'Subject: exactly one neatly coiled blue network cable with plain clear connectors, beside a small plain white plastic cable reel. No computers, laptops, phones, keyboards, screens, or any branded device.',
   'pm25-compliant-general-station-count-prefecture-gap': 'Subject: exactly one new white pleated air filter cartridge beside a small sprig of fresh green leaves, suggesting clean air. No jars of marbles, beads, smoke, factories, or sky.',
   'subsidy-expenses-prefecture-prefecture-gap': 'Subject: exactly one large plain ceramic teapot pouring tea into a row of small matching teacups, suggesting money shared out from one source. No rice bowls, pancakes, coins, or gift boxes.',
+  // 2026-12-22: 指定なしでは、病院の模型に赤い十字 (標章として使用が制限される) が出た
+  'geo-medical-access-2050': 'Subject: exactly one coiled black stethoscope beside a small simple unpainted wooden toy house. No crosses, medical symbols, first-aid boxes, maps, or paper.',
+  'geo-flood-zone-hospitals-schools': 'Subject: exactly one pair of plain navy rubber rain boots standing beside a plain yellow school backpack. No crosses, medical symbols, model buildings, water, or flooding.',
+  'geo-car-free-elderly': 'Subject: exactly one plain folding walking cane resting beside a small simple unpainted wooden toy bus. No crosses, medical symbols, model hospitals, or model buildings.',
+  'laspeyres-index-prefecture-vs-male-scheduled-earnings': 'Subject: exactly two plain leather wallets of slightly different size lying closed side by side, one navy and one brown, suggesting two pay packets being compared. No mugs, cups, money, coins, cards, or documents.',
   'dementia-death-rate-prefecture-gap': 'Subject: exactly one pair of plain reading glasses resting on a folded knitted blanket beside a cup of green tea. No heads, profiles, faces, brains, puzzle pieces, or human silhouettes.',
   // 2026-12-07: 共通の指示文のままでは生の魚 (海鮮丼) が出た
   'marine-fishery-catch-prefecture-gap': 'Subject: exactly one whole salt-grilled mackerel, fully cooked with browned crisp skin, on a long plain ceramic plate beside a small mound of grated daikon radish. No sashimi, sushi, raw fish, raw seafood, fish roe, or seafood rice bowls.',

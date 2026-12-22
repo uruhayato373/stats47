@@ -740,47 +740,6 @@
         "dimensionAggregation": "none",
         "timeAggregation": "none"
       },
-      "channel": "prefecture-ranking",
-      "status": "planned",
-      "title": "日曜に開店時間を登録している薬局数（人口10万人当たり）",
-      "unit": "施設/10万人",
-      "aggregation": {
-        "type": "per-100k",
-        "denominatorTime": "2025"
-      },
-      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で営業日（日曜）は0が閉店・1が開店。原本61,398件で1の4,350件は全件に日曜の開店時間があり、0と空欄は全件に無い。空欄1,101件は不明として数えず、注記に書く。分母は2025年の総人口で1年の差がある。",
-      "decidedAt": "2026-12-22",
-      "decidedBy": "claude / 公式の項目定義と原本61,398件の照合",
-      "denominator": "total-population",
-      "verification": {
-        "tableSha256": "a02e60ae7c1a18e8307101eb74f8fa02fbe2a97efcd4231cba6ba526b6555d7a",
-        "rowCount": 47,
-        "areaCount": 47,
-        "min": 1.1792128361247922,
-        "max": 5.969268558764704,
-        "denominatorTime": "2025",
-        "denominatorSha256": "c2b7682fd0fd7f511d468ebe6a5a1e8e82fcf22101676ad84618cb101e4ad521"
-      },
-      "metricKey": "pharmacy-sunday-opening-registered-per-100k"
-    },
-    {
-      "datasetId": "mhlw-medical-pharmacies",
-      "table": "pharmacy-count-by-sunday-business",
-      "slice": {
-        "version": "2026-06-01",
-        "areaLevel": "prefecture",
-        "dims": {
-          "sundayBusiness": [
-            "1"
-          ]
-        },
-        "time": {
-          "kind": "point",
-          "value": "2026-06-01"
-        },
-        "dimensionAggregation": "none",
-        "timeAggregation": "none"
-      },
       "channel": "theme",
       "status": "planned",
       "title": "日曜に開店時間を登録している薬局数（人口10万人当たり）",

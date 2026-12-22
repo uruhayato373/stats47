@@ -10,7 +10,7 @@
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
  * 最終生成日: 2026-12-22
- * 件数: 906
+ * 件数: 905
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
@@ -35,7 +35,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "CloudflareWorkers",
   "D3",
   "DX",
-  "GDP",
   "GIS",
   "GX",
   "GitHubActions",
@@ -106,7 +105,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "のど飴",
   "ひとり親世帯",
   "ふりかけ",
-  "ふるさと納税",
   "ぶどう",
   "ぶり",
   "ほうれんそう消費量",
@@ -541,6 +539,7 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "教育費",
   "散布図",
   "文化施設",
+  "文化財",
   "文化資本",
   "新潟県",
   "新田開発",

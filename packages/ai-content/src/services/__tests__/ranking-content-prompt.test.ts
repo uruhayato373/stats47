@@ -23,6 +23,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   buildRankingContentPrompt,
+  buildIndicatorFacts,
   prefCounter,
   type RankingContentInput,
 } from "../prompts/ranking-content-prompt";
@@ -148,5 +149,25 @@ describe("集合の数え方を機械で渡す", () => {
     expect(prompt).toContain("平均を上回る数: 2府県");
     expect(prompt).toContain("平均を下回る数: 1県");
     expect(prompt).not.toMatch(/上位5県の値|上回る県: \d/);
+  });
+});
+
+// 副題を渡していなかったため、女性だけの値を「就業者数」と書いた解説が抜き取り 18 件中 9 件あった (2026-12-22)
+describe("限定・定義・計算済みの値を渡す", () => {
+  it("限定と定義があれば書き、無ければ行ごと出さない", () => {
+    const facts = buildIndicatorFacts({ ...input, scope: "女", definition: "15歳以上の就業者" });
+    expect(facts).toContain("指標の限定: 女");
+    expect(facts).toContain("指標の定義: 15歳以上の就業者");
+    expect(buildIndicatorFacts(input)).not.toMatch(/限定|定義/);
+    expect(buildRankingContentPrompt({ ...input, scope: "女" })).toContain("指標の限定: 女");
+  });
+
+  it("倍率は丸めない値から計算し、最小が0なら書かない", () => {
+    expect(buildIndicatorFacts({ ...input, max: 692864, min: 5501 })).toContain("1位は最下位の 126倍");
+    expect(buildIndicatorFacts({ ...input, min: 0 })).not.toContain("倍");
+  });
+
+  it("割合の差はポイントで書く", () => {
+    expect(buildIndicatorFacts({ ...input, unit: "％", max: 75.2, min: 0.4 })).toContain("差: 74.8ポイント");
   });
 });

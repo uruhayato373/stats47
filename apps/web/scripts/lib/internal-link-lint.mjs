@@ -68,6 +68,7 @@ const SOURCES = {
   metricsDir: datasetDir("metrics.definitions"),
   themeSets: "packages/types/src/indicator-sets",
   geoAnalyses: datasetPath("geo.analyses"),
+  geoSourcePages: datasetPath("geo.source-pages"),
   // KNOWN_MUNICIPALITY_RANKING_KEYS は TS で計算される集合なので、sync-content-catalog.ts が
   // それを published に焼き込んだ生成索引を読む (鮮度は npm run content:check が検査する)
   // 県ランキングの索引は key の頭文字で分かれている (ranking-a.json など)。置き場ごと渡して全部読む
@@ -146,6 +147,9 @@ function loadKeySets() {
   // Geo 分析の slug は台帳 (geo.analyses) のキー。公開中の 7 分析すべてを実在として扱う
   const geoSlugs = new Set(Object.keys(JSON.parse(readRequired(SOURCES.geoAnalyses)).analyses));
   if (!geoSlugs.size) throw new Error('internal-link-lint: Geo analysis集合が空です');
+  // 単体 GIS ページ (/geo/datasets/<dataId>) は原典ページの台帳にあるものだけが公開される
+  const geoDatasetIds = new Set(JSON.parse(readRequired(SOURCES.geoSourcePages)).pages.map((page) => page.dataId));
+  if (!geoDatasetIds.size) throw new Error('internal-link-lint: Geo 原典ページ集合が空です');
 
   const municipalityRanking = new Set(
     JSON.parse(readRequired(SOURCES.municipalityRankingPages))
@@ -177,6 +181,7 @@ function loadKeySets() {
     municipalityRanking,
     municipalityPrefectureRanking,
     geoSlugs,
+    geoDatasetIds,
     rankingKnown: known,
     rankingUnpublished,
     // middleware は転送を 410 より先に見るので、転送のある旧 key はリンク切れではない
@@ -292,6 +297,7 @@ export function lintInternalLinks(content, opts = {}) {
       const validPref = (pref) => isPrefectureAreaCode(`${pref ?? ''}000`);
       const valid = parts.length === 0 ||
         (parts.length === 1 && (['compare', 'method', 'data-catalog', '2050-population'].includes(key) || sets.geoSlugs.has(key))) ||
+        (parts.length === 2 && key === 'datasets' && sets.geoDatasetIds.has(parts[1])) ||
         (parts.length === 3 && key === 'data' && sets.geoSlugs.has(parts[1]) && validPref(parts[2])) ||
         (parts.length === 3 && sets.geoSlugs.has(key) && validPref(parts[1]) && ['population', 'overlap', 'audit'].includes(parts[2]));
       if (!valid) {

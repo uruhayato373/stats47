@@ -88,6 +88,7 @@ export function buildGeminiCriticPrompt(
   candidate: unknown,
   observed?: readonly CriticObservedRow[],
   display?: RankingValueDisplay | null,
+  facts?: string,
 ): string {
   const codeToName = new Map(
     fetchPrefectures().map((prefecture) => [prefecture.prefCode, prefecture.prefName]),
@@ -115,6 +116,9 @@ export function buildGeminiCriticPrompt(
 - 数値・順位・地方所属・「地方内で最も高い / 低い」の主張が、審査対象 JSON 内の他の記述と矛盾するものは MAJOR（誤りが公開される）
 - 候補内照合表がある場合、平均・平均上下の県数・先頭5件合計・rank・value・同順位数・地方内番手の**候補内整合性**はその表で判定する。valueから順位を並べ直したり、同順位や集計値を独自に計算し直したりしない
 - 候補内照合表は生成に渡した観測値から作ったもので、外部ソースに対する正確性を保証しない。事実矛盾を指摘するときは、候補本文に実際に書かれている文言と表の値を引用して照合し、候補に存在しない文言を推定して指摘しない
+- 「指標の限定」がある指標で、FAQ や insights が限定を書かずに全体の値のように述べていたら MAJOR（例: 女性だけの就業者数を「就業者数が最も多いのは」と書く）
+- 倍率と差は「指標の限定・定義・計算済みの値」と一致しなければ MAJOR。表に無い件数や倍率を本文が独自に作っていたら、照合表で確かめて違えば MAJOR
+- 主語と述語が食い違う文、対比になっていない「〜が、」「一方」、何と何の相関か分からない一文など、一度読んで意味が通らない文は MAJOR
 - 文字化け・JSON としての破損は BLOCK
 - FAQ が自然な検索質問で、回答が簡潔である
 - 地方所属は一般的な別区分ではなく、下記の「このサイトの7地方区分」を正典として判定する
@@ -124,6 +128,10 @@ export function buildGeminiCriticPrompt(
 ## このサイトの7地方区分
 
 ${regionMap}
+
+## 指標の限定・定義・計算済みの値
+
+${facts || "なし"}
 
 ## 観測値から決定的に作った内部整合性表
 
@@ -157,12 +165,13 @@ export async function reviewAiContentWithGemini(options: {
   candidate: unknown;
   observed?: readonly CriticObservedRow[];
   display?: RankingValueDisplay | null;
+  facts?: string;
   apiKey: string;
   model?: string;
   maxAttempts?: number;
 }): Promise<GeminiCriticVerdict> {
   const generated = await generateContentText({
-    prompt: buildGeminiCriticPrompt(options.rankingKey, options.candidate, options.observed, options.display),
+    prompt: buildGeminiCriticPrompt(options.rankingKey, options.candidate, options.observed, options.display, options.facts),
     apiKey: options.apiKey,
     model: options.model,
     responseJsonSchema: GEMINI_CRITIC_RESPONSE_SCHEMA,

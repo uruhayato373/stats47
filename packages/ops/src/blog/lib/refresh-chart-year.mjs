@@ -78,9 +78,10 @@ export function rebuildChartData(data, partition, { fromYear, toYear }) {
     .filter((v) => typeof v.value === "number" && Number.isFinite(v.value))
     .slice()
     .sort((a, b) => b.value - a.value);
-  const rows = sorted.map((v, i) => {
+  const rows = sorted.map((v) => {
     const full = {
-      rank: i + 1,
+      // 同じ値の県は同じ順位にする (連番にすると、本文が同順位の県を数え落とす)
+      rank: sorted.findIndex((other) => other.value === v.value) + 1,
       areaName: v.areaName,
       pref: v.areaName,
       value: v.value,
