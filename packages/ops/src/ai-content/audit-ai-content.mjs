@@ -48,6 +48,11 @@ import {
   findOutOfRangeNumbers,
   findPrefectureMismatches,
 } from "../../../ai-content/src/audit/number-audit.mjs";
+import {
+  findAverageSideErrors,
+  findMissingScope,
+  findRatioMismatches,
+} from "../../../ai-content/src/audit/claim-audit.mjs";
 
 const R2_PUBLIC = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_ORIGIN;
 
@@ -312,6 +317,28 @@ export function auditRow(row, options = {}) {
     }
   }
 
+  // 主張の照合 (限定語・1 位と最下位の倍率・平均との上下)。判定の理由は claim-audit.mjs の冒頭
+  if (valueContext?.claims) {
+    const { subtitle, ...numbers } = valueContext.claims;
+    for (const [label, text] of [["faq", faq], ["insights", insights]]) {
+      const missing = typeof text === "string" ? findMissingScope(text, subtitle) : [];
+      if (missing.length) {
+        add("blocker", "scope-missing", `${label}: 指標の限定 (${subtitle}) が本文に無く、全体の値と読める。書かれていない語: ${missing.join("・")}`);
+      }
+    }
+    for (const [label, text] of [["faq", faq], ["insights", insights], ["regionalAnalysis", regionalAnalysis]]) {
+      if (typeof text !== "string") continue;
+      const ratios = findRatioMismatches(text, numbers);
+      if (ratios.length) {
+        add("blocker", "ratio-mismatch", `${label}: 1 位と最下位の倍率が観測値と合わない。${ratios.map((r) => `${r.raw} (観測値では ${r.expected.toFixed(2)} 倍)`).join(" / ")}`);
+      }
+      const sides = findAverageSideErrors(text, numbers);
+      if (sides.length) {
+        add("blocker", "average-side", `${label}: 平均との上下が観測値と逆。${sides.map((r) => `「${r.raw}」(値 ${r.value}・基準 ${r.base})`).join(" / ")}`);
+      }
+    }
+  }
+
   const blockers = findings.filter((f) => f.level === "blocker");
   const warns = findings.filter((f) => f.level === "warn");
   return { rankingKey, blockers, warns, ok: blockers.length === 0 };
@@ -363,8 +390,22 @@ export async function loadValueContext({ key, yearCode }) {
   const latestYearCode = [...partitions]
     .map((p) => String(p.yearCode))
     .sort((a, b) => b.localeCompare(a))[0];
+  const isNational = (v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00";
+  const prefectures = values.filter((v) => !isNational(v) && Number.isFinite(v.value));
+  const nums = prefectures.map((v) => v.value);
+  const item = await fetch(`${R2_PUBLIC}/${RANKING_R2_PREFIX}/${encodeURIComponent(key)}/item.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
   return {
     ...ctx,
+    claims: ctx.hasDuplicateAreas || !nums.length ? null : {
+      subtitle: item?.item?.subtitle ?? "",
+      areas: prefectures.map((v) => ({ areaName: v.areaName, value: v.value })),
+      average: nums.reduce((a, b) => a + b, 0) / nums.length,
+      national: values.find(isNational)?.value,
+      max: Math.max(...nums),
+      min: Math.min(...nums),
+    },
     latestYearCode,
     hasPublishedNational: values.some((v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00"),
   };
