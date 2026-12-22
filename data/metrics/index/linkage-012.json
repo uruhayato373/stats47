@@ -2885,6 +2885,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:elementary-school-children-1-per-vs-academic-achievement",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:elementary-school-children-1-per",
           "kind": "ranking"
         }

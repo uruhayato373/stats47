@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "病院の代表点がA31b(想定最大規模)の区域に入る数 ÷ 県内の病院数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
-  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-flood-zone-hospitals-schools)",
-  "inputs": "data/evidence/inputs.json",
-  "derived": "病院の代表点がA31b(想定最大規模)の区域に入る数 ÷ 県内の病院数。"
-}

@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "500m区画の中心が駅800m以内またはバス停300m以内で、病院・診療所800m以内の区画の75歳以上人口 ÷ 県の75歳以上人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
-  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-car-free-elderly)",
-  "inputs": "data/evidence/inputs.json",
-  "derived": "500m区画の中心が駅800m以内またはバス停300m以内で、病院・診療所800m以内の区画の75歳以上人口 ÷ 県の75歳以上人口。"
-}

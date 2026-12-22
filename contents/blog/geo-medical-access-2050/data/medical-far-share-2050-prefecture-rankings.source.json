@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "500m区画の中心から最寄りの病院・診療所(歯科を除く)が2km超の区画の2050年推計人口 ÷ 県の2050年推計人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
-  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-medical-access-2050)",
-  "inputs": "data/evidence/inputs.json",
-  "derived": "500m区画の中心から最寄りの病院・診療所(歯科を除く)が2km超の区画の2050年推計人口 ÷ 県の2050年推計人口。"
-}

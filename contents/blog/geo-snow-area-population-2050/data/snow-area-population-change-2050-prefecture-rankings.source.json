@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "中心がA22-16の豪雪・特別豪雪地帯にある1km区画の2050年推計人口 ÷ 2020年人口 - 1。指定のある24県。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
-  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-snow-area-population-2050)",
-  "inputs": "data/evidence/inputs.json",
-  "derived": "中心がA22-16の豪雪・特別豪雪地帯にある1km区画の2050年推計人口 ÷ 2020年人口 - 1。指定のある24県。"
-}

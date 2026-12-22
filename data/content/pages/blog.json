@@ -317,6 +317,18 @@
       ]
     },
     {
+      "id": "blog:aichi-migration-flow",
+      "kind": "blog",
+      "key": "aichi-migration-flow",
+      "title": "東京都へ純流出、三重・岐阜から純流入",
+      "href": "/blog/aichi-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:air-conditioner-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "air-conditioner-consumption-quantity-prefecture-gap",
@@ -683,14 +695,10 @@
       "id": "blog:automotive-industry-transformation-map",
       "kind": "blog",
       "key": "automotive-industry-transformation-map",
-      "title": "製造業の県別勢力図、愛知は2位の2.9倍",
+      "title": "愛知の自動車、差がつくのは完成車より部品",
       "href": "/blog/automotive-industry-transformation-map",
       "published": true,
-      "rankingKeys": [
-        "manufacturing-employees",
-        "manufacturing-industry-added-value",
-        "manufacturing-shipment-amount"
-      ],
+      "rankingKeys": [],
       "tagIds": [
         "tag:manufacturing",
         "tag:industrial-structural-change"
@@ -712,7 +720,7 @@
       "id": "blog:average-height-primary-school-fifth-grade-male-vs-other",
       "kind": "blog",
       "key": "average-height-primary-school-fifth-grade-male-vs-other",
-      "title": "平均身長が高い県は魚介加工品の支出も多い?",
+      "title": "小学5年男子の身長が高い県は、魚介加工品「その他」の支出も多い?",
       "href": "/blog/average-height-primary-school-fifth-grade-male-vs-other",
       "published": true,
       "rankingKeys": [
@@ -844,7 +852,7 @@
       "id": "blog:bacon-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "bacon-consumption-expenditure-prefecture-gap",
-      "title": "ベーコンへの支出、首位と最下位はほぼ2倍？",
+      "title": "ベーコンへの支出、首位と最下位で約1.7倍？",
       "href": "/blog/bacon-consumption-expenditure-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -1446,7 +1454,7 @@
       "id": "blog:cabbage-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "cabbage-consumption-quantity-prefecture-gap",
-      "title": "キャベツ消費量が最も多い県は？鹿児島と岐阜の接戦",
+      "title": "キャベツ消費量が多いのは京都府?富山県と大阪府も上位",
       "href": "/blog/cabbage-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -1645,7 +1653,7 @@
       "id": "blog:carrot-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "carrot-consumption-quantity-prefecture-gap",
-      "title": "にんじん消費量が最も多い県はどこ？",
+      "title": "にんじん消費量が多い県はどこ？奈良県と高知県で約1.5倍の差",
       "href": "/blog/carrot-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -2166,12 +2174,13 @@
       "id": "blog:chicken-consumption-quantity",
       "kind": "blog",
       "key": "chicken-consumption-quantity",
-      "title": "鶏肉を一番食べる県はなぜ宮崎ではなく島根なのか — 産地と食卓のズレ (2024)",
+      "title": "鶏肉を一番食べる県は、宮崎ではなかった",
       "href": "/blog/chicken-consumption-quantity",
       "published": true,
       "rankingKeys": [
         "beef-consumption-quantity",
-        "chicken-consumption-quantity"
+        "chicken-consumption-quantity",
+        "pork-consumption-quantity"
       ],
       "tagIds": [
         "tag:t-75e3347309d5",
@@ -2244,6 +2253,27 @@
         "tag:birth-rate",
         "tag:t-45c5f2f012b7",
         "tag:education"
+      ]
+    },
+    {
+      "id": "blog:children-more-than-elderly-muni",
+      "kind": "blog",
+      "key": "children-more-than-elderly-muni",
+      "title": "子どもが多い市区町村、なぜ0になった?",
+      "href": "/blog/children-more-than-elderly-muni",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-65-plus",
+        "population-aged-under-15",
+        "ratio-65-plus",
+        "young-population-ratio"
+      ],
+      "tagIds": [
+        "tag:declining-birthrate",
+        "tag:aging-population",
+        "tag:population-structure",
+        "tag:t-0f04bb93e80e",
+        "tag:t-db192b8bb5b2"
       ]
     },
     {
@@ -2591,7 +2621,7 @@
       "id": "blog:confectionery-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "confectionery-consumption-expenditure-prefecture-gap",
-      "title": "菓子類への支出が最も多い県はどこか？",
+      "title": "菓子類への支出が多いのは埼玉県か、それとも福島県か？",
       "href": "/blog/confectionery-consumption-expenditure-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -2991,7 +3021,7 @@
       "id": "blog:daikon-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "daikon-consumption-quantity-prefecture-gap",
-      "title": "だいこん消費量が最も多い県は？東北勢が上位に",
+      "title": "だいこん消費量が最も多い県は？埼玉県と愛媛県で差は約1.6倍",
       "href": "/blog/daikon-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -3305,7 +3335,7 @@
       "id": "blog:designated-difficult-disease-prefecture-gap",
       "kind": "blog",
       "key": "designated-difficult-disease-prefecture-gap",
-      "title": "指定難病の受給者数はなぜ都市に多いのか",
+      "title": "指定難病の受給者証所持者数ランキングをどう読むか",
       "href": "/blog/designated-difficult-disease-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -3343,7 +3373,7 @@
       "id": "blog:dining-out-expenditure-ranking",
       "kind": "blog",
       "key": "dining-out-expenditure-ranking",
-      "title": "外食費、東京は青森の2.5倍",
+      "title": "外食費、東京は青森の2.6倍",
       "href": "/blog/dining-out-expenditure-ranking",
       "published": true,
       "rankingKeys": [
@@ -3695,6 +3725,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:dual-income-household-ratio-vs-total-fertility-rate",
+      "kind": "blog",
+      "key": "dual-income-household-ratio-vs-total-fertility-rate",
+      "title": "共働きが多い県ほど出生率は低いのか？",
+      "href": "/blog/dual-income-household-ratio-vs-total-fertility-rate",
+      "published": true,
+      "rankingKeys": [
+        "dual-income-household-ratio",
+        "total-fertility-rate"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dual-income-reversal",
       "kind": "blog",
       "key": "dual-income-reversal",
@@ -3961,7 +4004,7 @@
       "id": "blog:electricity-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "electricity-consumption-quantity-prefecture-gap",
-      "title": "電気使用量が最も多い県はどこ？福井県の実力",
+      "title": "電気使用量が最も多い県はどこ？福井県と千葉県で1.8倍の差",
       "href": "/blog/electricity-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -3988,6 +4031,19 @@
         "tag:energy-saving",
         "tag:t-3dfcbdc38d3e"
       ]
+    },
+    {
+      "id": "blog:elementary-school-children-1-per-vs-academic-achievement",
+      "kind": "blog",
+      "key": "elementary-school-children-1-per-vs-academic-achievement",
+      "title": "1学級の児童数が多い県は学力も高いのか？",
+      "href": "/blog/elementary-school-children-1-per-vs-academic-achievement",
+      "published": true,
+      "rankingKeys": [
+        "academic-achievement-test-average-rate",
+        "elementary-school-children-1-per"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:elementary-school-children-count",
@@ -4532,7 +4588,7 @@
       "id": "blog:fiscal-health-50years-trend",
       "kind": "blog",
       "key": "fiscal-health-50years-trend",
-      "title": "2022年度に財政力指数が1.0を超えたのは東京都だけ──1991年度は4都府県だった",
+      "title": "2024年度に財政力指数が1.0を超えたのは東京都だけ──1991年度は4都府県だった",
       "href": "/blog/fiscal-health-50years-trend",
       "published": true,
       "rankingKeys": [
@@ -4544,7 +4600,6 @@
       "tagIds": [
         "tag:public-finance",
         "tag:local-government-finance",
-        "tag:furusato-nozei",
         "tag:tax-revenue"
       ]
     },
@@ -4893,7 +4948,7 @@
       "id": "blog:food-trio-prefecture-map",
       "kind": "blog",
       "key": "food-trio-prefecture-map",
-      "title": "宮城と宮崎は食の対極──豆腐・焼酎・昆布で見える南北断層",
+      "title": "豆腐も焼酎も昆布もよく買う県は？19年で数えると青森が最多",
       "href": "/blog/food-trio-prefecture-map",
       "published": true,
       "rankingKeys": [
@@ -4969,6 +5024,19 @@
         "tag:training-employment-system",
         "tag:multicultural-coexistence"
       ]
+    },
+    {
+      "id": "blog:foreign-resident-count-per-100k-vs-census-population-change",
+      "kind": "blog",
+      "key": "foreign-resident-count-per-100k-vs-census-population-change",
+      "title": "外国人が多い県は、人口の減り方がゆるいか？",
+      "href": "/blog/foreign-resident-count-per-100k-vs-census-population-change",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y",
+        "foreign-resident-count-per-100k"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:foreign-resident-five-percent-municipalities",
@@ -5618,7 +5686,7 @@
       "id": "blog:gasoline-consumption-quantity-vs-densely-inhabited-district",
       "kind": "blog",
       "key": "gasoline-consumption-quantity-vs-densely-inhabited-district",
-      "title": "ガソリン消費、東京がなぜ最下位なのか",
+      "title": "ガソリン消費、東京は山口の5分の1以下",
       "href": "/blog/gasoline-consumption-quantity-vs-densely-inhabited-district",
       "published": true,
       "rankingKeys": [
@@ -5708,6 +5776,19 @@
       ]
     },
     {
+      "id": "blog:general-hospital-bed-count-per-100k-vs-national-medical",
+      "kind": "blog",
+      "key": "general-hospital-bed-count-per-100k-vs-national-medical",
+      "title": "医療費が高い県は、病院のベッドが多い県か？",
+      "href": "/blog/general-hospital-bed-count-per-100k-vs-national-medical",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-bed-count-per-100k",
+        "national-medical-expense-per-person"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-households-prefecture-gap",
       "kind": "blog",
       "key": "general-households-prefecture-gap",
@@ -5734,6 +5815,86 @@
         "general-perinatal-center-count"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:geo-car-free-elderly",
+      "kind": "blog",
+      "key": "geo-car-free-elderly",
+      "title": "老後に車なしで暮らせる県はどこか",
+      "href": "/blog/geo-car-free-elderly",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-5e631b14cc84",
+        "tag:t-1ab216cc0d26",
+        "tag:t-c1f21f14d967",
+        "tag:population-projections",
+        "tag:t-aeb3fd4f1716"
+      ]
+    },
+    {
+      "id": "blog:geo-flood-zone-hospitals-schools",
+      "kind": "blog",
+      "key": "geo-flood-zone-hospitals-schools",
+      "title": "病院の4割は洪水の浸水想定区域にある",
+      "href": "/blog/geo-flood-zone-hospitals-schools",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-65b61b8b720d",
+        "tag:t-31e680fbad50",
+        "tag:t-616b0d572eed",
+        "tag:t-dc6e2aafeb9e",
+        "tag:t-aeb3fd4f1716"
+      ]
+    },
+    {
+      "id": "blog:geo-medical-access-2050",
+      "kind": "blog",
+      "key": "geo-medical-access-2050",
+      "title": "2050年に医療機関から遠い人は増えるか",
+      "href": "/blog/geo-medical-access-2050",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-c1f21f14d967",
+        "tag:population-projections",
+        "tag:t-57b49d75a2e4",
+        "tag:population-decline",
+        "tag:t-aeb3fd4f1716"
+      ]
+    },
+    {
+      "id": "blog:geo-school-distance-children",
+      "kind": "blog",
+      "key": "geo-school-distance-children",
+      "title": "学校から遠い子どもはどこに残るか",
+      "href": "/blog/geo-school-distance-children",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:elementary-schools",
+        "tag:t-dc6e2aafeb9e",
+        "tag:school-education",
+        "tag:population-projections",
+        "tag:t-aeb3fd4f1716"
+      ]
+    },
+    {
+      "id": "blog:geo-snow-area-population-2050",
+      "kind": "blog",
+      "key": "geo-snow-area-population-2050",
+      "title": "豪雪地帯の人口はどう減るか",
+      "href": "/blog/geo-snow-area-population-2050",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:snow-depth",
+        "tag:population-decline",
+        "tag:population-projections",
+        "tag:snow-country",
+        "tag:t-aeb3fd4f1716"
+      ]
     },
     {
       "id": "blog:geothermal-power-plant-count-prefecture-gap",
@@ -5953,6 +6114,18 @@
       ]
     },
     {
+      "id": "blog:gunma-migration-flow",
+      "kind": "blog",
+      "key": "gunma-migration-flow",
+      "title": "群馬県の人はどこへ流れるのか?",
+      "href": "/blog/gunma-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:habitable-area-land-use",
       "kind": "blog",
       "key": "habitable-area-land-use",
@@ -6031,7 +6204,7 @@
       "id": "blog:hamburger-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "hamburger-consumption-expenditure-prefecture-gap",
-      "title": "ハンバーガー消費、大分が3.4倍差で1位",
+      "title": "ハンバーガー消費、沖縄と兵庫で2.1倍差",
       "href": "/blog/hamburger-consumption-expenditure-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -6142,6 +6315,19 @@
         "tag:t-ce76fe655d41",
         "tag:t-3dfcbdc38d3e"
       ]
+    },
+    {
+      "id": "blog:high-school-advancement-rate-vs-per-capita-prefectural",
+      "kind": "blog",
+      "key": "high-school-advancement-rate-vs-per-capita-prefectural",
+      "title": "大学・短大に進む人が多い県は所得も高いか？",
+      "href": "/blog/high-school-advancement-rate-vs-per-capita-prefectural",
+      "published": true,
+      "rankingKeys": [
+        "high-school-advancement-rate",
+        "per-capita-prefectural-income-h27"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:high-school-club-per100-rugby-male-prefecture-gap",
@@ -6399,6 +6585,18 @@
       ]
     },
     {
+      "id": "blog:hokkaido-migration-flow",
+      "kind": "blog",
+      "key": "hokkaido-migration-flow",
+      "title": "北海道の人は東京圏へどれだけ流れるのか",
+      "href": "/blog/hokkaido-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:home-ownership-rate-ranking",
       "kind": "blog",
       "key": "home-ownership-rate-ranking",
@@ -6537,7 +6735,7 @@
       "id": "blog:household-income-tokyo-okinawa",
       "kind": "blog",
       "key": "household-income-tokyo-okinawa",
-      "title": "大阪が下位・奈良がトップ圏──「経済力のある都市」と「世帯収入の高い県」がなぜ逆転するか",
+      "title": "大阪は39位、兵庫は46位──「経済力のある都市」と「世帯収入の高い県」はなぜ一致しないのか",
       "href": "/blog/household-income-tokyo-okinawa",
       "published": true,
       "rankingKeys": [
@@ -8065,7 +8263,7 @@
       "id": "blog:ketchup-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "ketchup-consumption-quantity-prefecture-gap",
-      "title": "ケチャップ消費量が多い県はどこか？岐阜と大阪の接戦",
+      "title": "ケチャップ消費量が多い県はどこか？愛媛と滋賀の接戦",
       "href": "/blog/ketchup-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -8388,6 +8586,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:laspeyres-index-prefecture-vs-male-scheduled-earnings",
+      "kind": "blog",
+      "key": "laspeyres-index-prefecture-vs-male-scheduled-earnings",
+      "title": "公務員の給与水準は、民間賃金の高い県ほど高いか？",
+      "href": "/blog/laspeyres-index-prefecture-vs-male-scheduled-earnings",
+      "published": true,
+      "rankingKeys": [
+        "laspeyres-index-prefecture",
+        "male-scheduled-earnings"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:late-elderly-medical-expense-prefecture-gap",
       "kind": "blog",
       "key": "late-elderly-medical-expense-prefecture-gap",
@@ -8459,6 +8670,19 @@
       ]
     },
     {
+      "id": "blog:library-count-per-million-vs-hobby-participation-rate",
+      "kind": "blog",
+      "key": "library-count-per-million-vs-hobby-participation-rate",
+      "title": "図書館が多い県ほど読書する人は多いのか？",
+      "href": "/blog/library-count-per-million-vs-hobby-participation-rate",
+      "published": true,
+      "rankingKeys": [
+        "hobby-participation-rate-reading",
+        "library-count-per-million"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:library-lending-books-prefecture-gap",
       "kind": "blog",
       "key": "library-lending-books-prefecture-gap",
@@ -8519,6 +8743,7 @@
         "per-capita-prefectural-income-h27",
         "private-rental-housing-rent-per-3-3m2",
         "total-fertility-rate",
+        "total-population",
         "unemployment-rate",
         "violent-crime-per-100k"
       ],
@@ -8746,7 +8971,7 @@
       "id": "blog:low-birthweight-rate-prefecture-gap",
       "kind": "blog",
       "key": "low-birthweight-rate-prefecture-gap",
-      "title": "なぜ出生率トップの沖縄が低体重児も全国最多?｜121‰ vs 徳島80.2‰",
+      "title": "出生率トップの沖縄は低体重児の率も全国1位｜121‰、最下位は徳島80.2‰",
       "href": "/blog/low-birthweight-rate-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -8871,7 +9096,7 @@
       "id": "blog:manufacturing-aichi-dominance",
       "kind": "blog",
       "key": "manufacturing-aichi-dominance",
-      "title": "製造業の王者は愛知58兆円、1人当たりは大分が首位",
+      "title": "製造業の王者は愛知59.3兆円、1人当たりは大分が首位",
       "href": "/blog/manufacturing-aichi-dominance",
       "published": true,
       "rankingKeys": [
@@ -8929,7 +9154,7 @@
       "id": "blog:manufacturing-labor-productivity-pref",
       "kind": "blog",
       "key": "manufacturing-labor-productivity-pref",
-      "title": "製造業の生産性トップはなぜ大分？出荷額王・愛知が上回られる理由",
+      "title": "製造業の労働生産性トップは大分｜出荷額1位の愛知が上回られる",
       "href": "/blog/manufacturing-labor-productivity-pref",
       "published": true,
       "rankingKeys": [
@@ -8965,7 +9190,7 @@
       "id": "blog:manufacturing-productivity",
       "kind": "blog",
       "key": "manufacturing-productivity",
-      "title": "製造業の「稼ぐ力」──愛知が総額トップでも生産性トップではない理由",
+      "title": "製造業の「稼ぐ力」──総額で首位の愛知と、1人当たりで首位の大分はどう違うか",
       "href": "/blog/manufacturing-productivity",
       "published": true,
       "rankingKeys": [
@@ -9545,6 +9770,28 @@
       ]
     },
     {
+      "id": "blog:miyagi-migration-flow",
+      "kind": "blog",
+      "key": "miyagi-migration-flow",
+      "title": "宮城県の人は東京圏へどれだけ流れるのか",
+      "href": "/blog/miyagi-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:miyagi-municipal-finance",
+      "kind": "blog",
+      "key": "miyagi-municipal-finance",
+      "title": "宮城県の財政力、1.06と0.28の差はどこにあるのか",
+      "href": "/blog/miyagi-municipal-finance",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": []
+    },
+    {
       "id": "blog:miyazaki-food-culture",
       "kind": "blog",
       "key": "miyazaki-food-culture",
@@ -9997,6 +10244,7 @@
       "tagIds": [
         "tag:t-c43d763cd49d",
         "tag:cultural-capital",
+        "tag:t-15787932bd42",
         "tag:t-3dfcbdc38d3e",
         "tag:t-0a0d805c8717"
       ]
@@ -10140,6 +10388,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:new-housing-construction-ratio-vs-census-population-change",
+      "kind": "blog",
+      "key": "new-housing-construction-ratio-vs-census-population-change",
+      "title": "新しい住宅が建つ県は、人口も増えているのか？",
+      "href": "/blog/new-housing-construction-ratio-vs-census-population-change",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y",
+        "new-housing-construction-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:new-housing-starts-prefecture-gap",
       "kind": "blog",
       "key": "new-housing-starts-prefecture-gap",
@@ -10253,7 +10514,7 @@
       "id": "blog:noodle-consumption-prefecture-character",
       "kind": "blog",
       "key": "noodle-consumption-prefecture-character",
-      "title": "うどん県・そば県・ラーメン県に日本は三分割される",
+      "title": "うどんの香川と中華そばの山形、麺類の好みは重なる?",
       "href": "/blog/noodle-consumption-prefecture-character",
       "published": true,
       "rankingKeys": [
@@ -10565,7 +10826,7 @@
       "id": "blog:onion-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "onion-consumption-quantity-prefecture-gap",
-      "title": "たまねぎ消費量が最も多い県は？隣県で割れる理由",
+      "title": "たまねぎ消費量が多い県はどこ？奈良県と沖縄県で開く差",
       "href": "/blog/onion-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -11240,19 +11501,19 @@
       "id": "blog:per-capita-income-gap",
       "kind": "blog",
       "key": "per-capita-income-gap",
-      "title": "県民所得は東京521万 vs 沖縄217万｜なぜ工業県が大都市を上回るのか",
+      "title": "県民所得の格差、東京を外すと何倍に縮む?",
       "href": "/blog/per-capita-income-gap",
       "published": true,
       "rankingKeys": [
         "employed-people-ratio-secondary",
-        "per-capita-prefectural-income-h27",
-        "prefectural-income-growth-rate-h27"
+        "per-capita-prefectural-income-h27"
       ],
       "tagIds": [
         "tag:prefectural-income",
-        "tag:gdp",
         "tag:regional-economy",
-        "tag:income-inequality"
+        "tag:income-inequality",
+        "tag:industrial-structure",
+        "tag:t-5dd7af9d19a3"
       ]
     },
     {
@@ -11268,6 +11529,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:per-capita-prefectural-income-h27-vs-specific-health",
+      "kind": "blog",
+      "key": "per-capita-prefectural-income-h27-vs-specific-health",
+      "title": "所得の高い県ほど健康診断を受けるのか？",
+      "href": "/blog/per-capita-prefectural-income-h27-vs-specific-health",
+      "published": true,
+      "rankingKeys": [
+        "per-capita-prefectural-income-h27",
+        "specific-health-checkup-participation-rate"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:per-taxpayer-taxable-income-prefecture-gap",
       "kind": "blog",
       "key": "per-taxpayer-taxable-income-prefecture-gap",
@@ -11275,6 +11549,19 @@
       "href": "/blog/per-taxpayer-taxable-income-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "per-taxpayer-taxable-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male",
+      "kind": "blog",
+      "key": "per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male",
+      "title": "所得が高い地域ほど、男性は長生きか？",
+      "href": "/blog/per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male",
+      "published": true,
+      "rankingKeys": [
+        "life-expectancy-at-birth-male",
         "per-taxpayer-taxable-income"
       ],
       "tagIds": []
@@ -11295,7 +11582,7 @@
       "id": "blog:persimmon-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "persimmon-consumption-quantity-prefecture-gap",
-      "title": "柿を最も食べる県はどこ？岐阜が突き抜ける理由",
+      "title": "柿の購入量が多い県はどこ？岐阜と群馬で約6倍の差",
       "href": "/blog/persimmon-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -12166,6 +12453,27 @@
       ]
     },
     {
+      "id": "blog:public-works-debt-burden-prefecture",
+      "kind": "blog",
+      "key": "public-works-debt-burden-prefecture",
+      "title": "公共事業が多かった県は、今も借金が重い?",
+      "href": "/blog/public-works-debt-burden-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "local-allocation-tax-ratio-pref-finance",
+        "ordinary-construction-expenses-prefecture",
+        "real-public-debt-service-ratio",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:fiscal-soundness",
+        "tag:local-government-bonds",
+        "tag:future-burden-ratio",
+        "tag:local-allocation-tax"
+      ]
+    },
+    {
       "id": "blog:pumpkin-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "pumpkin-consumption-expenditure-prefecture-gap",
@@ -12889,6 +13197,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
+      "kind": "blog",
+      "key": "salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
+      "title": "塩を多くとる県ほど、脳卒中の死亡は多いか？",
+      "href": "/blog/salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
+      "published": true,
+      "rankingKeys": [
+        "deaths-cerebrovascular-disease-per-100k",
+        "salt-intake-male-age-adjusted"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:sashimi-platter-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "sashimi-platter-consumption-quantity-prefecture-gap",
@@ -12904,7 +13225,7 @@
       "id": "blog:sausage-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "sausage-consumption-quantity-prefecture-gap",
-      "title": "ソーセージ消費量1位の新潟県、最下位沖縄県との差は2,776g",
+      "title": "ソーセージ消費量は青森県が最多、最少の埼玉県とは2,066gの差",
       "href": "/blog/sausage-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -13410,6 +13731,28 @@
       ]
     },
     {
+      "id": "blog:shizuoka-migration-flow",
+      "kind": "blog",
+      "key": "shizuoka-migration-flow",
+      "title": "静岡県と相手県別の純移動、東京都は何人の流出か",
+      "href": "/blog/shizuoka-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-municipal-finance",
+      "kind": "blog",
+      "key": "shizuoka-municipal-finance",
+      "title": "静岡県の財政指標は市町でどこまで割れているのか",
+      "href": "/blog/shizuoka-municipal-finance",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": []
+    },
+    {
       "id": "blog:shochu-consumption-prefecture-gap",
       "kind": "blog",
       "key": "shochu-consumption-prefecture-gap",
@@ -13768,6 +14111,19 @@
       "href": "/blog/specific-health-checkup-participation-rate-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "specific-health-checkup-participation-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:specific-health-checkup-participation-rate-vs-national",
+      "kind": "blog",
+      "key": "specific-health-checkup-participation-rate-vs-national",
+      "title": "健診を受ける人が多い県ほど医療費は低いか？",
+      "href": "/blog/specific-health-checkup-participation-rate-vs-national",
+      "published": true,
+      "rankingKeys": [
+        "national-medical-expense-per-person",
         "specific-health-checkup-participation-rate"
       ],
       "tagIds": []
@@ -14750,6 +15106,16 @@
       "tagIds": []
     },
     {
+      "id": "blog:tokyo-municipal-finance",
+      "kind": "blog",
+      "key": "tokyo-municipal-finance",
+      "title": "東京都の市町村で財政力が最大14倍開く、その中身は？",
+      "href": "/blog/tokyo-municipal-finance",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": []
+    },
+    {
       "id": "blog:tokyo-real-income-after-rent",
       "kind": "blog",
       "key": "tokyo-real-income-after-rent",
@@ -15251,7 +15617,7 @@
       "id": "blog:tuna-consumption-quantity-vs-sex-ratio-total",
       "kind": "blog",
       "key": "tuna-consumption-quantity-vs-sex-ratio-total",
-      "title": "まぐろ消費量が多い県はなぜ男性が多いのか",
+      "title": "まぐろ消費量が多い県は男性の割合も高いのか",
       "href": "/blog/tuna-consumption-quantity-vs-sex-ratio-total",
       "published": true,
       "rankingKeys": [
@@ -15615,6 +15981,19 @@
       "rankingKeys": [
         "dependent-population-index",
         "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "kind": "blog",
+      "key": "vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "title": "空き家が多い県ほど、犯罪は少ないのか？",
+      "href": "/blog/vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "published": true,
+      "rankingKeys": [
+        "penal-code-offenses-recognized-per-1000",
+        "vacant-housing-ratio"
       ],
       "tagIds": []
     },
@@ -16096,7 +16475,7 @@
       "id": "blog:white-bread-consumption-quantity-prefecture-gap",
       "kind": "blog",
       "key": "white-bread-consumption-quantity-prefecture-gap",
-      "title": "食パン消費量、なぜ関西が上位独占?",
+      "title": "食パン消費量、京都府と宮崎県で約1.7倍の差",
       "href": "/blog/white-bread-consumption-quantity-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -16235,6 +16614,19 @@
       "href": "/blog/wooden-housing-ratio-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "wooden-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wooden-housing-ratio-vs-building-fire-count-per-100",
+      "kind": "blog",
+      "key": "wooden-housing-ratio-vs-building-fire-count-per-100",
+      "title": "木造の家が多い県は、火事も多いのか？",
+      "href": "/blog/wooden-housing-ratio-vs-building-fire-count-per-100",
+      "published": true,
+      "rankingKeys": [
+        "building-fire-count-per-100-thousand-people",
         "wooden-housing-ratio"
       ],
       "tagIds": []

@@ -5304,6 +5304,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:children-more-than-elderly-muni",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:population-aged-65-plus",
           "kind": "municipality-ranking"
         },
@@ -6480,6 +6484,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:children-more-than-elderly-muni",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-under-15",
           "kind": "municipality-ranking"

@@ -2631,6 +2631,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:life-expectancy-at-birth-male",
           "kind": "municipality-ranking"
         },
@@ -3461,6 +3465,10 @@
         },
         {
           "pageId": "blog:local-tax-revenue-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-works-debt-burden-prefecture",
           "kind": "blog"
         },
         {
