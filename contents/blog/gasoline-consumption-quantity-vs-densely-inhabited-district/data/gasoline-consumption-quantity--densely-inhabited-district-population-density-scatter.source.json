@@ -1,0 +1,27 @@
+{
+  "kind": "correlation",
+  "base": "gasoline-consumption-quantity",
+  "pair": "densely-inhabited-district-population-density",
+  "pearsonR": -0.8510681422156315,
+  "partialRPopulation": -0.6113146093407095,
+  "unit": "l × 人",
+  "label": "ガソリン消費量 と 人口集中地区人口密度 の関係",
+  "source": "r2:app/correlation/by-ranking-key/gasoline-consumption-quantity.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug gasoline-consumption-quantity-vs-densely-inhabited-district --base gasoline-consumption-quantity --pair densely-inhabited-district-population-density --data-name gasoline-consumption-quantity--densely-inhabited-district-population-density",
+  "axes": {
+    "x": {
+      "metricKey": "gasoline-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "densely-inhabited-district-population-density",
+      "year": "2020年",
+      "proof": "values"
+    }
+  },
+  "year": "x:2025/y:2020",
+  "pointCount": 47,
+  "fetchedAt": "2026-12-22T10:42:23.252Z",
+  "refreshedFromYear": "x:2024/y:2020"
+}

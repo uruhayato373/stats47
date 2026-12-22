@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "salt-intake-male-age-adjusted",
+  "pair": "deaths-cerebrovascular-disease-per-100k",
+  "xKey": "salt-intake-male-age-adjusted",
+  "yKey": "deaths-cerebrovascular-disease-per-100k",
+  "pearsonR": 0.4035136578282319,
+  "partialRPopulation": null,
+  "unit": "g/日 × 人",
+  "label": "男性の食塩摂取量（年齢調整値） と 脳血管疾患による死亡者数 の関係",
+  "source": "r2:app/ranking/salt-intake-male-age-adjusted/values.json (2024) × r2:app/ranking/deaths-cerebrovascular-disease-per-100k/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug salt-intake-male-age-adjusted-vs-deaths-cerebrovascular --base salt-intake-male-age-adjusted --pair deaths-cerebrovascular-disease-per-100k --data-name salt-intake-male-age-adjusted--deaths-cerebrovascular-disease-per-100k",
+  "axes": {
+    "x": {
+      "metricKey": "salt-intake-male-age-adjusted",
+      "year": "2024年10〜11月",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "deaths-cerebrovascular-disease-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

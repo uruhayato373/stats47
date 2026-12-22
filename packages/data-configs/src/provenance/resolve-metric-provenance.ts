@@ -80,6 +80,14 @@ function dedupe(surveys: ProvenanceSurvey[]): ProvenanceSurvey[] {
   return [...seen.values()];
 }
 
+/** 原典を引く cat01。率を cat01 の実数から作る指標 (axisRatio) は cdCat01 を持たないので、分子の項目で引く */
+export function provenanceCat01(source: {
+  cdCat01?: string;
+  axisRatio?: { axis: string; numeratorCodes: readonly string[] };
+}): string | undefined {
+  return source.cdCat01 ?? (source.axisRatio?.axis === 'cat01' ? source.axisRatio.numeratorCodes[0] : undefined);
+}
+
 /** statsDataId が SSDS (社会・人口統計体系) のテーブルか。SSDS は cdCat01 で原典を引く。 */
 export function isSsdsStatsDataId(statsDataId: string | undefined): boolean {
   return !!statsDataId && SSDS_TABLE_IDS.has(statsDataId);
@@ -181,8 +189,8 @@ function resolveSourceScoped(
     case 'estat':
       return dedupe(
         scope === 'primary'
-          ? resolvePrimaryProvenanceByParams(source.statsDataId, source.cdCat01)
-          : resolveProvenanceByParams(source.statsDataId, source.cdCat01)
+          ? resolvePrimaryProvenanceByParams(source.statsDataId, provenanceCat01(source))
+          : resolveProvenanceByParams(source.statsDataId, provenanceCat01(source))
       );
     case 'calculated':
       return dedupe(resolveCalculated(source, registry, depth, scope));

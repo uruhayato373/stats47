@@ -57,12 +57,36 @@ describe("buildArticleMaterials", () => {
     expect(buildArticleMaterials([metric({ rows })])).toContain("同順位: 2位 大阪府、京都府");
   });
 
+  it("上位・下位の端が同順位なら、同じ値の県を切り捨てずに数える", () => {
+    const rows = NAMES.map((areaName, i) => ({ rank: i + 1, areaName, value: 470 - i * 10 }));
+    rows[10] = { ...rows[10], rank: 10, value: rows[9].value };
+    rows[36] = { ...rows[36], rank: 36, value: rows[35].value };
+    rows[37] = { ...rows[37], rank: 36, value: rows[35].value };
+    const text = buildArticleMaterials([metric({ rows })]);
+    expect(text).toContain("上位11県の地方の内訳");
+    expect(text).toContain("下位12県の地方の内訳");
+  });
+
+  it("割合の差はポイントで渡す", () => {
+    const text = buildArticleMaterials([metric({ unit: "％" })]);
+    expect(text).toContain("1位と最下位の差: 460ポイント");
+    expect(text).toContain("中央値: 240％");
+  });
+
   it("小数の差を浮動小数の誤差のまま出さない", () => {
     const rows = [
       { rank: 1, areaName: "東京都", value: 0.3 },
       { rank: 2, areaName: "大阪府", value: 0.1 },
     ];
     expect(buildArticleMaterials([metric({ rows })])).toContain("1位と最下位の差: 0.2円");
+  });
+
+  it("長い小数の差は小数第2位までにする", () => {
+    const rows = [
+      { rank: 1, areaName: "東京都", value: 77.0738461538 },
+      { rank: 2, areaName: "大阪府", value: 71.0521792901 },
+    ];
+    expect(buildArticleMaterials([metric({ rows, unit: "％" })])).toContain("1位と最下位の差: 6.02ポイント");
   });
 
   it("2 指標なら両方の上位に入る県と順位の開きを足す", () => {

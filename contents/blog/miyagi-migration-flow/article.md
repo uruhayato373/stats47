@@ -3,8 +3,8 @@ title: 宮城県の人は東京圏へどれだけ流れるのか
 seoTitle: "宮城県の人口移動 2025年 相手県別の純移動と東京圏・東北との向き"
 description: 宮城県は東北5県から大きな受け取り超過を得る一方、東京圏の4都県には軒並み送り出し超過です。2025年の住民基本台帳人口移動報告から、相手県ごとの向きを読みます。
 slug: miyagi-migration-flow
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

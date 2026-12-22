@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から最寄りの公立小学校・義務教育学校が4km超の区画の2050年推計5〜9歳人口 ÷ 県の2050年推計5〜9歳人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-school-distance-children)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "500m区画の中心から最寄りの公立小学校・義務教育学校が4km超の区画の2050年推計5〜9歳人口 ÷ 県の2050年推計5〜9歳人口。"
+}

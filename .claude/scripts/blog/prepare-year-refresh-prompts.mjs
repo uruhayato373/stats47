@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 公開中の家計調査のブログを最新年の値へ書き直すための、headless 執筆の入力 (article.prompt.txt) を作る。
+ * 公開中のブログを、図の指標の最新年の値へ書き直すための、headless 執筆の入力 (article.prompt.txt) を作る。
  * 書き直し本体は write-blog-headless.ts (repo 外 cwd・ツール無しの `claude -p` → 決定的ゲート → 別プロセスの critic) が行う。
  *
  *   node .claude/scripts/blog/prepare-year-refresh-prompts.mjs --slugs a,b,c
@@ -25,7 +25,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const OUTBOX = path.join(ROOT, "contents/blog");
-const MAX_OTHER_JSON_CHARS = 2000;
+const MAX_OTHER_JSON_CHARS = 8000;
 
 const args = process.argv.slice(2);
 const slugsArg = args[args.indexOf("--slugs") + 1];
@@ -104,17 +104,20 @@ function refreshQuantityPrice(slug, dir) {
   fs.rmSync(path.join(dir, "kakei-quantity-price.json"), { force: true });
 }
 
-const RULES = `# 依頼
-下の「現在の本文」は、公開中の統計記事を家計調査の最新年 (2025 年) へ更新している途中の原稿です。図の data はすでに 2025 年に取り直してあります。
+const TODAY = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+
+/** 家計調査の記事だけに要る注意は isKakei のときだけ入れる (ほかの調査の記事に県庁所在市の注記を書かせない) */
+const buildRules = (isKakei) => `# 依頼
+下の「現在の本文」は、公開中の統計記事を各指標の最新年へ更新している途中の原稿です。図の data は取り直してあり、図ごとの年は「図の data」の見出しの括弧にあります。図によって年が違うことがあります。
 本文・題 (title / seoTitle / subtitle / description) を、下の「図の data」に合わせて直した article.md の全文を出力してください。
 
 # 絶対ルール
 - 数値・順位は「図の data」にあるものだけを書く。data に無い数値を記憶や推測で足さない。根拠の無い数値は文ごと削る
 - 値を直したら、同じ値の出現箇所を題・説明文・見出し・本文・まとめのすべてで直す
 - 順位が入れ替わって題・見出し・結論が成り立たなくなったら、data に合わせて主張から書き直す。題に「N位」を入れない
-- 家計調査は県庁所在市の二人以上の世帯の値で、県全体ではない。単年の順位はぶれが大きいので、構造を断定せず理由は [仮説] として書く
-- 前年 (2024 年) との比較を書くときは、data に前年の値が無ければ数値を書かず「前年は首位だった」のような順位の言及にとどめる
-- frontmatter は published: false のまま、updatedAt は 2026-11-09 にする。ほかの frontmatter の項目と、![...](data/*.svg) の画像参照・<source-link> などのタグは消さない
+${isKakei ? "- 家計調査は県庁所在市の二人以上の世帯の値で、県全体ではない。単年の順位はぶれが大きいので、構造を断定せず理由は [仮説] として書く\n" : ""}- 年を書くときは、その値を持つ図の年に合わせる
+- 前の年との比較を書くときは、data に前年の値が無ければ数値を書かず「前年は首位だった」のような順位の言及にとどめる
+- frontmatter は published: false のまま、updatedAt は ${TODAY} にする。ほかの frontmatter の項目と、![...](data/*.svg) の画像参照・<source-link> などのタグは消さない
 - 機械の照合で見つかった食い違い (下の一覧) をすべて解消する
 - 指摘の無い段落は書き換えない。文体 (です・ます) と構成を保つ
 - 出力は article.md の中身だけ。前置き・説明・コードフェンスは書かない
@@ -150,12 +153,12 @@ for (const slug of slugs) {
 
   const findings = [...factualFindings(articlePath), ...staleTitleFindings(slug)];
   const prompt = [
-    RULES,
+    buildRules(draft.includes("家計調査")),
     "",
     "# 機械の照合で見つかった食い違い",
     findings.length ? findings.map((f) => `- ${f}`).join("\n") : "- なし (題・本文の言い回しを data に合わせて点検する)",
     "",
-    "# 図の data (2025 年)",
+    "# 図の data",
     summarizeData(dir),
     "",
     "# 現在の本文",

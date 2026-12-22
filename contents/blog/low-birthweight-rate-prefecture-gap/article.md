@@ -14,7 +14,7 @@ tags:
   - 2023年
 publishedAt: 2026-05-17
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/low-birthweight-rate-prefecture-gap/og.png
 ---
 

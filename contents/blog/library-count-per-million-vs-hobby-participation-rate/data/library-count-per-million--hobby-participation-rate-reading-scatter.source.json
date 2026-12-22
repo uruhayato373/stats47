@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "library-count-per-million",
+  "pair": "hobby-participation-rate-reading",
+  "xKey": "library-count-per-million",
+  "yKey": "hobby-participation-rate-reading",
+  "pearsonR": -0.4181299458533121,
+  "partialRPopulation": null,
+  "unit": "館 × ％",
+  "label": "図書館数 と 趣味としての読書の行動者率 の関係",
+  "source": "r2:app/ranking/library-count-per-million/values.json (2021) × r2:app/ranking/hobby-participation-rate-reading/values.json (2021)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug library-count-per-million-vs-hobby-participation-rate --base library-count-per-million --pair hobby-participation-rate-reading --data-name library-count-per-million--hobby-participation-rate-reading",
+  "axes": {
+    "x": {
+      "metricKey": "library-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-reading",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

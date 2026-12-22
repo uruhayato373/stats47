@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-count-per-million",
+  "year": "2021",
+  "unit": "館",
+  "label": "図書館数",
+  "readerLabel": "図書館数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/library-count-per-million/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-count-per-million-vs-hobby-participation-rate --keys library-count-per-million --data-name library-count-per-million-vs-hobby-participation-rate-prefecture-rankings",
+  "fetchedAt": "2026-12-22T10:57:00.705Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

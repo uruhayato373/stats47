@@ -6,7 +6,7 @@ description: "自動車を含む輸送用機械の出荷額は、愛知県だけ
 category: miningindustry
 archetype: A
 tags: [製造業, 産業構造変化]
-published: false
+published: true
 publishedAt: 2026-06-07
 updatedAt: 2026-12-16
 ---
@@ -79,7 +79,7 @@ updatedAt: 2026-12-16
 - **県ごとの役割**：福岡県は完成車が8割、愛知県は部品が7割、長崎県と愛媛県は船が9割を超えます。
 - **この記事で測れないこと**：電動化の影響や年ごとの変化は、2024年の値だけでは分かりません。
 
-製造業全体での愛知県の位置は、2023年の値で見た[製造業の王者は愛知58兆円、1人当たりは大分が首位](/blog/manufacturing-aichi-dominance)で、付加価値で見た稼ぐ力は[製造業の稼ぐ力ランキング](/blog/manufacturing-productivity)で、電子部品の分布は[半導体・電子部品の製造地図](/blog/semiconductor-electronics-regional-map)で扱っています。
+製造業全体での愛知県の位置は、2023年の値で見た[製造業の王者は愛知59.3兆円、1人当たりは大分が首位](/blog/manufacturing-aichi-dominance)で、付加価値で見た稼ぐ力は[製造業の稼ぐ力ランキング](/blog/manufacturing-productivity)で、電子部品の分布は[半導体・電子部品の製造地図](/blog/semiconductor-electronics-regional-map)で扱っています。
 
 ## データについて
 

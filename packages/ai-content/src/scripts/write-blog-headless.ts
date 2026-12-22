@@ -26,7 +26,7 @@ import "dotenv/config";
  *   npx tsx packages/ai-content/src/scripts/write-blog-headless.ts \
  *     [--slugs a,b] [--author claude-sonnet|claude-haiku|claude-opus|gemini-api] \
  *     [--critic claude-sonnet|claude-haiku|claude-opus|gemini-api|none] [--effort low] \
- *     [--retries 1] [--revise-rounds 1] [--limit 3] [--concurrency 1] [--run-id ID] [--dry-run]
+ *     [--retries 1] [--revise-rounds 1] [--limit 3] [--concurrency 1] [--run-id ID] [--from-review] [--dry-run]
  *
  *   --slugs 省略時は article.prompt.txt があり article.md が無い slug を名前順に --limit 件
  *   --concurrency は同時に書く本数 (1〜3)
@@ -95,6 +95,8 @@ const RETRIES = Number(getArg("--retries") ?? "1");
 const LIMIT = Number(getArg("--limit") ?? "3");
 const CONCURRENCY = Number(getArg("--concurrency") ?? "1");
 /** critic REVISE のあと指摘を返して書き直す回数 */
+/** 既存の article.md と review.md の指摘から書き直しを始める (新規執筆をしない) */
+const FROM_REVIEW = process.argv.includes("--from-review");
 const REVISE_ROUNDS = Number(getArg("--revise-rounds") ?? "1");
 const DRY_RUN = args.includes("--dry-run");
 const FIX_MAJORS = args.includes("--fix-majors");
@@ -213,6 +215,14 @@ function buildRegionGuide(basePrompt: string): string {
   ].join("\n");
 }
 
+/** 別の審査 (blog-critic agent) が残した review.md の指摘を、最初の書き直しの材料にする */
+function readReviewRevision(dir: string): { article: string; findings: string[] } {
+  const review = fs.readFileSync(path.join(dir, "review.md"), "utf8");
+  const findings = review.split("\n").filter((l) => /^- \[(blocker|block|major|minor)\]/i.test(l));
+  if (findings.length === 0) throw new Error(`--from-review: ${dir}/review.md に指摘の行が無い`);
+  return { article: fs.readFileSync(path.join(dir, "article.md"), "utf8"), findings };
+}
+
 function buildAuthorPrompt(
   basePrompt: string,
   blockers: string[],
@@ -303,7 +313,7 @@ async function processSlug(slug: string): Promise<SlugResult> {
 
   try {
     // critic の指摘は author 側へ返して直させる (critic は毎回新しいプロセスで本文だけを読むので独立は保たれる)。
-    let revision: { article: string; findings: string[] } | null = null;
+    let revision: { article: string; findings: string[] } | null = FROM_REVIEW ? readReviewRevision(dir) : null;
     // --fix-majors: PASS した版を控え、major を直す 1 周を足す。直した版が PASS しなければ控えに戻す
     let passed: { article: string; review: string } | null = null;
     const restorePassed = (kept: { article: string; review: string }): SlugResult => {

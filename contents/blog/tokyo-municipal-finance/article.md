@@ -3,8 +3,8 @@ title: 東京都の市町村で財政力が最大14倍開く、その中身は�
 seoTitle: "東京都 市町村別の財政力指数と実質公債費比率の分布を読み解く"
 description: 同じ東京都なのに、財政力指数は武蔵野市の1.57から御蔵島村の0.11まで開いています。財政力指数と実質公債費比率の2軸で39市町村がどう分かれているかを読み解きます。
 slug: tokyo-municipal-finance
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

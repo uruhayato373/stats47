@@ -14,7 +14,7 @@ tags:
   - 都道府県比較
 publishedAt: 2026-12-13
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/national-treasure-important-cultural-property-prefecture/og.png
 ---
 

@@ -3,8 +3,8 @@ title: 静岡県と相手県別の純移動、東京都は何人の流出か
 seoTitle: "静岡県の人口移動を相手県別に読む 2025年の純移動と東京圏への流出"
 description: 静岡県は2025年に他県との間で6,711人の転出超過でした。相手県別の純移動から、東京圏への流出と隣接県・遠方の県との向きの違いを読み解きます。
 slug: shizuoka-migration-flow
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

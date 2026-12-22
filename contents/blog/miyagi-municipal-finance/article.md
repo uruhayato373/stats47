@@ -3,8 +3,8 @@ title: 宮城県の財政力、1.06と0.28の差はどこにあるのか
 seoTitle: "宮城県 市町村別 財政力指数と実質公債費比率の県内格差"
 description: 同じ宮城県でも財政力指数は大和町の1.06から色麻町の0.28まで開いています。35市町村の財政力指数と実質公債費比率を重ね、県内の差がどこに表れているのかを読み解きます。
 slug: miyagi-municipal-finance
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

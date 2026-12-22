@@ -3,8 +3,8 @@ title: 東京都へ純流出、三重・岐阜から純流入
 seoTitle: "愛知県の人口移動 2025年 純移動の相手県別ランキングと転入・転出の推移"
 description: 愛知県は東京都に6,355人もの純流出を出す一方、三重県と岐阜県からは人を集めています。2025年の相手県別の純移動から、東京圏と隣接県の向きの違いを読み解きます。
 slug: aichi-migration-flow
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

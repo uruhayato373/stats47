@@ -48,11 +48,18 @@ import {
   findOutOfRangeNumbers,
   findPrefectureMismatches,
 } from "../../../ai-content/src/audit/number-audit.mjs";
+import {
+  findAverageSideErrors,
+  findMissingScope,
+  findRatioMismatches,
+} from "../../../ai-content/src/audit/claim-audit.mjs";
 
 const R2_PUBLIC = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_ORIGIN;
 
 // --- ルール定数 (プロンプトと同期。変更時は ranking-content-prompt.ts も確認) ---
 const NG_WORDS = ["ワースト", "ベスト", "激減", "急増", "衝撃"];
+// 生成の指示の側の言葉。読者には意味が通らない (2026-12-22 の抜き取り審査で 195 件中 10 件に混入)
+const INTERNAL_WORDING_RE = /提供データ|提供された(?:データ|値|数値)|与えられた(?:データ|値)|計算済み|プロンプト|照合表|指標の限定/;
 const FAQ_SPECULATION = [
   "と考えられます", "と思われます", "でしょう", "かもしれません",
   "と推測", "の可能性があります", "と見られます",
@@ -312,6 +319,33 @@ export function auditRow(row, options = {}) {
     }
   }
 
+  for (const [label, text] of [["faq", faq], ["insights", insights], ["regionalAnalysis", regionalAnalysis]]) {
+    const hit = typeof text === "string" ? text.match(INTERNAL_WORDING_RE) : null;
+    if (hit) add("blocker", "internal-wording", `${label}: 生成の指示の側の言葉「${hit[0]}」が本文に出ている`);
+  }
+
+  // 主張の照合 (限定語・1 位と最下位の倍率・平均との上下)。判定の理由は claim-audit.mjs の冒頭
+  if (valueContext?.claims) {
+    const { subtitle, ...numbers } = valueContext.claims;
+    for (const [label, text] of [["faq", faq], ["insights", insights]]) {
+      const missing = typeof text === "string" ? findMissingScope(text, subtitle) : [];
+      if (missing.length) {
+        add("blocker", "scope-missing", `${label}: 指標の限定 (${subtitle}) が本文に無く、全体の値と読める。書かれていない語: ${missing.join("・")}`);
+      }
+    }
+    for (const [label, text] of [["faq", faq], ["insights", insights], ["regionalAnalysis", regionalAnalysis]]) {
+      if (typeof text !== "string") continue;
+      const ratios = findRatioMismatches(text, numbers);
+      if (ratios.length) {
+        add("blocker", "ratio-mismatch", `${label}: 1 位と最下位の倍率が観測値と合わない。${ratios.map((r) => `${r.raw} (観測値では ${r.expected.toFixed(2)} 倍)`).join(" / ")}`);
+      }
+      const sides = findAverageSideErrors(text, numbers);
+      if (sides.length) {
+        add("blocker", "average-side", `${label}: 平均との上下が観測値と逆。${sides.map((r) => `「${r.raw}」(値 ${r.value}・基準 ${r.base})`).join(" / ")}`);
+      }
+    }
+  }
+
   const blockers = findings.filter((f) => f.level === "blocker");
   const warns = findings.filter((f) => f.level === "warn");
   return { rankingKey, blockers, warns, ok: blockers.length === 0 };
@@ -363,8 +397,22 @@ export async function loadValueContext({ key, yearCode }) {
   const latestYearCode = [...partitions]
     .map((p) => String(p.yearCode))
     .sort((a, b) => b.localeCompare(a))[0];
+  const isNational = (v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00";
+  const prefectures = values.filter((v) => !isNational(v) && Number.isFinite(v.value));
+  const nums = prefectures.map((v) => v.value);
+  const item = await fetch(`${R2_PUBLIC}/${RANKING_R2_PREFIX}/${encodeURIComponent(key)}/item.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
   return {
     ...ctx,
+    claims: ctx.hasDuplicateAreas || !nums.length ? null : {
+      subtitle: item?.item?.subtitle ?? "",
+      areas: prefectures.map((v) => ({ areaName: v.areaName, value: v.value })),
+      average: nums.reduce((a, b) => a + b, 0) / nums.length,
+      national: values.find(isNational)?.value,
+      max: Math.max(...nums),
+      min: Math.min(...nums),
+    },
     latestYearCode,
     hasPublishedNational: values.some((v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00"),
   };

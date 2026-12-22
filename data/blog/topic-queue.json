@@ -8521,6 +8521,328 @@
       "status": "in-progress",
       "priority": null,
       "in_progress_at": "2026-11-13"
+    },
+    {
+      "topicKey": "issue-f01",
+      "archetype": "B",
+      "metricKeys": [
+        "per-taxpayer-taxable-income",
+        "life-expectancy-at-birth-male"
+      ],
+      "label": "所得が高い地域ほど、長生きか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:F01",
+        "answerability": "relation",
+        "pitfall": "健康な人が都市へ移る流れがある"
+      },
+      "suggestedTitle": "所得が高い地域ほど、長生きか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male"
+    },
+    {
+      "topicKey": "issue-f03",
+      "archetype": "B",
+      "metricKeys": [
+        "general-hospital-bed-count-per-100k",
+        "national-medical-expense-per-person"
+      ],
+      "label": "医療費が高い県は、病院のベッドが多い県か",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:F03",
+        "answerability": "relation",
+        "pitfall": "「ベッドがあると使われる」話を示せる"
+      },
+      "suggestedTitle": "医療費が高い県は、病院のベッドが多い県か？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "general-hospital-bed-count-per-100k-vs-national-medical"
+    },
+    {
+      "topicKey": "issue-f04",
+      "archetype": "B",
+      "metricKeys": [
+        "salt-intake-male-age-adjusted",
+        "deaths-cerebrovascular-disease-per-100k"
+      ],
+      "label": "塩を多くとる県ほど、脳卒中で亡くなる人は多いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:F04",
+        "answerability": "caveat",
+        "pitfall": "食塩の調査は県で割るにはサンプルが小さい"
+      },
+      "suggestedTitle": "塩を多くとる県ほど、脳卒中で亡くなる人は多いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "salt-intake-male-age-adjusted-vs-deaths-cerebrovascular"
+    },
+    {
+      "topicKey": "issue-f07",
+      "archetype": "B",
+      "metricKeys": [
+        "specific-health-checkup-participation-rate",
+        "national-medical-expense-per-person"
+      ],
+      "label": "健診を受ける人が多い市ほど、医療費は低いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:F07",
+        "answerability": "caveat",
+        "pitfall": "健康に関心の高い住民の多さが交絡"
+      },
+      "suggestedTitle": "健診を受ける人が多い市ほど、医療費は低いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "specific-health-checkup-participation-rate-vs-national"
+    },
+    {
+      "topicKey": "issue-e04",
+      "archetype": "B",
+      "metricKeys": [
+        "elementary-school-children-1-per",
+        "academic-achievement-test-average-rate"
+      ],
+      "label": "少人数学級は効果があるのか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:E04",
+        "answerability": "myth",
+        "pitfall": "地域比較では答えが出ない。研究の知見を並べる型"
+      },
+      "suggestedTitle": "少人数学級は効果があるのか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "elementary-school-children-1-per-vs-academic-achievement"
+    },
+    {
+      "topicKey": "issue-a04",
+      "archetype": "B",
+      "metricKeys": [
+        "dual-income-household-ratio",
+        "total-fertility-rate"
+      ],
+      "label": "女性が多く働く地域ほど、出生率は低いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:A04",
+        "answerability": "caveat",
+        "pitfall": "国際比較では正の関係もある。保育の整い方が交絡"
+      },
+      "suggestedTitle": "女性が多く働く地域ほど、出生率は低いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "dual-income-household-ratio-vs-total-fertility-rate"
+    },
+    {
+      "topicKey": "issue-d04",
+      "archetype": "B",
+      "metricKeys": [
+        "high-school-advancement-rate",
+        "per-capita-prefectural-income-h27"
+      ],
+      "label": "大学進学率が高い県ほど、所得は高いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:D04",
+        "answerability": "caveat",
+        "pitfall": "卒業後に県外へ出る分（頭脳流出）を考える"
+      },
+      "suggestedTitle": "大学進学率が高い県ほど、所得は高いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "high-school-advancement-rate-vs-per-capita-prefectural"
+    },
+    {
+      "topicKey": "issue-d07",
+      "archetype": "B",
+      "metricKeys": [
+        "laspeyres-index-prefecture",
+        "male-scheduled-earnings"
+      ],
+      "label": "公務員の給料は、その県の民間と比べて高いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:D07",
+        "answerability": "relation",
+        "pitfall": "年齢・学歴の構成をそろえる"
+      },
+      "suggestedTitle": "公務員の給料は、その県の民間と比べて高いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "laspeyres-index-prefecture-vs-male-scheduled-earnings"
+    },
+    {
+      "topicKey": "issue-b03",
+      "archetype": "B",
+      "metricKeys": [
+        "foreign-resident-count-per-100k",
+        "census-population-change-rate-5y"
+      ],
+      "label": "外国人が多い町は、人口の減り方がゆるいか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:B03",
+        "answerability": "relation",
+        "pitfall": "日本人の減少を外国人がどれだけ埋めたかを分けて示す"
+      },
+      "suggestedTitle": "外国人が多い町は、人口の減り方がゆるいか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "foreign-resident-count-per-100k-vs-census-population-change"
+    },
+    {
+      "topicKey": "issue-c04",
+      "archetype": "B",
+      "metricKeys": [
+        "vacant-housing-ratio",
+        "penal-code-offenses-recognized-per-1000"
+      ],
+      "label": "空き家が多い地域ほど、犯罪は多いか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:C04",
+        "answerability": "caveat",
+        "pitfall": "空き家は過疎地に多く、犯罪は都市に多い。単純相関は負に出うる"
+      },
+      "suggestedTitle": "空き家が多い地域ほど、犯罪は多いか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "vacant-housing-ratio-vs-penal-code-offenses-recognized-per"
+    },
+    {
+      "topicKey": "issue-h10",
+      "archetype": "B",
+      "metricKeys": [
+        "new-housing-construction-ratio",
+        "census-population-change-rate-5y"
+      ],
+      "label": "新しい住宅が建ち続けている町は、人口が増えている町か",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:H10",
+        "answerability": "relation",
+        "pitfall": "世帯の細分化（単身化）で人口が減っても住宅は増える"
+      },
+      "suggestedTitle": "新しい住宅が建ち続けている町は、人口が増えている町か？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "new-housing-construction-ratio-vs-census-population-change"
+    },
+    {
+      "topicKey": "issue-j12",
+      "archetype": "B",
+      "metricKeys": [
+        "wooden-housing-ratio",
+        "building-fire-count-per-100-thousand-people"
+      ],
+      "label": "木の家が多い県は火事や地震に弱いのか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:J12",
+        "answerability": "caveat",
+        "pitfall": "築年数・耐震改修の有無・世帯の資力が混ざる。"
+      },
+      "suggestedTitle": "木の家が多い県は火事や地震に弱いのか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "wooden-housing-ratio-vs-building-fire-count-per-100"
+    },
+    {
+      "topicKey": "issue-f14",
+      "archetype": "B",
+      "metricKeys": [
+        "per-capita-prefectural-income-h27",
+        "specific-health-checkup-participation-rate"
+      ],
+      "label": "所得の高い県ほど健康診断を受けるのか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:F14",
+        "answerability": "caveat",
+        "pitfall": "県平均の相関であり、個人の所得と受診の関係は分からない。"
+      },
+      "suggestedTitle": "所得の高い県ほど健康診断を受けるのか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "per-capita-prefectural-income-h27-vs-specific-health"
+    },
+    {
+      "topicKey": "issue-e10",
+      "archetype": "B",
+      "metricKeys": [
+        "library-count-per-million",
+        "hobby-participation-rate-reading"
+      ],
+      "label": "図書館が充実した町の子どもは、本を多く読むか",
+      "source": "issue-ledger",
+      "scores": {},
+      "evidence": {
+        "issue": "issue:E10",
+        "answerability": "caveat",
+        "pitfall": "都市の書店・家庭の本の数が交絡"
+      },
+      "suggestedTitle": "図書館が充実した町の子どもは、本を多く読むか？",
+      "combinedScore": 0.9,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 90,
+      "done_at": "2026-12-22",
+      "published_slug": "library-count-per-million-vs-hobby-participation-rate"
     }
   ]
 }

@@ -103,6 +103,8 @@ export async function buildRankingContentInput(
 
   const input: RankingContentInput = {
     rankingName,
+    scope: item.subtitle?.trim() || undefined,
+    definition: item.description?.trim() || undefined,
     unit,
     yearCode,
     yearName: yearLabel(item.latestYear?.yearName, yearCode),

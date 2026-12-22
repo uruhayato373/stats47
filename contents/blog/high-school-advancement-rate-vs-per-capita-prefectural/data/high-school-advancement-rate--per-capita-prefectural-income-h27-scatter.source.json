@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "high-school-advancement-rate",
+  "pair": "per-capita-prefectural-income-h27",
+  "xKey": "high-school-advancement-rate",
+  "yKey": "per-capita-prefectural-income-h27",
+  "pearsonR": 0.5779128427204765,
+  "partialRPopulation": null,
+  "unit": "％ × 千円",
+  "label": "高等学校卒業者の進学率 と 1人当たり県民所得 の関係",
+  "source": "r2:app/ranking/high-school-advancement-rate/values.json (2023) × r2:app/ranking/per-capita-prefectural-income-h27/values.json (2021)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug high-school-advancement-rate-vs-per-capita-prefectural --base high-school-advancement-rate --pair per-capita-prefectural-income-h27 --data-name high-school-advancement-rate--per-capita-prefectural-income-h27",
+  "axes": {
+    "x": {
+      "metricKey": "high-school-advancement-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-capita-prefectural-income-h27",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

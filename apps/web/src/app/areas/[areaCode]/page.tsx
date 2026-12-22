@@ -330,6 +330,8 @@ export default async function AreaProfilePage({ params }: PageProps) {
                   }),
                 }))}
                 layout="list"
+                // 約 560 本あり、開いたままだとスマホの高さの半分以上を占める。リンクは畳んでも HTML に残る
+                collapsible
                 trackingSurface="municipality_prefecture"
               />
             </PanelGrid>

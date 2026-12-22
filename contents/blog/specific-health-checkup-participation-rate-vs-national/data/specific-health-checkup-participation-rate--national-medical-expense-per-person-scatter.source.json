@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "specific-health-checkup-participation-rate",
+  "pair": "national-medical-expense-per-person",
+  "xKey": "specific-health-checkup-participation-rate",
+  "yKey": "national-medical-expense-per-person",
+  "pearsonR": -0.5407132267264939,
+  "partialRPopulation": null,
+  "unit": "％ × 千円",
+  "label": "特定健診受診率 と 1人当たりの国民医療費 の関係",
+  "source": "r2:app/ranking/specific-health-checkup-participation-rate/values.json (2024) × r2:app/ranking/national-medical-expense-per-person/values.json (2022)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug specific-health-checkup-participation-rate-vs-national --base specific-health-checkup-participation-rate --pair national-medical-expense-per-person --data-name specific-health-checkup-participation-rate--national-medical-expense-per-person",
+  "axes": {
+    "x": {
+      "metricKey": "specific-health-checkup-participation-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-medical-expense-per-person",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

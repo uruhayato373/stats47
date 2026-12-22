@@ -1,0 +1,91 @@
+{
+  "national": {
+    "pop2020": 126146099,
+    "pop2050": 104686386,
+    "far2020": 3999089,
+    "far2050": 2101591,
+    "farChange": -1897498,
+    "farSharePct2020": 3.2,
+    "farSharePct2050": 2,
+    "farOld75_2025": 971141,
+    "farOld75_2050": 724468
+  },
+  "sensitivity": [
+    {
+      "line": "km2",
+      "target": "any",
+      "metres": 2000,
+      "far_total2020": 3999089,
+      "farPct_total2020": 3.2,
+      "far_total2050": 2101591,
+      "farPct_total2050": 2,
+      "far_old2025": 971141,
+      "farPct_old2025": 4.5,
+      "far_old2050": 724468,
+      "farPct_old2050": 3,
+      "prefecturesWithMoreFar2050": [],
+      "prefecturesWithMoreFarOld2050": [
+        "沖縄県"
+      ]
+    },
+    {
+      "line": "km1",
+      "target": "any",
+      "metres": 1000,
+      "far_total2020": 11428199,
+      "farPct_total2020": 9.1,
+      "far_total2050": 6971355,
+      "farPct_total2050": 6.7,
+      "far_old2025": 2503940,
+      "farPct_old2025": 11.6,
+      "far_old2050": 2166660,
+      "farPct_old2050": 8.9,
+      "prefecturesWithMoreFar2050": [],
+      "prefecturesWithMoreFarOld2050": [
+        "埼玉県",
+        "愛知県",
+        "沖縄県"
+      ]
+    },
+    {
+      "line": "km4",
+      "target": "any",
+      "metres": 4000,
+      "far_total2020": 891005,
+      "farPct_total2020": 0.7,
+      "far_total2050": 406827,
+      "farPct_total2050": 0.4,
+      "far_old2025": 231435,
+      "farPct_old2025": 1.1,
+      "far_old2050": 149201,
+      "farPct_old2050": 0.6,
+      "prefecturesWithMoreFar2050": [],
+      "prefecturesWithMoreFarOld2050": [
+        "沖縄県"
+      ]
+    },
+    {
+      "line": "hosp4",
+      "target": "hospital",
+      "metres": 4000,
+      "far_total2020": 9019250,
+      "farPct_total2020": 7.1,
+      "far_total2050": 5252062,
+      "farPct_total2050": 5,
+      "far_old2025": 2064135,
+      "farPct_old2025": 9.6,
+      "far_old2050": 1670410,
+      "farPct_old2050": 6.9,
+      "prefecturesWithMoreFar2050": [],
+      "prefecturesWithMoreFarOld2050": [
+        "滋賀県",
+        "沖縄県"
+      ]
+    }
+  ],
+  "counts": {
+    "hospitals": 8269,
+    "hospitalsAndClinics": 112452,
+    "populatedCells": 466792
+  }
+}

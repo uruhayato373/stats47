@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-fertility-rate",
+  "year": "2024",
+  "unit": "",
+  "label": "合計特殊出生率",
+  "readerLabel": "合計特殊出生率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/total-fertility-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dual-income-household-ratio-vs-total-fertility-rate --keys total-fertility-rate --data-name total-fertility-rate-prefecture-rankings",
+  "fetchedAt": "2026-12-22T10:56:10.302Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -17,6 +17,7 @@ import fs from "node:fs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { rankingR2Key } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -57,20 +58,72 @@ function metricMeta(key) {
   };
 }
 
+/** 接地済みのランキング JSON (fetch-ranking-data-r2.mjs の出力) から、その指標の行を返す。無ければ null */
+function groundedRanking(key) {
+  const dir = path.join(PROJECT_ROOT, BASE_DIR, SLUG, "data");
+  if (!fs.existsSync(dir)) return null;
+  for (const name of fs.readdirSync(dir).filter((f) => f.endsWith("-prefecture-rankings.json"))) {
+    const json = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8"));
+    if (json.rankingKey === key) return json;
+  }
+  return null;
+}
+
+/**
+ * 記事のランキング図と同じ接地済みの値から計算する。順位図と散布図の年が必ずそろい、
+ * snapshot に載らない相関の弱い組 (「関係は見えなかった」も問いへの答え) も扱える。
+ */
+function pairFromGrounded() {
+  const a = groundedRanking(BASE);
+  const b = groundedRanking(PAIR);
+  if (!a || !b) return null;
+  const byArea = new Map(b.data.map((r) => [r.areaName, r.value]));
+  const scatterData = a.data
+    .filter((r) => byArea.has(r.areaName))
+    .map((r) => ({ areaName: r.areaName, x: r.value, y: byArea.get(r.areaName) }));
+  return {
+    rankingKey: PAIR,
+    title: b.title,
+    unit: b.unit,
+    scatterData,
+    pearsonR: pearson(scatterData),
+    partialRPopulation: null,
+    xYear: a.year,
+    yYear: b.year,
+  };
+}
+
+function pearson(points) {
+  const mean = (f) => points.reduce((sum, p) => sum + f(p), 0) / points.length;
+  const mx = mean((p) => p.x);
+  const my = mean((p) => p.y);
+  let sxy = 0;
+  let sxx = 0;
+  let syy = 0;
+  for (const { x, y } of points) {
+    sxy += (x - mx) * (y - my);
+    sxx += (x - mx) ** 2;
+    syy += (y - my) ** 2;
+  }
+  return sxy / Math.sqrt(sxx * syy);
+}
+
 async function main() {
   const url = `${R2_BASE}/app/correlation/by-ranking-key-v2/${BASE}.json`;
   const res = await fetch(url);
-  if (!res.ok) {
-    console.error(`[error] 相関 snapshot が無い: ${url} (HTTP ${res.status})`);
+  if (!res.ok && res.status !== 404) {
+    console.error(`[error] 相関 snapshot を読めない: ${url} (HTTP ${res.status})`);
     process.exit(1);
   }
-  const json = await res.json();
-  const pairs = Object.values(json.groups ?? {}).flat();
-  const pair = pairs.find((p) => p.rankingKey === PAIR);
+  const pairs = res.ok ? Object.values((await res.json()).groups ?? {}).flat() : [];
+  // 記事のランキング図が接地済みなら、散布図もその値から作る。snapshot は年の選び方が違い、
+  // 同じ記事の順位図 (2023年) と散布図 (2022年) が食い違ったため (2026-12-22)
+  const pair = pairFromGrounded() ?? pairs.find((p) => p.rankingKey === PAIR);
   if (!pair) {
     console.error(`[error] ペアが無い: base=${BASE} pair=${PAIR}。利用可能: ${pairs.map((p) => p.rankingKey).slice(0, 10).join(", ")}`);
     process.exit(1);
   }
+  const fromGrounded = pair.xYear !== undefined;
   if (!pair.scatterData || pair.scatterData.length < 30) {
     console.error(`[error] scatterData 不足 (${pair.scatterData?.length || 0} 点 < 30)。散布図の最低データ点未満`);
     process.exit(1);
@@ -116,7 +169,9 @@ async function main() {
     partialRPopulation: pair.partialRPopulation ?? null,
     unit: `${baseMeta.unit} × ${pair.unit || ""}`,
     label: scatter.title,
-    source: `r2:app/correlation/by-ranking-key-v2/${BASE}.json`,
+    source: fromGrounded
+      ? `r2:${rankingR2Key(BASE, "values")} (${pair.xYear}) × r2:${rankingR2Key(PAIR, "values")} (${pair.yYear})`
+      : `r2:app/correlation/by-ranking-key-v2/${BASE}.json`,
     restore: `node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug ${SLUG} --base ${BASE} --pair ${PAIR} --data-name ${DATA_NAME}${EXCLUSION_REASON ? ` --exclusion-reason ${JSON.stringify(EXCLUSION_REASON)}` : ""}`,
     ...(excludedAreas.length > 0
       ? { excludedAreas, exclusionReason: EXCLUSION_REASON, expectedPointCount: points.length }

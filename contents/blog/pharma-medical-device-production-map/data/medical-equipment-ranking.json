@@ -1,0 +1,54 @@
+{
+  "title": "医療用機械器具製造業の製造品出荷額等（上位5県）",
+  "subtitle": "2024年・公表された31県の中の順位",
+  "label": "医療用機械器具の製造品出荷額等",
+  "readerLabel": "医療用機械器具の出荷額",
+  "hook": "医療用機械器具の出荷額が多い県は？",
+  "unit": "億円",
+  "year": "2024",
+  "source": "経済構造実態調査",
+  "chartType": "bar",
+  "palette": "blue",
+  "data": [
+    {
+      "rank": 1,
+      "areaName": "福島県",
+      "pref": "福島県",
+      "value": 1384,
+      "areaCode": "07000",
+      "unit": "億円"
+    },
+    {
+      "rank": 2,
+      "areaName": "東京都",
+      "pref": "東京都",
+      "value": 1221,
+      "areaCode": "13000",
+      "unit": "億円"
+    },
+    {
+      "rank": 3,
+      "areaName": "石川県",
+      "pref": "石川県",
+      "value": 1010,
+      "areaCode": "17000",
+      "unit": "億円"
+    },
+    {
+      "rank": 4,
+      "areaName": "埼玉県",
+      "pref": "埼玉県",
+      "value": 972,
+      "areaCode": "11000",
+      "unit": "億円"
+    },
+    {
+      "rank": 5,
+      "areaName": "静岡県",
+      "pref": "静岡県",
+      "value": 948,
+      "areaCode": "22000",
+      "unit": "億円"
+    }
+  ]
+}

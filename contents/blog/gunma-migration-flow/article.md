@@ -3,8 +3,8 @@ title: 群馬県の人はどこへ流れるのか?
 seoTitle: "群馬県の人口移動を相手県別に読む【2025年・純移動】"
 description: 群馬県は2025年に1,516人の転出超過となりました。どの県から人が入り、どの県へ出ていくのか。東京圏と隣接県に分けて、相手県ごとの向きを住民基本台帳人口移動報告から読み解きます。
 slug: gunma-migration-flow
-publishedAt: 2026-12-17
-published: false
+publishedAt: 2026-12-22
+published: true
 tags: []
 ---
 

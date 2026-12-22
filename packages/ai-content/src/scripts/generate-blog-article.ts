@@ -83,6 +83,8 @@ const ONLY_TOPIC = getArg("--topic");
 const DRY_RUN = args.includes("--dry-run");
 const KEEP_DRAFT = args.includes("--keep-draft");
 /** セッションが書いた article.md を取り込んで仕上げる */
+/** 2 指標の年をそろえるときに指定する。省略時は指標ごとの最新年 */
+const YEAR = getArg("--year");
 const INGEST_SLUG = getArg("--ingest");
 
 /**
@@ -406,6 +408,7 @@ async function main() {
       "--keys",
       topic.metricKeys.join(","),
       ...(isPair ? [] : ["--with-map"]),
+      ...(YEAR ? ["--year", YEAR] : []),
     ];
     const fetched = run("node", fetchArgs);
     if (!fetched.ok) {
