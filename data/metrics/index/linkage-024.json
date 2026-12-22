@@ -2,6 +2,1157 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "home-visit-care-office-count",
+      "pageId": "ranking:home-visit-care-office-count",
+      "title": "訪問介護事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230155"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230155"
+        },
+        "derived": false,
+        "configHash": "ebd9aa8ea3f0b6dd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:home-visit-care-office-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:long-term-care",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "long-term-care"
+      ]
+    },
+    {
+      "metricKey": "home-visit-care-users",
+      "pageId": "ranking:home-visit-care-users",
+      "title": "訪問介護利用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230156"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230156"
+        },
+        "derived": false,
+        "configHash": "0a08295d2bb2a4c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-care-users",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "home-visit-medical-clinic-count",
+      "pageId": null,
+      "title": "訪問診療をする診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026600",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "28",
+            "cdCat03": "1",
+            "cdCat04": "33"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026600",
+          "cdCat01": "28",
+          "cdCat03": "1",
+          "cdCat04": "33",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "b5b0c55e60873375"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:healthcare",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:home-visit-medical-clinic-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:healthcare",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "healthcare"
+      ]
+    },
+    {
+      "metricKey": "home-visit-nursing-station-count",
+      "pageId": "ranking:home-visit-nursing-station-count",
+      "title": "訪問看護ステーション数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5601"
+        },
+        "derived": false,
+        "configHash": "0e974fc13970aaae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:home-visit-nursing-station-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:long-term-care",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "long-term-care"
+      ]
+    },
+    {
+      "metricKey": "home-visit-nursing-station-users",
+      "pageId": "ranking:home-visit-nursing-station-users",
+      "title": "訪問看護ステーション利用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5602"
+        },
+        "derived": false,
+        "configHash": "95f98e12b3dcc595"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-nursing-station-users",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "homemaking-lesson-consumption-expenditure",
+      "pageId": "ranking:homemaking-lesson-consumption-expenditure",
+      "title": "家事月謝消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090430070",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090430070",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "ef456405ea1deb1e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:homemaking-lesson-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "horse-mackerel-consumption-expenditure",
+      "pageId": "ranking:horse-mackerel-consumption-expenditure",
+      "title": "あじ消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010211020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010211020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "1486a89939209426"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:ehime-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fresh-seafood-east-west-boundary",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:horse-mackerel-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mackerel-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:horse-mackerel-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
+      "metricKey": "horse-mackerel-consumption-quantity",
+      "pageId": "ranking:horse-mackerel-consumption-quantity",
+      "title": "あじ消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "010211020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "010211020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "0cd751086b83144b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:ehime-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:horse-mackerel-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hospital-assistant-nurse-count",
       "pageId": "ranking:hospital-assistant-nurse-count",
       "title": "病院准看護師数",
@@ -10044,865 +11195,6 @@
         },
         {
           "pageId": "ranking:housing-floor-area",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-land-borrowing-worker-households-two-or-more-person",
-      "pageId": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
-      "title": "土地家屋借入金",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3123"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3123"
-        },
-        "derived": false,
-        "configHash": "047df0cd86b978f2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-land-debt-per-household",
-      "pageId": "ranking:housing-land-debt-per-household",
-      "title": "住宅・土地のための負債残高",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003426532",
-          "filters": {
-            "cdTab": "04-2019",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "0",
-            "cdCat04": "221"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003426532",
-          "cdCat01": "0",
-          "cdCat02": "0",
-          "cdCat03": "0",
-          "cdCat04": "221",
-          "cdTab": "04-2019"
-        },
-        "derived": false,
-        "configHash": "61ce2264189b2bc7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:living-housing",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:housing-land-debt-per-household",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:living-housing",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "living-housing"
-      ]
-    },
-    {
-      "metricKey": "housing-land-liabilities-ratio-multi-person-households",
-      "pageId": "ranking:housing-land-liabilities-ratio-multi-person-households",
-      "title": "住宅・土地のための負債割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L07412"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L07412"
-        },
-        "derived": false,
-        "configHash": "8f4d36e68b337cd5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:housing-land-liabilities-ratio-multi-person-households",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-assets-debt",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-assets-debt"
-      ]
-    },
-    {
-      "metricKey": "housing-land-liabilities-two-or-more-person-households-national-household-survey",
-      "pageId": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
-      "title": "住宅・土地のための負債",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L740102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L740102"
-        },
-        "derived": false,
-        "configHash": "20249856afa4b09d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-assets-debt",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-assets-debt"
-      ]
-    },
-    {
-      "metricKey": "housing-land-liabilities-worker-households-national-household-survey",
-      "pageId": "ranking:housing-land-liabilities-worker-households-national-household-survey",
-      "title": "住宅・土地のための負債",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L740202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L740202"
-        },
-        "derived": false,
-        "configHash": "c1e650e1a50403ea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-land-liabilities-worker-households-national-household-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-loss-count",
-      "pageId": "ranking:housing-loss-count",
-      "title": "滅失住宅戸数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1900"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1900"
-        },
-        "derived": false,
-        "configHash": "50969849adfc4b02"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-loss-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-materials-group-consumption-expenditure",
-      "pageId": "ranking:housing-materials-group-consumption-expenditure",
-      "title": "設備材料消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "020210000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "020210000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "fb925651435635b6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-materials-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-repair-services-group-consumption-expenditure",
-      "pageId": "ranking:housing-repair-services-group-consumption-expenditure",
-      "title": "工事その他のサービス消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "020220000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "020220000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "f3802b6cf18d7367"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-repair-services-group-consumption-expenditure",
           "kind": "ranking"
         }
       ],

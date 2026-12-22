@@ -7,7 +7,7 @@
  */
 import { describe, expect, it } from "vitest";
 
-import { fillMissingTimeFromSurveyDate } from "../estat-time";
+import { fillMissingTimeFromSurveyDate, resolveSerialTimeCodes } from "../estat-time";
 
 describe("fillMissingTimeFromSurveyDate", () => {
   it("★@time が無い値を SURVEY_DATE の年で埋める", () => {
@@ -53,5 +53,28 @@ describe("fillMissingTimeFromSurveyDate", () => {
     fillMissingTimeFromSurveyDate(values, "200301-200312", "0003262285");
     expect(values[0]["@time"]).toBe("2003000000");
     expect(values[0]["@time"]).not.toBe(fromConfig(2018));
+  });
+});
+
+describe("resolveSerialTimeCodes", () => {
+  // 実測: 国民生活基礎調査 0002041072 の時間軸
+  const axes = [{ "@id": "time", CLASS: { "@code": "15", "@name": "2022年(令和4年)" } }];
+
+  it("★通し番号の時間コードを、時間軸の名称の年に直す", () => {
+    const values = [{ "@time": "15" }];
+    resolveSerialTimeCodes(values, axes, "0002041072");
+    expect(values[0]["@time"]).toBe("2022000000");
+  });
+
+  it("年で始まるコードは名称に関係なく書き換えない", () => {
+    const values = [{ "@time": "2020100000" }];
+    resolveSerialTimeCodes(values, axes, "x");
+    expect(values[0]["@time"]).toBe("2020100000");
+  });
+
+  it("★名称から年を読めなければ throw (推測しない)", () => {
+    for (const bad of [undefined, [], [{ "@id": "time", CLASS: { "@code": "15", "@name": "第15回" } }]]) {
+      expect(() => resolveSerialTimeCodes([{ "@time": "15" }], bad, "x")).toThrow(/年を決められません/);
+    }
   });
 });

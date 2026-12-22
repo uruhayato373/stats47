@@ -2,6 +2,269 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-recreation-home-count",
+      "pageId": "ranking:elderly-recreation-home-count",
+      "title": "老人憩の家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230211"
+        },
+        "derived": false,
+        "configHash": "44128475c8c28e22"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-recreation-home-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elderly-recreation-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-recreation-home-staff-count-dedicated",
+      "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
+      "title": "老人憩の家従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230214"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230214"
+        },
+        "derived": false,
+        "configHash": "589a82e488754ce7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-recreation-home-staff-count-fulltime",
+      "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
+      "title": "老人憩の家従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230215"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230215"
+        },
+        "derived": false,
+        "configHash": "f7ef24d17deb304e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-single-households",
+      "pageId": null,
+      "title": "65歳以上世帯員の単独世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A8301"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A8301"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065903",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "R3"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A8301"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065903",
+                "cdCat01": "0",
+                "cdCat02": "R3",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a80f84f83f6f4c43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-single-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:aging-society",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-01",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:elderly-single-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-single-households-female",
+      "pageId": null,
+      "title": "65歳以上世帯員の単独世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A830102"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A830102"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065865",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "2",
+            "cdCat02": "R2",
+            "cdCat03": "3"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A830102"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065865",
+                "cdCat01": "2",
+                "cdCat02": "R2",
+                "cdCat03": "3",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ee3d3c295dcba106"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-single-households-female",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:aging-society",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:elderly-single-households-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-single-households-in-dwellings-age-65plus",
       "pageId": null,
       "title": "住宅に住む高齢単身世帯数",
@@ -8219,169 +8482,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-age-65-69",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-age-70-74",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2112"
-        },
-        "derived": false,
-        "configHash": "1bbed119a8a18322"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-age-70-74",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-age-75-79",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2113"
-        },
-        "derived": false,
-        "configHash": "44cf63a0be6706b3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-age-75-79",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-age-80-84",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2114"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2114"
-        },
-        "derived": false,
-        "configHash": "78ea8203a307c490"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-age-80-84",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-age-85plus",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2115"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2115"
-        },
-        "derived": false,
-        "configHash": "418f25fa71e84a99"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-age-85plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-agriculture-forestry-from2010",
-      "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
-      "title": "就業者数（農業、林業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2334"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2334"
-        },
-        "derived": false,
-        "configHash": "f8140c7be5c5436c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,181 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-clinic-count-dermatology",
+      "pageId": "ranking:general-clinic-count-dermatology",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530222"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530222"
+        },
+        "derived": false,
+        "configHash": "6f456cf7eee59dc0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-dermatology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-diabetes-metabolic-medicine",
+      "pageId": "ranking:general-clinic-count-diabetes-metabolic-medicine",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530239"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530239"
+        },
+        "derived": false,
+        "configHash": "8ba7be1b4396706c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-diabetes-metabolic-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-emergency-medicine",
+      "pageId": "ranking:general-clinic-count-emergency-medicine",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530250"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530250"
+        },
+        "derived": false,
+        "configHash": "d6208c80494bce43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-emergency-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-gastroenterological-medicine",
+      "pageId": "ranking:general-clinic-count-gastroenterological-medicine",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530236"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530236"
+        },
+        "derived": false,
+        "configHash": "219c3194b64dafb7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-gastroenterological-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-gastroenterological-surgery",
+      "pageId": "ranking:general-clinic-count-gastroenterological-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530237"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530237"
+        },
+        "derived": false,
+        "configHash": "e926982d36292832"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-gastroenterological-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-gastroenterology",
       "pageId": "ranking:general-clinic-count-gastroenterology",
       "title": "診療科目別一般診療所数",
@@ -4969,181 +5144,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-public-medical-institutions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-radiology",
-      "pageId": "ranking:general-hospital-count-radiology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530131"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530131"
-        },
-        "derived": false,
-        "configHash": "e35c506ce9272aaf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-radiology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-rehabilitation",
-      "pageId": "ranking:general-hospital-count-rehabilitation",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530130"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530130"
-        },
-        "derived": false,
-        "configHash": "8aa6aea5d9349802"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-rehabilitation",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-respiratory",
-      "pageId": "ranking:general-hospital-count-respiratory",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530102"
-        },
-        "derived": false,
-        "configHash": "0f4e9c2e2070f1c1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-respiratory",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-respiratory-medicine",
-      "pageId": "ranking:general-hospital-count-respiratory-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530137"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530137"
-        },
-        "derived": false,
-        "configHash": "723ec512235cab19"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-respiratory-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-respiratory-surgery",
-      "pageId": "ranking:general-hospital-count-respiratory-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530117"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530117"
-        },
-        "derived": false,
-        "configHash": "2200bcd076990ba3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-respiratory-surgery",
           "kind": "ranking"
         }
       ],

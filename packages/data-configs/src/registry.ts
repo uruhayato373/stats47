@@ -328,6 +328,7 @@ import { breadConsumptionExpenditure } from "../../../data/metrics/bread-consump
 import { breadConsumptionQuantity } from "../../../data/metrics/bread-consumption-quantity";
 import { breadGroupConsumptionQuantity } from "../../../data/metrics/bread-group-consumption-quantity";
 import { breastCancerAsr75MortalityFemale } from "../../../data/metrics/breast-cancer-asr75-mortality-female";
+import { breastCancerScreeningRate40plusFemale } from "../../../data/metrics/breast-cancer-screening-rate-40plus-female";
 import { breastCancerScreeningRecipientsWorkplace } from "../../../data/metrics/breast-cancer-screening-recipients-workplace";
 import { broadbandContractCountExcluding394g } from "../../../data/metrics/broadband-contract-count-excluding-39-4g";
 import { broadbandServiceContractCount } from "../../../data/metrics/broadband-service-contract-count";
@@ -412,6 +413,7 @@ import { certifiedChildCenterCountNurseryType } from "../../../data/metrics/cert
 import { certifiedChildCenterCountTotal } from "../../../data/metrics/certified-child-center-count-total";
 import { certifiedChildcareCenterCountPer100k05 } from "../../../data/metrics/certified-childcare-center-count-per-100k-0-5";
 import { certifiedChildcareCenterEducationCostPerStudent } from "../../../data/metrics/certified-childcare-center-education-cost-per-student";
+import { cervicalCancerScreeningRate20plusFemale } from "../../../data/metrics/cervical-cancer-screening-rate-20plus-female";
 import { cervicalCancerScreeningRecipientsWorkplace } from "../../../data/metrics/cervical-cancer-screening-recipients-workplace";
 import { charcoalProduction } from "../../../data/metrics/charcoal-production";
 import { cheeseConsumptionExpenditure } from "../../../data/metrics/cheese-consumption-expenditure";
@@ -525,6 +527,7 @@ import { coffeeShopConsumptionExpenditure } from "../../../data/metrics/coffee-s
 import { cohabitingHouseholdMembers } from "../../../data/metrics/cohabiting-household-members";
 import { coldMedicineConsumptionExpenditure } from "../../../data/metrics/cold-medicine-consumption-expenditure";
 import { collectedAmount } from "../../../data/metrics/collected-amount";
+import { colorectalCancerScreeningRate40plus } from "../../../data/metrics/colorectal-cancer-screening-rate-40plus";
 import { colorectalCancerScreeningRecipientsWorkplace } from "../../../data/metrics/colorectal-cancer-screening-recipients-workplace";
 import { commerceIndustryExpenditureRatioPrefFinance } from "../../../data/metrics/commerce-industry-expenditure-ratio-pref-finance";
 import { commerceIndustryExpenseMunicipal } from "../../../data/metrics/commerce-industry-expense-municipal";
@@ -892,6 +895,7 @@ import { dentalGuidancePersonDaysOther } from "../../../data/metrics/dental-guid
 import { dentalGuidancePersonDaysPregnant } from "../../../data/metrics/dental-guidance-person-days-pregnant";
 import { dentalGuidancePersonsPer1000 } from "../../../data/metrics/dental-guidance-persons-per-1000";
 import { dentalGuidancePersons } from "../../../data/metrics/dental-guidance-persons";
+import { dentalHomeVisitClinicCount } from "../../../data/metrics/dental-home-visit-clinic-count";
 import { dentalHygienistAnnualIncome } from "../../../data/metrics/dental-hygienist-annual-income";
 import { dentalHygienistByPrefecture } from "../../../data/metrics/dental-hygienist-by-prefecture";
 import { dentalHygienistRate } from "../../../data/metrics/dental-hygienist-rate";
@@ -1038,6 +1042,7 @@ import { driedShiitakeConsumptionQuantity } from "../../../data/metrics/dried-sh
 import { driedSoupConsumptionExpenditure } from "../../../data/metrics/dried-soup-consumption-expenditure";
 import { driedUdonSobaConsumptionExpenditure } from "../../../data/metrics/dried-udon-soba-consumption-expenditure";
 import { driedUdonSobaConsumptionQuantity } from "../../../data/metrics/dried-udon-soba-consumption-quantity";
+import { drinking3plusDaysRate20plus } from "../../../data/metrics/drinking-3plus-days-rate-20plus";
 import { drinkingOutConsumptionExpenditure } from "../../../data/metrics/drinking-out-consumption-expenditure";
 import { drinkingWaterQualityTestCount } from "../../../data/metrics/drinking-water-quality-test-count";
 import { driverLicenseHoldersClass1Large75plus } from "../../../data/metrics/driver-license-holders-class1-large-75plus";
@@ -2069,6 +2074,7 @@ import { golfDrivingRangeCountPrivate } from "../../../data/metrics/golf-driving
 import { golfDrivingRangeCountPublic } from "../../../data/metrics/golf-driving-range-count-public";
 import { golfEquipmentConsumptionExpenditure } from "../../../data/metrics/golf-equipment-consumption-expenditure";
 import { golfGreenFeeConsumptionExpenditure } from "../../../data/metrics/golf-green-fee-consumption-expenditure";
+import { goodSelfRatedHealthRate6plus } from "../../../data/metrics/good-self-rated-health-rate-6plus";
 import { goodsInventoryWholesaleRetail } from "../../../data/metrics/goods-inventory-wholesale-retail";
 import { goodsServicesExpenseMunicipal } from "../../../data/metrics/goods-services-expense-municipal";
 import { goodsServicesNetExportsImportsNominalH23 } from "../../../data/metrics/goods-services-net-exports-imports-nominal-h23";
@@ -2230,6 +2236,7 @@ import { healthCheckupGlucoseMedicationRate } from "../../../data/metrics/health
 import { healthCheckupHba1c65PlusRate } from "../../../data/metrics/health-checkup-hba1c-65-plus-rate";
 import { healthCheckupLateDinnerRate } from "../../../data/metrics/health-checkup-late-dinner-rate";
 import { healthCheckupLipidMedicationRate } from "../../../data/metrics/health-checkup-lipid-medication-rate";
+import { healthCheckupRate20plus } from "../../../data/metrics/health-checkup-rate-20plus";
 import { healthCheckupRateLifestyleDiseases } from "../../../data/metrics/health-checkup-rate-lifestyle-diseases";
 import { healthCheckupRecipientsHealthCenterGeneral } from "../../../data/metrics/health-checkup-recipients-health-center-general";
 import { healthCheckupRecipientsHealthCenterInfant } from "../../../data/metrics/health-checkup-recipients-health-center-infant";
@@ -2333,6 +2340,7 @@ import { highSchoolTeachers } from "../../../data/metrics/high-school-teachers";
 import { highSchoolTuitionAidRecipients } from "../../../data/metrics/high-school-tuition-aid-recipients";
 import { highSchoolTutoringConsumptionExpenditure } from "../../../data/metrics/high-school-tutoring-consumption-expenditure";
 import { highestMonthlyMeanDailyMaxTemperature } from "../../../data/metrics/highest-monthly-mean-daily-max-temperature";
+import { hillyAreaDirectPaymentArea } from "../../../data/metrics/hilly-area-direct-payment-area";
 import { hireTaxiOperators } from "../../../data/metrics/hire-taxi-operators";
 import { historicSiteScenicNaturalMonumentCount } from "../../../data/metrics/historic-site-scenic-natural-monument-count";
 import { historicalParkCount } from "../../../data/metrics/historical-park-count";
@@ -2963,6 +2971,7 @@ import { lowCostCareHomeStaff } from "../../../data/metrics/low-cost-care-home-s
 import { lowElevationPopulationRatio5m } from "../../../data/metrics/low-elevation-population-ratio-5m";
 import { lowestMonthlyMeanDailyMinTemperature } from "../../../data/metrics/lowest-monthly-mean-daily-min-temperature";
 import { lowestTemperature } from "../../../data/metrics/lowest-temperature";
+import { lungCancerScreeningRate40plus } from "../../../data/metrics/lung-cancer-screening-rate-40plus";
 import { lungCancerScreeningRecipientsWorkplace } from "../../../data/metrics/lung-cancer-screening-recipients-workplace";
 import { machineryStoreCount } from "../../../data/metrics/machinery-store-count";
 import { mackerelConsumptionExpenditure } from "../../../data/metrics/mackerel-consumption-expenditure";
@@ -3019,6 +3028,7 @@ import { maleParttimeWorkersCountUpto2019 } from "../../../data/metrics/male-par
 import { maleParttimeWorkersUpto2019 } from "../../../data/metrics/male-parttime-workers-upto2019";
 import { maleParttimeWorkers } from "../../../data/metrics/male-parttime-workers";
 import { maleScheduledEarnings } from "../../../data/metrics/male-scheduled-earnings";
+import { mammographyHospitalCount } from "../../../data/metrics/mammography-hospital-count";
 import { managerAnnualIncome } from "../../../data/metrics/manager-annual-income";
 import { managerialWorkersFrom2010 } from "../../../data/metrics/managerial-workers-from2010";
 import { managerialWorkersUpto2005 } from "../../../data/metrics/managerial-workers-upto2005";
@@ -4847,6 +4857,7 @@ import { seaBreamConsumptionExpenditure } from "../../../data/metrics/sea-bream-
 import { seaBreamConsumptionQuantity } from "../../../data/metrics/sea-bream-consumption-quantity";
 import { seafoodConsumptionExpenditure } from "../../../data/metrics/seafood-consumption-expenditure";
 import { seafoodProcessingPlantCount } from "../../../data/metrics/seafood-processing-plant-count";
+import { seafoodProcessingWorkers } from "../../../data/metrics/seafood-processing-workers";
 import { seamenInsuranceSicknessBenefitAmountDependents } from "../../../data/metrics/seamen-insurance-sickness-benefit-amount-dependents";
 import { seamenInsuranceSicknessBenefitAmountInsured } from "../../../data/metrics/seamen-insurance-sickness-benefit-amount-insured";
 import { seamenInsuranceSicknessBenefitAmountTreatmentDependents } from "../../../data/metrics/seamen-insurance-sickness-benefit-amount-treatment-dependents";
@@ -5080,6 +5091,7 @@ import { sleepAvgTimeFemale } from "../../../data/metrics/sleep-avg-time-female"
 import { sleepAvgTimeMaleEmployed } from "../../../data/metrics/sleep-avg-time-male-employed";
 import { sleepAvgTimeMaleNonworking } from "../../../data/metrics/sleep-avg-time-male-nonworking";
 import { sleepAvgTimeMale } from "../../../data/metrics/sleep-avg-time-male";
+import { sleepUnder6hoursRate12plus } from "../../../data/metrics/sleep-under-6hours-rate-12plus";
 import { smallScaleFarmHouseholds } from "../../../data/metrics/small-scale-farm-households";
 import { smallScaleNurseryCount } from "../../../data/metrics/small-scale-nursery-count";
 import { smallScaleNurseryEnrolledChildren } from "../../../data/metrics/small-scale-nursery-enrolled-children";
@@ -5090,6 +5102,8 @@ import { smartphoneUsageRateBySex } from "../../../data/metrics/smartphone-usage
 import { smartphoneUsageStudents } from "../../../data/metrics/smartphone-usage-students";
 import { smartphoneUsageTimeByAge } from "../../../data/metrics/smartphone-usage-time-by-age";
 import { smokeEmissionFacilityCount } from "../../../data/metrics/smoke-emission-facility-count";
+import { smokingCessationOutpatientHospitalCount } from "../../../data/metrics/smoking-cessation-outpatient-hospital-count";
+import { smokingRate20plus } from "../../../data/metrics/smoking-rate-20plus";
 import { smokingRateMaleAgeAdjusted } from "../../../data/metrics/smoking-rate-male-age-adjusted";
 import { snackConsumptionExpenditure } from "../../../data/metrics/snack-consumption-expenditure";
 import { snowWeatherTrafficAccidentsPer100k } from "../../../data/metrics/snow-weather-traffic-accidents-per-100k";
@@ -5245,10 +5259,12 @@ import { stillbirthRate } from "../../../data/metrics/stillbirth-rate";
 import { stillbirthsAfter22Weeks } from "../../../data/metrics/stillbirths-after-22-weeks";
 import { stillbirths } from "../../../data/metrics/stillbirths";
 import { stimulantControlArrestees } from "../../../data/metrics/stimulant-control-arrestees";
+import { stomachCancerScreeningRate40plus } from "../../../data/metrics/stomach-cancer-screening-rate-40plus";
 import { stomachCancerScreeningRecipientsWorkplace } from "../../../data/metrics/stomach-cancer-screening-recipients-workplace";
 import { stomachMedicineConsumptionExpenditure } from "../../../data/metrics/stomach-medicine-consumption-expenditure";
 import { strawberryConsumptionExpenditure } from "../../../data/metrics/strawberry-consumption-expenditure";
 import { strawberryConsumptionQuantity } from "../../../data/metrics/strawberry-consumption-quantity";
+import { stressOrWorryRate12plus } from "../../../data/metrics/stress-or-worry-rate-12plus";
 import { studentsPerEducationalComputerElementary } from "../../../data/metrics/students-per-educational-computer-elementary";
 import { studentsPerEducationalComputerHighSchool } from "../../../data/metrics/students-per-educational-computer-high-school";
 import { studentsPerEducationalComputerJuniorHigh } from "../../../data/metrics/students-per-educational-computer-junior-high";
@@ -6262,6 +6278,7 @@ const METRICS: readonly MetricConfig[] = [
   breadConsumptionQuantity,
   breadGroupConsumptionQuantity,
   breastCancerAsr75MortalityFemale,
+  breastCancerScreeningRate40plusFemale,
   breastCancerScreeningRecipientsWorkplace,
   broadbandContractCountExcluding394g,
   broadbandServiceContractCount,
@@ -6346,6 +6363,7 @@ const METRICS: readonly MetricConfig[] = [
   certifiedChildCenterCountTotal,
   certifiedChildcareCenterCountPer100k05,
   certifiedChildcareCenterEducationCostPerStudent,
+  cervicalCancerScreeningRate20plusFemale,
   cervicalCancerScreeningRecipientsWorkplace,
   charcoalProduction,
   cheeseConsumptionExpenditure,
@@ -6459,6 +6477,7 @@ const METRICS: readonly MetricConfig[] = [
   cohabitingHouseholdMembers,
   coldMedicineConsumptionExpenditure,
   collectedAmount,
+  colorectalCancerScreeningRate40plus,
   colorectalCancerScreeningRecipientsWorkplace,
   commerceIndustryExpenditureRatioPrefFinance,
   commerceIndustryExpenseMunicipal,
@@ -6826,6 +6845,7 @@ const METRICS: readonly MetricConfig[] = [
   dentalGuidancePersonDaysPregnant,
   dentalGuidancePersonsPer1000,
   dentalGuidancePersons,
+  dentalHomeVisitClinicCount,
   dentalHygienistAnnualIncome,
   dentalHygienistByPrefecture,
   dentalHygienistRate,
@@ -6972,6 +6992,7 @@ const METRICS: readonly MetricConfig[] = [
   driedSoupConsumptionExpenditure,
   driedUdonSobaConsumptionExpenditure,
   driedUdonSobaConsumptionQuantity,
+  drinking3plusDaysRate20plus,
   drinkingOutConsumptionExpenditure,
   drinkingWaterQualityTestCount,
   driverLicenseHoldersClass1Large75plus,
@@ -8003,6 +8024,7 @@ const METRICS: readonly MetricConfig[] = [
   golfDrivingRangeCountPublic,
   golfEquipmentConsumptionExpenditure,
   golfGreenFeeConsumptionExpenditure,
+  goodSelfRatedHealthRate6plus,
   goodsInventoryWholesaleRetail,
   goodsServicesExpenseMunicipal,
   goodsServicesNetExportsImportsNominalH23,
@@ -8164,6 +8186,7 @@ const METRICS: readonly MetricConfig[] = [
   healthCheckupHba1c65PlusRate,
   healthCheckupLateDinnerRate,
   healthCheckupLipidMedicationRate,
+  healthCheckupRate20plus,
   healthCheckupRateLifestyleDiseases,
   healthCheckupRecipientsHealthCenterGeneral,
   healthCheckupRecipientsHealthCenterInfant,
@@ -8267,6 +8290,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolTuitionAidRecipients,
   highSchoolTutoringConsumptionExpenditure,
   highestMonthlyMeanDailyMaxTemperature,
+  hillyAreaDirectPaymentArea,
   hireTaxiOperators,
   historicSiteScenicNaturalMonumentCount,
   historicalParkCount,
@@ -8897,6 +8921,7 @@ const METRICS: readonly MetricConfig[] = [
   lowElevationPopulationRatio5m,
   lowestMonthlyMeanDailyMinTemperature,
   lowestTemperature,
+  lungCancerScreeningRate40plus,
   lungCancerScreeningRecipientsWorkplace,
   machineryStoreCount,
   mackerelConsumptionExpenditure,
@@ -8953,6 +8978,7 @@ const METRICS: readonly MetricConfig[] = [
   maleParttimeWorkersUpto2019,
   maleParttimeWorkers,
   maleScheduledEarnings,
+  mammographyHospitalCount,
   managerAnnualIncome,
   managerialWorkersFrom2010,
   managerialWorkersUpto2005,
@@ -10781,6 +10807,7 @@ const METRICS: readonly MetricConfig[] = [
   seaBreamConsumptionQuantity,
   seafoodConsumptionExpenditure,
   seafoodProcessingPlantCount,
+  seafoodProcessingWorkers,
   seamenInsuranceSicknessBenefitAmountDependents,
   seamenInsuranceSicknessBenefitAmountInsured,
   seamenInsuranceSicknessBenefitAmountTreatmentDependents,
@@ -11014,6 +11041,7 @@ const METRICS: readonly MetricConfig[] = [
   sleepAvgTimeMaleEmployed,
   sleepAvgTimeMaleNonworking,
   sleepAvgTimeMale,
+  sleepUnder6hoursRate12plus,
   smallScaleFarmHouseholds,
   smallScaleNurseryCount,
   smallScaleNurseryEnrolledChildren,
@@ -11024,6 +11052,8 @@ const METRICS: readonly MetricConfig[] = [
   smartphoneUsageStudents,
   smartphoneUsageTimeByAge,
   smokeEmissionFacilityCount,
+  smokingCessationOutpatientHospitalCount,
+  smokingRate20plus,
   smokingRateMaleAgeAdjusted,
   snackConsumptionExpenditure,
   snowWeatherTrafficAccidentsPer100k,
@@ -11179,10 +11209,12 @@ const METRICS: readonly MetricConfig[] = [
   stillbirthsAfter22Weeks,
   stillbirths,
   stimulantControlArrestees,
+  stomachCancerScreeningRate40plus,
   stomachCancerScreeningRecipientsWorkplace,
   stomachMedicineConsumptionExpenditure,
   strawberryConsumptionExpenditure,
   strawberryConsumptionQuantity,
+  stressOrWorryRate12plus,
   studentsPerEducationalComputerElementary,
   studentsPerEducationalComputerHighSchool,
   studentsPerEducationalComputerJuniorHigh,

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T03:29:27.631Z",
-  "masterSurveyCount": 174,
+  "masterSurveyCount": 175,
   "ranking": {
-    "metrics": 5859,
-    "activeMetrics": 5709,
-    "applicableMetrics": 5625,
-    "activeApplicableMetrics": 5482,
+    "metrics": 5875,
+    "activeMetrics": 5725,
+    "applicableMetrics": 5641,
+    "activeApplicableMetrics": 5498,
     "notApplicable": 234,
     "activeNotApplicable": 227,
-    "resolved": 5625,
+    "resolved": 5641,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5482,
+    "activeResolved": 5498,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -266,7 +266,7 @@
       "closed-school-facility-survey": 1,
       "commercial-dynamics-survey": 7,
       "commercial-statistics": 11,
-      "comprehensive-living-conditions-survey": 14,
+      "comprehensive-living-conditions-survey": 25,
       "construction-orders-statistics": 2,
       "construction-work-statistics": 17,
       "cpi-annual": 38,
@@ -286,7 +286,7 @@
       "financial-literacy-survey": 1,
       "fire-annual-report": 25,
       "fishery-aquaculture-production": 21,
-      "fishery-census": 11,
+      "fishery-census": 12,
       "fixed-asset-tax-land-statistics": 12,
       "flood-statistics": 9,
       "food-poisoning-statistics": 1,
@@ -299,6 +299,7 @@
       "health-admin-report": 57,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
+      "hilly-area-direct-payment-report": 1,
       "hospital-report": 16,
       "household-survey": 85,
       "housing-finance-user-survey": 1,
@@ -332,7 +333,7 @@
       "local-public-enterprise-accounts-survey": 5,
       "local-tax": 16,
       "long-term-care-insurance-annual-report": 10,
-      "medical-facility-survey": 224,
+      "medical-facility-survey": 227,
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
       "mlit-ksj": 4,
@@ -509,6 +510,7 @@
         "retail-commerce"
       ],
       "comprehensive-living-conditions-survey": [
+        "health-checkups",
         "healthcare"
       ],
       "construction-orders-statistics": [
@@ -606,6 +608,9 @@
         "healthcare",
         "local-services",
         "tourism"
+      ],
+      "hilly-area-direct-payment-report": [
+        "agriculture-production"
       ],
       "household-survey": [
         "education-culture",
@@ -716,6 +721,7 @@
         "long-term-care"
       ],
       "medical-facility-survey": [
+        "health-checkups",
         "healthcare"
       ],
       "milk-dairy-statistics": [
@@ -2939,8 +2945,9 @@
     },
     {
       "surveyId": "comprehensive-living-conditions-survey",
-      "rankingCount": 14,
+      "rankingCount": 25,
       "themeKeys": [
+        "health-checkups",
         "healthcare"
       ],
       "blogSlugs": [
@@ -3253,7 +3260,7 @@
     },
     {
       "surveyId": "fishery-census",
-      "rankingCount": 11,
+      "rankingCount": 12,
       "themeKeys": [
         "fishery-marine"
       ],
@@ -3374,6 +3381,14 @@
       "surveyId": "health-insurance-society-annual-report",
       "rankingCount": 22,
       "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "hilly-area-direct-payment-report",
+      "rankingCount": 1,
+      "themeKeys": [
+        "agriculture-production"
+      ],
       "blogSlugs": []
     },
     {
@@ -4246,8 +4261,9 @@
     },
     {
       "surveyId": "medical-facility-survey",
-      "rankingCount": 224,
+      "rankingCount": 227,
       "themeKeys": [
+        "health-checkups",
         "healthcare"
       ],
       "blogSlugs": [

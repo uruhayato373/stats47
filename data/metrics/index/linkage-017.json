@@ -2,6 +2,622 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "five-year-residence-same-address",
+      "pageId": "ranking:five-year-residence-same-address",
+      "title": "5年前と同じ住所に住む5歳以上人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003447398",
+          "filters": {
+            "cdTab": "2020_01",
+            "cdCat01": "0",
+            "cdCat02": "R1",
+            "cdCat03": "001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003447398",
+          "cdCat01": "0",
+          "cdCat02": "R1",
+          "cdCat03": "001",
+          "cdTab": "2020_01"
+        },
+        "derived": false,
+        "configHash": "4330f46688f59775"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:five-year-residence-same-address",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:population-dynamics",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "population-dynamics"
+      ]
+    },
+    {
+      "metricKey": "fixed-asset-tax-municipal",
+      "pageId": "ranking:fixed-asset-tax-municipal",
+      "title": "固定資産税",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D420202"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D420202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D420202"
+        },
+        "derived": false,
+        "configHash": "716c6795487fa55a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:fixed-asset-tax-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:fixed-asset-tax-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fixed-asset-tax-prefectural",
+      "pageId": "ranking:fixed-asset-tax-prefectural",
+      "title": "固定資産税",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D420201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D420201"
+        },
+        "derived": false,
+        "configHash": "2ea782a6a5ac0fa1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fixed-asset-tax-prefectural",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flavor-seasoning-consumption-expenditure",
+      "pageId": "ranking:flavor-seasoning-consumption-expenditure",
+      "title": "風味調味料消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010720130",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010720130",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "6bb725a601559005"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:flavor-seasoning-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:flavor-seasoning-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-affected-municipalities",
+      "pageId": "ranking:flood-affected-municipalities",
+      "title": "水害被災市区町村数（一般資産等）",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1100"
+          },
+          "years": [
+            2006,
+            2008,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2008,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1100"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1100",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5a032fa0d95dde93"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:flood-affected-municipalities",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:safety",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "safety"
+      ]
+    },
+    {
       "metricKey": "flood-affected-rivers",
       "pageId": "ranking:flood-affected-rivers",
       "title": "水害被災河川・海岸数（一般資産等）",
@@ -11299,549 +11915,6 @@
       "themes": [
         "forestry-timber"
       ]
-    },
-    {
-      "metricKey": "forestry-output-value",
-      "pageId": "ranking:forestry-output-value",
-      "title": "林業産出額",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004049367"
-        },
-        "fetcherKey": "manual",
-        "configHash": "bdc866c24dbf4d89"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:forestry-output-value",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:forestry-timber",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "forestry-timber"
-      ]
-    },
-    {
-      "metricKey": "forestry-timber-output-value",
-      "pageId": "ranking:forestry-timber-output-value",
-      "title": "木材生産産出額",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004049367"
-        },
-        "fetcherKey": "manual",
-        "configHash": "bdc866c24dbf4d89"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:forestry-timber-output-value",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:forestry-timber",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "forestry-timber"
-      ]
-    },
-    {
-      "metricKey": "foundation-consumption-expenditure",
-      "pageId": "ranking:foundation-consumption-expenditure",
-      "title": "ファンデーション消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100121130",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100121130",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "aca4d89b978eb7a0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:foundation-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fraud-crime-arrestees",
-      "pageId": "ranking:fraud-crime-arrestees",
-      "title": "知能犯検挙人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K420304"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K420304"
-        },
-        "derived": false,
-        "configHash": "ba19d05396fd0f98"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fraud-crime-arrestees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fraud-crime-clearance-count",
-      "pageId": "ranking:fraud-crime-clearance-count",
-      "title": "知能犯検挙件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K420204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K420204"
-        },
-        "derived": false,
-        "configHash": "9d682bcadde1b899"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fraud-crime-clearance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

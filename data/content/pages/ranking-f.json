@@ -4130,6 +4130,14 @@
       "published": true
     },
     {
+      "id": "ranking:good-self-rated-health-rate-6plus",
+      "kind": "ranking",
+      "key": "good-self-rated-health-rate-6plus",
+      "title": "自分の健康をよい・まあよいと感じる人の割合",
+      "href": "/ranking/good-self-rated-health-rate-6plus",
+      "published": false
+    },
+    {
       "id": "ranking:goods-inventory-wholesale-retail",
       "kind": "ranking",
       "key": "goods-inventory-wholesale-retail",
@@ -5418,6 +5426,14 @@
       "published": false
     },
     {
+      "id": "ranking:health-checkup-rate-20plus",
+      "kind": "ranking",
+      "key": "health-checkup-rate-20plus",
+      "title": "健診や人間ドックを受けた人の割合",
+      "href": "/ranking/health-checkup-rate-20plus",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-rate-lifestyle-diseases",
       "kind": "ranking",
       "key": "health-checkup-rate-lifestyle-diseases",
@@ -6240,6 +6256,14 @@
       "title": "最高気温",
       "href": "/ranking/highest-monthly-mean-daily-max-temperature",
       "published": true
+    },
+    {
+      "id": "ranking:hilly-area-direct-payment-area",
+      "kind": "ranking",
+      "key": "hilly-area-direct-payment-area",
+      "title": "中山間地域の直接支払の交付面積",
+      "href": "/ranking/hilly-area-direct-payment-area",
+      "published": false
     },
     {
       "id": "ranking:hire-taxi-operators",
@@ -11282,6 +11306,14 @@
       "published": true
     },
     {
+      "id": "ranking:lung-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "lung-cancer-screening-rate-40plus",
+      "title": "肺がん検診を受けた人の割合",
+      "href": "/ranking/lung-cancer-screening-rate-40plus",
+      "published": false
+    },
+    {
       "id": "ranking:lung-cancer-screening-recipients-workplace",
       "kind": "ranking",
       "key": "lung-cancer-screening-recipients-workplace",
@@ -11728,6 +11760,14 @@
       "title": "男性所定内給与額",
       "href": "/ranking/male-scheduled-earnings",
       "published": true
+    },
+    {
+      "id": "ranking:mammography-hospital-count",
+      "kind": "ranking",
+      "key": "mammography-hospital-count",
+      "title": "マンモグラフィーの検査をする病院数",
+      "href": "/ranking/mammography-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:manager-annual-income",

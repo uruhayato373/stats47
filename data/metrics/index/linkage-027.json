@@ -2,6 +2,467 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "junior-college-students-female",
+      "pageId": null,
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630102"
+        },
+        "derived": false,
+        "configHash": "118fb1f3b21be904"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-students-male",
+      "pageId": null,
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630101"
+        },
+        "derived": false,
+        "configHash": "c5350d70b768d30b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-students-private",
+      "pageId": "ranking:junior-college-students-private",
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630130"
+        },
+        "derived": false,
+        "configHash": "c121d638c7e570db"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-students-public",
+      "pageId": "ranking:junior-college-students-public",
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630120"
+        },
+        "derived": false,
+        "configHash": "e48a0cebfed0b710"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-teachers",
+      "pageId": "ranking:junior-college-teachers",
+      "title": "短期大学教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E6201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E6201"
+        },
+        "derived": false,
+        "configHash": "dd93bc70e70c776b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-teachers-private",
+      "pageId": "ranking:junior-college-teachers-private",
+      "title": "短期大学教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E620130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E620130"
+        },
+        "derived": false,
+        "configHash": "f3c2c3e938dbb13e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-teachers-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-teachers-public",
+      "pageId": "ranking:junior-college-teachers-public",
+      "title": "短期大学教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E620120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E620120"
+        },
+        "derived": false,
+        "configHash": "016cc3d63473a03d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-teachers-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-high-club-per100-badminton",
+      "pageId": "ranking:junior-high-club-per100-badminton",
+      "title": "中学部活動 100人あたり部員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nippon-chutairen.or.jp/cms/wp-content/themes/nippon-chutairen/file/kameikou/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E5%8A%A0%E7%9B%9F%E6%A0%A1%E8%AA%BF%E6%9F%BB%E9%9B%86%E8%A8%88%EF%BC%88%E7%A2%BA%E5%AE%9A%E5%80%A4%EF%BC%89.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b66c2e6d7863911"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:sports-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:junior-high-club-per100-badminton-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:junior-high-club-per100-badminton",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:sports-participation",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "sports-participation"
+      ]
+    },
+    {
       "metricKey": "junior-high-club-per100-baseball-soft",
       "pageId": "ranking:junior-high-club-per100-baseball-soft",
       "title": "中学部活動 100人あたり部員数",
@@ -7713,667 +8174,6 @@
       "consumers": [
         {
           "pageId": "ranking:kindergarten-classes-public",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-completers",
-      "pageId": "ranking:kindergarten-completers",
-      "title": "幼稚園修了者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E1601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E1601"
-        },
-        "derived": false,
-        "configHash": "b30faa157df6a0fa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "kindergarten-completers-female",
-        "kindergarten-completers-male",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-completers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-completers-female",
-      "pageId": null,
-      "title": "幼稚園修了者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E160102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E160102"
-        },
-        "derived": false,
-        "configHash": "8c14b3ffd4f9807c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-completers-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-completers-male",
-      "pageId": null,
-      "title": "幼稚園修了者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E160101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E160101"
-        },
-        "derived": false,
-        "configHash": "ec9a477c4819abb7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-completers-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-count-city",
-      "pageId": "ranking:kindergarten-count-city",
-      "title": "幼稚園数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E1101"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020205",
-          "filters": {
-            "cdCat01": "E1101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E1101"
-        },
-        "derived": false,
-        "configHash": "b29b1e42d629fdb5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:kindergarten-count-city",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:education-culture",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:kindergarten-count-city",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-count-per-100k-3-5",
-      "pageId": "ranking:kindergarten-count-per-100k-3-5",
-      "title": "幼稚園数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0110104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0110104"
-        },
-        "derived": false,
-        "configHash": "ee48468ab035c82d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:childcare-services",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "ranking:kindergarten-count-per-100k-3-5",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:childcare-services",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "childcare-services"
-      ]
-    },
-    {
-      "metricKey": "kindergarten-count-public",
-      "pageId": "ranking:kindergarten-count-public",
-      "title": "幼稚園数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E110102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E110102"
-        },
-        "derived": false,
-        "configHash": "bfcd08f82e602af3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-count-public",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-education-cost-per-student",
-      "pageId": "ranking:kindergarten-education-cost-per-student",
-      "title": "幼稚園教育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E10101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E10101"
-        },
-        "derived": false,
-        "configHash": "840ca1c045fc7ab3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-education-cost-per-student",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-education-diffusion-rate",
-      "pageId": null,
-      "title": "教育普及度",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0910101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0910101"
-        },
-        "derived": false,
-        "configHash": "3d642e6fba5ede78"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-education-diffusion-rate",
           "kind": "ranking"
         }
       ],

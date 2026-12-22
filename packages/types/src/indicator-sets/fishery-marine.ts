@@ -149,6 +149,11 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
       "rankingKey": "seafood-processing-plant-count",
       "shortLabel": "水産加工場の数",
       "role": "context"
+    },
+    {
+      "rankingKey": "seafood-processing-workers",
+      "shortLabel": "水産加工場で働く人の数",
+      "role": "context"
     }
   ],
   "keywords": [

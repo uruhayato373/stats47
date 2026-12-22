@@ -2,6 +2,241 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-tatami-30-36",
+      "pageId": "ranking:dwellings-tatami-30-36",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2106"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2106"
+        },
+        "derived": false,
+        "configHash": "7da8952abbd2f435"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-30-36",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-30-36",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-36-48",
+      "pageId": "ranking:dwellings-tatami-36-48",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2107"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2107"
+        },
+        "derived": false,
+        "configHash": "3b8e7e5f90b4e940"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-36-48",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-36-48",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-48-plus",
+      "pageId": "ranking:dwellings-tatami-48-plus",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2108"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2108"
+        },
+        "derived": false,
+        "configHash": "2f7e6090385fc46b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-48-plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-48-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-6-12",
+      "pageId": "ranking:dwellings-tatami-6-12",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2102"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2102"
+        },
+        "derived": false,
+        "configHash": "aa72c2f6882355c1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-6-12",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-6-12",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-under-6",
+      "pageId": "ranking:dwellings-tatami-under-6",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2101"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2101"
+        },
+        "derived": false,
+        "configHash": "cd28cd9de0aa7fe6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-under-6",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-under-6",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-under-construction",
       "pageId": "ranking:dwellings-under-construction",
       "title": "建築中住宅数",
@@ -6895,269 +7130,6 @@
       "themes": [
         "public-assistance"
       ]
-    },
-    {
-      "metricKey": "elderly-recreation-home-count",
-      "pageId": "ranking:elderly-recreation-home-count",
-      "title": "老人憩の家数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230211"
-        },
-        "derived": false,
-        "configHash": "44128475c8c28e22"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-recreation-home-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:elderly-recreation-home-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-recreation-home-staff-count-dedicated",
-      "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
-      "title": "老人憩の家従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230214"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230214"
-        },
-        "derived": false,
-        "configHash": "589a82e488754ce7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elderly-recreation-home-staff-count-dedicated",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-recreation-home-staff-count-fulltime",
-      "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
-      "title": "老人憩の家従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230215"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230215"
-        },
-        "derived": false,
-        "configHash": "f7ef24d17deb304e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elderly-recreation-home-staff-count-fulltime",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-single-households",
-      "pageId": null,
-      "title": "65歳以上世帯員の単独世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A8301"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A8301"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065903",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "0",
-            "cdCat02": "R3"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A8301"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065903",
-                "cdCat01": "0",
-                "cdCat02": "R3",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "a80f84f83f6f4c43"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-single-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:aging-society",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-01",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:elderly-single-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-single-households-female",
-      "pageId": null,
-      "title": "65歳以上世帯員の単独世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A830102"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A830102"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065865",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "2",
-            "cdCat02": "R2",
-            "cdCat03": "3"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A830102"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065865",
-                "cdCat01": "2",
-                "cdCat02": "R2",
-                "cdCat03": "3",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "ee3d3c295dcba106"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-single-households-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:aging-society",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:elderly-single-households-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

@@ -10338,6 +10338,14 @@
       "published": false
     },
     {
+      "id": "ranking:seafood-processing-workers",
+      "kind": "ranking",
+      "key": "seafood-processing-workers",
+      "title": "水産加工場で働く人の数",
+      "href": "/ranking/seafood-processing-workers",
+      "published": false
+    },
+    {
       "id": "ranking:seamen-insurance-sickness-benefit-amount",
       "kind": "ranking",
       "key": "seamen-insurance-sickness-benefit-amount",
@@ -12202,6 +12210,14 @@
       "published": false
     },
     {
+      "id": "ranking:sleep-under-6hours-rate-12plus",
+      "kind": "ranking",
+      "key": "sleep-under-6hours-rate-12plus",
+      "title": "睡眠が6時間未満の人の割合",
+      "href": "/ranking/sleep-under-6hours-rate-12plus",
+      "published": false
+    },
+    {
       "id": "ranking:small-scale-farm-households",
       "kind": "ranking",
       "key": "small-scale-farm-households",
@@ -12280,6 +12296,22 @@
       "title": "ばい煙発生施設数",
       "href": "/ranking/smoke-emission-facility-count",
       "published": true
+    },
+    {
+      "id": "ranking:smoking-cessation-outpatient-hospital-count",
+      "kind": "ranking",
+      "key": "smoking-cessation-outpatient-hospital-count",
+      "title": "禁煙外来がある病院数",
+      "href": "/ranking/smoking-cessation-outpatient-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:smoking-rate-20plus",
+      "kind": "ranking",
+      "key": "smoking-rate-20plus",
+      "title": "たばこを吸う人の割合",
+      "href": "/ranking/smoking-rate-20plus",
+      "published": false
     },
     {
       "id": "ranking:smoking-rate-male-age-adjusted",
@@ -13522,6 +13554,14 @@
       "published": true
     },
     {
+      "id": "ranking:stomach-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "stomach-cancer-screening-rate-40plus",
+      "title": "胃がん検診を受けた人の割合",
+      "href": "/ranking/stomach-cancer-screening-rate-40plus",
+      "published": false
+    },
+    {
       "id": "ranking:stomach-cancer-screening-recipients-workplace",
       "kind": "ranking",
       "key": "stomach-cancer-screening-recipients-workplace",
@@ -13552,6 +13592,14 @@
       "title": "いちご消費量",
       "href": "/ranking/strawberry-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:stress-or-worry-rate-12plus",
+      "kind": "ranking",
+      "key": "stress-or-worry-rate-12plus",
+      "title": "悩みやストレスがある人の割合",
+      "href": "/ranking/stress-or-worry-rate-12plus",
+      "published": false
     },
     {
       "id": "ranking:students-per-educational-computer-elementary",

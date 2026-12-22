@@ -1142,6 +1142,17 @@
         "surveyedAt": "2026-12-22",
         "rationale": "CTで検査できる歯科がどれだけあるかが分かる。"
       }
+    },
+    {
+      "rankingKey": "dental-home-visit-clinic-count",
+      "shortLabel": "自宅への訪問診療をする歯科診療所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024926",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自宅で歯科の診療を受けられる診療所の数が分かる。"
+      }
     }
   ],
   "charts": [],

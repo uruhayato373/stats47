@@ -289,22 +289,22 @@
     {
       "key": "ranking-a",
       "kind": "ranking",
-      "count": 1548
+      "count": 1553
     },
     {
       "key": "ranking-f",
       "kind": "ranking",
-      "count": 2002
+      "count": 2007
     },
     {
       "key": "ranking-o",
       "kind": "ranking",
-      "count": 2380
+      "count": 2386
     },
     {
       "key": "survey",
       "kind": "survey",
-      "count": 174
+      "count": 175
     },
     {
       "key": "tag",
@@ -999,6 +999,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:breast-cancer-screening-rate-40plus-female",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:broadband-contract-count-excluding-39-4g",
       "to": "theme:communication-access",
       "relation": "contains"
@@ -1184,6 +1189,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:cervical-cancer-screening-rate-20plus-female",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:child-rearing-allowance-recipients",
       "to": "theme:local-finance",
       "relation": "contains"
@@ -1296,6 +1306,11 @@
     {
       "from": "ranking:cold-medicine-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:colorectal-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -1829,6 +1844,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dental-home-visit-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dental-hygienist-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
@@ -1976,6 +1996,11 @@
     {
       "from": "ranking:domestic-violence-consultations-per-100k",
       "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:drinking-3plus-days-rate-20plus",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -2919,6 +2944,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:good-self-rated-health-rate-6plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:governor-salary-prefecture",
       "to": "theme:local-finance",
       "relation": "contains"
@@ -3059,6 +3089,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:health-checkup-rate-20plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:health-checkup-recipients",
       "to": "theme:health-checkups",
       "relation": "contains"
@@ -3186,6 +3221,11 @@
     {
       "from": "ranking:high-school-tutoring-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hilly-area-direct-payment-area",
+      "to": "theme:agriculture-production",
       "relation": "contains"
     },
     {
@@ -4189,6 +4229,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:lung-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:mackerel-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -4226,6 +4271,11 @@
     {
       "from": "ranking:male-part-time-hourly-wage",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:mammography-hospital-count",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -6304,6 +6354,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:seafood-processing-workers",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:secondary-activity-avg-time-employed-female",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -6514,6 +6569,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:sleep-under-6hours-rate-12plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:small-scale-nursery-enrolled-children",
       "to": "theme:childcare-services",
       "relation": "contains"
@@ -6521,6 +6581,16 @@
     {
       "from": "ranking:smoke-emission-facility-count",
       "to": "theme:environmental-quality",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:smoking-cessation-outpatient-hospital-count",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:smoking-rate-20plus",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -6764,8 +6834,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:stomach-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:strawberry-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:stress-or-worry-rate-12plus",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {

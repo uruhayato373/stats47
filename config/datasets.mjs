@@ -940,6 +940,10 @@ export const DATASETS = [
   d("estat.ssds-year-format-decisions", "data/estat/ssds-year-format/decisions.json", "ledger", "data", "data", "SSDS の指標の年の区切り (暦年 / 年度) の判断。期間で決まらない調査の年の呼び方・定義ページの誤りの上書き・都道府県の指標と同じ定義だと確かめた市区町村の指標・判定できない指標の一覧 (理由付き・縮小専用)。検査は npm run estat:ssds-year-format:check", { schema: "data/estat/ssds-year-format/decisions.schema.json", refs: [
       { field: "undetermined[].key", to: "registry:metrics" },
     ] }),
+  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表 42,433 件の採否 (2026-12-22 に調べた母集団)。区分ごとの件数と理由、比較の軸を確かめた 847 表ごとの判断 (指標にした / 公開中の指標で見られる / 保留 / 使わない) を持つ。同じ表を調べ直す前に引く", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
+      { field: "tables[].metricKeys[]", to: "registry:metrics" },
+    ] }),
+  d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),
   d("estat.ssds-level-exceptions-schema", "data/estat/ssds-level-exceptions/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
   d("estat.ssds-city-coverage", "data/estat/ssds-city-coverage/decisions.json", "ledger", "data", "data", "社会・人口統計体系の市区町村 22 表のうち公開指標と対応しない項目の採否 (候補・統合先・保留理由と見直す条件)。npm run estat:ssds-cities が、未分類と、公開済みになったのに残っている行を止める", { schema: "data/estat/ssds-city-coverage/decisions.schema.json", refs: [

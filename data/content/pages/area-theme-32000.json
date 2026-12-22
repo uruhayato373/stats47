@@ -72,7 +72,8 @@
         "hen-egg-production",
         "pig-slaughter-count",
         "game-meat-utilization",
-        "deer-processed-count"
+        "deer-processed-count",
+        "hilly-area-direct-payment-area"
       ]
     },
     {
@@ -484,7 +485,8 @@
         "tuna-consumption-quantity",
         "bonito-consumption-quantity",
         "grilled-eel-consumption-expenditure",
-        "seafood-processing-plant-count"
+        "seafood-processing-plant-count",
+        "seafood-processing-workers"
       ]
     },
     {
@@ -639,7 +641,20 @@
         "health-checkup-sufficient-sleep-rate",
         "health-checkup-weight-gain-10kg-rate",
         "health-checkup-blood-pressure-medication-rate",
-        "health-checkup-consumption-expenditure"
+        "health-checkup-consumption-expenditure",
+        "health-checkup-rate-20plus",
+        "stomach-cancer-screening-rate-40plus",
+        "lung-cancer-screening-rate-40plus",
+        "colorectal-cancer-screening-rate-40plus",
+        "breast-cancer-screening-rate-40plus-female",
+        "cervical-cancer-screening-rate-20plus-female",
+        "smoking-rate-20plus",
+        "drinking-3plus-days-rate-20plus",
+        "sleep-under-6hours-rate-12plus",
+        "stress-or-worry-rate-12plus",
+        "good-self-rated-health-rate-6plus",
+        "smoking-cessation-outpatient-hospital-count",
+        "mammography-hospital-count"
       ]
     },
     {
@@ -739,7 +754,8 @@
         "hospital-sick-child-daycare-count",
         "radiation-therapy-hospital-count",
         "dental-implant-clinic-rate",
-        "dental-ct-clinic-rate"
+        "dental-ct-clinic-rate",
+        "dental-home-visit-clinic-count"
       ]
     },
     {

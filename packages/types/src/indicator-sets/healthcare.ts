@@ -459,6 +459,11 @@ export const HEALTHCARE_SET: IndicatorSet = {
       "rankingKey": "dental-ct-clinic-rate",
       "shortLabel": "歯科用CTがある歯科診療所の割合",
       "role": "context"
+    },
+    {
+      "rankingKey": "dental-home-visit-clinic-count",
+      "shortLabel": "自宅への訪問診療をする歯科診療所数",
+      "role": "context"
     }
   ],
   "keywords": [

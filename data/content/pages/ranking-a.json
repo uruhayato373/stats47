@@ -2586,6 +2586,14 @@
       "published": true
     },
     {
+      "id": "ranking:breast-cancer-screening-rate-40plus-female",
+      "kind": "ranking",
+      "key": "breast-cancer-screening-rate-40plus-female",
+      "title": "乳がん検診を受けた人の割合",
+      "href": "/ranking/breast-cancer-screening-rate-40plus-female",
+      "published": false
+    },
+    {
       "id": "ranking:breast-cancer-screening-recipients-workplace",
       "kind": "ranking",
       "key": "breast-cancer-screening-recipients-workplace",
@@ -3256,6 +3264,14 @@
       "title": "幼保連携型認定こども園教育費",
       "href": "/ranking/certified-childcare-center-education-cost-per-student",
       "published": true
+    },
+    {
+      "id": "ranking:cervical-cancer-screening-rate-20plus-female",
+      "kind": "ranking",
+      "key": "cervical-cancer-screening-rate-20plus-female",
+      "title": "子宮頸がん検診を受けた人の割合",
+      "href": "/ranking/cervical-cancer-screening-rate-20plus-female",
+      "published": false
     },
     {
       "id": "ranking:cervical-cancer-screening-recipients-workplace",
@@ -4160,6 +4176,14 @@
       "title": "収納済額",
       "href": "/ranking/collected-amount",
       "published": true
+    },
+    {
+      "id": "ranking:colorectal-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "colorectal-cancer-screening-rate-40plus",
+      "title": "大腸がん検診を受けた人の割合",
+      "href": "/ranking/colorectal-cancer-screening-rate-40plus",
+      "published": false
     },
     {
       "id": "ranking:colorectal-cancer-screening-recipients-workplace",
@@ -7098,6 +7122,14 @@
       "published": false
     },
     {
+      "id": "ranking:dental-home-visit-clinic-count",
+      "kind": "ranking",
+      "key": "dental-home-visit-clinic-count",
+      "title": "自宅への訪問診療をする歯科診療所数",
+      "href": "/ranking/dental-home-visit-clinic-count",
+      "published": false
+    },
+    {
       "id": "ranking:dental-hygienist-annual-income",
       "kind": "ranking",
       "key": "dental-hygienist-annual-income",
@@ -8264,6 +8296,14 @@
       "title": "乾うどん・そば消費量",
       "href": "/ranking/dried-udon-soba-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:drinking-3plus-days-rate-20plus",
+      "kind": "ranking",
+      "key": "drinking-3plus-days-rate-20plus",
+      "title": "週に3日以上お酒を飲む人の割合",
+      "href": "/ranking/drinking-3plus-days-rate-20plus",
+      "published": false
     },
     {
       "id": "ranking:drinking-out-consumption-expenditure",

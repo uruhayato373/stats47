@@ -134,6 +134,11 @@ export const AGRICULTURE_PRODUCTION_SET: IndicatorSet = {
       "rankingKey": "deer-processed-count",
       "shortLabel": "解体したシカの頭数",
       "role": "context"
+    },
+    {
+      "rankingKey": "hilly-area-direct-payment-area",
+      "shortLabel": "中山間地域の直接支払の交付面積",
+      "role": "context"
     }
   ],
   "keywords": [

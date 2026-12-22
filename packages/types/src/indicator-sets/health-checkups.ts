@@ -159,6 +159,71 @@ export const HEALTH_CHECKUPS_SET: IndicatorSet = {
       "rankingKey": "health-checkup-consumption-expenditure",
       "shortLabel": "人間ドック等の受診料支出",
       "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-rate-20plus",
+      "shortLabel": "健診や人間ドックを受けた人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "stomach-cancer-screening-rate-40plus",
+      "shortLabel": "胃がん検診を受けた人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "lung-cancer-screening-rate-40plus",
+      "shortLabel": "肺がん検診を受けた人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "colorectal-cancer-screening-rate-40plus",
+      "shortLabel": "大腸がん検診を受けた人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "breast-cancer-screening-rate-40plus-female",
+      "shortLabel": "乳がん検診を受けた人の割合（女性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cervical-cancer-screening-rate-20plus-female",
+      "shortLabel": "子宮頸がん検診を受けた人の割合（女性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "smoking-rate-20plus",
+      "shortLabel": "たばこを吸う人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "drinking-3plus-days-rate-20plus",
+      "shortLabel": "週に3日以上お酒を飲む人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sleep-under-6hours-rate-12plus",
+      "shortLabel": "睡眠が6時間未満の人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "stress-or-worry-rate-12plus",
+      "shortLabel": "悩みやストレスがある人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "good-self-rated-health-rate-6plus",
+      "shortLabel": "自分の健康をよい・まあよいと感じる人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "smoking-cessation-outpatient-hospital-count",
+      "shortLabel": "禁煙外来がある病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "mammography-hospital-count",
+      "shortLabel": "マンモグラフィーの検査をする病院数",
+      "role": "context"
     }
   ],
   "keywords": [
