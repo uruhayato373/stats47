@@ -27,6 +27,7 @@ const paths: Record<string, string> = {
 };
 const link = 'underline underline-offset-4';
 const shortcuts = [
+  ['収益と施策の進捗', '/strategy/growth'],
   ['検索登録', '/site/index-coverage'],
   ['ページ別実績', '/strategy/revenue?tab=pages'],
   ['回遊と操作', '/site/page-audit?tab=impact'],

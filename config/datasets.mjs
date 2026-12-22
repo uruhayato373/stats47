@@ -878,6 +878,10 @@ export const DATASETS = [
   d("page-quality.backlog-batches", "data/page-quality/backlog-batches/{**}", "state", "site", "data", "UI 指摘を backlog カードへ束ねた記録"),
   d("business-plan.state", "data/business-plan/kpi-tree.json", "state", "strategy", "data", "KPI ツリー (business-plan.metrics の kpiTier を持つ指標の写し。npm run business-plan:build-state が生成する。施策とレーンが [kpi: id] で指せる id の集合)", { schema: "config/schema/business-plan.state.schema.json" }),
   d("business-plan.metrics", "data/business-plan/plan/metrics.json", "master", "strategy", "data", "事業計画の指標と KPI ツリーの階層 (kpiTier を持つものが data/business-plan/kpi-tree.json に載り、施策とレーンが [kpi: id] で指せる)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_METRICS・buildKpiTree)", { schema: "config/schema/business-plan.metrics.schema.json" }),
+  d("business.growth-actions", "data/business/growth-actions.csv", "ledger", "strategy", "data", "年度末までに判断する施策と原票・担当の対応"),
+  d("business.growth-opportunities", "data/business/growth-opportunities.csv", "evidence", "strategy", "data", "2026-W50 の比較対象 URL と基準値"),
+  d("business.growth", "data/business/growth.json", "ledger", "strategy", "data", "年度末の工程と施策・URL 単位の判断記録", { schema: "config/schema/business.growth.schema.json" }),
+  d("business.growth-weekly", "data/business/growth-weekly.json", "series", "strategy", "data", "年度末施策の週次観測と再検証漏れ", { schema: "config/schema/business.growth-weekly.schema.json" }),
   d("business.experiments", "data/business/experiments.json", "ledger", "strategy", "data", "実験の台帳 (PDCA)", { schema: "config/schema/business.experiments.schema.json", refs: [
       { field: "experiments[].pilot_videos[].survey_ids[]", to: "surveys.master", key: "[].id" },
       { field: "experiments[].pilot_videos[].metric_keys[]", to: "registry:metrics" },

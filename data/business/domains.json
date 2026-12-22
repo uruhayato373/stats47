@@ -9,6 +9,7 @@
       "role": "決める",
       "manages": "方針と KPI ツリー・収益・打った施策の効果判定・領域の構え・事業計画・4 つの型の展開状況",
       "nav": [
+        { "label": "収益と施策の進捗", "href": "/strategy/growth", "kind": "actions" },
         { "label": "経営状況", "href": "/strategy/status", "kind": "actions" },
         { "label": "AdSense・売上", "href": "/strategy/revenue", "kind": "results" },
         { "label": "効果の判定待ち", "href": "/strategy/effects", "kind": "results" },

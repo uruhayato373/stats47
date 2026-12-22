@@ -139,10 +139,11 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
   ① 12-25 (金) 05:30 JST の `sns-metrics-weekly` の run と `data/sns/metric-snapshots/<取得日のUTC日付>/account.json` を照合する。12-20 の手動計測は成功 (run 50576586014)。
   ② `data/measurement-cycle/latest.json` の `operations.sns` は投稿別の観測行がなければ missing のまま。投稿 0 件でも認証と権限が有効なら取得成功として区別する。
   完了条件: run ID・snapshot の有無・sns の鮮度の状態がカードに観測として書かれている。12-20・21のリールは翌朝の公開照合と12-28・29の反応も確認する。追加５本は個別承認とリンク確認が必要。使用 agent: sns-metrics-sync。
-- [ ] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定して記録する** [S] — `RELATED-ARTICLES-EFFECT-01`（重点1・KPI `site-circulation-rate`）。
+- [ ] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定して記録する** [S] — `RELATED-ARTICLES-EFFECT-01`（重点1・KPI `site-circulation-rate`、年度末 `ADSENSE-FY26-EXECUTION-01` の A45 と共有）。
   W50 の Must 2 は未達で、W51 で窓を W49〜W51 に直し判定期日を 12-21 にした。今週は判定の記録だけにする (PV の施策の結論は 12-14 に記録済み)。
   ① 12-21 に W51 (12-14〜12-20) の ranking→blog の遷移を `ga4-query.mjs` で取り、improvements.md の判定規則を 3 週に当てる
   ② 判定か、判定できない理由 (ガードの名前と次の期日) を improvement-triage に渡して記録してもらう。手動で判定するなら実証チェックリストの 3 点 (想定値・実測値・経過日数と取得コマンド) を満たす
+  12-26 の週次レビューで `npm run growth:track` を確認し、未計測なら保留理由と次回日を残す。
   完了条件: improvement-log に 12-21 の判定か pending の理由が記録されている。導線の本番反映はしない。
 - [ ] **EXP-013 (商品案内の 6 週の観測) を判定日 12-26 に判定する** [S] — `PRODUCT-REFERRAL-OBS-01` / EXP-013（重点2・KPI `paid-purchases`）。月次計画の W52 のマイルストーン。
   note の売上の取得は 12-19 に pass したが成功率 18% で、売れたかを 0 と読まない。

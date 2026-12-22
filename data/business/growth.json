@@ -1,0 +1,103 @@
+{
+  "phases": [
+    {
+      "due": "2026-12-31",
+      "title": "計測と入口を確定",
+      "gate": "検索減の上位10件、教育と製造業の比較群、広告の変更条件を記録。原票と公開版を照合する。"
+    },
+    {
+      "due": "2027-01-18",
+      "title": "記事と統計を検証",
+      "gate": "広告の単独試験中は本番を固定。旧図・重複・出典・転送を確認し、記事と教育×GISの公開候補を審査する。"
+    },
+    {
+      "due": "2027-01-31",
+      "title": "先行公開と動線確認",
+      "gate": "試験終了と公開許可を確認後、教育の県内表と製造業の全国表を先行。記事・学校数・同年比較と追跡イベントを検査する。"
+    },
+    {
+      "due": "2027-02-28",
+      "title": "原典と地域を広げる",
+      "gate": "e-Stat、自治体、GISの未展開分を原表・単位・欠損・再利用条件で選別。重複を除き審査済みの一群ずつ公開確認する。"
+    },
+    {
+      "due": "2027-03-31",
+      "title": "年度末の採否を記録",
+      "gate": "全件の公開根拠・比較結果・費用を点検。未実施、停止、観測中を分け、年度を越す検証に担当と日付を残す。"
+    }
+  ],
+  "events": [
+    {
+      "id": "A01",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "86 URLを表示変化先行65件、CTR変化先行21件に分解。根本原因は未確認。",
+      "next": "減少上位10件を検索語・端末・順位帯で照合。欠測は未解明に残す",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "A02",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "教育は県内2指標870クリック、製造業は全国表406クリック。入口を分ける。",
+      "next": "比較する県と未変更の製造業記事を公開前の流入で照合",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "A03",
+      "date": "2026-12-23",
+      "state": "blocked",
+      "evidence": "ADSENSE-OVERLAY-AB-01 / data/adsense/experiments.json",
+      "decision": "12月22日の決定では12月28日開始予定。再認証待ち。開始予約と実施は未確認。",
+      "next": "オーナー再認証後に重複と設定を確認。実施中は本番条件を固定",
+      "due": "2026-12-28"
+    },
+    {
+      "id": "A41",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7 / 2800c9a46",
+      "decision": "教育×GISの2稿の県別集計と需要を照合。学校距離の比較案を既存稿に渡す。",
+      "next": "教育×GISの原稿と距離の検算、浸水図の年、公開先の重複を確認",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "A69",
+      "date": "2026-12-23",
+      "state": "blocked",
+      "evidence": "data/adsense/history.csv / data/ga4/history-finalized7d.csv / data/gsc/snapshots/2026-W50/summary.json",
+      "decision": "直近の保存はW50。国内46,155 PV、収益4,114円。W51は未記録。",
+      "next": "週次取得後に3系統の期間と欠測を再確認",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "A71",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W50/",
+      "decision": "保存されたページ別・検索語別・端末別の集計だけでは同じ組合せを識別できない。",
+      "next": "取得仕様と集計上限を確認。別表を掛け合わせて補完しない",
+      "due": "2026-12-31"
+    },
+    {
+      "id": "U001",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "自動車産業の記事は370件減。表示寄与が約275件減。",
+      "next": "同一検索語の全国表・県記事への遷移と登録を確認",
+      "due": "2026-12-26"
+    },
+    {
+      "id": "U009",
+      "date": "2026-12-23",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "共働き世帯の97件減のうちCTRで約60件減。平均順位も変化した。",
+      "next": "同一順位帯で世帯の定義と検索意図を確認",
+      "due": "2026-12-26"
+    }
+  ]
+}

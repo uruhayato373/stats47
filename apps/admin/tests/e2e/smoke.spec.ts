@@ -9,6 +9,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const PAGES = [
   { path: "/", heading: "管理コンソール" },
+  { path: "/strategy/growth", heading: "収益と施策の進捗" },
   { path: "/strategy/expansion", heading: "展開状況" },
   { path: "/site/rankings", heading: "ランキング" },
   { path: "/site/themes", heading: "テーマ" },
@@ -61,6 +62,14 @@ async function sidebarOf(page: import("@playwright/test").Page) {
   return sidebar;
 }
 
+async function openDomain(page: Page, name: string) {
+  const trigger = (await sidebarOf(page)).getByRole("button", {name: name + "のメニュー", exact: true});
+  await expect(async () => {
+    if ((await trigger.getAttribute("aria-expanded")) !== "true") await trigger.click({timeout:2000});
+    await expect(trigger).toHaveAttribute("aria-expanded","true",{timeout:1000});
+  }).toPass({timeout:20000});
+}
+
 test.describe("smoke: 管理画面の疎通", () => {
   // 画像の実体は private R2 にあり、CI には R2 の認証情報が無い (2026-10-18 オーナー判断: 画像は R2)。
   // 疎通テストでは private R2 から画像を読む 3 経路 (画像ライブラリ・note カバー・SNS 素材) だけを 1px PNG で代替し、
@@ -102,6 +111,28 @@ test.describe("smoke: 管理画面の疎通", () => {
     });
   }
 
+  test("メニュー検索で枝内の画面へ直接進み、施策を原票番号で絞り込める", async ({ page }) => {
+    await page.goto("/strategy/growth");
+    const nav = await sidebarOf(page);
+    const search = nav.getByRole("searchbox", {name:"メニュー検索"});
+    await expect(async () => {
+      await search.fill("Kindle");
+      await expect(nav.getByRole("link",{name:"Kindle",exact:true})).toBeVisible({timeout:1000});
+    }).toPass({timeout:15000});
+    await search.fill("検索不可のテスト");
+    await expect(nav.getByRole("status")).toHaveText("該当する画面はありません");
+    await search.fill("収益と施策");
+    await nav.getByRole("link",{name:"収益と施策の進捗"}).click();
+    await page.getByLabel("施策とURLの検索").fill("A41");
+    await page.getByRole("button",{name:"絞り込む"}).click();
+    await expect(page).toHaveURL(/q=A41/);
+    const detail = page.getByRole("button",{name:/A41/});
+    await expect(async () => {
+      if ((await detail.getAttribute("aria-expanded")) !== "true") await detail.click();
+      await expect(page.getByText("GEO-UNUSED-DATA-CONTENT-01",{exact:true})).toBeVisible({timeout:1000});
+    }).toPass({timeout:15000});
+  });
+
   test("共通ナビで相互遷移できる", async ({ page }) => {
     // 1 本で 9 画面を順に開く。開発サーバーが初回に各画面を組み立てる時間を含めると 30 秒では足りない
     test.setTimeout(120_000);
@@ -110,9 +141,11 @@ test.describe("smoke: 管理画面の疎通", () => {
 
     // 左メニューは shadcn 公式の Sidebar。旧 aside/nav ではない (2026-09-30)
 
+    await openDomain(page, "戦略");
     await (await sidebarOf(page)).getByRole("link", { name: "展開状況", exact: true }).click();
     await expect(page).toHaveURL(/\/strategy\/expansion$/);
 
+    await openDomain(page, "チャネル");
     await (await sidebarOf(page)).getByRole("link", { name: "note・Kindle の状態", exact: true }).click();
     await expect(page).toHaveURL(/\/channel\/status$/);
 
@@ -150,9 +183,11 @@ test.describe("smoke: 管理画面の疎通", () => {
     await (await sidebarOf(page)).getByRole("link", { name: "画像ライブラリ", exact: true }).click();
     await expect(page).toHaveURL(/\/channel\/image-library$/);
 
+    await openDomain(page, "データ");
     await (await sidebarOf(page)).getByRole("link", { name: "調査カタログ", exact: true }).click();
     await expect(page).toHaveURL(/\/data\/research$/);
 
+    await openDomain(page, "戦略");
     await (await sidebarOf(page)).getByRole("link", { name: "経営状況", exact: true }).click();
     await expect(page).toHaveURL(/\/strategy\/status$/);
 
@@ -164,7 +199,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     await page.goto("/");
     let sidebar = await sidebarOf(page);
 
-    await expect(sidebar.getByRole("button", { name: "計画", exact: true })).toHaveCount(0);
+    await openDomain(page, "計画");
     await expect(sidebar.getByText("計画", { exact: true })).toBeVisible();
     await expect(sidebar.getByRole("link", { name: "やること（未着手）", exact: true })).toBeVisible();
     await expect(sidebar.getByRole("link", { name: "今月の計画", exact: true })).toBeVisible();
@@ -181,6 +216,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     );
 
     // 効果の判定待ちは戦略グループのリンク (計画グループには無い)
+    await openDomain(page, "戦略");
     await sidebar.getByRole("link", { name: "効果の判定待ち", exact: true }).click();
     await expect(page).toHaveURL(/\/strategy\/effects$/);
     await expect(page.getByRole("heading", { name: /効果の判定待ち/ }).first()).toBeVisible();

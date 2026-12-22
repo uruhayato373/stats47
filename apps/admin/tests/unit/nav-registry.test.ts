@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { CHANNELS, channelsOf } from "@/lib/channel-registry";
-import { NAV_GROUPS, isBranch, isNavItemActive, navHrefs, navTrail } from "@/lib/nav-registry";
+import { filterNav, NAV_GROUPS, isBranch, isNavItemActive, navHrefs, navTrail } from "@/lib/nav-registry";
 
 import domainsConfig from "../../../../data/business/domains.json";
 
@@ -109,4 +109,11 @@ describe("nav-registry (左メニューの SSOT)", () => {
       expect(navTrail(p, params(q)).at(-1)?.href, href).toBe(href);
     }
   });
+});
+
+it("メニュー検索は枝内の項目を直接開け、解除で領域と並びが戻る", () => {
+  expect(navHrefs(filterNav(NAV_GROUPS, "戦略 ＧＲＯＷＴＨ"))).toEqual(["/strategy/growth"]);
+  expect(navHrefs(filterNav(NAV_GROUPS, "kindle"))).toContain("/channel/kindle");
+  expect(filterNav(NAV_GROUPS, "存在しないメニュー")).toEqual([]);
+  expect(filterNav(NAV_GROUPS, "  ")).toBe(NAV_GROUPS);
 });
