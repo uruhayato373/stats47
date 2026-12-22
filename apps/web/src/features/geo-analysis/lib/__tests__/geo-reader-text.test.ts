@@ -131,7 +131,10 @@ describe('配布区画の名前', () => {
     ['A38-20_2.13.topojson', '東京都・二次医療圏'],
     ['N03-20250101.13.topojson', '東京都・市区町村の境界'],
     ['N03-20250101_prefecture.13.topojson', '東京都・都道府県の境界'],
-    ['01_10/data-003.topojson', '配布区画 01_10・分割3'],
+    ['01_10/data-003.topojson', '北海道・洪水予報河川・水位周知河川・分割3'],
+    ['13_20/data-001.topojson', '東京都・その他の河川・分割1'],
+    ['83_10/data-218.topojson', '関東地方整備局・洪水予報河川・水位周知河川・分割218'],
+    ['99_10/data-001.topojson', '配布区画 99_10・分割1'],
   ])('%s は「%s」と出す', (suffix, label) => {
     expect(readableGeoSourceAssetLabel(suffix)).toBe(label);
   });

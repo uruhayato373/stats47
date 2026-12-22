@@ -52,6 +52,7 @@ const { values } = parseArgs({
     apply: { type: 'boolean' },
     id: { type: 'string' },
     candidates: { type: 'boolean' },
+    part: { type: 'string' },
   },
 });
 if (!values.dir)
@@ -397,6 +398,10 @@ async function main() {
   }
   const plan = GEO_SOURCE_PAGES.filter((p) => p.rollout.repairs);
   assertR2WriteAllowed({ op: 'Geo display files', dryRun: !values.apply });
+  // --part 2/4: 公式ZIPが多い種類を CI の並列ジョブへ分ける。ZIP 単位なので地物の過不足の照合は変わらない。
+  const [, part, parts] = /^([1-9])\/([1-9])$/.exec(values.part ?? '1/1') ?? [];
+  if (!part || Number(part) > Number(parts) || (values.part && !values.id))
+    throw Error('--part は 1/4 の形で、--id と一緒に指定します');
   const store = values.apply ? createS3ImageObjectStoreFromEnv() : null;
   if (values.apply && !store) throw Error('R2 store unavailable');
   let completed = 0;
@@ -420,7 +425,8 @@ async function main() {
         'public-r2-eligible'
     )
       throw Error('対象外 ' + id);
-    for (const entry of entries) {
+    for (const [index, entry] of entries.entries()) {
+      if (index % Number(parts) !== Number(part) - 1) continue;
       try {
         const files = await repair(id, page.version, {
           ...entry,
