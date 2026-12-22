@@ -78,6 +78,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 P1: food-consumption-prefecture-battle は1文に複数の品目の順位が入り、照合の食い違いが24件残って自動では直らない。今回の公開から外し、公開版は2024年までの値のまま。図は2025年の値で作り直せることを確認済みなので、次に着手するときは品目ごとに節を分けて書き直す。家計調査の品目の範囲 (鉄道運賃は定期代を除く、他の生鮮肉はもつ・タンを含む、食パンはロールパンを含む) が指標の note に無く、本文の誤りのもとになっている
 - **観測 (2026-12-22)** 2026-12-22 製造業の3本 (manufacturing-aichi-dominance / manufacturing-productivity / manufacturing-labor-productivity-pref) は内容が重なり、大分県の1人当たり出荷額が 8,547万円 (2023年の公式指標) と 8,738万円 (2024年の計算値) の2通りで出る。統合候補に加える。着工新設住宅比率 (new-housing-construction-ratio) は分母の説明が指標の定義に無い
 - **観測 (2026-12-22)** 2026-12-22 公開後にやること: 問いから書いた14本を data/content/issue-links.json に answers で足す (公開してページの台帳に載る前に足すと check-datasets が参照切れで落ちる)。対応は topic-queue.json の topicKey が issue- で始まる行の evidence.issue と published_slug。足すと型は論文型に変わる。問い L03 (老後に車なしで暮らせる町) の答えは今 geo:population-public-facility-access (役場・集会所への距離) で、公開後に blog:geo-car-free-elderly へ替えるかを決める
+- **観測 (2026-12-23)** 2026-12-23 オーナーの指示 (他セッションの変更も含めてすべて反映) で、記事67本 (新規34・更新33) を blog-auto-publish run 51179585023、解説195件を publish-ai-content の6回の run で R2 へ公開した (送り箱の残り0)。1回目の run 51175051706 は household-income-tokyo-okinawa の見出しが長く画像生成で停止し、短い見出しを足してやり直した。新規の URL は main のデプロイ後に開く。残り: issue-links への14本の追加・28日観測の登録・P4・P5
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
