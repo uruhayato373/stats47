@@ -2788,7 +2788,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "social-life-basic-survey": {
-    "categoryKey": "laborwage",
+    "categoryKey": "educationsports",
     "representatives": [
       {
         "rankingKey": "sports-participation-rate-walking",
