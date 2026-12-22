@@ -5,6 +5,7 @@ export const populationAge10: MetricConfig = {
   "isActive": true,
   "key": "population-age-10",
   "title": "10歳人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -46,7 +47,17 @@ export const populationAge10: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-age-10-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-age-10-female",
+        "label": "女性",
+      },
     ]
   }
 };

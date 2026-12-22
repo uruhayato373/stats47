@@ -106,6 +106,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "smoke-emission-facility-count",
+      "shortLabel": "ばい煙発生施設数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010211",
+        "surveyedAt": "2026-12-22",
+        "rationale": "大気へばい煙を出す届出施設がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "water-pollution-control-law-facility-count",
+      "shortLabel": "水質の特定事業場数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010211",
+        "surveyedAt": "2026-12-22",
+        "rationale": "水質汚濁防止法の対象となる事業場がどれだけあるかが分かる。"
+      }
     }
   ],
   "charts": [],

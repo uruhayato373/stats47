@@ -8,6 +8,9 @@ import { SingleSelectToggleGroup } from "@/components/molecules/SingleSelectTogg
 
 import type { NormalizationOption } from "@stats47/ranking";
 
+/** ボタンで並べる上限。男女・年齢の内訳を持つ指標は選択肢が数十になるので、超えたら幅によらずプルダウンにする */
+const MAX_BUTTON_OPTIONS = 6;
+
 interface RankingHeaderControlsProps {
   /** 正規化オプション（無い場合はピル群を非表示） */
   normalizationOptions?: NormalizationOption[];
@@ -43,11 +46,12 @@ export function RankingHeaderControls({
   const showPills = (normalizationOptions?.length ?? 0) > 0;
 
   if (!showPills) return null;
+  const useSelectOnly = pills.length > MAX_BUTTON_OPTIONS;
 
   return (
     <div className="min-w-0">
-      {/* モバイル: Select / sm 以上: ToggleGroup。どちらもアイコンを付けず文字だけで揃える */}
-      <div className="sm:hidden">
+      {/* モバイルと選択肢の多い指標: Select / それ以外の sm 以上: ToggleGroup。どちらもアイコンを付けず文字だけで揃える */}
+      <div className={useSelectOnly ? undefined : "sm:hidden"}>
         <LazySelect
           value={normalizationValue}
           onValueChange={onNormalizationChange}
@@ -57,14 +61,16 @@ export function RankingHeaderControls({
           triggerClassName="w-full"
         />
       </div>
-      <SingleSelectToggleGroup
-        aria-label="計算方法"
-        value={normalizationValue}
-        options={pills}
-        onValueChange={onNormalizationChange}
-        disabled={normalizationDisabled}
-        className="hidden sm:flex"
-      />
+      {!useSelectOnly && (
+        <SingleSelectToggleGroup
+          aria-label="計算方法"
+          value={normalizationValue}
+          options={pills}
+          onValueChange={onNormalizationChange}
+          disabled={normalizationDisabled}
+          className="hidden sm:flex"
+        />
+      )}
     </div>
   );
 }

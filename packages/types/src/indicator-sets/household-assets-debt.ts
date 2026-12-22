@@ -74,6 +74,26 @@ export const HOUSEHOLD_ASSETS_DEBT_SET: IndicatorSet = {
       "rankingKey": "securities-balance",
       "shortLabel": "有価証券保有額",
       "role": "context"
+    },
+    {
+      "rankingKey": "housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "shortLabel": "住宅・土地の負債残高",
+      "role": "context"
+    },
+    {
+      "rankingKey": "land-house-debt-repayment-worker-households",
+      "shortLabel": "住宅ローンの返済額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-increase-rate-deposits-worker-households",
+      "shortLabel": "預貯金の純増率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-decrease-rate-land-house-loans-worker-households",
+      "shortLabel": "住宅ローンの純減率",
+      "role": "context"
     }
   ],
   "keywords": [

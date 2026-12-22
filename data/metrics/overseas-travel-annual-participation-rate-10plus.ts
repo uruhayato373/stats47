@@ -41,6 +41,13 @@ export const overseasTravelAnnualParticipationRate10plus: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "overseas-travel-annual-participation-rate-10plus-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

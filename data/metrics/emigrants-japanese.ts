@@ -47,7 +47,17 @@ export const emigrantsJapanese: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "emigrants-japanese-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "emigrants-japanese-female",
+        "label": "女性",
+      },
     ]
   }
 };

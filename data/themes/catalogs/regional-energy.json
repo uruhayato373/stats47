@@ -325,6 +325,61 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "gasoline-sales-volume",
+      "shortLabel": "ガソリン販売量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "地域で販売されたガソリンの量の推移が分かる。"
+      }
+    },
+    {
+      "rankingKey": "greenhouse-gas-calculated-emissions",
+      "shortLabel": "大口事業者の温室効果ガス",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "報告義務のある事業者が算定した温室効果ガスの排出量が分かる。"
+      }
+    },
+    {
+      "rankingKey": "electricity-consumption-expenditure",
+      "shortLabel": "世帯の電気代",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が電気にいくら支出しているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "city-gas-consumption-expenditure",
+      "shortLabel": "世帯の都市ガス代",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯の家庭の熱源のうち、都市ガスへの支出が分かる。"
+      }
+    },
+    {
+      "rankingKey": "propane-gas-consumption-expenditure",
+      "shortLabel": "世帯のプロパンガス代",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯の家庭の熱源のうち、プロパンガスへの支出が分かる。"
+      }
     }
   ],
   "charts": [

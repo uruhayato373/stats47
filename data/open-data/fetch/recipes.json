@@ -2867,6 +2867,33 @@
         ]
       },
       "version": "r08"
+    },
+    {
+      "datasetId": "cao-dv-consultation-counts",
+      "fetch": {
+        "type": "skip",
+        "reason": "other",
+        "note": "2026-12-22 確認: 専用の取り込み packages/ops/src/open-data/ingest-dv-consultations.mjs が原本を取り、県ランキングの指標を作る。共通の取得を足すと同じ原本を二重に持つため、ここでは取らない。"
+      },
+      "version": "initial"
+    },
+    {
+      "datasetId": "cfa-after-school-club-status",
+      "fetch": {
+        "type": "skip",
+        "reason": "other",
+        "note": "2026-12-22 確認: 専用の取り込み packages/ops/src/open-data/ingest-after-school-clubs.mjs が原本を取り、県ランキングの指標を作る。共通の取得を足すと同じ原本を二重に持つため、ここでは取らない。"
+      },
+      "version": "initial"
+    },
+    {
+      "datasetId": "maff-crop-statistics-rice-prefecture",
+      "fetch": {
+        "type": "skip",
+        "reason": "other",
+        "note": "2026-12-22 確認: 専用の取り込み packages/ops/src/open-data/ingest-rice-crop.mjs が原本を取り、県ランキングの指標を作る。共通の取得を足すと同じ原本を二重に持つため、ここでは取らない。"
+      },
+      "version": "initial"
     }
   ]
 }

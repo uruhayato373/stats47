@@ -47,7 +47,17 @@ export const population15plusEmploymentStructureSurvey: MetricConfig = {
         },
         "unit": "千人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "population-15plus-employment-structure-survey-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "population-15plus-employment-structure-survey-female",
+        "label": "女性",
+      },
     ]
   }
 };

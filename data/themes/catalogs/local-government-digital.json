@@ -112,6 +112,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "opendata-adoption-rate-municipalities",
+      "shortLabel": "オープンデータ取組率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "デジタル庁（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.digital.go.jp/resources/data_local_governments",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県内の市区町村のうちデータ公開に取り組んでいる割合が分かる。"
+      }
     }
   ],
   "charts": [],

@@ -30,7 +30,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^[0-9]{10}\\|[A-Z][0-9]+$",
+            "pattern": "^[0-9]{10}\\|#?[A-Z][0-9]+$",
             "description": "expansion-queue の候補 ID (表ID|項目コード)"
           },
           "title": {
@@ -180,7 +180,7 @@
             "properties": {
               "id": {
                 "type": "string",
-                "pattern": "^[0-9]{10}\\|[A-Z][0-9]+$"
+                "pattern": "^[0-9]{10}\\|#?[A-Z][0-9]+$"
               },
               "title": {
                 "type": "string"

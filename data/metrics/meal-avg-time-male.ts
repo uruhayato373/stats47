@@ -42,6 +42,18 @@ export const mealAvgTimeMale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "meal-avg-time-male-employed",
+        "label": "有業者",
+      },
+      {
+        "type": "series",
+        "metric": "meal-avg-time-male-nonworking",
+        "label": "無業者",
+      },
+    ],
   },
   "isActive": true,
 };

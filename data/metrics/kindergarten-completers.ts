@@ -5,6 +5,7 @@ export const kindergartenCompleters: MetricConfig = {
   "isActive": true,
   "key": "kindergarten-completers",
   "title": "幼稚園修了者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -46,7 +47,17 @@ export const kindergartenCompleters: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-completers-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "kindergarten-completers-female",
+        "label": "女性",
+      },
     ]
   }
 };

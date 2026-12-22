@@ -138,6 +138,8 @@ const BASE_UNITS: ReadonlyArray<readonly [string, string]> = [
   ["羽", "count"],
   ["通", "count"],
   ["市町村", "count"],
+  ["市区", "count"],
+  ["町村", "count"],
   ["例", "count"],
   ["両", "count"],
   ["軒", "count"],

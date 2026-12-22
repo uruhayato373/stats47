@@ -114,6 +114,86 @@ export const DAILY_TIME_USE_SET: IndicatorSet = {
       "rankingKey": "relaxation-avg-time-male",
       "shortLabel": "男性の休養・くつろぎ時間",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "tertiary-activity-avg-time-employed-male",
+      "shortLabel": "有業男性の自由時間",
+      "role": "context"
+    },
+    {
+      "rankingKey": "tertiary-activity-avg-time-employed-female",
+      "shortLabel": "有業女性の自由時間",
+      "role": "context"
+    },
+    {
+      "rankingKey": "secondary-activity-avg-time-employed-male",
+      "shortLabel": "有業男性の仕事・家事時間",
+      "role": "context"
+    },
+    {
+      "rankingKey": "secondary-activity-avg-time-employed-female",
+      "shortLabel": "有業女性の仕事・家事時間",
+      "role": "context"
+    },
+    {
+      "rankingKey": "childcare-avg-time-male-employed",
+      "shortLabel": "育児の時間（有業男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "commute-avg-time-male",
+      "shortLabel": "通勤・通学の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-male",
+      "shortLabel": "趣味・娯楽の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "media-avg-time-male",
+      "shortLabel": "テレビ・新聞などの時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "medical-care-avg-time-male",
+      "shortLabel": "受診・療養の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "personal-care-avg-time-male",
+      "shortLabel": "身の回りの用事の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "schoolwork-avg-time-male",
+      "shortLabel": "学業の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "shopping-avg-time-male-employed",
+      "shortLabel": "買い物の時間（有業男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "socializing-avg-time-male",
+      "shortLabel": "交際・付き合いの時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sports-avg-time-male",
+      "shortLabel": "スポーツの時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "self-study-avg-time-male",
+      "shortLabel": "学習・自己啓発の時間（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "work-avg-time-male",
+      "shortLabel": "仕事の時間（男性）",
+      "role": "context"
     }
   ],
   "keywords": [

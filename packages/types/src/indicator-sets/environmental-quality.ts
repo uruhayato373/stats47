@@ -54,6 +54,16 @@ export const ENVIRONMENTAL_QUALITY_SET: IndicatorSet = {
       "rankingKey": "sewerage-coverage-rate",
       "shortLabel": "下水道処理人口普及率",
       "role": "context"
+    },
+    {
+      "rankingKey": "smoke-emission-facility-count",
+      "shortLabel": "ばい煙発生施設数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "water-pollution-control-law-facility-count",
+      "shortLabel": "水質の特定事業場数",
+      "role": "context"
     }
   ],
   "keywords": [

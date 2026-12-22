@@ -143,6 +143,61 @@
         "surveyedAt": "2026-09-09",
         "rationale": "工場立地敷地面積（年次）を既存テーマの独立章へ追加する。"
       }
+    },
+    {
+      "rankingKey": "manufacturing-value-added-ratio",
+      "shortLabel": "製造業の付加価値率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "経済構造実態調査（製造業事業所調査）（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004069480",
+        "surveyedAt": "2026-12-22",
+        "rationale": "出荷のうち付加価値として残る割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "factory-establishment-count",
+      "shortLabel": "工場立地件数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "工場立地動向調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411426",
+        "surveyedAt": "2026-12-22",
+        "rationale": "1年間に新しく工場の立地がどれだけあったかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "factory-industrial-park-rate",
+      "shortLabel": "工業団地内への立地率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "工業団地内立地率（都道府県別）（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411445",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新しい工場のうち工業団地に立地した割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "manufacturing-industry-annual-income",
+      "shortLabel": "製造業の平均年収",
+      "role": "context",
+      "selection": {
+        "proposedBy": "賃金構造基本統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003426933",
+        "surveyedAt": "2026-12-22",
+        "rationale": "製造業で働く人の年収の水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "production-process-worker-rate",
+      "shortLabel": "生産工程の仕事に就く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003410411",
+        "surveyedAt": "2026-12-22",
+        "rationale": "働く人のうち、ものづくりの現場にいる人の割合が分かる。"
+      }
     }
   ],
   "charts": [],

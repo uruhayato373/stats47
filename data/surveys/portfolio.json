@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-22",
   "linkage": {
-    "auditedAt": "2026-12-20",
-    "metrics": 5215,
-    "resolved": 4995,
+    "auditedAt": "2026-12-22",
+    "metrics": 5875,
+    "resolved": 5641,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
     "uncoveredStatsDataIds": 0,
-    "orphanSurveys": 5,
+    "orphanSurveys": 4,
     "badOverrides": 0
   },
   "surveys": [
@@ -734,8 +734,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 42,
-      "activeItemCount": 42,
+      "itemCount": 46,
+      "activeItemCount": 46,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -789,8 +789,8 @@
       "lifecycleStatus": "improve",
       "linkageStatus": "ok",
       "editorialStatus": "measuring",
-      "itemCount": 472,
-      "activeItemCount": 430,
+      "itemCount": 807,
+      "activeItemCount": 765,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1007,8 +1007,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 5,
-      "activeItemCount": 5,
+      "itemCount": 7,
+      "activeItemCount": 7,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1106,7 +1106,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 8
+      "liveItemCount": 10
     },
     {
       "surveyId": "comprehensive-living-conditions-survey",
@@ -1115,8 +1115,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 14,
-      "activeItemCount": 14,
+      "itemCount": 25,
+      "activeItemCount": 25,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1159,7 +1159,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 10
+      "liveItemCount": 12
     },
     {
       "surveyId": "construction-orders-statistics",
@@ -1327,8 +1327,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 12,
-      "activeItemCount": 12,
+      "itemCount": 13,
+      "activeItemCount": 13,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1496,7 +1496,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 186
+      "liveItemCount": 188
     },
     {
       "surveyId": "economic-census-basic",
@@ -1719,8 +1719,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 11,
-      "activeItemCount": 11,
+      "itemCount": 12,
+      "activeItemCount": 12,
       "liveItemCount": 11,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -1806,8 +1806,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 47,
-      "activeItemCount": 47,
+      "itemCount": 55,
+      "activeItemCount": 55,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1850,7 +1850,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 46
+      "liveItemCount": 47
     },
     {
       "surveyId": "employment-trends-survey",
@@ -2124,8 +2124,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 23,
-      "activeItemCount": 21,
+      "itemCount": 27,
+      "activeItemCount": 25,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2168,7 +2168,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 17
+      "liveItemCount": 18
     },
     {
       "surveyId": "fishery-aquaculture-production",
@@ -2232,8 +2232,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 10,
-      "activeItemCount": 10,
+      "itemCount": 12,
+      "activeItemCount": 12,
       "liveItemCount": 10,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -2470,6 +2470,40 @@
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
       "liveItemCount": 23
+    },
+    {
+      "surveyId": "forest-pest-damage",
+      "name": "森林病害虫被害量",
+      "organization": "林野庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 2,
+      "activeItemCount": 2,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
     },
     {
       "surveyId": "forestry-output-statistics",
@@ -2849,6 +2883,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "hilly-area-direct-payment-report",
+      "name": "中山間地域等直接支払制度の実施状況",
+      "organization": "農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 1,
+      "activeItemCount": 1,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "hospital-report",
       "name": "病院報告",
       "organization": "厚生労働省",
@@ -3060,7 +3128,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 278
+      "liveItemCount": 279
     },
     {
       "surveyId": "housing-starts-statistics",
@@ -3113,7 +3181,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 24
+      "liveItemCount": 35
     },
     {
       "surveyId": "inbound-consumption-survey",
@@ -3389,8 +3457,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 19,
-      "activeItemCount": 19,
+      "itemCount": 22,
+      "activeItemCount": 22,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3561,7 +3629,7 @@
       "editorialStatus": "fallback",
       "itemCount": 3,
       "activeItemCount": 3,
-      "liveItemCount": 2,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3644,11 +3712,11 @@
       "name": "労働組合基礎調査",
       "organization": "厚生労働省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": null,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3788,8 +3856,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 8,
-      "activeItemCount": 8,
+      "itemCount": 12,
+      "activeItemCount": 12,
       "liveItemCount": 8,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -3827,6 +3895,40 @@
             "2026-W48"
           ],
           "rankingOutboundClicks": 3
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "livestock-distribution-survey",
+      "name": "畜産物流通調査",
+      "organization": "農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 2,
+      "activeItemCount": 2,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
         }
       },
       "currentHypothesis": null,
@@ -4269,14 +4371,14 @@
       "name": "全国地方公共団体コード",
       "organization": "総務省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "orphan",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 0,
-      "activeItemCount": 0,
+      "itemCount": 2,
+      "activeItemCount": 2,
       "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
-      "orphanStatus": true,
+      "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
       "relatedArticleCount": null,
@@ -4576,8 +4678,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 209,
-      "activeItemCount": 209,
+      "itemCount": 227,
+      "activeItemCount": 227,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4790,8 +4892,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "fallback",
-      "itemCount": 1,
-      "activeItemCount": 1,
+      "itemCount": 3,
+      "activeItemCount": 3,
       "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -5339,11 +5441,11 @@
       "name": "全国物価統計調査",
       "organization": "総務省統計局",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 13,
       "activeItemCount": 13,
-      "liveItemCount": null,
+      "liveItemCount": 13,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5729,8 +5831,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 7,
-      "activeItemCount": 7,
+      "itemCount": 8,
+      "activeItemCount": 8,
       "liveItemCount": 7,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -5782,8 +5884,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 59,
-      "activeItemCount": 56,
+      "itemCount": 62,
+      "activeItemCount": 59,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5839,7 +5941,7 @@
       "editorialStatus": "implemented",
       "itemCount": 16,
       "activeItemCount": 16,
-      "liveItemCount": 14,
+      "liveItemCount": 16,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6055,8 +6157,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 78,
-      "activeItemCount": 39,
+      "itemCount": 115,
+      "activeItemCount": 76,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6372,7 +6474,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 71
+      "liveItemCount": 94
     },
     {
       "surveyId": "prefectural-energy-consumption-statistics",
@@ -6597,8 +6699,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 40,
-      "activeItemCount": 40,
+      "itemCount": 41,
+      "activeItemCount": 41,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6652,7 +6754,7 @@
       "editorialStatus": "implemented",
       "itemCount": 18,
       "activeItemCount": 18,
-      "liveItemCount": 6,
+      "liveItemCount": 18,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6741,7 +6843,7 @@
       "editorialStatus": "implemented",
       "itemCount": 68,
       "activeItemCount": 67,
-      "liveItemCount": 48,
+      "liveItemCount": 64,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6828,8 +6930,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 12,
-      "activeItemCount": 12,
+      "itemCount": 30,
+      "activeItemCount": 30,
       "liveItemCount": 12,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -6989,8 +7091,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 26,
-      "activeItemCount": 26,
+      "itemCount": 25,
+      "activeItemCount": 25,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7042,8 +7144,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 232,
-      "activeItemCount": 231,
+      "itemCount": 273,
+      "activeItemCount": 272,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7146,11 +7248,11 @@
       "name": "学校における教育の情報化の実態等に関する調査",
       "organization": "文部科学省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 18,
       "activeItemCount": 18,
-      "liveItemCount": null,
+      "liveItemCount": 18,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7180,11 +7282,11 @@
       "name": "サービス産業動向調査",
       "organization": "総務省統計局",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 9,
       "activeItemCount": 9,
-      "liveItemCount": null,
+      "liveItemCount": 9,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7375,8 +7477,8 @@
       "lifecycleStatus": "editorial-candidate",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 118,
-      "activeItemCount": 117,
+      "itemCount": 275,
+      "activeItemCount": 274,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7430,8 +7532,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 131,
-      "activeItemCount": 130,
+      "itemCount": 137,
+      "activeItemCount": 136,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8076,8 +8178,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 73,
-      "activeItemCount": 72,
+      "itemCount": 81,
+      "activeItemCount": 80,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8184,8 +8286,8 @@
       "lifecycleStatus": "improve",
       "linkageStatus": "ok",
       "editorialStatus": "measuring",
-      "itemCount": 86,
-      "activeItemCount": 86,
+      "itemCount": 89,
+      "activeItemCount": 89,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8286,7 +8388,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 20
+      "liveItemCount": 21
     },
     {
       "surveyId": "wastewater-treatment-coverage-report",
@@ -8611,6 +8713,40 @@
       "liveItemCount": 30
     },
     {
+      "surveyId": "wildlife-resource-use-survey",
+      "name": "野生鳥獣資源利用実態調査",
+      "organization": "農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 2,
+      "activeItemCount": 2,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "wind-power-deployment-statistics",
       "name": "都道府県別風力発電導入量",
       "organization": "国立研究開発法人新エネルギー・産業技術総合開発機構",
@@ -8711,6 +8847,40 @@
             "2026-W48"
           ],
           "rankingOutboundClicks": 5
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "woody-biomass-energy-survey",
+      "name": "木質バイオマスエネルギー利用動向調査",
+      "organization": "林野庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 1,
+      "activeItemCount": 1,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
         }
       },
       "currentHypothesis": null,

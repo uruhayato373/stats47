@@ -41,6 +41,18 @@ export const travelLeisureAnnualParticipationRate10plus: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "travel-leisure-annual-participation-rate-10plus-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "travel-leisure-annual-participation-rate-10plus-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

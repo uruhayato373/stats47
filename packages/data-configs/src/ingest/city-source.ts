@@ -163,6 +163,44 @@ export function cityEstatSource(
   return cityStatsDataId ? { ...src, statsDataId: cityStatsDataId } : null;
 }
 
+/**
+ * 市区町村の表が、政令市と東京都区部だけを標準の地域コードでない番号で持つときの対応 (statsDataId → 表のコード → 標準のコード)。
+ * 人口動態総覧 0003411564 は横浜市が 14010・都区部が 13010 で、そのまま読むとマスタに無いコードとして 21 地域が黙って抜ける
+ * (2026-12-22 に表の名称とマスタの名称で 1 対 1 を確認)。
+ */
+const CITY_CODE_ALIASES: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  "0003411564": {
+    "01010": "01100", // 札幌市
+    "04010": "04100", // 仙台市
+    "11010": "11100", // さいたま市
+    "12010": "12100", // 千葉市
+    "13010": "13100", // 特別区部
+    "14010": "14100", // 横浜市
+    "14020": "14130", // 川崎市
+    "14050": "14150", // 相模原市
+    "15030": "15100", // 新潟市
+    "22010": "22100", // 静岡市
+    "22030": "22130", // 浜松市
+    "23010": "23100", // 名古屋市
+    "26010": "26100", // 京都市
+    "27010": "27100", // 大阪市
+    "27040": "27140", // 堺市
+    "28010": "28100", // 神戸市
+    "33030": "33100", // 岡山市
+    "34010": "34100", // 広島市
+    "40010": "40100", // 北九州市
+    "40020": "40130", // 福岡市
+    "43030": "43100", // 熊本市
+  },
+};
+
+/** 表が独自に振った市のコードを標準のコードへ直す。対応の無い表はそのまま返す */
+export function normalizeCityCodes(statsDataId: string, values: EstatValue[]): EstatValue[] {
+  const aliases = CITY_CODE_ALIASES[statsDataId];
+  if (!aliases) return values;
+  return values.map((v) => (aliases[v["@area"]] ? { ...v, "@area": aliases[v["@area"]] } : v));
+}
+
 /** 取得に成功した市区町村の表・項目を値と一緒に返す。実在年調査と本取り込みが同じ経路を使う。 */
 export async function fetchCityData(
   appId: string,
@@ -182,7 +220,7 @@ export async function fetchCityData(
       fetched = await fetchSource(appId, source);
     }
   }
-  return { ...fetched, source };
+  return { ...fetched, values: normalizeCityCodes(source.statsDataId, fetched.values), source };
 }
 
 /**

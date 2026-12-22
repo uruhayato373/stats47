@@ -100,6 +100,72 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "food-store-count",
+      "shortLabel": "飲食料品小売店数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "日々の食料品を買える店がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "non-store-retailer-count",
+      "shortLabel": "無店舗小売の事業所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "通信販売などの店舗を持たない小売がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "convenience-store-sales",
+      "shortLabel": "コンビニ販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "商業動態統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004032502",
+        "surveyedAt": "2026-12-22",
+        "rationale": "コンビニエンスストアの年間の販売額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "wholesale-annual-sales-amount",
+      "shortLabel": "卸売業の年間販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "小売とあわせた商業のうち、卸売の取引規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "department-supermarket-food-sales",
+      "shortLabel": "百貨店・スーパーの飲食料品の販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "商業動態統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004037386",
+        "surveyedAt": "2026-12-22",
+        "rationale": "大型店の売上のうち、食料品の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "department-supermarket-apparel-sales",
+      "shortLabel": "百貨店・スーパーの衣料品の販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "商業動態統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004037386",
+        "surveyedAt": "2026-12-22",
+        "rationale": "大型店の売上のうち、衣料品の規模が分かる。"
+      }
     }
   ],
   "charts": [],

@@ -680,6 +680,137 @@
         "readerQuestion": "自分の住む都道府県では消費生活相談の件数が増えているのか減っているのか。",
         "targetReaderOrDecision": "消費者行政担当者や住民が消費者被害の動向を把握する際の参考情報。"
       }
+    },
+    {
+      "rankingKey": "heatstroke-emergency-transports-per-100k",
+      "shortLabel": "熱中症の救急搬送 (人口10万人当たり)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "総務省消防庁「熱中症による救急搬送人員」",
+        "sourceUrl": "https://www.fdma.go.jp/disaster/heatstroke/post4.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "暮らしの安全のうち、暑さによる救急搬送を補う。搬送した県で数えた値で、住民の発症率とは読まない。"
+      }
+    },
+    {
+      "rankingKey": "fire-station-count",
+      "shortLabel": "消防本部・署数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「K1101」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "消防の拠点がいくつあるかを、火災や救急の件数と分けて示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "volunteer-firefighters",
+      "shortLabel": "消防団員数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「K1105」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "常備の消防を補う地域の担い手の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "volunteer-fire-corps-count",
+      "shortLabel": "消防団数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「K110401」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "団員の数と合わせて、地域の消防団の組織の数を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "volunteer-fire-corps-branch-count",
+      "shortLabel": "消防分団数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「K110402」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "消防団の下の分団の数で、地区ごとの体制の広がりを示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "ambulance-vehicle-count",
+      "shortLabel": "救急自動車数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「K1209」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救急の出動の多さと分けて、車両の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "traffic-accidents-party-a-age-75-plus-per-100k",
+      "shortLabel": "75歳以上の運転者の事故率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "交通事故統計情報のオープンデータ（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "75歳以上が第1当事者となる交通事故の人口当たりの件数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "snow-weather-traffic-accidents-per-100k",
+      "shortLabel": "降雪時の交通事故率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "交通事故統計情報のオープンデータ（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "雪の降る天候で起きる交通事故の人口当たりの件数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elementary-pupils-7-12",
+      "shortLabel": "小学生の交通事故死傷者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "交通事故で死傷する小学生の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "domestic-violence-consultations-per-100k",
+      "shortLabel": "配偶者暴力の相談件数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "surveyedAt": "2026-12-22",
+        "rationale": "配偶者からの暴力の相談が人口に対してどれだけ寄せられているかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "building-fire-damage-amount-per-building-fire",
+      "shortLabel": "火災1件当たりの損害額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010211",
+        "surveyedAt": "2026-12-22",
+        "rationale": "建物火災が1件起きたときの損害の大きさが分かる。"
+      }
+    },
+    {
+      "rankingKey": "elderly-driver-training-75plus",
+      "shortLabel": "高齢者講習の受講者数（75歳以上）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010111",
+        "surveyedAt": "2026-12-22",
+        "rationale": "免許の更新で高齢者講習を受けた75歳以上の人数が分かる。"
+      }
     }
   ],
   "charts": [],

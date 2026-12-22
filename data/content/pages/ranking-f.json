@@ -458,6 +458,14 @@
       "published": true
     },
     {
+      "id": "ranking:fire-cistern-count",
+      "kind": "ranking",
+      "key": "fire-cistern-count",
+      "title": "防火水槽数",
+      "href": "/ranking/fire-cistern-count",
+      "published": true
+    },
+    {
       "id": "ranking:fire-damage-amount",
       "kind": "ranking",
       "key": "fire-damage-amount",
@@ -615,6 +623,14 @@
       "key": "fire-earthquake-insurance-consumption-expenditure",
       "title": "火災・地震保険料消費支出額",
       "href": "/ranking/fire-earthquake-insurance-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:fire-hydrant-count",
+      "kind": "ranking",
+      "key": "fire-hydrant-count",
+      "title": "消火栓数",
+      "href": "/ranking/fire-hydrant-count",
       "published": true
     },
     {
@@ -802,6 +818,14 @@
       "published": false
     },
     {
+      "id": "ranking:fire-pump-vehicle-count",
+      "kind": "ranking",
+      "key": "fire-pump-vehicle-count",
+      "title": "消防ポンプ自動車等現有数",
+      "href": "/ranking/fire-pump-vehicle-count",
+      "published": true
+    },
+    {
       "id": "ranking:fire-related-personnel-count-per-100k",
       "kind": "ranking",
       "key": "fire-related-personnel-count-per-100k",
@@ -815,6 +839,30 @@
       "key": "fire-service-expense-municipal",
       "title": "消防費",
       "href": "/ranking/fire-service-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:fire-service-officers",
+      "kind": "ranking",
+      "key": "fire-service-officers",
+      "title": "消防吏員数",
+      "href": "/ranking/fire-service-officers",
+      "published": true
+    },
+    {
+      "id": "ranking:fire-station-count",
+      "kind": "ranking",
+      "key": "fire-station-count",
+      "title": "消防本部・署数",
+      "href": "/ranking/fire-station-count",
+      "published": true
+    },
+    {
+      "id": "ranking:fire-water-source-count",
+      "kind": "ranking",
+      "key": "fire-water-source-count",
+      "title": "消防水利数",
+      "href": "/ranking/fire-water-source-count",
       "published": true
     },
     {
@@ -2418,6 +2466,14 @@
       "published": true
     },
     {
+      "id": "ranking:game-meat-utilization",
+      "kind": "ranking",
+      "key": "game-meat-utilization",
+      "title": "ジビエの利用量",
+      "href": "/ranking/game-meat-utilization",
+      "published": true
+    },
+    {
       "id": "ranking:game-software-consumption-expenditure",
       "kind": "ranking",
       "key": "game-software-consumption-expenditure",
@@ -2495,6 +2551,14 @@
       "key": "gas-cooking-appliance-consumption-expenditure",
       "title": "炊事用ガス器具消費支出額",
       "href": "/ranking/gas-cooking-appliance-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:gas-station-count",
+      "kind": "ranking",
+      "key": "gas-station-count",
+      "title": "給油所数",
+      "href": "/ranking/gas-station-count",
       "published": true
     },
     {
@@ -3703,7 +3767,7 @@
       "key": "general-household-members-in-dwellings",
       "title": "住宅に住む一般世帯人員",
       "href": "/ranking/general-household-members-in-dwellings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-household-members-outside-dwellings",
@@ -3711,7 +3775,7 @@
       "key": "general-household-members-outside-dwellings",
       "title": "住宅以外に住む一般世帯人員",
       "href": "/ranking/general-household-members-outside-dwellings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-households",
@@ -3727,7 +3791,7 @@
       "key": "general-households-in-dwellings",
       "title": "住宅に住む一般世帯数",
       "href": "/ranking/general-households-in-dwellings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-households-outside-dwellings",
@@ -3735,7 +3799,7 @@
       "key": "general-households-outside-dwellings",
       "title": "住宅以外に住む一般世帯数",
       "href": "/ranking/general-households-outside-dwellings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-retail-floor-area",
@@ -3938,6 +4002,22 @@
       "published": true
     },
     {
+      "id": "ranking:geriatric-health-facility-residents",
+      "kind": "ranking",
+      "key": "geriatric-health-facility-residents",
+      "title": "介護老人保健施設在所者数",
+      "href": "/ranking/geriatric-health-facility-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:geriatric-health-facility-staff",
+      "kind": "ranking",
+      "key": "geriatric-health-facility-staff",
+      "title": "介護老人保健施設従事者数",
+      "href": "/ranking/geriatric-health-facility-staff",
+      "published": true
+    },
+    {
       "id": "ranking:gift-money-group-consumption-expenditure",
       "kind": "ranking",
       "key": "gift-money-group-consumption-expenditure",
@@ -4047,6 +4127,14 @@
       "key": "golf-green-fee-consumption-expenditure",
       "title": "ゴルフプレー料金消費支出額",
       "href": "/ranking/golf-green-fee-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:good-self-rated-health-rate-6plus",
+      "kind": "ranking",
+      "key": "good-self-rated-health-rate-6plus",
+      "title": "自分の健康をよい・まあよいと感じる人の割合",
+      "href": "/ranking/good-self-rated-health-rate-6plus",
       "published": true
     },
     {
@@ -5234,6 +5322,14 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-bmi-25-plus-rate",
+      "kind": "ranking",
+      "key": "health-checkup-bmi-25-plus-rate",
+      "title": "BMIが25以上の人の割合",
+      "href": "/ranking/health-checkup-bmi-25-plus-rate",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-breakfast-skipping-rate",
       "kind": "ranking",
       "key": "health-checkup-breakfast-skipping-rate",
@@ -5298,11 +5394,43 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-glucose-medication-rate",
+      "kind": "ranking",
+      "key": "health-checkup-glucose-medication-rate",
+      "title": "血糖を下げる薬やインスリン注射を使っている人の割合",
+      "href": "/ranking/health-checkup-glucose-medication-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:health-checkup-hba1c-65-plus-rate",
+      "kind": "ranking",
+      "key": "health-checkup-hba1c-65-plus-rate",
+      "title": "HbA1cが6.5%以上の人の割合",
+      "href": "/ranking/health-checkup-hba1c-65-plus-rate",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-late-dinner-rate",
       "kind": "ranking",
       "key": "health-checkup-late-dinner-rate",
       "title": "就寝前2時間以内の夕食が週3回以上の割合",
       "href": "/ranking/health-checkup-late-dinner-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:health-checkup-lipid-medication-rate",
+      "kind": "ranking",
+      "key": "health-checkup-lipid-medication-rate",
+      "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
+      "href": "/ranking/health-checkup-lipid-medication-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:health-checkup-rate-20plus",
+      "kind": "ranking",
+      "key": "health-checkup-rate-20plus",
+      "title": "健診や人間ドックを受けた人の割合",
+      "href": "/ranking/health-checkup-rate-20plus",
       "published": true
     },
     {
@@ -5634,12 +5762,36 @@
       "published": true
     },
     {
+      "id": "ranking:hen-egg-production",
+      "kind": "ranking",
+      "key": "hen-egg-production",
+      "title": "鶏卵の生産量",
+      "href": "/ranking/hen-egg-production",
+      "published": true
+    },
+    {
       "id": "ranking:high-school-advancement-rate",
       "kind": "ranking",
       "key": "high-school-advancement-rate",
       "title": "高等学校卒業者の進学率",
       "href": "/ranking/high-school-advancement-rate",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-advancement-rate-female",
+      "kind": "ranking",
+      "key": "high-school-advancement-rate-female",
+      "title": "高等学校卒業者の進学率",
+      "href": "/ranking/high-school-advancement-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-advancement-rate-male",
+      "kind": "ranking",
+      "key": "high-school-advancement-rate-male",
+      "title": "高等学校卒業者の進学率",
+      "href": "/ranking/high-school-advancement-rate-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-classes-public",
@@ -5786,6 +5938,22 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-graduates-advancing-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-advancing-female",
+      "title": "高等学校卒業者のうち進学者数",
+      "href": "/ranking/high-school-graduates-advancing-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-graduates-advancing-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-advancing-male",
+      "title": "高等学校卒業者のうち進学者数",
+      "href": "/ranking/high-school-graduates-advancing-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-advancing-to-junior-college",
       "kind": "ranking",
       "key": "high-school-graduates-advancing-to-junior-college",
@@ -5810,6 +5978,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-graduates-employed-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-employed-female",
+      "title": "高等学校卒業者のうち就職者数",
+      "href": "/ranking/high-school-graduates-employed-female",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-employed-in-prefecture",
       "kind": "ranking",
       "key": "high-school-graduates-employed-in-prefecture",
@@ -5818,12 +5994,28 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-graduates-employed-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-employed-male",
+      "title": "高等学校卒業者のうち就職者数",
+      "href": "/ranking/high-school-graduates-employed-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-entering-vocational-school",
       "kind": "ranking",
       "key": "high-school-graduates-entering-vocational-school",
       "title": "高等学校卒業者のうち専修学校等入学者数",
       "href": "/ranking/high-school-graduates-entering-vocational-school",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-graduates-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-female",
+      "title": "高等学校卒業者数",
+      "href": "/ranking/high-school-graduates-female",
+      "published": false
     },
     {
       "id": "ranking:high-school-graduates-homemaker-overseas-or-undecided",
@@ -5842,6 +6034,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-graduates-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-male",
+      "title": "高等学校卒業者数",
+      "href": "/ranking/high-school-graduates-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-out-of-prefecture-job-ratio",
       "kind": "ranking",
       "key": "high-school-graduates-out-of-prefecture-job-ratio",
@@ -5858,6 +6058,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-new-graduates-employed",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-employed",
+      "title": "新規学卒者就職者数",
+      "href": "/ranking/high-school-new-graduates-employed",
+      "published": true
+    },
+    {
       "id": "ranking:high-school-new-graduates-employment-rate",
       "kind": "ranking",
       "key": "high-school-new-graduates-employment-rate",
@@ -5871,6 +6079,22 @@
       "key": "high-school-new-graduates-job-opening-ratio",
       "title": "高等学校新規卒業者の求人倍率",
       "href": "/ranking/high-school-new-graduates-job-opening-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:high-school-new-graduates-job-openings",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-job-openings",
+      "title": "新規学卒者求人数",
+      "href": "/ranking/high-school-new-graduates-job-openings",
+      "published": true
+    },
+    {
+      "id": "ranking:high-school-new-graduates-job-seekers",
+      "kind": "ranking",
+      "key": "high-school-new-graduates-job-seekers",
+      "title": "新規学卒者求職者数",
+      "href": "/ranking/high-school-new-graduates-job-seekers",
       "published": true
     },
     {
@@ -5904,6 +6128,22 @@
       "title": "高等学校生徒数",
       "href": "/ranking/high-school-students-daytime-course",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-students-female",
+      "kind": "ranking",
+      "key": "high-school-students-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-male",
+      "kind": "ranking",
+      "key": "high-school-students-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-students-national",
@@ -5962,12 +6202,36 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-teachers-female",
+      "kind": "ranking",
+      "key": "high-school-teachers-female",
+      "title": "高等学校教員数",
+      "href": "/ranking/high-school-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-teachers-male",
+      "kind": "ranking",
+      "key": "high-school-teachers-male",
+      "title": "高等学校教員数",
+      "href": "/ranking/high-school-teachers-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-teachers-school-nurse",
       "kind": "ranking",
       "key": "high-school-teachers-school-nurse",
       "title": "高等学校教員数",
       "href": "/ranking/high-school-teachers-school-nurse",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "high-school-teachers-school-nurse-female",
+      "title": "高等学校教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/high-school-teachers-school-nurse-female",
+      "published": false
     },
     {
       "id": "ranking:high-school-tuition-aid-recipients",
@@ -5991,6 +6255,14 @@
       "key": "highest-monthly-mean-daily-max-temperature",
       "title": "最高気温",
       "href": "/ranking/highest-monthly-mean-daily-max-temperature",
+      "published": true
+    },
+    {
+      "id": "ranking:hilly-area-direct-payment-area",
+      "kind": "ranking",
+      "key": "hilly-area-direct-payment-area",
+      "title": "中山間地域の直接支払の交付面積",
+      "href": "/ranking/hilly-area-direct-payment-area",
       "published": true
     },
     {
@@ -6042,6 +6314,30 @@
       "published": true
     },
     {
+      "id": "ranking:hobby-leisure-annual-participation-rate",
+      "kind": "ranking",
+      "key": "hobby-leisure-annual-participation-rate",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-annual-participation-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:hobby-leisure-annual-participation-rate-female",
+      "kind": "ranking",
+      "key": "hobby-leisure-annual-participation-rate-female",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-annual-participation-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-leisure-annual-participation-rate-male",
+      "kind": "ranking",
+      "key": "hobby-leisure-annual-participation-rate-male",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-annual-participation-rate-male",
+      "published": false
+    },
+    {
       "id": "ranking:hobby-leisure-avg-time-employed-female",
       "kind": "ranking",
       "key": "hobby-leisure-avg-time-employed-female",
@@ -6055,6 +6351,22 @@
       "key": "hobby-leisure-avg-time-employed-male",
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/hobby-leisure-avg-time-employed-male",
+      "published": true
+    },
+    {
+      "id": "ranking:hobby-leisure-avg-time-female",
+      "kind": "ranking",
+      "key": "hobby-leisure-avg-time-female",
+      "title": "趣味・娯楽の平均時間",
+      "href": "/ranking/hobby-leisure-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-leisure-avg-time-male",
+      "kind": "ranking",
+      "key": "hobby-leisure-avg-time-male",
+      "title": "趣味・娯楽の平均時間",
+      "href": "/ranking/hobby-leisure-avg-time-male",
       "published": true
     },
     {
@@ -6370,6 +6682,14 @@
       "published": true
     },
     {
+      "id": "ranking:home-care-support-clinic-count",
+      "kind": "ranking",
+      "key": "home-care-support-clinic-count",
+      "title": "在宅療養支援診療所数",
+      "href": "/ranking/home-care-support-clinic-count",
+      "published": true
+    },
+    {
       "id": "ranking:home-care-support-office-count",
       "kind": "ranking",
       "key": "home-care-support-office-count",
@@ -6471,6 +6791,14 @@
       "key": "home-visit-care-users",
       "title": "訪問介護利用者数",
       "href": "/ranking/home-visit-care-users",
+      "published": true
+    },
+    {
+      "id": "ranking:home-visit-medical-clinic-count",
+      "kind": "ranking",
+      "key": "home-visit-medical-clinic-count",
+      "title": "訪問診療をする診療所数",
+      "href": "/ranking/home-visit-medical-clinic-count",
       "published": true
     },
     {
@@ -6626,6 +6954,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-delivery-cases",
+      "kind": "ranking",
+      "key": "hospital-delivery-cases",
+      "title": "病院の分娩件数",
+      "href": "/ranking/hospital-delivery-cases",
+      "published": true
+    },
+    {
       "id": "ranking:hospital-dentist-count-fulltime",
       "kind": "ranking",
       "key": "hospital-dentist-count-fulltime",
@@ -6639,6 +6975,22 @@
       "key": "hospital-dentists-full-time-hospital-report",
       "title": "病院歯科医師数",
       "href": "/ranking/hospital-dentists-full-time-hospital-report",
+      "published": true
+    },
+    {
+      "id": "ranking:hospital-dialysis-machine-count",
+      "kind": "ranking",
+      "key": "hospital-dialysis-machine-count",
+      "title": "人工透析の装置の台数",
+      "href": "/ranking/hospital-dialysis-machine-count",
+      "published": true
+    },
+    {
+      "id": "ranking:hospital-home-dental-acceptance-rate",
+      "kind": "ranking",
+      "key": "hospital-home-dental-acceptance-rate",
+      "title": "歯科の訪問診療を受け入れる病院の割合",
+      "href": "/ranking/hospital-home-dental-acceptance-rate",
       "published": true
     },
     {
@@ -6679,6 +7031,14 @@
       "key": "hospital-physicians-full-time-hospital-report",
       "title": "病院医師数",
       "href": "/ranking/hospital-physicians-full-time-hospital-report",
+      "published": true
+    },
+    {
+      "id": "ranking:hospital-sick-child-daycare-count",
+      "kind": "ranking",
+      "key": "hospital-sick-child-daycare-count",
+      "title": "職員向けの病児保育がある病院数",
+      "href": "/ranking/hospital-sick-child-daycare-count",
       "published": true
     },
     {
@@ -7047,7 +7407,7 @@
       "key": "households-with-non-relatives",
       "title": "非親族を含む世帯数",
       "href": "/ranking/households-with-non-relatives",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:housekeeping-service-consumption-expenditure",
@@ -7066,12 +7426,44 @@
       "published": true
     },
     {
+      "id": "ranking:housework-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "housework-avg-time-female-employed",
+      "title": "家事の平均時間",
+      "href": "/ranking/housework-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:housework-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "housework-avg-time-female-nonworking",
+      "title": "家事の平均時間",
+      "href": "/ranking/housework-avg-time-female-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:housework-avg-time-male",
       "kind": "ranking",
       "key": "housework-avg-time-male",
       "title": "家事の平均時間",
       "href": "/ranking/housework-avg-time-male",
       "published": true
+    },
+    {
+      "id": "ranking:housework-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "housework-avg-time-male-employed",
+      "title": "家事の平均時間",
+      "href": "/ranking/housework-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:housework-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "housework-avg-time-male-nonworking",
+      "title": "家事の平均時間",
+      "href": "/ranking/housework-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:housework-durables-group-consumption-expenditure",
@@ -7303,6 +7695,14 @@
       "key": "icecream-consumption-expenditure",
       "title": "アイスクリーム・シャーベット消費支出額",
       "href": "/ranking/icecream-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:icu-bed-count",
+      "kind": "ranking",
+      "key": "icu-bed-count",
+      "title": "ICUの病床数",
+      "href": "/ranking/icu-bed-count",
       "published": true
     },
     {
@@ -7802,6 +8202,14 @@
       "published": true
     },
     {
+      "id": "ranking:inpatients-from-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-from-outside-prefecture-rate",
+      "title": "県外から入院している患者の割合",
+      "href": "/ranking/inpatients-from-outside-prefecture-rate",
+      "published": true
+    },
+    {
       "id": "ranking:inpatients-per-fulltime-physician-per-day",
       "kind": "ranking",
       "key": "inpatients-per-fulltime-physician-per-day",
@@ -7815,6 +8223,14 @@
       "key": "inpatients-per-nurse-per-day",
       "title": "一般病院在院患者数",
       "href": "/ranking/inpatients-per-nurse-per-day",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatients-treated-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-treated-outside-prefecture-rate",
+      "title": "県外の病院や診療所に入院している患者の割合",
+      "href": "/ranking/inpatients-treated-outside-prefecture-rate",
       "published": true
     },
     {
@@ -7847,7 +8263,7 @@
       "key": "institutional-household-members",
       "title": "施設等の世帯人員数",
       "href": "/ranking/institutional-household-members",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:institutional-households",
@@ -7855,7 +8271,7 @@
       "key": "institutional-households",
       "title": "施設等の世帯数",
       "href": "/ranking/institutional-households",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:insurance-premiums-worker-households",
@@ -8426,6 +8842,22 @@
       "published": true
     },
     {
+      "id": "ranking:japanese-entries-female",
+      "kind": "ranking",
+      "key": "japanese-entries-female",
+      "title": "入国者数（日本人）",
+      "href": "/ranking/japanese-entries-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-entries-male",
+      "kind": "ranking",
+      "key": "japanese-entries-male",
+      "title": "入国者数（日本人）",
+      "href": "/ranking/japanese-entries-male",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-food-dining-consumption-expenditure",
       "kind": "ranking",
       "key": "japanese-food-dining-consumption-expenditure",
@@ -8442,12 +8874,44 @@
       "published": true
     },
     {
+      "id": "ranking:japanese-movers-in-female",
+      "kind": "ranking",
+      "key": "japanese-movers-in-female",
+      "title": "転入者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-in-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-in-male",
+      "kind": "ranking",
+      "key": "japanese-movers-in-male",
+      "title": "転入者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-in-male",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-movers-out",
       "kind": "ranking",
       "key": "japanese-movers-out",
       "title": "転出者数",
       "href": "/ranking/japanese-movers-out",
       "published": true
+    },
+    {
+      "id": "ranking:japanese-movers-out-female",
+      "kind": "ranking",
+      "key": "japanese-movers-out-female",
+      "title": "転出者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-out-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-out-male",
+      "kind": "ranking",
+      "key": "japanese-movers-out-male",
+      "title": "転出者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-out-male",
+      "published": false
     },
     {
       "id": "ranking:japanese-population",
@@ -8463,7 +8927,7 @@
       "key": "japanese-population-female",
       "title": "女性の日本人人口",
       "href": "/ranking/japanese-population-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:japanese-population-male",
@@ -8471,7 +8935,7 @@
       "key": "japanese-population-male",
       "title": "男性の日本人人口",
       "href": "/ranking/japanese-population-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:jelly-consumption-expenditure",
@@ -8714,6 +9178,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-college-students-female",
+      "kind": "ranking",
+      "key": "junior-college-students-female",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-male",
+      "kind": "ranking",
+      "key": "junior-college-students-male",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-students-private",
       "kind": "ranking",
       "key": "junior-college-students-private",
@@ -8840,6 +9320,22 @@
       "title": "中学校卒業者の進学率",
       "href": "/ranking/junior-high-school-advancement-rate",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-advancement-rate-female",
+      "kind": "ranking",
+      "key": "junior-high-school-advancement-rate-female",
+      "title": "中学校卒業者の進学率",
+      "href": "/ranking/junior-high-school-advancement-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-advancement-rate-male",
+      "kind": "ranking",
+      "key": "junior-high-school-advancement-rate-male",
+      "title": "中学校卒業者の進学率",
+      "href": "/ranking/junior-high-school-advancement-rate-male",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-classes",
@@ -8994,12 +9490,44 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-graduate-count-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduate-count-female",
+      "title": "中学校卒業者数",
+      "href": "/ranking/junior-high-school-graduate-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduate-count-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduate-count-male",
+      "title": "中学校卒業者数",
+      "href": "/ranking/junior-high-school-graduate-count-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-graduates-advancing",
       "kind": "ranking",
       "key": "junior-high-school-graduates-advancing",
       "title": "中学校卒業者のうち進学者数",
       "href": "/ranking/junior-high-school-graduates-advancing",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-advancing-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-advancing-female",
+      "title": "中学校卒業者のうち進学者数",
+      "href": "/ranking/junior-high-school-graduates-advancing-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-advancing-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-advancing-male",
+      "title": "中学校卒業者のうち進学者数",
+      "href": "/ranking/junior-high-school-graduates-advancing-male",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-graduates-employed",
@@ -9090,6 +9618,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-students-count-female",
+      "kind": "ranking",
+      "key": "junior-high-school-students-count-female",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-count-male",
+      "kind": "ranking",
+      "key": "junior-high-school-students-count-male",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-count-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-students-multi-grade-public",
       "kind": "ranking",
       "key": "junior-high-school-students-multi-grade-public",
@@ -9138,12 +9682,36 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-teachers-female",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-female",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-male",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-male",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-teachers-school-nurse",
       "kind": "ranking",
       "key": "junior-high-school-teachers-school-nurse",
       "title": "中学校教員数",
       "href": "/ranking/junior-high-school-teachers-school-nurse",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-school-nurse-female",
+      "title": "中学校教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/junior-high-school-teachers-school-nurse-female",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-within-1km-household-ratio",
@@ -9418,6 +9986,22 @@
       "published": true
     },
     {
+      "id": "ranking:kindergarten-completers-female",
+      "kind": "ranking",
+      "key": "kindergarten-completers-female",
+      "title": "幼稚園修了者数",
+      "href": "/ranking/kindergarten-completers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-completers-male",
+      "kind": "ranking",
+      "key": "kindergarten-completers-male",
+      "title": "幼稚園修了者数",
+      "href": "/ranking/kindergarten-completers-male",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-count-city",
       "kind": "ranking",
       "key": "kindergarten-count-city",
@@ -9474,6 +10058,22 @@
       "published": true
     },
     {
+      "id": "ranking:kindergarten-enrollment-city-female",
+      "kind": "ranking",
+      "key": "kindergarten-enrollment-city-female",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrollment-city-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrollment-city-male",
+      "kind": "ranking",
+      "key": "kindergarten-enrollment-city-male",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrollment-city-male",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-expense-municipal",
       "kind": "ranking",
       "key": "kindergarten-expense-municipal",
@@ -9514,6 +10114,22 @@
       "published": true
     },
     {
+      "id": "ranking:kindergarten-teachers-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-female",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-male",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-male",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-male",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-teachers-school-nurse",
       "kind": "ranking",
       "key": "kindergarten-teachers-school-nurse",
@@ -9522,12 +10138,28 @@
       "published": true
     },
     {
+      "id": "ranking:kindergarten-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-school-nurse-female",
+      "title": "幼稚園教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/kindergarten-teachers-school-nurse-female",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-teachers-teaching-assistant",
       "kind": "ranking",
       "key": "kindergarten-teachers-teaching-assistant",
       "title": "幼稚園教員数",
       "href": "/ranking/kindergarten-teachers-teaching-assistant",
       "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teachers-teaching-assistant-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-teaching-assistant-female",
+      "title": "幼稚園教員数（教育補助員）",
+      "href": "/ranking/kindergarten-teachers-teaching-assistant-female",
+      "published": false
     },
     {
       "id": "ranking:kitchen-detergent-consumption-expenditure",
@@ -10194,12 +10826,44 @@
       "published": true
     },
     {
+      "id": "ranking:life-expectancy-0-female-age-40",
+      "kind": "ranking",
+      "key": "life-expectancy-0-female-age-40",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-female-age-40",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-female-age-60",
+      "kind": "ranking",
+      "key": "life-expectancy-0-female-age-60",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-female-age-60",
+      "published": false
+    },
+    {
       "id": "ranking:life-expectancy-0-male",
       "kind": "ranking",
       "key": "life-expectancy-0-male",
       "title": "平均余命",
       "href": "/ranking/life-expectancy-0-male",
       "published": true
+    },
+    {
+      "id": "ranking:life-expectancy-0-male-age-40",
+      "kind": "ranking",
+      "key": "life-expectancy-0-male-age-40",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-male-age-40",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-male-age-60",
+      "kind": "ranking",
+      "key": "life-expectancy-0-male-age-60",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-male-age-60",
+      "published": false
     },
     {
       "id": "ranking:life-expectancy-65-male",
@@ -10610,6 +11274,14 @@
       "published": true
     },
     {
+      "id": "ranking:low-cost-care-home-staff",
+      "kind": "ranking",
+      "key": "low-cost-care-home-staff",
+      "title": "軽費老人ホーム従事者数",
+      "href": "/ranking/low-cost-care-home-staff",
+      "published": true
+    },
+    {
       "id": "ranking:low-elevation-population-ratio-5m",
       "kind": "ranking",
       "key": "low-elevation-population-ratio-5m",
@@ -10631,6 +11303,14 @@
       "key": "lowest-temperature",
       "title": "最低気温",
       "href": "/ranking/lowest-temperature",
+      "published": true
+    },
+    {
+      "id": "ranking:lung-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "lung-cancer-screening-rate-40plus",
+      "title": "肺がん検診を受けた人の割合",
+      "href": "/ranking/lung-cancer-screening-rate-40plus",
       "published": true
     },
     {
@@ -10687,7 +11367,7 @@
       "key": "main-household-members-census",
       "title": "主世帯人員",
       "href": "/ranking/main-household-members-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:main-household-members-housing-survey",
@@ -10711,7 +11391,7 @@
       "key": "main-households-census",
       "title": "主世帯数",
       "href": "/ranking/main-households-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:main-households-housing-survey",
@@ -11082,6 +11762,14 @@
       "published": true
     },
     {
+      "id": "ranking:mammography-hospital-count",
+      "kind": "ranking",
+      "key": "mammography-hospital-count",
+      "title": "マンモグラフィーの検査をする病院数",
+      "href": "/ranking/mammography-hospital-count",
+      "published": true
+    },
+    {
       "id": "ranking:manager-annual-income",
       "kind": "ranking",
       "key": "manager-annual-income",
@@ -11346,6 +12034,246 @@
       "published": true
     },
     {
+      "id": "ranking:married-population-female",
+      "kind": "ranking",
+      "key": "married-population-female",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-20-24",
+      "kind": "ranking",
+      "key": "married-population-female-age-20-24",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-25-29",
+      "kind": "ranking",
+      "key": "married-population-female-age-25-29",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-30-34",
+      "kind": "ranking",
+      "key": "married-population-female-age-30-34",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-35-39",
+      "kind": "ranking",
+      "key": "married-population-female-age-35-39",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-40-44",
+      "kind": "ranking",
+      "key": "married-population-female-age-40-44",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-45-49",
+      "kind": "ranking",
+      "key": "married-population-female-age-45-49",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-50-54",
+      "kind": "ranking",
+      "key": "married-population-female-age-50-54",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-55-59",
+      "kind": "ranking",
+      "key": "married-population-female-age-55-59",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-60-64",
+      "kind": "ranking",
+      "key": "married-population-female-age-60-64",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-65-69",
+      "kind": "ranking",
+      "key": "married-population-female-age-65-69",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-70-74",
+      "kind": "ranking",
+      "key": "married-population-female-age-70-74",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-75-79",
+      "kind": "ranking",
+      "key": "married-population-female-age-75-79",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-80-84",
+      "kind": "ranking",
+      "key": "married-population-female-age-80-84",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-female-age-85plus",
+      "kind": "ranking",
+      "key": "married-population-female-age-85plus",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male",
+      "kind": "ranking",
+      "key": "married-population-male",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male",
+      "published": true
+    },
+    {
+      "id": "ranking:married-population-male-age-20-24",
+      "kind": "ranking",
+      "key": "married-population-male-age-20-24",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-25-29",
+      "kind": "ranking",
+      "key": "married-population-male-age-25-29",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-30-34",
+      "kind": "ranking",
+      "key": "married-population-male-age-30-34",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-35-39",
+      "kind": "ranking",
+      "key": "married-population-male-age-35-39",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-40-44",
+      "kind": "ranking",
+      "key": "married-population-male-age-40-44",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-45-49",
+      "kind": "ranking",
+      "key": "married-population-male-age-45-49",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-50-54",
+      "kind": "ranking",
+      "key": "married-population-male-age-50-54",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-55-59",
+      "kind": "ranking",
+      "key": "married-population-male-age-55-59",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-60-64",
+      "kind": "ranking",
+      "key": "married-population-male-age-60-64",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-65-69",
+      "kind": "ranking",
+      "key": "married-population-male-age-65-69",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-70-74",
+      "kind": "ranking",
+      "key": "married-population-male-age-70-74",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-75-79",
+      "kind": "ranking",
+      "key": "married-population-male-age-75-79",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-80-84",
+      "kind": "ranking",
+      "key": "married-population-male-age-80-84",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:married-population-male-age-85plus",
+      "kind": "ranking",
+      "key": "married-population-male-age-85plus",
+      "title": "有配偶人口",
+      "href": "/ranking/married-population-male-age-85plus",
+      "published": false
+    },
+    {
       "id": "ranking:massage-fee-consumption-expenditure",
       "kind": "ranking",
       "key": "massage-fee-consumption-expenditure",
@@ -11442,12 +12370,44 @@
       "published": true
     },
     {
+      "id": "ranking:meal-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "meal-avg-time-female-employed",
+      "title": "食事の平均時間",
+      "href": "/ranking/meal-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:meal-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "meal-avg-time-female-nonworking",
+      "title": "食事の平均時間",
+      "href": "/ranking/meal-avg-time-female-nonworking",
+      "published": false
+    },
+    {
       "id": "ranking:meal-avg-time-male",
       "kind": "ranking",
       "key": "meal-avg-time-male",
       "title": "食事の平均時間",
       "href": "/ranking/meal-avg-time-male",
       "published": true
+    },
+    {
+      "id": "ranking:meal-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "meal-avg-time-male-employed",
+      "title": "食事の平均時間",
+      "href": "/ranking/meal-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:meal-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "meal-avg-time-male-nonworking",
+      "title": "食事の平均時間",
+      "href": "/ranking/meal-avg-time-male-nonworking",
+      "published": false
     },
     {
       "id": "ranking:meal-charges-group-consumption-expenditure",
@@ -11471,6 +12431,46 @@
       "key": "meat-group-consumption-expenditure",
       "title": "肉類消費支出額",
       "href": "/ranking/meat-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:media-annual-participation-rate",
+      "kind": "ranking",
+      "key": "media-annual-participation-rate",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-annual-participation-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:media-annual-participation-rate-female",
+      "kind": "ranking",
+      "key": "media-annual-participation-rate-female",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-annual-participation-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:media-annual-participation-rate-male",
+      "kind": "ranking",
+      "key": "media-annual-participation-rate-male",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-annual-participation-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:media-avg-time-female",
+      "kind": "ranking",
+      "key": "media-avg-time-female",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
+      "href": "/ranking/media-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:media-avg-time-male",
+      "kind": "ranking",
+      "key": "media-avg-time-male",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
+      "href": "/ranking/media-avg-time-male",
       "published": true
     },
     {
@@ -11527,6 +12527,46 @@
       "key": "median-age",
       "title": "年齢中位数",
       "href": "/ranking/median-age",
+      "published": true
+    },
+    {
+      "id": "ranking:medical-care-avg-time-female",
+      "kind": "ranking",
+      "key": "medical-care-avg-time-female",
+      "title": "受診・療養の平均時間",
+      "href": "/ranking/medical-care-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:medical-care-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "medical-care-avg-time-female-nonworking",
+      "title": "受診・療養の平均時間",
+      "href": "/ranking/medical-care-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:medical-care-avg-time-male",
+      "kind": "ranking",
+      "key": "medical-care-avg-time-male",
+      "title": "受診・療養の平均時間",
+      "href": "/ranking/medical-care-avg-time-male",
+      "published": true
+    },
+    {
+      "id": "ranking:medical-care-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "medical-care-avg-time-male-employed",
+      "title": "受診・療養の平均時間",
+      "href": "/ranking/medical-care-avg-time-male-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:medical-care-avg-time-male-nonworking",
+      "kind": "ranking",
+      "key": "medical-care-avg-time-male-nonworking",
+      "title": "受診・療養の平均時間",
+      "href": "/ranking/medical-care-avg-time-male-nonworking",
       "published": false
     },
     {
@@ -12370,6 +13410,22 @@
       "published": true
     },
     {
+      "id": "ranking:monthly-working-days-female",
+      "kind": "ranking",
+      "key": "monthly-working-days-female",
+      "title": "労働日数",
+      "href": "/ranking/monthly-working-days-female",
+      "published": false
+    },
+    {
+      "id": "ranking:monthly-working-days-male",
+      "kind": "ranking",
+      "key": "monthly-working-days-male",
+      "title": "労働日数",
+      "href": "/ranking/monthly-working-days-male",
+      "published": false
+    },
+    {
       "id": "ranking:moped-count",
       "kind": "ranking",
       "key": "moped-count",
@@ -12474,12 +13530,44 @@
       "published": true
     },
     {
+      "id": "ranking:movers-in-female",
+      "kind": "ranking",
+      "key": "movers-in-female",
+      "title": "転入者数",
+      "href": "/ranking/movers-in-female",
+      "published": false
+    },
+    {
+      "id": "ranking:movers-in-male",
+      "kind": "ranking",
+      "key": "movers-in-male",
+      "title": "転入者数",
+      "href": "/ranking/movers-in-male",
+      "published": false
+    },
+    {
       "id": "ranking:movers-out",
       "kind": "ranking",
       "key": "movers-out",
       "title": "転出者数",
       "href": "/ranking/movers-out",
       "published": true
+    },
+    {
+      "id": "ranking:movers-out-female",
+      "kind": "ranking",
+      "key": "movers-out-female",
+      "title": "転出者数",
+      "href": "/ranking/movers-out-female",
+      "published": false
+    },
+    {
+      "id": "ranking:movers-out-male",
+      "kind": "ranking",
+      "key": "movers-out-male",
+      "title": "転出者数",
+      "href": "/ranking/movers-out-male",
+      "published": false
     },
     {
       "id": "ranking:movie-theater-consumption-expenditure",
@@ -13466,6 +14554,54 @@
       "published": true
     },
     {
+      "id": "ranking:net-migration-aged-0-14",
+      "kind": "ranking",
+      "key": "net-migration-aged-0-14",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-0-14",
+      "published": true
+    },
+    {
+      "id": "ranking:net-migration-aged-20s",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s",
+      "published": true
+    },
+    {
+      "id": "ranking:net-migration-aged-20s-female",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s-female",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s-female",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-20s-male",
+      "kind": "ranking",
+      "key": "net-migration-aged-20s-male",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-20s-male",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-aged-30s",
+      "kind": "ranking",
+      "key": "net-migration-aged-30s",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-30s",
+      "published": true
+    },
+    {
+      "id": "ranking:net-migration-aged-65-plus",
+      "kind": "ranking",
+      "key": "net-migration-aged-65-plus",
+      "title": "転入超過数",
+      "href": "/ranking/net-migration-aged-65-plus",
+      "published": true
+    },
+    {
       "id": "ranking:net-value-added-private-non-agriculture-excl-public",
       "kind": "ranking",
       "key": "net-value-added-private-non-agriculture-excl-public",
@@ -13488,6 +14624,262 @@
       "title": "純付加価値額",
       "href": "/ranking/net-value-added-private-wholesale",
       "published": true
+    },
+    {
+      "id": "ranking:never-married-population-female",
+      "kind": "ranking",
+      "key": "never-married-population-female",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-15-19",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-15-19",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-20-24",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-20-24",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-25-29",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-25-29",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-30-34",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-30-34",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-35-39",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-35-39",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-40-44",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-40-44",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-45-49",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-45-49",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-50-54",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-50-54",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-55-59",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-55-59",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-60-64",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-60-64",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-65-69",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-65-69",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-70-74",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-70-74",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-75-79",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-75-79",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-80-84",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-80-84",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-female-age-85plus",
+      "kind": "ranking",
+      "key": "never-married-population-female-age-85plus",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male",
+      "kind": "ranking",
+      "key": "never-married-population-male",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male",
+      "published": true
+    },
+    {
+      "id": "ranking:never-married-population-male-age-15-19",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-15-19",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-20-24",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-20-24",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-25-29",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-25-29",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-30-34",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-30-34",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-35-39",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-35-39",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-40-44",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-40-44",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-45-49",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-45-49",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-50-54",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-50-54",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-55-59",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-55-59",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-60-64",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-60-64",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-65-69",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-65-69",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-70-74",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-70-74",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-75-79",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-75-79",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-80-84",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-80-84",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-population-male-age-85plus",
+      "kind": "ranking",
+      "key": "never-married-population-male-age-85plus",
+      "title": "未婚人口",
+      "href": "/ranking/never-married-population-male-age-85plus",
+      "published": false
     },
     {
       "id": "ranking:new-cancer-incidence-count",
@@ -13762,6 +15154,14 @@
       "published": true
     },
     {
+      "id": "ranking:nicu-bed-count",
+      "kind": "ranking",
+      "key": "nicu-bed-count",
+      "title": "NICUの病床数",
+      "href": "/ranking/nicu-bed-count",
+      "published": true
+    },
+    {
       "id": "ranking:night-soil-treatment-population-ratio",
       "kind": "ranking",
       "key": "night-soil-treatment-population-ratio",
@@ -13999,7 +15399,7 @@
       "key": "non-nuclear-family-households",
       "title": "核家族以外の世帯数",
       "href": "/ranking/non-nuclear-family-households",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:non-regular-employment-rate",
@@ -14056,6 +15456,22 @@
       "title": "無業者数",
       "href": "/ranking/non-workers-count",
       "published": true
+    },
+    {
+      "id": "ranking:non-workers-count-female",
+      "kind": "ranking",
+      "key": "non-workers-count-female",
+      "title": "無業者数",
+      "href": "/ranking/non-workers-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-workers-count-male",
+      "kind": "ranking",
+      "key": "non-workers-count-male",
+      "title": "無業者数",
+      "href": "/ranking/non-workers-count-male",
+      "published": false
     },
     {
       "id": "ranking:non-workers-housework",
@@ -14199,7 +15615,7 @@
       "key": "nuclear-family-households-with-65plus",
       "title": "65歳以上の世帯員のいる核家族世帯数",
       "href": "/ranking/nuclear-family-households-with-65plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:nuclear-family-members-with-65plus",

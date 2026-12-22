@@ -5,6 +5,7 @@ export const highSchoolGraduates: MetricConfig = {
   "isActive": true,
   "key": "high-school-graduates",
   "title": "高等学校卒業者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -46,7 +47,17 @@ export const highSchoolGraduates: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "high-school-graduates-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "high-school-graduates-female",
+        "label": "女性",
+      },
     ]
   }
 };

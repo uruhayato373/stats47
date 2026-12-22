@@ -49,6 +49,86 @@ export const LONG_TERM_CARE_SET: IndicatorSet = {
       "rankingKey": "care-worker-annual-income",
       "shortLabel": "介護職員の平均年収",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "special-nursing-home-residents",
+      "shortLabel": "介護老人福祉施設の在所者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "special-nursing-home-staff",
+      "shortLabel": "介護老人福祉施設の従事者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "geriatric-health-facility-residents",
+      "shortLabel": "介護老人保健施設の在所者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "geriatric-health-facility-staff",
+      "shortLabel": "介護老人保健施設の従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "care-home-yogo-staff",
+      "shortLabel": "養護老人ホームの従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "low-cost-care-home-staff",
+      "shortLabel": "軽費老人ホームの従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "paid-nursing-home-staff",
+      "shortLabel": "有料老人ホームの従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "special-nursing-home-capacity",
+      "shortLabel": "特別養護老人ホーム定員",
+      "role": "context"
+    },
+    {
+      "rankingKey": "geriatric-health-facility-capacity",
+      "shortLabel": "介護老人保健施設の定員",
+      "role": "context"
+    },
+    {
+      "rankingKey": "paid-nursing-home-capacity-per-1000-65plus",
+      "shortLabel": "有料老人ホームの定員率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "home-visit-care-office-count",
+      "shortLabel": "訪問介護事業所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "home-visit-nursing-station-count",
+      "shortLabel": "訪問看護ステーション数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "day-service-capacity",
+      "shortLabel": "通所介護の定員数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "short-stay-care-capacity",
+      "shortLabel": "短期入所の定員数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "elderly-care-employment-rate",
+      "shortLabel": "介護をしている人の就業率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "nursing-care-consumption-expenditure",
+      "shortLabel": "介護サービスの支出額",
+      "role": "context"
     }
   ],
   "keywords": [

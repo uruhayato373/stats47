@@ -5327,6 +5327,28 @@
       ]
     },
     {
+      "id": "sns:1201",
+      "kind": "sns",
+      "key": "1201",
+      "title": "東京の人口密度は北海道の約100倍。",
+      "href": "https://x.com/stats47jp373/status/2134850094742601980",
+      "published": true,
+      "rankingKeys": [
+        "population-density-per-km2-total-area"
+      ]
+    },
+    {
+      "id": "sns:1202",
+      "kind": "sns",
+      "key": "1202",
+      "title": "借家の広さ、1位と2位はわずか0.1㎡差。",
+      "href": "https://x.com/stats47jp373/status/2134967139043786918",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-dwelling-rented"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14594,6 +14616,16 @@
     {
       "from": "sns:1200",
       "to": "ranking:number-of-simple-lodging-facilities",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1201",
+      "to": "ranking:population-density-per-km2-total-area",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1202",
+      "to": "ranking:floor-area-per-dwelling-rented",
       "relation": "uses"
     },
     {

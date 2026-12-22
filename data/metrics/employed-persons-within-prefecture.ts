@@ -5,6 +5,7 @@ export const employedPersonsWithinPrefecture: MetricConfig = {
   "isActive": true,
   "key": "employed-persons-within-prefecture",
   "title": "県内就業者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "laborwage",
   "source": {
@@ -46,7 +47,17 @@ export const employedPersonsWithinPrefecture: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "employed-persons-within-prefecture-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "employed-persons-within-prefecture-female",
+        "label": "女性",
+      },
     ]
   }
 };

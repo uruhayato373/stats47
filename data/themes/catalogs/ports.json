@@ -97,6 +97,17 @@
       "rankingKey": "port-count",
       "shortLabel": "港湾調査の対象港数（甲種・乙種）",
       "role": "context"
+    },
+    {
+      "rankingKey": "port-vehicle-ferry",
+      "shortLabel": "自動車航送車両台数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003130796",
+        "surveyedAt": "2026-12-22",
+        "rationale": "貨物量やコンテナでは分からない、フェリーによる車両の海上輸送の規模が分かる。"
+      }
     }
   ],
   "charts": [

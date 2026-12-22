@@ -42,6 +42,18 @@ export const highSchoolStudents: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "high-school-students-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "high-school-students-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

@@ -5,6 +5,7 @@ export const usualWorkersCount: MetricConfig = {
   "isActive": true,
   "key": "usual-workers-count",
   "title": "有業者数",
+  "subtitle": "総数",
   "unit": "千人",
   "category": "laborwage",
   "source": {
@@ -46,7 +47,17 @@ export const usualWorkersCount: MetricConfig = {
         },
         "unit": "千人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "usual-workers-count-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "usual-workers-count-female",
+        "label": "女性",
+      },
     ]
   }
 };

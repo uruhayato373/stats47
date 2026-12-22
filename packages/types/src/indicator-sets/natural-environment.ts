@@ -39,6 +39,26 @@ export const NATURAL_ENVIRONMENT_SET: IndicatorSet = {
       "rankingKey": "national-quasi-national-park-visits",
       "shortLabel": "国立・国定公園の年間延べ利用者数",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "national-park-area",
+      "shortLabel": "国立公園の面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "quasi-national-park-area",
+      "shortLabel": "国定公園の面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "prefectural-nature-park-area",
+      "shortLabel": "県立自然公園の面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "major-lake-area",
+      "shortLabel": "主要湖沼の面積",
+      "role": "context"
     }
   ],
   "keywords": [

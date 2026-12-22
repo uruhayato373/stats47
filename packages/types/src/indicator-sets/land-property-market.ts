@@ -49,6 +49,16 @@ export const LAND_PROPERTY_MARKET_SET: IndicatorSet = {
       "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
       "shortLabel": "住民1人あたり固定資産税",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "standard-price-change-rate-commercial",
+      "shortLabel": "商業地の地価変動率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "standard-land-price-commercial",
+      "shortLabel": "商業地の平均価格",
+      "role": "context"
     }
   ],
   "keywords": [

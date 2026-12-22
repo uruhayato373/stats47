@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
-import { QUESTIONS, archiveMemberOf, assertConfigMatches, extractQuestion } from '../ingest-ndb-questionnaire.mjs';
+import { EXAMINATIONS, QUESTIONS, archiveMemberOf, assertConfigMatches, extractExamination, extractQuestion } from '../ingest-ndb-questionnaire.mjs';
 
 /**
  * NDB 質問票の取り込みが、原典の形の変化で黙って別の値を出さないことを守る。
@@ -131,4 +131,59 @@ test('設問表の全指標が、指標定義と同じ設問・年・単位を�
   assert.equal(archives.size, 1);
   const questions = Object.values(QUESTIONS).map((s) => s.question);
   assert.equal(new Set(questions).size, questions.length, '同じ設問を 2 つの指標が読んでいない');
+});
+
+const BMI = EXAMINATIONS['health-checkup-bmi-25-plus-rate'];
+
+/** 検査値の表。全階層・全年齢が counts[階層] で、overrides は "行:列" → 値 */
+function examinationSheet(counts, overrides = {}) {
+  return {
+    getCell: (row, col) => ({
+      value: (() => {
+        const address = `${row}:${col}`;
+        if (Object.hasOwn(overrides, address)) return overrides[address];
+        if (row === 1 && col === 1) return '特定健診（BMI)：2023年度　※集計結果が10未満の場合は「‐」で表示';
+        if (row === 4) {
+          if (col >= 3 && col <= 9) return AGE_CLASSES[col - 3];
+          if (col >= 11 && col <= 17) return AGE_CLASSES[col - 11];
+          if (col === 10 || col === 18) return '中計';
+          return null;
+        }
+        const index = Math.floor((row - 6) / BMI.bins.length);
+        if (row < 6 || index >= NAMES.length) return null;
+        const bin = BMI.bins[(row - 6) % BMI.bins.length];
+        if (col === 1) return NAMES[index];
+        if (col === 2) return bin;
+        if (col === 10 || col === 18) return counts[bin] * AGE_CLASSES.length;
+        return counts[bin];
+      })(),
+    }),
+  };
+}
+const BMI_COUNTS = Object.fromEntries(BMI.bins.map((bin) => [bin, BMI.numerator.includes(bin) ? 10 : 20]));
+
+test('検査値の分布から、基準以上の階層の割合を全階層の合計で割って出す', () => {
+  const { rows } = extractExamination(examinationSheet(BMI_COUNTS), BMI);
+
+  assert.equal(rows.length, 47);
+  // 基準以上 4 階層 × 10 ÷ (4 × 10 + 3 × 20)
+  assert.equal(rows[0].value, 40);
+});
+
+test('年齢別の秘匿は中計に影響しないので読めるが、中計の秘匿は 0 にせず止まる', () => {
+  assert.equal(extractExamination(examinationSheet(BMI_COUNTS, { '6:3': '‐' }), BMI).rows[0].value, 40);
+  assert.throws(() => extractExamination(examinationSheet(BMI_COUNTS, { '6:10': '‐' }), BMI), /suppressed or invalid count/);
+});
+
+test('検査名・階層・中計が原典とずれたら止まる', () => {
+  assert.throws(() => extractExamination(examinationSheet(BMI_COUNTS, { '1:1': '特定健診（腹囲)：2023年度' }), BMI), /examination name drift/);
+  assert.throws(() => extractExamination(examinationSheet(BMI_COUNTS, { '9:2': '24.0以上30.0未満' }), BMI), /bin row drift/);
+  assert.throws(() => extractExamination(examinationSheet(BMI_COUNTS, { '6:10': 71 }), BMI), /age subtotal/);
+});
+
+test('検査値の指標定義が、同じ zip の対応する表を指している', () => {
+  const { METRICS_REGISTRY } = require('../../../../data-configs/src/registry.ts');
+  const entries = Object.entries(EXAMINATIONS);
+  for (const [key, spec] of entries) assertConfigMatches(key, METRICS_REGISTRY[key], spec);
+  assert.equal(new Set(entries.map(([key]) => METRICS_REGISTRY[key].source.config.provenance.sha256)).size, 1);
 });

@@ -59,6 +59,11 @@ export const LOCAL_GOVERNMENT_DIGITAL_SET: IndicatorSet = {
       "rankingKey": "prefectural-general-administration-staff",
       "shortLabel": "一般行政部門職員数(都道府県)",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "opendata-adoption-rate-municipalities",
+      "shortLabel": "オープンデータ取組率",
+      "role": "context"
     }
   ],
   "keywords": [

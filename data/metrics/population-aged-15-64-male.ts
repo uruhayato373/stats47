@@ -9,12 +9,20 @@ export const populationAged1564Male: MetricConfig = {
   "category": "population",
   "source": {
     "kind": "estat",
+    "statsDataId": "0000010101",
+    "cdCat01": "A130201",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
+    "kind": "estat",
     "statsDataId": "0000020201",
     "cdCat01": "A130201",
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {

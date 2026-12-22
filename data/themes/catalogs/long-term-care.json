@@ -96,6 +96,182 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "special-nursing-home-residents",
+      "shortLabel": "介護老人福祉施設の在所者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J230125」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "特別養護老人ホームに入っている人の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "special-nursing-home-staff",
+      "shortLabel": "介護老人福祉施設の従事者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J230126」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "特別養護老人ホームを支える職員の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "geriatric-health-facility-residents",
+      "shortLabel": "介護老人保健施設の在所者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「I5503」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "在宅復帰を目指す施設に入っている人の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "geriatric-health-facility-staff",
+      "shortLabel": "介護老人保健施設の従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「I5509」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "介護老人保健施設を支える常勤の職員の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "care-home-yogo-staff",
+      "shortLabel": "養護老人ホームの従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J230115」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "養護老人ホームを支える常勤の職員の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "low-cost-care-home-staff",
+      "shortLabel": "軽費老人ホームの従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J230135」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "軽費老人ホームを支える常勤の職員の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "paid-nursing-home-staff",
+      "shortLabel": "有料老人ホームの従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J230225」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "有料老人ホームを支える常勤の職員の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "special-nursing-home-capacity",
+      "shortLabel": "特別養護老人ホーム定員",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "介護老人福祉施設が受け入れられる人数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "geriatric-health-facility-capacity",
+      "shortLabel": "介護老人保健施設の定員",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "在宅復帰を支える介護老人保健施設が受け入れられる人数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "paid-nursing-home-capacity-per-1000-65plus",
+      "shortLabel": "有料老人ホームの定員率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "65歳以上人口に対する有料老人ホームの受け入れ枠が分かる。"
+      }
+    },
+    {
+      "rankingKey": "home-visit-care-office-count",
+      "shortLabel": "訪問介護事業所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自宅で介護を受けるための事業所がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "home-visit-nursing-station-count",
+      "shortLabel": "訪問看護ステーション数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自宅で看護を受けるための拠点がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "day-service-capacity",
+      "shortLabel": "通所介護の定員数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "日中に通って介護を受けられる人数の枠が分かる。"
+      }
+    },
+    {
+      "rankingKey": "short-stay-care-capacity",
+      "shortLabel": "短期入所の定員数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "短期間の泊まりで介護を受けられる人数の枠が分かる。"
+      }
+    },
+    {
+      "rankingKey": "elderly-care-employment-rate",
+      "shortLabel": "介護をしている人の就業率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "就業構造基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004008584",
+        "surveyedAt": "2026-12-22",
+        "rationale": "家族の介護をしている人のうち仕事をしている人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "nursing-care-consumption-expenditure",
+      "shortLabel": "介護サービスの支出額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が介護サービスにいくら支出しているかが分かる。"
+      }
     }
   ],
   "charts": [],

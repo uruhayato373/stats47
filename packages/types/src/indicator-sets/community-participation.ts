@@ -49,6 +49,31 @@ export const COMMUNITY_PARTICIPATION_SET: IndicatorSet = {
       "rankingKey": "voter-turnout-pref-assembly",
       "shortLabel": "都道府県議会議員選挙投票率",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "voter-turnout-house-single",
+      "shortLabel": "衆院選(小選挙区)投票率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "voter-turnout-council-district",
+      "shortLabel": "参院選(選挙区)投票率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "voter-turnout-city-assembly",
+      "shortLabel": "市区町村議選の投票率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "welfare-commissioner-count-per-100k",
+      "shortLabel": "民生委員数(人口当たり)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hobby-leisure-annual-participation-rate",
+      "shortLabel": "趣味・娯楽の行動者率",
+      "role": "context"
     }
   ],
   "keywords": [

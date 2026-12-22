@@ -134,6 +134,72 @@
         "surveyedAt": "2026-09-09",
         "rationale": "外国人を雇用する事業所数を既存テーマの独立章へ追加する。"
       }
+    },
+    {
+      "rankingKey": "foreign-resident-population",
+      "shortLabel": "住民基本台帳の外国人数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "国勢調査の間の年も含めて、外国人住民の数の推移が分かる。"
+      }
+    },
+    {
+      "rankingKey": "resident-foreigner-asia",
+      "shortLabel": "在留外国人(アジア)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "在留外国人のうちアジア出身者の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "resident-foreigner-europe",
+      "shortLabel": "在留外国人(欧州)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "在留外国人のうちヨーロッパ出身者の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "resident-foreigner-south-america",
+      "shortLabel": "在留外国人(南米)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "在留外国人のうち南アメリカ出身者の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "arrivals-from-abroad",
+      "shortLabel": "国外からの転入者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003423029",
+        "surveyedAt": "2026-12-22",
+        "rationale": "1年間に国外から来て住民になった人の数が、住んでいる人の数と分けて分かる。"
+      }
+    },
+    {
+      "rankingKey": "departures-abroad",
+      "shortLabel": "国外への転出者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003423029",
+        "surveyedAt": "2026-12-22",
+        "rationale": "1年間に国外へ出た人の数が分かり、転入と並べて見られる。"
+      }
     }
   ],
   "charts": [

@@ -44,6 +44,16 @@ export const GEOGRAPHIC_ACCESS_SET: IndicatorSet = {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "gas-station-count",
+      "shortLabel": "給油所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "main-household-ratio-main-earner-employee-commute-90min",
+      "shortLabel": "通勤90分以上の世帯割合",
+      "role": "context"
     }
   ],
   "keywords": [

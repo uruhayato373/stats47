@@ -109,6 +109,21 @@ export const ROADS_SET: IndicatorSet = {
       "rankingKey": "road-general-prefectural-length",
       "shortLabel": "道路実延長（一般都道府県道）（一般都道府県道のみ）",
       "role": "context"
+    },
+    {
+      "rankingKey": "road-traffic-congestion",
+      "shortLabel": "一般道路の混雑度",
+      "role": "context"
+    },
+    {
+      "rankingKey": "road-peak-travel-speed",
+      "shortLabel": "混雑時の旅行速度",
+      "role": "context"
+    },
+    {
+      "rankingKey": "road-bridge-expenses-prefecture",
+      "shortLabel": "道路橋りょう費",
+      "role": "context"
     }
   ],
   "keywords": [

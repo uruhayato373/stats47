@@ -341,6 +341,61 @@
         "surveyedAt": "2026-12-12",
         "rationale": "結婚と出産の年齢の章で、初婚年齢(妻)と並べて出産の時期の変化を示す。"
       }
+    },
+    {
+      "rankingKey": "unmarried-ratio-male-30-34",
+      "shortLabel": "30代前半男性の未婚割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+        "surveyedAt": "2026-12-22",
+        "rationale": "30〜34歳の男性のうち結婚していない人がどれくらいいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "unmarried-ratio-female-30-34",
+      "shortLabel": "30代前半女性の未婚割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+        "surveyedAt": "2026-12-22",
+        "rationale": "30〜34歳の女性のうち結婚していない人がどれくらいいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-husband",
+      "shortLabel": "初婚年齢(夫)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "人口動態統計（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "掲載済みの妻の初婚年齢と並べて、夫が初めて結婚する年齢の推移が分かる。"
+      }
+    },
+    {
+      "rankingKey": "divorced-ratio-male-age-40-49",
+      "shortLabel": "離別した人の割合（40代男性）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+        "surveyedAt": "2026-12-22",
+        "rationale": "40代で離別した人の割合が、未婚の割合と分けて分かる。"
+      }
+    },
+    {
+      "rankingKey": "elderly-single-households-in-dwellings-age-65plus",
+      "shortLabel": "住宅に住む高齢単身世帯数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "一人で暮らす65歳以上の世帯が何世帯あるかが分かる。"
+      }
     }
   ],
   "charts": [

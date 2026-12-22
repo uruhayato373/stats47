@@ -42,6 +42,18 @@ export const houseworkAvgTimeFemale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "housework-avg-time-female-employed",
+        "label": "有業者",
+      },
+      {
+        "type": "series",
+        "metric": "housework-avg-time-female-nonworking",
+        "label": "無業者",
+      },
+    ],
   },
   "isActive": true,
 };

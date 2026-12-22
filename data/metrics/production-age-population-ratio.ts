@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const productionAgePopulationRatio: MetricConfig = {
   "key": "production-age-population-ratio",
   "title": "15～64歳人口割合",
+  "subtitle": "男女計",
   "note": "2025年は令和7年国勢調査の原数値（年齢「不詳」を除いて算出）で、2020年以前の国勢調査年と同じ定義です。報道で使われる不詳補完値とは小数点以下が異なります。",
   "unit": "％",
   "category": "population",
@@ -50,6 +51,18 @@ export const productionAgePopulationRatio: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "production-age-population-ratio-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "production-age-population-ratio-female",
+        "label": "女性",
+      },
+    ],
   },
   "isActive": true,
 };

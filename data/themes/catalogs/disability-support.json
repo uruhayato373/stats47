@@ -82,6 +82,39 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "mental-disability-certificates-issued",
+      "shortLabel": "精神障害者手帳の交付件数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "身体障害者手帳だけでは分からない精神障害の手帳交付の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "intellectual-disability-certificates-issued",
+      "shortLabel": "療育手帳の交付数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "知的障害のある人への手帳交付の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "disability-support-facility-count",
+      "shortLabel": "障害者支援施設等数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "現行の制度区分で支援施設がどれだけあるかが分かる。"
+      }
     }
   ],
   "charts": [],

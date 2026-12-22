@@ -222,6 +222,94 @@
         "surveyedAt": "2026-09-09",
         "rationale": "女性所定内給与額を既存テーマの独立章へ追加する。"
       }
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-university-male",
+      "shortLabel": "大卒男性の新卒賃金",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新規大卒の男性の所定内給与額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-university-female",
+      "shortLabel": "大卒女性の新卒賃金",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新規大卒の女性の所定内給与額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-male",
+      "shortLabel": "高卒男性の新卒賃金",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新規高卒の男性の所定内給与額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-female",
+      "shortLabel": "高卒女性の新卒賃金",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010206",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新規高卒の女性の所定内給与額が分かる。"
+      }
+    },
+    {
+      "rankingKey": "medical-welfare-industry-annual-income",
+      "shortLabel": "医療・福祉の平均年収",
+      "role": "context",
+      "selection": {
+        "proposedBy": "賃金構造基本統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003426933",
+        "surveyedAt": "2026-12-22",
+        "rationale": "産業別の賃金として、医療・福祉で働く人の年収が分かる。"
+      }
+    },
+    {
+      "rankingKey": "scheduled-working-hours-male",
+      "shortLabel": "所定内の労働時間（男性）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+        "surveyedAt": "2026-12-22",
+        "rationale": "賃金と合わせて見る、決められた労働時間の長さが分かる。"
+      }
+    },
+    {
+      "rankingKey": "professional-technical-worker-rate",
+      "shortLabel": "専門的・技術的職業に就く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003410411",
+        "surveyedAt": "2026-12-22",
+        "rationale": "賃金の背景にある職業の構成が分かる。"
+      }
+    },
+    {
+      "rankingKey": "clerical-worker-rate",
+      "shortLabel": "事務の仕事に就く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003410411",
+        "surveyedAt": "2026-12-22",
+        "rationale": "賃金の背景にある職業の構成が分かる。"
+      }
     }
   ],
   "charts": [],

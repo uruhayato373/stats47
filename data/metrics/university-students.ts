@@ -47,7 +47,17 @@ export const universityStudents: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "university-students-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "university-students-female",
+        "label": "女性",
+      },
     ]
   }
 };

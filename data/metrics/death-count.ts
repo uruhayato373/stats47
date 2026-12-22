@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const deathCount: MetricConfig = {
   "key": "death-count",
   "title": "死亡数",
+  "subtitle": "総数",
   "description": "人口動態統計で把握した、1年間に死亡した人の数です。",
   "unit": "人",
   "category": "socialsecurity",
@@ -44,6 +45,36 @@ export const deathCount: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
+      },
+      {
+        "type": "series",
+        "metric": "death-count-age-0-4",
+        "label": "0〜4歳",
+      },
+      {
+        "type": "series",
+        "metric": "death-count-age-65plus",
+        "label": "65歳以上",
+      },
+      {
+        "type": "series",
+        "metric": "death-count-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "death-count-male-age-65plus",
+        "label": "男性・65歳以上",
+      },
+      {
+        "type": "series",
+        "metric": "death-count-female",
+        "label": "女性",
+      },
+      {
+        "type": "series",
+        "metric": "death-count-female-age-65plus",
+        "label": "女性・65歳以上",
       },
     ],
   },

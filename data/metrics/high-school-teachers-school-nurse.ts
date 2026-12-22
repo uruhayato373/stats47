@@ -47,7 +47,12 @@ export const highSchoolTeachersSchoolNurse: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "high-school-teachers-school-nurse-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -129,6 +129,31 @@ export const AGING_SOCIETY_SET: IndicatorSet = {
       "rankingKey": "mothers-age-at-first-birth",
       "shortLabel": "第1子出生時の母の平均年齢",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "unmarried-ratio-male-30-34",
+      "shortLabel": "30代前半男性の未婚割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "unmarried-ratio-female-30-34",
+      "shortLabel": "30代前半女性の未婚割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-husband",
+      "shortLabel": "初婚年齢(夫)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "divorced-ratio-male-age-40-49",
+      "shortLabel": "離別した人の割合（40代男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "elderly-single-households-in-dwellings-age-65plus",
+      "shortLabel": "住宅に住む高齢単身世帯数",
+      "role": "context"
     }
   ],
   "keywords": [

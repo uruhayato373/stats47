@@ -119,6 +119,11 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
       "rankingKey": "convenience-store-count-per-100k",
       "shortLabel": "コンビニエンスストア数（人口10万人当たり）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "pachinko-shop-density-per-10k",
+      "shortLabel": "パチンコ店舗数(人口当たり)",
+      "role": "context"
     }
   ],
   "keywords": [

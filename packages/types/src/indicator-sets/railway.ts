@@ -49,6 +49,11 @@ export const RAILWAY_SET: IndicatorSet = {
       "rankingKey": "train-fare-consumption-expenditure",
       "shortLabel": "鉄道運賃",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "train-student-pass-consumption-expenditure",
+      "shortLabel": "鉄道の通学定期代の支出",
+      "role": "context"
     }
   ],
   "keywords": [

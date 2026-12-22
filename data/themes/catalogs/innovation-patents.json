@@ -74,6 +74,17 @@
         "surveyedAt": "2026-09-09",
         "rationale": "商標登録件数を都道府県別の実値として比較する。"
       }
+    },
+    {
+      "rankingKey": "patent-attorney-count",
+      "shortLabel": "弁理士の人数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "特許行政年次報告書（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003398465",
+        "surveyedAt": "2026-12-22",
+        "rationale": "特許の手続を担う専門家がどこにいるかが分かる。"
+      }
     }
   ],
   "charts": [],

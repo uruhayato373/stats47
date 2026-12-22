@@ -589,16 +589,16 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "日曜休診フラグがすべて0の診療所数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "日曜休診フラグ6項目がすべて0の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.476472〜51.056026施設/10万人。0が診療時間の存在を示す定義資料と施設別の日曜診療時間の照合がなく、空欄と0は区別して日曜診療の判断をblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",
       "verification": {
         "tableSha256": "318bb116fb04dc9a03af903e0ca9e0ad05e50c1b8cea39de21d1866c56a65468",
@@ -644,16 +644,16 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
+      "status": "rejected",
       "title": "日曜休診フラグがすべて0の診療所数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "日曜休診フラグ6項目がすべて0の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.476472〜51.056026施設/10万人。0が診療時間の存在を示す定義資料と施設別の日曜診療時間の照合がなく、空欄と0は区別して日曜診療の判断をblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",
       "target": "healthcare",
       "verification": {
@@ -700,16 +700,16 @@
         "timeAggregation": "none"
       },
       "channel": "area",
-      "status": "blocked",
+      "status": "rejected",
       "title": "日曜休診フラグがすべて0の診療所数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "日曜休診フラグ6項目がすべて0の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.476472〜51.056026施設/10万人。0が診療時間の存在を示す定義資料と施設別の日曜診療時間の照合がなく、空欄と0は区別して日曜診療の判断をblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",
       "target": "education-facility",
       "verification": {
@@ -741,16 +741,16 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
-      "title": "日曜営業薬局数（人口10万人当たり）",
+      "status": "planned",
+      "title": "日曜に開店時間を登録している薬局数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "営業日（日）=1の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.179213〜5.969269施設/10万人。追加資料に薬局票の0・1・空欄の公式定義および定期週・営業時間との対応がなく、空欄を営業に含めず定義資料との照合までblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で営業日（日曜）は0が閉店・1が開店。原本61,398件で1の4,350件は全件に日曜の開店時間があり、0と空欄は全件に無い。空欄1,101件は不明として数えず、注記に書く。分母は2025年の総人口で1年の差がある。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本61,398件の照合",
       "denominator": "total-population",
       "verification": {
         "tableSha256": "a02e60ae7c1a18e8307101eb74f8fa02fbe2a97efcd4231cba6ba526b6555d7a",
@@ -760,7 +760,8 @@
         "max": 5.969268558764704,
         "denominatorTime": "2025",
         "denominatorSha256": "c2b7682fd0fd7f511d468ebe6a5a1e8e82fcf22101676ad84618cb101e4ad521"
-      }
+      },
+      "metricKey": "pharmacy-sunday-opening-registered-per-100k"
     },
     {
       "datasetId": "mhlw-medical-pharmacies",
@@ -781,16 +782,16 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
-      "title": "日曜営業薬局数（人口10万人当たり）",
+      "status": "planned",
+      "title": "日曜に開店時間を登録している薬局数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "営業日（日）=1の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.179213〜5.969269施設/10万人。追加資料に薬局票の0・1・空欄の公式定義および定期週・営業時間との対応がなく、空欄を営業に含めず定義資料との照合までblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で営業日（日曜）は0が閉店・1が開店。原本61,398件で1の4,350件は全件に日曜の開店時間があり、0と空欄は全件に無い。空欄1,101件は不明として数えず、注記に書く。分母は2025年の総人口で1年の差がある。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本61,398件の照合",
       "denominator": "total-population",
       "target": "healthcare",
       "verification": {
@@ -801,7 +802,8 @@
         "max": 5.969268558764704,
         "denominatorTime": "2025",
         "denominatorSha256": "c2b7682fd0fd7f511d468ebe6a5a1e8e82fcf22101676ad84618cb101e4ad521"
-      }
+      },
+      "metricKey": "pharmacy-sunday-opening-registered-per-100k"
     },
     {
       "datasetId": "mhlw-medical-pharmacies",
@@ -822,16 +824,16 @@
         "timeAggregation": "none"
       },
       "channel": "area",
-      "status": "blocked",
-      "title": "日曜営業薬局数（人口10万人当たり）",
+      "status": "planned",
+      "title": "日曜に開店時間を登録している薬局数（人口10万人当たり）",
       "unit": "施設/10万人",
       "aggregation": {
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "営業日（日）=1の施設を集計し、分母は最寄りの2025年総人口（分子2026年との差1年、47地域の分母欠落0）で47県の率は1.179213〜5.969269施設/10万人。追加資料に薬局票の0・1・空欄の公式定義および定期週・営業時間との対応がなく、空欄を営業に含めず定義資料との照合までblockedに保つ。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で営業日（日曜）は0が閉店・1が開店。原本61,398件で1の4,350件は全件に日曜の開店時間があり、0と空欄は全件に無い。空欄1,101件は不明として数えず、注記に書く。分母は2025年の総人口で1年の差がある。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 公式の項目定義と原本61,398件の照合",
       "denominator": "total-population",
       "target": "education-facility",
       "verification": {
@@ -842,7 +844,8 @@
         "max": 5.969268558764704,
         "denominatorTime": "2025",
         "denominatorSha256": "c2b7682fd0fd7f511d468ebe6a5a1e8e82fcf22101676ad84618cb101e4ad521"
-      }
+      },
+      "metricKey": "pharmacy-sunday-opening-registered-per-100k"
     },
     {
       "datasetId": "nier-gakuryoku-achievement",
@@ -1529,7 +1532,7 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "特定健診受診者のBMI25以上の割合",
       "unit": "％",
       "aggregation": {
@@ -1537,9 +1540,10 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表全7検査階層を分母に検算すると47県で26.403149〜40.290076％（分子33758〜986918人、分母124474〜3497550人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-bmi-25-plus-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "metricKey": "health-checkup-bmi-25-plus-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1570,7 +1574,7 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
+      "status": "rejected",
       "title": "特定健診受診者のBMI25以上の割合",
       "unit": "％",
       "aggregation": {
@@ -1578,10 +1582,11 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表全7検査階層を分母に検算すると47県で26.403149〜40.290076％（分子33758〜986918人、分母124474〜3497550人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
-      "target": "health-checkups"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-bmi-25-plus-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "target": "health-checkups",
+      "metricKey": "health-checkup-bmi-25-plus-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1649,7 +1654,7 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "特定健診受診者のHbA1c6.5%以上の割合",
       "unit": "％",
       "aggregation": {
@@ -1657,9 +1662,10 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表全6検査階層を分母に検算すると47県で6.110940〜9.228459％（分子4902〜183925人、分母74600〜3009766人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-hba1c-65-plus-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "metricKey": "health-checkup-hba1c-65-plus-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1689,7 +1695,7 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
+      "status": "rejected",
       "title": "特定健診受診者のHbA1c6.5%以上の割合",
       "unit": "％",
       "aggregation": {
@@ -1697,10 +1703,11 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表全6検査階層を分母に検算すると47県で6.110940〜9.228459％（分子4902〜183925人、分母74600〜3009766人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
-      "target": "health-checkups"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-hba1c-65-plus-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "target": "health-checkups",
+      "metricKey": "health-checkup-hba1c-65-plus-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1764,7 +1771,7 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "血糖を下げる薬又はインスリン注射を使っている人の割合",
       "unit": "％",
       "aggregation": {
@@ -1772,9 +1779,10 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表「はい＋いいえ」を分母に検算すると47県で4.984682〜7.920240％（分子6998〜174344人、分母124472〜3497595人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-glucose-medication-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "metricKey": "health-checkup-glucose-medication-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1802,7 +1810,7 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
+      "status": "rejected",
       "title": "血糖を下げる薬又はインスリン注射を使っている人の割合",
       "unit": "％",
       "aggregation": {
@@ -1810,10 +1818,11 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表「はい＋いいえ」を分母に検算すると47県で4.984682〜7.920240％（分子6998〜174344人、分母124472〜3497595人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
-      "target": "health-checkups"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-glucose-medication-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "target": "health-checkups",
+      "metricKey": "health-checkup-glucose-medication-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1877,7 +1886,7 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
       "unit": "％",
       "aggregation": {
@@ -1885,9 +1894,10 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表「はい＋いいえ」を分母に検算すると47県で13.365459〜19.611483％（分子18911〜493973人、分母124473〜3497589人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-lipid-medication-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "duplicateOf": "health-checkup-lipid-medication-rate"
     },
     {
       "datasetId": "ndb-open-data",
@@ -1915,7 +1925,7 @@
         "timeAggregation": "none"
       },
       "channel": "theme",
-      "status": "blocked",
+      "status": "rejected",
       "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
       "unit": "％",
       "aggregation": {
@@ -1923,10 +1933,11 @@
         "scale": 100,
         "denominatorTime": "2021"
       },
-      "reason": "2021年度・男女計の同表「はい＋いいえ」を分母に検算すると47県で13.365459〜19.611483％（分子18911〜493973人、分母124473〜3497589人）。同母集団の分母指標キーが未登録で、今回追加の総人口・医療施設・事故の観測値では代用できず、既存2023年度系列より古いためblockedを維持する。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
-      "target": "health-checkups"
+      "reason": "この候補は第9回（2021年度）の表なので使わない。同じ内容を第11回（2023年度）の表から health-checkup-lipid-medication-rate として実装した（分母は同じ表の回答者又は受診者の合計で、別の分母指標は要らない）。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 第11回NDB原本の47県照合",
+      "target": "health-checkups",
+      "duplicateOf": "health-checkup-lipid-medication-rate"
     },
     {
       "datasetId": "npa-traffic-accident-opendata",
@@ -1971,9 +1982,9 @@
       "aggregation": {
         "type": "identity"
       },
-      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.999073、新/旧中央値=0.994220（旧0除外0件）、最大絶対差=1105.000000件（40000: 18473→17368.000000）、最大相対差=15.3257％（46000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.999073、新/旧中央値=0.994220（旧0除外0件）、最大絶対差=1105.000000件（40000: 18473→17368.000000）、最大相対差=15.3257％（46000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない。2026-12-22 の再調査: 県は既存の系列（社会・人口統計体系、2024年まで）より1年新しいだけなので、2025年の収録を待つ案を推す。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "duplicateOf": "traffic-accident-count",
       "verification": {
         "tableSha256": "9de6f73a80843601847f588db2dcd9d5a5cac2bce86a35275bccab617974c8e2",
@@ -2027,9 +2038,9 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.989602、新/旧中央値=1.008688（旧0除外0件）、最大絶対差=30.085128件/10万人（41000: 332.9→302.814872）、最大相対差=16.1402％（03000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、47地域の分母欠落0）。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.989602、新/旧中央値=1.008688（旧0除外0件）、最大絶対差=30.085128件/10万人（41000: 332.9→302.814872）、最大相対差=16.1402％（03000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、47地域の分母欠落0）。2026-12-22 の再調査: 県は既存の系列（社会・人口統計体系、2024年まで）より1年新しいだけなので、2025年の収録を待つ案を推す。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "denominator": "total-population",
       "duplicateOf": "traffic-accident-count-per-population",
       "verification": {
@@ -2085,9 +2096,9 @@
       "aggregation": {
         "type": "identity"
       },
-      "reason": "差し替え候補: 既存最新 2009 → 新 2025、16年差、同地域1809件でr=0.936177、新/旧中央値=0.344828（旧0除外6件）、最大絶対差=4030.000000件（37201: 5462→1432.000000）、最大相対差=350.0000％（13363）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ14・旧のみ90地域は比較から除外し、無記録を0補完しない。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2009 → 新 2025、16年差、同地域1809件でr=0.936177、新/旧中央値=0.344828（旧0除外6件）、最大絶対差=4030.000000件（37201: 5462→1432.000000）、最大相対差=350.0000％（13363）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ14・旧のみ90地域は比較から除外し、無記録を0補完しない。2026-12-22 の再調査: 市区町村は既存の最新が件数2009年・率2005年で大きく新しくなるが、出典が変わり値がつながらないので、別の系列として足すかをオーナーが決める。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "duplicateOf": "traffic-accident-count",
       "verification": {
         "tableSha256": "9de6f73a80843601847f588db2dcd9d5a5cac2bce86a35275bccab617974c8e2",
@@ -2141,9 +2152,9 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "差し替え候補: 既存最新 2005 → 新 2025、20年差、同地域1784件でr=0.673781、新/旧中央値=0.310270（旧0除外1件）、最大絶対差=3653.866818件/10万人（13101: 4550.2→896.333182）、最大相対差=330.9416％（43425）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ39・旧のみ90地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、1823地域の分母欠落0）。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2005 → 新 2025、20年差、同地域1784件でr=0.673781、新/旧中央値=0.310270（旧0除外1件）、最大絶対差=3653.866818件/10万人（13101: 4550.2→896.333182）、最大相対差=330.9416％（43425）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ39・旧のみ90地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、1823地域の分母欠落0）。2026-12-22 の再調査: 市区町村は既存の最新が件数2009年・率2005年で大きく新しくなるが、出典が変わり値がつながらないので、別の系列として足すかをオーナーが決める。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "denominator": "total-population",
       "duplicateOf": "traffic-accident-count-per-population",
       "verification": {
@@ -2253,9 +2264,9 @@
       "aggregation": {
         "type": "identity"
       },
-      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.999073、新/旧中央値=0.994220（旧0除外0件）、最大絶対差=1105.000000件（40000: 18473→17368.000000）、最大相対差=15.3257％（46000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.999073、新/旧中央値=0.994220（旧0除外0件）、最大絶対差=1105.000000件（40000: 18473→17368.000000）、最大相対差=15.3257％（46000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない。2026-12-22 の再調査: 県は既存の系列（社会・人口統計体系、2024年まで）より1年新しいだけなので、2025年の収録を待つ案を推す。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "duplicateOf": "traffic-accident-count",
       "verification": {
         "tableSha256": "e8a15f080ed2c22ee868b45112b998e4679e2877070978f1cb5c81c1b276ea6f",
@@ -2363,9 +2374,9 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.989602、新/旧中央値=1.008688（旧0除外0件）、最大絶対差=30.085128件/10万人（41000: 332.9→302.814872）、最大相対差=16.1402％（03000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、47地域の分母欠落0）。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2024 → 新 2025、1年差、同地域47件でr=0.989602、新/旧中央値=1.008688（旧0除外0件）、最大絶対差=30.085128件/10万人（41000: 332.9→302.814872）、最大相対差=16.1402％（03000）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ0・旧のみ0地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、47地域の分母欠落0）。2026-12-22 の再調査: 県は既存の系列（社会・人口統計体系、2024年まで）より1年新しいだけなので、2025年の収録を待つ案を推す。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "denominator": "total-population",
       "duplicateOf": "traffic-accident-count-per-population",
       "verification": {
@@ -2475,9 +2486,9 @@
       "aggregation": {
         "type": "identity"
       },
-      "reason": "差し替え候補: 既存最新 2009 → 新 2025、16年差、同地域1809件でr=0.936177、新/旧中央値=0.344828（旧0除外6件）、最大絶対差=4030.000000件（37201: 5462→1432.000000）、最大相対差=350.0000％（13363）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ14・旧のみ90地域は比較から除外し、無記録を0補完しない。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2009 → 新 2025、16年差、同地域1809件でr=0.936177、新/旧中央値=0.344828（旧0除外6件）、最大絶対差=4030.000000件（37201: 5462→1432.000000）、最大相対差=350.0000％（13363）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ14・旧のみ90地域は比較から除外し、無記録を0補完しない。2026-12-22 の再調査: 市区町村は既存の最新が件数2009年・率2005年で大きく新しくなるが、出典が変わり値がつながらないので、別の系列として足すかをオーナーが決める。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "duplicateOf": "traffic-accident-count",
       "verification": {
         "tableSha256": "e8a15f080ed2c22ee868b45112b998e4679e2877070978f1cb5c81c1b276ea6f",
@@ -2585,9 +2596,9 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "差し替え候補: 既存最新 2005 → 新 2025、20年差、同地域1784件でr=0.673781、新/旧中央値=0.310270（旧0除外1件）、最大絶対差=3653.866818件/10万人（13101: 4550.2→896.333182）、最大相対差=330.9416％（43425）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ39・旧のみ90地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、1823地域の分母欠落0）。",
-      "decidedAt": "2026-11-15",
-      "decidedBy": "codex / offline normalized tables, published observations and definition documents reassessment",
+      "reason": "差し替え候補: 既存最新 2005 → 新 2025、20年差、同地域1784件でr=0.673781、新/旧中央値=0.310270（旧0除外1件）、最大絶対差=3653.866818件/10万人（13101: 4550.2→896.333182）、最大相対差=330.9416％（43425）。本票は死亡・負傷事故（事故内容1・2、定義: https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/codebook_2025.xlsx）で既存の人身事故件数と一致し、状況別・当事者別の集計は全地域で一致（全国287023件）するため公開系列の差し替え判断までblockedを維持し、新のみ39・旧のみ90地域は比較から除外し、無記録を0補完しない、分母は最寄りの2025年総人口（分子2025年との差0年、1823地域の分母欠落0）。2026-12-22 の再調査: 市区町村は既存の最新が件数2009年・率2005年で大きく新しくなるが、出典が変わり値がつながらないので、別の系列として足すかをオーナーが決める。",
+      "decidedAt": "2026-12-22",
+      "decidedBy": "claude / 既存系列との年次の照合",
       "denominator": "total-population",
       "duplicateOf": "traffic-accident-count-per-population",
       "verification": {

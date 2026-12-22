@@ -35,5 +35,7 @@ export const gasStationCountPer100km: MetricConfig = {
   "calculation": {
     "isCalculated": false,
   },
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "分子の給油所数は資源エネルギー庁が揮発油販売業者の登録の記録を集計した行政業務の資料で、統計調査を原典としないため",
   "isActive": true,
 };

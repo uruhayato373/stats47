@@ -38,3 +38,33 @@ export function fillMissingTimeFromSurveyDate<T extends { "@time"?: string }>(
   }
   return values;
 }
+
+/**
+ * 時間軸のコードが年でない表 (国民生活基礎調査の `15` = `2022年(令和4年)`) を、時間軸の**名称**の年に直す。
+ *
+ * コードの先頭 4 桁を年と読む通常経路では、短い通し番号の行が年の範囲外として全部落ちる。
+ * 名称からも年を読めなければ推測せず throw する。
+ */
+export function resolveSerialTimeCodes<T extends { "@time"?: string }>(
+  values: T[],
+  classObj: unknown,
+  statsDataId: string,
+): T[] {
+  const isSerial = (code: string | undefined) => code !== undefined && !/^\d{4}/.test(code);
+  if (!values.some((v) => isSerial(v["@time"]))) return values;
+
+  const asArray = (x: unknown) => (Array.isArray(x) ? x : x ? [x] : []) as Record<string, unknown>[];
+  const time = asArray(classObj).find((axis) => axis["@id"] === "time");
+  const nameOf = new Map(asArray(time?.CLASS).map((c) => [String(c["@code"]), String(c["@name"])]));
+
+  for (const v of values) {
+    const code = v["@time"];
+    if (code === undefined || !isSerial(code)) continue;
+    const year = nameOf.get(code)?.match(/^(\d{4})年/)?.[1];
+    if (!year) {
+      throw new Error(`時間コード ${code} の名称から年を決められません (statsDataId=${statsDataId})`);
+    }
+    v["@time"] = `${year}000000`;
+  }
+  return values;
+}

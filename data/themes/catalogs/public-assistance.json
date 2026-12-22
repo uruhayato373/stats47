@@ -54,6 +54,149 @@
         "surveyedAt": "2026-09-09",
         "rationale": "保護施設定員数（被保護実人員千人当たり）を都道府県別の実値として比較する。"
       }
+    },
+    {
+      "rankingKey": "protective-facility-capacity",
+      "shortLabel": "保護施設の定員数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2203」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などの受け入れの規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "protective-facility-residents",
+      "shortLabel": "保護施設の在所者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2206」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などに入っている人の規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "protective-facility-staff",
+      "shortLabel": "保護施設の従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2212」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などを支える常勤の職員の規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "elderly-on-public-assistance-per-1000-65plus",
+      "shortLabel": "高齢の被保護者の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "65歳以上人口のうち生活保護を受けている人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-medical-beneficiaries-per-1000",
+      "shortLabel": "医療扶助を受ける人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護のうち医療の扶助を受けている人の人口当たりの水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-nursing-beneficiaries-per-1000",
+      "shortLabel": "介護扶助を受ける人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護のうち介護の扶助を受けている人の人口当たりの水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-housing-beneficiaries-per-1000",
+      "shortLabel": "住宅扶助を受ける人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護のうち住まいの扶助を受けている人の人口当たりの水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-education-beneficiaries-per-1000",
+      "shortLabel": "教育扶助を受ける人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護のうち子どもの教育の扶助を受けている人の人口当たりの水準が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-actual-households-sick-disabled",
+      "shortLabel": "傷病・障害の被保護世帯数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護を受ける世帯のうち、傷病や障害のある世帯の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-started-households",
+      "shortLabel": "保護開始世帯数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "新たに生活保護を受け始めた世帯の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "welfare-office-public-assistance-applications-per-1000-households",
+      "shortLabel": "生活保護の申請件数の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "保護を受けている世帯の数に対して、申請がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "public-assistance-expenditure-ratio-pref-finance",
+      "shortLabel": "生活保護費の歳出割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010204",
+        "surveyedAt": "2026-12-22",
+        "rationale": "都道府県の歳出のうち生活保護に使う割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "elderly-public-assistance-recipients-age-65plus",
+      "shortLabel": "生活保護を受ける高齢者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生活保護を受けている人のうち65歳以上の人数が分かる。"
+      }
     }
   ],
   "charts": [],

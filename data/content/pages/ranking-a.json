@@ -762,6 +762,14 @@
       "published": true
     },
     {
+      "id": "ranking:ambulance-vehicle-count",
+      "kind": "ranking",
+      "key": "ambulance-vehicle-count",
+      "title": "救急自動車数",
+      "href": "/ranking/ambulance-vehicle-count",
+      "published": true
+    },
+    {
       "id": "ranking:amusement-industry-employees",
       "kind": "ranking",
       "key": "amusement-industry-employees",
@@ -1240,6 +1248,22 @@
       "title": "面積割合",
       "href": "/ranking/area-ratio-of-total",
       "published": true
+    },
+    {
+      "id": "ranking:arrivals-from-abroad",
+      "kind": "ranking",
+      "key": "arrivals-from-abroad",
+      "title": "国外からの転入者数",
+      "href": "/ranking/arrivals-from-abroad",
+      "published": true
+    },
+    {
+      "id": "ranking:arrivals-from-abroad-foreign",
+      "kind": "ranking",
+      "key": "arrivals-from-abroad-foreign",
+      "title": "国外からの転入者数",
+      "href": "/ranking/arrivals-from-abroad-foreign",
+      "published": false
     },
     {
       "id": "ranking:art-museum-count",
@@ -2178,12 +2202,28 @@
       "published": true
     },
     {
+      "id": "ranking:births-female",
+      "kind": "ranking",
+      "key": "births-female",
+      "title": "出生数",
+      "href": "/ranking/births-female",
+      "published": false
+    },
+    {
       "id": "ranking:births-first-child",
       "kind": "ranking",
       "key": "births-first-child",
       "title": "第1子の出生数",
       "href": "/ranking/births-first-child",
       "published": true
+    },
+    {
+      "id": "ranking:births-male",
+      "kind": "ranking",
+      "key": "births-male",
+      "title": "出生数",
+      "href": "/ranking/births-male",
+      "published": false
     },
     {
       "id": "ranking:births-mother-age25to29",
@@ -2543,6 +2583,14 @@
       "key": "breast-cancer-asr75-mortality-female",
       "title": "乳がん 75歳未満年齢調整死亡率",
       "href": "/ranking/breast-cancer-asr75-mortality-female",
+      "published": true
+    },
+    {
+      "id": "ranking:breast-cancer-screening-rate-40plus-female",
+      "kind": "ranking",
+      "key": "breast-cancer-screening-rate-40plus-female",
+      "title": "乳がん検診を受けた人の割合",
+      "href": "/ranking/breast-cancer-screening-rate-40plus-female",
       "published": true
     },
     {
@@ -3042,6 +3090,14 @@
       "published": true
     },
     {
+      "id": "ranking:care-home-yogo-staff",
+      "kind": "ranking",
+      "key": "care-home-yogo-staff",
+      "title": "養護老人ホーム従事者数",
+      "href": "/ranking/care-home-yogo-staff",
+      "published": true
+    },
+    {
       "id": "ranking:care-manager-annual-income",
       "kind": "ranking",
       "key": "care-manager-annual-income",
@@ -3207,6 +3263,14 @@
       "key": "certified-childcare-center-education-cost-per-student",
       "title": "幼保連携型認定こども園教育費",
       "href": "/ranking/certified-childcare-center-education-cost-per-student",
+      "published": true
+    },
+    {
+      "id": "ranking:cervical-cancer-screening-rate-20plus-female",
+      "kind": "ranking",
+      "key": "cervical-cancer-screening-rate-20plus-female",
+      "title": "子宮頸がん検診を受けた人の割合",
+      "href": "/ranking/cervical-cancer-screening-rate-20plus-female",
       "published": true
     },
     {
@@ -3458,6 +3522,38 @@
       "published": true
     },
     {
+      "id": "ranking:childcare-avg-time-female",
+      "kind": "ranking",
+      "key": "childcare-avg-time-female",
+      "title": "育児の平均時間",
+      "href": "/ranking/childcare-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:childcare-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "childcare-avg-time-female-employed",
+      "title": "育児の平均時間",
+      "href": "/ranking/childcare-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:childcare-avg-time-female-nonworking",
+      "kind": "ranking",
+      "key": "childcare-avg-time-female-nonworking",
+      "title": "育児の平均時間",
+      "href": "/ranking/childcare-avg-time-female-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:childcare-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "childcare-avg-time-male-employed",
+      "title": "育児の平均時間",
+      "href": "/ranking/childcare-avg-time-male-employed",
+      "published": true
+    },
+    {
       "id": "ranking:childcare-employment-rate",
       "kind": "ranking",
       "key": "childcare-employment-rate",
@@ -3706,6 +3802,14 @@
       "published": true
     },
     {
+      "id": "ranking:city-and-ward-count",
+      "kind": "ranking",
+      "key": "city-and-ward-count",
+      "title": "市区数",
+      "href": "/ranking/city-and-ward-count",
+      "published": true
+    },
+    {
       "id": "ranking:city-gas-consumption-expenditure",
       "kind": "ranking",
       "key": "city-gas-consumption-expenditure",
@@ -3839,6 +3943,14 @@
       "key": "cleaning-worker-annual-income",
       "title": "清掃・廃棄物処理従事者の平均年収",
       "href": "/ranking/cleaning-worker-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:clerical-worker-rate",
+      "kind": "ranking",
+      "key": "clerical-worker-rate",
+      "title": "事務の仕事に就く人の割合",
+      "href": "/ranking/clerical-worker-rate",
       "published": true
     },
     {
@@ -4063,6 +4175,14 @@
       "key": "collected-amount",
       "title": "収納済額",
       "href": "/ranking/collected-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:colorectal-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "colorectal-cancer-screening-rate-40plus",
+      "title": "大腸がん検診を受けた人の割合",
+      "href": "/ranking/colorectal-cancer-screening-rate-40plus",
       "published": true
     },
     {
@@ -4344,6 +4464,38 @@
       "title": "社会体育施設数",
       "href": "/ranking/community-sports-facility-count-per-million",
       "published": true
+    },
+    {
+      "id": "ranking:commute-avg-time-female",
+      "kind": "ranking",
+      "key": "commute-avg-time-female",
+      "title": "通勤・通学の平均時間",
+      "href": "/ranking/commute-avg-time-female",
+      "published": false
+    },
+    {
+      "id": "ranking:commute-avg-time-female-employed",
+      "kind": "ranking",
+      "key": "commute-avg-time-female-employed",
+      "title": "通勤・通学の平均時間",
+      "href": "/ranking/commute-avg-time-female-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:commute-avg-time-male",
+      "kind": "ranking",
+      "key": "commute-avg-time-male",
+      "title": "通勤・通学の平均時間",
+      "href": "/ranking/commute-avg-time-male",
+      "published": true
+    },
+    {
+      "id": "ranking:commute-avg-time-male-employed",
+      "kind": "ranking",
+      "key": "commute-avg-time-male-employed",
+      "title": "通勤・通学の平均時間",
+      "href": "/ranking/commute-avg-time-male-employed",
+      "published": false
     },
     {
       "id": "ranking:commute-by-bicycle",
@@ -6162,6 +6314,14 @@
       "published": true
     },
     {
+      "id": "ranking:cut-flower-shipment",
+      "kind": "ranking",
+      "key": "cut-flower-shipment",
+      "title": "切り花の出荷量",
+      "href": "/ranking/cut-flower-shipment",
+      "published": true
+    },
+    {
       "id": "ranking:cut-flowers-consumption-expenditure",
       "kind": "ranking",
       "key": "cut-flowers-consumption-expenditure",
@@ -6386,6 +6546,54 @@
       "published": true
     },
     {
+      "id": "ranking:death-count-age-0-4",
+      "kind": "ranking",
+      "key": "death-count-age-0-4",
+      "title": "死亡数",
+      "href": "/ranking/death-count-age-0-4",
+      "published": false
+    },
+    {
+      "id": "ranking:death-count-age-65plus",
+      "kind": "ranking",
+      "key": "death-count-age-65plus",
+      "title": "死亡数",
+      "href": "/ranking/death-count-age-65plus",
+      "published": false
+    },
+    {
+      "id": "ranking:death-count-female",
+      "kind": "ranking",
+      "key": "death-count-female",
+      "title": "死亡数",
+      "href": "/ranking/death-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:death-count-female-age-65plus",
+      "kind": "ranking",
+      "key": "death-count-female-age-65plus",
+      "title": "死亡数",
+      "href": "/ranking/death-count-female-age-65plus",
+      "published": false
+    },
+    {
+      "id": "ranking:death-count-male",
+      "kind": "ranking",
+      "key": "death-count-male",
+      "title": "死亡数",
+      "href": "/ranking/death-count-male",
+      "published": false
+    },
+    {
+      "id": "ranking:death-count-male-age-65plus",
+      "kind": "ranking",
+      "key": "death-count-male-age-65plus",
+      "title": "死亡数",
+      "href": "/ranking/death-count-male-age-65plus",
+      "published": false
+    },
+    {
       "id": "ranking:deaths-cerebral-infarction-per-100k",
       "kind": "ranking",
       "key": "deaths-cerebral-infarction-per-100k",
@@ -6570,6 +6778,14 @@
       "published": true
     },
     {
+      "id": "ranking:deer-processed-count",
+      "kind": "ranking",
+      "key": "deer-processed-count",
+      "title": "食肉処理施設で解体したシカの頭数",
+      "href": "/ranking/deer-processed-count",
+      "published": true
+    },
+    {
       "id": "ranking:delivery-clinic-count",
       "kind": "ranking",
       "key": "delivery-clinic-count",
@@ -6616,6 +6832,22 @@
       "title": "人口集中地区人口密度",
       "href": "/ranking/densely-inhabited-district-population-density",
       "published": true
+    },
+    {
+      "id": "ranking:densely-inhabited-district-population-female",
+      "kind": "ranking",
+      "key": "densely-inhabited-district-population-female",
+      "title": "人口集中地区人口",
+      "href": "/ranking/densely-inhabited-district-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:densely-inhabited-district-population-male",
+      "kind": "ranking",
+      "key": "densely-inhabited-district-population-male",
+      "title": "人口集中地区人口",
+      "href": "/ranking/densely-inhabited-district-population-male",
+      "published": false
     },
     {
       "id": "ranking:densely-inhabited-district-population-ratio",
@@ -6834,6 +7066,14 @@
       "published": true
     },
     {
+      "id": "ranking:dental-ct-clinic-rate",
+      "kind": "ranking",
+      "key": "dental-ct-clinic-rate",
+      "title": "歯科用CTがある歯科診療所の割合",
+      "href": "/ranking/dental-ct-clinic-rate",
+      "published": true
+    },
+    {
       "id": "ranking:dental-fee-consumption-expenditure",
       "kind": "ranking",
       "key": "dental-fee-consumption-expenditure",
@@ -6882,6 +7122,14 @@
       "published": false
     },
     {
+      "id": "ranking:dental-home-visit-clinic-count",
+      "kind": "ranking",
+      "key": "dental-home-visit-clinic-count",
+      "title": "自宅への訪問診療をする歯科診療所数",
+      "href": "/ranking/dental-home-visit-clinic-count",
+      "published": true
+    },
+    {
       "id": "ranking:dental-hygienist-annual-income",
       "kind": "ranking",
       "key": "dental-hygienist-annual-income",
@@ -6903,6 +7151,14 @@
       "key": "dental-hygienist-rate",
       "title": "歯科衛生士率（人口10万対）",
       "href": "/ranking/dental-hygienist-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:dental-implant-clinic-rate",
+      "kind": "ranking",
+      "key": "dental-implant-clinic-rate",
+      "title": "インプラント手術をする歯科診療所の割合",
+      "href": "/ranking/dental-implant-clinic-rate",
       "published": true
     },
     {
@@ -7010,6 +7266,14 @@
       "published": false
     },
     {
+      "id": "ranking:department-supermarket-apparel-sales",
+      "kind": "ranking",
+      "key": "department-supermarket-apparel-sales",
+      "title": "百貨店・スーパーの衣料品の販売額",
+      "href": "/ranking/department-supermarket-apparel-sales",
+      "published": true
+    },
+    {
       "id": "ranking:department-supermarket-count",
       "kind": "ranking",
       "key": "department-supermarket-count",
@@ -7026,12 +7290,36 @@
       "published": false
     },
     {
+      "id": "ranking:department-supermarket-food-sales",
+      "kind": "ranking",
+      "key": "department-supermarket-food-sales",
+      "title": "百貨店・スーパーの飲食料品の販売額",
+      "href": "/ranking/department-supermarket-food-sales",
+      "published": true
+    },
+    {
       "id": "ranking:department-supermarket-sales",
       "kind": "ranking",
       "key": "department-supermarket-sales",
       "title": "百貨店・スーパー販売額",
       "href": "/ranking/department-supermarket-sales",
       "published": true
+    },
+    {
+      "id": "ranking:departures-abroad",
+      "kind": "ranking",
+      "key": "departures-abroad",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad",
+      "published": true
+    },
+    {
+      "id": "ranking:departures-abroad-foreign",
+      "kind": "ranking",
+      "key": "departures-abroad-foreign",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad-foreign",
+      "published": false
     },
     {
       "id": "ranking:dependent-population-index",
@@ -7466,6 +7754,326 @@
       "published": true
     },
     {
+      "id": "ranking:divorced-population-female",
+      "kind": "ranking",
+      "key": "divorced-population-female",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-15-19",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-15-19",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-20-24",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-20-24",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-25-29",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-25-29",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-30-34",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-30-34",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-35-39",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-35-39",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-40-44",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-40-44",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-40-49",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-40-49",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-45-49",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-45-49",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-50-54",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-50-54",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-50-59",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-50-59",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-55-59",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-55-59",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-60-64",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-60-64",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-65-69",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-65-69",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-70-74",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-70-74",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-75-79",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-75-79",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-80-84",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-80-84",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-female-age-85plus",
+      "kind": "ranking",
+      "key": "divorced-population-female-age-85plus",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male",
+      "kind": "ranking",
+      "key": "divorced-population-male",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male",
+      "published": true
+    },
+    {
+      "id": "ranking:divorced-population-male-age-15-19",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-15-19",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-20-24",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-20-24",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-25-29",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-25-29",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-30-34",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-30-34",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-35-39",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-35-39",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-40-44",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-40-44",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-40-49",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-40-49",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-45-49",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-45-49",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-50-54",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-50-54",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-50-59",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-50-59",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-55-59",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-55-59",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-60-64",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-60-64",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-65-69",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-65-69",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-70-74",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-70-74",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-75-79",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-75-79",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-80-84",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-80-84",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-population-male-age-85plus",
+      "kind": "ranking",
+      "key": "divorced-population-male-age-85plus",
+      "title": "離別人口",
+      "href": "/ranking/divorced-population-male-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-ratio-female-age-40-49",
+      "kind": "ranking",
+      "key": "divorced-ratio-female-age-40-49",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-female-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-ratio-female-age-50-59",
+      "kind": "ranking",
+      "key": "divorced-ratio-female-age-50-59",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-female-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:divorced-ratio-male-age-40-49",
+      "kind": "ranking",
+      "key": "divorced-ratio-male-age-40-49",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-male-age-40-49",
+      "published": true
+    },
+    {
+      "id": "ranking:divorced-ratio-male-age-50-59",
+      "kind": "ranking",
+      "key": "divorced-ratio-male-age-50-59",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-male-age-50-59",
+      "published": false
+    },
+    {
       "id": "ranking:divorces",
       "kind": "ranking",
       "key": "divorces",
@@ -7687,6 +8295,14 @@
       "key": "dried-udon-soba-consumption-quantity",
       "title": "乾うどん・そば消費量",
       "href": "/ranking/dried-udon-soba-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:drinking-3plus-days-rate-20plus",
+      "kind": "ranking",
+      "key": "drinking-3plus-days-rate-20plus",
+      "title": "週に3日以上お酒を飲む人の割合",
+      "href": "/ranking/drinking-3plus-days-rate-20plus",
       "published": true
     },
     {
@@ -8783,7 +9399,7 @@
       "key": "elderly-couple-households",
       "title": "高齢夫婦のみの世帯数",
       "href": "/ranking/elderly-couple-households",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:elderly-couple-only-household-ratio",
@@ -8816,6 +9432,22 @@
       "title": "老人デイサービスセンターまで500m未満の世帯の割合",
       "href": "/ranking/elderly-day-service-within-500m-household-ratio",
       "published": false
+    },
+    {
+      "id": "ranking:elderly-driver-training-70-74",
+      "kind": "ranking",
+      "key": "elderly-driver-training-70-74",
+      "title": "高齢者講習の受講者数",
+      "href": "/ranking/elderly-driver-training-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-driver-training-75plus",
+      "kind": "ranking",
+      "key": "elderly-driver-training-75plus",
+      "title": "高齢者講習の受講者数",
+      "href": "/ranking/elderly-driver-training-75plus",
+      "published": true
     },
     {
       "id": "ranking:elderly-equipment-dwellings",
@@ -8962,6 +9594,14 @@
       "published": false
     },
     {
+      "id": "ranking:elderly-public-assistance-recipients-age-65plus",
+      "kind": "ranking",
+      "key": "elderly-public-assistance-recipients-age-65plus",
+      "title": "生活保護被保護高齢者数",
+      "href": "/ranking/elderly-public-assistance-recipients-age-65plus",
+      "published": true
+    },
+    {
       "id": "ranking:elderly-recreation-home-count",
       "kind": "ranking",
       "key": "elderly-recreation-home-count",
@@ -8991,7 +9631,7 @@
       "key": "elderly-single-households",
       "title": "65歳以上世帯員の単独世帯数",
       "href": "/ranking/elderly-single-households",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:elderly-single-households-female",
@@ -8999,7 +9639,15 @@
       "key": "elderly-single-households-female",
       "title": "65歳以上世帯員の単独世帯数",
       "href": "/ranking/elderly-single-households-female",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:elderly-single-households-in-dwellings-age-65plus",
+      "kind": "ranking",
+      "key": "elderly-single-households-in-dwellings-age-65plus",
+      "title": "住宅に住む高齢単身世帯数",
+      "href": "/ranking/elderly-single-households-in-dwellings-age-65plus",
+      "published": true
     },
     {
       "id": "ranking:elderly-single-households-male",
@@ -9007,7 +9655,39 @@
       "key": "elderly-single-households-male",
       "title": "65歳以上世帯員の単独世帯数",
       "href": "/ranking/elderly-single-households-male",
+      "published": true
+    },
+    {
+      "id": "ranking:elderly-single-households-not-in-labor-force-female",
+      "kind": "ranking",
+      "key": "elderly-single-households-not-in-labor-force-female",
+      "title": "65歳以上の単身者世帯（非労働力人口）",
+      "href": "/ranking/elderly-single-households-not-in-labor-force-female",
       "published": false
+    },
+    {
+      "id": "ranking:elderly-single-households-not-in-labor-force-male",
+      "kind": "ranking",
+      "key": "elderly-single-households-not-in-labor-force-male",
+      "title": "65歳以上の単身者世帯（非労働力人口）",
+      "href": "/ranking/elderly-single-households-not-in-labor-force-male",
+      "published": true
+    },
+    {
+      "id": "ranking:elderly-single-households-unemployed-female",
+      "kind": "ranking",
+      "key": "elderly-single-households-unemployed-female",
+      "title": "65歳以上の単身者世帯（完全失業者数）",
+      "href": "/ranking/elderly-single-households-unemployed-female",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-single-households-unemployed-male",
+      "kind": "ranking",
+      "key": "elderly-single-households-unemployed-male",
+      "title": "65歳以上の単身者世帯（完全失業者数）",
+      "href": "/ranking/elderly-single-households-unemployed-male",
+      "published": true
     },
     {
       "id": "ranking:elderly-single-person-households",
@@ -9144,6 +9824,22 @@
       "title": "小学校児童数",
       "href": "/ranking/elementary-school-children-count",
       "published": true
+    },
+    {
+      "id": "ranking:elementary-school-children-count-female",
+      "kind": "ranking",
+      "key": "elementary-school-children-count-female",
+      "title": "小学校児童数",
+      "href": "/ranking/elementary-school-children-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:elementary-school-children-count-male",
+      "kind": "ranking",
+      "key": "elementary-school-children-count-male",
+      "title": "小学校児童数",
+      "href": "/ranking/elementary-school-children-count-male",
+      "published": false
     },
     {
       "id": "ranking:elementary-school-classes",
@@ -9410,6 +10106,22 @@
       "published": true
     },
     {
+      "id": "ranking:elementary-school-teachers-female",
+      "kind": "ranking",
+      "key": "elementary-school-teachers-female",
+      "title": "小学校教員数",
+      "href": "/ranking/elementary-school-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:elementary-school-teachers-male",
+      "kind": "ranking",
+      "key": "elementary-school-teachers-male",
+      "title": "小学校教員数",
+      "href": "/ranking/elementary-school-teachers-male",
+      "published": false
+    },
+    {
       "id": "ranking:elementary-school-teachers-ratio-female",
       "kind": "ranking",
       "key": "elementary-school-teachers-ratio-female",
@@ -9424,6 +10136,14 @@
       "title": "小学校教員数",
       "href": "/ranking/elementary-school-teachers-school-nurse",
       "published": true
+    },
+    {
+      "id": "ranking:elementary-school-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "elementary-school-teachers-school-nurse-female",
+      "title": "小学校教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/elementary-school-teachers-school-nurse-female",
+      "published": false
     },
     {
       "id": "ranking:elementary-school-within-1km-household-ratio",
@@ -9496,6 +10216,22 @@
       "title": "出国者数",
       "href": "/ranking/emigrants-japanese",
       "published": true
+    },
+    {
+      "id": "ranking:emigrants-japanese-female",
+      "kind": "ranking",
+      "key": "emigrants-japanese-female",
+      "title": "出国者数（日本人）",
+      "href": "/ranking/emigrants-japanese-female",
+      "published": false
+    },
+    {
+      "id": "ranking:emigrants-japanese-male",
+      "kind": "ranking",
+      "key": "emigrants-japanese-male",
+      "title": "出国者数（日本人）",
+      "href": "/ranking/emigrants-japanese-male",
+      "published": false
     },
     {
       "id": "ranking:emotionally-disturbed-children-short-term-treatment-facility-count",
@@ -9576,6 +10312,126 @@
       "title": "就業者数（宿泊業、飲食サービス業）",
       "href": "/ranking/employed-persons-accommodation-food-services-from2010",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-age-15-19",
+      "kind": "ranking",
+      "key": "employed-persons-age-15-19",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-20-24",
+      "kind": "ranking",
+      "key": "employed-persons-age-20-24",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-25-29",
+      "kind": "ranking",
+      "key": "employed-persons-age-25-29",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-30-34",
+      "kind": "ranking",
+      "key": "employed-persons-age-30-34",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-35-39",
+      "kind": "ranking",
+      "key": "employed-persons-age-35-39",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-40-44",
+      "kind": "ranking",
+      "key": "employed-persons-age-40-44",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-45-49",
+      "kind": "ranking",
+      "key": "employed-persons-age-45-49",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-50-54",
+      "kind": "ranking",
+      "key": "employed-persons-age-50-54",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-55-59",
+      "kind": "ranking",
+      "key": "employed-persons-age-55-59",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-60-64",
+      "kind": "ranking",
+      "key": "employed-persons-age-60-64",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-65-69",
+      "kind": "ranking",
+      "key": "employed-persons-age-65-69",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-70-74",
+      "kind": "ranking",
+      "key": "employed-persons-age-70-74",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-75-79",
+      "kind": "ranking",
+      "key": "employed-persons-age-75-79",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-80-84",
+      "kind": "ranking",
+      "key": "employed-persons-age-80-84",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-age-85plus",
+      "kind": "ranking",
+      "key": "employed-persons-age-85plus",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-age-85plus",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-agriculture-forestry-from2010",
@@ -9802,6 +10658,134 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-female-age-15-19",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-15-19",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-20-24",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-20-24",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-25-29",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-25-29",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-30-34",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-30-34",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-35-39",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-35-39",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-40-44",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-40-44",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-45-49",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-45-49",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-50-54",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-50-54",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-55-59",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-55-59",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-60-64",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-60-64",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-65-69",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-65-69",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-65plus",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-65plus",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-65plus",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-70-74",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-70-74",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-75-79",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-75-79",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-80-84",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-80-84",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-female-age-85plus",
+      "kind": "ranking",
+      "key": "employed-persons-female-age-85plus",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-female-age-85plus",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-finance-insurance-from2010",
       "kind": "ranking",
       "key": "employed-persons-finance-insurance-from2010",
@@ -9880,6 +10864,134 @@
       "title": "就業者数",
       "href": "/ranking/employed-persons-male",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-male-age-15-19",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-15-19",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-20-24",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-20-24",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-25-29",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-25-29",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-30-34",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-30-34",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-35-39",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-35-39",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-40-44",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-40-44",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-45-49",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-45-49",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-50-54",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-50-54",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-55-59",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-55-59",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-60-64",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-60-64",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-65-69",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-65-69",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-65plus",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-65plus",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-65plus",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-70-74",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-70-74",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-75-79",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-75-79",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-80-84",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-80-84",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-male-age-85plus",
+      "kind": "ranking",
+      "key": "employed-persons-male-age-85plus",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-male-age-85plus",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-manufacturing-from2010",
@@ -10090,6 +11202,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-within-prefecture-female",
+      "kind": "ranking",
+      "key": "employed-persons-within-prefecture-female",
+      "title": "県内就業者数",
+      "href": "/ranking/employed-persons-within-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-within-prefecture-male",
+      "kind": "ranking",
+      "key": "employed-persons-within-prefecture-male",
+      "title": "県内就業者数",
+      "href": "/ranking/employed-persons-within-prefecture-male",
+      "published": false
+    },
+    {
       "id": "ranking:employee-compensation-h27",
       "kind": "ranking",
       "key": "employee-compensation-h27",
@@ -10264,6 +11392,22 @@
       "title": "雇用者数",
       "href": "/ranking/employees-employment-structure-survey",
       "published": true
+    },
+    {
+      "id": "ranking:employees-employment-structure-survey-female",
+      "kind": "ranking",
+      "key": "employees-employment-structure-survey-female",
+      "title": "雇用者数（就業構造基本調査）",
+      "href": "/ranking/employees-employment-structure-survey-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-employment-structure-survey-male",
+      "kind": "ranking",
+      "key": "employees-employment-structure-survey-male",
+      "title": "雇用者数（就業構造基本調査）",
+      "href": "/ranking/employees-employment-structure-survey-male",
+      "published": false
     },
     {
       "id": "ranking:employees-establishment-enterprise-census",

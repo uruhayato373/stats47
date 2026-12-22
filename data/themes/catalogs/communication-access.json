@@ -105,6 +105,27 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "residential-telephone-subscription-count-per-1000",
+      "shortLabel": "住宅用固定電話の加入数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010208",
+        "surveyedAt": "2026-12-22",
+        "rationale": "住宅用の固定電話が人口当たりでどう推移してきたかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "information-communication-coefficient",
+      "shortLabel": "情報通信費の支出割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯の消費支出のうち、通信料と放送受信料が占める割合が分かる。"
+      }
     }
   ],
   "charts": [],

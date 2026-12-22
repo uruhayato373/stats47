@@ -219,6 +219,86 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
       "rankingKey": "zoo-count",
       "shortLabel": "登録・相当動物園数（登録博物館と博物館相当施設の合計（博物館類似施設を除く））",
       "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-mathematics-correct-rate",
+      "shortLabel": "小学生の算数の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-mathematics-correct-rate",
+      "shortLabel": "中学生の数学の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-self-esteem-rate",
+      "shortLabel": "自分によいところがあると思う小学生",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-self-esteem-rate",
+      "shortLabel": "自分によいところがあると思う中学生",
+      "role": "context"
+    },
+    {
+      "rankingKey": "university-capacity-index",
+      "shortLabel": "大学収容力指数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-japanese-correct-rate",
+      "shortLabel": "小学生の国語の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-japanese-correct-rate",
+      "shortLabel": "中学生の国語の正答率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-school-enjoyment-rate",
+      "shortLabel": "学校が楽しい小学生の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-school-enjoyment-rate",
+      "shortLabel": "学校が楽しい中学生の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "high-school-students-per-teacher",
+      "shortLabel": "高校の教員当たり生徒数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "junior-high-school-education-cost-per-student",
+      "shortLabel": "中学校教育費(生徒1人)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "high-school-education-cost-fulltime-per-student",
+      "shortLabel": "高校教育費(生徒1人)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "supplementary-education-group-consumption-expenditure",
+      "shortLabel": "塾など補習教育の支出額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "important-cultural-property-count",
+      "shortLabel": "国指定の重要文化財件数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "national-treasure-count",
+      "shortLabel": "国宝の件数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "historic-site-scenic-natural-monument-count",
+      "shortLabel": "国指定の史跡・名勝件数",
+      "role": "context"
     }
   ],
   "keywords": [

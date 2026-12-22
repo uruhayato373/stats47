@@ -457,6 +457,105 @@
       "rankingKey": "sex-ratio-age-20-39",
       "shortLabel": "人口性比（20〜39歳）",
       "role": "context"
+    },
+    {
+      "rankingKey": "census-population-change-rate-5y",
+      "shortLabel": "5年間の人口増減率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004065882",
+        "surveyedAt": "2026-12-22",
+        "rationale": "2025年国勢調査で、2020年から人口がどれだけ増減したかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "moving-in-rate-japanese",
+      "shortLabel": "転入率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+        "surveyedAt": "2026-12-22",
+        "rationale": "転入超過の内訳のうち、人がどれだけ入ってきたかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "moving-out-rate-japanese",
+      "shortLabel": "転出率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+        "surveyedAt": "2026-12-22",
+        "rationale": "転入超過の内訳のうち、人がどれだけ出ていったかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-migration-aged-20s",
+      "shortLabel": "20代の転入超過数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003419945",
+        "surveyedAt": "2026-12-22",
+        "rationale": "進学や就職で動く20代が、国内の移動で増えたか減ったかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-migration-aged-30s",
+      "shortLabel": "30代の転入超過数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003419945",
+        "surveyedAt": "2026-12-22",
+        "rationale": "30代の国内の移動が増減のどちらかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-migration-aged-0-14",
+      "shortLabel": "0〜14歳の転入超過数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003419945",
+        "surveyedAt": "2026-12-22",
+        "rationale": "子どものいる世帯の移動の向きが、子どもの人数で分かる。"
+      }
+    },
+    {
+      "rankingKey": "net-migration-aged-65-plus",
+      "shortLabel": "65歳以上の転入超過数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "住民基本台帳人口移動報告（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003419945",
+        "surveyedAt": "2026-12-22",
+        "rationale": "高齢期の移動の向きが、若い世代と分けて分かる。"
+      }
+    },
+    {
+      "rankingKey": "never-married-population-male",
+      "shortLabel": "未婚の人口（男性）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "配偶関係のうち未婚の人数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "married-population-male",
+      "shortLabel": "有配偶の人口（男性）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+        "surveyedAt": "2026-12-22",
+        "rationale": "配偶関係のうち、配偶者のいる人数が分かる。"
+      }
     }
   ],
   "metricGroups": [

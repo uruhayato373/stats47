@@ -54,6 +54,16 @@ export const COMMUNICATION_ACCESS_SET: IndicatorSet = {
       "rankingKey": "pc-ownership-multi-person-households-per-1000",
       "shortLabel": "パソコン所有数量（二人以上世帯千世帯当たり）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "residential-telephone-subscription-count-per-1000",
+      "shortLabel": "住宅用固定電話の加入数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "information-communication-coefficient",
+      "shortLabel": "情報通信費の支出割合",
+      "role": "context"
     }
   ],
   "keywords": [

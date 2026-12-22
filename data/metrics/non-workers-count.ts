@@ -5,6 +5,7 @@ export const nonWorkersCount: MetricConfig = {
   "isActive": true,
   "key": "non-workers-count",
   "title": "無業者数",
+  "subtitle": "総数",
   "unit": "千人",
   "category": "laborwage",
   "source": {
@@ -46,7 +47,17 @@ export const nonWorkersCount: MetricConfig = {
         },
         "unit": "千人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "non-workers-count-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "non-workers-count-female",
+        "label": "女性",
+      },
     ]
   }
 };

@@ -1,5 +1,5 @@
 import { readSnapshot, assertLiveEstatAllowed, type SourceEvidence } from "../../scripts/lib/estat-table-reader.js";
-import { fillMissingTimeFromSurveyDate } from "../estat-time.js";
+import { fillMissingTimeFromSurveyDate, resolveSerialTimeCodes } from "../estat-time.js";
 import { combineLinear, ratioPercent, round1, sumMembers, toEstatValue } from "../estat-transform.js";
 import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
@@ -345,6 +345,11 @@ export async function fetchEstatData(
   fillMissingTimeFromSurveyDate(
     values,
     (stat.TABLE_INF as Record<string, unknown> | undefined)?.SURVEY_DATE,
+    config.statsDataId,
+  );
+  resolveSerialTimeCodes(
+    values,
+    (stat.CLASS_INF as Record<string, unknown> | undefined)?.CLASS_OBJ,
     config.statsDataId,
   );
 

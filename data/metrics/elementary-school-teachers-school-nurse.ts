@@ -47,7 +47,12 @@ export const elementarySchoolTeachersSchoolNurse: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "elementary-school-teachers-school-nurse-female",
+        "label": "女性",
+      },
     ]
   }
 };

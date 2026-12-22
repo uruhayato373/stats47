@@ -54,6 +54,11 @@ export const PORTS_SET: IndicatorSet = {
       "rankingKey": "port-count",
       "shortLabel": "港湾調査の対象港数（甲種・乙種）",
       "role": "context"
+    },
+    {
+      "rankingKey": "port-vehicle-ferry",
+      "shortLabel": "自動車航送車両台数",
+      "role": "context"
     }
   ],
   "keywords": [

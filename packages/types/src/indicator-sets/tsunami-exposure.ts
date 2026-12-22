@@ -24,6 +24,11 @@ export const TSUNAMI_EXPOSURE_SET: IndicatorSet = {
       "rankingKey": "individual-evacuation-plan-coverage-rate",
       "shortLabel": "個別避難計画の作成率",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "low-elevation-population-ratio-5m",
+      "shortLabel": "海抜5m以下の人口割合",
+      "role": "context"
     }
   ],
   "keywords": [

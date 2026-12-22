@@ -35,8 +35,10 @@ function main() {
     .map((e) => `import { ${e.ident} } from "${e.file}";`)
     .join("\n");
 
+  // キーは定義の key から引く (ファイル名との一致は validate:config が検査する)。
+  // キーを文字でも並べると、指標が 5,800 を超えたところで 1 ファイルの上限 1MB を超える
   const registryLines = entries
-    .map((e) => `  ${JSON.stringify(e.key)}: ${e.ident},`)
+    .map((e) => `  ${e.ident},`)
     .join("\n");
 
   const oldContent = readFileSync(REGISTRY_FILE, "utf-8");
@@ -48,7 +50,7 @@ function main() {
     )
     .replace(
       new RegExp(`${REGISTRY_START}[\\s\\S]*?${REGISTRY_END}`),
-      `${REGISTRY_START}\nexport const METRICS_REGISTRY: MetricRegistry = {\n${registryLines}\n};\n${REGISTRY_END}`,
+      `${REGISTRY_START}\nconst METRICS: readonly MetricConfig[] = [\n${registryLines}\n];\n\nexport const METRICS_REGISTRY: MetricRegistry = Object.fromEntries(METRICS.map((metric) => [metric.key, metric]));\n${REGISTRY_END}`,
     );
 
   if (check) {

@@ -64,6 +64,81 @@ export const AGRICULTURE_PRODUCTION_SET: IndicatorSet = {
       "rankingKey": "layer-hen-count",
       "shortLabel": "採卵鶏の成鶏めす（千羽）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "shortLabel": "食料自給率(カロリー)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "rice-harvest-volume",
+      "shortLabel": "水稲収穫量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "rice-yield-per-10a",
+      "shortLabel": "水稲の10a当たり収量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "land-productivity-per-ha",
+      "shortLabel": "耕地1ha当たり生産性",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cultivated-land-area-paddy",
+      "shortLabel": "田の面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cultivated-land-area-field",
+      "shortLabel": "畑の面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "subsistence-farm-households",
+      "shortLabel": "自給的農家数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "agricultural-land-conversion-area",
+      "shortLabel": "農地の転用面積",
+      "role": "context"
+    },
+    {
+      "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets",
+      "shortLabel": "農産物直売所の販売額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cut-flower-shipment",
+      "shortLabel": "切り花の出荷量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hen-egg-production",
+      "shortLabel": "鶏卵の生産量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "pig-slaughter-count",
+      "shortLabel": "豚のと畜頭数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "game-meat-utilization",
+      "shortLabel": "ジビエの利用量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "deer-processed-count",
+      "shortLabel": "解体したシカの頭数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hilly-area-direct-payment-area",
+      "shortLabel": "中山間地域の直接支払の交付面積",
+      "role": "context"
     }
   ],
   "keywords": [

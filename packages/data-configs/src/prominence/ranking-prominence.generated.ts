@@ -87,12 +87,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 232,
+    "count": 321,
     "representatives": [
       {
         "rankingKey": "births",
         "title": "出生数",
         "readerLabel": "出生数",
+        "subtitle": "総数",
         "hook": "出生数が最も多い県は？"
       },
       {
@@ -106,6 +107,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "young-population-ratio",
         "title": "15歳未満人口割合",
         "readerLabel": "15歳未満人口割合",
+        "subtitle": "男女計",
         "hook": "15歳未満人口割合が最も高い県は？"
       },
       {
@@ -125,6 +127,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "single-mother-households",
         "title": "母子世帯数",
         "readerLabel": "母子世帯数",
+        "subtitle": "総数",
         "hook": "母子世帯数が最も多い県は？"
       }
     ]
@@ -132,7 +135,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 329,
+    "count": 353,
     "representatives": [
       {
         "rankingKey": "turnover-rate",
@@ -179,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 76,
+    "count": 86,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -269,7 +272,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 83,
+    "count": 85,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -316,7 +319,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1604,
+    "count": 1605,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -362,7 +365,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 180,
+    "count": 186,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -408,7 +411,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "energy",
     "categoryName": "エネルギー・水",
-    "count": 22,
+    "count": 23,
     "representatives": [
       {
         "rankingKey": "final-disposal-site-remaining-capacity",
@@ -497,7 +500,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 601,
+    "count": 605,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -546,7 +549,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 216,
+    "count": 218,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -594,7 +597,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 263,
+    "count": 274,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -641,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 864,
+    "count": 907,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",
@@ -661,6 +664,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "death-count",
         "title": "死亡数",
         "readerLabel": "死亡数",
+        "subtitle": "総数",
         "hook": "死亡数が最も多い県は？"
       },
       {
@@ -702,7 +706,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 333,
+    "count": 335,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -808,6 +812,7 @@ export const HOME_FEATURED_PROMINENCE: ReadonlyArray<HomeFeaturedProminence> =
     "rankingKey": "births",
     "title": "出生数",
     "readerLabel": "出生数",
+    "subtitle": "総数",
     "hook": "出生数が最も多い県は？",
     "categoryKey": "population",
     "order": 2
@@ -1002,6 +1007,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "certified-childcare-center-count-per-100k-0-5": 0.6725,
   "chicken-consumption-expenditure": 0.775,
   "chinese-noodles-consumption-expenditure": 0.775,
+  "city-and-ward-count": 0.375,
   "cleaning-shop-count-per-100k": 0.775,
   "consumer-price-difference-index-housing": 0.7325,
   "consumer-price-difference-index-overall": 0.7325,
@@ -1030,6 +1036,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "green-tea-consumption-expenditure": 0.7188,
   "healthy-life-expectancy-female": 0.6288,
   "healthy-life-expectancy-male": 0.5588,
+  "heatstroke-emergency-transports-per-100k": 0.28,
   "households": 0.6788,
   "kindergarten-count-per-100k-3-5": 0.6487,
   "layer-hen-count": 0.575,
@@ -1051,6 +1058,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "population-density-per-km2-total-area": 0.8313,
   "residential-land-price-change-rate": 0.6063,
   "rice-harvest-volume": 0.6487,
+  "road-traffic-congestion": 0.4813,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.7188,
   "salt-intake-female-age-adjusted": 0.4988,
@@ -1067,6 +1075,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "total-overnight-guests-foreign": 0.7039,
   "total-population": 0.9437,
   "total-production-in-the-prefecture": 0.5713,
+  "town-and-village-count": 0.375,
   "traffic-accident-count": 0.775,
   "transport-communication-expenditure-ratio-multi-person-households": 0.7188,
   "unemployment-rate": 0.7287,

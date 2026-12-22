@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const japaneseEntries: MetricConfig = {
   "key": "japanese-entries",
   "title": "日本人入国者数",
+  "subtitle": "総数",
   "unit": "人",
   "category": "tourism",
   "source": {
@@ -87,6 +88,16 @@ export const japaneseEntries: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
+      },
+      {
+        "type": "series",
+        "metric": "japanese-entries-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "japanese-entries-female",
+        "label": "女性",
       },
     ],
   },

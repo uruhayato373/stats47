@@ -100,6 +100,61 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "voter-turnout-house-single",
+      "shortLabel": "衆院選(小選挙区)投票率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "知事選・市長選と比べて、衆議院選挙にどれだけの有権者が投票したかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "voter-turnout-council-district",
+      "shortLabel": "参院選(選挙区)投票率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "参議院選挙の投票率の推移が分かる。"
+      }
+    },
+    {
+      "rankingKey": "voter-turnout-city-assembly",
+      "shortLabel": "市区町村議選の投票率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "身近な議会の選挙にどれだけの有権者が投票したかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "welfare-commissioner-count-per-100k",
+      "shortLabel": "民生委員数(人口当たり)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010210",
+        "surveyedAt": "2026-12-22",
+        "rationale": "地域の相談・見守りを担う民生委員が人口に対してどれだけいるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "hobby-leisure-annual-participation-rate",
+      "shortLabel": "趣味・娯楽の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+        "surveyedAt": "2026-12-22",
+        "rationale": "1年間に趣味や娯楽をした人の割合が分かる。"
+      }
     }
   ],
   "charts": [],

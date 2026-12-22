@@ -313,6 +313,2382 @@
         "condition": "非公開 R2 の表 0000010108 の写しを読める環境で、2013・2018・2023 の欠測県と値の理由 (秘匿・該当なし) を特定。最終年が47県そろえば independent、そろわなければ年の古い県版は作らない",
         "command": "npm run estat:expansion-audit"
       }
+    },
+    {
+      "id": "0000010101|A110101",
+      "title": "総人口（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "total-population-male"
+      ],
+      "reason": "既存の県版 total-population-male と同じ量。市区町村版 total-population-male-city の県版追加にはしない",
+      "auditIssues": [
+        "県の完全年が古い",
+        "補完年の県の値を確認",
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A110101 総人口（男）・人・国勢調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A110102",
+      "title": "総人口（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "total-population-female"
+      ],
+      "reason": "既存の県版 total-population-female と同じ量。市区町村版 total-population-female-city の県版追加にはしない",
+      "auditIssues": [
+        "県の完全年が古い",
+        "補完年の県の値を確認",
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A110102 総人口（女）・人・国勢調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A1501",
+      "title": "－1歳人口",
+      "decision": "hold",
+      "reason": "定義ページは『－１歳人口は収集中止』とだけ書き、何を数えたかの定義が無い。収録は 1980〜2005 年で終わっている。内容を説明できない指標は載せない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-22",
+          "note": "A1501 は収集中止。蓄積は 1980〜2005 年"
+        }
+      ],
+      "recheck": {
+        "condition": "『－1歳人口』の定義を一次資料で確かめられたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J4206",
+      "title": "全国健康保険協会管掌健康保険1人当たり医療費の地域差指数",
+      "decision": "hold",
+      "reason": "定義は全国を 1 とする指数だが、収録値は全国だけ 1.000 で、県は 2009〜2023 年の全年とも 0.046 や -0.087 など差の形をしている。値の意味を確かめるまで載せない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J4206 は全国を 1 とした指数"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "県の値は 0 の前後、全国は 1.000"
+        }
+      ],
+      "recheck": {
+        "condition": "全国健康保険協会の事業年報で、県の値が『指数 − 1』かどうかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010111|K1104",
+      "title": "消防団・分団数",
+      "decision": "hold",
+      "reason": "消防団数 (K110401) と分団数 (K110402) の合計で、階層の違う 2 つを足した数。内訳の 2 項目を別の指標として載せるので、合計は載せない",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-22",
+          "note": "K1104 消防団・分団数。内訳は K110401 消防団数と K110402 分団数"
+        }
+      ],
+      "recheck": {
+        "condition": "団と分団の合計を使う指標の要望が出たら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3301",
+      "title": "新規学卒者求職者数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 9 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3301 新規学卒者求職者数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 9"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3311",
+      "title": "新規学卒者求人数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 14 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3311 新規学卒者求人数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 14"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F3321",
+      "title": "新規学卒者就職者数（中学）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 12 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/F",
+          "retrievedAt": "2026-12-22",
+          "note": "F3321 新規学卒者就職者数（中学）・6月末日までの計"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "2023 年に 0 の県は 12"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県が無い年が続くか、複数年の合計などの見せ方を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010107|G4101",
+      "title": "重要文化財指定件数",
+      "decision": "merge",
+      "mergeInto": [
+        "important-cultural-property-count"
+      ],
+      "reason": "既存の important-cultural-property-count が、同じ文化庁の指定件数を原典から直接、より新しい時点 (2026-12-01) で載せている。同じ量の指標を増やさない。過去の推移が要るときは、既存の指標に SSDS の 1975〜2024 年を足す案として扱う",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/G",
+          "retrievedAt": "2026-12-22",
+          "note": "G4101・件・1月1日・文化財指定等の件数"
+        },
+        {
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+          "retrievedAt": "2026-12-22",
+          "note": "2024-01-01 の全国 13,437 件・2025-01-01 の 13,498 件が SSDS の 2023・2024 年と一致 (Web アーカイブで確認)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G4102",
+      "title": "史跡名勝天然記念物指定件数",
+      "decision": "merge",
+      "mergeInto": [
+        "historic-site-scenic-natural-monument-count"
+      ],
+      "reason": "既存の historic-site-scenic-natural-monument-count が、同じ文化庁の指定件数を原典から直接、より新しい時点 (2026-12-01) で載せている。同じ量の指標を増やさない。過去の推移が要るときは、既存の指標に SSDS の 1975〜2024 年を足す案として扱う",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/G",
+          "retrievedAt": "2026-12-22",
+          "note": "G4102・件・1月1日・文化財指定等の件数"
+        },
+        {
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+          "retrievedAt": "2026-12-22",
+          "note": "2024-01-01 の全国 3,239 件・2025-01-01 の 3,260 件が SSDS の 2023・2024 年と一致 (Web アーカイブで確認)"
+        }
+      ]
+    },
+    {
+      "id": "0000010111|K1102",
+      "title": "消防職員数",
+      "decision": "hold",
+      "reason": "公開中の fire-department-employees (消防部門職員数、D1203) と題材が重なる。原典が違うので 47 県とも値は一致しないが、差は 2023 年で最大 4.8%、2024 年で最大 4.5% に収まる。ほぼ同じ順位の指標を 2 つ並べない",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-22",
+          "note": "K1102 消防職員・4月1日・消防白書"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010104",
+          "retrievedAt": "2026-12-22",
+          "note": "D1203 の全国 163,802 人 (2023 年) に対し K1102 は 167,861 人"
+        }
+      ],
+      "recheck": {
+        "condition": "消防白書の職員数を使う理由 (消防団員数との同じ原典での比較など) ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2505",
+      "title": "保育所等定員数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2505 保育所等定員数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250501",
+      "title": "公営保育所等定員数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250501 公営保育所等定員数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2508",
+      "title": "保育所等修了者数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2508 保育所等修了者数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2526",
+      "title": "保育所等保育士数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2526 保育所等保育士数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J252601",
+      "title": "公営保育所等保育士数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J252601 公営保育所等保育士数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250202",
+      "title": "児童福祉施設等従事者数（詳細票）（常勤）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250202 児童福祉施設等従事者数（詳細票）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250203",
+      "title": "児童福祉施設等従事者数（詳細票）（保育所等を除く）（常勤）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250203 児童福祉施設等従事者数（詳細票）（保育所等を除く）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2803",
+      "title": "母子・父子福祉施設従事者数（詳細票）（常勤）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 20 あり、全国でも 242 人なので、47 都道府県の順位が成立しにくい",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2803 母子・父子福祉施設従事者数（詳細票）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県を減らす見せ方 (地域別の合計など) を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010105|E130201",
+      "title": "幼稚園教員数（養護教諭・養護助教諭）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2026-12-22",
+          "note": "E130201 の 2024 年の 47 県の値を確認 (異なる値 2 種・0 の県 45)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010105|E130301",
+      "title": "幼稚園教員数（教育補助員）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2026-12-22",
+          "note": "E130301 の 2024 年の 47 県の値を確認 (異なる値 18 種・0 の県 12)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010105|E240201",
+      "title": "小学校教員数（養護教諭・養護助教諭）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2026-12-22",
+          "note": "E240201 の 2024 年の 47 県の値を確認 (異なる値 6 種・0 の県 33)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010105|E340201",
+      "title": "中学校教員数（養護教諭・養護助教諭）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2026-12-22",
+          "note": "E340201 の 2024 年の 47 県の値を確認 (異なる値 4 種・0 の県 38)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010105|E440201",
+      "title": "高等学校教員数（養護教諭・養護助教諭）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2026-12-22",
+          "note": "E440201 の 2024 年の 47 県の値を確認 (異なる値 4 種・0 の県 30)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F610205",
+      "title": "超過実労働時間数（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "F610205 の 2024 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F610206",
+      "title": "超過実労働時間数（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "F610206 の 2024 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010107|G660501",
+      "title": "海外旅行行動者率（10歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2026-12-22",
+          "note": "G660501 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1001",
+      "title": "1次活動の平均時間（10歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "primary-activity-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1001 の 2021 年の 47 県の値を確認 (異なる値 25 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M100100",
+      "title": "1次活動の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "primary-activity-avg-time-male"
+      ],
+      "reason": "公開済みの指標 primary-activity-avg-time-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M100100 の 2021 年の 47 県の値を確認 (異なる値 19 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1002",
+      "title": "1次活動の平均時間（10歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "primary-activity-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1002 の 2021 年の 47 県の値を確認 (異なる値 23 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M100200",
+      "title": "1次活動の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "primary-activity-avg-time-female"
+      ],
+      "reason": "公開済みの指標 primary-activity-avg-time-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M100200 の 2021 年の 47 県の値を確認 (異なる値 23 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1101",
+      "title": "睡眠の平均時間（10歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "sleep-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1101 の 2021 年の 47 県の値を確認 (異なる値 20 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1102",
+      "title": "睡眠の平均時間（10歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "sleep-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1102 の 2021 年の 47 県の値を確認 (異なる値 20 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M120100",
+      "title": "身の回りの用事の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "personal-care-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M120100 の 2021 年の 47 県の値を確認 (異なる値 13 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M120200",
+      "title": "身の回りの用事の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "personal-care-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M120200 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1301",
+      "title": "食事の平均時間（10歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "meal-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1301 の 2021 年の 47 県の値を確認 (異なる値 12 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M1302",
+      "title": "食事の平均時間（10歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "meal-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M1302 の 2021 年の 47 県の値を確認 (異なる値 13 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200100",
+      "title": "2次活動の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200100 の 2021 年の 47 県の値を確認 (異なる値 31 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200101",
+      "title": "2次活動の平均時間（有業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-employed-male"
+      ],
+      "reason": "公開済みの指標 secondary-activity-avg-time-employed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200101 の 2021 年の 47 県の値を確認 (異なる値 28 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200102",
+      "title": "2次活動の平均時間（無業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-unemployed-male"
+      ],
+      "reason": "公開済みの指標 secondary-activity-avg-time-unemployed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200102 の 2021 年の 47 県の値を確認 (異なる値 36 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200200",
+      "title": "2次活動の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200200 の 2021 年の 47 県の値を確認 (異なる値 30 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200201",
+      "title": "2次活動の平均時間（有業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-employed-female"
+      ],
+      "reason": "公開済みの指標 secondary-activity-avg-time-employed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200201 の 2021 年の 47 県の値を確認 (異なる値 33 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M200202",
+      "title": "2次活動の平均時間（無業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "secondary-activity-avg-time-unemployed-female"
+      ],
+      "reason": "公開済みの指標 secondary-activity-avg-time-unemployed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M200202 の 2021 年の 47 県の値を確認 (異なる値 34 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M210100",
+      "title": "通勤・通学の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "commute-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M210100 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M210200",
+      "title": "通勤・通学の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "commute-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M210200 の 2021 年の 47 県の値を確認 (異なる値 13 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M220100",
+      "title": "仕事の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "work-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M220100 の 2021 年の 47 県の値を確認 (異なる値 28 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M220101",
+      "title": "仕事の平均時間（有業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "work-avg-time-employed-male"
+      ],
+      "reason": "公開済みの指標 work-avg-time-employed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M220101 の 2021 年の 47 県の値を確認 (異なる値 23 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M220200",
+      "title": "仕事の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "work-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M220200 の 2021 年の 47 県の値を確認 (異なる値 31 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M220201",
+      "title": "仕事の平均時間（有業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "work-avg-time-employed-female"
+      ],
+      "reason": "公開済みの指標 work-avg-time-employed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M220201 の 2021 年の 47 県の値を確認 (異なる値 36 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M230100",
+      "title": "学業の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "schoolwork-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M230100 の 2021 年の 47 県の値を確認 (異なる値 15 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M230200",
+      "title": "学業の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "schoolwork-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M230200 の 2021 年の 47 県の値を確認 (異なる値 14 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2401",
+      "title": "家事の平均時間（10歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "housework-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2401 の 2021 年の 47 県の値を確認 (異なる値 11 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2402",
+      "title": "家事の平均時間（10歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "housework-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2402 の 2021 年の 47 県の値を確認 (異なる値 23 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2501",
+      "title": "介護・看護の平均時間（10歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2501 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250100",
+      "title": "介護・看護の平均時間（15歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250100 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250101",
+      "title": "介護・看護の平均時間（有業者）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250101 の 2021 年の 47 県の値を確認 (異なる値 4 種・0 の県 5)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2502",
+      "title": "介護・看護の平均時間（10歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2502 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250200",
+      "title": "介護・看護の平均時間（15歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250200 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250201",
+      "title": "介護・看護の平均時間（有業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250201 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2601",
+      "title": "育児の平均時間（10歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2601 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M260100",
+      "title": "育児の平均時間（15歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M260100 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M260102",
+      "title": "育児の平均時間（無業者）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M260102 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 5)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M260200",
+      "title": "育児の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "childcare-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M260200 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M2701",
+      "title": "買い物の平均時間（10歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M2701 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M270100",
+      "title": "買い物の平均時間（15歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M270100 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M270200",
+      "title": "買い物の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "shopping-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M270200 の 2021 年の 47 県の値を確認 (異なる値 11 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300100",
+      "title": "3次活動の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300100 の 2021 年の 47 県の値を確認 (異なる値 28 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300101",
+      "title": "3次活動の平均時間（有業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-employed-male"
+      ],
+      "reason": "公開済みの指標 tertiary-activity-avg-time-employed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300101 の 2021 年の 47 県の値を確認 (異なる値 29 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300102",
+      "title": "3次活動の平均時間（無業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-unemployed-male"
+      ],
+      "reason": "公開済みの指標 tertiary-activity-avg-time-unemployed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300102 の 2021 年の 47 県の値を確認 (異なる値 34 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300200",
+      "title": "3次活動の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300200 の 2021 年の 47 県の値を確認 (異なる値 27 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300201",
+      "title": "3次活動の平均時間（有業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-employed-female"
+      ],
+      "reason": "公開済みの指標 tertiary-activity-avg-time-employed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300201 の 2021 年の 47 県の値を確認 (異なる値 27 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M300202",
+      "title": "3次活動の平均時間（無業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "tertiary-activity-avg-time-unemployed-female"
+      ],
+      "reason": "公開済みの指標 tertiary-activity-avg-time-unemployed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M300202 の 2021 年の 47 県の値を確認 (異なる値 28 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M310100",
+      "title": "移動の平均時間（通勤・通学を除く）（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-excluding-commute-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M310100 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M310200",
+      "title": "移動の平均時間（通勤・通学を除く）（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-excluding-commute-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M310200 の 2021 年の 47 県の値を確認 (異なる値 10 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320100",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "media-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320100 の 2021 年の 47 県の値を確認 (異なる値 29 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320101",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（有業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-broadcast-media-consumption-time-employed-man"
+      ],
+      "reason": "公開済みの指標 average-broadcast-media-consumption-time-employed-man と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320101 の 2021 年の 47 県の値を確認 (異なる値 26 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320102",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（無業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "media-avg-time-unemployed-male"
+      ],
+      "reason": "公開済みの指標 media-avg-time-unemployed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320102 の 2021 年の 47 県の値を確認 (異なる値 36 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320200",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "media-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320200 の 2021 年の 47 県の値を確認 (異なる値 26 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320201",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（有業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-broadcast-media-consumption-time-employed-woman"
+      ],
+      "reason": "公開済みの指標 average-broadcast-media-consumption-time-employed-woman と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320201 の 2021 年の 47 県の値を確認 (異なる値 22 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M320202",
+      "title": "テレビ・ラジオ・新聞・雑誌の平均時間（無業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "media-avg-time-unemployed-female"
+      ],
+      "reason": "公開済みの指標 media-avg-time-unemployed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M320202 の 2021 年の 47 県の値を確認 (異なる値 31 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M3301",
+      "title": "休養・くつろぎの平均時間（10歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "relaxation-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M3301 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M3302",
+      "title": "休養・くつろぎの平均時間（10歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "relaxation-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (15歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M3302 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M340100",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "self-study-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M340100 の 2021 年の 47 県の値を確認 (異なる値 12 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M340200",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "self-study-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M340200 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M340201",
+      "title": "学習・自己啓発・訓練の平均時間（学業以外）（有業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M340201 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350100",
+      "title": "趣味・娯楽の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350100 の 2021 年の 47 県の値を確認 (異なる値 19 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350101",
+      "title": "趣味・娯楽の平均時間（有業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-employed-male"
+      ],
+      "reason": "公開済みの指標 hobby-leisure-avg-time-employed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350101 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350102",
+      "title": "趣味・娯楽の平均時間（無業者）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-unemployed-male"
+      ],
+      "reason": "公開済みの指標 hobby-leisure-avg-time-unemployed-male と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350102 の 2021 年の 47 県の値を確認 (異なる値 30 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350200",
+      "title": "趣味・娯楽の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350200 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350201",
+      "title": "趣味・娯楽の平均時間（有業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-employed-female"
+      ],
+      "reason": "公開済みの指標 hobby-leisure-avg-time-employed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350201 の 2021 年の 47 県の値を確認 (異なる値 17 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M350202",
+      "title": "趣味・娯楽の平均時間（無業者）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "hobby-leisure-avg-time-unemployed-female"
+      ],
+      "reason": "公開済みの指標 hobby-leisure-avg-time-unemployed-female と 47 県の値が一致する",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M350202 の 2021 年の 47 県の値を確認 (異なる値 22 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M360100",
+      "title": "スポーツの平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "sports-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M360100 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M3602",
+      "title": "スポーツの平均時間（10歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M3602 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M360200",
+      "title": "スポーツの平均時間（15歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M360200 の 2021 年の 47 県の値を確認 (異なる値 7 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M360201",
+      "title": "スポーツの平均時間（有業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M360201 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M3701",
+      "title": "ボランティア活動・社会参加活動の平均時間（10歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M3701 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370100",
+      "title": "ボランティア活動・社会参加活動の平均時間（15歳以上）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370100 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370101",
+      "title": "ボランティア活動・社会参加活動の平均時間（有業者）（男）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370101 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M3702",
+      "title": "ボランティア活動・社会参加活動の平均時間（10歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M3702 の 2021 年の 47 県の値を確認 (異なる値 3 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370200",
+      "title": "ボランティア活動・社会参加活動の平均時間（15歳以上）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370200 の 2021 年の 47 県の値を確認 (異なる値 3 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370201",
+      "title": "ボランティア活動・社会参加活動の平均時間（有業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370201 の 2021 年の 47 県の値を確認 (異なる値 3 種・0 の県 2)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370202",
+      "title": "ボランティア活動・社会参加活動の平均時間（無業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370202 の 2021 年の 47 県の値を確認 (異なる値 5 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M380100",
+      "title": "交際・付き合いの平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "socializing-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M380100 の 2021 年の 47 県の値を確認 (異なる値 8 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M380200",
+      "title": "交際・付き合いの平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "socializing-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M380200 の 2021 年の 47 県の値を確認 (異なる値 8 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M390100",
+      "title": "受診・療養の平均時間（15歳以上）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "medical-care-avg-time-male"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M390100 の 2021 年の 47 県の値を確認 (異なる値 8 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M390200",
+      "title": "受診・療養の平均時間（15歳以上）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "medical-care-avg-time-female"
+      ],
+      "reason": "ほぼ同じ集団 (10歳以上) の値を元の指標が持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M390200 の 2021 年の 47 県の値を確認 (異なる値 8 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M390201",
+      "title": "受診・療養の平均時間（有業者）（女）",
+      "decision": "hold",
+      "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M390201 の 2021 年の 47 県の値を確認 (異なる値 6 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F341204",
+      "title": "一般労働者数（45歳以上）（企業規模10人以上の事業所）",
+      "decision": "hold",
+      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "F341204 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F341205",
+      "title": "一般労働者数（55歳以上）（企業規模10人以上の事業所）",
+      "decision": "hold",
+      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "F341205 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010106|F341206",
+      "title": "一般労働者数（65歳以上）（企業規模10人以上の事業所）",
+      "decision": "hold",
+      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-22",
+          "note": "F341206 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010107|G6606",
+      "title": "国内旅行行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-participation-rate-domestic"
+      ],
+      "reason": "公開済みの指標 travel-participation-rate-domestic が同じ対象の率を持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2026-12-22",
+          "note": "G6606 の 2021 年の 47 県の値を確認 (異なる値 43 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010107|G6607",
+      "title": "行楽行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-participation-rate-day-trip"
+      ],
+      "reason": "公開済みの指標 travel-participation-rate-day-trip が同じ対象の率を持つ",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2026-12-22",
+          "note": "G6607 の 2021 年の 47 県の値を確認 (異なる値 43 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "元の指標の対象か調査が変わったら照合し直す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250102",
+      "title": "介護・看護の平均時間（無業者）（男）",
+      "decision": "hold",
+      "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250102 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M250202",
+      "title": "介護・看護の平均時間（無業者）（女）",
+      "decision": "hold",
+      "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M250202 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010113|M370102",
+      "title": "ボランティア活動・社会参加活動の平均時間（無業者）（男）",
+      "decision": "hold",
+      "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010113",
+          "retrievedAt": "2026-12-22",
+          "note": "M370102 の 2021 年の 47 県の値を確認 (異なる値 9 種・0 の県 0)"
+        }
+      ],
+      "recheck": {
+        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010201|#A0520401",
+      "title": "粗死亡率（男）（人口千人当たり）",
+      "decision": "hold",
+      "reason": "元の指標 crude-death-rate と分母が同じで、見方の名前が分母から作られるため、画面で男女を区別できない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2026-12-22",
+          "note": "#A0520401 の 47 県の値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "分母が同じ見方に男女の名前を付けられるようになったら足す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010201|#A0520402",
+      "title": "粗死亡率（女）（人口千人当たり）",
+      "decision": "hold",
+      "reason": "元の指標 crude-death-rate と分母が同じで、見方の名前が分母から作られるため、画面で男女を区別できない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2026-12-22",
+          "note": "#A0520402 の 47 県の値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "分母が同じ見方に男女の名前を付けられるようになったら足す",
+        "command": "npm run estat:expansion-audit"
+      }
     }
   ],
   "indicatorCandidates": [

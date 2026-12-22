@@ -47,7 +47,17 @@ export const juniorCollegeStudents: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
-      }
+      },
+      {
+        "type": "series",
+        "metric": "junior-college-students-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "junior-college-students-female",
+        "label": "女性",
+      },
     ]
   }
 };

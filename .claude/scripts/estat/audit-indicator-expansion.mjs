@@ -14,6 +14,8 @@ import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
 import { financeNote, unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
+import { classifyFine } from "../../../packages/ops/src/estat/fine-classification.mjs";
+import { prefectureYearIssue } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
 import { baseItemTwin, distinctTitleKey, hasBasisQualifier, indexAliasedExisting, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
@@ -118,6 +120,8 @@ const aliasedExisting = indexAliasedExisting(existingKeys, indicators);
 const links = new Map(data("estat.ssds-level-links").links.map(l => [l.prefStatsDataId + "|" + l.prefCat01, l]));
 const proposals = [];
 const checks = {};
+// 細分の区分に使う、既に定義がある項目の題名 (「（基本票）」などの区別を落とさない原文)
+const definedTitles = new Set(data("estat.expansion-queue").queue.filter(x => x.key).map(x => x.title));
 const byHub = new Map();
 const candidates = pending.map(x => {
   const o = obs.get(x.id);
@@ -141,7 +145,8 @@ const candidates = pending.map(x => {
     // ｍ2 と m²、ｔ と t の表記差は許す。倍率や分母の違いは換算せず保留する。
     if ((!o.unit || units.parseUnit(o.unit).normalized !== units.parseUnit(m.unit).normalized) &&
         !unitAccepted(exceptions, x.id, o.unit, m.unit)) reasons.push("単位差異");
-    if (Number(o.latestFull) < m.years.to) reasons.push("県の完全年が古い");
+    const yearIssue = prefectureYearIssue(o.latestFull, m);
+    if (yearIssue) reasons.push(yearIssue);
     if (m.seriesEnd) reasons.push("系列終了");
   }
   const review = [];
@@ -175,7 +180,8 @@ const candidates = pending.map(x => {
     }
   }
   checks[x.id] = { year: o.latestFull, surveys: sources.map(s => s.id),
-    issues: [...reasons, ...review], cityKey: x.cityMetricKey ?? null, ...(administrative ? { administrativeSources: unresolvedNames } : {}) };
+    issues: [...reasons, ...review], cityKey: x.cityMetricKey ?? null, ...(administrative ? { administrativeSources: unresolvedNames } : {}),
+    ...(x.fine ? { fine: classifyFine({ title: x.title, year: o.latestFull, issues: [...reasons, ...review] }, definedTitles) } : {}) };
   const group = x.levelGap ? "県版追加" : x.fine ? "細分" : "新規";
   const row = { 区分: group, 判定: reasons.length ? "保留" : "一次通過", 保留理由: reasons.join("・"),
     要確認: review.join("・"), 既存同名キー: join([...conflicts.map(c => c.key), ...(twin?.existing ?? []), ...aliased]),

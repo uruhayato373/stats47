@@ -179,6 +179,51 @@ export const POPULATION_DYNAMICS_SET: IndicatorSet = {
       "rankingKey": "sex-ratio-age-20-39",
       "shortLabel": "人口性比（20〜39歳）",
       "role": "context"
+    },
+    {
+      "rankingKey": "census-population-change-rate-5y",
+      "shortLabel": "5年間の人口増減率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "moving-in-rate-japanese",
+      "shortLabel": "転入率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "moving-out-rate-japanese",
+      "shortLabel": "転出率",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-migration-aged-20s",
+      "shortLabel": "20代の転入超過数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-migration-aged-30s",
+      "shortLabel": "30代の転入超過数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-migration-aged-0-14",
+      "shortLabel": "0〜14歳の転入超過数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "net-migration-aged-65-plus",
+      "shortLabel": "65歳以上の転入超過数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "never-married-population-male",
+      "shortLabel": "未婚の人口（男性）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "married-population-male",
+      "shortLabel": "有配偶の人口（男性）",
+      "role": "context"
     }
   ],
   "keywords": [

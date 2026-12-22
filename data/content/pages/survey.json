@@ -386,6 +386,14 @@
       "published": true
     },
     {
+      "id": "survey:forest-pest-damage",
+      "kind": "survey",
+      "key": "forest-pest-damage",
+      "title": "森林病害虫被害量",
+      "href": "/survey/forest-pest-damage",
+      "published": false
+    },
+    {
       "id": "survey:forestry-output-statistics",
       "kind": "survey",
       "key": "forestry-output-statistics",
@@ -440,6 +448,14 @@
       "title": "健康保険組合事業年報",
       "href": "/survey/health-insurance-society-annual-report",
       "published": true
+    },
+    {
+      "id": "survey:hilly-area-direct-payment-report",
+      "kind": "survey",
+      "key": "hilly-area-direct-payment-report",
+      "title": "中山間地域等直接支払制度の実施状況",
+      "href": "/survey/hilly-area-direct-payment-report",
+      "published": false
     },
     {
       "id": "survey:hospital-report",
@@ -592,6 +608,14 @@
       "title": "生命表",
       "href": "/survey/life-tables",
       "published": true
+    },
+    {
+      "id": "survey:livestock-distribution-survey",
+      "kind": "survey",
+      "key": "livestock-distribution-survey",
+      "title": "畜産物流通調査",
+      "href": "/survey/livestock-distribution-survey",
+      "published": false
     },
     {
       "id": "survey:livestock-statistics",
@@ -1330,6 +1354,14 @@
       "published": true
     },
     {
+      "id": "survey:wildlife-resource-use-survey",
+      "kind": "survey",
+      "key": "wildlife-resource-use-survey",
+      "title": "野生鳥獣資源利用実態調査",
+      "href": "/survey/wildlife-resource-use-survey",
+      "published": false
+    },
+    {
       "id": "survey:wind-power-deployment-statistics",
       "kind": "survey",
       "key": "wind-power-deployment-statistics",
@@ -1344,6 +1376,14 @@
       "title": "木材需給報告書",
       "href": "/survey/wood-supply-demand-report",
       "published": true
+    },
+    {
+      "id": "survey:woody-biomass-energy-survey",
+      "kind": "survey",
+      "key": "woody-biomass-energy-survey",
+      "title": "木質バイオマスエネルギー利用動向調査",
+      "href": "/survey/woody-biomass-energy-survey",
+      "published": false
     },
     {
       "id": "survey:workers-compensation-annual-report",

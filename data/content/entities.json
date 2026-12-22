@@ -269,7 +269,7 @@
     {
       "key": "municipality-ranking",
       "kind": "municipality-ranking",
-      "count": 1089
+      "count": 1106
     },
     {
       "key": "municipality-theme",
@@ -289,22 +289,22 @@
     {
       "key": "ranking-a",
       "kind": "ranking",
-      "count": 1410
+      "count": 1553
     },
     {
       "key": "ranking-f",
       "kind": "ranking",
-      "count": 1830
+      "count": 2007
     },
     {
       "key": "ranking-o",
       "kind": "ranking",
-      "count": 2130
+      "count": 2386
     },
     {
       "key": "survey",
       "kind": "survey",
-      "count": 170
+      "count": 175
     },
     {
       "key": "tag",
@@ -404,6 +404,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:accommodation-capacity-utilization-rate",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:accommodation-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -439,6 +444,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:after-school-club-waiting-children-per-100-registered",
+      "to": "theme:childcare-services",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:aging-index",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -450,6 +460,11 @@
     },
     {
       "from": "ranking:agricultural-farm-count",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:agricultural-land-conversion-area",
       "to": "theme:agriculture-production",
       "relation": "contains"
     },
@@ -466,6 +481,11 @@
     {
       "from": "ranking:agricultural-output",
       "to": "theme:local-economy",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
+      "to": "theme:local-finance",
       "relation": "contains"
     },
     {
@@ -569,6 +589,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:ambulance-vehicle-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:amusement-industry-employees",
       "to": "theme:local-services",
       "relation": "contains"
@@ -614,6 +639,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:annual-paid-leave-11-days-or-more-ratio",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:annual-precipitation-days",
       "to": "theme:climate",
       "relation": "contains"
@@ -644,6 +674,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:apartment-ratio",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:apple-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -666,6 +701,11 @@
     {
       "from": "ranking:architect-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:arrivals-from-abroad",
+      "to": "theme:foreign-residents",
       "relation": "contains"
     },
     {
@@ -709,8 +749,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:average-age-of-first-marriage-husband",
+      "to": "theme:aging-society",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:average-age-of-first-marriage-wife",
       "to": "theme:aging-society",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:average-job-tenure",
+      "to": "theme:labor-mobility",
       "relation": "contains"
     },
     {
@@ -726,6 +776,11 @@
     {
       "from": "ranking:average-persons-per-general-household",
       "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:average-relative-humidity",
+      "to": "theme:climate",
       "relation": "contains"
     },
     {
@@ -750,6 +805,11 @@
     },
     {
       "from": "ranking:avg-salary-admin-prefecture",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:avg-salary-all-prefecture",
       "to": "theme:local-finance",
       "relation": "contains"
     },
@@ -791,6 +851,11 @@
     {
       "from": "ranking:barber-beauty-salon-count",
       "to": "theme:local-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:barrier-free-housing-rate",
+      "to": "theme:living-housing",
       "relation": "contains"
     },
     {
@@ -914,6 +979,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:bonus-admin-prefecture",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:bread-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -926,6 +996,11 @@
     {
       "from": "ranking:breast-cancer-asr75-mortality-female",
       "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:breast-cancer-screening-rate-40plus-female",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -950,6 +1025,11 @@
     },
     {
       "from": "ranking:building-fire-count-per-100-thousand-people",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:building-fire-damage-amount-per-building-fire",
       "to": "theme:safety",
       "relation": "contains"
     },
@@ -980,6 +1060,11 @@
     },
     {
       "from": "ranking:bus-operators",
+      "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:bus-passenger-transport-persons-commercial",
       "to": "theme:regional-transport",
       "relation": "contains"
     },
@@ -1054,6 +1139,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:care-home-yogo-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:care-manager-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
@@ -1084,8 +1174,23 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:census-household-change-rate-5y",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:census-population-change-rate-5y",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:certified-childcare-center-count-per-100k-0-5",
       "to": "theme:childcare-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:cervical-cancer-screening-rate-20plus-female",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -1114,7 +1219,17 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:childcare-avg-time-male-employed",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:childcare-employment-rate",
+      "to": "theme:childcare-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:childcare-fee-consumption-expenditure",
       "to": "theme:childcare-services",
       "relation": "contains"
     },
@@ -1139,6 +1254,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:city-gas-consumption-expenditure",
+      "to": "theme:regional-energy",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:clam-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1151,6 +1271,11 @@
     {
       "from": "ranking:cleaning-worker-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:clerical-worker-rate",
+      "to": "theme:labor-wages",
       "relation": "contains"
     },
     {
@@ -1184,6 +1309,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:colorectal-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:commerce-industry-expenditure-ratio-pref-finance",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:community-building-volunteer-participation-rate-10plus",
       "to": "theme:community-participation",
       "relation": "contains"
@@ -1191,6 +1326,16 @@
     {
       "from": "ranking:community-sports-facility-count-per-million",
       "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:commute-avg-time-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:commute-by-bicycle",
+      "to": "theme:regional-transport",
       "relation": "contains"
     },
     {
@@ -1224,6 +1369,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:commute-on-foot",
+      "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:commuter-ratio-to-other-municipalities",
       "to": "theme:geographic-access",
       "relation": "contains"
@@ -1236,6 +1386,11 @@
     {
       "from": "ranking:commuters-total",
       "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:complainant-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -1389,6 +1544,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:convenience-store-sales",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:cook-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
@@ -1404,7 +1564,17 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:cpi-change-rate-food",
+      "to": "theme:real-income",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:cpi-change-rate-total",
+      "to": "theme:real-income",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:cpi-change-rate-utilities",
       "to": "theme:real-income",
       "relation": "contains"
     },
@@ -1459,6 +1629,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:cultivated-land-area-field",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:cultivated-land-area-paddy",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:cultural-facility-admission-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1509,6 +1689,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:cut-flower-shipment",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:daikon-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1536,6 +1721,11 @@
     {
       "from": "ranking:dairy-products-group-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:day-service-capacity",
+      "to": "theme:long-term-care",
       "relation": "contains"
     },
     {
@@ -1609,12 +1799,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:deer-processed-count",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:delivery-clinic-count",
       "to": "theme:healthcare",
       "relation": "contains"
     },
     {
       "from": "ranking:delivery-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:dementia-death-rate",
       "to": "theme:healthcare",
       "relation": "contains"
     },
@@ -1629,8 +1829,23 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dental-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:dental-ct-clinic-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dental-fee-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:dental-home-visit-clinic-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -1639,13 +1854,33 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dental-implant-clinic-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dentist-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
     },
     {
+      "from": "ranking:department-supermarket-apparel-sales",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:department-supermarket-count-per-100k",
       "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:department-supermarket-food-sales",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:departures-abroad",
+      "to": "theme:foreign-residents",
       "relation": "contains"
     },
     {
@@ -1674,6 +1909,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:detached-house-ratio",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dietitian-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
@@ -1681,6 +1921,11 @@
     {
       "from": "ranking:dining-out-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:disability-support-facility-count",
+      "to": "theme:disability-support",
       "relation": "contains"
     },
     {
@@ -1714,6 +1959,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:divorced-ratio-male-age-40-49",
+      "to": "theme:aging-society",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:divorces-per-total-population",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -1744,6 +1994,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:domestic-violence-consultations-per-100k",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:drinking-3plus-days-rate-20plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:drinking-out-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1761,6 +2021,11 @@
     {
       "from": "ranking:dual-income-household-ratio",
       "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:dwellings-built-1970-or-earlier",
+      "to": "theme:earthquake-exposure",
       "relation": "contains"
     },
     {
@@ -1794,6 +2059,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:elderly-care-employment-rate",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:elderly-couple-only-household-ratio",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -1804,6 +2074,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:elderly-driver-training-75plus",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:elderly-living-alone-rate",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -1811,6 +2086,21 @@
     {
       "from": "ranking:elderly-living-alone-rate",
       "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:elderly-on-public-assistance-per-1000-65plus",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:elderly-public-assistance-recipients-age-65plus",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:elderly-single-households-in-dwellings-age-65plus",
+      "to": "theme:aging-society",
       "relation": "contains"
     },
     {
@@ -1826,6 +2116,11 @@
     {
       "from": "ranking:electrician-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:electricity-consumption-expenditure",
+      "to": "theme:regional-energy",
       "relation": "contains"
     },
     {
@@ -1929,6 +2224,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:employee-ratio-300plus-employee-establishments-private",
+      "to": "theme:business-demography",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:employees-weekly-hours-60plus-count",
       "to": "theme:labor-mobility",
       "relation": "contains"
@@ -1994,8 +2294,23 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:establishment-ratio-300plus-employees-private",
+      "to": "theme:business-demography",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:eyeglasses-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:factory-establishment-count",
+      "to": "theme:manufacturing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:factory-industrial-park-rate",
+      "to": "theme:manufacturing",
       "relation": "contains"
     },
     {
@@ -2016,6 +2331,11 @@
     {
       "from": "ranking:female-scheduled-earnings",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:final-disposal-site-remaining-capacity",
+      "to": "theme:waste-recycling",
       "relation": "contains"
     },
     {
@@ -2081,6 +2401,11 @@
     {
       "from": "ranking:fire-earthquake-insurance-consumption-expenditure",
       "to": "theme:earthquake-exposure",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:fire-station-count",
+      "to": "theme:safety",
       "relation": "contains"
     },
     {
@@ -2204,6 +2529,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:floor-area-new-owner-dwelling",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:floor-area-per-dwelling-owner",
       "to": "theme:living-housing",
       "relation": "contains"
@@ -2244,8 +2574,38 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:food-self-sufficiency-rate-calorie",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:food-store-count",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:foreign-employing-establishment-count",
       "to": "theme:foreign-residents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:foreign-guest-nights-china",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:foreign-guest-nights-south-korea",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:foreign-guest-nights-taiwan",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:foreign-guest-nights-usa",
+      "to": "theme:tourism",
       "relation": "contains"
     },
     {
@@ -2285,6 +2645,11 @@
     },
     {
       "from": "ranking:foreign-resident-count",
+      "to": "theme:foreign-residents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:foreign-resident-population",
       "to": "theme:foreign-residents",
       "relation": "contains"
     },
@@ -2374,6 +2739,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:fulfillment-rate",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:furniture-household-goods-budget-share-kakei",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -2429,7 +2799,17 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:game-meat-utilization",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:garbage-final-disposal",
+      "to": "theme:waste-recycling",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:garbage-landfill-rate",
       "to": "theme:waste-recycling",
       "relation": "contains"
     },
@@ -2441,6 +2821,11 @@
     {
       "from": "ranking:garden-maintenance-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:gas-station-count",
+      "to": "theme:geographic-access",
       "relation": "contains"
     },
     {
@@ -2461,6 +2846,11 @@
     {
       "from": "ranking:gasoline-consumption-quantity",
       "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:gasoline-sales-volume",
+      "to": "theme:regional-energy",
       "relation": "contains"
     },
     {
@@ -2509,6 +2899,26 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:general-revenue-ratio-pref-finance",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:geriatric-health-facility-capacity",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:geriatric-health-facility-residents",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:geriatric-health-facility-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:gini-coefficient-disposable-income",
       "to": "theme:real-income",
       "relation": "contains"
@@ -2534,6 +2944,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:good-self-rated-health-rate-6plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:governor-salary-prefecture",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:green-beans-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -2551,6 +2971,11 @@
     {
       "from": "ranking:green-tea-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:greenhouse-gas-calculated-emissions",
+      "to": "theme:regional-energy",
       "relation": "contains"
     },
     {
@@ -2609,7 +3034,52 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:health-checkup-blood-pressure-medication-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:health-checkup-breakfast-skipping-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-consumption-expenditure",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-daily-activity-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-daily-drinking-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-daily-snacking-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-exercise-habit-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-exercise-habit-rate",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-fast-eating-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-fast-walking-rate",
       "to": "theme:health-checkups",
       "relation": "contains"
     },
@@ -2619,7 +3089,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:health-checkup-rate-20plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:health-checkup-recipients",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-sufficient-sleep-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-weight-gain-10kg-rate",
       "to": "theme:health-checkups",
       "relation": "contains"
     },
@@ -2654,8 +3139,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:heatstroke-emergency-transports-per-100k",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:heatstroke-emergency-transports",
       "to": "theme:climate",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hen-egg-production",
+      "to": "theme:agriculture-production",
       "relation": "contains"
     },
     {
@@ -2684,8 +3179,38 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:high-school-education-cost-fulltime-per-student",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:high-school-graduates-out-of-prefecture-job-ratio",
       "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-employed",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-job-opening-ratio",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-job-openings",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-job-seekers",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-students-per-teacher",
+      "to": "theme:education-culture",
       "relation": "contains"
     },
     {
@@ -2699,6 +3224,21 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:hilly-area-direct-payment-area",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:historic-site-scenic-natural-monument-count",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-leisure-annual-participation-rate",
+      "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:hobby-leisure-avg-time-employed-female",
       "to": "theme:cultural-participation",
       "relation": "contains"
@@ -2715,6 +3255,11 @@
     },
     {
       "from": "ranking:hobby-leisure-avg-time-employed-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-leisure-avg-time-male",
       "to": "theme:daily-time-use",
       "relation": "contains"
     },
@@ -2725,6 +3270,16 @@
     },
     {
       "from": "ranking:hobby-participation-rate-calligraphy",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-chorus",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-cinema",
       "to": "theme:cultural-participation",
       "relation": "contains"
     },
@@ -2754,6 +3309,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:hobby-participation-rate-japanese-dance",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-japanese-music",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:hobby-participation-rate-karaoke",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -2775,6 +3340,16 @@
     },
     {
       "from": "ranking:hobby-participation-rate-photography",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-popular-music",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-pottery",
       "to": "theme:cultural-participation",
       "relation": "contains"
     },
@@ -2814,6 +3389,21 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:hobby-participation-rate-western-dance",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hobby-participation-rate-writing",
+      "to": "theme:cultural-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:home-care-support-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:home-care-worker-annual-income",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -2839,8 +3429,43 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:home-visit-care-office-count",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:home-visit-medical-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:home-visit-nursing-station-count",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:horse-mackerel-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-delivery-cases",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-dialysis-machine-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-home-dental-acceptance-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-sick-child-daycare-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -2994,8 +3619,23 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
+      "to": "theme:household-assets-debt",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:husband-childcare-rate",
       "to": "theme:gender-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:icu-bed-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:important-cultural-property-count",
+      "to": "theme:education-culture",
       "relation": "contains"
     },
     {
@@ -3074,6 +3714,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:information-communication-coefficient",
+      "to": "theme:communication-access",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:information-communication-industry-annual-income",
       "to": "theme:information-industry",
       "relation": "contains"
@@ -3104,6 +3749,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:inpatients-from-outside-prefecture-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:inpatients-treated-outside-prefecture-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:instant-noodles-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -3111,6 +3766,11 @@
     {
       "from": "ranking:intellectual-crime-per-100k",
       "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:intellectual-disability-certificates-issued",
+      "to": "theme:disability-support",
       "relation": "contains"
     },
     {
@@ -3175,6 +3835,11 @@
     },
     {
       "from": "ranking:job-change-rate",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:job-change-seekers",
       "to": "theme:labor-mobility",
       "relation": "contains"
     },
@@ -3264,6 +3929,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:junior-high-school-education-cost-per-student",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:junior-high-school-gymnasium-count",
       "to": "theme:sports-participation",
       "relation": "contains"
@@ -3304,6 +3974,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:kei-car-count",
+      "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:kerosene-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -3311,6 +3986,11 @@
     {
       "from": "ranking:kerosene-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:kindergarten-count-per-100k-3-5",
+      "to": "theme:childcare-services",
       "relation": "contains"
     },
     {
@@ -3341,6 +4021,16 @@
     {
       "from": "ranking:labor-force-population-ratio-woman",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:land-house-debt-repayment-worker-households",
+      "to": "theme:household-assets-debt",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:land-productivity-per-ha",
+      "to": "theme:agriculture-production",
       "relation": "contains"
     },
     {
@@ -3474,12 +4164,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:life-expectancy-65-male",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:local-allocation-tax-ratio-pref-finance",
       "to": "theme:local-finance",
       "relation": "contains"
     },
     {
       "from": "ranking:local-bonds-prefecture",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:local-debt-current-ratio",
       "to": "theme:local-finance",
       "relation": "contains"
     },
@@ -3504,9 +4204,24 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:low-birthweight-rate-per-1000-births",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:low-cost-care-home-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:low-elevation-population-ratio-5m",
       "to": "geo:population-low-elevation",
       "relation": "geo"
+    },
+    {
+      "from": "ranking:low-elevation-population-ratio-5m",
+      "to": "theme:tsunami-exposure",
+      "relation": "contains"
     },
     {
       "from": "ranking:lowest-temperature",
@@ -3514,8 +4229,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:lung-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:mackerel-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:main-household-ratio-main-earner-employee-commute-90min",
+      "to": "theme:geographic-access",
       "relation": "contains"
     },
     {
@@ -3539,8 +4264,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:major-lake-area",
+      "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:male-part-time-hourly-wage",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:mammography-hospital-count",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -3574,6 +4309,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:manufacturing-industry-annual-income",
+      "to": "theme:manufacturing",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:manufacturing-shipment-amount-per-employee",
       "to": "theme:manufacturing",
       "relation": "contains"
@@ -3585,6 +4325,11 @@
     },
     {
       "from": "ranking:manufacturing-shipment-amount",
+      "to": "theme:manufacturing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:manufacturing-value-added-ratio",
       "to": "theme:manufacturing",
       "relation": "contains"
     },
@@ -3639,8 +4384,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:married-population-male",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:massage-fee-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:maternity-hospital-consumption-expenditure",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -3664,6 +4419,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:media-avg-time-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:media-production-employees",
       "to": "theme:local-services",
       "relation": "contains"
@@ -3681,6 +4441,11 @@
     {
       "from": "ranking:media-production-revenue",
       "to": "theme:local-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:medical-care-avg-time-male",
+      "to": "theme:daily-time-use",
       "relation": "contains"
     },
     {
@@ -3719,6 +4484,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:medical-welfare-industry-annual-income",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:mens-clothing-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -3739,6 +4509,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:mental-disability-certificates-issued",
+      "to": "theme:disability-support",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:metabolic-syndrome-prevalence-among-checkup-recipients",
       "to": "theme:health-checkups",
       "relation": "contains"
@@ -3751,6 +4526,11 @@
     {
       "from": "ranking:midwife-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:midwife-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -3829,6 +4609,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:monthly-parking-consumption-expenditure",
+      "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:mothers-age-at-first-birth",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -3850,6 +4635,16 @@
     },
     {
       "from": "ranking:moving-in-excess-rate",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:moving-in-rate-japanese",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:moving-out-rate-japanese",
       "to": "theme:population-dynamics",
       "relation": "contains"
     },
@@ -3884,7 +4679,27 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:national-assessment-elementary-japanese-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-elementary-mathematics-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:national-assessment-elementary-reading-like-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-elementary-school-enjoyment-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-elementary-self-esteem-rate",
       "to": "theme:education-culture",
       "relation": "contains"
     },
@@ -3899,13 +4714,43 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:national-assessment-junior-high-japanese-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-junior-high-mathematics-correct-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-junior-high-school-enjoyment-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-assessment-junior-high-self-esteem-rate",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:national-medical-expense-per-person",
       "to": "theme:healthcare",
       "relation": "contains"
     },
     {
+      "from": "ranking:national-park-area",
+      "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:national-quasi-national-park-visits",
       "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:national-treasure-count",
+      "to": "theme:education-culture",
       "relation": "contains"
     },
     {
@@ -3974,6 +4819,41 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:net-decrease-rate-land-house-loans-worker-households",
+      "to": "theme:household-assets-debt",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:net-increase-rate-deposits-worker-households",
+      "to": "theme:household-assets-debt",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:net-migration-aged-0-14",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:net-migration-aged-20s",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:net-migration-aged-30s",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:net-migration-aged-65-plus",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:never-married-population-male",
+      "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:new-cancer-incidence-count",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -3981,6 +4861,31 @@
     {
       "from": "ranking:new-condo-starts",
       "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:new-employment-rate",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:new-graduate-scheduled-salary-highschool-female",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:new-graduate-scheduled-salary-highschool-male",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:new-graduate-scheduled-salary-university-female",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:new-graduate-scheduled-salary-university-male",
+      "to": "theme:labor-wages",
       "relation": "contains"
     },
     {
@@ -4009,8 +4914,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:nicu-bed-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:non-regular-employment-rate",
       "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:non-store-retailer-count",
+      "to": "theme:retail-commerce",
       "relation": "contains"
     },
     {
@@ -4144,6 +5059,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:nursing-care-consumption-expenditure",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:nursing-care-insurance-benefit",
       "to": "theme:long-term-care",
       "relation": "contains"
@@ -4169,6 +5089,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:oak-wilt-damage-volume",
+      "to": "theme:forestry-timber",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:octopus-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -4186,6 +5111,21 @@
     {
       "from": "ranking:onion-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:onsen-annual-overnight-guest-count",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:onsen-source-count",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:opendata-adoption-rate-municipalities",
+      "to": "theme:local-government-digital",
       "relation": "contains"
     },
     {
@@ -4244,7 +5184,17 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:outpatient-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:outpatient-rate-per-100k",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:outpatients-treated-outside-prefecture-rate",
       "to": "theme:healthcare",
       "relation": "contains"
     },
@@ -4264,12 +5214,47 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:pachinko-shop-density-per-10k",
+      "to": "theme:local-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:paid-nursing-home-capacity-per-1000-65plus",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:paid-nursing-home-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:painless-delivery-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:palliative-care-ward-bed-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:passenger-car-transport-persons-commercial",
+      "to": "theme:regional-transport",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:passenger-ship-transport",
       "to": "theme:ports",
       "relation": "contains"
     },
     {
       "from": "ranking:patent-application-count",
+      "to": "theme:innovation-patents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:patent-attorney-count",
       "to": "theme:innovation-patents",
       "relation": "contains"
     },
@@ -4329,6 +5314,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:perinatal-mortality-rate-per-1000-births",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:personal-care-avg-time-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:personal-computer-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -4384,8 +5379,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:pig-slaughter-count",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:pilot-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:pine-wilt-damage-volume",
+      "to": "theme:forestry-timber",
       "relation": "contains"
     },
     {
@@ -4410,6 +5415,11 @@
     },
     {
       "from": "ranking:police-department-staff",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:police-expenditure-ratio-pref-finance",
       "to": "theme:local-finance",
       "relation": "contains"
     },
@@ -4494,6 +5504,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:port-vehicle-ferry",
+      "to": "theme:freight-logistics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:port-vehicle-ferry",
+      "to": "theme:ports",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:potato-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -4569,6 +5589,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:prefectural-nature-park-area",
+      "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:prefectural-public-building-floor-area",
       "to": "theme:local-finance",
       "relation": "contains"
@@ -4584,6 +5609,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:primary-emergency-pediatric-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:primary-school-commute-time-weekday",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -4591,6 +5621,11 @@
     {
       "from": "ranking:prime-contractor-completed-construction",
       "to": "theme:construction-industry",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:private-employees",
+      "to": "theme:local-economy",
       "relation": "contains"
     },
     {
@@ -4639,8 +5674,53 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:production-process-worker-rate",
+      "to": "theme:manufacturing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:professional-technical-worker-rate",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:propane-gas-consumption-expenditure",
+      "to": "theme:regional-energy",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-capacity",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-residents",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-staff",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:psychiatric-hospital-count-per-100k",
       "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-actual-households-sick-disabled",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-education-beneficiaries-per-1000",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-expenditure-ratio-pref-finance",
+      "to": "theme:public-assistance",
       "relation": "contains"
     },
     {
@@ -4654,8 +5734,33 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:public-assistance-housing-beneficiaries-per-1000",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-medical-beneficiaries-per-1000",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-nursing-beneficiaries-per-1000",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-assistance-started-households",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:public-bath-count-per-100k",
       "to": "theme:local-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:public-bond-expenses-purpose-prefecture",
+      "to": "theme:local-finance",
       "relation": "contains"
     },
     {
@@ -4731,6 +5836,16 @@
     {
       "from": "ranking:public-works-expenditure-ratio-pref-finance",
       "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:quasi-national-park-area",
+      "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:radiation-therapy-hospital-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -4919,7 +6034,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:resident-foreigner-asia",
+      "to": "theme:foreign-residents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:resident-foreigner-europe",
+      "to": "theme:foreign-residents",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:resident-foreigner-population",
+      "to": "theme:foreign-residents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:resident-foreigner-south-america",
       "to": "theme:foreign-residents",
       "relation": "contains"
     },
@@ -4949,6 +6079,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:residential-telephone-subscription-count-per-1000",
+      "to": "theme:communication-access",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:restaurant-count-per-1000",
       "to": "theme:local-services",
       "relation": "contains"
@@ -4974,6 +6109,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:retirement-allowance-admin-prefecture",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:rice-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -4981,6 +6121,16 @@
     {
       "from": "ranking:rice-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:rice-harvest-volume",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:rice-yield-per-10a",
+      "to": "theme:agriculture-production",
       "relation": "contains"
     },
     {
@@ -4999,6 +6149,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:road-bridge-expenses-prefecture",
+      "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:road-expressway-length",
       "to": "theme:roads",
       "relation": "contains"
@@ -5006,6 +6161,11 @@
     {
       "from": "ranking:road-general-prefectural-length",
       "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:road-heavy-vehicle-share",
+      "to": "theme:freight-logistics",
       "relation": "contains"
     },
     {
@@ -5024,6 +6184,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:road-peak-travel-speed",
+      "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:road-prefectural-route-length",
       "to": "theme:roads",
       "relation": "contains"
@@ -5035,6 +6200,11 @@
     },
     {
       "from": "ranking:road-total-length",
+      "to": "theme:roads",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:road-traffic-congestion",
       "to": "theme:roads",
       "relation": "contains"
     },
@@ -5114,6 +6284,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:sanitation-expenditure-ratio-pref-finance",
+      "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:sardine-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -5144,8 +6319,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:scheduled-working-hours-male",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:school-teacher-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:schoolwork-avg-time-male",
+      "to": "theme:daily-time-use",
       "relation": "contains"
     },
     {
@@ -5164,6 +6349,31 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:seafood-processing-plant-count",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:seafood-processing-workers",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:secondary-activity-avg-time-employed-female",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:secondary-activity-avg-time-employed-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:secondary-emergency-pediatric-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:securities-balance",
       "to": "theme:household-assets-debt",
       "relation": "contains"
@@ -5176,6 +6386,11 @@
     {
       "from": "ranking:self-financing-ratio",
       "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:self-study-avg-time-male",
+      "to": "theme:daily-time-use",
       "relation": "contains"
     },
     {
@@ -5226,6 +6441,16 @@
     {
       "from": "ranking:shochu-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:shopping-avg-time-male-employed",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:short-stay-care-capacity",
+      "to": "theme:long-term-care",
       "relation": "contains"
     },
     {
@@ -5324,6 +6549,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:site-area-per-dwelling",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sixth-industry-sales-farm-direct-sales-outlets",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:sleep-avg-time-female",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -5334,8 +6569,38 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:sleep-under-6hours-rate-12plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:small-scale-nursery-enrolled-children",
+      "to": "theme:childcare-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:smoke-emission-facility-count",
+      "to": "theme:environmental-quality",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:smoking-cessation-outpatient-hospital-count",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:smoking-rate-20plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:smoking-rate-male-age-adjusted",
       "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:snow-weather-traffic-accidents-per-100k",
+      "to": "theme:safety",
       "relation": "contains"
     },
     {
@@ -5351,6 +6616,11 @@
     {
       "from": "ranking:social-increase-rate",
       "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:socializing-avg-time-male",
+      "to": "theme:daily-time-use",
       "relation": "contains"
     },
     {
@@ -5371,6 +6641,21 @@
     {
       "from": "ranking:soy-sauce-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:special-nursing-home-capacity",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:special-nursing-home-residents",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:special-nursing-home-staff",
+      "to": "theme:long-term-care",
       "relation": "contains"
     },
     {
@@ -5399,6 +6684,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:sports-avg-time-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:sports-club-fee-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -5410,6 +6700,16 @@
     },
     {
       "from": "ranking:sports-park-count",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-badminton",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-baseball",
       "to": "theme:sports-participation",
       "relation": "contains"
     },
@@ -5429,12 +6729,52 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:sports-participation-rate-gym-training",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:sports-participation-rate-hiking",
       "to": "theme:sports-participation",
       "relation": "contains"
     },
     {
+      "from": "ranking:sports-participation-rate-jogging",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:sports-participation-rate-skiing",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-soccer",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-swimming",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-table-tennis",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-tennis",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-walking",
+      "to": "theme:sports-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:sports-participation-rate-yoga",
       "to": "theme:sports-participation",
       "relation": "contains"
     },
@@ -5451,6 +6791,26 @@
     {
       "from": "ranking:ss-pollution-load",
       "to": "theme:environmental-quality",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:standard-land-price-commercial",
+      "to": "theme:land-property-market",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:standard-price-change-rate-commercial",
+      "to": "theme:land-property-market",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:standardized-mortality-rate-per-1000",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:started-building-construction-cost",
+      "to": "theme:construction-industry",
       "relation": "contains"
     },
     {
@@ -5474,8 +6834,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:stomach-cancer-screening-rate-40plus",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:strawberry-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:stress-or-worry-rate-12plus",
+      "to": "theme:health-checkups",
       "relation": "contains"
     },
     {
@@ -5491,6 +6861,11 @@
     {
       "from": "ranking:subcontractor-completed-construction",
       "to": "theme:construction-industry",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:subsistence-farm-households",
+      "to": "theme:agriculture-production",
       "relation": "contains"
     },
     {
@@ -5521,6 +6896,11 @@
     {
       "from": "ranking:supplement-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:supplementary-education-group-consumption-expenditure",
+      "to": "theme:education-culture",
       "relation": "contains"
     },
     {
@@ -5576,6 +6956,21 @@
     {
       "from": "ranking:telework-rate",
       "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:tertiary-activity-avg-time-employed-female",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:tertiary-activity-avg-time-employed-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:theater-music-hall",
+      "to": "theme:cultural-participation",
       "relation": "contains"
     },
     {
@@ -5784,6 +7179,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:total-guest-nights-out-of-prefecture",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:total-museum-count",
       "to": "theme:cultural-participation",
       "relation": "contains"
@@ -5839,6 +7239,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:traffic-accident-casualties-elementary-pupils-7-12",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:traffic-accident-count-per-1000-km",
       "to": "theme:roads",
       "relation": "contains"
@@ -5874,6 +7279,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:traffic-accidents-party-a-age-75-plus-per-100k",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:train-commuter-pass-consumption-expenditure",
       "to": "theme:railway",
       "relation": "contains"
@@ -5884,8 +7294,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:train-student-pass-consumption-expenditure",
+      "to": "theme:railway",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:transport-communication-budget-share-kakei",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:travel-annual-participation-rate",
+      "to": "theme:tourism",
       "relation": "contains"
     },
     {
@@ -6004,6 +7424,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:university-capacity-index",
+      "to": "theme:education-culture",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:university-count-per-100k",
       "to": "theme:education-culture",
       "relation": "contains"
@@ -6016,6 +7441,21 @@
     {
       "from": "ranking:university-professor-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:unlicensed-nursery-children-count",
+      "to": "theme:childcare-services",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:unmarried-ratio-female-30-34",
+      "to": "theme:aging-society",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:unmarried-ratio-male-30-34",
+      "to": "theme:aging-society",
       "relation": "contains"
     },
     {
@@ -6099,7 +7539,37 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:volunteer-fire-corps-branch-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:volunteer-fire-corps-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:volunteer-firefighters",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:voter-turnout-city-assembly",
+      "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:voter-turnout-council-district",
+      "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:voter-turnout-governor",
+      "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:voter-turnout-house-single",
       "to": "theme:community-participation",
       "relation": "contains"
     },
@@ -6119,8 +7589,28 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:waste-generated-group-collection",
+      "to": "theme:waste-recycling",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:waste-per-capita-per-day",
+      "to": "theme:waste-recycling",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:waste-recycling-rate",
       "to": "theme:waste-recycling",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:water-pollution-control-law-facility-count",
+      "to": "theme:environmental-quality",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:water-sewer-consumption-expenditure",
+      "to": "theme:water-services",
       "relation": "contains"
     },
     {
@@ -6144,8 +7634,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:welfare-commissioner-count-per-100k",
+      "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:welfare-expenditure-ratio-pref-finance",
       "to": "theme:local-finance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:welfare-office-public-assistance-applications-per-1000-households",
+      "to": "theme:public-assistance",
       "relation": "contains"
     },
     {
@@ -6166,6 +7666,11 @@
     {
       "from": "ranking:white-bread-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:wholesale-annual-sales-amount",
+      "to": "theme:retail-commerce",
       "relation": "contains"
     },
     {
@@ -6204,6 +7709,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:wooden-housing-ratio",
+      "to": "theme:living-housing",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:woodland-area",
       "to": "theme:forestry-timber",
       "relation": "contains"
@@ -6214,12 +7724,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:woody-biomass-chip-use",
+      "to": "theme:forestry-timber",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:work-avg-time-employed-female",
       "to": "theme:daily-time-use",
       "relation": "contains"
     },
     {
       "from": "ranking:work-avg-time-employed-male",
+      "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:work-avg-time-male",
       "to": "theme:daily-time-use",
       "relation": "contains"
     },

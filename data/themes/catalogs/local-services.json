@@ -332,6 +332,16 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "pachinko-shop-density-per-10k",
+      "shortLabel": "パチンコ店舗数(人口当たり)",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "surveyedAt": "2026-12-22",
+        "rationale": "身近な娯楽施設であるパチンコ店が人口に対してどれだけあるかが分かる。"
+      }
     }
   ],
   "charts": [],

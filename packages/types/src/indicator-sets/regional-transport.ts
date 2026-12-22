@@ -69,6 +69,36 @@ export const REGIONAL_TRANSPORT_SET: IndicatorSet = {
       "rankingKey": "bus-driver-annual-income",
       "shortLabel": "バス運転者の平均年収",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "bus-passenger-transport-persons-commercial",
+      "shortLabel": "営業用バスの輸送人員",
+      "role": "context"
+    },
+    {
+      "rankingKey": "passenger-car-transport-persons-commercial",
+      "shortLabel": "タクシー等の輸送人員",
+      "role": "context"
+    },
+    {
+      "rankingKey": "commute-by-bicycle",
+      "shortLabel": "自転車の通勤・通学者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "commute-on-foot",
+      "shortLabel": "徒歩の通勤・通学者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "kei-car-count",
+      "shortLabel": "軽自動車等の台数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "monthly-parking-consumption-expenditure",
+      "shortLabel": "月極駐車場代の支出",
+      "role": "context"
     }
   ],
   "keywords": [

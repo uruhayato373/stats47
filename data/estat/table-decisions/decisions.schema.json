@@ -1,0 +1,116 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "e-Stat の一般の表・小地域の表の採否 (data/estat/table-decisions/decisions.json)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "observedAt",
+    "population",
+    "classes",
+    "tables"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "observedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "population": {
+      "type": "object",
+      "required": [
+        "normal",
+        "smallArea",
+        "definition"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "normal": {
+          "type": "integer"
+        },
+        "smallArea": {
+          "type": "integer"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "classes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "class",
+          "count",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "class": {
+            "type": "string",
+            "pattern": "^[A-C]\\d$"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statsDataIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^\\d{10}$"
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "statsDataId",
+          "decision",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "statsDataId": {
+            "type": "string",
+            "pattern": "^\\d{10}$"
+          },
+          "decision": {
+            "enum": [
+              "implemented",
+              "covered",
+              "hold",
+              "excluded"
+            ],
+            "description": "implemented = 指標にした / covered = 公開中の指標で同じ内容が見られる / hold = 理由が解けたら採れる / excluded = 使わない"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metricKeys": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}

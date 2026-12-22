@@ -40,6 +40,7 @@ export const METRIC_KEYS = [
   'road-heavy-vehicle-share',
   'road-peak-travel-speed',
   'snow-weather-traffic-accidents-per-100k',
+  'pharmacy-sunday-opening-registered-per-100k',
 ];
 
 /** 一括の取り込みの対象: 登録済みの指標のうち、展開の台帳に県ランキングの候補が残っているもの。 */

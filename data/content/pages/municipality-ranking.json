@@ -274,6 +274,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:arrivals-from-abroad",
+      "kind": "municipality-ranking",
+      "key": "arrivals-from-abroad",
+      "title": "国外からの転入者数の市区町村ランキング",
+      "href": "/municipalities/ranking/arrivals-from-abroad",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:arrivals-from-abroad-foreign",
+      "kind": "municipality-ranking",
+      "key": "arrivals-from-abroad-foreign",
+      "title": "国外からの転入者数の市区町村ランキング",
+      "href": "/municipalities/ranking/arrivals-from-abroad-foreign",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:assembly-expense-municipal",
       "kind": "municipality-ranking",
       "key": "assembly-expense-municipal",
@@ -1186,6 +1202,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:departures-abroad",
+      "kind": "municipality-ranking",
+      "key": "departures-abroad",
+      "title": "国外への転出者数の市区町村ランキング",
+      "href": "/municipalities/ranking/departures-abroad",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:departures-abroad-foreign",
+      "kind": "municipality-ranking",
+      "key": "departures-abroad-foreign",
+      "title": "国外への転出者数の市区町村ランキング",
+      "href": "/municipalities/ranking/departures-abroad-foreign",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:deposit-withdrawals-worker-households",
       "kind": "municipality-ranking",
       "key": "deposit-withdrawals-worker-households",
@@ -1607,6 +1639,14 @@
       "key": "dwellings-with-flush-toilet",
       "title": "水洗トイレのある住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-flush-toilet",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:early-neonatal-deaths",
+      "kind": "municipality-ranking",
+      "key": "early-neonatal-deaths",
+      "title": "早期新生児死亡数の市区町村ランキング",
+      "href": "/municipalities/ranking/early-neonatal-deaths",
       "published": false
     },
     {
@@ -3466,6 +3506,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:infant-deaths",
+      "kind": "municipality-ranking",
+      "key": "infant-deaths",
+      "title": "乳児死亡数の市区町村ランキング",
+      "href": "/municipalities/ranking/infant-deaths",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:inflow-population-from-other-prefectures",
       "kind": "municipality-ranking",
       "key": "inflow-population-from-other-prefectures",
@@ -3936,6 +3984,14 @@
       "title": "地方譲与税の市区町村ランキング",
       "href": "/municipalities/ranking/local-transfer-tax-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:low-birth-weight-births-under-2500g",
+      "kind": "municipality-ranking",
+      "key": "low-birth-weight-births-under-2500g",
+      "title": "2500ｇ未満の出生数の市区町村ランキング",
+      "href": "/municipalities/ranking/low-birth-weight-births-under-2500g",
+      "published": false
     },
     {
       "id": "municipality-ranking:low-cost-care-home-capacity",
@@ -4568,6 +4624,62 @@
       "title": "近隣商業地域面積の市区町村ランキング",
       "href": "/municipalities/ranking/neighborhood-commercial-district-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:neonatal-deaths",
+      "kind": "municipality-ranking",
+      "key": "neonatal-deaths",
+      "title": "新生児死亡数の市区町村ランキング",
+      "href": "/municipalities/ranking/neonatal-deaths",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-0-14",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-0-14",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-0-14",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s-female",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s-female",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s-male",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s-male",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-30s",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-30s",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-30s",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-65-plus",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-65-plus",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-65-plus",
+      "published": false
     },
     {
       "id": "municipality-ranking:new-condo-starts",
@@ -7114,6 +7226,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:retail-employees",
+      "kind": "municipality-ranking",
+      "key": "retail-employees",
+      "title": "小売業従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/retail-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:retail-floor-space",
       "kind": "municipality-ranking",
       "key": "retail-floor-space",
@@ -7831,6 +7951,22 @@
       "key": "stereo-ownership-all-households",
       "title": "ステレオ所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/stereo-ownership-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:stillbirths",
+      "kind": "municipality-ranking",
+      "key": "stillbirths",
+      "title": "死産数の市区町村ランキング",
+      "href": "/municipalities/ranking/stillbirths",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:stillbirths-after-22-weeks",
+      "kind": "municipality-ranking",
+      "key": "stillbirths-after-22-weeks",
+      "title": "死産数の市区町村ランキング",
+      "href": "/municipalities/ranking/stillbirths-after-22-weeks",
       "published": false
     },
     {

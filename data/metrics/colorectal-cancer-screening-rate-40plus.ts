@@ -1,0 +1,54 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const colorectalCancerScreeningRate40plus: MetricConfig = {
+  "key": "colorectal-cancer-screening-rate-40plus",
+  "title": "大腸がん検診を受けた人の割合",
+  "subtitle": "40歳以上・過去1年間",
+  "description": "40歳以上のうち、過去1年間に大腸がん検診を受けた人の割合。",
+  "note": "2022年の大規模調査の値。入院している人は含まない。回答が不詳の人を含む総数に対する割合で、年齢の構成の違いはならしていない。人数は千人単位の推計値。国の報告書でよく使われる69歳以下に限った受診率とは、対象の年齢が違う。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002041074",
+    "cdCat02": "160",
+    "cdCat03": "120",
+    "cdCat04": "464",
+    "cdCat05": "1",
+    "cdTab": "3170",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "120"
+      ],
+      "denominatorCodes": [
+        "120",
+        "130",
+        "140"
+      ]
+    },
+    "displayName": "国民生活基礎調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002041074"
+  },
+  "denominator": "none",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  visualization: {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": { "conversionFactor": 1, "decimalPlaces": 1 },
+  "calculation": {
+    "isCalculated": false
+  },
+  "surveyId": "comprehensive-living-conditions-survey",
+  "isActive": true,
+};

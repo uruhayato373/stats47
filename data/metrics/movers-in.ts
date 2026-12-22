@@ -47,6 +47,16 @@ export const moversIn: MetricConfig = {
         "unit": "人/100km²",
         "decimalPlaces": 2,
       },
+      {
+        "type": "series",
+        "metric": "movers-in-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "movers-in-female",
+        "label": "女性",
+      },
     ],
   },
   "isActive": true,

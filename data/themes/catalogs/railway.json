@@ -101,6 +101,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "train-student-pass-consumption-expenditure",
+      "shortLabel": "鉄道の通学定期代の支出",
+      "role": "context",
+      "selection": {
+        "proposedBy": "家計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004023605",
+        "surveyedAt": "2026-12-22",
+        "rationale": "県庁所在市の世帯が鉄道の通学定期にいくら支出しているかが分かる。"
+      }
     }
   ],
   "charts": [],

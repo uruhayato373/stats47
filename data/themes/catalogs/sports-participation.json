@@ -349,6 +349,127 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "health-checkup-exercise-habit-rate",
+      "shortLabel": "運動習慣のある人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「第11回NDBオープンデータ」特定健診質問票（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+        "surveyedAt": "2026-12-22",
+        "rationale": "40〜74歳の健診受診者のうち、運動を続けている人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-walking",
+      "shortLabel": "ウォーキングの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "ウォーキングや軽い体操をする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-jogging",
+      "shortLabel": "ジョギングの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "ジョギングやマラソンをする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-gym-training",
+      "shortLabel": "器具トレーニングの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "器具を使ったトレーニングをする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-yoga",
+      "shortLabel": "ヨガの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "ヨガをする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-swimming",
+      "shortLabel": "水泳の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "水泳をする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-baseball",
+      "shortLabel": "野球の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "野球をする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-soccer",
+      "shortLabel": "サッカーの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "サッカーをする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-tennis",
+      "shortLabel": "テニスの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "テニスをする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-table-tennis",
+      "shortLabel": "卓球の行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "卓球をする人の割合が分かる。"
+      }
+    },
+    {
+      "rankingKey": "sports-participation-rate-badminton",
+      "shortLabel": "バドミントンの行動者率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会生活基本調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456409",
+        "surveyedAt": "2026-12-22",
+        "rationale": "バドミントンをする人の割合が分かる。"
+      }
     }
   ],
   "charts": [],

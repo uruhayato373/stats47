@@ -64,6 +64,11 @@ export const WATER_SERVICES_SET: IndicatorSet = {
       "rankingKey": "sewerage-penetration-rate-2012on",
       "shortLabel": "下水道普及率 (2012年以降の系列)",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "water-sewer-consumption-expenditure",
+      "shortLabel": "上下水道料の支出",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -49,6 +49,31 @@ export const CHILDCARE_SERVICES_SET: IndicatorSet = {
       "rankingKey": "nursery-teacher-annual-income",
       "shortLabel": "保育士の平均年収",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "after-school-club-waiting-children-per-100-registered",
+      "shortLabel": "学童の待機児童割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "unlicensed-nursery-children-count",
+      "shortLabel": "認可外保育の利用児童数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "small-scale-nursery-enrolled-children",
+      "shortLabel": "小規模保育の在所児数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "shortLabel": "幼稚園数(人口当たり)",
+      "role": "context"
+    },
+    {
+      "rankingKey": "childcare-fee-consumption-expenditure",
+      "shortLabel": "保育費用の支出額",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -107,6 +107,21 @@ test('47 prefectures retain raw counts, fiscal year and canonical recipe', () =>
     source.rows
   );
   assert.equal(payload.meta.recipe.estatParams.cdCat01, 'C350302');
+  // 市区町村版の出典 (citySource) を持っていても、都道府県の表から作る
+  assert.equal(payload.meta.recipe.estatParams.statsDataId, '0000010103');
+  assert.equal(payload.entityKind, 'prefecture');
+});
+
+test('a metric without prefecture values is rejected', () => {
+  assert.throws(
+    () =>
+      buildRetailPayload(
+        parseRetailEmployees(fixture()),
+        { ...retailEmployees, entities: ['city'] },
+        '2026-09-11T00:00:00.000Z'
+      ),
+    /prefecture and city only/
+  );
 });
 
 test('historical missing data cannot be imputed into the adopted 2021 series', () => {
@@ -286,11 +301,11 @@ const badConfigs = [
     /only adopted 2021 year/,
   ],
   [
-    'municipality enabled',
+    'unknown entity added',
     (c) => {
       c.entities.push('municipality');
     },
-    /prefecture only/,
+    /prefecture and city only/,
   ],
 ];
 for (const [name, mutate, expected] of badConfigs) {

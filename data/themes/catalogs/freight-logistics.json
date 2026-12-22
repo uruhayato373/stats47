@@ -100,6 +100,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "road-heavy-vehicle-share",
+      "shortLabel": "大型車混入率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国土交通省「令和3年度 全国道路・街路交通情勢調査」",
+        "sourceUrl": "https://www.mlit.go.jp/road/census/r3/",
+        "surveyedAt": "2026-12-22",
+        "rationale": "貨物の輸送量に、一般道路を走る大型車の割合を補う。2021年度の1時点なので推移には使わず、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "port-vehicle-ferry",
+      "shortLabel": "港の自動車航送台数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "公開中のランキング（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003130796",
+        "surveyedAt": "2026-12-22",
+        "rationale": "フェリーなどで港を通って運ばれる車両の台数が分かる。"
+      }
     }
   ],
   "charts": [],

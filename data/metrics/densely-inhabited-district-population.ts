@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const denselyInhabitedDistrictPopulation: MetricConfig = {
   "key": "densely-inhabited-district-population",
   "title": "人口集中地区人口",
+  "subtitle": "総数",
   "unit": "人",
   "category": "population",
   "source": {
@@ -53,6 +54,16 @@ export const denselyInhabitedDistrictPopulation: MetricConfig = {
         "denominator": { "kind": "area", "per": 100 },
         "unit": "人/100km²",
         "decimalPlaces": 2,
+      },
+      {
+        "type": "series",
+        "metric": "densely-inhabited-district-population-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "densely-inhabited-district-population-female",
+        "label": "女性",
       },
     ],
   },

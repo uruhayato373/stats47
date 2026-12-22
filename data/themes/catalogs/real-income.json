@@ -325,6 +325,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "cpi-change-rate-food",
+      "shortLabel": "食料の物価上昇率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010212",
+        "surveyedAt": "2026-12-22",
+        "rationale": "食料の値段が前の年からどれだけ上がったかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "cpi-change-rate-utilities",
+      "shortLabel": "光熱・水道の物価上昇率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010212",
+        "surveyedAt": "2026-12-22",
+        "rationale": "光熱・水道の値段が前の年からどれだけ変わったかが分かる。"
+      }
     }
   ],
   "charts": [

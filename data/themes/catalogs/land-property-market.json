@@ -92,6 +92,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "standard-price-change-rate-commercial",
+      "shortLabel": "商業地の地価変動率",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010212",
+        "surveyedAt": "2026-12-22",
+        "rationale": "商業地の地価が上がっているか下がっているかが分かる。掲載済みの変動率は住宅地と工業地だけで商業地が欠けているため主要な列に置く。"
+      }
+    },
+    {
+      "rankingKey": "standard-land-price-commercial",
+      "shortLabel": "商業地の平均価格",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010103",
+        "surveyedAt": "2026-12-22",
+        "rationale": "商業地の土地の価格水準が分かる。"
+      }
     }
   ],
   "charts": [],

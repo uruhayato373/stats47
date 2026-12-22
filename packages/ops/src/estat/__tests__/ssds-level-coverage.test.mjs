@@ -8,6 +8,7 @@ import {
   findLevelGaps,
   parseMetricSource,
   prefPairToCityMetric,
+  prefectureYearIssue,
   stripCatCodePrefix,
 } from "../ssds-level-coverage.mjs";
 
@@ -110,5 +111,20 @@ describe("findLevelGaps と基準", () => {
 
   it("順番待ちへ渡す対応は、統合の候補を除いた取りこぼしだけ", () => {
     assert.deepEqual([...prefPairToCityMetric(gaps)], [["0000010103|C1", "city-only"]]);
+  });
+});
+
+describe("prefectureYearIssue", () => {
+  const metric = { years: { from: 2000, to: 2025 } };
+  const supplement = (years) => ({ ...metric, supplementalSources: [{ years }] });
+  it("県の表が指標の終わりの年に届いていれば指摘しない", () => {
+    assert.equal(prefectureYearIssue("2025", metric), null);
+  });
+  it("補助の出典が終わりの年を受け持つ指標を、県の表が古いと誤って止めない", () => {
+    assert.equal(prefectureYearIssue("2020", supplement([2025])), "補完年の県の値を確認");
+  });
+  it("補助の出典が無い・別の年だけを受け持つなら、県の表が古いと指摘する", () => {
+    assert.equal(prefectureYearIssue("2020", metric), "県の完全年が古い");
+    assert.equal(prefectureYearIssue("2020", supplement([2015])), "県の完全年が古い");
   });
 });

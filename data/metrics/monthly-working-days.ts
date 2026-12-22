@@ -5,6 +5,7 @@ export const monthlyWorkingDays: MetricConfig = {
   "isActive": true,
   "key": "monthly-working-days",
   "title": "労働日数",
+  "subtitle": "男女計",
   "unit": "日",
   "category": "laborwage",
   "source": {
@@ -30,6 +31,17 @@ export const monthlyWorkingDays: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": []
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "monthly-working-days-male",
+        "label": "男性",
+      },
+      {
+        "type": "series",
+        "metric": "monthly-working-days-female",
+        "label": "女性",
+      },
+    ]
   }
 };

@@ -59,6 +59,11 @@ export const CLIMATE_SET: IndicatorSet = {
       "rankingKey": "heatstroke-emergency-transports",
       "shortLabel": "熱中症救急搬送人員",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "shortLabel": "年平均相対湿度",
+      "role": "context"
     }
   ],
   "keywords": [

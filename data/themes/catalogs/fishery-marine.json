@@ -397,6 +397,28 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "seafood-processing-plant-count",
+      "shortLabel": "水産加工場の数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "漁業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002146480",
+        "surveyedAt": "2026-12-22",
+        "rationale": "水産物を加工する工場がどこに多いかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "seafood-processing-workers",
+      "shortLabel": "水産加工場で働く人の数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "漁業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002146486",
+        "surveyedAt": "2026-12-22",
+        "rationale": "工場の数では分からない、水産加工の働き手の規模が分かる。"
+      }
     }
   ],
   "charts": [
