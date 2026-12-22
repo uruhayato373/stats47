@@ -34,6 +34,21 @@ export const PUBLIC_ASSISTANCE_SET: IndicatorSet = {
       "rankingKey": "public-assistance-facility-capacity-per-1000",
       "shortLabel": "保護施設定員数（被保護実人員千人当たり）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "protective-facility-capacity",
+      "shortLabel": "保護施設の定員数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "protective-facility-residents",
+      "shortLabel": "保護施設の在所者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "protective-facility-staff",
+      "shortLabel": "保護施設の従事者数（常勤）",
+      "role": "context"
     }
   ],
   "keywords": [

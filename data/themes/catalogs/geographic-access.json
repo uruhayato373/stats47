@@ -90,6 +90,17 @@
           "readerValue"
         ]
       }
+    },
+    {
+      "rankingKey": "gas-station-count",
+      "shortLabel": "給油所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「H6120」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+        "surveyedAt": "2026-12-22",
+        "rationale": "車での移動を支える給油の拠点の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
     }
   ],
   "charts": [],

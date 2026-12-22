@@ -325,6 +325,39 @@
         "readerQuestion": "自分の県では、他の市区町村や県外へ通勤・通学する人の割合はどのくらいか。",
         "targetReaderOrDecision": "都市圏の通勤圏設定や広域交通政策を検討する自治体・国土交通担当者。"
       }
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-seekers",
+      "shortLabel": "高校新卒の求職者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「F3302」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+        "surveyedAt": "2026-12-22",
+        "rationale": "高校を出て就職を希望する人の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-openings",
+      "shortLabel": "高校新卒の求人数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「F3312」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+        "surveyedAt": "2026-12-22",
+        "rationale": "高校新卒を採りたい企業の求人の規模を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "high-school-new-graduates-employed",
+      "shortLabel": "高校新卒の就職者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「F3322」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+        "surveyedAt": "2026-12-22",
+        "rationale": "求職と求人に対して、実際に就職した人数を示す。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
     }
   ],
   "charts": [],

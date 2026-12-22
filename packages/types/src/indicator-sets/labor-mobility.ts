@@ -109,6 +109,21 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-seekers",
+      "shortLabel": "高校新卒の求職者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-openings",
+      "shortLabel": "高校新卒の求人数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-employed",
+      "shortLabel": "高校新卒の就職者数",
+      "role": "context"
     }
   ],
   "keywords": [

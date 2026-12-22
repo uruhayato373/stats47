@@ -244,6 +244,31 @@ export const SAFETY_SET: IndicatorSet = {
       "rankingKey": "heatstroke-emergency-transports-per-100k",
       "shortLabel": "熱中症の救急搬送 (人口10万人当たり)",
       "role": "context"
+    },
+    {
+      "rankingKey": "fire-station-count",
+      "shortLabel": "消防本部・署数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "volunteer-firefighters",
+      "shortLabel": "消防団員数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "volunteer-fire-corps-count",
+      "shortLabel": "消防団数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "volunteer-fire-corps-branch-count",
+      "shortLabel": "消防分団数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "ambulance-vehicle-count",
+      "shortLabel": "救急自動車数",
+      "role": "context"
     }
   ],
   "keywords": [

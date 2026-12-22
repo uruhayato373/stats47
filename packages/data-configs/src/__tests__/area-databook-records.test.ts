@@ -45,10 +45,10 @@ describe("台帳 areas.editorial (県の本文)", () => {
 });
 
 describe("台帳 areas.databook-template (県データブックのテンプレート)", () => {
-  it("18 セクション・chart 6 つ・指標のキー 104 件で、chart の生成物が commit 済みの県ページの部品と一致する", () => {
+  it("18 セクション・chart 6 つ・指標のキー 106 件で、chart の生成物が commit 済みの県ページの部品と一致する", () => {
     expect(AREA_DATABOOK_TEMPLATE.sections).toHaveLength(18);
     expect(listTemplateCharts(AREA_DATABOOK_TEMPLATE)).toHaveLength(6);
-    expect(collectTemplateMetricKeys(AREA_DATABOOK_TEMPLATE)).toHaveLength(104);
+    expect(collectTemplateMetricKeys(AREA_DATABOOK_TEMPLATE)).toHaveLength(106);
     const committed = readFileSync(resolve(REPO_ROOT, "apps/web/scripts/data/page-components/area/13000.json"), "utf8");
     expect(templateToPageComponentsJson(AREA_DATABOOK_TEMPLATE)).toBe(committed);
   });

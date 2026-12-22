@@ -569,6 +569,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:ambulance-vehicle-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:amusement-industry-employees",
       "to": "theme:local-services",
       "relation": "contains"
@@ -1051,6 +1056,11 @@
     {
       "from": "ranking:carbonated-drink-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:care-home-yogo-staff",
+      "to": "theme:long-term-care",
       "relation": "contains"
     },
     {
@@ -2084,6 +2094,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:fire-station-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:fiscal-strength-index-prefecture",
       "to": "theme:local-finance",
       "relation": "contains"
@@ -2444,6 +2459,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:gas-station-count",
+      "to": "theme:geographic-access",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:gasoline-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -2506,6 +2526,16 @@
     {
       "from": "ranking:general-perinatal-center-count",
       "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:geriatric-health-facility-residents",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:geriatric-health-facility-staff",
+      "to": "theme:long-term-care",
       "relation": "contains"
     },
     {
@@ -2691,6 +2721,21 @@
     {
       "from": "ranking:high-school-graduates-out-of-prefecture-job-ratio",
       "to": "theme:population-dynamics",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-employed",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-job-openings",
+      "to": "theme:labor-mobility",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:high-school-new-graduates-job-seekers",
+      "to": "theme:labor-mobility",
       "relation": "contains"
     },
     {
@@ -3509,6 +3554,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:low-cost-care-home-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:low-elevation-population-ratio-5m",
       "to": "geo:population-low-elevation",
       "relation": "geo"
@@ -4289,6 +4339,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:paid-nursing-home-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:passenger-ship-transport",
       "to": "theme:ports",
       "relation": "contains"
@@ -4661,6 +4716,21 @@
     {
       "from": "ranking:private-university-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-capacity",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-residents",
+      "to": "theme:public-assistance",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:protective-facility-staff",
+      "to": "theme:public-assistance",
       "relation": "contains"
     },
     {
@@ -5414,6 +5484,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:special-nursing-home-residents",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:special-nursing-home-staff",
+      "to": "theme:long-term-care",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:specific-health-checkup-participation-rate",
       "to": "theme:health-checkups",
       "relation": "contains"
@@ -6136,6 +6216,21 @@
     {
       "from": "ranking:volunteer-activity-annual-participation-rate-10plus",
       "to": "theme:community-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:volunteer-fire-corps-branch-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:volunteer-fire-corps-count",
+      "to": "theme:safety",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:volunteer-firefighters",
+      "to": "theme:safety",
       "relation": "contains"
     },
     {

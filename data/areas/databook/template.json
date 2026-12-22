@@ -194,6 +194,14 @@
             {
               "rankingKey": "traffic-accident-count",
               "shortLabel": "交通事故発生件数"
+            },
+            {
+              "rankingKey": "city-and-ward-count",
+              "shortLabel": "市区数"
+            },
+            {
+              "rankingKey": "town-and-village-count",
+              "shortLabel": "町村数"
             }
           ]
         },

@@ -542,7 +542,8 @@
         "roadside-station-count",
         "airport-count",
         "commute-by-bus",
-        "commuter-ratio-to-other-municipalities"
+        "commuter-ratio-to-other-municipalities",
+        "gas-station-count"
       ]
     },
     {
@@ -939,7 +940,10 @@
         "monthly-average-actual-working-hours-female",
         "employees-weekly-hours-60plus-count",
         "employees-weekly-hours-60plus-rate",
-        "commuter-ratio-to-other-municipalities"
+        "commuter-ratio-to-other-municipalities",
+        "high-school-new-graduates-job-seekers",
+        "high-school-new-graduates-job-openings",
+        "high-school-new-graduates-employed"
       ]
     },
     {
@@ -1208,7 +1212,14 @@
         "nursing-home-residents-per-1000-65plus",
         "elderly-living-alone-rate",
         "nursing-home-staff-per-100k-65plus",
-        "care-worker-annual-income"
+        "care-worker-annual-income",
+        "special-nursing-home-residents",
+        "special-nursing-home-staff",
+        "geriatric-health-facility-residents",
+        "geriatric-health-facility-staff",
+        "care-home-yogo-staff",
+        "low-cost-care-home-staff",
+        "paid-nursing-home-staff"
       ]
     },
     {
@@ -1374,7 +1385,10 @@
         "persons-on-public-assistance-per-1000",
         "households-on-public-assistance-per-1000",
         "public-assistance-expenses-prefecture",
-        "public-assistance-facility-capacity-per-1000"
+        "public-assistance-facility-capacity-per-1000",
+        "protective-facility-capacity",
+        "protective-facility-residents",
+        "protective-facility-staff"
       ]
     },
     {
@@ -1592,7 +1606,12 @@
         "tsunami-evacuation-tower-count",
         "disaster-relief-expenses-prefecture",
         "consumer-consultation-accepted-cases",
-        "heatstroke-emergency-transports-per-100k"
+        "heatstroke-emergency-transports-per-100k",
+        "fire-station-count",
+        "volunteer-firefighters",
+        "volunteer-fire-corps-count",
+        "volunteer-fire-corps-branch-count",
+        "ambulance-vehicle-count"
       ]
     },
     {

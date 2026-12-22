@@ -49,6 +49,41 @@ export const LONG_TERM_CARE_SET: IndicatorSet = {
       "rankingKey": "care-worker-annual-income",
       "shortLabel": "介護職員の平均年収",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "special-nursing-home-residents",
+      "shortLabel": "介護老人福祉施設の在所者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "special-nursing-home-staff",
+      "shortLabel": "介護老人福祉施設の従事者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "geriatric-health-facility-residents",
+      "shortLabel": "介護老人保健施設の在所者数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "geriatric-health-facility-staff",
+      "shortLabel": "介護老人保健施設の従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "care-home-yogo-staff",
+      "shortLabel": "養護老人ホームの従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "low-cost-care-home-staff",
+      "shortLabel": "軽費老人ホームの従事者数（常勤）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "paid-nursing-home-staff",
+      "shortLabel": "有料老人ホームの従事者数（常勤）",
+      "role": "context"
     }
   ],
   "keywords": [

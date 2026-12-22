@@ -54,6 +54,39 @@
         "surveyedAt": "2026-09-09",
         "rationale": "保護施設定員数（被保護実人員千人当たり）を都道府県別の実値として比較する。"
       }
+    },
+    {
+      "rankingKey": "protective-facility-capacity",
+      "shortLabel": "保護施設の定員数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2203」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などの受け入れの規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "protective-facility-residents",
+      "shortLabel": "保護施設の在所者数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2206」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などに入っている人の規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
+    },
+    {
+      "rankingKey": "protective-facility-staff",
+      "shortLabel": "保護施設の従事者数（常勤）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「J2212」（総務省統計局）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+        "surveyedAt": "2026-12-22",
+        "rationale": "救護施設などを支える常勤の職員の規模を示す。医療保護施設は含まない。実数は人口の規模に左右されるので、詳細索引に置く。"
+      }
     }
   ],
   "charts": [],
