@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -97,4 +98,40 @@ test('全番号を一意に照合。期限のある項目だけを通知する',
     assert.equal(r.done, r.due === null);
     assert.equal(b.snapshot.overdue.includes(r.id), Boolean(r.due && r.due < b.snapshot.date));
   }
+});
+
+test('年末計画に全件を1度ずつ割り当て、担当・工程指定で他の対象を読み込ませない', () => {
+  const sprint = (...args) =>
+    JSON.parse(
+      execFileSync(process.execPath, ['.claude/scripts/metrics/growth-track.mjs', 'sprint', '--json', ...args], {
+        cwd: root,
+        encoding: 'utf8',
+      })
+    );
+  const phases = sprint();
+  assert.deepEqual(
+    phases.map((p) => [p.due, p.actions, p.urls]),
+    [
+      ['2026-12-23', 8, 0],
+      ['2026-12-24', 19, 86],
+      ['2026-12-25', 14, 50],
+      ['2026-12-27', 23, 0],
+      ['2026-12-31', 10, 0],
+    ]
+  );
+  const rows = phases.flatMap((p) => p.rows);
+  assert.equal(rows.length, 210);
+  assert.equal(new Set(rows.map((r) => r.id)).size, 210);
+  assert.deepEqual(
+    sprint('--phase', '2', '--owner', 'geo-analysis-curator').flatMap((p) => p.rows.map((r) => r.id)),
+    ['A41']
+  );
+});
+test('12月の実行期限を越えても、公開後の検証日は翌年に残す', () => {
+  const launch = record('released', '2026-12-27', '2027-01-10');
+  const first = record('d14', '2027-01-10', '2027-01-24');
+  const second = record('d28', '2027-01-24', '2027-02-21');
+  assert.equal(progress([launch], '2026-12-31').milestone, '2027-01-10');
+  assert.equal(progress([launch, first], '2027-01-10').milestone, '2027-01-24');
+  assert.equal(progress([launch, first, second], '2027-01-24').milestone, '2027-02-21');
 });

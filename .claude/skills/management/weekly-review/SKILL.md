@@ -200,7 +200,7 @@ Kindle は既刊の売上 (`data/products/sales-ledger.json`) を収益として
 
 ## Phase 3: 記録
 
-**年度末の確認**。週次監査 `growth-track` の記録と `npm run growth:track` を確認。期限超過・7日以内の全件は `npm run -s growth:track -- --all` の期日順で確認する。週報に対象期間、欠測、前回からの判断、見送り理由、次の確認日を書く。収益差は重ならない28日で比較する。各担当の原票を確認し、判断が変わった番号だけ [記録手順](../../../../apps/admin/README.md) に従い追記する。改善施策の状態変更は従来通り improvement-triage。3月末は未照合の残数と年度を越す検証も明記する。
+**年末の確認**。週次監査 `growth-track` の記録と `npm run growth:track` を確認。期限超過・7日以内の全件は `npm run -s growth:track -- --all` の期日順で確認する。週報に対象期間、欠測、前回からの判断、見送り理由、次の確認日を書く。収益差は重ならない28日で比較する。各担当の原票を確認し、判断が変わった番号だけ [記録手順](../../../../apps/admin/README.md) に従い追記する。改善施策の状態変更は従来通り improvement-triage。12月31日は未実装、公開待ち、年明けの検証を区別して記録する。
 
 `reference/runbook.md`の「出力フォーマット」を使い、次を含める。
 

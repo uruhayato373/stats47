@@ -12,6 +12,8 @@ const { values: opt, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     id: string,
+    phase: string,
+    owner: string,
     state: string,
     evidence: string,
     decision: string,
@@ -38,6 +40,57 @@ function run() {
   const all = [...items, ...targets];
   const item = all.find((x) => x.id === opt.id);
   if (opt.id && !item) throw Error('対象不明 ' + opt.id);
+  if (command !== 'sprint' && (opt.phase || opt.owner)) throw Error('--phase と --owner は sprint 用');
+  if (command === 'sprint') {
+    if (opt.id) throw Error('個別の詳細は status --id を使用');
+    const phases = board.phases
+      .map((p, i) => ({ ...p, phase: String(i + 1) }))
+      .filter((p) => !opt.phase || p.phase === opt.phase);
+    if (!phases.length) throw Error('工程は 1〜5');
+    if (opt.owner && !all.some((r) => r.owner === opt.owner)) throw Error('担当不明 ' + opt.owner);
+    const report = phases.map((p) => {
+      const rows = all.filter((r) => r.phase === p.phase && (!opt.owner || r.owner === opt.owner));
+      const counts = {};
+      for (const r of rows) counts[r.state] = (counts[r.state] ?? 0) + 1;
+      return {
+        ...p,
+        actions: rows.filter((r) => r.id.startsWith('A')).length,
+        urls: rows.filter((r) => r.id.startsWith('U')).length,
+        counts,
+        overdue: rows.filter((r) => r.overdue).length,
+        rows,
+      };
+    });
+    if (opt.json) return console.log(JSON.stringify(report));
+    console.log(today, '年末実行計画', '期限', board.phases.at(-1).due, s.week, s.warnings.join('・'));
+    for (const p of report) {
+      console.log(
+        p.phase,
+        p.due,
+        p.title,
+        '施策',
+        p.actions,
+        'URL',
+        p.urls,
+        '超過',
+        p.overdue,
+        Object.entries(p.counts)
+          .map(([k, v]) => labels[k] + v)
+          .join(' ')
+      );
+      if (opt.phase || opt.owner) {
+        const groups = new Map();
+        for (const r of p.rows) {
+          const key = r.owner + ' ' + labels[r.state] + ' ' + (r.due ?? '判定済');
+          if (!groups.has(key)) groups.set(key, []);
+          groups.get(key).push(r.id);
+        }
+        console.log('  ' + p.gate);
+        for (const [key, ids] of groups) console.log('  ' + key, ids.join(' '));
+      }
+    }
+    return;
+  }
   if (command === 'prompt') {
     if (!item) throw Error('--id が必要');
     const goal = item.next ?? item.plan ?? item.groups;
@@ -46,7 +99,13 @@ function run() {
       [
         '<task>',
         '  <goal>' + item.id + ' ' + (item.done ? '既存の判定を照合する' : goal) + '</goal>',
-        '  <scope>' + item.owner + ' が ' + scope + ' の1件を扱う。担当外は引継ぎ。重複作業を避ける。</scope>',
+        '  <scope>' +
+          item.owner +
+          ' が ' +
+          scope +
+          ' の1件を担当。年内の実装期限は ' +
+          board.phases.at(-1).due +
+          '。効果の観測日は別管理。担当外は親へ返す。</scope>',
         '  <sources>' +
           item.task +
           '、npm run -s growth:track -- --id ' +
@@ -91,7 +150,7 @@ function run() {
     // 同日中の再検査は最後の集計にまとめる。個々の判断は growth.json の events にすべて残す。
     const rows = [...history.filter((entry) => entry.date !== today), s];
     if (JSON.stringify(history) !== JSON.stringify(rows)) write('business.growth-weekly', rows);
-  } else if (command !== 'status') throw Error('status / prompt / record / snapshot');
+  } else if (command !== 'status') throw Error('status / sprint / prompt / record / snapshot');
   if (opt.json || item) return console.log(JSON.stringify(item ?? board, null, 2));
   const order = (a, b) =>
     a.due.localeCompare(b.due) || (a.priority ?? 'U').localeCompare(b.priority ?? 'U') || a.id.localeCompare(b.id);
@@ -137,7 +196,7 @@ function run() {
 }
 try {
   if (positionals.length > 1) throw Error('サブコマンドを1つ指定');
-  if (command === 'status' || command === 'prompt') run();
+  if (['status', 'prompt', 'sprint'].includes(command)) run();
   else {
     const lock = join(root, '.local', 'growth-track.lock');
     mkdirSync(join(root, '.local'), { recursive: true });

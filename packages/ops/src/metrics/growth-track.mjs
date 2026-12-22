@@ -157,8 +157,8 @@ export function readGrowthBoard(root, today = jstDateOf()) {
   requireThat(
     phases.length === 5 &&
       phases.every((p, i) => validDay(p.due) && p.due > (phases[i - 1]?.due ?? '')) &&
-      phases.at(-1).due === '2027-03-31',
-    '工程・年度末が不正'
+      phases.at(-1).due === '2026-12-31',
+    '工程・年末期限が不正'
   );
   requireThat(
     actions.length === 74 &&

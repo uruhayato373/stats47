@@ -11,16 +11,16 @@ SNS 投稿状態、Geo契約、画像資産、ブログ SVG、調査カタログ
 
 ホームから「収益と施策の進捗」へ進む。サイドバーは現在の領域を開く。領域名で開閉、「概要」で領域の説明へ移動する。メニュー検索は領域・枝・画面名・パスで絞り込める。
 
-`/strategy/growth` は [基準分析](../../data/reviews/analyses/2026-12-23-adsense-tenfold.md) の施策 A01〜A74 と URL U001〜U136 を照合する読み取り画面。工程の期日は初回判断の目安。URL は減少群から1月18日まで、残りは1月末までに照合する。原票の実行状態は backlog・annual、改善の採否は improvements、広告の試験条件は実験台帳を引き続き使う。ここでは対象ごとの証拠と判断の履歴を足す。見送りを成功に含めない。
+`/strategy/growth` は [基準分析](../../data/reviews/analyses/2026-12-23-adsense-tenfold.md) の施策 A01〜A74 と URL U001〜U136 を照合する読み取り画面。[年末の実行手順](../../.claude/skills/management/growth-levers/reference/year-end.md)に沿って12月23〜29日に集中実行し、2026年12月31日までに完了を確認する。減少86 URL は24日、残り50 URL は25日までに照合する。原票の実行状態は backlog・annual、改善の採否は improvements、広告の試験条件は実験台帳を引き続き使う。ここでは対象ごとの証拠と判断の履歴を足す。見送りを成功に含めない。
 
 1. `npm run growth:track` で期日順の先頭10件、`-- --all` で未決全件、`-- --id A41` で根拠と履歴を見る。週次監査が保存済みの4週を再集計し、`data/business/growth-weekly.json` に観測を追記する。同日の再実行では当日分の集計を更新し、個別の判断履歴はすべて残す。週次取得の欠測時は採否を保留する。
 2. Claude Code への依頼文は `npm run -s growth:track -- prompt --id A41` で1件ずつ出す。集計はコマンドで済ませ、担当エージェントと effort は既存の定義に従う。親だけが記録する。原票と実際の差分を確認し、次の例の値を置き換える。確認後に `--dry-run` を外す。記録先は `data/business/growth.json`。判断と原票の更新を同じ変更として残す。
 
 ```sh
-npm run growth:track -- record --id A41 --state working --decision "比較県候補を確認" --evidence "確認した版とファイル" --next "県別集計を再検算" --due 2027-01-08 --dry-run
+npm run growth:track -- record --id A41 --state working --decision "比較県候補を確認" --evidence "確認した版とファイル" --next "県別集計を再検算" --due 2026-12-24 --dry-run
 ```
 
-3. `working` 準備、`blocked` 保留、`released` 公開確認。過去の公開日は `--date YYYY-MM-DD` で指定する。公開後は日付順に `d14` 到達性、`d28` 比較群との差、`d56` 収益と制作原価を記録する。標本不足は保留し、理由と次の確認日を残す。3月の公開でも4月以降の検証日を保持する。
+3. `working` 準備、`blocked` 保留、`released` 公開確認。過去の公開日は `--date YYYY-MM-DD` で指定する。公開後は日付順に `d14` 到達性、`d28` 比較群との差、`d56` 収益と制作原価を記録する。標本不足は保留し、理由と次の確認日を残す。年内に公開した分も年明けの検証日を保持する。
 4. 検証完了は `verified`、見送り・中止は `stop`。この2つだけ `--next` と `--due` を省く。判断には数値・対象期間・次の投資判断、証拠には週報または公開URL・原票ID・検査結果を記す。公開を伴わない調査は調査結果を検証した時点で閉じられる。再開は新たに `working` を追記する。公開後の継続検証は同じ番号を使う。
 
 ## 起動

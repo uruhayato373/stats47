@@ -144,8 +144,8 @@ export default async function Page({
   const visible = view === 'first' && !phase && !q ? rows.slice(0, 10) : rows;
   return (
     <>
-      <PageHeading title="収益と施策の進捗" source="週次の AdSense・国内 GA4・GSC と年度末の判断記録">
-        <p>2027年3月31日までの展開計画 ・ 推定収益の目標は28日で {fmt(TARGET)}円</p>
+      <PageHeading title="収益と施策の進捗" source="週次の AdSense・国内 GA4・GSC と年末の判断記録">
+        <p>12月23日から7日間で集中実行 ・ 最終期限 {phases.at(-1)?.due} ・ 推定収益の目標は28日で {fmt(TARGET)}円</p>
         <nav className="flex flex-wrap gap-3 text-sm">
           <Link className={link} href="/plan/reviews/analyses?f=2026-12-23-adsense-tenfold.md">
             分析と根拠
@@ -235,8 +235,8 @@ export default async function Page({
         </div>
       </Section>
       <Section
-        title="年度末までの工程"
-        note="各期限は初回判断の目安。公開の条件がそろわない場合は理由と再確認日を記録し、年度をまたいでも追跡を続ける。"
+        title="年末までの工程"
+        note="各工程の期限までに実行可能な作業を完了。個別の再確認日は別に管理し、公開後の観測は年明けも続ける。"
       >
         <DataTable columns={['期限', '工程', '検証済 / 施策', '判断条件']}>
           {phases.map((p, i) => {
