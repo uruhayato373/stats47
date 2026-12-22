@@ -17,6 +17,23 @@ const NAMED_FILES: Readonly<Record<string, string>> = {
   'N02-25_Station': '駅',
 };
 
+/** 洪水浸水想定区域 (A31a) の配布単位。番号の意味は公式の配布ページの表記 (2026-12-22 確認) */
+const FLOOD_MANAGERS: Readonly<Record<string, string>> = {
+  '81': '北海道開発局',
+  '82': '東北地方整備局',
+  '83': '関東地方整備局',
+  '84': '北陸地方整備局',
+  '85': '中部地方整備局',
+  '86': '近畿地方整備局',
+  '87': '中国地方整備局',
+  '88': '四国地方整備局',
+  '89': '九州地方整備局',
+};
+const FLOOD_RIVERS: Readonly<Record<string, string>> = {
+  '10': '洪水予報河川・水位周知河川',
+  '20': 'その他の河川',
+};
+
 /** 配布ファイルの置き場 (`13/data-001.topojson` など) から、区画の読める名前を作る */
 export function readableGeoSourceAssetLabel(suffix: string): string {
   const stem = suffix.replace(/\.(?:topojson|geojson)$/, '');
@@ -38,6 +55,11 @@ export function readableGeoSourceAssetLabel(suffix: string): string {
   if (boundary) {
     const name = prefectureName(boundary[2]);
     if (name) return `${name}・${boundary[1] ? '都道府県の境界' : '市区町村の境界'}`;
+  }
+  const flood = /^(\d{2})_(10|20)$/.exec(place ?? '');
+  if (flood) {
+    const name = FLOOD_MANAGERS[flood[1]] ?? prefectureName(flood[1]);
+    if (name) return `${name}・${FLOOD_RIVERS[flood[2]]}${split}`;
   }
   const name = prefectureName(/^\d{2}$/.exec(place ?? '')?.[0]);
   return name ? `${name}${split}` : `配布区画 ${place}${split}`;

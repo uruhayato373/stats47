@@ -47,7 +47,12 @@ const count = (rows: AreaRepair[]) => rows.reduce((n, r) => n + r.files.length, 
 page.rollout.geometry = 'repair';
 page.rollout.repairVersion = page.version;
 page.rollout.repairs = repairs;
-if (values.write) writeFileSync(ledger, JSON.stringify(data, null, 2) + '\n');
+// 区画は 1 行に 1 件で書く。字下げ付きだと A31a の全国 1,800 件で 1 MiB を超え、repo hygiene の LARGE_FILE に掛かる
+const text = JSON.stringify(data, null, 2).replace(
+  /\{\n\s+"file": ("[^"]+"),\n\s+"hash": ("[^"]+"),\n\s+"bytes": (\d+)\n\s+\}/g,
+  '{ "file": $1, "hash": $2, "bytes": $3 }'
+);
+if (values.write) writeFileSync(ledger, text + '\n');
 console.log(
   `${values.write ? 'PROMOTED' : 'DRY-RUN'} ${id} files ${count(before)} -> ${count(repairs)}`
 );

@@ -20,7 +20,7 @@ on:
         default: 'all'
         type: string
       only:
-        description: 'With ids=areas, limit to one repair ID (e.g. A31a) or a JSON list run in parallel (e.g. ["A17","N07"]). Empty = all approved areas. Required with ids=acquire'
+        description: 'With ids=areas, limit to one repair ID (e.g. A31a) or a JSON list run in parallel (e.g. ["A17","N07"]). Split a large ID as ["A31a:1/2","A31a:2/2"]. Empty = all approved areas. Required with ids=acquire'
         required: false
         default: ''
         type: string
@@ -93,8 +93,9 @@ jobs:
           flags=()
           if [[ "$APPLY" == true ]]; then flags+=(--apply); fi
           if [[ -n "$ONLY" ]]; then
-            [[ "$ONLY" =~ ^[A-Za-z0-9-]+$ ]] || { echo "invalid only: $ONLY"; exit 1; }
-            flags+=(--id "$ONLY")
+            [[ "$ONLY" =~ ^[A-Za-z0-9-]+(:[1-9]/[1-9])?$ ]] || { echo "invalid only: $ONLY"; exit 1; }
+            flags+=(--id "${ONLY%%:*}")
+            if [[ "$ONLY" == *:* ]]; then flags+=(--part "${ONLY#*:}"); fi
           fi
           node --max-old-space-size=5500 --import tsx packages/gis/src/mlit-ksj/scripts/repair-source-areas.ts --dir "$RUNNER_TEMP/areas" "${flags[@]}"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
