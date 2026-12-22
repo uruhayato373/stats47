@@ -2,6 +2,440 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "enrolled-students-junior-college-technical-college",
+      "pageId": "ranking:enrolled-students-junior-college-technical-college",
+      "title": "在学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E9204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E9204"
+        },
+        "derived": false,
+        "configHash": "df99695c7f983d17"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:enrolled-students-junior-college-technical-college",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "enrolled-students-university-graduate-school",
+      "pageId": "ranking:enrolled-students-university-graduate-school",
+      "title": "在学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E9205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E9205"
+        },
+        "derived": false,
+        "configHash": "b5069a3da819ffa2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:enrolled-students-university-graduate-school",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "enterprise-net-value-added-all-industries",
+      "pageId": "ranking:enterprise-net-value-added-all-industries",
+      "title": "全産業の企業純付加価値額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.stat.go.jp/data/e-census/2021/kekka/pdf/k_outline.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1bdf368add768f79"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:enterprise-net-value-added-all-industries",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-economy",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-economy"
+      ]
+    },
+    {
+      "metricKey": "entertainment-durables-repair-consumption-expenditure",
+      "pageId": "ranking:entertainment-durables-repair-consumption-expenditure",
+      "title": "教養娯楽用耐久財修理代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090100110",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090100110",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "0732d7f8d981cb33"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:entertainment-durables-repair-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "entertainment-goods-repair-consumption-expenditure",
+      "pageId": "ranking:entertainment-goods-repair-consumption-expenditure",
+      "title": "教養娯楽用品修理代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090205030",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090205030",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "19d79e3b32b7ad24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:entertainment-goods-repair-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "entertainment-rental-consumption-expenditure",
+      "pageId": "ranking:entertainment-rental-consumption-expenditure",
+      "title": "教養娯楽賃借料消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090442110",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090442110",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "10941fe31dbc77c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:entertainment-rental-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "environment-pollution-test-count",
+      "pageId": "ranking:environment-pollution-test-count",
+      "title": "環境・公害関係検査件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I2407"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I2407"
+        },
+        "derived": false,
+        "configHash": "da4c4e7cd78e70bf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:environment-pollution-test-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "environmental-sanitation-expenses-prefecture",
       "pageId": "ranking:environmental-sanitation-expenses-prefecture",
       "title": "環境衛生費",
@@ -6930,430 +7364,6 @@
       "themes": [
         "household-assets-debt"
       ]
-    },
-    {
-      "metricKey": "financial-liabilities-balance-worker-households-two-or-more-person",
-      "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
-      "title": "金融負債残高",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L740201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L740201"
-        },
-        "derived": false,
-        "configHash": "7ead888e0f126095"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "financial-literacy-correct-rate",
-      "pageId": "ranking:financial-literacy-correct-rate",
-      "title": "金融リテラシー調査 正誤問題の正答率",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.shiruporuto.jp/public/document/container/literacy_chosa/2022/pdf/22lite_toukeir.xlsx"
-        },
-        "fetcherKey": "manual",
-        "configHash": "280cee8e92ed6871"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-assets-debt",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:financial-literacy-correct-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-assets-debt",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-assets-debt"
-      ]
-    },
-    {
-      "metricKey": "fire-affected-households",
-      "pageId": "ranking:fire-affected-households",
-      "title": "火災り災世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2107"
-        },
-        "derived": false,
-        "configHash": "81aca5e6ab06e945"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-affected-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-affected-persons-count",
-      "pageId": "ranking:fire-affected-persons-count",
-      "title": "火災り災人員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2108"
-        },
-        "derived": false,
-        "configHash": "d31e1149755b3efe"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-affected-persons-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-casualties",
-      "pageId": "ranking:fire-casualties",
-      "title": "火災死傷者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2109"
-        },
-        "derived": false,
-        "configHash": "55309538bb38a71b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-casualties",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-cistern-count",
-      "pageId": null,
-      "title": "防火水槽数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K1109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K1109"
-        },
-        "derived": false,
-        "configHash": "e6c80e7943a9e4e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-cistern-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-damage-amount",
-      "pageId": "ranking:fire-damage-amount",
-      "title": "火災損害額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K2105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K2105"
-        },
-        "derived": false,
-        "configHash": "ba90fa8cda452caf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-damage-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

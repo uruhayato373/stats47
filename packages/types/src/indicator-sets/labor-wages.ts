@@ -139,6 +139,16 @@ export const LABOR_WAGES_SET: IndicatorSet = {
       "rankingKey": "scheduled-working-hours-male",
       "shortLabel": "所定内の労働時間（男性）",
       "role": "context"
+    },
+    {
+      "rankingKey": "professional-technical-worker-rate",
+      "shortLabel": "専門的・技術的職業に就く人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "clerical-worker-rate",
+      "shortLabel": "事務の仕事に就く人の割合",
+      "role": "context"
     }
   ],
   "keywords": [

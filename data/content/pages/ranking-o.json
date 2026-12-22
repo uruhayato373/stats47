@@ -2,6 +2,14 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:oak-wilt-damage-volume",
+      "kind": "ranking",
+      "key": "oak-wilt-damage-volume",
+      "title": "ナラ枯れの被害量",
+      "href": "/ranking/oak-wilt-damage-volume",
+      "published": false
+    },
+    {
       "id": "ranking:obstetrician-count-medical-facilities",
       "kind": "ranking",
       "key": "obstetrician-count-medical-facilities",
@@ -2170,6 +2178,22 @@
       "published": false
     },
     {
+      "id": "ranking:painless-delivery-hospital-count",
+      "kind": "ranking",
+      "key": "painless-delivery-hospital-count",
+      "title": "無痛分娩を行った病院数",
+      "href": "/ranking/painless-delivery-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:palliative-care-ward-bed-count",
+      "kind": "ranking",
+      "key": "palliative-care-ward-bed-count",
+      "title": "緩和ケア病棟の病床数",
+      "href": "/ranking/palliative-care-ward-bed-count",
+      "published": false
+    },
+    {
       "id": "ranking:paper-diapers-consumption-expenditure",
       "kind": "ranking",
       "key": "paper-diapers-consumption-expenditure",
@@ -2304,6 +2328,14 @@
       "title": "特許出願件数",
       "href": "/ranking/patent-application-count",
       "published": true
+    },
+    {
+      "id": "ranking:patent-attorney-count",
+      "kind": "ranking",
+      "key": "patent-attorney-count",
+      "title": "弁理士の人数",
+      "href": "/ranking/patent-attorney-count",
+      "published": false
     },
     {
       "id": "ranking:patent-inventor-count",
@@ -3586,12 +3618,28 @@
       "published": true
     },
     {
+      "id": "ranking:pig-slaughter-count",
+      "kind": "ranking",
+      "key": "pig-slaughter-count",
+      "title": "豚のと畜頭数",
+      "href": "/ranking/pig-slaughter-count",
+      "published": false
+    },
+    {
       "id": "ranking:pilot-annual-income",
       "kind": "ranking",
       "key": "pilot-annual-income",
       "title": "航空機操縦士の平均年収",
       "href": "/ranking/pilot-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:pine-wilt-damage-volume",
+      "kind": "ranking",
+      "key": "pine-wilt-damage-volume",
+      "title": "松くい虫の被害量",
+      "href": "/ranking/pine-wilt-damage-volume",
+      "published": false
     },
     {
       "id": "ranking:planned-construction-cost-per-m2",
@@ -5882,6 +5930,14 @@
       "published": false
     },
     {
+      "id": "ranking:primary-emergency-pediatric-hospital-count",
+      "kind": "ranking",
+      "key": "primary-emergency-pediatric-hospital-count",
+      "title": "夜間・休日に軽症の子どもを診る病院数",
+      "href": "/ranking/primary-emergency-pediatric-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:primary-industry-employees-economic-census-basic",
       "kind": "ranking",
       "key": "primary-industry-employees-economic-census-basic",
@@ -6498,6 +6554,14 @@
       "published": true
     },
     {
+      "id": "ranking:production-process-worker-rate",
+      "kind": "ranking",
+      "key": "production-process-worker-rate",
+      "title": "生産工程の仕事に就く人の割合",
+      "href": "/ranking/production-process-worker-rate",
+      "published": false
+    },
+    {
       "id": "ranking:production-process-workers-from2010",
       "kind": "ranking",
       "key": "production-process-workers-from2010",
@@ -6536,6 +6600,14 @@
       "title": "売上金額",
       "href": "/ranking/professional-services-private-sales",
       "published": true
+    },
+    {
+      "id": "ranking:professional-technical-worker-rate",
+      "kind": "ranking",
+      "key": "professional-technical-worker-rate",
+      "title": "専門的・技術的職業に就く人の割合",
+      "href": "/ranking/professional-technical-worker-rate",
+      "published": false
     },
     {
       "id": "ranking:professional-technical-workers-from2010",
@@ -7920,6 +7992,14 @@
       "title": "犬予防注射済票交付数（都道府県別・総数）",
       "href": "/ranking/rabies-vaccination-dogs",
       "published": true
+    },
+    {
+      "id": "ranking:radiation-therapy-hospital-count",
+      "kind": "ranking",
+      "key": "radiation-therapy-hospital-count",
+      "title": "放射線治療をする病院数",
+      "href": "/ranking/radiation-therapy-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:railway-passengers",
@@ -10250,6 +10330,14 @@
       "published": true
     },
     {
+      "id": "ranking:seafood-processing-plant-count",
+      "kind": "ranking",
+      "key": "seafood-processing-plant-count",
+      "title": "水産加工場の数",
+      "href": "/ranking/seafood-processing-plant-count",
+      "published": false
+    },
+    {
       "id": "ranking:seamen-insurance-sickness-benefit-amount",
       "kind": "ranking",
       "key": "seamen-insurance-sickness-benefit-amount",
@@ -10640,6 +10728,14 @@
       "title": "中等教育学校後期課程生徒数",
       "href": "/ranking/secondary-education-school-upper-students",
       "published": true
+    },
+    {
+      "id": "ranking:secondary-emergency-pediatric-hospital-count",
+      "kind": "ranking",
+      "key": "secondary-emergency-pediatric-hospital-count",
+      "title": "入院が必要な子どもの救急に対応する病院数",
+      "href": "/ranking/secondary-emergency-pediatric-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:secondary-employed-people-ratio-tertiary",
@@ -18568,6 +18664,14 @@
       "title": "森林面積",
       "href": "/ranking/woodland-area",
       "published": true
+    },
+    {
+      "id": "ranking:woody-biomass-chip-use",
+      "kind": "ranking",
+      "key": "woody-biomass-chip-use",
+      "title": "燃料に使った木材チップの量",
+      "href": "/ranking/woody-biomass-chip-use",
+      "published": false
     },
     {
       "id": "ranking:work-accident-severity",

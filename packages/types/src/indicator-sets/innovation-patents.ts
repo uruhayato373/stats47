@@ -44,6 +44,11 @@ export const INNOVATION_PATENTS_SET: IndicatorSet = {
       "rankingKey": "trademark-registration-count",
       "shortLabel": "商標登録件数",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "patent-attorney-count",
+      "shortLabel": "弁理士の人数",
+      "role": "context"
     }
   ],
   "keywords": [

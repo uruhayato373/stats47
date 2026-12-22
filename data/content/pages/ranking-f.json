@@ -2466,6 +2466,14 @@
       "published": true
     },
     {
+      "id": "ranking:game-meat-utilization",
+      "kind": "ranking",
+      "key": "game-meat-utilization",
+      "title": "ジビエの利用量",
+      "href": "/ranking/game-meat-utilization",
+      "published": false
+    },
+    {
       "id": "ranking:game-software-consumption-expenditure",
       "kind": "ranking",
       "key": "game-software-consumption-expenditure",
@@ -5738,6 +5746,14 @@
       "published": true
     },
     {
+      "id": "ranking:hen-egg-production",
+      "kind": "ranking",
+      "key": "hen-egg-production",
+      "title": "鶏卵の生産量",
+      "href": "/ranking/hen-egg-production",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-advancement-rate",
       "kind": "ranking",
       "key": "high-school-advancement-rate",
@@ -6642,6 +6658,14 @@
       "published": true
     },
     {
+      "id": "ranking:home-care-support-clinic-count",
+      "kind": "ranking",
+      "key": "home-care-support-clinic-count",
+      "title": "在宅療養支援診療所数",
+      "href": "/ranking/home-care-support-clinic-count",
+      "published": false
+    },
+    {
       "id": "ranking:home-care-support-office-count",
       "kind": "ranking",
       "key": "home-care-support-office-count",
@@ -6744,6 +6768,14 @@
       "title": "訪問介護利用者数",
       "href": "/ranking/home-visit-care-users",
       "published": true
+    },
+    {
+      "id": "ranking:home-visit-medical-clinic-count",
+      "kind": "ranking",
+      "key": "home-visit-medical-clinic-count",
+      "title": "訪問診療をする診療所数",
+      "href": "/ranking/home-visit-medical-clinic-count",
+      "published": false
     },
     {
       "id": "ranking:home-visit-nursing-station-count",
@@ -6898,6 +6930,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-delivery-cases",
+      "kind": "ranking",
+      "key": "hospital-delivery-cases",
+      "title": "病院の分娩件数",
+      "href": "/ranking/hospital-delivery-cases",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-dentist-count-fulltime",
       "kind": "ranking",
       "key": "hospital-dentist-count-fulltime",
@@ -6912,6 +6952,22 @@
       "title": "病院歯科医師数",
       "href": "/ranking/hospital-dentists-full-time-hospital-report",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-dialysis-machine-count",
+      "kind": "ranking",
+      "key": "hospital-dialysis-machine-count",
+      "title": "人工透析の装置の台数",
+      "href": "/ranking/hospital-dialysis-machine-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-dental-acceptance-rate",
+      "kind": "ranking",
+      "key": "hospital-home-dental-acceptance-rate",
+      "title": "歯科の訪問診療を受け入れる病院の割合",
+      "href": "/ranking/hospital-home-dental-acceptance-rate",
+      "published": false
     },
     {
       "id": "ranking:hospital-nurse-count",
@@ -6952,6 +7008,14 @@
       "title": "病院医師数",
       "href": "/ranking/hospital-physicians-full-time-hospital-report",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-sick-child-daycare-count",
+      "kind": "ranking",
+      "key": "hospital-sick-child-daycare-count",
+      "title": "職員向けの病児保育がある病院数",
+      "href": "/ranking/hospital-sick-child-daycare-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-staff-by-occupation",
@@ -7608,6 +7672,14 @@
       "title": "アイスクリーム・シャーベット消費支出額",
       "href": "/ranking/icecream-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:icu-bed-count",
+      "kind": "ranking",
+      "key": "icu-bed-count",
+      "title": "ICUの病床数",
+      "href": "/ranking/icu-bed-count",
+      "published": false
     },
     {
       "id": "ranking:immigration-control-act-referral-count",
@@ -15040,6 +15112,14 @@
       "title": "NHK放送受信料消費支出額",
       "href": "/ranking/nhk-fee-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:nicu-bed-count",
+      "kind": "ranking",
+      "key": "nicu-bed-count",
+      "title": "NICUの病床数",
+      "href": "/ranking/nicu-bed-count",
+      "published": false
     },
     {
       "id": "ranking:night-soil-treatment-population-ratio",

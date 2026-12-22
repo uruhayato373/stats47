@@ -84,6 +84,21 @@ export const FORESTRY_TIMBER_SET: IndicatorSet = {
       "rankingKey": "forestry-mushroom-output-value",
       "shortLabel": "栽培きのこ類産出額（2024年確報）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "pine-wilt-damage-volume",
+      "shortLabel": "松くい虫の被害量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "oak-wilt-damage-volume",
+      "shortLabel": "ナラ枯れの被害量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "woody-biomass-chip-use",
+      "shortLabel": "燃料に使った木材チップの量",
+      "role": "context"
     }
   ],
   "keywords": [

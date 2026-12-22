@@ -144,6 +144,11 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
       "rankingKey": "grilled-eel-consumption-expenditure",
       "shortLabel": "うなぎのかば焼きの支出額（県庁所在市・量ではない）",
       "role": "secondary"
+    },
+    {
+      "rankingKey": "seafood-processing-plant-count",
+      "shortLabel": "水産加工場の数",
+      "role": "context"
     }
   ],
   "keywords": [

@@ -101,7 +101,12 @@
         "cultivated-land-area-field",
         "subsistence-farm-households",
         "agricultural-land-conversion-area",
-        "sixth-industry-sales-farm-direct-sales-outlets"
+        "sixth-industry-sales-farm-direct-sales-outlets",
+        "cut-flower-shipment",
+        "hen-egg-production",
+        "pig-slaughter-count",
+        "game-meat-utilization",
+        "deer-processed-count"
       ]
     },
     {
@@ -512,7 +517,8 @@
         "fresh-seafood-consumption-quantity",
         "tuna-consumption-quantity",
         "bonito-consumption-quantity",
-        "grilled-eel-consumption-expenditure"
+        "grilled-eel-consumption-expenditure",
+        "seafood-processing-plant-count"
       ]
     },
     {
@@ -565,7 +571,10 @@
         "forestry-internal-workers",
         "forestry-output-value",
         "forestry-timber-output-value",
-        "forestry-mushroom-output-value"
+        "forestry-mushroom-output-value",
+        "pine-wilt-damage-volume",
+        "oak-wilt-damage-volume",
+        "woody-biomass-chip-use"
       ]
     },
     {
@@ -749,7 +758,22 @@
         "maternity-hospital-consumption-expenditure",
         "inpatients-treated-outside-prefecture-rate",
         "outpatients-treated-outside-prefecture-rate",
-        "inpatients-from-outside-prefecture-rate"
+        "inpatients-from-outside-prefecture-rate",
+        "hospital-delivery-cases",
+        "painless-delivery-hospital-count",
+        "hospital-dialysis-machine-count",
+        "nicu-bed-count",
+        "icu-bed-count",
+        "palliative-care-ward-bed-count",
+        "primary-emergency-pediatric-hospital-count",
+        "secondary-emergency-pediatric-hospital-count",
+        "home-visit-medical-clinic-count",
+        "home-care-support-clinic-count",
+        "hospital-home-dental-acceptance-rate",
+        "hospital-sick-child-daycare-count",
+        "radiation-therapy-hospital-count",
+        "dental-implant-clinic-rate",
+        "dental-ct-clinic-rate"
       ]
     },
     {
@@ -1018,7 +1042,8 @@
         "design-application-count",
         "design-registration-count",
         "trademark-application-count",
-        "trademark-registration-count"
+        "trademark-registration-count",
+        "patent-attorney-count"
       ]
     },
     {
@@ -1093,7 +1118,9 @@
         "new-graduate-scheduled-salary-highschool-male",
         "new-graduate-scheduled-salary-highschool-female",
         "medical-welfare-industry-annual-income",
-        "scheduled-working-hours-male"
+        "scheduled-working-hours-male",
+        "professional-technical-worker-rate",
+        "clerical-worker-rate"
       ]
     },
     {
@@ -1398,7 +1425,8 @@
         "manufacturing-value-added-ratio",
         "factory-establishment-count",
         "factory-industrial-park-rate",
-        "manufacturing-industry-annual-income"
+        "manufacturing-industry-annual-income",
+        "production-process-worker-rate"
       ]
     },
     {
@@ -1715,7 +1743,9 @@
         "food-store-count",
         "non-store-retailer-count",
         "convenience-store-sales",
-        "wholesale-annual-sales-amount"
+        "wholesale-annual-sales-amount",
+        "department-supermarket-food-sales",
+        "department-supermarket-apparel-sales"
       ]
     },
     {

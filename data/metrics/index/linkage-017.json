@@ -2,6 +2,635 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "flood-affected-rivers",
+      "pageId": "ranking:flood-affected-rivers",
+      "title": "水害被災河川・海岸数（一般資産等）",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "800"
+          },
+          "years": [
+            2006,
+            2008,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "800"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2008,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "800"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "800",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "34d9b7061c5d9fed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:flood-affected-rivers-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:flood-affected-rivers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-casualties-total",
+      "pageId": "ranking:flood-casualties-total",
+      "title": "水害死傷者数（計）",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "100"
+          },
+          "years": [
+            2009,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2009,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "100"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "100",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cc9fc9c44131fd5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-casualties-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-damage-bridge",
+      "pageId": "ranking:flood-damage-bridge",
+      "title": "水害橋梁被害額",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2600"
+          },
+          "years": [
+            2011,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2600"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "2600"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "2600",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "275dc9a5bd01b966"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-damage-bridge",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-damage-buildings-below-floor-level-count",
+      "pageId": "ranking:flood-damage-buildings-below-floor-level-count",
+      "title": "床下浸水の建物被害",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K5114"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K5114"
+        },
+        "derived": false,
+        "configHash": "cc5fb68712efa56c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-damage-buildings-below-floor-level-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-damage-general-assets",
+      "pageId": "ranking:flood-damage-general-assets",
+      "title": "水害一般資産等被害額",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1500"
+          },
+          "years": [
+            2006,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1500"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1500"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1500",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f171f4667b2cba35"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:safety",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:flood-damage-general-assets",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:safety",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "safety"
+      ]
+    },
+    {
+      "metricKey": "flood-damage-public-infrastructure",
+      "pageId": "ranking:flood-damage-public-infrastructure",
+      "title": "水害公共土木施設被害額",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1900"
+          },
+          "years": [
+            2007,
+            2011,
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1900"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1900"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1900",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3f65e7dd8cc571f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:flood-damage-public-infrastructure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:flood-damage-public-infrastructure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-damage-road",
+      "pageId": "ranking:flood-damage-road",
+      "title": "水害道路被害額",
+      "sources": [
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2500"
+          },
+          "years": [
+            2007,
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
+          "role": "primary",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2500"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007,
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "2500"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "2500",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5fd38c8922643fea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-damage-road",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flood-damage-total",
       "pageId": "ranking:flood-damage-total",
       "title": "水害被害額合計",
@@ -11209,491 +11838,6 @@
       "consumers": [
         {
           "pageId": "ranking:fraud-crime-clearance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "freelance-count",
-      "pageId": "ranking:freelance-count",
-      "title": "フリーランス人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008516",
-          "filters": {
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "0",
-            "cdCat04": "00"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008516",
-          "cdCat01": "0",
-          "cdCat02": "0",
-          "cdCat03": "0",
-          "cdCat04": "00"
-        },
-        "derived": false,
-        "configHash": "7056b4331c9a052a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:freelance-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "frequency-of-occupational-accidents",
-      "pageId": "ranking:frequency-of-occupational-accidents",
-      "title": "労働災害発生の頻度",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F08201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F08201"
-        },
-        "derived": false,
-        "configHash": "3ec35bb68ca461a5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:workplace-accident-regional-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:frequency-of-occupational-accidents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fresh-fish-group-consumption-expenditure",
-      "pageId": "ranking:fresh-fish-group-consumption-expenditure",
-      "title": "鮮魚消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010211000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010211000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "7c776a5358beb6c4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fresh-fish-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fresh-fish-group-consumption-quantity",
-      "pageId": "ranking:fresh-fish-group-consumption-quantity",
-      "title": "鮮魚消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010211000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010211000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "0b84d95675a9f651"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fresh-fish-group-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fresh-fruit-consumption-quantity",
-      "pageId": "ranking:fresh-fruit-consumption-quantity",
-      "title": "生鮮果物消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city",
-          "axisSum": {
-            "axis": "cat01",
-            "codes": [
-              "010610010",
-              "010610020",
-              "010610040",
-              "010610050",
-              "010610060",
-              "010610070",
-              "010610080",
-              "010610090",
-              "010610100",
-              "010610110",
-              "010610120",
-              "010610130",
-              "010610140",
-              "010610150"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "7dfd7c647e94fdff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:banana-consumption-quantity",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:fresh-fruit-consumption-quantity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:fresh-fruit-consumption-quantity",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "fresh-fruits-group-consumption-expenditure",
-      "pageId": "ranking:fresh-fruits-group-consumption-expenditure",
-      "title": "生鮮果物消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010610000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010610000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "661227beba5f3355"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:watermelon-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:fresh-fruits-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fresh-fruits-group-consumption-quantity",
-      "pageId": "ranking:fresh-fruits-group-consumption-quantity",
-      "title": "生鮮果物消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010610000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010610000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "19f2c81b9c93e5d0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fresh-fruits-group-consumption-quantity",
           "kind": "ranking"
         }
       ],

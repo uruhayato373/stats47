@@ -109,6 +109,31 @@ export const AGRICULTURE_PRODUCTION_SET: IndicatorSet = {
       "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets",
       "shortLabel": "農産物直売所の販売額",
       "role": "context"
+    },
+    {
+      "rankingKey": "cut-flower-shipment",
+      "shortLabel": "切り花の出荷量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hen-egg-production",
+      "shortLabel": "鶏卵の生産量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "pig-slaughter-count",
+      "shortLabel": "豚のと畜頭数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "game-meat-utilization",
+      "shortLabel": "ジビエの利用量",
+      "role": "context"
+    },
+    {
+      "rankingKey": "deer-processed-count",
+      "shortLabel": "解体したシカの頭数",
+      "role": "context"
     }
   ],
   "keywords": [

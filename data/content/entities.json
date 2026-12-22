@@ -289,22 +289,22 @@
     {
       "key": "ranking-a",
       "kind": "ranking",
-      "count": 1541
+      "count": 1548
     },
     {
       "key": "ranking-f",
       "kind": "ranking",
-      "count": 1992
+      "count": 2002
     },
     {
       "key": "ranking-o",
       "kind": "ranking",
-      "count": 2367
+      "count": 2380
     },
     {
       "key": "survey",
       "kind": "survey",
-      "count": 170
+      "count": 174
     },
     {
       "key": "tag",
@@ -1264,6 +1264,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:clerical-worker-rate",
+      "to": "theme:labor-wages",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:clothing-footwear-budget-share-kakei",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1669,6 +1674,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:cut-flower-shipment",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:daikon-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1774,6 +1784,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:deer-processed-count",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:delivery-clinic-count",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -1804,6 +1819,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dental-ct-clinic-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dental-fee-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -1814,12 +1834,27 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:dental-implant-clinic-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:dentist-annual-income",
       "to": "theme:occupation-salary",
       "relation": "contains"
     },
     {
+      "from": "ranking:department-supermarket-apparel-sales",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:department-supermarket-count-per-100k",
+      "to": "theme:retail-commerce",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:department-supermarket-food-sales",
       "to": "theme:retail-commerce",
       "relation": "contains"
     },
@@ -2739,6 +2774,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:game-meat-utilization",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:garbage-final-disposal",
       "to": "theme:waste-recycling",
       "relation": "contains"
@@ -3074,6 +3114,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:hen-egg-production",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:high-school-advancement-rate",
       "to": "theme:education-culture",
       "relation": "contains"
@@ -3314,6 +3359,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:home-care-support-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:home-care-worker-annual-income",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -3344,6 +3394,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:home-visit-medical-clinic-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:home-visit-nursing-station-count",
       "to": "theme:long-term-care",
       "relation": "contains"
@@ -3351,6 +3406,26 @@
     {
       "from": "ranking:horse-mackerel-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-delivery-cases",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-dialysis-machine-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-home-dental-acceptance-rate",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:hospital-sick-child-daycare-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -3511,6 +3586,11 @@
     {
       "from": "ranking:husband-childcare-rate",
       "to": "theme:gender-participation",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:icu-bed-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -4784,6 +4864,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:nicu-bed-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:non-regular-employment-rate",
       "to": "theme:labor-mobility",
       "relation": "contains"
@@ -4954,6 +5039,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:oak-wilt-damage-volume",
+      "to": "theme:forestry-timber",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:octopus-consumption-expenditure",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -5089,6 +5179,16 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:painless-delivery-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:palliative-care-ward-bed-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:passenger-car-transport-persons-commercial",
       "to": "theme:regional-transport",
       "relation": "contains"
@@ -5100,6 +5200,11 @@
     },
     {
       "from": "ranking:patent-application-count",
+      "to": "theme:innovation-patents",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:patent-attorney-count",
       "to": "theme:innovation-patents",
       "relation": "contains"
     },
@@ -5224,8 +5329,18 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:pig-slaughter-count",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:pilot-annual-income",
       "to": "theme:occupation-salary",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:pine-wilt-damage-volume",
+      "to": "theme:forestry-timber",
       "relation": "contains"
     },
     {
@@ -5444,6 +5559,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:primary-emergency-pediatric-hospital-count",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:primary-school-commute-time-weekday",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -5501,6 +5621,16 @@
     {
       "from": "ranking:private-university-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:production-process-worker-rate",
+      "to": "theme:manufacturing",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:professional-technical-worker-rate",
+      "to": "theme:labor-wages",
       "relation": "contains"
     },
     {
@@ -5661,6 +5791,11 @@
     {
       "from": "ranking:quasi-national-park-area",
       "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:radiation-therapy-hospital-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -6164,6 +6299,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:seafood-processing-plant-count",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:secondary-activity-avg-time-employed-female",
       "to": "theme:daily-time-use",
       "relation": "contains"
@@ -6171,6 +6311,11 @@
     {
       "from": "ranking:secondary-activity-avg-time-employed-male",
       "to": "theme:daily-time-use",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:secondary-emergency-pediatric-hospital-count",
+      "to": "theme:healthcare",
       "relation": "contains"
     },
     {
@@ -7496,6 +7641,11 @@
     {
       "from": "ranking:woodland-area",
       "to": "theme:natural-environment",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:woody-biomass-chip-use",
+      "to": "theme:forestry-timber",
       "relation": "contains"
     },
     {

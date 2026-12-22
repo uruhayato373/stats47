@@ -384,6 +384,81 @@ export const HEALTHCARE_SET: IndicatorSet = {
       "rankingKey": "inpatients-from-outside-prefecture-rate",
       "shortLabel": "県外からの入院患者の割合",
       "role": "context"
+    },
+    {
+      "rankingKey": "hospital-delivery-cases",
+      "shortLabel": "病院の分娩件数（9月中）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "painless-delivery-hospital-count",
+      "shortLabel": "無痛分娩を行った病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hospital-dialysis-machine-count",
+      "shortLabel": "人工透析の装置の台数（病院）",
+      "role": "context"
+    },
+    {
+      "rankingKey": "nicu-bed-count",
+      "shortLabel": "NICUの病床数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "icu-bed-count",
+      "shortLabel": "ICUの病床数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "palliative-care-ward-bed-count",
+      "shortLabel": "緩和ケア病棟の病床数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "primary-emergency-pediatric-hospital-count",
+      "shortLabel": "夜間・休日に軽症の子どもを診る病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "secondary-emergency-pediatric-hospital-count",
+      "shortLabel": "入院が必要な子どもの救急に対応する病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "home-visit-medical-clinic-count",
+      "shortLabel": "訪問診療をする診療所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "home-care-support-clinic-count",
+      "shortLabel": "在宅療養支援診療所数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hospital-home-dental-acceptance-rate",
+      "shortLabel": "歯科の訪問診療を受け入れる病院の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "hospital-sick-child-daycare-count",
+      "shortLabel": "職員向けの病児保育がある病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "radiation-therapy-hospital-count",
+      "shortLabel": "放射線治療をする病院数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "dental-implant-clinic-rate",
+      "shortLabel": "インプラント手術をする歯科診療所の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "dental-ct-clinic-rate",
+      "shortLabel": "歯科用CTがある歯科診療所の割合",
+      "role": "context"
     }
   ],
   "keywords": [

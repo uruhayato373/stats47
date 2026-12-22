@@ -977,6 +977,171 @@
         "surveyedAt": "2026-12-22",
         "rationale": "県外の患者をどれだけ受け入れているかが分かる。"
       }
+    },
+    {
+      "rankingKey": "hospital-delivery-cases",
+      "shortLabel": "病院の分娩件数（9月中）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024871",
+        "surveyedAt": "2026-12-22",
+        "rationale": "病院が1か月に扱うお産の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "painless-delivery-hospital-count",
+      "shortLabel": "無痛分娩を行った病院数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024871",
+        "surveyedAt": "2026-12-22",
+        "rationale": "無痛分娩を行っている病院がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "hospital-dialysis-machine-count",
+      "shortLabel": "人工透析の装置の台数（病院）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024871",
+        "surveyedAt": "2026-12-22",
+        "rationale": "透析に使える病院の装置の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "nicu-bed-count",
+      "shortLabel": "NICUの病床数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024868",
+        "surveyedAt": "2026-12-22",
+        "rationale": "生まれたばかりの重症の赤ちゃんを受け入れる病床の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "icu-bed-count",
+      "shortLabel": "ICUの病床数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024868",
+        "surveyedAt": "2026-12-22",
+        "rationale": "重症の患者を受け入れる病床の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "palliative-care-ward-bed-count",
+      "shortLabel": "緩和ケア病棟の病床数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024870",
+        "surveyedAt": "2026-12-22",
+        "rationale": "苦痛を和らげる治療を専門に行う病床の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "primary-emergency-pediatric-hospital-count",
+      "shortLabel": "夜間・休日に軽症の子どもを診る病院数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024850",
+        "surveyedAt": "2026-12-22",
+        "rationale": "夜間や休日に子どもを診てもらえる病院の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "secondary-emergency-pediatric-hospital-count",
+      "shortLabel": "入院が必要な子どもの救急に対応する病院数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024851",
+        "surveyedAt": "2026-12-22",
+        "rationale": "入院が必要な子どもを受け入れる病院の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "home-visit-medical-clinic-count",
+      "shortLabel": "訪問診療をする診療所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004026600",
+        "surveyedAt": "2026-12-22",
+        "rationale": "自宅で診療を受けられる診療所の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "home-care-support-clinic-count",
+      "shortLabel": "在宅療養支援診療所数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024907",
+        "surveyedAt": "2026-12-22",
+        "rationale": "24時間の体制で在宅の療養を支える診療所の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "hospital-home-dental-acceptance-rate",
+      "shortLabel": "歯科の訪問診療を受け入れる病院の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024876",
+        "surveyedAt": "2026-12-22",
+        "rationale": "入院中に歯科の診療を受けられる病院がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "hospital-sick-child-daycare-count",
+      "shortLabel": "職員向けの病児保育がある病院数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024859",
+        "surveyedAt": "2026-12-22",
+        "rationale": "医療で働く人が子育てを続けるための支えが分かる。"
+      }
+    },
+    {
+      "rankingKey": "radiation-therapy-hospital-count",
+      "shortLabel": "放射線治療をする病院数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024874",
+        "surveyedAt": "2026-12-22",
+        "rationale": "がんなどの放射線治療を受けられる病院の数が分かる。"
+      }
+    },
+    {
+      "rankingKey": "dental-implant-clinic-rate",
+      "shortLabel": "インプラント手術をする歯科診療所の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024925",
+        "surveyedAt": "2026-12-22",
+        "rationale": "インプラント手術を行う歯科がどれだけあるかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "dental-ct-clinic-rate",
+      "shortLabel": "歯科用CTがある歯科診療所の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "医療施設調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004024924",
+        "surveyedAt": "2026-12-22",
+        "rationale": "CTで検査できる歯科がどれだけあるかが分かる。"
+      }
     }
   ],
   "charts": [],

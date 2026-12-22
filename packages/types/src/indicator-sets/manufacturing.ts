@@ -94,6 +94,11 @@ export const MANUFACTURING_SET: IndicatorSet = {
       "rankingKey": "manufacturing-industry-annual-income",
       "shortLabel": "製造業の平均年収",
       "role": "context"
+    },
+    {
+      "rankingKey": "production-process-worker-rate",
+      "shortLabel": "生産工程の仕事に就く人の割合",
+      "role": "context"
     }
   ],
   "keywords": [

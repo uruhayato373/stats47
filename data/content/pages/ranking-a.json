@@ -3930,6 +3930,14 @@
       "published": true
     },
     {
+      "id": "ranking:clerical-worker-rate",
+      "kind": "ranking",
+      "key": "clerical-worker-rate",
+      "title": "事務の仕事に就く人の割合",
+      "href": "/ranking/clerical-worker-rate",
+      "published": false
+    },
+    {
       "id": "ranking:clerical-workers-from2010",
       "kind": "ranking",
       "key": "clerical-workers-from2010",
@@ -6282,6 +6290,14 @@
       "published": true
     },
     {
+      "id": "ranking:cut-flower-shipment",
+      "kind": "ranking",
+      "key": "cut-flower-shipment",
+      "title": "切り花の出荷量",
+      "href": "/ranking/cut-flower-shipment",
+      "published": false
+    },
+    {
       "id": "ranking:cut-flowers-consumption-expenditure",
       "kind": "ranking",
       "key": "cut-flowers-consumption-expenditure",
@@ -6738,6 +6754,14 @@
       "published": true
     },
     {
+      "id": "ranking:deer-processed-count",
+      "kind": "ranking",
+      "key": "deer-processed-count",
+      "title": "食肉処理施設で解体したシカの頭数",
+      "href": "/ranking/deer-processed-count",
+      "published": false
+    },
+    {
       "id": "ranking:delivery-clinic-count",
       "kind": "ranking",
       "key": "delivery-clinic-count",
@@ -7018,6 +7042,14 @@
       "published": true
     },
     {
+      "id": "ranking:dental-ct-clinic-rate",
+      "kind": "ranking",
+      "key": "dental-ct-clinic-rate",
+      "title": "歯科用CTがある歯科診療所の割合",
+      "href": "/ranking/dental-ct-clinic-rate",
+      "published": false
+    },
+    {
       "id": "ranking:dental-fee-consumption-expenditure",
       "kind": "ranking",
       "key": "dental-fee-consumption-expenditure",
@@ -7088,6 +7120,14 @@
       "title": "歯科衛生士率（人口10万対）",
       "href": "/ranking/dental-hygienist-rate",
       "published": true
+    },
+    {
+      "id": "ranking:dental-implant-clinic-rate",
+      "kind": "ranking",
+      "key": "dental-implant-clinic-rate",
+      "title": "インプラント手術をする歯科診療所の割合",
+      "href": "/ranking/dental-implant-clinic-rate",
+      "published": false
     },
     {
       "id": "ranking:dental-preventive-treatment-person-days",
@@ -7194,6 +7234,14 @@
       "published": false
     },
     {
+      "id": "ranking:department-supermarket-apparel-sales",
+      "kind": "ranking",
+      "key": "department-supermarket-apparel-sales",
+      "title": "百貨店・スーパーの衣料品の販売額",
+      "href": "/ranking/department-supermarket-apparel-sales",
+      "published": false
+    },
+    {
       "id": "ranking:department-supermarket-count",
       "kind": "ranking",
       "key": "department-supermarket-count",
@@ -7207,6 +7255,14 @@
       "key": "department-supermarket-count-per-100k",
       "title": "百貨店、総合スーパー数",
       "href": "/ranking/department-supermarket-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:department-supermarket-food-sales",
+      "kind": "ranking",
+      "key": "department-supermarket-food-sales",
+      "title": "百貨店・スーパーの飲食料品の販売額",
+      "href": "/ranking/department-supermarket-food-sales",
       "published": false
     },
     {

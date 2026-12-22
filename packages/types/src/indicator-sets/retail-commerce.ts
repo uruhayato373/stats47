@@ -69,6 +69,16 @@ export const RETAIL_COMMERCE_SET: IndicatorSet = {
       "rankingKey": "wholesale-annual-sales-amount",
       "shortLabel": "卸売業の年間販売額",
       "role": "context"
+    },
+    {
+      "rankingKey": "department-supermarket-food-sales",
+      "shortLabel": "百貨店・スーパーの飲食料品の販売額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "department-supermarket-apparel-sales",
+      "shortLabel": "百貨店・スーパーの衣料品の販売額",
+      "role": "context"
     }
   ],
   "keywords": [

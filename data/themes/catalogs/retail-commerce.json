@@ -144,6 +144,28 @@
         "surveyedAt": "2026-12-22",
         "rationale": "小売とあわせた商業のうち、卸売の取引規模が分かる。"
       }
+    },
+    {
+      "rankingKey": "department-supermarket-food-sales",
+      "shortLabel": "百貨店・スーパーの飲食料品の販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "商業動態統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004037386",
+        "surveyedAt": "2026-12-22",
+        "rationale": "大型店の売上のうち、食料品の規模が分かる。"
+      }
+    },
+    {
+      "rankingKey": "department-supermarket-apparel-sales",
+      "shortLabel": "百貨店・スーパーの衣料品の販売額",
+      "role": "context",
+      "selection": {
+        "proposedBy": "商業動態統計調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004037386",
+        "surveyedAt": "2026-12-22",
+        "rationale": "大型店の売上のうち、衣料品の規模が分かる。"
+      }
     }
   ],
   "charts": [],

@@ -239,6 +239,39 @@
           "comparability"
         ]
       }
+    },
+    {
+      "rankingKey": "pine-wilt-damage-volume",
+      "shortLabel": "松くい虫の被害量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "森林病害虫被害量（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004048910",
+        "surveyedAt": "2026-12-22",
+        "rationale": "松の枯れる被害がどこで多いかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "oak-wilt-damage-volume",
+      "shortLabel": "ナラ枯れの被害量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "森林病害虫被害量（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004048914",
+        "surveyedAt": "2026-12-22",
+        "rationale": "ナラの枯れる被害がどこで多いかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "woody-biomass-chip-use",
+      "shortLabel": "燃料に使った木材チップの量",
+      "role": "context",
+      "selection": {
+        "proposedBy": "木質バイオマスエネルギー利用動向調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004045594",
+        "surveyedAt": "2026-12-22",
+        "rationale": "木材が燃料としてどれだけ使われているかが分かる。"
+      }
     }
   ],
   "charts": [],

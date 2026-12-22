@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "clothing-footwear-expenditure-multi-person-households-national-survey",
+      "pageId": "ranking:clothing-footwear-expenditure-multi-person-households-national-survey",
+      "title": "被服及び履物費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L420105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L420105"
+        },
+        "derived": false,
+        "configHash": "55f25d3e22be55a9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:clothing-footwear-expenditure-multi-person-households-national-survey",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:clothing-footwear-expenditure-multi-person-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clothing-footwear-expenditure-ratio-multi-person-households",
       "pageId": "ranking:clothing-footwear-expenditure-ratio-multi-person-households",
       "title": "被服及び履物費割合",
@@ -7637,41 +7673,6 @@
         },
         {
           "pageId": "ranking:commuters-within-own-municipality",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-within-own-municipality-bicycle",
-      "pageId": "ranking:commuters-within-own-municipality-bicycle",
-      "title": "自市区町村内通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H730211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H730211"
-        },
-        "derived": false,
-        "configHash": "202cb86dfa667456"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:commuters-within-own-municipality-bicycle",
           "kind": "ranking"
         }
       ],

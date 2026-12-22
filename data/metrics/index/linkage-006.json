@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "commuters-within-own-municipality-bicycle",
+      "pageId": "ranking:commuters-within-own-municipality-bicycle",
+      "title": "自市区町村内通勤・通学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H730211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H730211"
+        },
+        "derived": false,
+        "configHash": "202cb86dfa667456"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:commuters-within-own-municipality-bicycle",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "commuters-within-own-municipality-motorcycle",
       "pageId": "ranking:commuters-within-own-municipality-motorcycle",
       "title": "自市区町村内通勤・通学者数",
@@ -10829,49 +10864,6 @@
       "themes": [
         "retail-commerce"
       ]
-    },
-    {
-      "metricKey": "convenience-store-sales-monthly",
-      "pageId": "ranking:convenience-store-sales-monthly",
-      "title": "コンビニエンスストア販売額（都道府県別・年計）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004032502",
-          "filters": {
-            "cdCat01": "0101300",
-            "cdCat02": "01040100",
-            "cdCat03": "01030100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004032502",
-          "cdCat01": "0101300",
-          "cdCat02": "01040100",
-          "cdCat03": "01030100"
-        },
-        "ops": {
-          "timeScope": "annual"
-        },
-        "derived": true,
-        "configHash": "cf882d65446c682e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:convenience-store-sales-monthly-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:convenience-store-sales-monthly",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

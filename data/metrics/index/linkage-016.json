@@ -2,6 +2,430 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "financial-liabilities-balance-worker-households-two-or-more-person",
+      "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
+      "title": "金融負債残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L740201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L740201"
+        },
+        "derived": false,
+        "configHash": "7ead888e0f126095"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:financial-liabilities-balance-worker-households-two-or-more-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "financial-literacy-correct-rate",
+      "pageId": "ranking:financial-literacy-correct-rate",
+      "title": "金融リテラシー調査 正誤問題の正答率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.shiruporuto.jp/public/document/container/literacy_chosa/2022/pdf/22lite_toukeir.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "280cee8e92ed6871"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-assets-debt",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:financial-literacy-correct-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-assets-debt",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-assets-debt"
+      ]
+    },
+    {
+      "metricKey": "fire-affected-households",
+      "pageId": "ranking:fire-affected-households",
+      "title": "火災り災世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K2107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K2107"
+        },
+        "derived": false,
+        "configHash": "81aca5e6ab06e945"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-affected-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fire-affected-persons-count",
+      "pageId": "ranking:fire-affected-persons-count",
+      "title": "火災り災人員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K2108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K2108"
+        },
+        "derived": false,
+        "configHash": "d31e1149755b3efe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-affected-persons-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fire-casualties",
+      "pageId": "ranking:fire-casualties",
+      "title": "火災死傷者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K2109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K2109"
+        },
+        "derived": false,
+        "configHash": "55309538bb38a71b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-casualties",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fire-cistern-count",
+      "pageId": null,
+      "title": "防火水槽数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K1109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K1109"
+        },
+        "derived": false,
+        "configHash": "e6c80e7943a9e4e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-cistern-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fire-damage-amount",
+      "pageId": "ranking:fire-damage-amount",
+      "title": "火災損害額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K2105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K2105"
+        },
+        "derived": false,
+        "configHash": "ba90fa8cda452caf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-damage-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-damage-casualties-per-accident",
       "pageId": "ranking:fire-damage-casualties-per-accident",
       "title": "火災死傷者数",
@@ -10559,635 +10983,6 @@
       "themes": [
         "safety"
       ]
-    },
-    {
-      "metricKey": "flood-affected-rivers",
-      "pageId": "ranking:flood-affected-rivers",
-      "title": "水害被災河川・海岸数（一般資産等）",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "800"
-          },
-          "years": [
-            2006,
-            2008,
-            2011,
-            2012,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "800"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2006,
-                2008,
-                2011,
-                2012,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "800"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "800",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "34d9b7061c5d9fed"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:flood-affected-rivers-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:flood-affected-rivers",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "flood-casualties-total",
-      "pageId": "ranking:flood-casualties-total",
-      "title": "水害死傷者数（計）",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "100"
-          },
-          "years": [
-            2009,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2009,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "100"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "100",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "cc9fc9c44131fd5f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:flood-casualties-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "flood-damage-bridge",
-      "pageId": "ranking:flood-damage-bridge",
-      "title": "水害橋梁被害額",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "2600"
-          },
-          "years": [
-            2011,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "2600"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2011,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "2600"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "2600",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "275dc9a5bd01b966"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:flood-damage-bridge",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "flood-damage-buildings-below-floor-level-count",
-      "pageId": "ranking:flood-damage-buildings-below-floor-level-count",
-      "title": "床下浸水の建物被害",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010111",
-          "filters": {
-            "cdCat01": "K5114"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010111",
-          "cdCat01": "K5114"
-        },
-        "derived": false,
-        "configHash": "cc5fb68712efa56c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:flood-damage-buildings-below-floor-level-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "flood-damage-general-assets",
-      "pageId": "ranking:flood-damage-general-assets",
-      "title": "水害一般資産等被害額",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "1500"
-          },
-          "years": [
-            2006,
-            2011,
-            2012,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "1500"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2006,
-                2011,
-                2012,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "1500"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1500",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "f171f4667b2cba35"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:safety",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:flood-damage-general-assets",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "safety"
-      ]
-    },
-    {
-      "metricKey": "flood-damage-public-infrastructure",
-      "pageId": "ranking:flood-damage-public-infrastructure",
-      "title": "水害公共土木施設被害額",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "1900"
-          },
-          "years": [
-            2007,
-            2011,
-            2012,
-            2013,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "1900"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2007,
-                2011,
-                2012,
-                2013,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "1900"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1900",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "3f65e7dd8cc571f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:flood-damage-public-infrastructure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:flood-damage-public-infrastructure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "flood-damage-road",
-      "pageId": "ranking:flood-damage-road",
-      "title": "水害道路被害額",
-      "sources": [
-        {
-          "role": "supplemental",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "2500"
-          },
-          "years": [
-            2007,
-            2012,
-            2013,
-            2014
-          ]
-        },
-        {
-          "role": "primary",
-          "statsDataId": "0003155647",
-          "filters": {
-            "cdCat01": "2500"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "external",
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2007,
-                2012,
-                2013,
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003155647",
-                "cdCat01": "2500"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "refetch": {
-          "statsDataId": "0003155647",
-          "cdCat01": "2500",
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
-        },
-        "fetcherKey": "manual",
-        "configHash": "5fd38c8922643fea"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:flood-damage-road",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

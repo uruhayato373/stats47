@@ -288,6 +288,28 @@
         "surveyedAt": "2026-12-22",
         "rationale": "賃金と合わせて見る、決められた労働時間の長さが分かる。"
       }
+    },
+    {
+      "rankingKey": "professional-technical-worker-rate",
+      "shortLabel": "専門的・技術的職業に就く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003410411",
+        "surveyedAt": "2026-12-22",
+        "rationale": "賃金の背景にある職業の構成が分かる。"
+      }
+    },
+    {
+      "rankingKey": "clerical-worker-rate",
+      "shortLabel": "事務の仕事に就く人の割合",
+      "role": "context",
+      "selection": {
+        "proposedBy": "国勢調査（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003410411",
+        "surveyedAt": "2026-12-22",
+        "rationale": "賃金の背景にある職業の構成が分かる。"
+      }
     }
   ],
   "charts": [],

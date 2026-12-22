@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T03:29:27.631Z",
-  "masterSurveyCount": 170,
+  "masterSurveyCount": 174,
   "ranking": {
-    "metrics": 5829,
-    "activeMetrics": 5679,
-    "applicableMetrics": 5595,
-    "activeApplicableMetrics": 5452,
+    "metrics": 5859,
+    "activeMetrics": 5709,
+    "applicableMetrics": 5625,
+    "activeApplicableMetrics": 5482,
     "notApplicable": 234,
     "activeNotApplicable": 227,
-    "resolved": 5595,
+    "resolved": 5625,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5452,
+    "activeResolved": 5482,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -260,17 +260,17 @@
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 46,
-      "census": 762,
+      "census": 765,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
-      "commercial-dynamics-survey": 5,
+      "commercial-dynamics-survey": 7,
       "commercial-statistics": 11,
       "comprehensive-living-conditions-survey": 14,
       "construction-orders-statistics": 2,
       "construction-work-statistics": 17,
       "cpi-annual": 38,
-      "crop-statistics": 12,
+      "crop-statistics": 13,
       "dv-consultation-report": 1,
       "economic-census-activity": 194,
       "economic-census-basic": 72,
@@ -286,11 +286,12 @@
       "financial-literacy-survey": 1,
       "fire-annual-report": 25,
       "fishery-aquaculture-production": 21,
-      "fishery-census": 10,
+      "fishery-census": 11,
       "fixed-asset-tax-land-statistics": 12,
       "flood-statistics": 9,
       "food-poisoning-statistics": 1,
       "foreign-residents-statistics": 23,
+      "forest-pest-damage": 2,
       "forestry-output-statistics": 3,
       "forestry-statistics-handbook": 2,
       "freight-regional-flow-survey": 3,
@@ -316,6 +317,7 @@
       "late-elderly-medical-annual-report": 4,
       "life-insurance-business-statistics": 9,
       "life-tables": 12,
+      "livestock-distribution-survey": 2,
       "livestock-statistics": 5,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
@@ -330,7 +332,7 @@
       "local-public-enterprise-accounts-survey": 5,
       "local-tax": 16,
       "long-term-care-insurance-annual-report": 10,
-      "medical-facility-survey": 209,
+      "medical-facility-survey": 224,
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
       "mlit-ksj": 4,
@@ -351,7 +353,7 @@
       "nature-park-visitor-survey": 1,
       "nta-annual-statistics": 10,
       "passenger-regional-flow-survey": 4,
-      "patent-administration-annual-report": 7,
+      "patent-administration-annual-report": 8,
       "patient-survey": 59,
       "pension-insurance-annual-report": 16,
       "petroleum-sales-statistics": 1,
@@ -406,8 +408,10 @@
       "waterworks-statistics": 7,
       "weather-statistics": 17,
       "welfare-admin-report": 37,
+      "wildlife-resource-use-survey": 2,
       "wind-power-deployment-statistics": 2,
       "wood-supply-demand-report": 6,
+      "woody-biomass-energy-survey": 1,
       "workers-compensation-annual-report": 6,
       "workplace-accident-survey": 4
     }
@@ -485,6 +489,7 @@
         "living-housing",
         "local-economy",
         "long-term-care",
+        "manufacturing",
         "natural-environment",
         "population-dynamics",
         "railway",
@@ -582,6 +587,9 @@
       "foreign-residents-statistics": [
         "foreign-residents"
       ],
+      "forest-pest-damage": [
+        "forestry-timber"
+      ],
       "forestry-output-statistics": [
         "forestry-timber"
       ],
@@ -658,6 +666,9 @@
       ],
       "life-tables": [
         "healthcare"
+      ],
+      "livestock-distribution-survey": [
+        "agriculture-production"
       ],
       "livestock-statistics": [
         "agriculture-production"
@@ -971,10 +982,16 @@
         "local-finance",
         "single-parent-households"
       ],
+      "wildlife-resource-use-survey": [
+        "agriculture-production"
+      ],
       "wind-power-deployment-statistics": [
         "regional-energy"
       ],
       "wood-supply-demand-report": [
+        "forestry-timber"
+      ],
+      "woody-biomass-energy-survey": [
         "forestry-timber"
       ]
     }
@@ -2742,7 +2759,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 762,
+      "rankingCount": 765,
       "themeKeys": [
         "aging-society",
         "construction-industry",
@@ -2755,6 +2772,7 @@
         "living-housing",
         "local-economy",
         "long-term-care",
+        "manufacturing",
         "natural-environment",
         "population-dynamics",
         "railway",
@@ -2903,7 +2921,7 @@
     },
     {
       "surveyId": "commercial-dynamics-survey",
-      "rankingCount": 5,
+      "rankingCount": 7,
       "themeKeys": [
         "retail-commerce"
       ],
@@ -2969,7 +2987,7 @@
     },
     {
       "surveyId": "crop-statistics",
-      "rankingCount": 12,
+      "rankingCount": 13,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -3235,7 +3253,7 @@
     },
     {
       "surveyId": "fishery-census",
-      "rankingCount": 10,
+      "rankingCount": 11,
       "themeKeys": [
         "fishery-marine"
       ],
@@ -3278,6 +3296,14 @@
         "brazilian-resident-population-prefecture-gap",
         "foreign-population-growth-rate"
       ]
+    },
+    {
+      "surveyId": "forest-pest-damage",
+      "rankingCount": 2,
+      "themeKeys": [
+        "forestry-timber"
+      ],
+      "blogSlugs": []
     },
     {
       "surveyId": "forestry-output-statistics",
@@ -4004,6 +4030,14 @@
       ]
     },
     {
+      "surveyId": "livestock-distribution-survey",
+      "rankingCount": 2,
+      "themeKeys": [
+        "agriculture-production"
+      ],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "livestock-statistics",
       "rankingCount": 5,
       "themeKeys": [
@@ -4212,7 +4246,7 @@
     },
     {
       "surveyId": "medical-facility-survey",
-      "rankingCount": 209,
+      "rankingCount": 224,
       "themeKeys": [
         "healthcare"
       ],
@@ -4478,7 +4512,7 @@
     },
     {
       "surveyId": "patent-administration-annual-report",
-      "rankingCount": 7,
+      "rankingCount": 8,
       "themeKeys": [
         "innovation-patents"
       ],
@@ -5418,6 +5452,14 @@
       ]
     },
     {
+      "surveyId": "wildlife-resource-use-survey",
+      "rankingCount": 2,
+      "themeKeys": [
+        "agriculture-production"
+      ],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "wind-power-deployment-statistics",
       "rankingCount": 2,
       "themeKeys": [
@@ -5438,6 +5480,14 @@
         "roundwood-sugi-production-volume-prefecture-gap",
         "sawmill-count-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "woody-biomass-energy-survey",
+      "rankingCount": 1,
+      "themeKeys": [
+        "forestry-timber"
+      ],
+      "blogSlugs": []
     },
     {
       "surveyId": "workers-compensation-annual-report",
