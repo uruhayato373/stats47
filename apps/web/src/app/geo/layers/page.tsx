@@ -95,7 +95,7 @@ export default async function GeoLayersPage() {
         {catalog ? (
           <GeoSourceDirectory entries={sources} />
         ) : (
-          <p role="alert">
+          <p role="alert" data-page-unavailable="geo-catalog">
             公開GIS一覧を取得できませんでした。再読み込みしてください。
           </p>
         )}

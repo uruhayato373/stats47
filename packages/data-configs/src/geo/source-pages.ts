@@ -29,6 +29,8 @@ export type GeoSourceRollout = {
   repairs?: {archive:string;sha256:string;files:{file:string;hash:string;bytes:number}[]}[];
   geometry: 'repair' | 'check' | 'point' | 'line' | 'area' | 'mixed';
   kml: 'web-only' | 'planned' | 'viewport';
+  /** KML を配らない理由。web-only では必須 (スキーマが検査する) */
+  kmlReason?: string;
   nameField?: string;
   cityField?: string;
   reviewedVersion?: string;

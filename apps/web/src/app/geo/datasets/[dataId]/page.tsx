@@ -109,7 +109,7 @@ export default async function GeoDatasetPage({ params }: Props) {
       ) : catalog &&
         !catalog.items.some((source) => source.dataId === dataId) ? (
         <SurfaceCard className="space-y-3">
-          <h3 className="font-semibold">地図を準備中</h3>
+          <h3 data-page-unavailable="geo-source" className="font-semibold">地図を準備中</h3>
           <p className="text-sm leading-relaxed">
             {meta.name}
             を単体で確認できるページです。現在、原典データを地図で表示できる形式に整えています。準備ができ次第、このページから閲覧できます。
@@ -123,7 +123,7 @@ export default async function GeoDatasetPage({ params }: Props) {
         </SurfaceCard>
       ) : (
         <SurfaceCard>
-          <p role="alert">
+          <p role="alert" data-page-unavailable="geo-source">
             このデータの地図ファイルを確認できませんでした。再読み込みしてください。
           </p>
         </SurfaceCard>
