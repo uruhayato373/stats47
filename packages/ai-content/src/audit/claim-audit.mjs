@@ -73,7 +73,7 @@ export function findAverageSideErrors(text, { areas, average, national }) {
         new RegExp(`${a.areaName}(?:は|が)([^。]{0,40}?)(単純平均|全国値|平均)を(?:[^、。]{0,8}?)(上回|下回)(?!らな|りませ|らず|っていな|っていませ)`),
       );
       // 間に別の県や否定が挟まる文は、主語が変わるので判定しない
-      if (!m || /[都道府県]/.test(m[1].replace(/\d+都道府県の?|都道府県/g, "")) || /一方|以外|ほか|他|全体|多く|最下位|ものの|続/.test(m[1]) || REGION_RE.test(m[1])) return [];
+      if (!m || /[都道府県]/.test(m[1].replace(/\d+都道府県の?|都道府県/g, "")) || /一方|以外|ほか|他|全体|多く|最下位|ものの|続|が、/.test(m[1]) || REGION_RE.test(m[1])) return [];
       const base = m[2] === "全国値" ? national : average;
       if (!Number.isFinite(base) || a.value === base) return [];
       return (a.value > base) === (m[3] === "上回") ? [] : [{ raw: m[0], areaName: a.areaName, value: a.value, base }];
