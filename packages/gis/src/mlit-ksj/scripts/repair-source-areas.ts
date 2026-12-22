@@ -101,7 +101,31 @@ function splitByPrefecture(source: string) {
   }
   return dir;
 }
+/** 旧変換が文字コードを誤って読んだ地物の、文字化けした属性。旧ファイルとの照合だけに使い、配信しない。 */
+const garbled = new WeakMap<Feature, Feature['properties']>();
+/** 公式の GeoJSON が壊れている区画は、同じ版のシェープ形式 (Shift_JIS) を原典にする。旧ファイルは同じ ZIP を UTF-8 として読んだもの。 */
+async function readShapefileArchive(zip: string) {
+  const load = async (encoding: 'utf-8' | 'shift-jis') =>
+    (await extractGeoJson(zip, '', encoding)).flatMap(
+      (f) => parseKsjGeoJsonText(readFileSync(f, 'utf8')).features as Feature[]
+    );
+  const old = await load('utf-8');
+  const features = await load('shift-jis');
+  if (
+    old.length !== features.length ||
+    !features.every((f, i) => isDeepStrictEqual(f.geometry, old[i].geometry))
+  )
+    throw Error('文字コードで地物が変わります ' + zip);
+  if (JSON.stringify(features).includes('\uFFFD'))
+    throw Error('文字化けが残っています ' + zip);
+  features.forEach((f, i) => garbled.set(f, old[i].properties));
+  return features;
+}
 async function* batches(id: string, zip: string, file: string) {
+  if (id === 'A31a' && zip.endsWith('_SHP.zip')) {
+    yield await readShapefileArchive(zip);
+    return;
+  }
   if (id === 'N07') {
     const { files: entries } = await unzipper.Open.file(zip);
     const xml = entries.filter((f: { path: string }) => /(^|\/)N07-\d{2}_\d{2}\.xml$/.test(f.path));
@@ -214,7 +238,7 @@ async function repair(id: string, version: string, entry: Archive) {
             delete row.properties[from];
           }
       if (
-        !isDeepStrictEqual(row.properties, old[i].properties) ||
+        !isDeepStrictEqual(garbled.get(row) ?? row.properties, old[i].properties) ||
         row.id !== old[i].id
       )
         throw Error(key + ' 属性/ID ' + i);
@@ -324,6 +348,8 @@ async function plannedArchives(id: string) {
       urls.set(a.scope, a.url.slice(base.length));
   // 配布ページに神奈川へのリンクだけが無い (2026-12-22 確認)。ZIP は同じ命名で公開されている。
   if (id === 'A17') urls.set('14', `A17/A17-${version}/A17-${version}_14_GML.zip`);
+  // 福島県のその他の河川は GeoJSON 版の中身が壊れている (2026-12-22 確認)。同じ版のシェープ形式を使う。
+  if (id === 'A31a') urls.set('07_20', `A31a/A31a-${version}/A31a-${version}_07_20_SHP.zip`);
   for (const file of files) {
     const scope = file.includes('/')
       ? file.slice(0, file.indexOf('/'))
