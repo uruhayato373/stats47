@@ -2034,6 +2034,26 @@
       "id": "blog:fiscal-strength-vs-current-balance-municipal",
       "type": "type:textbook",
       "reason": "財政力指数と経常収支比率が別のものを測ることを、全国1,741団体の分布で示す読み方の解説。問いの台帳に結びつかず、理由は仮説にとどめる"
+    },
+    {
+      "id": "blog:geo-medical-access-2050",
+      "type": "type:reference",
+      "reason": "2050年に病院・診療所から2kmより遠い人の割合を県別に示す。問いの台帳に結びつかない"
+    },
+    {
+      "id": "blog:geo-school-distance-children",
+      "type": "type:reference",
+      "reason": "公立小学校から4kmより遠い子どもの割合と人数を県別に示す。問いの台帳に結びつかない"
+    },
+    {
+      "id": "blog:geo-snow-area-population-2050",
+      "type": "type:reference",
+      "reason": "豪雪地帯の人口の増減率を県別に示す。問い H07 は過去の減り方を問うもので、本記事の将来推計では答えにならない"
+    },
+    {
+      "id": "blog:geo-car-free-elderly",
+      "type": "type:reference",
+      "reason": "駅かバス停と医療機関が近い75歳以上の割合を県別に示す。問い L03 の答えのページは geo:population-public-facility-access にある"
     }
   ]
 }
