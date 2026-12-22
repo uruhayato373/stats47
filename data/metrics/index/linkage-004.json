@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "certified-child-center-count-total",
+      "pageId": "ranking:certified-child-center-count-total",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2540"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2540"
+        },
+        "derived": false,
+        "configHash": "9b28bba7c742b820"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-child-center-count-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "certified-childcare-center-count-per-100k-0-5",
       "pageId": "ranking:certified-childcare-center-count-per-100k-0-5",
       "title": "認定こども園数",
@@ -7625,237 +7660,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "cod-pollution-load",
-      "pageId": "ranking:cod-pollution-load",
-      "title": "COD汚濁負荷量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003225562",
-          "filters": {
-            "cdCat01": "110",
-            "cdCat02": "120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003225562",
-          "cdCat01": "110",
-          "cdCat02": "120"
-        },
-        "derived": false,
-        "configHash": "dad0a9b617ef2501"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:cod-pollution-load",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:environmental-quality",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "environmental-quality"
-      ]
     }
   ]
 }

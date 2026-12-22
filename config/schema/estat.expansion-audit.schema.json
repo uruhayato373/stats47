@@ -23,6 +23,16 @@
           "issues": { "type": "array", "items": { "type": "string" } },
           "cityTable": { "type": "string" },
           "cityKey": { "type": ["string", "null"] },
+          "fine": {
+            "type": "object",
+            "description": "細分 (男女・年齢・調査票の別など) の置き場所の区分と理由。packages/ops/src/estat/fine-classification.mjs が決める",
+            "additionalProperties": false,
+            "required": ["kind", "reason"],
+            "properties": {
+              "kind": { "enum": ["duplicate", "hold", "ended", "variant", "breakdown", "independent"] },
+              "reason": { "type": "string", "minLength": 1 }
+            }
+          },
           "administrativeSources": { "type": "array", "items": { "type": "string" } },
           "extension": {
             "type": "object",

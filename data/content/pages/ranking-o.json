@@ -2146,6 +2146,14 @@
       "published": true
     },
     {
+      "id": "ranking:paid-nursing-home-staff",
+      "kind": "ranking",
+      "key": "paid-nursing-home-staff",
+      "title": "有料老人ホーム従事者数",
+      "href": "/ranking/paid-nursing-home-staff",
+      "published": false
+    },
+    {
       "id": "ranking:paper-diapers-consumption-expenditure",
       "kind": "ranking",
       "key": "paper-diapers-consumption-expenditure",
@@ -6186,12 +6194,36 @@
       "published": true
     },
     {
+      "id": "ranking:protective-facility-capacity",
+      "kind": "ranking",
+      "key": "protective-facility-capacity",
+      "title": "保護施設定員数",
+      "href": "/ranking/protective-facility-capacity",
+      "published": false
+    },
+    {
       "id": "ranking:protective-facility-count",
       "kind": "ranking",
       "key": "protective-facility-count",
       "title": "保護施設数",
       "href": "/ranking/protective-facility-count",
       "published": true
+    },
+    {
+      "id": "ranking:protective-facility-residents",
+      "kind": "ranking",
+      "key": "protective-facility-residents",
+      "title": "保護施設在所者数",
+      "href": "/ranking/protective-facility-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:protective-facility-staff",
+      "kind": "ranking",
+      "key": "protective-facility-staff",
+      "title": "保護施設従事者数",
+      "href": "/ranking/protective-facility-staff",
+      "published": false
     },
     {
       "id": "ranking:psychiatric-bed-count",
@@ -11560,6 +11592,22 @@
       "title": "介護老人福祉施設数",
       "href": "/ranking/special-nursing-home-count",
       "published": true
+    },
+    {
+      "id": "ranking:special-nursing-home-residents",
+      "kind": "ranking",
+      "key": "special-nursing-home-residents",
+      "title": "介護老人福祉施設在所者数",
+      "href": "/ranking/special-nursing-home-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:special-nursing-home-staff",
+      "kind": "ranking",
+      "key": "special-nursing-home-staff",
+      "title": "介護老人福祉施設従事者数",
+      "href": "/ranking/special-nursing-home-staff",
+      "published": false
     },
     {
       "id": "ranking:special-park-count",

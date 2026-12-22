@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 170,
   "ranking": {
-    "metrics": 5315,
-    "activeMetrics": 5170,
-    "applicableMetrics": 5088,
-    "activeApplicableMetrics": 4945,
+    "metrics": 5325,
+    "activeMetrics": 5180,
+    "applicableMetrics": 5098,
+    "activeApplicableMetrics": 4955,
     "notApplicable": 227,
     "activeNotApplicable": 225,
-    "resolved": 5088,
+    "resolved": 5098,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 4945,
+    "activeResolved": 4955,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -257,7 +257,7 @@
       "boj-statistics": 6,
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
-      "care-service-facility-survey": 42,
+      "care-service-facility-survey": 46,
       "census": 514,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
@@ -382,7 +382,7 @@
       "sixth-industry-survey": 4,
       "social-education-survey": 105,
       "social-life-basic-survey": 117,
-      "social-welfare-facility-survey": 130,
+      "social-welfare-facility-survey": 136,
       "sole-proprietor-survey": 3,
       "special-forest-products-statistics": 2,
       "sports-facilities-survey": 3,
@@ -2664,7 +2664,7 @@
     },
     {
       "surveyId": "care-service-facility-survey",
-      "rankingCount": 42,
+      "rankingCount": 46,
       "themeKeys": [
         "healthcare",
         "long-term-care"
@@ -4986,7 +4986,7 @@
     },
     {
       "surveyId": "social-welfare-facility-survey",
-      "rankingCount": 130,
+      "rankingCount": 136,
       "themeKeys": [
         "childcare-services",
         "disability-support",

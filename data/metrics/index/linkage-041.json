@@ -2,6 +2,276 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "public-elementary-school-consumption-expenditure",
+      "pageId": "ranking:public-elementary-school-consumption-expenditure",
+      "title": "国公立小学校消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "080100010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "080100010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "fa1bbac6489302a1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-gym-installation-rate",
+      "pageId": "ranking:public-elementary-school-gym-installation-rate",
+      "title": "公立小学校屋内運動場設置率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E02601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E02601"
+        },
+        "derived": false,
+        "configHash": "8958b47895723a73"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-gym-installation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-gymnasium-count",
+      "pageId": "ranking:public-elementary-school-gymnasium-count",
+      "title": "小学校屋内運動場保有校数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2206"
+        },
+        "derived": false,
+        "configHash": "399b7a0b906ecc64"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-gymnasium-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-gymnasium-floor-area",
+      "pageId": "ranking:public-elementary-school-gymnasium-floor-area",
+      "title": "小学校屋内運動場面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2205"
+        },
+        "derived": false,
+        "configHash": "6550a008bbe370d3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-gymnasium-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-pool-count",
+      "pageId": "ranking:public-elementary-school-pool-count",
+      "title": "小学校プール保有校数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2207"
+        },
+        "derived": false,
+        "configHash": "9eaabd627ad507f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-pool-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-pool-installation-rate",
+      "pageId": "ranking:public-elementary-school-pool-installation-rate",
+      "title": "公立小学校プール設置率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E02701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E02701"
+        },
+        "derived": false,
+        "configHash": "a15e5269129e7852"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-pool-installation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-wooden-building-floor-area",
+      "pageId": "ranking:public-elementary-school-wooden-building-floor-area",
+      "title": "小学校木造校舎面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2203"
+        },
+        "derived": false,
+        "configHash": "32109fc6aaec7b35"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-wooden-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-enterprise-accounting-staff",
+      "pageId": "ranking:public-enterprise-accounting-staff",
+      "title": "公営企業等会計部門職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D1206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D1206"
+        },
+        "derived": false,
+        "configHash": "79315b300902f0ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:public-enterprise-accounting-staff",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-general-hospital-bed-ratio",
       "pageId": "ranking:public-general-hospital-bed-ratio",
       "title": "公立一般病院病床数の割合",
@@ -8302,300 +8572,6 @@
         },
         {
           "pageId": "ranking:recreation-services-expenditure-multi-person-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-expenditure-multi-person-households-national-survey",
-      "pageId": "ranking:recreation-services-expenditure-multi-person-households-national-survey",
-      "title": "教養娯楽サービス費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L4201091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L4201091"
-        },
-        "derived": false,
-        "configHash": "feb4ed370a6437ae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-expenditure-multi-person-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-expenditure-multi-person-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-expenditure-worker-households-kakei",
-      "pageId": "ranking:recreation-services-expenditure-worker-households-kakei",
-      "title": "教養娯楽サービス費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3211093"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3211093"
-        },
-        "derived": false,
-        "configHash": "b1ec58ff655fe40e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-expenditure-worker-households-kakei",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-expenditure-worker-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-expenditure-worker-households-national-survey",
-      "pageId": "ranking:recreation-services-expenditure-worker-households-national-survey",
-      "title": "教養娯楽サービス費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L4211091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L4211091"
-        },
-        "derived": false,
-        "configHash": "4fa44f765c053135"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-expenditure-worker-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-expenditure-worker-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-multi-person-households",
-      "pageId": "ranking:recreation-services-multi-person-households",
-      "title": "教養娯楽サービス",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7201091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7201091"
-        },
-        "derived": false,
-        "configHash": "3441889c0af05ba7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-multi-person-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-multi-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-worker-households",
-      "pageId": "ranking:recreation-services-worker-households",
-      "title": "教養娯楽サービス",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7211091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7211091"
-        },
-        "derived": false,
-        "configHash": "311dbfd592539830"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreational-durables-group-consumption-expenditure",
-      "pageId": "ranking:recreational-durables-group-consumption-expenditure",
-      "title": "教養娯楽用耐久財消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090100000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090100000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "b56691ce0e2059d9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:recreational-durables-group-consumption-expenditure",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:recreational-durables-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreational-fishing-count",
-      "pageId": "ranking:recreational-fishing-count",
-      "title": "遊漁数（主とする遊漁場種類計）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003262287",
-          "filters": {
-            "cdCat01": "100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003262287",
-          "cdCat01": "100"
-        },
-        "derived": false,
-        "configHash": "8ee3136ad912b82d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:recreational-fishing-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreational-goods-group-consumption-expenditure",
-      "pageId": "ranking:recreational-goods-group-consumption-expenditure",
-      "title": "教養娯楽用品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "090200000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "090200000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a378f8456c4dc1e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:recreational-goods-group-consumption-expenditure-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:recreational-goods-group-consumption-expenditure",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,152 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "neighborhood-park-area",
+      "pageId": "ranking:neighborhood-park-area",
+      "title": "近隣公園面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H9203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H9203"
+        },
+        "derived": false,
+        "configHash": "538b59f18d4a560a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:neighborhood-park-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "neighborhood-park-count",
+      "pageId": "ranking:neighborhood-park-count",
+      "title": "近隣公園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H9103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H9103"
+        },
+        "derived": false,
+        "configHash": "20b39fc24f691d91"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "neighborhood-park-count-per-100km2",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:psychiatric-bed-count-vs-neighborhood-park-count",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:neighborhood-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "neighborhood-park-count-per-100km2",
+      "pageId": null,
+      "title": "近隣公園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H08303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H08303"
+        },
+        "derived": false,
+        "configHash": "c4d8f211361e72f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:park-green-space-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:neighborhood-park-count-per-100km2",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "neonatal-deaths",
+      "pageId": "ranking:neonatal-deaths",
+      "title": "新生児死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A4280"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A4280"
+        },
+        "derived": false,
+        "configHash": "a04ee79386f1a808"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:neonatal-deaths",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "neonatal-mortality-rate-per-1000-births",
       "pageId": "ranking:neonatal-mortality-rate-per-1000-births",
       "title": "新生児死亡率",
@@ -7268,183 +7414,6 @@
       "themes": [
         "living-housing"
       ]
-    },
-    {
-      "metricKey": "nuclear-family-households-with-65plus",
-      "pageId": null,
-      "title": "65歳以上の世帯員のいる核家族世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A811102"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A811102"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065985",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "1",
-            "cdCat02": "11"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A811102"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065985",
-                "cdCat01": "1",
-                "cdCat02": "11",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "39e2d17b8c4029a0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:nuclear-family-households-with-65plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:nuclear-family-households-with-65plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "nuclear-family-members-with-65plus",
-      "pageId": "ranking:nuclear-family-members-with-65plus",
-      "title": "65歳以上の世帯員のいる核家族世帯人員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A811202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A811202"
-        },
-        "derived": false,
-        "configHash": "f92b403f3ac7e6c4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:nuclear-family-members-with-65plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "nuclear-power-plant-count",
-      "pageId": null,
-      "title": "原子力発電所数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "ksjDataId": "P03",
-          "ksjVersion": "13"
-        },
-        "fetcherKey": "mlit_ksj",
-        "configHash": "4ea62d6c9c854fc7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:nuclear-power-plant-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "number-of-commercial-employees-wholesale-retail",
-      "pageId": "ranking:number-of-commercial-employees-wholesale-retail",
-      "title": "商業従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C3503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C3503"
-        },
-        "derived": false,
-        "configHash": "9c74448efce41299"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:number-of-commercial-employees-wholesale-retail",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:number-of-commercial-employees-wholesale-retail",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

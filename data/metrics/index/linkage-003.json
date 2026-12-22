@@ -8499,6 +8499,41 @@
       "themes": []
     },
     {
+      "metricKey": "care-home-yogo-staff",
+      "pageId": null,
+      "title": "養護老人ホーム従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230115"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230115"
+        },
+        "derived": false,
+        "configHash": "b6cc69b25fd73531"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:care-home-yogo-staff",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "care-manager-annual-income",
       "pageId": "ranking:care-manager-annual-income",
       "title": "ケアマネージャーの平均年収",
@@ -10472,41 +10507,6 @@
       "consumers": [
         {
           "pageId": "ranking:certified-child-center-count-nursery-type",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "certified-child-center-count-total",
-      "pageId": "ranking:certified-child-center-count-total",
-      "title": "認定こども園数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2540"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2540"
-        },
-        "derived": false,
-        "configHash": "9b28bba7c742b820"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:certified-child-center-count-total",
           "kind": "ranking"
         }
       ],

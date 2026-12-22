@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employees-national-local-government-establishment-enterprise-census",
+      "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2203"
+        },
+        "derived": false,
+        "configHash": "19c5c9fec0ba4f6d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-non-agriculture",
       "pageId": "ranking:employees-non-agriculture",
       "title": "従業者数",
@@ -6344,41 +6379,6 @@
       "consumers": [
         {
           "pageId": "ranking:establishments-private-individual-establishments-establishment-enterprise-census",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "establishments-private-size-100-299",
-      "pageId": "ranking:establishments-private-size-100-299",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210806"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210806"
-        },
-        "derived": false,
-        "configHash": "d469e27046d476fb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:establishments-private-size-100-299",
           "kind": "ranking"
         }
       ],

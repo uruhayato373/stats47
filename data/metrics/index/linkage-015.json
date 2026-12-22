@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "fire-insurance-claims-received-per-1000-households-alt",
+      "pageId": null,
+      "title": "火災保険住宅物件・一般物件保険金受取件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010211",
+          "filters": {
+            "cdCat01": "#K10307"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010211",
+          "cdCat01": "#K10307"
+        },
+        "derived": false,
+        "configHash": "d3223a5b89aca2e0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-insurance-claims-received-per-1000-households-alt",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-insurance-housing-general-claims-paid-amount",
       "pageId": "ranking:fire-insurance-housing-general-claims-paid-amount",
       "title": "火災保険住宅物件・一般物件保険金支払金額",
@@ -10239,42 +10271,6 @@
       "consumers": [
         {
           "pageId": "ranking:floor-covering-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "floor-heating-ownership-multi-person-households",
-      "pageId": "ranking:floor-heating-ownership-multi-person-households",
-      "title": "床暖房所有数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L5119"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L5119"
-        },
-        "derived": false,
-        "configHash": "0d7b4ab0fff2707b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:floor-heating-ownership-multi-person-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:floor-heating-ownership-multi-person-households",
           "kind": "ranking"
         }
       ],

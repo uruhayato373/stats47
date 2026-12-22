@@ -386,6 +386,7 @@ import { carbonatedDrinkConsumptionExpenditure } from "../../../data/metrics/car
 import { careHomeYogoCapacity } from "../../../data/metrics/care-home-yogo-capacity";
 import { careHomeYogoCount } from "../../../data/metrics/care-home-yogo-count";
 import { careHomeYogoResidents } from "../../../data/metrics/care-home-yogo-residents";
+import { careHomeYogoStaff } from "../../../data/metrics/care-home-yogo-staff";
 import { careManagerAnnualIncome } from "../../../data/metrics/care-manager-annual-income";
 import { careWorkerAnnualIncome } from "../../../data/metrics/care-worker-annual-income";
 import { carpenterAnnualIncome } from "../../../data/metrics/carpenter-annual-income";
@@ -1916,6 +1917,8 @@ import { geriatricHealthFacilityCapacity } from "../../../data/metrics/geriatric
 import { geriatricHealthFacilityCount } from "../../../data/metrics/geriatric-health-facility-count";
 import { geriatricHealthFacilityNurseCount } from "../../../data/metrics/geriatric-health-facility-nurse-count";
 import { geriatricHealthFacilityPhysicianCount } from "../../../data/metrics/geriatric-health-facility-physician-count";
+import { geriatricHealthFacilityResidents } from "../../../data/metrics/geriatric-health-facility-residents";
+import { geriatricHealthFacilityStaff } from "../../../data/metrics/geriatric-health-facility-staff";
 import { giftMoneyGroupConsumptionExpenditure } from "../../../data/metrics/gift-money-group-consumption-expenditure";
 import { giniCoefficientDisposableIncome } from "../../../data/metrics/gini-coefficient-disposable-income";
 import { giniCoefficientFinancialAssets } from "../../../data/metrics/gini-coefficient-financial-assets";
@@ -2753,6 +2756,7 @@ import { lowBirthweightRatePer1000Births } from "../../../data/metrics/low-birth
 import { lowCostCareHomeCapacity } from "../../../data/metrics/low-cost-care-home-capacity";
 import { lowCostCareHomeCount } from "../../../data/metrics/low-cost-care-home-count";
 import { lowCostCareHomeResidents } from "../../../data/metrics/low-cost-care-home-residents";
+import { lowCostCareHomeStaff } from "../../../data/metrics/low-cost-care-home-staff";
 import { lowElevationPopulationRatio5m } from "../../../data/metrics/low-elevation-population-ratio-5m";
 import { lowestMonthlyMeanDailyMinTemperature } from "../../../data/metrics/lowest-monthly-mean-daily-min-temperature";
 import { lowestTemperature } from "../../../data/metrics/lowest-temperature";
@@ -3525,6 +3529,7 @@ import { paidNursingHomeCountPer100k65plus } from "../../../data/metrics/paid-nu
 import { paidNursingHomeCount } from "../../../data/metrics/paid-nursing-home-count";
 import { paidNursingHomeResidentsPer100065plus } from "../../../data/metrics/paid-nursing-home-residents-per-1000-65plus";
 import { paidNursingHomeResidents } from "../../../data/metrics/paid-nursing-home-residents";
+import { paidNursingHomeStaff } from "../../../data/metrics/paid-nursing-home-staff";
 import { paperDiapersConsumptionExpenditure } from "../../../data/metrics/paper-diapers-consumption-expenditure";
 import { parkWithin500mHouseholdRatio } from "../../../data/metrics/park-within-500m-household-ratio";
 import { partTimeEmploymentRateRegular } from "../../../data/metrics/part-time-employment-rate-regular";
@@ -4030,7 +4035,10 @@ import { prostitutionOffenseClearanceCount } from "../../../data/metrics/prostit
 import { protectionFacilityCapacity } from "../../../data/metrics/protection-facility-capacity";
 import { protectionFacilityResidents } from "../../../data/metrics/protection-facility-residents";
 import { protectionFacilityStaffCountDedicated } from "../../../data/metrics/protection-facility-staff-count-dedicated";
+import { protectiveFacilityCapacity } from "../../../data/metrics/protective-facility-capacity";
 import { protectiveFacilityCount } from "../../../data/metrics/protective-facility-count";
+import { protectiveFacilityResidents } from "../../../data/metrics/protective-facility-residents";
+import { protectiveFacilityStaff } from "../../../data/metrics/protective-facility-staff";
 import { psychiatricBedCountPer100k } from "../../../data/metrics/psychiatric-bed-count-per-100k";
 import { psychiatricBedCount } from "../../../data/metrics/psychiatric-bed-count";
 import { psychiatricHospitalAssistantNurseCount } from "../../../data/metrics/psychiatric-hospital-assistant-nurse-count";
@@ -4702,6 +4710,8 @@ import { specialNeedsSchoolStudentsPublic } from "../../../data/metrics/special-
 import { specialNeedsSchoolTeachersPublic } from "../../../data/metrics/special-needs-school-teachers-public";
 import { specialNursingHomeCapacity } from "../../../data/metrics/special-nursing-home-capacity";
 import { specialNursingHomeCount } from "../../../data/metrics/special-nursing-home-count";
+import { specialNursingHomeResidents } from "../../../data/metrics/special-nursing-home-residents";
+import { specialNursingHomeStaff } from "../../../data/metrics/special-nursing-home-staff";
 import { specialParkCount } from "../../../data/metrics/special-park-count";
 import { specialSupportSchoolExpensesPrefecture } from "../../../data/metrics/special-support-school-expenses-prefecture";
 import { specializedSchoolCountPer100k } from "../../../data/metrics/specialized-school-count-per-100k";
@@ -5776,6 +5786,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "care-home-yogo-capacity": careHomeYogoCapacity,
   "care-home-yogo-count": careHomeYogoCount,
   "care-home-yogo-residents": careHomeYogoResidents,
+  "care-home-yogo-staff": careHomeYogoStaff,
   "care-manager-annual-income": careManagerAnnualIncome,
   "care-worker-annual-income": careWorkerAnnualIncome,
   "carpenter-annual-income": carpenterAnnualIncome,
@@ -7306,6 +7317,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "geriatric-health-facility-count": geriatricHealthFacilityCount,
   "geriatric-health-facility-nurse-count": geriatricHealthFacilityNurseCount,
   "geriatric-health-facility-physician-count": geriatricHealthFacilityPhysicianCount,
+  "geriatric-health-facility-residents": geriatricHealthFacilityResidents,
+  "geriatric-health-facility-staff": geriatricHealthFacilityStaff,
   "gift-money-group-consumption-expenditure": giftMoneyGroupConsumptionExpenditure,
   "gini-coefficient-disposable-income": giniCoefficientDisposableIncome,
   "gini-coefficient-financial-assets": giniCoefficientFinancialAssets,
@@ -8143,6 +8156,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "low-cost-care-home-capacity": lowCostCareHomeCapacity,
   "low-cost-care-home-count": lowCostCareHomeCount,
   "low-cost-care-home-residents": lowCostCareHomeResidents,
+  "low-cost-care-home-staff": lowCostCareHomeStaff,
   "low-elevation-population-ratio-5m": lowElevationPopulationRatio5m,
   "lowest-monthly-mean-daily-min-temperature": lowestMonthlyMeanDailyMinTemperature,
   "lowest-temperature": lowestTemperature,
@@ -8915,6 +8929,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "paid-nursing-home-count": paidNursingHomeCount,
   "paid-nursing-home-residents-per-1000-65plus": paidNursingHomeResidentsPer100065plus,
   "paid-nursing-home-residents": paidNursingHomeResidents,
+  "paid-nursing-home-staff": paidNursingHomeStaff,
   "paper-diapers-consumption-expenditure": paperDiapersConsumptionExpenditure,
   "park-within-500m-household-ratio": parkWithin500mHouseholdRatio,
   "part-time-employment-rate-regular": partTimeEmploymentRateRegular,
@@ -9420,7 +9435,10 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "protection-facility-capacity": protectionFacilityCapacity,
   "protection-facility-residents": protectionFacilityResidents,
   "protection-facility-staff-count-dedicated": protectionFacilityStaffCountDedicated,
+  "protective-facility-capacity": protectiveFacilityCapacity,
   "protective-facility-count": protectiveFacilityCount,
+  "protective-facility-residents": protectiveFacilityResidents,
+  "protective-facility-staff": protectiveFacilityStaff,
   "psychiatric-bed-count-per-100k": psychiatricBedCountPer100k,
   "psychiatric-bed-count": psychiatricBedCount,
   "psychiatric-hospital-assistant-nurse-count": psychiatricHospitalAssistantNurseCount,
@@ -10092,6 +10110,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "special-needs-school-teachers-public": specialNeedsSchoolTeachersPublic,
   "special-nursing-home-capacity": specialNursingHomeCapacity,
   "special-nursing-home-count": specialNursingHomeCount,
+  "special-nursing-home-residents": specialNursingHomeResidents,
+  "special-nursing-home-staff": specialNursingHomeStaff,
   "special-park-count": specialParkCount,
   "special-support-school-expenses-prefecture": specialSupportSchoolExpensesPrefecture,
   "specialized-school-count-per-100k": specializedSchoolCountPer100k,

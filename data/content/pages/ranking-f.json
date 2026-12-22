@@ -3994,6 +3994,22 @@
       "published": true
     },
     {
+      "id": "ranking:geriatric-health-facility-residents",
+      "kind": "ranking",
+      "key": "geriatric-health-facility-residents",
+      "title": "介護老人保健施設在所者数",
+      "href": "/ranking/geriatric-health-facility-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:geriatric-health-facility-staff",
+      "kind": "ranking",
+      "key": "geriatric-health-facility-staff",
+      "title": "介護老人保健施設従事者数",
+      "href": "/ranking/geriatric-health-facility-staff",
+      "published": false
+    },
+    {
       "id": "ranking:gift-money-group-consumption-expenditure",
       "kind": "ranking",
       "key": "gift-money-group-consumption-expenditure",
@@ -10688,6 +10704,14 @@
       "title": "軽費老人ホーム在所者数",
       "href": "/ranking/low-cost-care-home-residents",
       "published": true
+    },
+    {
+      "id": "ranking:low-cost-care-home-staff",
+      "kind": "ranking",
+      "key": "low-cost-care-home-staff",
+      "title": "軽費老人ホーム従事者数",
+      "href": "/ranking/low-cost-care-home-staff",
+      "published": false
     },
     {
       "id": "ranking:low-elevation-population-ratio-5m",

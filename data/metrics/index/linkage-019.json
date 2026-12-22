@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-project-investment-welfare",
+      "pageId": "ranking:general-project-investment-welfare",
+      "title": "一般事業投資額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D5205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D5205"
+        },
+        "derived": false,
+        "configHash": "4bccfa0fac628f84"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-project-investment-welfare",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-revenue-municipal",
       "pageId": "ranking:general-revenue-municipal",
       "title": "一般財源",
@@ -404,6 +436,76 @@
       "consumers": [
         {
           "pageId": "ranking:geriatric-health-facility-physician-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geriatric-health-facility-residents",
+      "pageId": null,
+      "title": "介護老人保健施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5503"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5503"
+        },
+        "derived": false,
+        "configHash": "9db6c630c96f98cb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:geriatric-health-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "geriatric-health-facility-staff",
+      "pageId": null,
+      "title": "介護老人保健施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5509"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5509"
+        },
+        "derived": false,
+        "configHash": "300f2f5256d88635"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:geriatric-health-facility-staff",
           "kind": "ranking"
         }
       ],
@@ -5742,106 +5844,6 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-electricity-gas-water-waste-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-expenditure-nominal-h27",
-      "pageId": null,
-      "title": "県内総生産",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C1326"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C1326"
-        },
-        "derived": false,
-        "configHash": "e2199c25a3c7c29a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-expenditure-nominal-h27",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-finance-insurance-h17",
-      "pageId": "ranking:gross-prefectural-product-finance-insurance-h17",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C110210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C110210"
-        },
-        "derived": false,
-        "configHash": "7870663e21b6aad5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-finance-insurance-h17",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "gross-prefectural-product-finance-insurance-h23",
-      "pageId": "ranking:gross-prefectural-product-finance-insurance-h23",
-      "title": "県内総生産額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C111210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C111210"
-        },
-        "derived": false,
-        "configHash": "b718ffeddda87abe"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:gross-prefectural-product-finance-insurance-h23",
           "kind": "ranking"
         }
       ],

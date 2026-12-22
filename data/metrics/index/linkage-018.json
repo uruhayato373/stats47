@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-funds-prefecture",
+      "pageId": "ranking:general-funds-prefecture",
+      "title": "一般財源",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D2109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D2109"
+        },
+        "derived": false,
+        "configHash": "08667abdcb868b8e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-funds-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-furniture-group-consumption-expenditure",
       "pageId": "ranking:general-furniture-group-consumption-expenditure",
       "title": "一般家具消費支出額",
@@ -5266,38 +5301,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-project-investment-urban-planning",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-project-investment-welfare",
-      "pageId": "ranking:general-project-investment-welfare",
-      "title": "一般事業投資額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D5205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D5205"
-        },
-        "derived": false,
-        "configHash": "4bccfa0fac628f84"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:general-project-investment-welfare",
           "kind": "ranking"
         }
       ],

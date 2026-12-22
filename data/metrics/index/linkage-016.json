@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "floor-heating-ownership-multi-person-households",
+      "pageId": "ranking:floor-heating-ownership-multi-person-households",
+      "title": "床暖房所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5119"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5119"
+        },
+        "derived": false,
+        "configHash": "0d7b4ab0fff2707b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:floor-heating-ownership-multi-person-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:floor-heating-ownership-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flounder-consumption-expenditure",
       "pageId": "ranking:flounder-consumption-expenditure",
       "title": "かれい消費支出額",
@@ -11114,42 +11150,6 @@
         },
         {
           "pageId": "ranking:furniture-household-expenditure-worker-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furniture-household-expenditure-worker-households-national-survey",
-      "pageId": "ranking:furniture-household-expenditure-worker-households-national-survey",
-      "title": "家具・家事用品費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L421104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L421104"
-        },
-        "derived": false,
-        "configHash": "9dc6111ca636dc9f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:furniture-household-expenditure-worker-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:furniture-household-expenditure-worker-households-national-survey",
           "kind": "ranking"
         }
       ],

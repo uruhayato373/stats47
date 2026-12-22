@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-agriculture-forestry-from2010",
+      "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
+      "title": "就業者数（農業、林業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2334"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2334"
+        },
+        "derived": false,
+        "configHash": "f8140c7be5c5436c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-agriculture-upto2005",
       "pageId": "ranking:employed-persons-agriculture-upto2005",
       "title": "就業者数（農業）",
@@ -4054,41 +4089,6 @@
         },
         {
           "pageId": "ranking:employees-national-local-government-economic-census-basic",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-national-local-government-establishment-enterprise-census",
-      "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C2203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C2203"
-        },
-        "derived": false,
-        "configHash": "19c5c9fec0ba4f6d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employees-national-local-government-establishment-enterprise-census",
           "kind": "ranking"
         }
       ],

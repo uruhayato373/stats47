@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "compound-services-private-net-value-added",
+      "pageId": "ranking:compound-services-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C620121"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C620121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C620121"
+        },
+        "derived": false,
+        "configHash": "ebbc1e2b81ad1a6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:compound-services-private-net-value-added",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:compound-services-private-net-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "compound-services-private-sales",
       "pageId": "ranking:compound-services-private-sales",
       "title": "売上金額",
@@ -10994,69 +11041,6 @@
       "consumers": [
         {
           "pageId": "ranking:cpi-change-rate-clothing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "cpi-change-rate-culture-recreation",
-      "pageId": "ranking:cpi-change-rate-culture-recreation",
-      "title": "消費者物価指数変化率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L04112"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004052037",
-          "filters": {
-            "cdTab": "2",
-            "cdCat01": "0122"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L04112"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004052037",
-                "cdCat01": "0122",
-                "cdTab": "2"
-              },
-              "timeScope": "annual",
-              "areaRemap": "capital-city-code"
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "5206df65d7e157a8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:cpi-change-rate-culture-recreation-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:cpi-change-rate-culture-recreation",
           "kind": "ranking"
         }
       ],

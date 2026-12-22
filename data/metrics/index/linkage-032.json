@@ -2,6 +2,183 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "nuclear-family-households-with-65plus",
+      "pageId": null,
+      "title": "65歳以上の世帯員のいる核家族世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A811102"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A811102"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065985",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "1",
+            "cdCat02": "11"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A811102"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065985",
+                "cdCat01": "1",
+                "cdCat02": "11",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "39e2d17b8c4029a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:nuclear-family-households-with-65plus",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:nuclear-family-households-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nuclear-family-members-with-65plus",
+      "pageId": "ranking:nuclear-family-members-with-65plus",
+      "title": "65歳以上の世帯員のいる核家族世帯人員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A811202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A811202"
+        },
+        "derived": false,
+        "configHash": "f92b403f3ac7e6c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nuclear-family-members-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nuclear-power-plant-count",
+      "pageId": null,
+      "title": "原子力発電所数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "ksjDataId": "P03",
+          "ksjVersion": "13"
+        },
+        "fetcherKey": "mlit_ksj",
+        "configHash": "4ea62d6c9c854fc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nuclear-power-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "number-of-commercial-employees-wholesale-retail",
+      "pageId": "ranking:number-of-commercial-employees-wholesale-retail",
+      "title": "商業従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3503"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3503"
+        },
+        "derived": false,
+        "configHash": "9c74448efce41299"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:number-of-commercial-employees-wholesale-retail",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:retail-commerce",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:number-of-commercial-employees-wholesale-retail",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "number-of-constructed-buildings",
       "pageId": "ranking:number-of-constructed-buildings",
       "title": "着工建築物数",
@@ -9344,158 +9521,6 @@
         },
         {
           "pageId": "ranking:ordinary-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "ordinary-households-in-non-dwelling-building",
-      "pageId": "ranking:ordinary-households-in-non-dwelling-building",
-      "title": "住宅以外の建物に居住の普通世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H3113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H3113"
-        },
-        "derived": false,
-        "configHash": "fd73bc171d2254b0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:ordinary-households-in-non-dwelling-building",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "ordinary-households-nearest-elderly-day-service-1000-2000m",
-      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-1000-2000m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる普通世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2918"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2918"
-        },
-        "derived": false,
-        "configHash": "f21b263baf9ec674"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-nearest-elderly-day-service-1000-2000m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:ordinary-households-nearest-elderly-day-service-1000-2000m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "ordinary-households-nearest-elderly-day-service-2000m-plus",
-      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-2000m-plus",
-      "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる普通世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2919"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2919"
-        },
-        "derived": false,
-        "configHash": "bf37a456be88ace5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-nearest-elderly-day-service-2000m-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:ordinary-households-nearest-elderly-day-service-2000m-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "ordinary-households-nearest-elderly-day-service-250-500m",
-      "pageId": "ranking:ordinary-households-nearest-elderly-day-service-250-500m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる普通世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2916"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2916"
-        },
-        "derived": false,
-        "configHash": "07279fa95a6e064e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:ordinary-households-nearest-elderly-day-service-250-500m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:ordinary-households-nearest-elderly-day-service-250-500m",
           "kind": "ranking"
         }
       ],

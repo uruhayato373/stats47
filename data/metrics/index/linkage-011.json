@@ -2,6 +2,84 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-couple-households",
+      "pageId": null,
+      "title": "高齢夫婦のみの世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A8201"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A8201"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065903",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "R2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A8201"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065903",
+                "cdCat01": "0",
+                "cdCat02": "R2",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fb5dde4c81f540ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-couple-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:aging-society",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-01",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:elderly-couple-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-couple-only-household-ratio",
       "pageId": "ranking:elderly-couple-only-household-ratio",
       "title": "高齢夫婦のみの世帯の割合",
@@ -9156,41 +9234,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-accommodation-food-services-from2010",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-agriculture-forestry-from2010",
-      "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
-      "title": "就業者数（農業、林業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2334"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2334"
-        },
-        "derived": false,
-        "configHash": "f8140c7be5c5436c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
           "kind": "ranking"
         }
       ],

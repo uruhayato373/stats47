@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "furniture-household-expenditure-worker-households-national-survey",
+      "pageId": "ranking:furniture-household-expenditure-worker-households-national-survey",
+      "title": "家具・家事用品費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L421104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L421104"
+        },
+        "derived": false,
+        "configHash": "9dc6111ca636dc9f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:furniture-household-expenditure-worker-households-national-survey",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:furniture-household-expenditure-worker-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "furniture-household-goods-budget-share-kakei",
       "pageId": "ranking:furniture-household-goods-budget-share-kakei",
       "title": "消費支出に占める家具・家事用品の割合",
@@ -8278,41 +8314,6 @@
         },
         {
           "pageId": "ranking:general-dust-emission-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-funds-prefecture",
-      "pageId": "ranking:general-funds-prefecture",
-      "title": "一般財源",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D2109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D2109"
-        },
-        "derived": false,
-        "configHash": "08667abdcb868b8e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-funds-prefecture",
           "kind": "ranking"
         }
       ],

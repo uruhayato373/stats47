@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-built-2016-2018-sep",
+      "pageId": "ranking:dwellings-built-2016-2018-sep",
+      "title": "建築時期別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1625"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1625"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1625"
+        },
+        "derived": false,
+        "configHash": "00c325a1eb28be7e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-built-2016-2018-sep",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-built-2016-2018-sep",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-2016-2020",
       "pageId": "ranking:dwellings-built-2016-2020",
       "title": "建築時期別住宅数",
@@ -5259,84 +5306,6 @@
         },
         {
           "pageId": "ranking:elderly-couple-both-65plus-households-mainly-wages",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-couple-households",
-      "pageId": null,
-      "title": "高齢夫婦のみの世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A8201"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A8201"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065903",
-          "filters": {
-            "cdTab": "2025_16",
-            "cdCat01": "0",
-            "cdCat02": "R2"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A8201"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065903",
-                "cdCat01": "0",
-                "cdCat02": "R2",
-                "cdTab": "2025_16"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "fb5dde4c81f540ef"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:aging-society",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-01",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:elderly-couple-households",
           "kind": "ranking"
         }
       ],

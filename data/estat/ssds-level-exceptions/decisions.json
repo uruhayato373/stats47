@@ -564,6 +564,190 @@
         "condition": "消防白書の職員数を使う理由 (消防団員数との同じ原典での比較など) ができたら再判断する",
         "command": "npm run estat:expansion-audit"
       }
+    },
+    {
+      "id": "0000010110|J2505",
+      "title": "保育所等定員数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2505 保育所等定員数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250501",
+      "title": "公営保育所等定員数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250501 公営保育所等定員数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2508",
+      "title": "保育所等修了者数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2508 保育所等修了者数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2526",
+      "title": "保育所等保育士数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2526 保育所等保育士数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J252601",
+      "title": "公営保育所等保育士数（詳細票）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J252601 公営保育所等保育士数（詳細票）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250202",
+      "title": "児童福祉施設等従事者数（詳細票）（常勤）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250202 児童福祉施設等従事者数（詳細票）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J250203",
+      "title": "児童福祉施設等従事者数（詳細票）（保育所等を除く）（常勤）",
+      "decision": "hold",
+      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J250203 児童福祉施設等従事者数（詳細票）（保育所等を除く）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010110|J2803",
+      "title": "母子・父子福祉施設従事者数（詳細票）（常勤）",
+      "decision": "hold",
+      "reason": "2023 年に 0 人の県が 20 あり、全国でも 242 人なので、47 都道府県の順位が成立しにくい",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
+          "retrievedAt": "2026-12-22",
+          "note": "J2803 母子・父子福祉施設従事者数（詳細票）（常勤）・10月1日・社会福祉施設等調査"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-22",
+          "note": "2017〜2023 年の全国値を確認"
+        }
+      ],
+      "recheck": {
+        "condition": "0 人の県を減らす見せ方 (地域別の合計など) を決めたら再判断する",
+        "command": "npm run estat:expansion-audit"
+      }
     }
   ],
   "indicatorCandidates": [

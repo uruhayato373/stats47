@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "establishments-private-size-100-299",
+      "pageId": "ranking:establishments-private-size-100-299",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210806"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210806"
+        },
+        "derived": false,
+        "configHash": "d469e27046d476fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:establishments-private-size-100-299",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "establishments-private-size-300plus",
       "pageId": "ranking:establishments-private-size-300plus",
       "title": "事業所数",
@@ -7642,38 +7677,6 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-claims-received-per-1000-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "fire-insurance-claims-received-per-1000-households-alt",
-      "pageId": null,
-      "title": "火災保険住宅物件・一般物件保険金受取件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K10307"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K10307"
-        },
-        "derived": false,
-        "configHash": "d3223a5b89aca2e0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:fire-insurance-claims-received-per-1000-households-alt",
           "kind": "ranking"
         }
       ],
