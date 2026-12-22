@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "kind": "note-pack-attachment-replacement",
+  "observedAt": "2026-12-22",
+  "version": "v5-20261222-boundary-r5",
+  "approval": "2026-12-22 オーナーが会話で承認 (対象 13 件・手順・変えないものを示した案に対して「できることはすべてやりきってほしい」)",
+  "method": ".claude/scripts/note/replace-pack-attachments.mjs (store → update → record)",
+  "checks": [
+    "公開状態と所有者",
+    "価格が台帳と同じ",
+    "添付が 1 つだけで新しい版の名前",
+    "記事に登録された添付",
+    "note から受け取った ZIP の SHA-256 が候補と一致 (所有者のログイン)",
+    "ログインしない相手に有料部分と ZIP 名が見えない",
+    "許諾の文",
+    "題名・タグの数・無料部分・有料部分が、予定した置き換え以外に変わっていない"
+  ],
+  "replaced": [
+    {
+      "productId": "P-03",
+      "noteUrl": "https://note.com/stats47/n/n7a5f6df6f5ac",
+      "priceYen": 980,
+      "attachmentName": "P-03-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "38f4479af0c60779a434f2d07f02aed38c712720716e89a924b9b34d450b3a4c",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-06",
+      "noteUrl": "https://note.com/stats47/n/n9f0be14ecc0c",
+      "priceYen": 980,
+      "attachmentName": "P-06-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "fdd90f517bc34a9738a93cc78f9190174d2ff295fef10a1d87f78c5bba88249c",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": true
+    },
+    {
+      "productId": "P-07",
+      "noteUrl": "https://note.com/stats47/n/n323af74c09cc",
+      "priceYen": 980,
+      "attachmentName": "P-07-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "f50a33858482a461a1b2390902bb7f74f2d86a1b13182edb008d34bf34844227",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": true
+    },
+    {
+      "productId": "P-01",
+      "noteUrl": "https://note.com/stats47/n/ne47eb45f8a15",
+      "priceYen": 980,
+      "attachmentName": "P-01-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "875a00e874e5cece05fd72d897deb99493827130b28a0bf6d1c5619ae91544bd",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-02",
+      "noteUrl": "https://note.com/stats47/n/n46d68c153502",
+      "priceYen": 980,
+      "attachmentName": "P-02-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "a79dafbd10afc1e86754a7539cc7ba590747474b901452b9fad71a3596f22b9f",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-04",
+      "noteUrl": "https://note.com/stats47/n/n5da8a99b3506",
+      "priceYen": 980,
+      "attachmentName": "P-04-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "66584354203794d8d326b406f152ee77e3cac97d20d5ecb6b5673e459f77ed40",
+      "sampleMapReplaced": false,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-05",
+      "noteUrl": "https://note.com/stats47/n/nbdad7c99d4b5",
+      "priceYen": 980,
+      "attachmentName": "P-05-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "60440525ee84ad45976dd67284395a93ce841d108bc0a14135adfb12cdbbcd1b",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-08",
+      "noteUrl": "https://note.com/stats47/n/n973c3f8478f5",
+      "priceYen": 980,
+      "attachmentName": "P-08-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "6e653690dc39384f68a1c0571da00d562e3599709d210da3c32887a9d2b354d7",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    },
+    {
+      "productId": "P-09",
+      "noteUrl": "https://note.com/stats47/n/n2ced199ed715",
+      "priceYen": 980,
+      "attachmentName": "P-09-v5-20261222-boundary-r5.zip",
+      "archiveSha256": "9123e33d34c2e1eb6f776b0250eed3b94344d23e95ba3e0cb6a445fc4a540650",
+      "sampleMapReplaced": true,
+      "licenceWordingChanged": false
+    }
+  ],
+  "pending": [
+    "P-10",
+    "P-11",
+    "P-12",
+    "P-14"
+  ],
+  "notVerified": [
+    "購入者のアカウントでの受け取り (実購入が無い)",
+    "Mac 版 Office"
+  ],
+  "knownTextMismatches": [
+    "同梱の地図 PNG を「見本と同じ」とする文が、指標の違う商品にある",
+    "SOURCES.csv の行数の説明は、境界の出典が増えて 1 行多くなった",
+    "P-04 の見本の地図と説明は差し替えていない"
+  ]
+}

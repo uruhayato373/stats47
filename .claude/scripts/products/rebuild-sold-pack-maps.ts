@@ -7,6 +7,7 @@
  * 替えるもの: PowerPoint の地図スライドの県の図形と出典の行・地図の PNG / SVG・SOURCES.csv・LICENSE-ja.txt。
  * SOURCES.csv は、今の収録データと値が全県一致した指標だけ、出典の書き方 (調査名・表名・URL・加工式・注意事項) を今の台帳へそろえる。
  * 取得日は販売中の値を取った日のまま残す。今の収録データに無い指標の行は変えない。LICENSE-ja.txt は今の商品台帳の許諾範囲で作り直す。
+ * --only <ID> --sample "<指標>（<年>）" は、作った候補の data.csv から記事の見本用の地図 sample-map.png だけを描く (ZIP は変えない)。
  * 許諾範囲が販売中と違う商品は、PDF の出典と許諾のページも作り直す (先に販売中の PDF を描き直して一致を確かめる)。
  * PowerPoint は、Windows の実機確認で見つかった点も直す (generators/pptx.ts と同じ関数・定数を使う):
  * 一覧表の列幅・棒の値の小数の桁・見出しの文字サイズ・棒の並び (1 位を一番上・横軸の数字は下・横軸は 0 から)。値と文言は変えない。
@@ -51,7 +52,7 @@ import {
 import { JAPAN_CLIP, loadPrefectureGeometry } from "../../../packages/product-factory/src/maps/prefecture-geometry";
 
 const ROOT = path.resolve(__dirname, "../../..");
-const { values: args } = parseArgs({ options: { version: { type: "string" }, only: { type: "string" } } });
+const { values: args } = parseArgs({ options: { version: { type: "string" }, only: { type: "string" }, sample: { type: "string" } } });
 const version = args.version ?? "";
 if (!/^v\d+-\d{8}-boundary(-r\d+)?$/.test(version)) throw new Error("--version v5-YYYYMMDD-boundary[-rN] が要る");
 const BASE = path.dirname(execFileSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], { cwd: ROOT, encoding: "utf8" }).trim());
@@ -358,7 +359,22 @@ async function rebuild(id: string, soldSha: string) {
   return { id, baseSha256: soldSha, zip: path.relative(BASE, file), sha256: sha(bytes), bytes: bytes.length, soldBytes: sold.length, mapSlides: slides, tables, charts, decimalCharts, smallerTitles: titles, sourcesRefreshed: sources.refreshed, sourcesKept: sources.kept, soldScope, scope, primary: `${primary.indicator}（${primary.year}）`, changed: [...changed.keys()], unchanged: names.filter((n) => !changed.has(n)) };
 }
 
+/** 記事の説明文と同じ指標の地図を、候補 ZIP の値と新しい境界で描く。 */
+async function drawSample(id: string, title: string): Promise<void> {
+  const dir = path.join(OUT, id);
+  const zip = await JSZip.loadAsync(fs.readFileSync(path.join(dir, `${id.toLowerCase()}-${version}.zip`)));
+  const text = async (suffix: string): Promise<string> => zip.file(Object.keys(zip.files).find((n) => n === suffix || n.endsWith(`/${suffix}`))!)!.async("string");
+  const rows = parseCsv(await text("SOURCES.csv"));
+  // 候補の SOURCES.csv は末尾に境界の行が 1 つ多い
+  const hits = readDatasets(await text("data.csv"), serializeSourcesCsv(rows.slice(1, -1).map(([surveyName, tableName, statsDataId, url, year, retrievedAt, unit, transform, notes]) => ({ surveyName, tableName, statsDataId, url, year, retrievedAt, unit, transform, notes }))))
+    .filter((d) => `${d.indicator}（${d.year}）` === title);
+  if (hits.length !== 1) throw new Error(`${id}: 見本の指標が 1 つに決まらない (${hits.length}): ${title}`);
+  fs.writeFileSync(path.join(dir, "sample-map.png"), await sharp(Buffer.from(svgFor(hits[0], newGeo, true))).resize(1600, undefined, { fit: "inside" }).png().toBuffer());
+  console.log(`${id}: 見本の地図 ${title}`);
+}
+
 async function main(): Promise<void> {
+  if (args.sample) { await drawSample(args.only ?? "", args.sample); return; }
   const deliveries = JSON.parse(fs.readFileSync(path.join(ROOT, datasetPath("products.note-pack-deliveries")), "utf8")).packs as Record<string, { _delivery: { archive: { sha256: string } } }>;
   const only = args.only?.split(",");
   const report: Awaited<ReturnType<typeof rebuild>>[] = [];

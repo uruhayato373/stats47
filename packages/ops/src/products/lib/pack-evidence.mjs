@@ -7,6 +7,10 @@ import { PREF_AREA_CODES } from '../../../../area/mirror/prefectures.cjs';
 
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
+/** SOURCES.csv のうち指標の行。地図の境界の出典 (packages/product-factory の PREFECTURE_BOUNDARY_SOURCE) は指標ではないので数えない。 */
+export const BOUNDARY_SURVEY_NAME = '令和2年国勢調査 町丁・字等別境界データ';
+export const indicatorSources = (sources) => sources.filter((row) => row['調査名'] !== BOUNDARY_SURVEY_NAME);
+
 /** Read only: published claims must match the immutable delivery, not a current ranking. */
 export async function inspectPack(root, listing) {
   const contract = listing._delivery;
@@ -23,7 +27,7 @@ export async function inspectPack(root, listing) {
     if (bytes.length !== file.bytes || sha256(bytes) !== file.sha256) throw new Error(`artifact mismatch: ${file.path}`);
   }
   const rows = parse(readFileSync(resolve(dir, 'data.csv')), { bom: true });
-  const sources = parse(readFileSync(resolve(dir, 'SOURCES.csv')), { bom: true, columns: true });
+  const sources = indicatorSources(parse(readFileSync(resolve(dir, 'SOURCES.csv')), { bom: true, columns: true }));
   const codes = PREF_AREA_CODES;
   if (rows.length !== 48 || rows.slice(1).some((r, i) => r[0] !== codes[i] || r.length !== rows[0].length)) throw new Error('47 ordered prefecture codes required');
   const count = rows[0].length - 3; // code, name, missing-value notes

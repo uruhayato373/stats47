@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { parse } from 'csv-parse/sync';
 import JSZip from 'jszip';
+import { indicatorSources } from '../../products/lib/pack-evidence.mjs';
 import { PREF_AREA_CODES } from '../../../../area/mirror/prefectures.cjs';
 
 export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
@@ -20,7 +21,7 @@ export async function inspectLandingArchive(bytes, archive, delivery) {
   };
   const [csv, sourceCsv] = await Promise.all([read('data.csv'), read('SOURCES.csv')]);
   const rows = parse(csv, { bom: true });
-  const sources = parse(sourceCsv, { bom: true, columns: true });
+  const sources = indicatorSources(parse(sourceCsv, { bom: true, columns: true }));
   if (rows.length !== 48 || rows.slice(1).some((row, i) => row[0] !== PREF_AREA_CODES[i] || row.length !== rows[0].length))
     throw Error('固定納品CSVは47都道府県の順序・列数が必要です');
   if (rows[0].length - 3 !== sources.length || sources.length !== delivery.indicatorCount)

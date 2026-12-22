@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import {
   PREFECTURE_BOUNDARY_META_PATH,
   checkBoundaryShape,
@@ -136,6 +137,8 @@ describe("境界の読み込み", () => {
 describe("e-Stat 境界の出典", () => {
   it("SOURCES.csv の境界の行は e-Stat の出どころ・基準日・加工を持つ", () => {
     const row = prefectureBoundarySourceRow();
+    // 商品ページの見本と納品版の検査は、この調査名の行を指標として数えない (packages/ops の pack-evidence.mjs)
+    expect(readFileSync(resolve(__dirname, "../../ops/src/products/lib/pack-evidence.mjs"), "utf8")).toContain(`BOUNDARY_SURVEY_NAME = '${row.surveyName}'`);
     expect(row.surveyName).toContain("国勢調査");
     expect(row.year).toBe("2020");
     // 取得日は生成物の .meta.json から読む。生成物の無い CI では「不明」になり、行そのものは欠けない
