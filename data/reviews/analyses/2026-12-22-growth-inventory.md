@@ -52,6 +52,22 @@ tasks: [BLOG-GROWTH-2026-01, SEARCH-EXISTING-PAGES-01, GEO-UNUSED-DATA-CONTENT-0
 
 着手前に、公開中の記事と題材が重なるかを 1 本ずつ確かめ、重なれば残りの 29 問と入れ替える。県別の相関は因果と書かない。軸の年が離れる問い (H09 の 2006 年、F08 の 2014 年、H07 の積雪 2007 年) は、新しい値が取れるまで選ばない。
 
+## 重複の判定
+
+主指標が同じ 122 組 (367 本) の題と説明を Sonnet に読ませ、読者の問いが同じものだけを統合候補にした。9 組が候補で、残る 113 組は別の指標との関係・時系列・市区町村など問いが違うので残す。本文までは比べていないので、転送の前に 1 組ずつ本文を読み、統合する側にしか無い内容を残す側へ移す。転送はコアアップデートの終了後に行う。
+
+|残す記事|28 日クリック / 表示 (W50)|統合する記事|28 日クリック / 表示|
+|---|---:|---|---:|
+|`allocation-tax-area`|4 / 183|`local-allocation-tax-prefecture-vs-total-area-excluding`|0 / 74|
+|`annual-precipitation-rainy-season-gap`|32 / 1212|`precipitation-snow-regional-gap`|20 / 1023|
+|`tuna-medical-expense`|1 / 38|`tuna-consumption-quantity-vs-national-medical-expense-per`|0 / 55|
+|`beef-unmarried-ratio`|0 / 2|`beef-consumption-quantity-vs-unmarried-ratio-male-45-49`|0 / 4|
+|`minimum-wage-increase-rate-prefecture-gap`|0 / 13|`minimum-wage-gap-regional-economy`|0 / 7|
+|`professor-income-prefecture-gap`|6 / 305|`university-professor-annual-income-prefecture-gap`|0 / 0|
+|`peach-expenditure-ranking`|2 / 124|`peach-consumption-expenditure-prefecture-gap`|0 / 31|
+|`public-phone-count-prefecture-gap`|2 / 137|`public-phone-count`|8 / 618|
+|`pachinko-education-cost`|1 / 132|`pachinko-shop-density-per-10k-vs-high-school-education-cost`|3 / 121|
+
 ## 採用と見送り
 
 採用は、原稿の公開、年の更新、論点の記事、地図との掛け合わせ、需要のあるカテゴリの解説。見送りは、指標を機械的に組んだ相関記事 (実績が低い)、題名だけの変更 (過去の判定は効果なしが多い)、県ページを分ける新しい URL (同じ内容の県×テーマのページがある)。県ページは詳しい図を県×テーマへ寄せて短くする。
