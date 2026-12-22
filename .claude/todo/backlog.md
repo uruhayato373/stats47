@@ -175,6 +175,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: W47 以降の 4 週がそろう 12-14 ごろに、視認率の下限と連続週数を決める / なし
 - **変更 (2026-12-15)** 基準を決める材料は W47 以降の 4 週で、12-15 時点の snapshot は W49 まで。W50 は 12-19 の土曜の取得でそろう
 - **変更 (2026-12-20)** W47〜W50が揃い、低露出6枠は各95表示以下で撤去を見送り。広告枠は固定。最低表示数と継続週数はオーナー判断後に1か所で管理し、自動撤去しない。
+- **観測 (2026-12-22)** 2026-12-22 照合: W47〜W50 は全ユニット matched。既存の視認率ルールだけで切るとランキングの収益枠も対象になる。推奨は印を付けるだけの基準 (週 300 表示以上・視認率 50% 未満・1,000 表示収益が中央値の 70% 以下・4 週連続、現状の該当 0)。オーナー判断待ち
 
 ### [THEME-PARTIAL-COVERAGE-01] テーマの最新値が47県に届かない理由を調査ごとに照合する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run theme:portfolio:audit] [起票:2026-12-20] [領域:データ]
@@ -334,9 +335,10 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「医療テーマの提案文書 data/themes/reviews/2026-11-14-theme-<key>.md を page-contract.json の上限 (章 5・カード 2・図 1・タイル 4) に収まる案へ書き直し、オーナーへの採用決定の問いにする」。確かめ方: 漁業の実験登録 (metricScope: all-routes) が本番反映日で済み、3 テーマに採否が付き、validate:catalog が error 0
 - **観測 (2026-12-17)** 医療・労働移動・住まいの提案を、ページの上限 (章 5・カード 2・図 1・タイル 4) に収まる案へ書き直した (data/themes/reviews/2026-11-14-theme-{healthcare,labor-mobility,living-housing}.md)。足す 6 指標は選定根拠の追記が要る (/backfill-theme-selection)。新生児死亡率と自殺率は description も要る
 - **変更 (2026-12-17)** 3 テーマの章立てを採るかはオーナーが決める。おすすめは 3 件とも採用 (医療は在宅の章を外して心の健康を足す、労働移動は共働きの章を足す、住まいは世帯の章を 2 番目に置く)
+- **観測 (2026-12-22)** 2026-12-22 照合: 漁業の実験は登録済み (12-17 開始)。医療・労働移動・住まいの提案は承認待ちで推奨は 3 件採用。残る 13 テーマの判定は 2027-01-07。漁業の提案文書の status が implemented-pending-release のまま
 
 ### [SEARCH-EXISTING-PAGES-01] 検索流入が落ちた既存記事を表示回数・順位・比較対象に分けて見直す
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-15] [領域:サイト] [期日:2026-12-26]
 
 - **検索対象** /blog/automotive-industry-transformation-map
 - **引継ぎ** [S] `gsc-analyst` 製造業の既存記事と県・市の表の検索語を照合し、同じ需要の移動か表示減かを分ける。
@@ -344,6 +346,7 @@ updated: 2026-12-15
 - **証拠 (12-15)** `rg '/(blog/automotive-industry-transformation-map|ranking/dual-income-household-ratio),' data/gsc/snapshots/2026-W{45,49}/pages.csv`。重ならない28日で製造業記事は484→170クリック、共働き世帯割合は平均6.11→18.59位。12-12のURL検査は両方PASS。製造業の記事は2023年、県ランキングは2024年で2位が静岡から大阪に変わる。
 - **次** 検索語と着地先を照合。製造業は推移・工業地帯・最新の県表・市区町村表の役割を分けて相互に案内し、共働きは分母と年を明記する。stale-data-years.json の麺類と製造業から図と本文を照合。年を固定する比較は根拠を明記し、別年の値で置き換えない。需要の一時変動だけなら題名変更を見送る。
 - **完了条件** SEO-CTR-CANDIDATES-01 の試験と重複させず、対象・比較先・公開日を記録。公開後28日と直前28日の同じ検索語・同じURL群の合計クリック、表示、順位、記事→表の遷移を比較。流入が移っただけなら横展開しない。
+- **変更 (2026-12-22)** 2026-12-22 照合: 製造業の記事は W45→W50 で 484→80 クリック、表示 14,289→3,695。記事と市区町村表の相互リンクが無い。共働きは順位 6.11→21.14。検索語×ページの照合後に直す
 
 ### [SURVEY-SPEC-EXPAND-01] 統計調査ごとの仕様を台帳にまとめ、ランキング・ブログ・テーマ・調査ページへ展開する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [待ち:判断] [起票:2026-12-14] [領域:データ]
@@ -429,6 +432,7 @@ updated: 2026-12-15
 - **停止条件**: 一度に全部を変えない (効果を分けて測れなくなる)。本文に無い事実を題名に書かない。
 - **完了条件**: 採った記事の題名が本番に出て、変更日が search-growth の台帳にあり、採らなかった記事は理由付きで dismiss されている。
 - **観測 (2026-12-20)** 2026-12-20 Muse #1404 は銭湯 (CTR 0.30%) と市町村数を CTR の低い例に挙げたが、2 本は 2026-12-14 に題を変えてある。判断は 12-28 の 14 日後の測定で行う
+- **観測 (2026-12-22)** 2026-12-22 照合: 銭湯・市町村数の新しい題は本番に出ていて 12-28 に測定。残り 3 本は pending。推奨は 12-28 の結果まで変えない
 
 ### [ADSENSE-AUTOADS-TOP-CLS-01] 上部広告の設定変更後にスマホの表示ずれと収益を検証する
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
@@ -525,7 +529,7 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 2026-12-18: blog-auto-publish.yml の publishedAt 補完は「^publishedAt:\s*[0-9]」で判定するため、引用符つきの日付 (publishedAt: "2026-03-27") を日付なしと見なし、改稿の再公開で公開日を当日に上書きした (childcare-friendly-prefecture-ranking、run 50169728909)。記事は引用符を外して再公開し戻した。直すときは引用符つきの日付も日付ありと判定する。この workflow を変えて develop に push すると reconcile で公開待ちの記事も出るので、push の時期を決めてから直す
 
 ### [CRITIC-PATTERN-RECUR-01] critic の同じ指摘 9 型が、規約へ格上げした後も 11-25 の記事で繰り返している
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト] [期日:2026-12-19]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト] [期日:2026-12-26]
 
 - **担当工程** [S] `blog-editor` 9型のうち年の誤り1例で機械検査の有無を判定。
 - **統合対象** CRITIC-PATTERN-REGION CRITIC-PATTERN-CHART-TEXT CRITIC-PATTERN-YEAR CRITIC-PATTERN-STRUCTURE CRITIC-PATTERN-VALUE CRITIC-PATTERN-DEFINITION CRITIC-PATTERN-READER-VALUE CRITIC-PATTERN-CAUSAL CRITIC-PATTERN-TITLE-PROMISE CRITIC-PATTERN-CORRELATION CRITIC-PATTERN-SOURCE
@@ -539,6 +543,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 件数の多い 3 型 (読者価値・図の読み上げ・因果) の悪い例と直し方を article-writer の点検表に入れた。残りは 12-19 の集計で、同じ型の新しい記事が下限を下回るかの確認
 - **変更 (2026-12-17)** 15 型の検査と手順は入れ終え、残りは 12-19 の週次の集計で件数を確かめるだけ
 - **観測 (2026-12-17)** 審査で出た検査の候補 2 件: 折れ線の「47 都道府県の平均」が出生数などの重みを付けない単純平均であることを本文で断っているかを見る検査が無い。人口移動の記事の最初の図の出典リンクは県全体の転入超過率で、二県間の図とは別の指標 (リンクの文言は「県全体の」と直した)
+- **変更 (2026-12-22)** 2026-12-22 照合: 9 型の多くが promotedAt 以降でまだしきい値超。12-18 以降の指摘は 2 記事だけで判定には少ない。LATEST は 12-12 集計のまま
 
 ### [RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01] 見方違いのページの統合 (2026-11-25) で残した後片付けと、調査で見つけたランキングの不具合
 タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-25] [領域:サイト] [待ち:承認]
@@ -613,7 +618,7 @@ updated: 2026-12-15
 - **完了条件**: 単独で 20 回続けて通り、push の前の検査でも落ちない。
 
 ### [NSM-REVENUE-INPUTS-01] 収益を日 × 商品の明細で持ち、土曜の週次レビューをスケジュール済みタスクで自動実行する
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中] [期日:2026-12-19]
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中] [期日:2026-12-26]
 
 - **担当工程** [S] `strategy-advisor` 進行中の担当に日別売上の欠落日1日と記録元の確認結果を照会。
 - **方針 (2026-11-14 オーナー決定)**: 売上は販売元のレポートの粒度のまま、日 × 商品 × 種類の明細を `data/revenue/daily/<チャネル>-<年月>.json` (台帳 `revenue.daily`・Schema 付き) に持ち、週・月・年は `revenue-rollup.mjs` の集計で作る。明細も git に置く。週次レビューはこの Mac のスケジュール済みタスク (X 返信の承認リストと同じ方式) にし、最後まで自動で進める。計画の全文は `~/.claude/plans/gentle-strolling-tide.md`。
@@ -627,6 +632,7 @@ updated: 2026-12-15
 - **変更 (2026-12-17)** AdSense の明細は 11-28 まで (12-05 取得)。W50 の取得分がまだ明細に入っていない。12-19 の土曜のタスクの後に、11-30 までの延びと、レビュー・計画の保存まで通ったかを確かめる
 - **観測 (2026-12-19)** 2026-12-19 W50: KPI ツリーは NSM を 1101・ok と出し、週次メトリクス要約は楽天の週の記録が 12-02 から更新されず (17 日・上限 10 日) 判定不能。楽天の認証付き取得は pass・rows=9 なのに週の収益に入らない
 - **観測 (2026-12-19)** 2026-12-19 原因の切り分け: (1) 楽天の月次台帳 data/affiliate/rakuten-results.json は 12-02 観測のまま (日別明細 data/revenue/daily/rakuten-2026-12.json は 12-18 まで取れている)。collect.mjs は台帳を capture で保管庫へ送るだけで、git へ戻す restore.mjs は CI の fetch-metrics-weekly.yml が gsc にしか呼ばず、Mac の measurement-collect-local.sh の commit_records も data/affiliate を git add しない。A8 の a8-results.json も 11-29 から同じ形。直し方は fetch-metrics-weekly に rakuten・a8 の restore を足すか、commit_records に 2 台帳を足すかの判断が要る。(2) W50 の週次収益の総額を判定不能にしたのは楽天ではなく、GA4 アフィリエイトの取得 (affiliate-ga4-weekly.yml) が 12-03 に廃止されて最終観測 11-28 のまま上限 10 日を超えたため。廃止した取得元を総額の条件から外すかは収益の契約の判断
+- **変更 (2026-12-22)** 2026-12-22 照合: AdSense 日別は 12-12 まで。収益総額は W50 が判定不能、楽天の観測は 12-02 のまま。12-26 の土曜実行後に確かめる
 
 ### [OPENDATA-ARCHIVE-01] e-Stat 外の原本を非公開 R2 に一度だけ固定し、共通スキーマ経由で展開する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:データ] [待ち:判断]
@@ -1147,6 +1153,7 @@ updated: 2026-12-15
 - **週次の検証** `npm run metrics:adsense-impact` と収益画面が同じ試験台帳から判定する。実験の両群は Google 画面で確認できた期間・値だけを trial.evidence に記録。日別データの遅延やPSIの欠測では採否を保留。終了後の次候補は国内PCのランキング本文枠。国別の同一枠で2週そろうまで配置を変更しない。
 - **国内PCと海外の切り分け** `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md`  に沿い、週次の `data/ga4/snapshots/<週>/traffic-watch.json` を確認。次の確定週は訪日・農業・パンの表示と順位、日照時間の同一語CTRを再確認。表示減だけで改題しない。国内は本文と右上を比較し、全画面試験・観測終了まで先読みも固定。海外は中国PC・英国モバイルの直接・未設定と市区町村PVを同曜日で再確認。地図の負荷は CF-CPU-FOLLOWUP-01 へ。欠測時は保留。結果を広告改善ログに残し、全画面の両群判定には使わない。
 - **関連未確認** ブログ段落内の広告枠による hydration 警告が本番でも出るかを確認する。
+- **観測 (2026-12-22)** 2026-12-22 照合: 12-21 の予約実行は AdSense がログイン画面になり開始を見送った (記録は未マージの a3a6296bc・codex/overlay-1221)。推奨は再認証して 12-28〜1-10、1-11 判定。オーナー判断待ち
 
 ### [TRACKED-SECRET-FILE-CHECK-01] 秘密情報らしい名前の追跡ファイル 2 本に、本物の秘密が入っていないかを確かめる
 タグ: [インフラ・計測] [種類:不具合] [実行:ユーザー] [起票:2026-10-26] [領域:管理] [待ち:判断]
@@ -1254,6 +1261,7 @@ updated: 2026-12-15
 - **オーナーの作業 (約 3 分)**: Cloudflare の「API トークン」の画面で、トークン「stats47」に「ゾーン / Analytics / 読み取り」(対象 stats47.jp) を足す。トークンの値は変わらないので、ほかの設定は触らない。
 - **観測（2026-12-19）** 12月17日分のCIは成功してもZone Analyticsの取得は権限不足。権限はオーナーだけが変更し、値を渡さない。日次データはR2へ移行したので管理画面の警告消失だけで完了にしない。
 - **完了条件** 翌日の取得後に `npm run state:pull -- cloudflare/snapshots` を実行し、`data/cloudflare/live/snapshots/<日付>.json` で googlebot.status が ok かつ集計値があることを確認。国別HTMLは同じファイルの `html.status` が ok で site と map を確認。経路別CPUの権限は CF-CPU-FOLLOWUP-01 の6。再確認の手順は `data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md` に記録。
+- **観測 (2026-12-22)** 2026-12-22 照合: 日次 run 50928024623 は success だが Googlebot の集計は zone.analytics.read の権限不足。推奨はトークン stats47 に Analytics 読み取りを足す (オーナー作業)
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]
@@ -1276,6 +1284,7 @@ updated: 2026-12-15
 - **未登録の診断 (2026-12-12)**: 本番のサイトマップ 13,782 件を実測し (市区町村・Geo・タグは全件、他は 60 件ずつ)、どの型も 200・index・自分への canonical で、サイトマップとページの食い違いは無かった。12-10 の URL 検査 500 件では、未登録の大半がランキングの「検出 - 未登録」144 件と「Google が知らない」48 件で、48 件はすべてサイトマップとカテゴリのページのリンクに載っている。GSC API の sitemaps.list は 12-11 に読み込み済みで送信 9,552 件 (実物 13,782 件)。同日、地図の描画データ `/api/geo/history/`・`/api/mf-topo/` を robots.txt で許可した (インフラの変遷と人口移動の地図を Google の描画に出すため)。**[仮説]** ランキングの表がサーバーの HTML に 10 行しか出さない (`RankingDataTable` の `maxRows={10}`、本番の非スクリプト部分に県名 24/47) ことが、ランキングのページの巡回の優先度を下げている。ランキングのページは変えない決定 (2026-12) なので、変えるかはオーナーが決める。**検証**: 次の週次の URL 検査で、ランキングの「検出 - 未登録」の割合 (12-10: 144/203) を読む。**期日** 2026-12-26。割合が下がらなければ、表の全行を HTML に出す案をオーナーに出す。
 - **12-12 の対応 (同日)**: オーナーの決定で、ランキングの表を 47 県とも HTML に描く変更を入れた (`5afa71c01`。見た目は同じ高さの枠の中でスクロール。localhost でスクリプトを除いた表の HTML に県名 47/47)。ブログのサイトマップの更新日を書き直した日に変えた (`7aca101c1`。974 本中 363 本で公開日より新しい)。本番のランキング 7,934 件 (市区町村を含む) を実測し、表の行が 0 のページは 0 件 (行が 10 未満は昆布・ほたての漁獲量の 2 件で、獲れる県が少ないだけ)。**残り**: (a) この 2 件と地図の robots.txt の本番反映 (develop の push と main へのリリースにオーナーの許可が要る)。(b) 反映から 4 週後 (**期日 2027-01-09**) の URL 検査で、ランキングの「検出 - 未登録」の割合 (12-10: 144/203) を読み、効果の観測は improvement-triage に渡す。下がらなければ仮説を棄却し、ランキングへの内部リンクの案へ移る。(c) 週次計測 `fetch-metrics-weekly.yml` の 12-12 (土 01:00 JST) の定期実行が起動していない (GitHub の run 一覧に 12-11 15:00 UTC 以降の実行が無い)。手動起動にはオーナーの許可が要る。(d) ランキングの lastmod は観測値の更新日だけで、解説 (AI コンテンツ) の更新を反映しない。反映するかは未判断
 - **完了条件**: 止めると決めたものが robots / 実装に入り、11-18 期限の 3 点の確認を記録し、効果観測が `improvements.md` の別 ID へ引き渡されている。
+- **観測 (2026-12-22)** 2026-12-22 照合: robots.txt と values.json・GeoJSON API は想定どおり。POST 件数は権限不足で未取得。代替ページは W51 で 4,390 件だが URL の例が保存されていない
 
 ### [DEPS-RENOVATE-01] Renovate GitHub App をインストールし、最初の月曜の翌日に PR が出ることを確かめる
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:gh pr list --state all --search "author:app/renovate"] [起票:2026-10-13] [待ち:承認] [領域:管理]
@@ -1361,6 +1370,7 @@ updated: 2026-12-15
 - **観測 (2026-12-20)** 2026-12-20 子エージェントの worktree で: metrics:regen-derived の最後の分析パックの段が e-Stat の STATUS=100 (appId が無い) で止まる。新しい worktree には apps/web・apps/admin の node_modules が無く、全体の type-check が環境の理由で落ちる。worktree で動かす子エージェントには、この 2 段を手元の作業ツリーで回す前提を brief に書く
 - **観測 (2026-12-20)** 2026-12-20 worktree で apps/web の tsc が TS2688 で落ちる原因: apps/web/tsconfig.json の typeRoots が ../../node_modules/@types 固定で、.claude/worktrees/* の入れ子では親の node_modules を辿れない (再現: worktree 内で cd apps/web && npx tsc --noEmit)
 - **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性
+- **観測 (2026-12-22)** 2026-12-22 blog-auto-publish の main の run 50433982796 (12-19) が失敗。原因は未確認
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1474,29 +1484,6 @@ updated: 2026-12-15
 - **停止条件**: 3 件連続の失敗、本文・価格・有料/試し読み境界の変化、更新後のタグ集合が承認済みと一致しない場合はその記事で止まる。note は大文字小文字を既存タグに合わせて書き換え、ギリシャ文字などは黙って落とす (検査で除外済み)。
 - **完了条件**: `--audit-only` で 286 件すべてが compliant。
 
-### [STATE-R2-MIGRATION-01] 日次観測 state の残り 4 domain を R2 `state/` へ移す (psi → cloudflare → url-inspection → search-growth)
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:git log --since=4.weeks --name-only -- .claude/state/metrics | sort -u | wc -l が 230 未満、かつ curl -sI https://storage.stats47.jp/state/psi/index.json が 200] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:承認]
-
-- **担当工程** [S] `r2-publisher` 残る1領域の保管キーと読取元を照合し移行条件を確認。
-- **2026-11-30 の棚卸し**: 次の 1 段: cloudflare の日次の書き戻しを R2 へ移す
-
-- **済み (2026-11-14・eba441a8c)**: psi の生 JSON を R2 state/psi/ へ出す実装を入れた。
-- **残り (確認)**: develop から main へ反映した後に、fetch-metrics-weekly.yml の psi job (土曜 01:00 JST、または workflow_dispatch の only=psi) を 1 回動かす。そのうえで curl -sI https://storage.stats47.jp/state/psi/index.json が 200 を返し、npm run state:pull -- psi --latest で data/psi/live/latest.json が取れることを確かめる。反映は金曜の夜を避ける。develop だけが先に新しくなると、main の古い定義が prune --scope psi を呼んで step が落ちるためである。
-- **残り (cloudflare)**: cloudflare-usage-daily.yml は今も毎日 data/cloudflare を commit-back しており、日次の commit-back が残る唯一の domain である。snapshots/<date>.json は state-publish.mjs で state/cloudflare/snapshots/ へ出す。history.csv と LATEST.md の再生成は週次の fetch-metrics-weekly.yml へ移し、state:pull -- cloudflare/snapshots の後で digest する形にする。読み手は update-digest・monthly-snapshot・search-growth sources で、閾値アラートは CI 内の生 JSON を読む経路のまま保つ。移行後に RETENTION_POLICIES の cloudflare を消す。
-- **残り (url-inspection)**: fetch-metrics-weekly.yml の url-inspection job (現在は週次) の data/gsc/url-inspection/<date>.csv を state/gsc/url-inspection/ へ出す。読み手は build-coverage-queue.mjs --sync-inspection・audit-operations-cycle・auto-resubmit・submit-cities-indexing・search-growth sources で、移行後に RETENTION_POLICIES の gsc を消す。
-- **残り (search-growth)**: search-growth-weekly.yml の latest.json と live/ を state/search-growth/ へ出す。
-- **残り (判断)**: カードの検証コマンドは .claude/state/metrics を数えているが、日次の記録は data/ へ移ったため今は常に通る。推奨は、検証を `git log --since=4.weeks --oneline -- data/cloudflare/snapshots data/gsc/url-inspection data/psi | grep -c 'daily'` が 0 になることに置き換える案である。根拠は、psi と url-inspection は 2026-10-26 から週次になり、日次の commit-back を出しているのは今は cloudflare-usage-daily.yml だけだからである。
-- **追補 (2026-11-14)**: `fetch-metrics-weekly.yml` の psi job は「📤 Publish to develop branch」が失敗すると後続の [PSI Alert] の起票 step が飛ばされる並びになっていて、commit-back の失敗が閾値アラートを止めうる。psi-alert ラベルの説明文が「PSI 日次計測の閾値違反」のままで、2026-10-26 からの週次化と食い違う。
-- **完了条件**: 4 domain とも生 snapshot の commit-back が消え、`npm run state:pull -- <domain>` が 4 domain で動き、各 domain の index.json が公開 URL で 200 を返す。
-- **追記 (2026-11-16)**: psi の週次 snapshot は `PSI_API_KEY` が未設定で取れていない (W45 のレビューの申し送りで、受け皿のカードが無かった)。psi の domain を閉じる前に、キーの登録先 (CI の secret) と取得が通ることを確かめる。
-- **進捗 (2026-11-25・998f3f74b)**: `state-publish.mjs` と `state:pull` は domain を列挙しない作りで、`cloudflare/snapshots` はコードの変更なしに動くことをテストで固定した。残り (cloudflare): `cloudflare-usage-daily.yml` に prepare → `diff-push-r2.ts --prefix "state/cloudflare/snapshots/"` → verify を入れて `git add` を history.csv と LATEST.md に絞る、`prune-state-snapshots` の cloudflare を消す、`config/datasets.mjs` の行を `live/` と `r2State` に直す、`r2-key-classes.ts` に行を足す、digest の読み先を直す。url-inspection・search-growth は未着手。
-- **観測 (2026-12-21)** 2026-12-10 の「4 週の判定まで新しい有料・面は足さない」を一部変える (2026-12-21 オーナー決定・vault の 12/18 決定を優先)。例外は公務員AIノートのメンバーシップ 1 つだけ (月 100 円・初月無料・MEMBERSHIP-LAUNCH-01)。有料の型はこのキット 1 本のままで、新しい有料記事・マガジンは引き続き判定のあと。判定 (EXP-015) の対象・価格・期間・基準は変えない。メンバーシップからキットへの案内は 1 行に留め、メンバーシップ経由の閲覧・購入は判定の数字と分けて記録する
-- **観測 (2026-12-21)** メンバーシップの形が変わった (MEMBERSHIP-LAUNCH-01): 月500円・初月無料で、既存の e-Stat × Claude Code 実務ガイドの有料記事 (売れた2本を含む) を会員が特典マガジンで読める。キットは特典に入れず1,980円の別売りのまま、EXP-015 の対象・価格・期間・基準は変えない。判定の数字を読むときは会員経由の閲覧・購入を分けて見る。案内ではキットにしかない中身 (設定フォルダの ZIP・単体で動くスキル・数字を作らせない規則) を1行で書く
-- **観測 (2026-12-15)** 2026-12-15: psi は済み (state/psi/index.json が 200)。cloudflare は 12-01 以降も日次の書き戻しが 12 コミットあり未着手。期限 12-12 は過ぎたままにして、12-19 の週次で着手するか候補へ下げるかを決める
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「cloudflare-usage-daily.yml に prepare → diff-push-r2.ts --prefix state/cloudflare/snapshots/ → verify を入れ git add を history.csv と LATEST.md に絞る変更とテストを書く」。確かめ方: git log --since=4.weeks --oneline -- data/cloudflare/snapshots が日次 commit を出さず、state/cloudflare/index.json が 200
-- **観測 (2026-12-17)** 残り 3 領域 (cloudflare・url-inspection・search-growth) の移行を実装し、枝 feat/state-r2-cutover に置いた。develop だけ先に変えると、main の定期実行が新しい保存先へ出さずに生データを失うため、次の本番リリースの直前に develop へ入れる。リリース後に 4 本の workflow を 1 回ずつ動かし、state/ の index.json が 200 を返すことを確かめて閉じる。Cloudflare の過去 30 日分は R2 に無いので、残すなら 1 回だけ送る
-- **変更 (2026-12-17)** 残り 3 領域の実装は枝 feat/state-r2-cutover で済み。develop だけ先に変えると main の定期実行が生データを失うので、次の本番リリースの承認と同時に入れる。その後に 4 本の workflow を 1 回ずつ動かして閉じる
-
 ### [STATE-R2-LIFECYCLE-01] R2 `state/` prefix の object lifecycle rule (400 日) をオーナーが設定する
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:Cloudflare ダッシュボード R2 → stats47 → Settings → Object lifecycle rules に prefix state/ の 400 日ルールがある] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:ログイン]
 
@@ -1510,6 +1497,7 @@ updated: 2026-12-15
 - **停止条件**: prefix を `state/` 以外に広げない (`app/` `gis/` は PROTECTED)。
 - **期日の引き直し (2026-11-24)**: オーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
 - **期日の引き直し (2026-12-06)**: オーナー作業で未着手。12-12 の週次レビューの承認待ちの一覧に載せる
+- **観測 (2026-12-22)** 2026-12-22 照合: ルールの有無は Cloudflare の管理画面でしか確かめられず未確認。推奨は stats47 バケットに state/・400 日を追加 (オーナー作業)
 
 ### [CONFIG-SECRET-CLAUDE-JSON-01] `~/.claude.json` の github MCP に残る平文 PAT を退避する (gh CLI のプロキシ認証が前提)
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:node -e "const j=require(require('os').homedir()+'/.claude.json');console.log(Object.keys(j.mcpServers.github?.env||{}))" が [] を返す] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:ログイン]
@@ -1526,6 +1514,7 @@ updated: 2026-12-15
 - **2026-10-09 確認**: この Mac では検証コマンドが `[]` を返し、平文 PAT は残っていない。残りは会社 PC での同じ確認と、GitHub 側での古い PAT の revoke。
 - **期日の引き直し (2026-11-24)**: オーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
 - **期日の引き直し (2026-12-06)**: オーナー作業で未着手 (会社 PC の確認と古い PAT の revoke)。12-12 の週次レビューの承認待ちの一覧に載せる
+- **観測 (2026-12-22)** 2026-12-22 照合: この Mac の ~/.claude.json に github MCP の登録は無い。会社 PC と旧 PAT の revoke は未確認。推奨は会社 PC で gh auth login → MCP 削除 → revoke の順
 
 ### [RANKING-FIRST-VIEW-RELEASE-01] ランキングページを「最初の画面で答えを出す」形に改修し、既存 3 件とまとめて 1 回のリリースで測る
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:サイト] [待ち:判断]
