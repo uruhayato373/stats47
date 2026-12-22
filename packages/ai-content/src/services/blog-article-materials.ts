@@ -37,6 +37,21 @@ function formatRow(row: GroundTruthRow, unit: string): string {
   return `${row.areaName} ${row.value.toLocaleString("ja-JP")}${unit}`;
 }
 
+/** 割合どうしの差の単位はポイント。％ のまま渡すと、書き手が「差は 0.1％」と書く */
+function differenceUnit(unit: string): string {
+  return unit === "％" || unit === "%" ? "ポイント" : unit;
+}
+
+/** 順位の端から size 県。端の値が同じ県は途中で切らずに全部入れる (10位が2県なら上位は11県) */
+function edgeRows(rows: readonly GroundTruthRow[], size: number, side: "top" | "bottom"): GroundTruthRow[] {
+  if (side === "top") {
+    const limit = rows[size - 1].rank;
+    return rows.filter((r) => r.rank <= limit);
+  }
+  const limit = rows[rows.length - size].rank;
+  return rows.filter((r) => r.rank >= limit);
+}
+
 function byRank(rows: readonly GroundTruthRow[]): GroundTruthRow[] {
   return [...rows].sort((a, b) => a.rank - b.rank);
 }
@@ -83,11 +98,11 @@ function metricMaterials(metric: GroundTruthMetric, heading: string): string {
   const lines = [
     `## ${heading}`,
     `- 1位と最下位: ${formatRow(first, unit)} と ${formatRow(last, unit)}`,
-    `- 1位と最下位の差: ${formatComputed(first.value - last.value, decimals, unit)}`,
+    `- 1位と最下位の差: ${formatComputed(first.value - last.value, decimals, differenceUnit(unit))}`,
   ];
   if (ratio !== null) lines.push(`- 1位は最下位の ${ratio.toFixed(2)} 倍`);
   lines.push(
-    `- 1位と2位の差: ${formatComputed(first.value - second.value, decimals, unit)} (2位は${formatRow(second, unit)})`,
+    `- 1位と2位の差: ${formatComputed(first.value - second.value, decimals, differenceUnit(unit))} (2位は${formatRow(second, unit)})`,
     `- 中央値: ${formatComputed(medianOf(rows), decimals + 1, unit)}`,
   );
   const tied = new Map<number, string[]>();
@@ -96,9 +111,11 @@ function metricMaterials(metric: GroundTruthMetric, heading: string): string {
   if (ties.length > 0) {
     lines.push(`- 同順位: ${ties.map(([rank, names]) => `${rank}位 ${names.join("、")}`).join(" / ")}`);
   }
+  const top = edgeRows(rows, edge, "top");
+  const bottom = edgeRows(rows, edge, "bottom");
   lines.push(
-    `- 上位${edge}県の地方の内訳: ${regionBreakdown(rows.slice(0, edge))}`,
-    `- 下位${edge}県の地方の内訳: ${regionBreakdown(rows.slice(-edge))}`,
+    `- 上位${top.length}県の地方の内訳: ${regionBreakdown(top)}`,
+    `- 下位${bottom.length}県の地方の内訳: ${regionBreakdown(bottom)}`,
   );
   const regionRanks = buildRegionRankText(rows);
   if (regionRanks) lines.push("", "地方別の順位 (順位の良い順):", regionRanks);
