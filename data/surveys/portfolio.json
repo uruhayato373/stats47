@@ -780,7 +780,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 42
+      "liveItemCount": 46
     },
     {
       "surveyId": "census",
@@ -835,7 +835,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-08-09",
-      "liveItemCount": 426
+      "liveItemCount": 521
     },
     {
       "surveyId": "childcare-related-status-report",
@@ -1053,7 +1053,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 5
+      "liveItemCount": 7
     },
     {
       "surveyId": "commercial-statistics",
@@ -1159,7 +1159,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 23
     },
     {
       "surveyId": "construction-orders-statistics",
@@ -1373,7 +1373,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 11
+      "liveItemCount": 12
     },
     {
       "surveyId": "cultural-property-designation-counts",
@@ -1721,7 +1721,7 @@
       "editorialStatus": "fallback",
       "itemCount": 12,
       "activeItemCount": 12,
-      "liveItemCount": 11,
+      "liveItemCount": 12,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2168,7 +2168,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 18
+      "liveItemCount": 22
     },
     {
       "surveyId": "fishery-aquaculture-production",
@@ -2234,7 +2234,7 @@
       "editorialStatus": "fallback",
       "itemCount": 12,
       "activeItemCount": 12,
-      "liveItemCount": 10,
+      "liveItemCount": 12,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2476,11 +2476,11 @@
       "name": "森林病害虫被害量",
       "organization": "林野庁",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": null,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2887,11 +2887,11 @@
       "name": "中山間地域等直接支払制度の実施状況",
       "organization": "農林水産省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3503,7 +3503,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 19
+      "liveItemCount": 22
     },
     {
       "surveyId": "junior-high-athletics-membership-survey",
@@ -3907,11 +3907,11 @@
       "name": "畜産物流通調査",
       "organization": "農林水産省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": null,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4375,7 +4375,7 @@
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": 1,
+      "liveItemCount": 3,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4722,7 +4722,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 200
+      "liveItemCount": 218
     },
     {
       "surveyId": "milk-dairy-statistics",
@@ -5833,7 +5833,7 @@
       "editorialStatus": "implemented",
       "itemCount": 8,
       "activeItemCount": 8,
-      "liveItemCount": 7,
+      "liveItemCount": 8,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5930,7 +5930,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 56
+      "liveItemCount": 59
     },
     {
       "surveyId": "pension-insurance-annual-report",
@@ -6203,7 +6203,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 39
+      "liveItemCount": 66
     },
     {
       "surveyId": "population-projection",
@@ -6743,7 +6743,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 38
+      "liveItemCount": 39
     },
     {
       "surveyId": "public-facilities-status-survey",
@@ -6932,7 +6932,7 @@
       "editorialStatus": "implemented",
       "itemCount": 30,
       "activeItemCount": 30,
-      "liveItemCount": 12,
+      "liveItemCount": 18,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7135,7 +7135,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 26
+      "liveItemCount": 25
     },
     {
       "surveyId": "school-basic-survey",
@@ -7523,7 +7523,7 @@
       ],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 117
+      "liveItemCount": 136
     },
     {
       "surveyId": "social-welfare-facility-survey",
@@ -7576,7 +7576,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 126
+      "liveItemCount": 132
     },
     {
       "surveyId": "sole-proprietor-survey",
@@ -8335,7 +8335,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 86
+      "liveItemCount": 87
     },
     {
       "surveyId": "waste-management-survey",
@@ -8717,11 +8717,11 @@
       "name": "野生鳥獣資源利用実態調査",
       "organization": "農林水産省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": null,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8859,11 +8859,11 @@
       "name": "木質バイオマスエネルギー利用動向調査",
       "organization": "林野庁",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "fallback",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
