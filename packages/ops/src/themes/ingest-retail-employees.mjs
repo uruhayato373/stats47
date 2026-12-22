@@ -138,7 +138,8 @@ export function buildRetailPayload(result, config, generatedAt) {
   // 画面の年の呼び方は出典の調査 (令和3年経済センサス-活動調査) に合わせて暦年。原表の時間軸の表示「2021年度」は
   // parseRetailEmployees が別に検査し、成果物の scope.yearFormat には原表の表示 (fiscal) を残す。
   assert.equal(config.yearFormat, 'calendar', 'survey year naming');
-  assert.deepEqual(config.entities, ['prefecture'], 'prefecture only');
+  // 作るのは都道府県の値だけ。市区町村版 (citySource) は data-refresh が別に取り込む。
+  assert.deepEqual(config.entities, ['prefecture', 'city'], 'prefecture and city only');
   assert.deepEqual(
     config.years,
     { from: 2021, to: 2021 },
