@@ -10,6 +10,7 @@
     "excludeZero",
     "groups",
     "excludeCrossGrain",
+    "capitalCityPagesAllowCrossGrain",
     "dedupeByTitle",
     "nearDuplicate"
   ],
@@ -51,6 +52,10 @@
     "excludeCrossGrain": {
       "type": "boolean",
       "description": "片方だけが県庁所在市の値 (家計調査など) の組を外す。地域の単位が違い、東西・南北の地域差の代わりとして相関するだけのため"
+    },
+    "capitalCityPagesAllowCrossGrain": {
+      "type": "boolean",
+      "description": "県庁所在市の値の指標のページに限り、県全体の指標も一覧に出す。外すと一覧が家計調査の品目だけになり単調になるため (2026-12-22 オーナー判断)。県全体の指標のページと全体の上位の組には効かない"
     },
     "dedupeByTitle": {
       "type": "boolean",

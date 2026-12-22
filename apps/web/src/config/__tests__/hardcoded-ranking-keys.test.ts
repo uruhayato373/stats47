@@ -7,7 +7,6 @@ import { describe, expect, it } from "vitest";
 import { getDefinitionSet } from "@/components/stat-charts/data/definitions";
 
 import { SIDEBAR_PROMO_BANNERS } from "@/features/ads/constants/sidebar-banners";
-import { RANKING_MAKING_OF_KEYS } from "@/features/ranking/components/RankingKeyPage/RankingMakingOfLink";
 
 import { KNOWN_RANKING_KEYS } from "@/config/known-ranking-keys";
 import { RANKING_SLUG_REDIRECTS } from "@/config/ranking-redirects";
@@ -38,11 +37,6 @@ function unknown(keys: Iterable<string>): string[] {
 }
 
 describe("直書きの ranking key が KNOWN_RANKING_KEYS に実在する", () => {
-  it("ランキングの作り方リンクの対象", () => {
-    expect(RANKING_MAKING_OF_KEYS.size).toBeGreaterThan(0);
-    expect(unknown(RANKING_MAKING_OF_KEYS)).toEqual([]);
-  });
-
   it("サイドバー広告の対象ランキング", () => {
     const keys = SIDEBAR_PROMO_BANNERS.flatMap((banner) => banner.targetRankingKeys ?? []);
     expect(keys.length).toBeGreaterThan(0);

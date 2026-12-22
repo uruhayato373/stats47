@@ -49,7 +49,7 @@ import {
 } from '@stats47/r2-storage/server';
 import { readStatsValues } from '@stats47/stats-r2/readers';
 import { isCapitalCityValueMetric, resolveMetricPrimaryProvenance } from '@stats47/data-configs/provenance';
-import { CORRELATION_SELECTION_POLICY, compareCorrelation, correlationDirection, correlationIdentity, isCrossGrainPair, isNearDuplicatePair, selectCorrelationGroups, type CorrelationGroups } from '../selection-policy';
+import { CORRELATION_SELECTION_POLICY, compareCorrelation, correlationDirection, correlationIdentity, isCrossGrainExcludedFor, isCrossGrainPair, isNearDuplicatePair, selectCorrelationGroups, type CorrelationGroups } from '../selection-policy';
 
 import {
   isExcludedCorrelationKey,
@@ -580,11 +580,12 @@ class GlobalTopByEffective {
 // そのまま再現するため)。候補は指標あたり正負各 10 件 + 全体の上位だけなので、Map と並べ替えで足りる。
 // 置き換えの前後で、全 2,548 指標の出力のハッシュが一致することを確かめている。
 
-/** 候補の組を、含まれる指標から引けるようにする */
-function indexCandidatesByKey(candidates: Iterable<CandidateScore>): Map<string, CandidateScore[]> {
+/** 候補の組を、含まれる指標から引けるようにする。単位違いを外す側のページには引かせない */
+function indexCandidatesByKey(candidates: Iterable<CandidateScore>, capitalCityValueKeys: ReadonlySet<string>): Map<string, CandidateScore[]> {
   const index = new Map<string, CandidateScore[]>();
   for (const candidate of candidates) {
-    for (const key of [candidate.keyX, candidate.keyY]) {
+    for (const [key, partner] of [[candidate.keyX, candidate.keyY], [candidate.keyY, candidate.keyX]]) {
+      if (isCrossGrainExcludedFor(capitalCityValueKeys.has(key), capitalCityValueKeys.has(partner))) continue;
       const rows = index.get(key);
       if (rows) rows.push(candidate);
       else index.set(key, [candidate]);
@@ -819,9 +820,11 @@ export async function buildCorrelationSnapshot(
     for (let j = i + 1; j < pairKeys.length; j++) {
       const keyY = pairKeys[j];
       const titleY = displayMetaFor(keyY, metaMap).title;
+      const skipForX = isCrossGrainExcludedFor(capitalCityValueKeys.has(keyX), capitalCityValueKeys.has(keyY));
+      const skipForY = isCrossGrainExcludedFor(capitalCityValueKeys.has(keyY), capitalCityValueKeys.has(keyX));
       if (
         titleX === null || titleY === null || isTrivialPair(keyX, keyY, titleX, titleY) ||
-        isCrossGrainPair(capitalCityValueKeys.has(keyX), capitalCityValueKeys.has(keyY))
+        (skipForX && skipForY)
       ) {
         trivialSkipped++;
         continue;
@@ -886,9 +889,9 @@ export async function buildCorrelationSnapshot(
         continue;
       }
 
-      perKeyTop.get(keyX)!.add(cand);
-      perKeyTop.get(keyY)!.add(cand);
-      globalTop.add(cand);
+      if (!skipForX) perKeyTop.get(keyX)!.add(cand);
+      if (!skipForY) perKeyTop.get(keyY)!.add(cand);
+      if (!isCrossGrainPair(capitalCityValueKeys.has(keyX), capitalCityValueKeys.has(keyY))) globalTop.add(cand);
     }
   }
 
@@ -906,7 +909,7 @@ export async function buildCorrelationSnapshot(
     for (const c of top.values()) addCandidate(c);
   for (const c of globalTop.values()) addCandidate(c);
   const allKeys = new Set<string>(pairKeys);
-  const candidatesByKey = indexCandidatesByKey(candidateSet.values());
+  const candidatesByKey = indexCandidatesByKey(candidateSet.values(), capitalCityValueKeys);
 
   // 5. 候補から top-pairs / per-key を作る。stats は走行中カウントを使う
   //    (候補集合は top-N のみで total/strong を正しく反映できないため)。
@@ -914,7 +917,11 @@ export async function buildCorrelationSnapshot(
 
   const topPairsSnapshot: CorrelationTopPairsSnapshot = {
     generatedAt,
-    pairs: selectTopPairs(candidateSet.values(), metaMap, CORRELATION_TOP_PAIRS_SNAPSHOT_LIMIT),
+    pairs: selectTopPairs(
+      [...candidateSet.values()].filter((c) => !isCrossGrainPair(capitalCityValueKeys.has(c.keyX), capitalCityValueKeys.has(c.keyY))),
+      metaMap,
+      CORRELATION_TOP_PAIRS_SNAPSHOT_LIMIT,
+    ),
   };
   const statsSnapshot: CorrelationStatsSnapshot = {
     generatedAt,
