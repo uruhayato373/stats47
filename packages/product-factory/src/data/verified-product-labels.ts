@@ -5167,53 +5167,53 @@ export const VERIFIED_PRODUCT_LABELS: Readonly<Record<string, { statsDataId: str
     "label": "大学新規卒業者の無業者率"
   },
   "unmarried-ratio-female-25-29": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410402",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（25～29歳・女）"
   },
   "unmarried-ratio-female-30-34": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410502",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（30～34歳・女）"
   },
   "unmarried-ratio-female-35-39": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410602",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（35～39歳・女）"
   },
   "unmarried-ratio-female-40-44": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410702",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（40～44歳・女）"
   },
   "unmarried-ratio-female-45-49": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410802",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（45～49歳・女）"
   },
   "unmarried-ratio-male-25-29": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410401",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（25～29歳・男）"
   },
   "unmarried-ratio-male-30-34": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410501",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（30～34歳・男）"
   },
   "unmarried-ratio-male-35-39": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410601",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（35～39歳・男）"
   },
   "unmarried-ratio-male-40-44": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410701",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（40～44歳・男）"
   },
   "unmarried-ratio-male-45-49": {
-    "statsDataId": "0000010201",
-    "cdCat01": "#A0410801",
+    "statsDataId": "0000010101",
+    "cdCat01": "",
     "label": "未婚者割合（45～49歳・男）"
   },
   "urban-park-area-per-person": {
