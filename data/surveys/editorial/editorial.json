@@ -3741,6 +3741,1556 @@
           }
         ]
       }
+    },
+    {
+      "surveyId": "academic-achievement-survey",
+      "summary": "全国学力・学習状況調査は、文部科学省と国立教育政策研究所が行う調査です。このページでは、公立の小学6年生と中学3年生の平均正答率と、生活習慣や学校への気持ちを尋ねた質問への回答割合を比較できます。",
+      "whatYouCanLearn": [
+        "教科別・4教科平均の正答率の地域差",
+        "朝食・勉強時間・通塾など生活習慣の回答割合",
+        "自己肯定感や学校の楽しさについての回答割合"
+      ],
+      "readerQuestions": [
+        {
+          "question": "全国学力テストの平均正答率が高い都道府県は？",
+          "rankingKey": "academic-achievement-test-average-rate"
+        },
+        {
+          "question": "朝食を毎日食べる小学生の割合が高いのはどこ？",
+          "rankingKey": "national-assessment-elementary-breakfast-rate"
+        },
+        {
+          "question": "平日に1時間以上勉強する小学生が多いのは？",
+          "rankingKey": "national-assessment-elementary-study-1h-plus-rate"
+        }
+      ],
+      "caveats": [
+        "対象は公立学校の児童生徒で、国立・私立は含みません。",
+        "出題内容は年度ごとに異なるため、年度をまたいで正答率の水準を単純に比べることはできません。",
+        "生活習慣などの割合は質問紙への回答で、実際の行動を直接測った値ではありません。"
+      ]
+    },
+    {
+      "surveyId": "after-school-club-status-report",
+      "summary": "放課後児童健全育成事業の実施状況は、こども家庭庁が放課後児童クラブ（学童保育）の状況をまとめたものです。登録児童数と待機児童数を、各年5月1日現在の値で比べられます。",
+      "whatYouCanLearn": [
+        "放課後児童クラブに登録している児童の数",
+        "利用を申し込んで利用できなかった児童の数",
+        "登録児童100人当たりの待機児童数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "学童保育の待機児童が多い都道府県は？",
+          "rankingKey": "after-school-club-waiting-children"
+        },
+        {
+          "question": "登録児童数に対して待機児童が多いのはどこ？",
+          "rankingKey": "after-school-club-waiting-children-per-100-registered"
+        },
+        {
+          "question": "放課後児童クラブの登録児童が多いのは？",
+          "rankingKey": "after-school-club-registered-children"
+        }
+      ],
+      "caveats": [
+        "対象とする児童の範囲は、自治体が地域の需要に応じて定めています。",
+        "待機児童には、ほかのクラブを利用している児童や、保護者の私的な理由で特定のクラブを待っている児童は含みません。"
+      ]
+    },
+    {
+      "surveyId": "age-adjusted-mortality-statistics",
+      "summary": "都道府県別年齢調整死亡率は、厚生労働省が年齢構成の違いをそろえた死亡率を示す統計です。このページでは、女性の乳がんの75歳未満年齢調整死亡率を都道府県別にたどれます。",
+      "whatYouCanLearn": [
+        "女性の乳がんによる75歳未満の死亡率の地域差",
+        "1995年以降の推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "乳がんの75歳未満年齢調整死亡率が高い都道府県は？",
+          "rankingKey": "breast-cancer-asr75-mortality-female"
+        }
+      ],
+      "caveats": [
+        "基準人口は1985年（昭和60年）の日本人モデル人口です。基準人口が違う死亡率とは比べられません。",
+        "年ごとの死亡数が少ない県は値が大きく振れます。1年だけの順位で県の優劣は判断できません。"
+      ]
+    },
+    {
+      "surveyId": "air-pollution-control-law-status",
+      "summary": "大気汚染防止法施行状況は、環境省が法律の施行状況をまとめる調査です。ばい煙発生施設と一般粉じん発生施設の数を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "ばい煙発生施設の数の地域差",
+        "一般粉じん発生施設の数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "ばい煙発生施設が多い都道府県は？",
+          "rankingKey": "smoke-emission-facility-count"
+        },
+        {
+          "question": "一般粉じん発生施設が多い都道府県は？",
+          "rankingKey": "general-dust-emission-facility-count"
+        }
+      ],
+      "caveats": [
+        "施設の数であり、大気中の汚染物質の濃度や排出量を示す値ではありません。",
+        "ばい煙と一般粉じんは施設の区分が異なる別の指標です。"
+      ]
+    },
+    {
+      "surveyId": "building-demolition-statistics",
+      "summary": "建築物滅失統計調査は、国土交通省が失われた建築物を集計する統計です。このページでは、除却された住宅と災害で失われた住宅の戸数を都道府県別に確認できます。",
+      "whatYouCanLearn": [
+        "滅失した住宅の戸数",
+        "取り壊し（除却）された住宅の戸数",
+        "災害で失われた住宅の戸数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "住宅の滅失戸数が多い都道府県は？",
+          "rankingKey": "housing-loss-count"
+        },
+        {
+          "question": "取り壊される住宅が多いのはどこ？",
+          "rankingKey": "housing-demolition-count"
+        },
+        {
+          "question": "災害で失われた住宅が多い都道府県は？",
+          "rankingKey": "disaster-housing-loss-count"
+        }
+      ],
+      "caveats": [
+        "戸数は住宅の量で、建物の棟数や床面積ではありません。",
+        "災害による戸数は、その年度に起きた災害の影響を強く受けます。1年度の順位を地域の常態とみなせません。"
+      ]
+    },
+    {
+      "surveyId": "closed-school-facility-survey",
+      "summary": "廃校施設活用状況実態調査は、文部科学省が公立学校の廃校と跡地利用を調べるものです。2004年度から2023年度までに発生した公立学校の廃校の延べ数を、所在地の都道府県別に比べられます。",
+      "whatYouCanLearn": [
+        "20年間の公立学校の廃校発生数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "廃校になった公立学校が多い都道府県は？",
+          "rankingKey": "public-school-closures-cumulative"
+        }
+      ],
+      "caveats": [
+        "2004年度から2023年度までの累計で、単年度の廃校数や、現在残っている廃校施設の数ではありません。",
+        "対象は公立の小学校・中学校・義務教育学校・高等学校・中等教育学校・特別支援学校です。",
+        "廃校施設の活用率は、この原表に県別の値がないため掲載していません。"
+      ]
+    },
+    {
+      "surveyId": "cultural-property-designation-counts",
+      "summary": "国宝・重要文化財等都道府県別指定件数一覧は、文化庁が国の指定・登録・選定した文化財の数を所在地別にまとめた資料です。国宝や重要文化財、史跡などの件数を比べられます。",
+      "whatYouCanLearn": [
+        "国宝・重要文化財の件数の地域差",
+        "史跡・名勝・天然記念物の件数",
+        "登録有形文化財（建造物）と重要伝統的建造物群保存地区の数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "国宝が多い都道府県は？",
+          "rankingKey": "national-treasure-count"
+        },
+        {
+          "question": "重要文化財が多いのはどこ？",
+          "rankingKey": "important-cultural-property-count"
+        },
+        {
+          "question": "史跡・名勝・天然記念物が多い都道府県は？",
+          "rankingKey": "historic-site-scenic-natural-monument-count"
+        }
+      ],
+      "caveats": [
+        "重要文化財の件数は国宝を含みます。2つを足し合わせないでください。",
+        "複数の県にまたがる文化財の数え方は指標ごとに異なり、県の合計は全国の公表値と一致しないことがあります。",
+        "件数の多さは、文化財の保存状態や価値の高さを直接表すものではありません。"
+      ]
+    },
+    {
+      "surveyId": "dv-consultation-report",
+      "summary": "配偶者暴力相談支援センターにおける相談件数等は、内閣府男女共同参画局がDV相談の受付状況をまとめた資料です。年度間の相談件数と人口10万人当たりの件数を都道府県別に確認できます。",
+      "whatYouCanLearn": [
+        "県内のセンターで受けたDV相談の件数",
+        "人口の多さを補正した人口10万人当たりの件数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "DV相談の件数が多い都道府県は？",
+          "rankingKey": "domestic-violence-consultations"
+        },
+        {
+          "question": "人口10万人当たりのDV相談が多いのはどこ？",
+          "rankingKey": "domestic-violence-consultations-per-100k"
+        }
+      ],
+      "caveats": [
+        "相談件数は窓口の数や周知の状況に左右され、被害の多さを示す値ではありません。",
+        "センターの所在地で集計しており、相談した人の住所地ではありません。"
+      ]
+    },
+    {
+      "surveyId": "electricity-business-statistics",
+      "summary": "電気事業便覧は、資源エネルギー庁の電気事業に関する資料です。都道府県別の電力需要量、発電電力量、電灯の使用電力量を確認できます。",
+      "whatYouCanLearn": [
+        "電力需要量の地域差と推移",
+        "発電電力量の地域差",
+        "家庭などの電灯使用電力量の長期の推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "電力需要が多い都道府県は？",
+          "rankingKey": "electricity-demand"
+        },
+        {
+          "question": "発電電力量が多いのはどこ？",
+          "rankingKey": "electricity-generation-capacity"
+        },
+        {
+          "question": "電灯の使用電力量が多い都道府県は？",
+          "rankingKey": "lighting-electricity-consumption"
+        }
+      ],
+      "caveats": [
+        "需要量は特別高圧・高圧・低圧の需要実績を合わせた年度計で、掲載は2016年度からです。",
+        "電灯使用電力量の系列は2015年度で終わっており、需要量とは定義も収録期間も異なります。単位も揃っていません。",
+        "需要と発電は別の量です。差だけから地域の電力の過不足は判断できません。"
+      ]
+    },
+    {
+      "surveyId": "emergency-rescue-status",
+      "summary": "救急・救助の現況は、消防庁が救急出動や搬送の状況をまとめる資料です。出動件数、初診時の傷病程度別の搬送人員、病院収容までの時間、救急車の台数を県別に比較できます。",
+      "whatYouCanLearn": [
+        "救急出動件数と人口当たりの出動件数",
+        "傷病程度別の搬送人員",
+        "入電から病院収容までの平均時間と救急車の台数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "人口当たりの救急出動が多い都道府県は？",
+          "rankingKey": "annual-emergency-dispatches-per-1000"
+        },
+        {
+          "question": "救急搬送の病院収容に時間がかかるのはどこ？",
+          "rankingKey": "ambulance-hospital-arrival-time"
+        },
+        {
+          "question": "軽症で救急搬送された人が多い都道府県は？",
+          "rankingKey": "ambulance-transported-mild"
+        }
+      ],
+      "caveats": [
+        "出動件数と搬送人員は別の数で、指標によって収録年も異なります。",
+        "傷病程度は初診時の医師の診断による区分です。軽症でも早期の治療や通院が必要な人が含まれ、救急要請が不要だったという意味ではありません。",
+        "件数や人数の実数は人口の影響を受けます。"
+      ]
+    },
+    {
+      "surveyId": "employment-insurance-annual-report",
+      "summary": "雇用保険事業年報は、厚生労働省が雇用保険の適用と給付の実績をまとめる資料です。被保険者数や適用事業所数、基本手当の受給者と支給額、日雇労働者向けの給付を年度ごとに追えます。",
+      "whatYouCanLearn": [
+        "雇用保険の被保険者と適用事業所の数",
+        "基本手当の受給者実人員と支給額",
+        "受給率と日雇労働者向け給付の実績"
+      ],
+      "readerQuestions": [
+        {
+          "question": "雇用保険の受給率が高い都道府県は？",
+          "rankingKey": "employment-insurance-receipt-rate"
+        },
+        {
+          "question": "雇用保険の基本手当を受ける人が多いのは？",
+          "rankingKey": "employment-insurance-basic-allowance-recipients"
+        },
+        {
+          "question": "雇用保険の被保険者が多い都道府県は？",
+          "rankingKey": "employment-insurance-insured-count"
+        }
+      ],
+      "caveats": [
+        "受給資格決定件数と初回受給者数の系列は2007年度で終わっています。",
+        "受給者数は失業者の総数ではありません。雇用保険の制度で給付を受けた人の実績です。",
+        "日雇労働者向けの指標は、一般の基本手当とは別の区分です。"
+      ]
+    },
+    {
+      "surveyId": "employment-trends-survey",
+      "summary": "雇用動向調査は、厚生労働省が事業所の入職と離職の動きを調べる調査です。このページでは、都道府県別の入職者数を2014年から2021年まで確認できます。",
+      "whatYouCanLearn": [
+        "都道府県別の入職者数の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "入職者数が多い都道府県は？",
+          "rankingKey": "new-hire-count"
+        }
+      ],
+      "caveats": [
+        "掲載は2021年までです。",
+        "入職者数は離職者数を差し引いた値ではないため、働く人の増減は示しません。"
+      ]
+    },
+    {
+      "surveyId": "farmland-transfer-conversion-report",
+      "summary": "農地の移動と転用は、農林水産省が農地の権利の移動や他の用途への転用をまとめる資料です。都道府県ごとの農地の転用面積を比べられます。",
+      "whatYouCanLearn": [
+        "農地を他の用途に転じた面積の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "農地の転用面積が多い都道府県は？",
+          "rankingKey": "agricultural-land-conversion-area"
+        }
+      ],
+      "caveats": [
+        "収録は2022年までです。",
+        "転用面積は、その年に農地でなくなる扱いとなった面積で、残っている農地の広さではありません。"
+      ]
+    },
+    {
+      "surveyId": "financial-literacy-survey",
+      "summary": "金融リテラシー調査は、金融広報中央委員会がお金の知識や判断力を調べるインターネットモニター調査です。2022年の正誤問題25問の正答率を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "お金に関する正誤問題の正答率の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "金融リテラシーの正答率が高い都道府県は？",
+          "rankingKey": "financial-literacy-correct-rate"
+        }
+      ],
+      "caveats": [
+        "対象は18歳から79歳で、インターネットモニターへの調査です。",
+        "県ごとの調査対象は限られるため、順位の小さな差は標本誤差の範囲に含まれます。"
+      ]
+    },
+    {
+      "surveyId": "fishery-census",
+      "summary": "漁業センサスは、農林水産省が漁業の担い手や経営、施設を調べる調査です。漁業就業者数や水産加工場の数と従業者数、過去の調査による漁港や漁船の状況を県別に確認できます。",
+      "whatYouCanLearn": [
+        "漁業就業者数の地域差と推移",
+        "水産加工場の数と働く人の数",
+        "2003年時点の漁港・漁船・漁業世帯の状況"
+      ],
+      "readerQuestions": [
+        {
+          "question": "漁業就業者が多い都道府県は？",
+          "rankingKey": "fishery-workers"
+        },
+        {
+          "question": "水産加工場が多いのはどこ？",
+          "rankingKey": "seafood-processing-plant-count"
+        },
+        {
+          "question": "水産加工場で働く人が多い都道府県は？",
+          "rankingKey": "seafood-processing-workers"
+        }
+      ],
+      "caveats": [
+        "漁港数や漁船隻数など一部の指標は2003年の値です。現在の状況とは異なる可能性があります。",
+        "漁業就業者は、満15歳以上で過去1年間に海上作業へ30日以上従事した人です。",
+        "内陸県は海の漁業の調査対象外で、0と表示される指標があります。"
+      ]
+    },
+    {
+      "surveyId": "fixed-asset-tax-land-statistics",
+      "summary": "固定資産の価格等の概要調書は、総務省が固定資産税の対象となる資産をまとめる資料です。このページは土地を扱い、宅地・田・畑・山林などの評価総地積と構成割合を比較できます。",
+      "whatYouCanLearn": [
+        "地目別の評価総地積の地域差",
+        "課税対象土地に占める宅地・田・畑の割合",
+        "地目ごとの長期の推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "宅地の割合が高い都道府県は？",
+          "rankingKey": "total-assessed-land-area-ratio-residential"
+        },
+        {
+          "question": "課税対象の土地が広いのはどこ？",
+          "rankingKey": "total-assessed-land-area"
+        },
+        {
+          "question": "田の割合が高い都道府県は？",
+          "rankingKey": "total-assessed-land-area-ratio-paddy"
+        }
+      ],
+      "caveats": [
+        "対象は固定資産税の評価の対象となる土地で、県の総面積ではありません。",
+        "地積は面積の値で、土地の価格や税額ではありません。",
+        "山林・原野・牧場・その他の系列は2007年度で終わっています。"
+      ]
+    },
+    {
+      "surveyId": "food-poisoning-statistics",
+      "summary": "食中毒統計調査は、厚生労働省が食中毒の発生状況を集計する統計です。都道府県別の食中毒患者数を2005年から年ごとに追えます。",
+      "whatYouCanLearn": [
+        "食中毒患者数の地域差と年ごとの変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "食中毒の患者数が多い都道府県は？",
+          "rankingKey": "food-poisoning-patients-annual"
+        }
+      ],
+      "caveats": [
+        "患者数であり、事件の件数ではありません。",
+        "1件の大きな事件で患者数が大きく増えることがあるため、複数の年を見て比べてください。"
+      ]
+    },
+    {
+      "surveyId": "forest-pest-damage",
+      "summary": "森林病害虫被害量は、林野庁が森林の病害虫被害をまとめる資料です。松くい虫とナラ枯れの被害を受けた木の体積を、県別に比べられます。",
+      "whatYouCanLearn": [
+        "松くい虫の被害量の地域差",
+        "ナラ枯れの被害量の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "松くい虫の被害が大きい都道府県は？",
+          "rankingKey": "pine-wilt-damage-volume"
+        },
+        {
+          "question": "ナラ枯れの被害が大きいのはどこ？",
+          "rankingKey": "oak-wilt-damage-volume"
+        }
+      ],
+      "caveats": [
+        "民有林と国有林を合わせた体積です。",
+        "数字が得られない県は値を載せていません。値がないことは被害がないことを意味しません。"
+      ]
+    },
+    {
+      "surveyId": "forestry-output-statistics",
+      "summary": "林業産出額は、農林水産省が林業の生産を金額でとらえる統計です。産出額の総額と、木材生産、栽培きのこ類の内訳を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "林業産出額の地域差",
+        "木材生産と栽培きのこ類の産出額"
+      ],
+      "readerQuestions": [
+        {
+          "question": "林業産出額が多い都道府県は？",
+          "rankingKey": "forestry-output-value"
+        },
+        {
+          "question": "木材生産の産出額が大きいのはどこ？",
+          "rankingKey": "forestry-timber-output-value"
+        },
+        {
+          "question": "栽培きのこの産出額が多い都道府県は？",
+          "rankingKey": "forestry-mushroom-output-value"
+        }
+      ],
+      "caveats": [
+        "産出額は生産額で、付加価値や所得ではありません。",
+        "木材生産と栽培きのこは総額の内数で、この2部門を足しても総額にはなりません。",
+        "県別の値は全国表と対象が異なるため、47都道府県の合計を全国の産出額とは呼べません。"
+      ]
+    },
+    {
+      "surveyId": "gas-business-statistics",
+      "summary": "ガス事業年報は、資源エネルギー庁が都市ガスなどの事業の実績をまとめる資料です。都市ガスの販売量、メーターの数、供給区域内の世帯数を2016年度まで県別にたどれます。",
+      "whatYouCanLearn": [
+        "都市ガス販売量の地域差",
+        "供給区域内の世帯の数と割合",
+        "ガスメーターの数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "都市ガスの供給区域に住む世帯の割合が高いのは？",
+          "rankingKey": "city-gas-supply-area-household-ratio"
+        },
+        {
+          "question": "都市ガスの販売量が多い都道府県は？",
+          "rankingKey": "city-gas-sales-volume"
+        },
+        {
+          "question": "都市ガス供給区域内の世帯が多いのはどこ？",
+          "rankingKey": "city-gas-supply-area-households"
+        }
+      ],
+      "caveats": [
+        "掲載は2016年度までです。",
+        "供給区域内の世帯は、都市ガスを実際に使っている世帯の数とは異なります。"
+      ]
+    },
+    {
+      "surveyId": "health-insurance-annual-report",
+      "summary": "健康保険事業年報は、厚生労働省が健康保険の事業実績をまとめる資料です。このページでは、政府管掌健康保険の受診金額を被保険者と被扶養者に分けて、過去の地域差を確認できます。",
+      "whatYouCanLearn": [
+        "被保険者1人当たりの受診金額",
+        "被扶養者1人当たりの受診金額"
+      ],
+      "readerQuestions": [
+        {
+          "question": "被保険者1人当たりの受診金額が高い都道府県は？",
+          "rankingKey": "govt-health-insurance-visit-expense-insured-per-person"
+        },
+        {
+          "question": "被扶養者の受診金額が高いのはどこ？",
+          "rankingKey": "govt-health-insurance-visit-expense-dependents-per-person"
+        }
+      ],
+      "caveats": [
+        "収録は2007年度までの政府管掌健康保険の系列です。現在の医療費を示すものではありません。",
+        "政府管掌健康保険の加入者の値で、県民全体の受診金額ではありません。"
+      ]
+    },
+    {
+      "surveyId": "hilly-area-direct-payment-report",
+      "summary": "中山間地域等直接支払制度の実施状況は、農林水産省が傾斜地などの農業を支える交付金の実績をまとめたものです。交付面積を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "交付の対象になった農用地の面積の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "中山間地域の直接支払の交付面積が広い都道府県は？",
+          "rankingKey": "hilly-area-direct-payment-area"
+        }
+      ],
+      "caveats": [
+        "協定にもとづき交付対象になった面積で、中山間地域の農地全体の広さではありません。",
+        "東京都は交付の実績がないため値を載せていません。"
+      ]
+    },
+    {
+      "surveyId": "housing-finance-user-survey",
+      "summary": "公庫融資利用者調査報告は、住宅金融支援機構が融資の利用者の住宅取得をまとめた資料です。公庫の貸付分について、3.3平方メートル当たりの住宅敷地価額を過去にさかのぼって比べられます。",
+      "whatYouCanLearn": [
+        "公庫融資を利用した住宅の敷地価額の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "住宅敷地の3.3平方メートル当たり価額が高い都道府県は？",
+          "rankingKey": "housing-site-value-per-3-3m2"
+        }
+      ],
+      "caveats": [
+        "公庫の貸付を利用した分の値で、地域の土地取引全体の相場ではありません。",
+        "収録は2004年度までです。現在の地価の判断には使えません。"
+      ]
+    },
+    {
+      "surveyId": "junior-high-athletics-membership-survey",
+      "summary": "加盟校・加盟生徒数調査は、日本中学校体育連盟が競技ごとの加盟状況を集めた調査です。中学校の生徒100人当たりの部員数を、10の運動部について比較できます。",
+      "whatYouCanLearn": [
+        "競技ごとの部員の多さの地域差",
+        "生徒数の違いをならした100人当たりの部員数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "サッカー部の部員の割合が高い都道府県は？",
+          "rankingKey": "junior-high-club-per100-soccer"
+        },
+        {
+          "question": "野球部（軟式）の部員の割合が高いのはどこ？",
+          "rankingKey": "junior-high-club-per100-baseball-soft"
+        },
+        {
+          "question": "卓球部の部員の割合が高い都道府県は？",
+          "rankingKey": "junior-high-club-per100-table-tennis"
+        }
+      ],
+      "caveats": [
+        "加盟生徒数は男女の合計で、令和7年6月1日現在の値です。",
+        "中学校体育連盟への加盟を数えた値で、地域のクラブなど部活動以外で競技をする生徒は対象としていません。"
+      ]
+    },
+    {
+      "surveyId": "labor-dispute-statistics",
+      "summary": "労働争議統計調査は、厚生労働省が労働争議の発生状況を調べる調査です。争議の件数、争議行為に参加した人員、労働損失日数を都道府県別に長期で追えます。",
+      "whatYouCanLearn": [
+        "労働争議の件数の地域差と推移",
+        "争議行為に参加した人の数",
+        "争議行為で失われた労働日数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "労働争議の件数が多い都道府県は？",
+          "rankingKey": "labor-dispute-count"
+        },
+        {
+          "question": "争議行為の参加人員が多いのはどこ？",
+          "rankingKey": "labor-dispute-participants-count"
+        },
+        {
+          "question": "労働損失日数が多い都道府県は？",
+          "rankingKey": "labor-dispute-lost-working-days"
+        }
+      ],
+      "caveats": [
+        "件数、参加人員、損失日数は数えるものが異なります。件数が多くても損失日数が多いとは限りません。",
+        "いずれも実数のため、働く人の多い県ほど大きくなりやすい値です。"
+      ]
+    },
+    {
+      "surveyId": "labor-union-basic-survey",
+      "summary": "労働組合基礎調査は、厚生労働省が労働組合と組合員の数を調べる調査です。都道府県別の組合数と組合員数を1975年から比較できます。",
+      "whatYouCanLearn": [
+        "労働組合の数の地域差",
+        "労働組合員の数と長期の変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "労働組合が多い都道府県は？",
+          "rankingKey": "labor-union-count"
+        },
+        {
+          "question": "労働組合員が多いのはどこ？",
+          "rankingKey": "labor-union-member-count"
+        }
+      ],
+      "caveats": [
+        "組合員数の実数は働く人の数の影響を受けます。この2指標は組織率ではありません。"
+      ]
+    },
+    {
+      "surveyId": "life-insurance-business-statistics",
+      "summary": "生命保険事業概況は、生命保険協会が公表する生命保険の契約の統計です。民間生命保険の保有契約の件数と保険金額、新契約の状況を都道府県別に確認できます。",
+      "whatYouCanLearn": [
+        "保有契約の件数と保険金額の地域差",
+        "1契約当たりの保険金額",
+        "個人契約の新規契約の状況"
+      ],
+      "readerQuestions": [
+        {
+          "question": "1契約当たりの保険金額が高い都道府県は？",
+          "rankingKey": "private-life-insurance-amount-per-contract"
+        },
+        {
+          "question": "生命保険の保有契約件数が多いのはどこ？",
+          "rankingKey": "private-life-insurance-contracts"
+        },
+        {
+          "question": "個人の保険金額の総額が大きい都道府県は？",
+          "rankingKey": "private-life-insurance-in-force-amount-individual"
+        }
+      ],
+      "caveats": [
+        "契約件数は加入している人の数ではありません。1人が複数の契約を持つことがあります。",
+        "対象は民間の生命保険です。指標ごとに収録の終わりの年度が異なります。"
+      ]
+    },
+    {
+      "surveyId": "life-tables",
+      "summary": "生命表は、厚生労働省が年齢ごとの平均余命を計算して示す統計です。0歳時点の平均余命（平均寿命）や、20歳・65歳などの平均余命を男女別に県で比べられます。",
+      "whatYouCanLearn": [
+        "男女別の平均寿命の地域差",
+        "高齢期の平均余命の地域差",
+        "調査年ごとの変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "女性の平均寿命が長い都道府県は？",
+          "rankingKey": "life-expectancy-at-birth-female"
+        },
+        {
+          "question": "男性の平均寿命が長いのはどこ？",
+          "rankingKey": "life-expectancy-at-birth-male"
+        },
+        {
+          "question": "65歳女性の平均余命が長い都道府県は？",
+          "rankingKey": "average-life-expectancy-female-65"
+        }
+      ],
+      "caveats": [
+        "収録は2020年までで、毎年の値はありません。",
+        "平均余命は、その年の死亡の状況が続くと仮定した期待値で、個人の寿命の予測ではありません。",
+        "健康に過ごせる期間を示す健康寿命とは別の指標です。"
+      ]
+    },
+    {
+      "surveyId": "livestock-distribution-survey",
+      "summary": "畜産物流通調査は、農林水産省が畜産物の生産と流通を調べる統計です。鶏卵の生産量と豚のと畜頭数を県別に比較できます。",
+      "whatYouCanLearn": [
+        "鶏卵の生産量の地域差",
+        "と畜場で処理された豚の頭数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "鶏卵の生産量が多い都道府県は？",
+          "rankingKey": "hen-egg-production"
+        },
+        {
+          "question": "豚のと畜頭数が多いのはどこ？",
+          "rankingKey": "pig-slaughter-count"
+        }
+      ],
+      "caveats": [
+        "豚のと畜頭数はと畜場のある県で数えます。飼っている頭数ではありません。",
+        "福井・滋賀・和歌山・山口の各県は、と畜の実績がないため値を載せていません。"
+      ]
+    },
+    {
+      "surveyId": "local-consumer-administration-status-survey",
+      "summary": "地方消費者行政の現況調査は、消費者庁が自治体の消費者行政の体制と実績を調べるものです。自治体の窓口が受け付けた消費生活相談の件数を県別に確認できます。",
+      "whatYouCanLearn": [
+        "消費生活相談の受付件数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "消費生活相談の件数が多い都道府県は？",
+          "rankingKey": "consumer-consultation-accepted-cases"
+        }
+      ],
+      "caveats": [
+        "都道府県と市区町村などの窓口の受付件数を合わせた値で、相談した人の居住県別ではありません。",
+        "相談者の実人数や、認定された消費者被害の件数ではありません。",
+        "実数のため、人口の多い県ほど大きくなりやすい値です。"
+      ]
+    },
+    {
+      "surveyId": "local-election-results",
+      "summary": "地方選挙結果調は、総務省が地方選挙の結果をまとめる資料です。知事、市区町村長、都道府県議会、市区町村議会の各選挙の投票率を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "選挙の種類ごとの投票率の地域差",
+        "2007年から2019年にかけての変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "知事選挙の投票率が高い都道府県は？",
+          "rankingKey": "voter-turnout-governor"
+        },
+        {
+          "question": "県議会議員選挙の投票率が低いのはどこ？",
+          "rankingKey": "voter-turnout-pref-assembly"
+        },
+        {
+          "question": "市区町村長選挙の投票率が高い都道府県は？",
+          "rankingKey": "voter-turnout-mayor"
+        }
+      ],
+      "caveats": [
+        "掲載は2019年までです。",
+        "地方選挙は地域によって実施の時期や回数が異なります。同じ日の選挙を比べた値とは限りません。"
+      ]
+    },
+    {
+      "surveyId": "local-election-statistics",
+      "summary": "地方公共団体の議会の議員及び長の所属党派別人員調等は、総務省が地方議会の議員と首長の人数を党派別にまとめる資料です。このページでは、都道府県議会と市区議会の議員数を確認できます。",
+      "whatYouCanLearn": [
+        "都道府県議会の議員数",
+        "市区議会の議員数と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "県議会の議員が多い都道府県は？",
+          "rankingKey": "prefectural-assembly-members"
+        },
+        {
+          "question": "市区議会の議員が多いのはどこ？",
+          "rankingKey": "city-ward-assembly-members"
+        }
+      ],
+      "caveats": [
+        "市区議会の議員数に町村議会の議員は含みません。",
+        "議員数は人口当たりの値ではなく、定数そのものとも限りません。"
+      ]
+    },
+    {
+      "surveyId": "local-government-code",
+      "summary": "全国地方公共団体コードは、総務省が自治体ごとに定めるコードの一覧です。社会・人口統計体系に収録された市区町村の数を、市・区・町・村の区分で県別に比べられます。",
+      "whatYouCanLearn": [
+        "都道府県ごとの市町村の数",
+        "市区の数と町村の数の違い"
+      ],
+      "readerQuestions": [
+        {
+          "question": "市町村の数が多い都道府県は？",
+          "rankingKey": "municipality-count"
+        },
+        {
+          "question": "町や村が多いのはどこ？",
+          "rankingKey": "town-and-village-count"
+        },
+        {
+          "question": "市と区の数が多い都道府県は？",
+          "rankingKey": "city-and-ward-count"
+        }
+      ],
+      "caveats": [
+        "市区数は東京都の特別区と政令指定都市の区を含むため、自治体の数としての市町村数とは数え方が異なります。",
+        "市町村の数は合併などで変わります。年をそろえて比べてください。"
+      ]
+    },
+    {
+      "surveyId": "long-term-care-insurance-annual-report",
+      "summary": "介護保険事業状況報告年報は、厚生労働省が保険者の報告をもとに介護保険の実施状況をまとめる資料です。要支援・要介護の認定者数や、給付の件数と金額を都道府県別に確認できます。",
+      "whatYouCanLearn": [
+        "要支援・要介護認定者の数",
+        "介護保険の給付件数と給付額の推移",
+        "2007年度までの居宅・施設サービス別の給付"
+      ],
+      "readerQuestions": [
+        {
+          "question": "要介護認定者が多い都道府県は？",
+          "rankingKey": "long-term-care-certified-persons"
+        },
+        {
+          "question": "介護保険の給付費用額が大きいのはどこ？",
+          "rankingKey": "nursing-care-insurance-benefit"
+        },
+        {
+          "question": "介護保険の支給額が多い都道府県は？",
+          "rankingKey": "long-term-care-insurance-benefit-amount"
+        }
+      ],
+      "caveats": [
+        "認定者数は認定率ではありません。実際にサービスを利用した人数とも異なります。",
+        "居宅サービスと施設サービスに分けた系列は2007年度で終わっています。",
+        "費用額と支給額は別の指標です。"
+      ]
+    },
+    {
+      "surveyId": "milk-dairy-statistics",
+      "summary": "牛乳乳製品統計調査は、農林水産省が生乳や牛乳・乳製品の生産を調べる統計です。生乳生産量を、生産した都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "生乳の年間生産量の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "生乳の生産量が多い都道府県は？",
+          "rankingKey": "raw-milk-production"
+        }
+      ],
+      "caveats": [
+        "生産地別の量で、牛乳や乳製品を作る工場の所在地別の生産量ではありません。",
+        "自家飲用や子牛の哺乳などの未出荷分を含み、廃棄した乳は含みません。"
+      ]
+    },
+    {
+      "surveyId": "monthly-labour-survey",
+      "summary": "毎月勤労統計調査は、厚生労働省が賃金・労働時間・雇用の動きを毎月調べる調査です。このページでは、労働日数の男女計の値を都道府県別に比べられます。",
+      "whatYouCanLearn": [
+        "労働日数の地域差と2005年からの推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "労働日数が多い都道府県は？",
+          "rankingKey": "monthly-working-days"
+        }
+      ],
+      "caveats": [
+        "労働日数は労働時間ではありません。日数が多くても総労働時間が長いとは限りません。"
+      ]
+    },
+    {
+      "surveyId": "motor-vehicle-transport-statistics",
+      "summary": "交通関連統計資料集は、国土交通省が交通分野の統計を集めた資料です。バス、ハイヤー・タクシー、整備の事業者数と、普通営業倉庫の年間入庫量を過去の値で比較できます。",
+      "whatYouCanLearn": [
+        "バスとタクシーの事業者の数",
+        "自動車整備の事業者の数",
+        "普通営業倉庫の入庫量"
+      ],
+      "readerQuestions": [
+        {
+          "question": "タクシー事業者が多い都道府県は？",
+          "rankingKey": "hire-taxi-operators"
+        },
+        {
+          "question": "バス事業者が多いのはどこ？",
+          "rankingKey": "bus-operators"
+        },
+        {
+          "question": "倉庫の年間入庫量が多い都道府県は？",
+          "rankingKey": "general-warehouse-annual-inbound"
+        }
+      ],
+      "caveats": [
+        "収録は指標ごとに2010年度から2013年度までで終わる過去の系列です。",
+        "事業者の数は、車両の台数や運行の本数を示すものではありません。"
+      ]
+    },
+    {
+      "surveyId": "motor-vehicle-transport-survey",
+      "summary": "自動車輸送統計調査は、国土交通省が自動車による旅客と貨物の輸送量を調べる調査です。営業用のバスと乗用車が運んだ旅客の人数を県別に追えます。",
+      "whatYouCanLearn": [
+        "営業用バスの旅客輸送人員",
+        "営業用乗用車の旅客輸送人員"
+      ],
+      "readerQuestions": [
+        {
+          "question": "営業用バスの利用者が多い都道府県は？",
+          "rankingKey": "bus-passenger-transport-persons-commercial"
+        },
+        {
+          "question": "営業用乗用車で運ばれた人が多いのはどこ？",
+          "rankingKey": "passenger-car-transport-persons-commercial"
+        }
+      ],
+      "caveats": [
+        "輸送人員は延べの人数で、利用した人の実数ではありません。",
+        "営業用の車両が対象で、自家用車の移動は含みません。"
+      ]
+    },
+    {
+      "surveyId": "national-cancer-registry",
+      "summary": "全国がん登録は、がんと診断された情報を国が集めて記録する仕組みです。新たに診断された悪性新生物の罹患数を、診断時の住所の県別に確認できます。",
+      "whatYouCanLearn": [
+        "がんの罹患数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "がんと診断される件数が多い都道府県は？",
+          "rankingKey": "new-cancer-incidence-count"
+        }
+      ],
+      "caveats": [
+        "単位は例で、同じ人の別のがんは別々に数えます。患者の実人数ではありません。",
+        "上皮内新生物は含みません。",
+        "人口や年齢構成を調整していないため、がんになるリスクの高さを比べる値ではありません。"
+      ]
+    },
+    {
+      "surveyId": "national-election-results",
+      "summary": "国政選挙結果調は、総務省が衆議院と参議院の選挙結果をまとめる資料です。小選挙区・比例代表・参議院選挙区などの投票率を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "衆議院選挙の投票率の地域差",
+        "参議院選挙の投票率の地域差",
+        "回を追った投票率の変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "衆議院選挙の投票率が高い都道府県は？",
+          "rankingKey": "voter-turnout-house-single"
+        },
+        {
+          "question": "参議院選挙の投票率が低いのはどこ？",
+          "rankingKey": "voter-turnout-council-district"
+        },
+        {
+          "question": "比例代表の投票率が高い都道府県は？",
+          "rankingKey": "voter-turnout-house-proportional"
+        }
+      ],
+      "caveats": [
+        "衆議院は2021年まで、参議院は2022年までの掲載です。",
+        "衆議院と参議院、選挙区と比例代表は別の指標です。比べるときは種類と実施年をそろえてください。"
+      ]
+    },
+    {
+      "surveyId": "national-health-insurance-annual-report",
+      "summary": "国民健康保険事業年報は、厚生労働省が国民健康保険の加入と給付の状況をまとめる資料です。被保険者数、受診率、1人当たり診療費、給付の件数と金額を県別にたどれます。",
+      "whatYouCanLearn": [
+        "国民健康保険の被保険者の数と人口当たりの割合",
+        "被保険者の受診率",
+        "1人当たりの診療費"
+      ],
+      "readerQuestions": [
+        {
+          "question": "国保の1人当たり診療費が高い都道府県は？",
+          "rankingKey": "national-health-insurance-medical-expense-per-person"
+        },
+        {
+          "question": "国保の受診率が高いのはどこ？",
+          "rankingKey": "national-health-insurance-visit-rate-per-1000"
+        },
+        {
+          "question": "国保に加入する人の割合が高い都道府県は？",
+          "rankingKey": "national-health-insurance-enrollees-per-1000"
+        }
+      ],
+      "caveats": [
+        "対象は国民健康保険の被保険者で、ほかの医療保険の加入者は含みません。",
+        "加入者の年齢構成は地域で異なります。診療費の差を健康状態の差とは言い切れません。"
+      ]
+    },
+    {
+      "surveyId": "national-price-statistics-survey",
+      "summary": "全国物価統計調査は、総務省統計局が物価の地域差をとらえるために行った調査です。全国平均を100とする地域差指数を、総合と費目別で比較できます。",
+      "whatYouCanLearn": [
+        "総合の物価水準の地域差",
+        "食料・住居・光熱水道など費目ごとの地域差",
+        "2007年までの調査年ごとの変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "物価が高い都道府県は？",
+          "rankingKey": "national-price-regional-difference-index-overall"
+        },
+        {
+          "question": "住居の物価が高いのはどこ？",
+          "rankingKey": "national-price-regional-difference-index-housing"
+        },
+        {
+          "question": "食料の物価が高い都道府県は？",
+          "rankingKey": "national-price-regional-difference-index-food"
+        }
+      ],
+      "caveats": [
+        "収録は2007年までです。現在の物価水準を示すものではありません。",
+        "指数は全国平均を100とした相対的な水準で、金額や上昇率ではありません。"
+      ]
+    },
+    {
+      "surveyId": "natural-conservation-area-data",
+      "summary": "自然環境保全地域各種データは、環境省が自然環境保全地域の指定状況をまとめた資料です。都道府県別の自然環境保全地域の面積を長期でたどれます。",
+      "whatYouCanLearn": [
+        "自然環境保全地域の面積の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "自然環境保全地域の面積が広い都道府県は？",
+          "rankingKey": "natural-environment-conservation-area"
+        }
+      ],
+      "caveats": [
+        "自然環境保全地域の面積で、国立公園などの自然公園や森林の面積とは異なります。",
+        "県の面積に占める割合ではなく、面積そのものの値です。"
+      ]
+    },
+    {
+      "surveyId": "nature-park-visitor-survey",
+      "summary": "自然公園等利用者数調は、環境省が自然公園などの利用者数をまとめる調査です。国立公園と国定公園の利用者数を、都道府県の報告にもとづいて比べられます。",
+      "whatYouCanLearn": [
+        "国立・国定公園の延べ利用者数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "国立・国定公園の利用者が多い都道府県は？",
+          "rankingKey": "national-quasi-national-park-visits"
+        }
+      ],
+      "caveats": [
+        "延べの利用者数で、重複を除いた実人数ではありません。",
+        "都道府県立自然公園の利用者は含みません。"
+      ]
+    },
+    {
+      "surveyId": "nta-annual-statistics",
+      "summary": "国税庁統計年報書は、国税庁が税の申告・徴収などの実績をまとめる年次資料です。成人1人当たりの酒類の販売（消費）数量と、国税の徴収決定や収納の額を県別に確認できます。",
+      "whatYouCanLearn": [
+        "酒の種類ごとの成人1人当たり販売数量",
+        "国税の徴収決定済額と収納済額",
+        "人口1人当たりの国税額"
+      ],
+      "readerQuestions": [
+        {
+          "question": "成人1人当たりの酒類販売量が多い都道府県は？",
+          "rankingKey": "alcohol-sales-per-adult-total"
+        },
+        {
+          "question": "清酒の販売量が多いのはどこ？",
+          "rankingKey": "alcohol-sales-per-adult-sake"
+        },
+        {
+          "question": "1人当たりの国税徴収決定済額が多い都道府県は？",
+          "rankingKey": "per-capita-national-tax-collected"
+        }
+      ],
+      "caveats": [
+        "酒類は県内で販売された数量を成人人口で割った値で、観光客や通勤者の購入も含まれえます。飲んだ量そのものではありません。",
+        "酒類の数量は沖縄県を除く46都道府県の値です。",
+        "税額は徴収した場所の実績で、住民の税の負担の重さをそのまま示すものではありません。"
+      ]
+    },
+    {
+      "surveyId": "onsen-usage-status",
+      "summary": "温泉利用状況は、環境省が毎年度の温泉の源泉や利用の状況を集計する資料です。源泉の数、湧出量、温泉地の数、温泉地の延べ宿泊人数を都道府県別に追えます。",
+      "whatYouCanLearn": [
+        "源泉の総数と湧出量の地域差",
+        "宿泊施設のある温泉地の数",
+        "温泉地の年度延べ宿泊利用人員"
+      ],
+      "readerQuestions": [
+        {
+          "question": "温泉の源泉が多い都道府県は？",
+          "rankingKey": "onsen-source-count"
+        },
+        {
+          "question": "温泉の湧出量が多いのはどこ？",
+          "rankingKey": "onsen-flow-rate"
+        },
+        {
+          "question": "温泉地の数が多い都道府県は？",
+          "rankingKey": "onsen-spring-area-count"
+        }
+      ],
+      "caveats": [
+        "温泉地は宿泊施設のある場所を数えたもので、日帰り施設だけの場所とは区別されます。",
+        "宿泊利用人員は延べの人数で、出典の表で参考数値と注記されています。",
+        "前後の年度の表と整合しないため、一部の年度は系列から外しています。"
+      ]
+    },
+    {
+      "surveyId": "petroleum-sales-statistics",
+      "summary": "都道府県別石油製品販売総括は、経済産業省がまとめる石油製品の販売の資料です。このページでは、ガソリン販売量を都道府県別に1985年度から比較できます。",
+      "whatYouCanLearn": [
+        "ガソリン販売量の地域差と長期の推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "ガソリンの販売量が多い都道府県は？",
+          "rankingKey": "gasoline-sales-volume"
+        }
+      ],
+      "caveats": [
+        "販売された量であり、住民が消費した量とは限りません。",
+        "実数のため、人口や車の台数の影響を受けます。"
+      ]
+    },
+    {
+      "surveyId": "population-research",
+      "summary": "「人口問題研究」は、国立社会保障・人口問題研究所を出典機関とする資料です。このページでは、標準化死亡率を都道府県別に比べられます。",
+      "whatYouCanLearn": [
+        "年齢構成の違いをならした死亡率の地域差",
+        "1975年から2020年にかけての変化"
+      ],
+      "readerQuestions": [
+        {
+          "question": "標準化死亡率が高い都道府県は？",
+          "rankingKey": "standardized-mortality-rate-per-1000"
+        },
+        {
+          "question": "日本人の標準化死亡率が低いのはどこ？",
+          "rankingKey": "standardized-mortality-japanese"
+        }
+      ],
+      "caveats": [
+        "標準化死亡率は年齢構成の影響をそろえた値で、実際の死亡数を人口で割った粗死亡率とは異なります。",
+        "収録は2020年までです。",
+        "2つの指標は対象の区分が異なるため、混ぜて比べないでください。"
+      ]
+    },
+    {
+      "surveyId": "poverty-self-reliance-support-status-survey",
+      "summary": "生活困窮者自立支援制度支援状況調査は、厚生労働省が制度の相談と支援の実績を調べるものです。新しく受け付けた相談の件数を県別に確認できます。",
+      "whatYouCanLearn": [
+        "自立相談支援機関の新規相談受付件数の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "生活困窮の新規相談が多い都道府県は？",
+          "rankingKey": "poverty-support-new-consultation-cases"
+        }
+      ],
+      "caveats": [
+        "生活に困っている人や生活保護を受ける人の数ではありません。",
+        "指定都市と中核市の分も県に合算した値で、相談者の居住県別ではありません。",
+        "実数のため、人口の多い県ほど大きくなりやすい値です。"
+      ]
+    },
+    {
+      "surveyId": "regional-child-welfare-business-survey",
+      "summary": "地域児童福祉事業等調査は、こども家庭庁が保育などの児童福祉事業の状況を調べる調査です。認可外保育施設の数と利用児童数を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "認可外保育施設の数の地域差",
+        "認可外保育施設を利用する児童の数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "認可外保育施設が多い都道府県は？",
+          "rankingKey": "unlicensed-nursery-facility-count"
+        },
+        {
+          "question": "認可外保育施設を利用する子どもが多いのはどこ？",
+          "rankingKey": "unlicensed-nursery-children-count"
+        }
+      ],
+      "caveats": [
+        "収録は2021年までです。",
+        "認可外の施設が対象で、認可保育所の定員や待機児童の数は含みません。"
+      ]
+    },
+    {
+      "surveyId": "religious-yearbook",
+      "summary": "宗教年鑑は、文化庁が宗教団体の数や信者数をまとめて公表する年鑑です。神社・寺院・教会の宗教法人数、宗教団体数、系統別の信者数を都道府県で比べられます。",
+      "whatYouCanLearn": [
+        "神社・寺院・教会の数の地域差",
+        "単位宗教法人の数",
+        "神道系・仏教系・キリスト教系・諸教の信者数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "神社が多い都道府県は？",
+          "rankingKey": "shrine-count"
+        },
+        {
+          "question": "寺院が多いのはどこ？",
+          "rankingKey": "temple-count"
+        },
+        {
+          "question": "キリスト教系の信者数が多い都道府県は？",
+          "rankingKey": "christian-believers-count"
+        }
+      ],
+      "caveats": [
+        "信者数は各宗教団体の申告によるもので、多重の計算があります。住民のうち何割が信者かは分かりません。",
+        "神社・寺院・教会の数は宗教法人の数で、信者数や参拝者数ではありません。",
+        "指標によって収録年が異なります。"
+      ]
+    },
+    {
+      "surveyId": "resident-registry-population-survey",
+      "summary": "住民基本台帳に基づく人口、人口動態及び世帯数調査は、総務省が自治体の台帳の記録を集計する調査です。総人口、日本人の男女別人口と世帯数、外国人の人口を県別に追えます。",
+      "whatYouCanLearn": [
+        "台帳に記録された人口と世帯数の地域差",
+        "日本人の男女別の人口",
+        "外国人住民の人口と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "住民基本台帳の総人口が多い都道府県は？",
+          "rankingKey": "resident-registry-population-total"
+        },
+        {
+          "question": "外国人住民が多いのはどこ？",
+          "rankingKey": "foreign-resident-population"
+        },
+        {
+          "question": "日本人の世帯数が多い都道府県は？",
+          "rankingKey": "resident-registry-households-japanese"
+        }
+      ],
+      "caveats": [
+        "住民登録にもとづく値で、国勢調査や人口推計の人口とは数え方が異なります。",
+        "総人口と日本人人口、外国人人口は対象の範囲が違い、収録の始まる年も異なります。"
+      ]
+    },
+    {
+      "surveyId": "school-ict-environment-survey",
+      "summary": "学校における教育の情報化の実態等に関する調査は、文部科学省が学校のICT環境を調べる調査です。学習用端末、大型提示装置、電子黒板、デジタル教科書の整備状況を学校種別に比べられます。",
+      "whatYouCanLearn": [
+        "学習用PCの台数",
+        "普通教室の大型提示装置や電子黒板の整備率",
+        "デジタル教科書の整備率の推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "小学校の1人当たり学習用PCが多い都道府県は？",
+          "rankingKey": "learning-pc-per-student-elementary"
+        },
+        {
+          "question": "普通教室の大型提示装置の整備が進む県は？",
+          "rankingKey": "large-display-classroom-rate-elementary"
+        },
+        {
+          "question": "デジタル教科書の整備率が高いのはどこ？",
+          "rankingKey": "digital-textbook-deployment-rate-junior-high"
+        }
+      ],
+      "caveats": [
+        "指標ごとに収録の年度が異なります。電子黒板の整備率は2017年度、1校当たり台数は2016年度まで、教育用コンピュータ1台当たりの人数は2022年度までです。",
+        "小学校・中学校・高等学校は別の指標です。",
+        "機器の整備の状況を示す値で、授業での使われ方や学習の成果は分かりません。"
+      ]
+    },
+    {
+      "surveyId": "service-industry-dynamics-survey",
+      "summary": "サービス産業動向調査は、総務省統計局がサービス産業の売上高などを調べた調査です。2012年から2017年の都道府県別の売上高を、総数と産業の区分ごとに比較できます。",
+      "whatYouCanLearn": [
+        "サービス産業の売上高の地域差",
+        "宿泊・飲食、医療・福祉、運輸など区分別の売上高"
+      ],
+      "readerQuestions": [
+        {
+          "question": "サービス産業の売上高が大きい都道府県は？",
+          "rankingKey": "service-industry-sales-total"
+        },
+        {
+          "question": "宿泊業、飲食サービス業の売上が多いのはどこ？",
+          "rankingKey": "service-industry-sales-accommodation-food"
+        },
+        {
+          "question": "医療、福祉の売上高が大きい都道府県は？",
+          "rankingKey": "service-industry-sales-medical-welfare"
+        }
+      ],
+      "caveats": [
+        "掲載は2012年から2017年までです。",
+        "売上高は利益や付加価値ではありません。",
+        "名目の金額のため、年をまたぐ変化には価格の変化も含まれます。"
+      ]
+    },
+    {
+      "surveyId": "sixth-industry-survey",
+      "summary": "6次産業化総合調査は、農林水産省が農林漁業者による加工や直売などの取り組みを調べる調査です。農産加工と農産物直売所の事業体数と年間販売金額を県別に追えます。",
+      "whatYouCanLearn": [
+        "農産加工に取り組む事業体の数と販売金額",
+        "農産物直売所の数と販売金額"
+      ],
+      "readerQuestions": [
+        {
+          "question": "農産物直売所の販売金額が大きい都道府県は？",
+          "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets"
+        },
+        {
+          "question": "農産加工の販売金額が多いのはどこ？",
+          "rankingKey": "sixth-industry-agriculture-sales"
+        },
+        {
+          "question": "農産物直売所が多い都道府県は？",
+          "rankingKey": "sixth-industry-entities-farm-direct-sales-outlets"
+        }
+      ],
+      "caveats": [
+        "販売金額は売上で、農家の所得や利益ではありません。",
+        "農産加工と直売所は別の区分の指標です。",
+        "掲載は2022年度までです。"
+      ]
+    },
+    {
+      "surveyId": "special-forest-products-statistics",
+      "summary": "特用林産基礎資料は、林野庁が木材以外の林産物の生産をまとめる資料です。このページでは、竹材と木炭の生産量の過去の地域差を確認できます。",
+      "whatYouCanLearn": [
+        "竹材の生産量の地域差",
+        "木炭の生産量の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "竹材の生産量が多い都道府県は？",
+          "rankingKey": "bamboo-production"
+        },
+        {
+          "question": "木炭の生産が盛んなのはどこ？",
+          "rankingKey": "charcoal-production"
+        }
+      ],
+      "caveats": [
+        "収録は2007年までです。現在の産地の状況とは異なる可能性があります。",
+        "竹材は束、木炭はトンで単位が異なるため、量を直接比べられません。"
+      ]
+    },
+    {
+      "surveyId": "sports-facilities-survey",
+      "summary": "体育・スポーツ施設現況調査は、スポーツ庁が学校や公共のスポーツ施設の数を調べる調査です。公共の陸上競技場と、小・中学校の体育館の設置箇所数を県別に比較できます。",
+      "whatYouCanLearn": [
+        "公共スポーツ施設の陸上競技場の数",
+        "小学校・中学校の体育館の設置箇所数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "公共の陸上競技場が多い都道府県は？",
+          "rankingKey": "athletics-stadium-count-public"
+        },
+        {
+          "question": "小学校の体育館が多いのはどこ？",
+          "rankingKey": "elementary-school-gymnasium-count"
+        },
+        {
+          "question": "中学校の体育館が多い都道府県は？",
+          "rankingKey": "junior-high-school-gymnasium-count"
+        }
+      ],
+      "caveats": [
+        "陸上競技場の数には、学校の体育施設や民間の施設は含みません。",
+        "体育館は設置箇所の数で、保有する学校の数や地域への開放数ではありません。",
+        "体育館の数は市区町村教育委員会の一部が未回答で、未回答分は補っていません。"
+      ]
+    },
+    {
+      "surveyId": "student-guidance-issues-survey",
+      "summary": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査は、文部科学省が学校の状況を毎年度調べるものです。いじめの認知件数、暴力行為、不登校などによる長期欠席を県別に確認できます。",
+      "whatYouCanLearn": [
+        "いじめの認知件数と解消件数",
+        "暴力行為の発生件数",
+        "不登校や病気による長期欠席の人数と千人当たりの比率"
+      ],
+      "readerQuestions": [
+        {
+          "question": "不登校の中学生の割合が高い都道府県は？",
+          "rankingKey": "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000"
+        },
+        {
+          "question": "不登校の小学生の割合が高いのはどこ？",
+          "rankingKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000"
+        },
+        {
+          "question": "いじめの認知件数が多い都道府県は？",
+          "rankingKey": "bullying-recognized-cases"
+        }
+      ],
+      "caveats": [
+        "いじめは認知した件数で、認知が少ないことは発生が少ないことを意味しません。",
+        "長期欠席は年度間30日以上の欠席で、不登校はその理由の一つです。病気などほかの理由と区別してください。",
+        "件数や人数の実数は児童生徒の数の影響を受けます。"
+      ]
+    },
+    {
+      "surveyId": "truck-operator-statistics",
+      "summary": "貨物自動車運送事業者数は、国土交通省がまとめるトラック運送の事業者の数です。都道府県別の事業者数を1975年度から長期で比べられます。",
+      "whatYouCanLearn": [
+        "トラック事業者の数の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "トラック事業者が多い都道府県は？",
+          "rankingKey": "truck-operators"
+        }
+      ],
+      "caveats": [
+        "事業者の数であり、トラックの台数や運んだ貨物の量ではありません。"
+      ]
+    },
+    {
+      "surveyId": "vehicle-registration-statistics",
+      "summary": "自動車保有車両数は、国土交通省がまとめる登録などされた車両の数の統計です。このページでは、貨物車数を2008年度まで都道府県別にたどれます。",
+      "whatYouCanLearn": [
+        "貨物車の保有両数の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "貨物車の数が多い都道府県は？",
+          "rankingKey": "number-of-freight-cars"
+        }
+      ],
+      "caveats": [
+        "収録は2008年度までです。現在の保有台数ではありません。",
+        "扱う指標は貨物車だけで、乗用車を含む自動車全体の数ではありません。"
+      ]
+    },
+    {
+      "surveyId": "voter-registration-statistics",
+      "summary": "選挙人名簿及び在外選挙人名簿登録者数は、総務省が名簿に登録された有権者の数を公表するものです。都道府県別の選挙人名簿登録者数を2001年から追えます。",
+      "whatYouCanLearn": [
+        "選挙人名簿の登録者数の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "有権者が多い都道府県は？",
+          "rankingKey": "voter-list-registrants"
+        }
+      ],
+      "caveats": [
+        "登録者数は実際に投票した人の数ではありません。",
+        "実数のため、人口の多い県ほど大きくなります。"
+      ]
+    },
+    {
+      "surveyId": "wastewater-treatment-coverage-report",
+      "summary": "汚水処理人口普及状況は、環境省・農林水産省・国土交通省が汚水処理施設を使える人口の割合を公表するものです。汚水処理と下水道の普及率を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "汚水処理人口普及率の地域差",
+        "下水道処理人口普及率との違い"
+      ],
+      "readerQuestions": [
+        {
+          "question": "汚水処理の普及率が高い都道府県は？",
+          "rankingKey": "sewage-treatment-coverage-rate"
+        },
+        {
+          "question": "下水道の普及率が低いのはどこ？",
+          "rankingKey": "sewerage-coverage-rate"
+        }
+      ],
+      "caveats": [
+        "汚水処理の普及率と下水道の普及率は対象の範囲が異なります。",
+        "掲載は1年度分だけで、推移は分かりません。"
+      ]
+    },
+    {
+      "surveyId": "water-pollution-control-law-status",
+      "summary": "水質汚濁防止法等の施行状況は、環境省が法律の施行状況をまとめる調査です。法律上の特定事業場の数を都道府県別に1986年度から確認できます。",
+      "whatYouCanLearn": [
+        "水質汚濁防止法上の特定事業場の数の地域差と推移"
+      ],
+      "readerQuestions": [
+        {
+          "question": "水質汚濁防止法の特定事業場が多い都道府県は？",
+          "rankingKey": "water-pollution-control-law-facility-count"
+        }
+      ],
+      "caveats": [
+        "事業場の数であり、排水の量や川や海の水質を示す値ではありません。"
+      ]
+    },
+    {
+      "surveyId": "wildlife-resource-use-survey",
+      "summary": "野生鳥獣資源利用実態調査は、農林水産省が捕獲した鳥獣の食肉などへの利用を調べる調査です。ジビエの利用量と、シカの解体頭数を県別に比べられます。",
+      "whatYouCanLearn": [
+        "食肉処理施設のジビエ利用量の地域差",
+        "ジビエ利用のために解体したシカの頭数"
+      ],
+      "readerQuestions": [
+        {
+          "question": "ジビエの利用量が多い都道府県は？",
+          "rankingKey": "game-meat-utilization"
+        },
+        {
+          "question": "解体されたシカが多いのはどこ？",
+          "rankingKey": "deer-processed-count"
+        }
+      ],
+      "caveats": [
+        "シカの頭数は食肉処理施設で解体した数で、捕獲した頭数の全体ではありません。",
+        "ジビエの利用量には、食肉のほかペットフードなどに使った量が含まれます。",
+        "施設が少なく公表されない県や、実績のない県があります。"
+      ]
+    },
+    {
+      "surveyId": "wood-supply-demand-report",
+      "summary": "木材需給報告書は、農林水産省が木材の生産と流通を調べる統計です。素材生産量（全体・すぎ・ひのき）、製材工場数、製材品の出荷量を県別に確認できます。",
+      "whatYouCanLearn": [
+        "素材生産量の地域差と、すぎ・ひのきの内訳",
+        "製材工場の数",
+        "製材品の出荷量"
+      ],
+      "readerQuestions": [
+        {
+          "question": "素材生産量が多い都道府県は？",
+          "rankingKey": "roundwood-production-volume"
+        },
+        {
+          "question": "すぎの素材生産量が多いのはどこ？",
+          "rankingKey": "roundwood-sugi-production-volume"
+        },
+        {
+          "question": "製材品の出荷量が多い都道府県は？",
+          "rankingKey": "sawnwood-shipment-volume"
+        }
+      ],
+      "caveats": [
+        "素材生産量は、工場に入荷した国産材の量を入荷元の県へ集計した値で、薪炭材やしいたけ原木は含みません。",
+        "製材品出荷量は工場の所在地別で輸入材の分も含むため、素材生産量とは県の数え方が異なります。",
+        "2007年までの社会・人口統計体系の素材生産量は、2024年の系列と接続していません。"
+      ]
+    },
+    {
+      "surveyId": "woody-biomass-energy-survey",
+      "summary": "木質バイオマスエネルギー利用動向調査は、林野庁が木質燃料の利用を調べる調査です。発電や熱利用の燃料にした木材チップの量を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "燃料として使われた木材チップの量の地域差"
+      ],
+      "readerQuestions": [
+        {
+          "question": "燃料用の木材チップの使用量が多い都道府県は？",
+          "rankingKey": "woody-biomass-chip-use"
+        }
+      ],
+      "caveats": [
+        "利用した量であり、木材チップを生産した量とは異なります。",
+        "埼玉県と沖縄県は実績がないため値を載せていません。",
+        "単位は絶乾トン（水分を除いた重さ）です。"
+      ]
+    },
+    {
+      "surveyId": "workers-compensation-annual-report",
+      "summary": "労働者災害補償保険事業年報は、厚生労働省が労災保険の適用と給付の実績をまとめる資料です。適用事業場と労働者の数、給付の件数・支給額・給付率を都道府県別に追えます。",
+      "whatYouCanLearn": [
+        "労災保険の適用事業場と労働者の数",
+        "保険給付の件数と支給額",
+        "平均支給額と給付率"
+      ],
+      "readerQuestions": [
+        {
+          "question": "労災保険の給付件数が多い都道府県は？",
+          "rankingKey": "workers-compensation-insurance-benefit-case-count"
+        },
+        {
+          "question": "労災保険給付の平均支給額が高いのはどこ？",
+          "rankingKey": "average-payment-amount-of-workers-compensation-insurance-benefits"
+        },
+        {
+          "question": "労災保険の給付率が高い都道府県は？",
+          "rankingKey": "workers-compensation-insurance-benefits-rate"
+        }
+      ],
+      "caveats": [
+        "給付件数は、労働災害の発生件数や被災した人の数ではありません。",
+        "適用労働者数などの実数は、事業場や働く人の多い県ほど大きくなります。"
+      ]
     }
   ]
 }
