@@ -1511,6 +1511,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 blog-auto-publish の main の run 50433982796 (12-19) が失敗。原因は未確認
 - **観測 (2026-12-22)** 本体の clone で git config core.hooksPath が空で、.husky/pre-commit が動かない (feature/stats47-data-expansion の commit 7db8f8c55 と eb4f8450e は無検査で通り、preflight:pr を手で実行した)。確かめ方: git config --get core.hooksPath。設定は変えていない
 - **観測 (2026-12-23)** ingest-new-metrics を 50 件ずつ回すと、各回の public-data-contract 点検が、まだ取り込んでいない残りの指標を欠落と数えて赤になる。12/22 は 14 回中 13 回が赤 (取り込みの失敗は 0 件)、sync-ranking-keys も飛び、全体も失敗で終わって Issue #1479 が立った。点検の対象を取り込み済みの指標に絞るか、最後の回だけで判定する
+- **観測 (2026-12-23)** 2026-12-23 ingest-new-metrics/data-refresh の複数束取り込みで、全体の公開データ契約監査(data-refresh.yml:555)が後続束の未公開キーに当たり前半束を赤にする。12-22 に Data Refresh 13件失敗。監査を REFRESH_METRIC の範囲に絞るか最終束だけで回す。#1479 は最終run成功後も残る(storedByFailedRunを再判定して自動で閉じる)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
