@@ -1,0 +1,13 @@
+{
+  "kind": "derived",
+  "source": "r2:app/areas/<県コード>/cities/<市区町村コード>/profile.json (元は app/stats/<産業>-private-employees/cities.json・2021年)",
+  "year": "2021",
+  "unit": "市区町村",
+  "formula": "市区町村ごとに民営の従業者が最も多い産業 (17区分) を1つ選び、産業ごとに市区町村を数えた (全1,741市区町村。同数の御杖村は卸売業・小売業に数えた)",
+  "displaySources": [
+    {
+      "label": "令和3年経済センサス-活動調査（社会・人口統計体系の市区町村データ）",
+      "surveyId": "economic-census-activity"
+    }
+  ]
+}
