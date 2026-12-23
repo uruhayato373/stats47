@@ -4,5 +4,5 @@
  */
 export { JAPAN_THEME_SLUGS } from './japan-theme-slugs';
 export { KNOWN_MUNICIPALITY_RANKING_KEYS, KNOWN_MUNICIPALITY_THEME_SLUGS } from './municipality-known-keys';
-export { isMunicipalityPrefectureRankingKey } from './municipality-prefecture-ranking';
+export { isMunicipalityPrefectureRankingPage } from './municipality-prefecture-ranking';
 export { isMunicipalityThemePageSlug } from './scope-theme-map';

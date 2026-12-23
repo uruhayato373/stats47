@@ -1158,6 +1158,7 @@ export const DATASETS = [
       { field: "waves[].commentaryKeys[]", to: "registry:metrics" },
       { field: "queue[]", to: "registry:metrics" },
       { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
+      { field: "missingPrefectures[].keys[]", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
     ],
   }),
   d("areas.prefectures", "data/areas/master/prefectures.json", "master", "data", "data", "都道府県のマスタ (5 桁の都道府県コード・名前・ローマ字。JIS 順の 47 件)。読み込みは packages/area/src/data/index.ts (PREFECTURES)", {

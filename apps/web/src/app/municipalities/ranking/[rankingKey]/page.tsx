@@ -7,6 +7,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
 } from '@stats47/data-configs/geo-scope';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import {
@@ -210,7 +211,11 @@ export default async function MunicipalityRankingPage({
   // クエリ付きのリンクは出さない。県での絞り込みは本文の MunicipalityRankingExplorer が URL を変えずに行う。
   // 狭い幅では右レールは本文の下に積まれ、右レールの AdSense は出ない (RailAdSlot は本文の横にあるときだけ)
   const hasPrefectureRankings = isMunicipalityPrefectureRankingKey(item.rankingKey);
-  const prefectureLinks = prefectures.map((prefecture) => ({
+  // 値のある自治体が少なく県別のページが無い県は、題が「都道府県別のランキング」のカードに載せない
+  const linkedPrefectures = hasPrefectureRankings
+    ? prefectures.filter(({ prefCode }) => isMunicipalityPrefectureRankingPage(item.rankingKey, prefCode))
+    : prefectures;
+  const prefectureLinks = linkedPrefectures.map((prefecture) => ({
     id: prefecture.prefCode,
     label: prefecture.prefName,
     href: hasPrefectureRankings

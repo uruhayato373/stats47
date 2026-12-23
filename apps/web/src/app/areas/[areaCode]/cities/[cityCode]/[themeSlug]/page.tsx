@@ -4,7 +4,7 @@ import { ChartLegend, StatTile, StatTileGrid } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
-  isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
   forMunicipalityTheme,
   municipalityMetricGroupsForPrefectureTheme,
   municipalityMetricKeysForPrefectureTheme,
@@ -198,7 +198,7 @@ export default async function CityThemePage({ params }: PageProps) {
                       label={
                         <Link
                           href={
-                            isMunicipalityPrefectureRankingKey(rankingKey)
+                            isMunicipalityPrefectureRankingPage(rankingKey, areaCode)
                               ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: areaCode })
                               : hrefFor('municipality-ranking', { rankingKey })
                           }

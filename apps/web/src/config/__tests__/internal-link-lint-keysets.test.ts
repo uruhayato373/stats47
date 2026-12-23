@@ -65,6 +65,13 @@ describe("internal-link-lint の key 集合", () => {
     expect(municipalityPrefectureRanking).toEqual(new Set(MUNICIPALITY_PREFECTURE_RANKING_KEYS));
   });
 
+  it("municipalities: 県別ページが無い県へのリンクだけをリンク切れにする", () => {
+    const blockersOf = (pref: string) =>
+      lintInternalLinks(`[x](/municipalities/ranking/care-home-yogo-count/${pref})`).blockers;
+    expect(blockersOf("02000")).toHaveLength(1);
+    expect(blockersOf("01000")).toHaveLength(0);
+  });
+
   it("areas: 47 都道府県コードが揃っている", () => {
     const { areaCodes } = __loadKeySetsForTest();
     expect(areaCodes.size).toBe(47);

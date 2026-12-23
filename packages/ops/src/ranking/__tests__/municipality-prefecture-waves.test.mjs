@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { aggregateImpressions, formatWaves, isoWeekEnd, summarizeWaves } from "../municipality-prefecture-waves.mjs";
+import { aggregateImpressions, formatWaves, groupMissingPrefectures, isoWeekEnd, summarizeWaves } from "../municipality-prefecture-waves.mjs";
 
 /**
  * 守る意図 (2026-12-08 MUNI-PREF-RANKING-WAVES-01): 県内ページを約 100 指標ずつ出し、4 週ごとに伸びを確かめてから次へ進む。
@@ -72,5 +72,30 @@ describe("summarizeWaves", () => {
     );
     assert.equal(summary.waves[0].state, "expand");
     assert.deepEqual(summary.nextWave, []);
+  });
+});
+
+describe("groupMissingPrefectures", () => {
+  const rows = (prefectureCode, count) => Array.from({ length: count }, () => ({ prefectureCode }));
+  const options = { prefCodes: ["01000", "02000", "47000"], min: 10 };
+
+  it("下限ちょうどの県は残し、1 つ足りない県と値の無い県だけを外す", () => {
+    const values = new Map([["a", [...rows("01000", 10), ...rows("02000", 9)]]]);
+    assert.deepEqual(groupMissingPrefectures(values, options), [{ prefectures: ["02", "47"], keys: ["a"] }]);
+  });
+
+  it("全県そろう指標は載せず、外す県が同じ指標は 1 組にまとめる", () => {
+    const full = [...rows("01000", 10), ...rows("02000", 10), ...rows("47000", 10)];
+    const noOkinawa = [...rows("01000", 10), ...rows("02000", 10)];
+    const values = new Map([["c", noOkinawa], ["b", full], ["a", noOkinawa]]);
+    assert.deepEqual(groupMissingPrefectures(values, options), [{ prefectures: ["47"], keys: ["a", "c"] }]);
+  });
+
+  it("ページ数は外した県の分だけ減る (無いページを分母に入れて表示を低く見せない)", () => {
+    const summary = summarizeWaves(
+      { waves: [{ id: "w", status: "released", decidedAt: "2026-12-24", keys: ["a", "b"] }], queue: [], missingPrefectures: [{ prefectures: ["01", "47"], keys: ["a"] }] },
+      { today: "2026-12-24", week: null, rows: [], commentaryDone: new Set() }
+    );
+    assert.equal(summary.waves[0].pages, 45 + 47);
   });
 });

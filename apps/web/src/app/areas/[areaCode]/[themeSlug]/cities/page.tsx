@@ -5,7 +5,7 @@ import { ChartPanel } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
-  isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
   forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
   scopeHrefsForPrefectureTheme,
@@ -129,7 +129,7 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
               const areaLabel = municipalityPrefectureAreaLabel(ranking.hasSpecialWards);
               const unit = formatUnitForDisplay(values.unit);
               // 県別の独立ページがある指標はそこへ、無い指標はクエリなしの全国の市区町村ランキングへ (?pref= は付けない)
-              const hasPrefectureRanking = isMunicipalityPrefectureRankingKey(rankingKey);
+              const hasPrefectureRanking = isMunicipalityPrefectureRankingPage(rankingKey, prefecture.prefCode);
               const href = hasPrefectureRanking
                 ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: prefecture.prefCode })
                 : hrefFor('municipality-ranking', { rankingKey });
