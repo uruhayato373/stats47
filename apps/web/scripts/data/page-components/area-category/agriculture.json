@@ -160,20 +160,10 @@
     "componentType": "line-chart",
     "title": "農業就業人口の推移",
     "componentProps": {
-      "estatParams": [
-        {
-          "statsDataId": "0000010103",
-          "cdCat01": "C310411"
-        },
-        {
-          "statsDataId": "0000010103",
-          "cdCat01": "C310412"
-        }
-      ],
-      "labels": [
-        "男",
-        "女"
-      ]
+      "estatParams": {
+        "statsDataId": "0000010103",
+        "cdCat01": "C310410"
+      }
     },
     "sourceName": null,
     "sourceLink": null,

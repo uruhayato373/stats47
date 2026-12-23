@@ -246,13 +246,13 @@ for (const shellName of ['bash', 'sh']) {
   test(`[timer/${shellName}] 段の所要時間を重い順に出し、0.1 秒未満の段はまとめる`, () => {
     const result = runShell(shellName, [
       '. "$TIMER"',
-      'stage "軽い段"',
-      'stage "重い段"',
-      'sleep 0.6',
-      'stage "中くらいの段"',
-      'sleep 0.15',
-      'stage "もう 1 つの軽い段"',
-      'stage_summary',
+      // 時計を固定する。実時間で測ると、混んだ CI では軽い段も 0.1 秒を超えて落ちる (2026-12-23)
+      'precommit_now_ms() { PRECOMMIT_NOW_MS=$CLOCK; }',
+      'CLOCK=1000; stage "軽い段"',
+      'CLOCK=1020; stage "重い段"',
+      'CLOCK=1620; stage "中くらいの段"',
+      'CLOCK=1770; stage "もう 1 つの軽い段"',
+      'CLOCK=1790; stage_summary',
     ].join('\n'));
     assert.equal(result.status, 0, result.stderr);
     const lines = result.stdout.split('\n').filter(Boolean);

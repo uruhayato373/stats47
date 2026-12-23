@@ -162,6 +162,15 @@ test("ranking-items を生成直後に push してから metadata と master が
   assert.ok(masterAt > metadataAt, "master が metadata refresh より前に走っている");
 });
 
+test("ランキングの値を作ってから item.json と一緒に中間 push する (item だけ新しい年だとページが 500 になる)", () => {
+  const { calls } = runRunSh();
+  const itemPushAt = calls.findIndex((c) => c.includes("diff-push-r2.ts") && c.endsWith("--prefix app/ranking"));
+  const valuesAt = calls.findIndex((c) => c.includes("generate-ranking-values.ts"));
+  const normalizedAt = calls.findIndex((c) => c.includes("generate-ranking-normalized-values.ts"));
+  assert.ok(valuesAt >= 0 && valuesAt < itemPushAt, "values.json が中間 push に入らない");
+  assert.ok(normalizedAt >= 0 && normalizedAt < itemPushAt, "正規化した値が中間 push に入らない");
+});
+
 test("ranking-items の中間 push 失敗時は stale item を読む master を実行しない", () => {
   const { status, calls } = runRunSh({ failPattern: "--prefix app/ranking" });
   assert.equal(status, 1);

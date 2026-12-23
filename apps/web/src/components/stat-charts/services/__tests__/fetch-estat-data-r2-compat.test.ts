@@ -1,4 +1,7 @@
 // @vitest-environment node
+import fs from 'node:fs';
+import path from 'node:path';
+
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const { readJapanSeries, readStatsValues } = vi.hoisted(() => ({
@@ -100,6 +103,30 @@ describe('legacy stat params — MetricConfigから正典R2へ解決', () => {
     });
     expect(result).toEqual({ error: 'データが見つかりません' });
     expect(readStatsValues).not.toHaveBeenCalled();
+  });
+});
+
+describe('地域の比較ページの図の定義', () => {
+  // 2026-12-23: 指標の出典の変更や停止のあとも古い番号の図が残り、20 か所がエラー表示になっていた
+  it('e-Stat の番号で指定した図は、すべて登録済みの指標から引ける', async () => {
+    const dir = path.resolve(__dirname, '../../../../../scripts/data/page-components/area-category');
+    const unresolved: string[] = [];
+    for (const file of fs.readdirSync(dir)) {
+      const components = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as {
+        componentKey: string;
+        componentProps: Record<string, unknown>;
+      }[];
+      for (const { componentKey, componentProps } of components) {
+        const requests = ['estatParams', 'columnParams', 'lineParams']
+          .flatMap((name) => componentProps[name] ?? []) as { statsDataId: string; cdCat01?: string }[];
+        for (const request of requests) {
+          readStatsValues.mockClear();
+          await fetchEstatData('13000', request);
+          if (readStatsValues.mock.calls.length === 0) unresolved.push(`${file} ${componentKey} ${request.cdCat01}`);
+        }
+      }
+    }
+    expect(unresolved).toEqual([]);
   });
 });
 

@@ -172,11 +172,11 @@
   {
     "componentKey": "cmp-mining-gdp",
     "componentType": "line-chart",
-    "title": "県内総生産額（製造業）の推移",
+    "title": "県内総生産額（製造業）の推移（平成23年基準）",
     "componentProps": {
       "estatParams": {
         "statsDataId": "0000010103",
-        "cdCat01": "C112206"
+        "cdCat01": "C111206"
       },
       "yAxisConfig": {
         "mode": "sync"
@@ -211,52 +211,6 @@
     "dataSource": "ranking",
     "section": "経済指標",
     "sortOrder": 5
-  },
-  {
-    "componentKey": "cmp-mining-sales",
-    "componentType": "line-chart",
-    "title": "売上金額（民営）（製造業）の推移",
-    "componentProps": {
-      "estatParams": {
-        "statsDataId": "0000010103",
-        "cdCat01": "C610107"
-      },
-      "yAxisConfig": {
-        "mode": "sync"
-      }
-    },
-    "sourceName": null,
-    "sourceLink": null,
-    "rankingLink": null,
-    "gridColumnSpan": 6,
-    "gridColumnSpanTablet": null,
-    "gridColumnSpanSm": null,
-    "dataSource": "estat",
-    "section": null,
-    "sortOrder": 6
-  },
-  {
-    "componentKey": "cmp-mining-net-value",
-    "componentType": "line-chart",
-    "title": "純付加価値額（民営）（製造業）の推移",
-    "componentProps": {
-      "estatParams": {
-        "statsDataId": "0000010103",
-        "cdCat01": "C620107"
-      },
-      "yAxisConfig": {
-        "mode": "sync"
-      }
-    },
-    "sourceName": null,
-    "sourceLink": null,
-    "rankingLink": null,
-    "gridColumnSpan": 6,
-    "gridColumnSpanTablet": null,
-    "gridColumnSpanSm": null,
-    "dataSource": "estat",
-    "section": null,
-    "sortOrder": 6
   },
   {
     "componentKey": "cmp-mining-site-area",
@@ -302,29 +256,6 @@
     "sortOrder": 7
   },
   {
-    "componentKey": "cmp-mining-land-price",
-    "componentType": "line-chart",
-    "title": "工業地標準価格の推移",
-    "componentProps": {
-      "estatParams": {
-        "statsDataId": "0000010103",
-        "cdCat01": "C5405"
-      },
-      "yAxisConfig": {
-        "mode": "sync"
-      }
-    },
-    "sourceName": null,
-    "sourceLink": null,
-    "rankingLink": null,
-    "gridColumnSpan": 6,
-    "gridColumnSpanTablet": null,
-    "gridColumnSpanSm": null,
-    "dataSource": "estat",
-    "section": null,
-    "sortOrder": 8
-  },
-  {
     "componentKey": "cmp-mining-land-price-change",
     "componentType": "line-chart",
     "title": "工業地標準価格変動率の推移",
@@ -346,81 +277,5 @@
     "dataSource": "estat",
     "section": null,
     "sortOrder": 8
-  },
-  {
-    "componentKey": "kpi-mining-land-price",
-    "componentType": "kpi-card",
-    "title": "標準価格（工業地）",
-    "componentProps": {
-      "estatParams": {
-        "statsDataId": "0000010103",
-        "cdCat01": "C5405"
-      }
-    },
-    "sourceName": null,
-    "sourceLink": null,
-    "rankingLink": null,
-    "gridColumnSpan": 12,
-    "gridColumnSpanTablet": null,
-    "gridColumnSpanSm": null,
-    "dataSource": "estat",
-    "section": null,
-    "sortOrder": 8
-  },
-  {
-    "componentKey": "cmp-mining-industry-mix",
-    "componentType": "composition-chart",
-    "title": "業種別製造品出荷額構成比",
-    "componentProps": {
-      "statsDataId": "0003448099",
-      "segments": [
-        {
-          "code": "09",
-          "label": "食料品",
-          "color": "#10b981"
-        },
-        {
-          "code": "16",
-          "label": "化学工業",
-          "color": "#8b5cf6"
-        },
-        {
-          "code": "22",
-          "label": "鉄鋼業",
-          "color": "#64748b"
-        },
-        {
-          "code": "26",
-          "label": "生産用機械",
-          "color": "#f59e0b"
-        },
-        {
-          "code": "28",
-          "label": "電子部品",
-          "color": "#3b82f6"
-        },
-        {
-          "code": "29",
-          "label": "電気機械",
-          "color": "#ec4899"
-        },
-        {
-          "code": "31",
-          "label": "輸送用機械",
-          "color": "#ef4444"
-        }
-      ],
-      "totalCode": "00",
-      "unit": "百万円"
-    },
-    "sourceName": null,
-    "sourceLink": null,
-    "rankingLink": null,
-    "gridColumnSpan": 12,
-    "gridColumnSpanTablet": 12,
-    "gridColumnSpanSm": null,
-    "dataSource": "estat",
-    "section": "業種別構成",
-    "sortOrder": 9
   }
 ]

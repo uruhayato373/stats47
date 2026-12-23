@@ -35,25 +35,27 @@ function recipeKey(params: LegacyStatParams): string {
  * 出典を差し替えた指標の旧パラメータ。旧 page_components はこの番号で図を指定したままなので、
  * 差し替え後の指標へ引き継ぐ (2026-12-23: 未婚者割合の分母を直したとき、人口の比較ページが 500 になった)。
  */
-const MOVED_RECIPES: readonly (readonly [LegacyStatParams, string])[] = (
-  ['25-29', '30-34', '35-39', '40-44', '45-49'] as const
-).flatMap((age, index) =>
-  (['male', 'female'] as const).map(
-    (sex, sexIndex) =>
-      [
-        { statsDataId: '0000010201', cdCat01: `#A0410${index + 4}0${sexIndex + 1}` },
-        `unmarried-ratio-${sex}-${age}`,
-      ] as const
-  )
-);
+const MOVED_RECIPES: readonly (readonly [LegacyStatParams, string])[] = [
+  // 農業産出額は生産農業所得統計のファイルから直接取り込むようになり、e-Stat の番号を持たない
+  [{ statsDataId: '0000010103', cdCat01: 'C3101' }, 'agricultural-output'],
+  ...(['25-29', '30-34', '35-39', '40-44', '45-49'] as const).flatMap((age, index) =>
+    (['male', 'female'] as const).map(
+      (sex, sexIndex) =>
+        [
+          { statsDataId: '0000010201', cdCat01: `#A0410${index + 4}0${sexIndex + 1}` },
+          `unmarried-ratio-${sex}-${age}`,
+        ] as const
+    )
+  ),
+];
 
 const metricKeysByRecipe = (() => {
   const byRecipe = new Map<string, string[]>();
   for (const config of Object.values(METRICS_REGISTRY)) {
     const recipe = buildRecipe(config);
-    // 年の補完 (ops.supplements) だけで derived になった metric は、主出典と同じ系列に年を足しただけなので
+    // 年の補完 (ops.supplements・ops.retained) だけで derived になった metric は、主出典と同じ系列に年を足しただけなので
     // 旧パラメータから解決してよい (R2 の正典を読むため、補完年も含めて返る)。それ以外の変換は解決しない。
-    const transformOps = Object.keys(recipe.ops ?? {}).filter((op) => op !== 'supplements');
+    const transformOps = Object.keys(recipe.ops ?? {}).filter((op) => op !== 'supplements' && op !== 'retained');
     if (!recipe.estatParams || (recipe.derived && transformOps.length > 0)) continue;
     const key = recipeKey(recipe.estatParams as LegacyStatParams);
     const keys = byRecipe.get(key) ?? [];
@@ -111,6 +113,31 @@ function filterRows(
   );
 }
 
+async function readMetricRows(metricKey: string, includeJapan: boolean): Promise<StatsSchema[] | null> {
+  const config = METRICS_REGISTRY[metricKey];
+  const { prefecture, japan } = await cachedReadMetric(
+    metricKey,
+    includeJapan
+  );
+  if (!config || !prefecture) return null;
+  return [
+    ...prefecture.rows.map((row) => ({
+      ...row,
+      metricKey,
+      unit: row.unit ?? config.unit,
+    })),
+    ...(japan?.rows ?? []).map((row) => ({
+      areaCode: NATIONAL_AREA_CODE,
+      areaName: '全国',
+      yearCode: row.yearCode,
+      yearName: row.yearName,
+      metricKey,
+      value: row.value,
+      unit: row.unit,
+    })),
+  ];
+}
+
 async function readCompatibleRows(
   areaCode: string | null,
   params: LegacyStatParams
@@ -120,28 +147,8 @@ async function readCompatibleRows(
   // 都道府県の値の中から全国を探して 0 件になり、ランキングの「〇〇の推移」(全国の値と推移のカード) が空だった (2026-10-30)
   const includeJapan = areaCode === null || isNationalAreaCode(areaCode);
   for (const metricKey of candidates) {
-    const config = METRICS_REGISTRY[metricKey];
-    const { prefecture, japan } = await cachedReadMetric(
-      metricKey,
-      includeJapan
-    );
-    if (!config || !prefecture) continue;
-    const rows: StatsSchema[] = [
-      ...prefecture.rows.map((row) => ({
-        ...row,
-        metricKey,
-        unit: row.unit ?? config.unit,
-      })),
-      ...(japan?.rows ?? []).map((row) => ({
-        areaCode: NATIONAL_AREA_CODE,
-        areaName: '全国',
-        yearCode: row.yearCode,
-        yearName: row.yearName,
-        metricKey,
-        value: row.value,
-        unit: row.unit,
-      })),
-    ];
+    const rows = await readMetricRows(metricKey, includeJapan);
+    if (!rows) continue;
     const filtered = filterRows(rows, areaCode, params);
     if (filtered.length > 0) return filtered;
   }
@@ -168,6 +175,24 @@ export async function fetchEstatData(
         params,
       },
       'R2互換データ取得失敗'
+    );
+    return { error: 'データの取得に失敗しました' };
+  }
+}
+
+/** 指標キーを指定した図の値を返す。 */
+export async function fetchMetricData(
+  areaCode: string,
+  metricKey: string
+): Promise<{ data: StatsSchema[] } | { error: string }> {
+  try {
+    const rows = await readMetricRows(metricKey, isNationalAreaCode(areaCode));
+    const data = (rows ?? []).filter((row) => row.areaCode === areaCode);
+    return data.length > 0 ? { data } : { error: 'データが見つかりません' };
+  } catch (error) {
+    logger.warn(
+      { error: error instanceof Error ? error.message : error, areaCode, metricKey },
+      '指標データ取得失敗'
     );
     return { error: 'データの取得に失敗しました' };
   }

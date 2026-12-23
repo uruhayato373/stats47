@@ -53,17 +53,21 @@ declare -a TASKS=(
   #   values は新しい年・item.latestYear は前の年のまま 1 回分ずれる (2026-10-07 に順序を前へ移した)。
   #   入力は分子・分母の app/stats だけで、ranking-items の出力は読まない。
   "calculated-stats|packages/ranking/src/scripts/generate-calculated-stats.ts"
+  # ★ranking-values と ranking-normalized-values は ranking-items より前に置くこと。ranking-items の直後の
+  #   中間 push が app/ranking の値と item.json を一緒に送る。後ろに置くと item.json だけが先に新しい年になり、
+  #   値が届く末尾の push まで該当ページが 500 になる (2026-12-23 に 10 ページで約 70 分)。
+  #   どちらも入力は config と app/stats だけで、item.json は読まない。
+  "ranking-values|packages/ranking/src/scripts/generate-ranking-values.ts"
+  "ranking-normalized-values|packages/ranking/src/scripts/generate-ranking-normalized-values.ts"
   "ranking-items|packages/ranking/src/scripts/generate-ranking-items.ts"
   "item-metadata-refresh|packages/ranking/src/scripts/refresh-item-metadata.ts --apply"
   "master|packages/ranking/src/scripts/export-master-snapshots.ts"
-  "ranking-values|packages/ranking/src/scripts/generate-ranking-values.ts"
   "municipality-ranking|packages/ranking/src/scripts/generate-municipality-ranking.ts --all-published"
   # ★city-databook は municipality-ranking の直後。.local/r2 にこの run で作った市区町村ランキングがあれば
   #   それを、無ければ配信中の版を束ねる (どちらも反映後の R2 と同じ値になる)。
   "city-databook|packages/ranking/src/scripts/generate-city-databooks.ts"
   # ★city-finance-trend は市区町村の財政 5 指標の観測値 (R2 の公開 URL の cities.json) から県ごとの推移を作る
   "city-finance-trend|packages/ranking/src/scripts/generate-city-finance-trend.ts"
-  "ranking-normalized-values|packages/ranking/src/scripts/generate-ranking-normalized-values.ts"
   "item-seo-refresh|packages/ranking/src/scripts/refresh-item-seo.ts --apply"
   "area-profile|packages/area-profile/src/scripts/export-snapshot.ts"
   "blog|apps/web/scripts/export-blog-snapshot.ts"
@@ -142,7 +146,7 @@ for task in "${TASKS[@]}"; do
   # 生成直後に per-key を S3 へ反映し、後続 metadata/master の read-after-write を保証する。
   # この push が不完全なまま master を続けると旧値を再び焼き込むため、失敗時は即停止する。
   if [ "$label" = "ranking-items" ] && [ "$DRY_RUN" = "0" ] && push_allowed; then
-    echo "── ranking-items の per-key item.json を先に push (後続 metadata/master が remote から読むため) ──"
+    echo "── app/ranking の値と item.json を先に push (後続 metadata/master が item.json を remote から読むため) ──"
     if ! npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/ranking; then
       echo "❌ ranking-items の中間 push に失敗。stale item の再取込を防ぐため後続 task を停止します"
       exit 1
