@@ -1,30 +1,21 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "period": {
-    "periodStart": "2026-12-14",
-    "periodEnd": "2026-12-20",
+    "periodStart": "2026-12-15",
+    "periodEnd": "2026-12-21",
     "windowDays": 7
   },
-  "inputHash": "8b7c856599cc5ba944795600aedd1361a20ef4c8a34051988406dcffbc23bd31",
+  "inputHash": "9b6543482af35cc8cf25a5a7b3d707419c691613729887199763ea3fbc3042ed",
   "movements": [
     {
       "keyword": "藤沢市 人口",
       "targetPath": "/municipalities/ranking/japanese-population/14000",
-      "before": 229,
-      "after": 55.666666666666664,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 173.33333333333334
-    },
-    {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/census-population-change-5y/14000",
-      "before": 189,
-      "after": 24.666666666666668,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 164.33333333333334
+      "before": 155,
+      "after": 43,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": 112
     },
     {
       "keyword": "ゴミが多い県ランキング",
@@ -34,6 +25,15 @@
       "beforeImpressions": 1,
       "impressions": 2,
       "change": 82
+    },
+    {
+      "keyword": "藤沢市 人口",
+      "targetPath": "/municipalities/ranking/projected-population-2030-city/14000",
+      "before": 86,
+      "after": 168,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -82
     },
     {
       "keyword": "空き家率",
@@ -63,6 +63,15 @@
       "change": 77
     },
     {
+      "keyword": "藤沢市 人口",
+      "targetPath": "/municipalities/ranking/census-population-change-5y/14000",
+      "before": 103,
+      "after": 28.5,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": 74.5
+    },
+    {
       "keyword": "薬局数",
       "targetPath": "/blog/pharmacy-count-prefecture-ranking",
       "before": 9,
@@ -72,31 +81,22 @@
       "change": -73
     },
     {
-      "keyword": "京都 人口",
-      "targetPath": "/areas/26000/cities/26100",
-      "before": 77,
-      "after": 10,
-      "beforeImpressions": 1,
+      "keyword": "沖縄 最低賃金",
+      "targetPath": "/areas/47000/labor-wages",
+      "before": 5.5,
+      "after": 77,
+      "beforeImpressions": 2,
       "impressions": 1,
-      "change": 67
+      "change": -71.5
     },
     {
-      "keyword": "可住地面積",
-      "targetPath": "/municipalities/ranking/habitable-area",
-      "before": 69,
-      "after": 4,
+      "keyword": "全国学力テスト 満点 割合",
+      "targetPath": "/blog/academic-achievement-test-prefecture-ranking",
+      "before": 7,
+      "after": 78,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 65
-    },
-    {
-      "keyword": "青森市 人口",
-      "targetPath": "/areas/02000/cities/02201",
-      "before": 10,
-      "after": 73,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": -63
+      "change": -71
     }
   ],
   "verdicts": [],
