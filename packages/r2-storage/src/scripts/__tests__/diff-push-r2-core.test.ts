@@ -25,6 +25,8 @@ interface FakeFile {
 const md5 = (s: string) => createHash('md5').update(s).digest('hex');
 const file = (key: string, body: string): FakeFile => ({ key, size: Buffer.byteLength(body), body });
 
+const ranking = (name: string) => `app/ranking/${name}`;
+
 /** R2 の代わり。list・put・head を記録し、put した中身を head で返す */
 function fakeIo(options: {
   remote?: Record<string, string>;
@@ -66,14 +68,14 @@ function run(candidates: FakeFile[], io: DiffPushIo<FakeFile>, flags: DiffPushFl
 describe('(a) R2 の一覧が取れないとき', () => {
   it('全件を送らずに止まる (PUT 0 件)', async () => {
     const { io, puts } = fakeIo({ listFails: true });
-    await expect(run([file('app/ranking/a/values.json', '1')], io)).rejects.toThrow(/--allow-full-upload/);
+    await expect(run([file(ranking('a/values.json'), '1')], io)).rejects.toThrow(/--allow-full-upload/);
     expect(puts).toEqual([]);
   });
 
   it('--allow-full-upload があれば regenerable は照合せずに送る', async () => {
     const { io, puts } = fakeIo({ listFails: true });
-    const result = await run([file('app/ranking/a/values.json', '1')], io, { ...NO_FLAGS, allowFullUpload: true });
-    expect(puts).toEqual(['app/ranking/a/values.json']);
+    const result = await run([file(ranking('a/values.json'), '1')], io, { ...NO_FLAGS, allowFullUpload: true });
+    expect(puts).toEqual([ranking('a/values.json')]);
     expect(result.plan.entries[0].change).toBe('UNKNOWN');
   });
 
@@ -193,12 +195,12 @@ describe('送る順番', () => {
   it('ランキングの値を item.json より先に送る (item だけ新しい年になるとページが 500 になる)', async () => {
     const { io, puts } = fakeIo();
     await run([
-      file('app/ranking/a/item.json', '1'), file('app/ranking/a/values.json', '2'),
-      file('app/geo/x/item.json', '3'), file('app/ranking/b/item.json', '4'), file('app/ranking/b/values.json', '5'),
+      file(ranking('a/item.json'), '1'), file(ranking('a/values.json'), '2'),
+      file('app/geo/x/item.json', '3'), file(ranking('b/item.json'), '4'), file(ranking('b/values.json'), '5'),
     ], io);
     expect(puts).toEqual([
-      'app/ranking/a/values.json', 'app/geo/x/item.json', 'app/ranking/b/values.json',
-      'app/ranking/a/item.json', 'app/ranking/b/item.json',
+      ranking('a/values.json'), 'app/geo/x/item.json', ranking('b/values.json'),
+      ranking('a/item.json'), ranking('b/item.json'),
     ]);
   });
 });
