@@ -128,20 +128,20 @@
   {
     "componentKey": "cmp-econ-gdp-industry",
     "componentType": "stacked-area",
-    "title": "産業別 県内総生産の推移",
+    "title": "産業別 県内総生産の推移（平成23年基準）",
     "componentProps": {
       "estatParams": [
         {
           "statsDataId": "0000010103",
-          "cdCat01": "C1125"
+          "cdCat01": "C1115"
         },
         {
           "statsDataId": "0000010103",
-          "cdCat01": "C1126"
+          "cdCat01": "C1116"
         },
         {
           "statsDataId": "0000010103",
-          "cdCat01": "C1127"
+          "cdCat01": "C1117"
         }
       ],
       "labels": [
@@ -184,11 +184,11 @@
   {
     "componentKey": "cmp-econ-income-percapita",
     "componentType": "line-chart",
-    "title": "1人当たり県民所得の推移",
+    "title": "1人当たり県民所得の推移（平成23年基準）",
     "componentProps": {
       "estatParams": {
-        "statsDataId": "0000010103",
-        "cdCat01": "C122101"
+        "statsDataId": "0000010203",
+        "cdCat01": "#C01311"
       }
     },
     "sourceName": null,

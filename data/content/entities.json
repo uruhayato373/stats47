@@ -3039,6 +3039,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:health-checkup-bmi-25-plus-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:health-checkup-breakfast-skipping-rate",
       "to": "theme:health-checkups",
       "relation": "contains"
@@ -3084,7 +3089,22 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:health-checkup-glucose-medication-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-hba1c-65-plus-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:health-checkup-late-dinner-rate",
+      "to": "theme:health-checkups",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:health-checkup-lipid-medication-rate",
       "to": "theme:health-checkups",
       "relation": "contains"
     },
@@ -5355,6 +5375,11 @@
     },
     {
       "from": "ranking:pharmacy-count-per-100k",
+      "to": "theme:healthcare",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:pharmacy-sunday-opening-registered-per-100k",
       "to": "theme:healthcare",
       "relation": "contains"
     },

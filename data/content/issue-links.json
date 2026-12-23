@@ -27,16 +27,6 @@
       "role": "answers"
     },
     {
-      "issue": "issue:A04",
-      "page": "ranking:dual-income-household-ratio",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:A04",
-      "page": "ranking:total-fertility-rate",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:A05",
       "page": "ranking:nursery-waiting-children-count",
       "role": "evidence"
@@ -192,11 +182,6 @@
       "role": "evidence"
     },
     {
-      "issue": "issue:D04",
-      "page": "ranking:high-school-advancement-rate",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:D05",
       "page": "ranking:dual-income-household-ratio",
       "role": "evidence"
@@ -204,11 +189,6 @@
     {
       "issue": "issue:D06",
       "page": "ranking:gini-coefficient-disposable-income",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:D07",
-      "page": "ranking:laspeyres-index-prefecture",
       "role": "evidence"
     },
     {
@@ -252,21 +232,6 @@
       "role": "evidence"
     },
     {
-      "issue": "issue:E10",
-      "page": "ranking:library-count-per-million",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:E10",
-      "page": "ranking:hobby-participation-rate-reading",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:F01",
-      "page": "ranking:per-taxpayer-taxable-income",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:F02",
       "page": "ranking:physicians-in-medical-facilities",
       "role": "evidence"
@@ -274,11 +239,6 @@
     {
       "issue": "issue:F02",
       "page": "ranking:healthy-life-expectancy-male",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:F04",
-      "page": "ranking:salt-intake-male-age-adjusted",
       "role": "evidence"
     },
     {
@@ -295,11 +255,6 @@
       "issue": "issue:F06",
       "page": "blog:suicide-rate-aging-nexus",
       "role": "answers"
-    },
-    {
-      "issue": "issue:F07",
-      "page": "ranking:specific-health-checkup-participation-rate",
-      "role": "evidence"
     },
     {
       "issue": "issue:F08",
@@ -1480,6 +1435,76 @@
       "issue": "issue:F05-1",
       "page": "ranking:sleep-avg-time-female",
       "role": "evidence"
+    },
+    {
+      "issue": "issue:F01",
+      "page": "blog:per-taxpayer-taxable-income-vs-life-expectancy-at-birth-male",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F03",
+      "page": "blog:general-hospital-bed-count-per-100k-vs-national-medical",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F04",
+      "page": "blog:salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F07",
+      "page": "blog:specific-health-checkup-participation-rate-vs-national",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E04",
+      "page": "blog:elementary-school-children-1-per-vs-academic-achievement",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:A04",
+      "page": "blog:dual-income-household-ratio-vs-total-fertility-rate",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D04",
+      "page": "blog:high-school-advancement-rate-vs-per-capita-prefectural",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D07",
+      "page": "blog:laspeyres-index-prefecture-vs-male-scheduled-earnings",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:B03",
+      "page": "blog:foreign-resident-count-per-100k-vs-census-population-change",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:C04",
+      "page": "blog:vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H10",
+      "page": "blog:new-housing-construction-ratio-vs-census-population-change",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:J12",
+      "page": "blog:wooden-housing-ratio-vs-building-fire-count-per-100",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F14",
+      "page": "blog:per-capita-prefectural-income-h27-vs-specific-health",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E10",
+      "page": "blog:library-count-per-million-vs-hobby-participation-rate",
+      "role": "answers"
     }
   ]
 }

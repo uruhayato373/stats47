@@ -184,81 +184,82 @@
     },
     "P-10": {
       "_delivery": {
-        "artifactDirectory": ".local/data-packs/P-10/v4-20261024-mac-r2",
+        "artifactDirectory": ".local/data-packs/P-10/v5-20261222-boundary-r5",
         "indicatorCount": 230,
         "pptxIndicatorCount": 30,
         "hasXlsx": true,
-        "manifestSha256": "bc28f9f4d5e7b15afaf329ba840c6da30b4ce8895dddeab2862fbc2a30724e3d",
+        "manifestSha256": "2058b375e195dc2fdd82a690a31637b7f28111973c888125c9cb8169fae5b5a1",
         "officeValidation": "verified",
-        "verifiedAt": "2026-10-28",
+        "verifiedAt": "2026-12-22",
         "previewHeader": "道路実延長（高速道路）（km・2023）",
         "labelRevision": "2026-10-12",
-        "_note": "note に添付した v4 (2026-10-24 に Mac で再生成)。添付 ZIP の正本は private R2 note/product-archives/P-10/v4-20261024-mac-r2/5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2.zip (data/products/note-pack-regeneration-2026-10-24.json)。Office は 2026-10-28 に Windows の Microsoft 365 実機で確認 (data/products/note-pack-office-verification-2026-10-28.json)。Mac 版 Office は未確認。",
+        "_note": "note に添付した v5-20261222-boundary-r5 (v4-20261024-mac-r2 の地図の境界・出典・許諾・PowerPoint の図を直した版。作り方と確認は data/products/note-pack-boundary-rebuild-2026-12-22.json)。添付 ZIP の正本は private R2 note/product-archives/P-10/v5-20261222-boundary-r5/e8967c1a6ee9cfa3444b827aefd006746338d8191057a6196ae051678c37a695.zip。manifest は ZIP の実ファイルから作る (replace-pack-attachments.mjs record)。Office は 2026-12-22 に Windows の Microsoft 365 実機で確認。Mac 版 Office は未確認。1 つ前の添付は note/product-archives/P-10/v4-20261024-mac-r2/5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2.zip。",
         "archive": {
           "bucket": "stats47-private",
-          "key": "note/product-archives/P-10/v4-20261024-mac-r2/5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2.zip",
-          "sha256": "5b98130fd8d427d80d6abe38dbbaeed70daf69693b25aed7bbbb7fdd0f004bd2",
-          "bytes": 10713676
+          "key": "note/product-archives/P-10/v5-20261222-boundary-r5/e8967c1a6ee9cfa3444b827aefd006746338d8191057a6196ae051678c37a695.zip",
+          "sha256": "e8967c1a6ee9cfa3444b827aefd006746338d8191057a6196ae051678c37a695",
+          "bytes": 5612125
         }
       }
     },
     "P-11": {
       "_delivery": {
-        "artifactDirectory": ".local/data-packs/P-11/v4-20261024-mac-r2",
+        "artifactDirectory": ".local/data-packs/P-11/v5-20261222-boundary-r5",
         "indicatorCount": 28,
         "pptxIndicatorCount": 28,
         "hasXlsx": false,
-        "manifestSha256": "bc9194703136d08ed3b3b240e215449c9f92e2d3e1e9a36f2dcfd855f8a26355",
+        "manifestSha256": "81ff9503984c6dc9122641af6d4280c40dff36f4cac71aeec11797efc7323917",
         "officeValidation": "verified",
-        "verifiedAt": "2026-10-28",
+        "verifiedAt": "2026-12-22",
         "previewHeader": "総人口（人・2025）",
         "labelRevision": "2026-10-12",
-        "_note": "note に添付した v4 (2026-10-24 に Mac で再生成)。添付 ZIP の正本は private R2 note/product-archives/P-11/v4-20261024-mac-r2/137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548.zip (data/products/note-pack-regeneration-2026-10-24.json)。Office は 2026-10-28 に Windows の Microsoft 365 実機で確認 (data/products/note-pack-office-verification-2026-10-28.json)。Mac 版 Office は未確認。",
+        "_note": "note に添付した v5-20261222-boundary-r5 (v4-20261024-mac-r2 の地図の境界・出典・許諾・PowerPoint の図を直した版。作り方と確認は data/products/note-pack-boundary-rebuild-2026-12-22.json)。添付 ZIP の正本は private R2 note/product-archives/P-11/v5-20261222-boundary-r5/e0d1c64b17715adfbbf0151d2ba95a0e2fc38af85c3e32529c58ba12164d94d3.zip。manifest は ZIP の実ファイルから作る (replace-pack-attachments.mjs record)。Office は 2026-12-22 に Windows の Microsoft 365 実機で確認。Mac 版 Office は未確認。1 つ前の添付は note/product-archives/P-11/v4-20261024-mac-r2/137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548.zip。",
         "archive": {
           "bucket": "stats47-private",
-          "key": "note/product-archives/P-11/v4-20261024-mac-r2/137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548.zip",
-          "sha256": "137691d3b78da404fffeaac837979afbff81fa65426be46f0a58d3db9f497548",
-          "bytes": 9510267
+          "key": "note/product-archives/P-11/v5-20261222-boundary-r5/e0d1c64b17715adfbbf0151d2ba95a0e2fc38af85c3e32529c58ba12164d94d3.zip",
+          "sha256": "e0d1c64b17715adfbbf0151d2ba95a0e2fc38af85c3e32529c58ba12164d94d3",
+          "bytes": 4509085
         }
       }
     },
     "P-12": {
       "_delivery": {
-        "artifactDirectory": ".local/data-packs/P-12/v4-20261024-mac-r2",
+        "artifactDirectory": ".local/data-packs/P-12/v5-20261222-boundary-r5",
         "indicatorCount": 2073,
         "pptxIndicatorCount": 30,
         "hasXlsx": true,
-        "manifestSha256": "7edd2e3427c3ff0124c3060d44c1c20ce24c19b5038a4f49369f683f870ebaac",
+        "manifestSha256": "cd444169fb8df8537cca3a17758448c05cacb84f0da445cbd660d9ea4a4b79f6",
         "officeValidation": "verified",
-        "verifiedAt": "2026-10-28",
+        "verifiedAt": "2026-12-22",
         "previewHeader": "総人口（人・2025）",
         "labelRevision": "2026-10-12",
-        "_note": "note に添付した v4 (2026-10-24 に Mac で再生成)。添付 ZIP の正本は private R2 note/product-archives/P-12/v4-20261024-mac-r2/833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379.zip (data/products/note-pack-regeneration-2026-10-24.json)。Office は 2026-10-28 に Windows の Microsoft 365 実機で確認 (data/products/note-pack-office-verification-2026-10-28.json)。Mac 版 Office は未確認。",
+        "_note": "note に添付した v5-20261222-boundary-r5 (v4-20261024-mac-r2 の地図の境界・出典・許諾・PowerPoint の図を直した版。作り方と確認は data/products/note-pack-boundary-rebuild-2026-12-22.json)。添付 ZIP の正本は private R2 note/product-archives/P-12/v5-20261222-boundary-r5/9a210c31438987e2a4af308d17d5c233af5ad7d5dd8561957beeda737bbcb328.zip。manifest は ZIP の実ファイルから作る (replace-pack-attachments.mjs record)。Office は 2026-12-22 に Windows の Microsoft 365 実機で確認。Mac 版 Office は未確認。1 つ前の添付は note/product-archives/P-12/v4-20261024-mac-r2/833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379.zip。",
         "archive": {
           "bucket": "stats47-private",
-          "key": "note/product-archives/P-12/v4-20261024-mac-r2/833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379.zip",
-          "sha256": "833df0a5e0127f3288029b27a2edc4beee882fdfeffab8ffd92338c50fedd379",
-          "bytes": 20454473
+          "key": "note/product-archives/P-12/v5-20261222-boundary-r5/9a210c31438987e2a4af308d17d5c233af5ad7d5dd8561957beeda737bbcb328.zip",
+          "sha256": "9a210c31438987e2a4af308d17d5c233af5ad7d5dd8561957beeda737bbcb328",
+          "bytes": 15119131
         }
       }
     },
     "P-14": {
       "_delivery": {
-        "artifactDirectory": ".local/data-packs/P-14/v5-20261104-mac-r1",
+        "artifactDirectory": ".local/data-packs/P-14/v5-20261222-boundary-r5",
         "indicatorCount": 832,
         "pptxIndicatorCount": 30,
         "hasXlsx": true,
-        "manifestSha256": "d6517bcc80f3422d552ae6f3b7b8eeae78c15f09cbd00227397095913dce1195",
-        "officeValidation": "owner-pending",
+        "manifestSha256": "919220e3c1eb13c3f675b60c9618d1a0504f12de557808467cd1461db8d4305c",
+        "officeValidation": "verified",
         "previewHeader": "アクセサリー消費支出額（都道府県庁所在市の二人以上世帯の年間アクセサリー消費支出額）（円・2025）",
         "labelRevision": "2026-11-13",
         "archive": {
           "bucket": "stats47-private",
-          "key": "note/product-archives/P-14/v5-20261104-mac-r1/404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d.zip",
-          "sha256": "404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d",
-          "bytes": 13928692
+          "key": "note/product-archives/P-14/v5-20261222-boundary-r5/67f7deba353d9dfd0ae8d0b32bdd8c65efe623f49a9ea20510c6910b46aaa108.zip",
+          "sha256": "67f7deba353d9dfd0ae8d0b32bdd8c65efe623f49a9ea20510c6910b46aaa108",
+          "bytes": 8827282
         },
-        "_note": "2026-11-13に公開noteの所有者ダウンロードからv5 ZIPを復元し、832指標・47行・添付SHAを照合。manifestはその実ファイルから再構成。v4のOffice確認はこのv5へ引き継がない。既存販売添付を置換せず、台帳を実公開版へ同期。"
+        "_note": "note に添付した v5-20261222-boundary-r5 (v5-20261104-mac-r1 の地図の境界・出典・許諾・PowerPoint の図を直した版。作り方と確認は data/products/note-pack-boundary-rebuild-2026-12-22.json)。添付 ZIP の正本は private R2 note/product-archives/P-14/v5-20261222-boundary-r5/67f7deba353d9dfd0ae8d0b32bdd8c65efe623f49a9ea20510c6910b46aaa108.zip。manifest は ZIP の実ファイルから作る (replace-pack-attachments.mjs record)。Office は 2026-12-22 に Windows の Microsoft 365 実機で確認。Mac 版 Office は未確認。1 つ前の添付は note/product-archives/P-14/v5-20261104-mac-r1/404ba562cb62f6da033fdb8715aa0a018524f3730ce3356f51c5d16afc30a08d.zip。",
+        "verifiedAt": "2026-12-22"
       }
     }
   }

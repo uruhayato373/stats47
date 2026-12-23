@@ -259,6 +259,15 @@ export interface DiffPushRunResult<T extends DiffPushFile> {
 }
 
 /**
+ * ランキングの item.json を最後に送る。item.json の latestYear が指す年の値が R2 に無い間、
+ * ランキングページは 500 になるため、値を先に置く。
+ */
+export function orderForPublish<T extends DiffPushFile>(files: readonly T[]): T[] {
+  const isRankingItem = (file: T) => /^app\/ranking\/[^/]+\/item\.json$/.test(file.key);
+  return [...files.filter((file) => !isRankingItem(file)), ...files.filter(isRankingItem)];
+}
+
+/**
  * 一覧 → 判定 → 止め → 送信 → 件数照合 → 読み戻し の順に実行する。
  * 止めに当たったときは 1 件も PUT しない。
  */
@@ -312,7 +321,7 @@ export async function runDiffPush<T extends DiffPushFile>(options: {
   assertNoAuthoritativeOverwrite(plan, flags.allowAuthoritativeOverwrite, options.authoritativeGuard ?? "enforce", log);
 
   for (const e of plan.entries) if (e.change === "UNCHANGED") options.onUnchanged?.(e.file);
-  const targets = plan.entries.filter((e) => e.change !== "UNCHANGED").map((e) => e.file);
+  const targets = orderForPublish(plan.entries.filter((e) => e.change !== "UNCHANGED").map((e) => e.file));
   log(`R2 と中身が同じ（送らない）: ${plan.entries.length - targets.length}`);
   log(`送信する: ${targets.length}`);
   await options.beforeUpload?.(targets);

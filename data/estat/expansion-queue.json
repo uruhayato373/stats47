@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-22T16:53:59.309Z",
+ "generatedAt": "2026-12-23T01:06:46.312Z",
  "doctrine": "検査 (値・年・単位・重複) を通った候補を出す。計測は公開後の追加投資の判断に使う (2026-12-18 に公開の関門を外した)。",
  "summary": {
-  "totalCandidates": 3912,
+  "totalCandidates": 3910,
   "byStatus": {
    "candidate": 891,
-   "generated": 456,
+   "generated": 454,
    "published": 2565
   },
   "addablePending": 20,
   "levelGapPending": 11,
   "excludedByTitle": 56,
-  "withdrawn": 98,
+  "withdrawn": 100,
   "categoryTraffic": {}
  },
  "queue": [
@@ -17738,40 +17738,6 @@
    "category": "population",
    "unit": "分",
    "key": "travel-excluding-commute-avg-time-female-nonworking",
-   "status": "generated",
-   "score": 3,
-   "fine": true,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 0
-  },
-  {
-   "id": "0000010201|#A0410301",
-   "statsDataId": "0000010201",
-   "cdCat01": "#A0410301",
-   "title": "#A0410301_未婚者割合（20～24歳・男）",
-   "subtitleHint": "20～24歳・男",
-   "category": "population",
-   "unit": "％",
-   "key": "ratio-never-married-15-plus-male-age-20-24",
-   "status": "generated",
-   "score": 3,
-   "fine": true,
-   "levelGap": false,
-   "cityMetricKey": null,
-   "gsc": null,
-   "priority": 0
-  },
-  {
-   "id": "0000010201|#A0410302",
-   "statsDataId": "0000010201",
-   "cdCat01": "#A0410302",
-   "title": "#A0410302_未婚者割合（20～24歳・女）",
-   "subtitleHint": "20～24歳・女",
-   "category": "population",
-   "unit": "％",
-   "key": "ratio-never-married-15-plus-female-age-20-24",
    "status": "generated",
    "score": 3,
    "fine": true,
@@ -69673,6 +69639,18 @@
    "key": "job-changer-ratio-formula",
    "reason": "指標 #F04105 の計算式の基礎項目は F420211 (転職者比率) 1 つで、F420211 を同じ回に key job-changer-ratio として載せたため重複 (2026-12-21 に定義ページで確認)",
    "at": "2026-12-20T23:22:47.593Z"
+  },
+  {
+   "id": "0000010201|#A0410301",
+   "key": "ratio-never-married-15-plus-male-age-20-24",
+   "reason": "同じ年齢の未婚者割合を、配偶関係の不詳を除いた計算式の定義で公開済み。#A04103 系の算式は分母に不詳を含み、不詳の多い大都市ほど低く出るため使わない (UNMARRIED-RATIO-DENOMINATOR-01、2026-12-22 に社人研の表と照合)",
+   "at": "2026-12-23T01:06:46.257Z"
+  },
+  {
+   "id": "0000010201|#A0410302",
+   "key": "ratio-never-married-15-plus-female-age-20-24",
+   "reason": "同じ年齢の未婚者割合を、配偶関係の不詳を除いた計算式の定義で公開済み。#A04103 系の算式は分母に不詳を含み、不詳の多い大都市ほど低く出るため使わない (UNMARRIED-RATIO-DENOMINATOR-01、2026-12-22 に社人研の表と照合)",
+   "at": "2026-12-23T01:06:46.285Z"
   }
  ],
  "excluded": [
@@ -70965,6 +70943,22 @@
    "reason": "取り下げ済み: 既存の sex-ratio-total と同じ量 (A192002)。2026-12-20 に重複として取り下げ",
    "against": null,
    "withdrawnAt": "2026-12-20T03:19:51.084Z"
+  },
+  {
+   "id": "0000010201|#A0410301",
+   "title": "#A0410301_未婚者割合（20～24歳・男）",
+   "key": "ratio-never-married-15-plus-male-age-20-24",
+   "reason": "取り下げ済み: 同じ年齢の未婚者割合を、配偶関係の不詳を除いた計算式の定義で公開済み。#A04103 系の算式は分母に不詳を含み、不詳の多い大都市ほど低く出るため使わない (UNMARRIED-RATIO-DENOMINATOR-01、2026-12-22 に社人研の表と照合)",
+   "against": null,
+   "withdrawnAt": "2026-12-23T01:06:46.257Z"
+  },
+  {
+   "id": "0000010201|#A0410302",
+   "title": "#A0410302_未婚者割合（20～24歳・女）",
+   "key": "ratio-never-married-15-plus-female-age-20-24",
+   "reason": "取り下げ済み: 同じ年齢の未婚者割合を、配偶関係の不詳を除いた計算式の定義で公開済み。#A04103 系の算式は分母に不詳を含み、不詳の多い大都市ほど低く出るため使わない (UNMARRIED-RATIO-DENOMINATOR-01、2026-12-22 に社人研の表と照合)",
+   "against": null,
+   "withdrawnAt": "2026-12-23T01:06:46.285Z"
   },
   {
    "id": "0000010201|#A05101",

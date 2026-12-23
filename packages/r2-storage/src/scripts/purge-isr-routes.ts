@@ -23,7 +23,8 @@
  * 既定は dry-run。--build-id 未指定なら「プローブルートのエントリが最も新しい buildId」を
  * 現行ビルドとみなす (デプロイのたびに buildId が変わり、旧 build の残骸が蓄積するため)。
  *
- * 注意: エントリ削除後も (a) regional cache (long-lived: 最大 30 分エッジ再利用)、
+ * 注意: エントリ削除後も (a) regional cache (long-lived: 保持はページの revalidate の秒数 (86400 なら最大 24 時間)、revalidate が無いページは 30 分。
+ *   古い写しが返るたびに裏で R2 の版へ替わる。2026-12-23 に /areas/* で実測)、
  *   (b) Cloudflare CDN (s-maxage=2 + stale-while-revalidate) の順に伝播待ちがある。
  *   即時反映が要る場合は CDN パージ (purge-cache.ts、CLOUDFLARE_API_TOKEN が要る = CI) を併用する。
  */
@@ -181,7 +182,7 @@ async function main() {
   if (!APPLY) console.log("--apply で実際に削除します");
   else
     console.log(
-      "次アクセスで R2 から再レンダリングされます (regional cache 最大 30 分 + CDN の SWR 伝播待ちあり)",
+      "次アクセスで R2 から再レンダリングされます (regional cache は revalidate の秒数 (無ければ 30 分) まで古い版を返しうる。?z=<乱数> で新しい版を確かめてから CDN を消し直す)",
     );
   if (failed.length) process.exit(1);
 }
