@@ -13,7 +13,7 @@
  *     段階の側に厳しい比べ方にしてあり、これを上回れば次の段階へ進める。下回れば止めて、sitemap から外すかを決める。
  */
 
-import { PREFECTURE_COUNT } from "../../../area/mirror/prefectures.cjs";
+import { PREFECTURE_COUNT, to2DigitPrefCode } from "../../../area/mirror/prefectures.cjs";
 
 /** 出してから判定するまでの日数。GSC の写しは 28 日の集計なので、その窓が丸ごと出した後に入るまで待つ */
 export const JUDGE_AFTER_DAYS = 28;
@@ -124,7 +124,7 @@ export function groupMissingPrefectures(valuesByKey, { prefCodes, min }) {
   for (const [key, rows] of [...valuesByKey].sort(([a], [b]) => (a < b ? -1 : 1))) {
     const counts = new Map();
     for (const row of rows) counts.set(row.prefectureCode, (counts.get(row.prefectureCode) ?? 0) + 1);
-    const missing = prefCodes.filter((code) => (counts.get(code) ?? 0) < min).map((code) => code.slice(0, 2));
+    const missing = prefCodes.filter((code) => (counts.get(code) ?? 0) < min).map((code) => to2DigitPrefCode(code));
     if (missing.length === 0) continue;
     const id = missing.join(",");
     if (!groups.has(id)) groups.set(id, { prefectures: missing, keys: [] });

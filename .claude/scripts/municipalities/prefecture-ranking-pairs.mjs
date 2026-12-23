@@ -14,11 +14,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { datasetPath } from "../../../config/datasets.mjs";
-import { PREFECTURE_COUNT } from "../../../packages/area/mirror/prefectures.cjs";
+import { PREFECTURE_COUNT, PREF_AREA_CODES } from "../../../packages/area/mirror/prefectures.cjs";
+import { R2_PUBLIC_ORIGIN } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { groupMissingPrefectures } from "../../../packages/ops/src/ranking/municipality-prefecture-waves.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
-const BASE_URL = "https://storage.stats47.jp/app/municipalities/ranking";
+const BASE_URL = `${R2_PUBLIC_ORIGIN}/app/municipalities/ranking`;
 const CONCURRENCY = 24;
 
 const args = process.argv.slice(2);
@@ -26,7 +27,7 @@ const localDir = args.includes("--local") ? args[args.indexOf("--local") + 1] : 
 const ledgerPath = path.join(PROJECT_ROOT, datasetPath("municipalities.prefecture-ranking"));
 const ledger = JSON.parse(fs.readFileSync(ledgerPath, "utf8"));
 const keys = ledger.waves.flatMap((wave) => wave.keys);
-const prefCodes = Array.from({ length: PREFECTURE_COUNT }, (_, i) => `${String(i + 1).padStart(2, "0")}000`);
+const prefCodes = PREF_AREA_CODES;
 
 async function readRows(key) {
   const local = localDir && path.join(localDir, `${key}.json`);

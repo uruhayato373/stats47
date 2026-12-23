@@ -30,7 +30,7 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { PREF_AREA_CODES } from "../../../../packages/area/mirror/prefectures.cjs";
+import { PREF_AREA_CODES, to2DigitPrefCode } from "../../../../packages/area/mirror/prefectures.cjs";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 
 /**
@@ -324,7 +324,7 @@ export function lintInternalLinks(content, opts = {}) {
       } else if (prefCode !== undefined && (!sets.areaCodes.has(prefCode) || rest.length)) {
         broken++;
         blockers.push(`リンク切れ (404): ${link.href} — 都道府県コード (01000-47000) の県別ページではない (${where})`);
-      } else if (prefCode !== undefined && sets.municipalityPrefectureMissing.get(rankingKey)?.has(prefCode.slice(0, 2))) {
+      } else if (prefCode !== undefined && sets.municipalityPrefectureMissing.get(rankingKey)?.has(to2DigitPrefCode(prefCode))) {
         broken++;
         blockers.push(`リンク切れ (410): ${link.href} — 値のある自治体が少なく県別ページが無い県 (${where})`);
       }

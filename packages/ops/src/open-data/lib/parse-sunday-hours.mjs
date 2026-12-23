@@ -8,6 +8,7 @@
 import assert from 'node:assert/strict';
 import { parse } from 'csv-parse';
 import unzipper from 'unzipper';
+import { isPrefectureAreaCode, to5DigitPrefCode } from '../../../../area/mirror/prefectures.cjs';
 
 const DAYS = ['月', '火', '水', '木', '金', '土', '日', '祝'];
 const EMPTY_TIME = new Set(['', '00:00']);
@@ -32,7 +33,7 @@ export async function countSundayRegistered({ facilityZip, hoursZip }) {
   await eachRecord(facilityZip, /facility_info.*\.csv$/, (r) => {
     if (!checked) requireColumns(r, ['ID', '都道府県コード', '毎週決まった曜日に休診（日）'], 'facility');
     checked = true;
-    assert.match(r['都道府県コード'], /^(0[1-9]|[1-3]\d|4[0-7])$/, `facility ${r.ID}: prefecture code`);
+    assert.ok(/^\d{2}$/.test(r['都道府県コード']) && isPrefectureAreaCode(to5DigitPrefCode(r['都道府県コード'])), `facility ${r.ID}: prefecture code`);
     assert.ok(!prefOf.has(r.ID), `facility ${r.ID}: duplicate ID`);
     prefOf.set(r.ID, r['都道府県コード']);
     // 定義書: 0=休診, 1=診療

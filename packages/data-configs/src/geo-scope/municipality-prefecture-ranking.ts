@@ -1,3 +1,5 @@
+import { to2DigitPrefCode } from '@stats47/area/area-code';
+
 import data from '../../../../data/municipalities/catalog/prefecture-ranking.json';
 
 /**
@@ -32,6 +34,6 @@ const MISSING_PREFECTURES: ReadonlyMap<string, ReadonlySet<string>> = new Map(
 export function isMunicipalityPrefectureRankingPage(rankingKey: string, prefCode: string): boolean {
   return (
     MUNICIPALITY_PREFECTURE_RANKING_KEYS.has(rankingKey) &&
-    !MISSING_PREFECTURES.get(rankingKey)?.has(prefCode.slice(0, 2))
+    !MISSING_PREFECTURES.get(rankingKey)?.has(to2DigitPrefCode(prefCode))
   );
 }

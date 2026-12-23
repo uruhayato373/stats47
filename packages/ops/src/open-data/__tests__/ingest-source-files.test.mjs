@@ -172,9 +172,9 @@ test('学校保健統計: 見出しで列を選び、「-」は 0・「X」は�
   });
   const sheetTitle = /^111歳\(1\)計$/;
   const eyesight = readSchoolHealthTable(workbook, { sheetTitle, columns: [/^裸眼視力\/計$/], occurrence: 1 });
-  assert.deepEqual([eyesight.national, ...eyesight.prefectures.slice(0, 2)], [50, null, 50]);
+  assert.deepEqual([eyesight.national, eyesight.prefectures[0], eyesight.prefectures[1]], [50, null, 50]);
   const asthma = readSchoolHealthTable(workbook, { sheetTitle, columns: [/ぜん息$/] });
-  assert.deepEqual(asthma.prefectures.slice(0, 2), [3.5, 0]);
+  assert.deepEqual([asthma.prefectures[0], asthma.prefectures[1]], [3.5, 0]);
   assert.throws(() => readSchoolHealthTable(workbook, { sheetTitle, columns: [/^裸眼視力/] }), /matched 2 columns/);
   sheet.getCell(8, 1).value = '岩手県';
   assert.throws(() => readSchoolHealthTable(workbook, { sheetTitle, columns: [/ぜん息$/] }), /row order/);

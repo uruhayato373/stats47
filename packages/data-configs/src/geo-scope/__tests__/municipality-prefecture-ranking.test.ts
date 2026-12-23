@@ -1,3 +1,5 @@
+import { PREFECTURE_AREA_CODES } from '@stats47/area';
+import { to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area/area-code';
 import { describe, expect, it } from 'vitest';
 
 import {
@@ -44,9 +46,9 @@ describe('県名×市区町村ランキングの対象指標', () => {
   it('値の少ない県だけページを作らず、同じ指標のほかの県は作る', () => {
     const group = ledger.missingPrefectures[0];
     const [key] = group.keys;
-    const present = Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(2, '0')).find((code) => !group.prefectures.includes(code));
-    expect(isMunicipalityPrefectureRankingPage(key, `${group.prefectures[0]}000`)).toBe(false);
-    expect(isMunicipalityPrefectureRankingPage(key, `${present}000`)).toBe(true);
+    const present = [...PREFECTURE_AREA_CODES].find((code) => !group.prefectures.includes(to2DigitPrefCode(code))) ?? '';
+    expect(isMunicipalityPrefectureRankingPage(key, to5DigitPrefCode(group.prefectures[0]))).toBe(false);
+    expect(isMunicipalityPrefectureRankingPage(key, present)).toBe(true);
     expect(isMunicipalityPrefectureRankingPage('not-a-metric', '23000')).toBe(false);
   });
 

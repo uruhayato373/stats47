@@ -522,10 +522,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "national-treasure-count",
-        "title": "国宝の件数",
-        "readerLabel": "国宝の件数",
-        "subtitle": "美術工芸品と建造物"
+        "rankingKey": "historic-site-scenic-natural-monument-count",
+        "title": "史跡・名勝・天然記念物の件数",
+        "readerLabel": "史跡・名勝・天然記念物の件数",
+        "subtitle": "国指定・特別を含む"
       },
       {
         "rankingKey": "important-cultural-property-count",
@@ -534,10 +534,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "国宝を含む・美術工芸品と建造物"
       },
       {
-        "rankingKey": "historic-site-scenic-natural-monument-count",
-        "title": "史跡・名勝・天然記念物の件数",
-        "readerLabel": "史跡・名勝・天然記念物の件数",
-        "subtitle": "国指定・特別を含む"
+        "rankingKey": "national-treasure-count",
+        "title": "国宝の件数",
+        "readerLabel": "国宝の件数",
+        "subtitle": "美術工芸品と建造物"
       }
     ]
   },
@@ -545,16 +545,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "safetyenvironment",
     "representatives": [
       {
-        "rankingKey": "domestic-violence-consultations",
-        "title": "配偶者暴力相談支援センターの相談件数",
-        "readerLabel": "配偶者暴力相談支援センターの相談件数",
-        "subtitle": "年度間"
-      },
-      {
         "rankingKey": "domestic-violence-consultations-per-100k",
         "title": "配偶者暴力相談支援センターの相談件数",
         "readerLabel": "配偶者暴力相談支援センターの相談件数",
         "subtitle": "人口10万人当たり"
+      },
+      {
+        "rankingKey": "domestic-violence-consultations",
+        "title": "配偶者暴力相談支援センターの相談件数",
+        "readerLabel": "配偶者暴力相談支援センターの相談件数",
+        "subtitle": "年度間"
       }
     ]
   },
@@ -1613,11 +1613,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "administrativefinancial",
     "representatives": [
       {
-        "rankingKey": "municipality-count",
-        "title": "市町村数",
-        "readerLabel": "市町村数"
-      },
-      {
         "rankingKey": "town-and-village-count",
         "title": "町村数",
         "readerLabel": "町村数"
@@ -1626,6 +1621,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "city-and-ward-count",
         "title": "市区数",
         "readerLabel": "市区数"
+      },
+      {
+        "rankingKey": "municipality-count",
+        "title": "市町村数",
+        "readerLabel": "市町村数"
       }
     ]
   },
@@ -2099,9 +2099,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "tourism",
     "representatives": [
       {
-        "rankingKey": "onsen-source-count",
-        "title": "温泉の源泉総数",
-        "readerLabel": "温泉の源泉総数"
+        "rankingKey": "onsen-annual-overnight-guest-count",
+        "title": "温泉地の年度延宿泊利用人員",
+        "readerLabel": "温泉地の年度延宿泊利用人員"
       },
       {
         "rankingKey": "onsen-flow-rate",
@@ -2109,9 +2109,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "温泉の湧出量"
       },
       {
-        "rankingKey": "onsen-spring-area-count",
-        "title": "温泉地数",
-        "readerLabel": "温泉地数"
+        "rankingKey": "onsen-source-count",
+        "title": "温泉の源泉総数",
+        "readerLabel": "温泉の源泉総数"
       }
     ]
   },
@@ -2526,21 +2526,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "shrine-count",
-        "title": "神社数",
-        "readerLabel": "神社数",
-        "subtitle": "宗教法人"
-      },
-      {
-        "rankingKey": "temple-count",
-        "title": "寺院数",
-        "readerLabel": "寺院数",
-        "subtitle": "宗教法人"
-      },
-      {
         "rankingKey": "christian-believers-count",
         "title": "キリスト教系信者数",
         "readerLabel": "キリスト教系信者数"
+      },
+      {
+        "rankingKey": "buddhist-believers-count",
+        "title": "仏教系信者数",
+        "readerLabel": "仏教系信者数"
+      },
+      {
+        "rankingKey": "shinto-believers-count",
+        "title": "神道系信者数",
+        "readerLabel": "神道系信者数"
       }
     ]
   },

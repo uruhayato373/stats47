@@ -5,6 +5,8 @@
 // 残りの約 19 万件に理由が無かった。表ごとの判断を手で書ける数ではないので、規則で決まる分は規則に任せ、
 // 県・市区町村を比べられる最新の表だけを人の判断に残す。
 
+import { PREFECTURE_COUNT } from "../../../area/mirror/prefectures.cjs";
+
 /** 最新の年がこれより前の表は、いまの姿を比べる指標にしない */
 export const CURRENT_SINCE_YEAR = 2020;
 
@@ -50,7 +52,6 @@ export function latestYear(row, meta) {
   return Math.max(0, ...fromSurvey, ...fromMeta) || yearInName(row.sn);
 }
 
-const PREFECTURE_COUNT = 47;
 /** getMetaInfo の軸に含まれる代表 5 県 (北海道・青森・東京・大阪・沖縄) の数。県庁所在市の軸は北海道と沖縄を持たない */
 const PROBE_PREFECTURES = 5;
 

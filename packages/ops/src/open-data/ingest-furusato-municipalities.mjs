@@ -16,7 +16,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { to2DigitPrefCode } from '../../../area/mirror/prefectures.cjs';
+import { isPrefectureAreaCode, to2DigitPrefCode } from '../../../area/mirror/prefectures.cjs';
 import { statsR2Key } from '../../../r2-storage/mirror/r2-keys.mjs';
 import { resolveMetricRecipe } from '../data/lib/stats-values-writer.mjs';
 import { assignRanks } from './ingest-local-finance-years.mjs';
@@ -59,7 +59,7 @@ export function readReceipts(sheet) {
   for (let r = RECEIPTS.firstRow; r <= sheet.rowCount; r += 1) {
     const row = sheet.getRow(r);
     const areaCode = areaCodeOf(cell(row, 1));
-    if (areaCode.endsWith('000')) continue;
+    if (isPrefectureAreaCode(areaCode)) continue;
     const key = `${cell(row, 2)}|${cell(row, 3)}`;
     assert.ok(!result.has(key), `市区町村が重複: ${key}`);
     result.set(key, { areaCode, yen: amount(cell(row, RECEIPTS.amountColumn), key) });

@@ -20,7 +20,7 @@ import unzipper from 'unzipper';
 import JSZip from 'jszip';
 import { require as requireTs } from 'tsx/cjs/api';
 import { datasetDir, datasetPath } from '../../../../config/datasets.mjs';
-import { PREFECTURES } from '../../../area/mirror/prefectures.cjs';
+import { PREFECTURES, PREFECTURE_COUNT, to2DigitPrefCode } from '../../../area/mirror/prefectures.cjs';
 import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../r2-storage/mirror/r2-keys.mjs';
 import { writeStatsValues } from '../data/lib/stats-values-writer.mjs';
 import { archiveMemberOf, extractQuestion } from '../themes/ingest-ndb-questionnaire.mjs';
@@ -114,7 +114,7 @@ export const FILES = {
   ndb: [{ url: 'https://www.mhlw.go.jp/content/12400000/001711941.zip', sha256: '95efcf4dc8500954960547e78f195216297d2255aff7d89b401c2f321b0fff69' }],
   jma: [{ snapshot: ['jma-normals-1991-2020', '1991-2020'], match: /normal_surface\.zip$/ }],
   nier: PREFECTURES.flatMap((p) => ['p', 'm'].map((level) => ({
-    snapshot: ['nier-gakuryoku-lifestyle', '2025'], match: new RegExp(`/${p.prefCode.slice(0, 2)}${level}_25a\\.xlsx$`),
+    snapshot: ['nier-gakuryoku-lifestyle', '2025'], match: new RegExp(`/${to2DigitPrefCode(p.prefCode)}${level}_25a\\.xlsx$`),
   }))),
 };
 
@@ -149,7 +149,7 @@ const readBook = async (file) => {
 
 const byPrefecture = (year, values) => PREFECTURES.map((p, i) => ({ areaName: p.prefName, yearCode: year, value: values(p, i) }));
 const only = (map, label) => (p) => {
-  const value = map.get(p.prefCode.slice(0, 2));
+  const value = map.get(to2DigitPrefCode(p.prefCode));
   assert.ok(value, `${label}: ${p.prefName} missing`);
   return value;
 };
@@ -238,7 +238,7 @@ const BUILDERS = {
     const counts = await countShurakuHospitalAccess([file(0), file(1)]);
     const totals = await readShurakuPrefectureTotals(file(2));
     const pref = PREFECTURES.map(only(counts, 'shuraku'));
-    PREFECTURES.forEach((p, i) => assert.equal(pref[i].total, totals.get(p.prefCode.slice(0, 2)), `shuraku ${p.prefName}: settlements differ from SA7012`));
+    PREFECTURES.forEach((p, i) => assert.equal(pref[i].total, totals.get(to2DigitPrefCode(p.prefCode)), `shuraku ${p.prefName}: settlements differ from SA7012`));
     const rows = byPrefecture('2025', (_, i) => round((pref[i].over30 / pref[i].total) * 100));
     const shares = pref.map((c) => c.unmeasurable / c.total);
     return { series: { 'rural-settlement-hospital-transit-30min-share': rows }, checks: {
@@ -330,7 +330,7 @@ const BUILDERS = {
       const sheets = [];
       for (const p of PREFECTURES) {
         const workbook = new ExcelJS.Workbook();
-        await workbook.xlsx.readFile(path.join(srcDir, 'nier', `${p.prefCode.slice(0, 2)}${level}_25a.xlsx`));
+        await workbook.xlsx.readFile(path.join(srcDir, 'nier', `${to2DigitPrefCode(p.prefCode)}${level}_25a.xlsx`));
         sheets.push(workbook.worksheets[0]);
       }
       for (const [topic, suffix] of [['bullying', 'bullying-disapproval-rate'], ['consult', 'consult-adults-rate']]) {
@@ -541,13 +541,13 @@ export function assertSources(srcDir, groups, root = ROOT) {
 }
 
 /** 指標定義と組み立てた行が合うこと (年の範囲・県の数・公開前の指標であること以外は問わない)。 */
-export function assertRows(config, rows, minPrefectures = 47) {
+export function assertRows(config, rows, minPrefectures = PREFECTURE_COUNT) {
   const years = [...new Set(rows.map((r) => r.yearCode))].sort();
   assert.equal(config.source.kind, 'external', `${config.key}: source`);
   assert.deepEqual([Number(years[0]), Number(years.at(-1))], [config.years.from, config.years.to], `${config.key}: years`);
   for (const year of years) {
     const count = new Set(rows.filter((r) => r.yearCode === year).map((r) => r.areaName)).size;
-    assert.ok(count >= minPrefectures, `${config.key} ${year}: ${count} prefectures (expected ${minPrefectures === 47 ? '47 prefectures' : `at least ${minPrefectures}`})`);
+    assert.ok(count >= minPrefectures, `${config.key} ${year}: ${count} prefectures (expected ${minPrefectures === PREFECTURE_COUNT ? '47 prefectures' : `at least ${minPrefectures}`})`);
   }
   for (const r of rows) assert.ok(Number.isFinite(r.value) && r.value >= 0, `${config.key} ${r.areaName} ${r.yearCode}: value ${r.value}`);
 }
