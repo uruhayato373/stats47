@@ -93,8 +93,9 @@ export function TrendChart({
   areaSeries,
   referenceSeries,
   lineColor = 'hsl(var(--chart-1))',
-  formatYear = (year) => `${year}年`,
+  formatYear = (year) => `${year}年${projectedAfterYear !== undefined && year > projectedAfterYear ? '（推計）' : ''}`,
   tooltipItems,
+  projectedAfterYear,
 }: {
   points: ChartPoint[];
   /** 縦軸の範囲の決まり (既定は最小〜最大) */
@@ -114,6 +115,8 @@ export function TrendChart({
   lineColor?: string;
   formatYear?: (year: number) => string;
   tooltipItems?: (point: ChartPoint) => TooltipSeriesItem[];
+  /** この年より後の点は将来の推計。線を破線にし、ツールチップの年に「推計」と添える */
+  projectedAfterYear?: number;
 }) {
   const isBare = axis === 'none';
   const look = isBare ? BARE_LOOK : PLOT_LOOK;
@@ -189,11 +192,17 @@ export function TrendChart({
   const xAt = ({ year }: ChartPoint) => x(isBare ? data.findIndex((point) => point.year === year) : year);
   // axis="none" は点を越えない曲線 (年と年の間に実際より高い山・低い谷を描かない。2026-11-03)
   const curve = isBare ? curveMonotoneX : curveLinear;
-  const path = line<ChartPoint>()
+  const drawLine = line<ChartPoint>()
     .defined((point) => typeof point.value === "number" && Number.isFinite(point.value))
     .x(xAt)
     .y((point) => y(point.value))
-    .curve(curve)(data);
+    .curve(curve);
+  const isProjected = (point: ChartPoint) => projectedAfterYear !== undefined && point.year > projectedAfterYear;
+  const path = drawLine(data.filter((point) => !isProjected(point)));
+  // 破線は最後の実績の点から始める (実績と推計の間に切れ目を作らない)
+  const projectedPath = data.some(isProjected)
+    ? drawLine(data.filter((point, index) => isProjected(point) || (data[index + 1] !== undefined && isProjected(data[index + 1]!))))
+    : null;
   const softFillPath = isBare
     ? area<ChartPoint>()
         .defined((point) => Number.isFinite(point.value))
@@ -341,6 +350,8 @@ export function TrendChart({
         clipPath={`url(#${clipId})`}
         data-series="line"
       />
+      {projectedPath && <path d={projectedPath} fill="none" stroke={lineColor} strokeWidth={look.lineWidth}
+        strokeDasharray="5 4" clipPath={`url(#${clipId})`} data-series="line-projected" />}
       {outside.map((point) => (
         <text
           key={`${point.label}-${point.year}`}
