@@ -165,22 +165,12 @@
   {
     "componentKey": "cmp-labor-unemployment",
     "componentType": "line-chart",
-    "title": "完全失業率の推移（男女別）",
+    "title": "完全失業率の推移",
     "componentProps": {
-      "estatParams": [
-        {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0130101"
-        },
-        {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F0130102"
-        }
-      ],
-      "labels": [
-        "男",
-        "女"
-      ]
+      "estatParams": {
+        "statsDataId": "0000010206",
+        "cdCat01": "#F01301"
+      }
     },
     "sourceName": null,
     "sourceLink": null,
@@ -262,17 +252,15 @@
         "software-engineer-annual-income",
         "nurse-annual-income",
         "care-worker-annual-income",
-        "nursery-teacher-annual-income",
-        "cleaning-worker-annual-income"
+        "nursery-teacher-annual-income"
       ],
-      "chartType": "bar-chart",
+      "chartType": "grouped",
       "labels": [
         "医師",
         "SE",
         "看護師",
         "介護職員",
-        "保育士",
-        "清掃・廃棄物"
+        "保育士"
       ],
       "yAxisConfig": {
         "mode": "sync"

@@ -3,8 +3,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { StatTileDashboard } from '../StatTileDashboard';
 
-const { fetchEstatData } = vi.hoisted(() => ({ fetchEstatData: vi.fn() }));
-vi.mock('../../../services', () => ({ fetchEstatData }));
+const { fetchEstatData, fetchMetricData } = vi.hoisted(() => ({ fetchEstatData: vi.fn(), fetchMetricData: vi.fn() }));
+vi.mock('../../../services', () => ({ fetchEstatData, fetchMetricData }));
 
 const row = (yearCode: string, value: number | null, unit = '') => ({
   areaCode: '13000', areaName: '東京都', metricKey: 'm', yearCode, yearName: `${yearCode}年`, value, unit,
@@ -35,6 +35,13 @@ describe('StatTileDashboard (componentType kpi-card)', () => {
     expect(container.querySelector('dd')!.textContent).toBe('1,234館+23.4%');
     expect(screen.getByText('人口100万人当たり')).toBeInTheDocument();
     expect(screen.getByText('2024年')).toBeInTheDocument();
+  });
+
+  it('指標キーだけの設定は、その指標の値を描く (看護師の平均年収などの計算指標)', async () => {
+    fetchMetricData.mockResolvedValue({ data: [row('2023', 522.83, '万円')] });
+    await renderTile('看護師の平均年収', { rankingKeys: ['nurse-annual-income'] });
+    expect(fetchMetricData).toHaveBeenCalledWith('13000', 'nurse-annual-income');
+    expect(screen.getByText('2023年')).toBeInTheDocument();
   });
 
   it('取得の失敗と設定の欠けは、タイルではなく共通のエラー表示にする', async () => {

@@ -143,7 +143,9 @@ export interface StatsTableRow {
  */
 export type DashboardConfigMap = {
   "kpi-card": {
-    estatParams: GetStatsDataParams;
+    estatParams?: GetStatsDataParams;
+    /** 指標キーで指定するとき。先頭の 1 件を表示する (e-Stat の番号 1 つで引けない計算指標に使う) */
+    rankingKeys?: string[];
     unit?: string;
   };
   "line-chart": {

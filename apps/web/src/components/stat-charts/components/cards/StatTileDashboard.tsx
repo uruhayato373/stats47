@@ -8,7 +8,7 @@ import { ChartErrorState } from "@/components/charts/ChartState";
 import { StatTile } from "@/components/surface";
 
 import { toStatTileData } from "../../adapters";
-import { fetchEstatData } from "../../services";
+import { fetchEstatData, fetchMetricData } from "../../services";
 import { parseTitle } from "../../utils/parseTitle";
 
 import type { DashboardItemProps } from "../../types";
@@ -25,13 +25,15 @@ const TREND = {
  */
 export async function StatTileDashboard({ common, config }: DashboardItemProps<"kpi-card">) {
   const { title, area } = common;
-  const { estatParams, unit: initialUnit } = config;
+  const { estatParams, rankingKeys, unit: initialUnit } = config;
+  const metricKey = rankingKeys?.[0];
 
-  if (!estatParams) {
+  if (!estatParams && !metricKey) {
     return <ChartErrorState title={title} message="設定エラー: APIパラメータがありません" />;
   }
 
-  const result = await fetchEstatData(area.areaCode, estatParams).catch((error: unknown) => {
+  const request = estatParams ? fetchEstatData(area.areaCode, estatParams) : fetchMetricData(area.areaCode, metricKey ?? "");
+  const result = await request.catch((error: unknown) => {
     logger.error({ error }, "StatTileDashboardのデータ取得に失敗しました");
     return { error: "データの取得に失敗しました" };
   });

@@ -58,6 +58,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 残り (リリース後): ① deploy-workers の ingest-changed-metrics が12本の値を入れ替えたことを確かめる ② 記事3本を新しい値で書き直す。unmarried-rate-40years-crisis は『2005年から頭打ち』『大都市のほうが低い』という結論ごと誤り (正しくは2025年まで上昇、東京都が1位)。beef-unmarried-ratio と beef-consumption-quantity-vs-unmarried-ratio-male-45-49 は相関が−0.71から−0.41 (2020年)・−0.47 (2025年) に弱まり、順位も変わる。marriage-unmarried-crisis は15歳以上の別の指標なので影響なし ③ 12本の AI 解説と、相関の一覧を作り直す。
 - **観測 (2026-12-22)** 2026-12-22: 離別者割合 (divorced-ratio-*) 4本と死別者割合 (widowed-ratio-*-60plus) 2本も同じ算式で、分母に不詳が残る。東京都の順位は2005年から2020年まで47位のままで、値への影響の大きさは未確認。
 - **観測 (2026-12-23)** 2026-12-23 本番へ反映 (PR #1481・deploy run 51194575591・取り込み run 51198806800)。app/stats の値は 2025 年まで入ったが、app/ranking の values.json より先に item.json が 2025 年になり、作り直しが終わるまで 10 ページが 500 になった (load-ranking-page-model.ts の公表年の値なしの例外)。次: 年を増やす取り込みでは values を item より先に書く。あわせて人口の比較ページが旧パラメータから指標を引けず 500 になり、fetchEstatData の MOVED_RECIPES で直した
+- **観測 (2026-12-23)** 2026-12-23 取り込みの書き込み順を直した (develop)。run.sh は ranking-values と ranking-normalized-values を ranking-items より前に作り、diff-push-r2 は app/ranking の item.json を最後に送る。相関の一覧は 02:21Z に作り直し済み。残り: 記事3本と12本の解説。解説は2020年の古い値のまま
 
 ### [BLOG-GROWTH-2026-01] 審査済み原稿の公開・年の更新・新しい記事・解説・統合を、フェーズに分けて1月末までに進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
@@ -80,6 +81,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 製造業の3本 (manufacturing-aichi-dominance / manufacturing-productivity / manufacturing-labor-productivity-pref) は内容が重なり、大分県の1人当たり出荷額が 8,547万円 (2023年の公式指標) と 8,738万円 (2024年の計算値) の2通りで出る。統合候補に加える。着工新設住宅比率 (new-housing-construction-ratio) は分母の説明が指標の定義に無い
 - **観測 (2026-12-22)** 2026-12-22 公開後にやること: 問いから書いた14本を data/content/issue-links.json に answers で足す (公開してページの台帳に載る前に足すと check-datasets が参照切れで落ちる)。対応は topic-queue.json の topicKey が issue- で始まる行の evidence.issue と published_slug。足すと型は論文型に変わる。問い L03 (老後に車なしで暮らせる町) の答えは今 geo:population-public-facility-access (役場・集会所への距離) で、公開後に blog:geo-car-free-elderly へ替えるかを決める
 - **観測 (2026-12-23)** 2026-12-23 オーナーの指示 (他セッションの変更も含めてすべて反映) で、記事67本 (新規34・更新33) を blog-auto-publish run 51179585023、解説195件を publish-ai-content の6回の run で R2 へ公開した (送り箱の残り0)。1回目の run 51175051706 は household-income-tokyo-okinawa の見出しが長く画像生成で停止し、短い見出しを足してやり直した。新規の URL は main のデプロイ後に開く。残り: issue-links への14本の追加・28日観測の登録・P4・P5
+- **観測 (2026-12-23)** 2026-12-23 問いから書いた14本を issue-links.json に answers で足した (導出できる根拠9件は外した)。問い L03 の答えを blog:geo-car-free-elderly へ替えるかは未決
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1482,6 +1484,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 本文の機械検査 STATS_TABLE_UNVERIFIED が、e-Gov の法令 URL の番号 (laws.e-gov.go.jp/law/333CO0000000189) の数字10桁を統計表 ID と取り違えて止める。geo-school-distance-children は法令へのリンクを外して回避した。URL の中の番号を対象から外す
 - **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
 - **観測 (2026-12-23)** 2026-12-23 地域の比較ページ (/category/<分野>/compare) の図のうち、停止済み・未登録の指標を旧パラメータで指すものがエラー表示になる: 経済 cmp-econ-gdp-industry・cmp-econ-income-percapita、雇用 cmp-labor-unemployment、エネルギー cmp-energy-water、農林水産 cmp-agri-output・cmp-agri-workers、鉱工業 cmp-mining-gdp・cmp-mining-sales・cmp-mining-land-price・cmp-mining-net-value。1 枚の失敗でページ全体が 500 になっていた点は CompareGridLayout で直した。次: apps/web/scripts/data/page-components/area-category/ の図を今の指標へ付け替えるか外す
+- **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (develop。本番は次の反映と、page-components の sync-snapshots が要る)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
