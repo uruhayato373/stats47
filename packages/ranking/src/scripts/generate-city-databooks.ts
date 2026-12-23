@@ -18,11 +18,20 @@ import {
 } from '@stats47/data-configs/geo-scope';
 
 import { buildCityDatabooks, buildWardBreakdowns } from '../municipalities/build-city-databooks';
+import { buildCityIndustryLeaders, buildCityProfiles } from '../municipalities/build-city-profile';
 import { cityDatabookKeyPath } from '../types/city-databook';
+import {
+  CITY_INDUSTRY_LEADERS_KEY_PATH,
+  CITY_INDUSTRY_METRICS,
+  CITY_INDUSTRY_TOTAL_METRIC_KEY,
+  CITY_POPULATION_PROJECTION_METRICS,
+  cityProfileKeyPath,
+} from '../types/city-profile';
 import {
   municipalityRankingItemKeyPath,
   municipalityRankingValuesKeyPath,
 } from '../types/municipality-snapshot';
+import { parseCityIndustryLeadersSnapshot, parseCityProfileSnapshot } from '../repositories/schemas/city-profile.schema';
 import { parseCityDatabookSnapshot, parseMunicipalityRankingItemSnapshot, parseMunicipalityRankingValuesSnapshot } from '../repositories/schemas/municipality-ranking.schemas';
 import { fetchCitiesPayload } from './generate-municipality-ranking';
 
@@ -33,7 +42,9 @@ import type {
 } from '../types/municipality-snapshot';
 
 /**
- * 市区町村ページのデータブック (`app/areas/<県>/cities/<市区町村>/databook.json`) を生成する。
+ * 市区町村ページのデータブック (`app/areas/<県>/cities/<市区町村>/databook.json`) と、
+ * 人口の見通し・産業の構成 (同じ場所の `profile.json`)、産業ごとに割合が高い市区町村
+ * (`app/municipalities/industry-leaders.json`) を生成する。後の 2 つは `app/stats` の観測値から計算する。
  *
  * 入力は市区町村ランキングの配信値。`--input-root` (既定 `.local/r2`) に同じ run で生成した版があればそれを、
  * 無ければ配信中の版 (`--source-base`) を読む。どちらを読んでも、反映後に R2 にある版と同じ値になる
@@ -147,6 +158,29 @@ async function main(): Promise<void> {
     );
   }
 
+  const profileMetricKeys = [
+    CITY_INDUSTRY_TOTAL_METRIC_KEY,
+    ...CITY_INDUSTRY_METRICS.map((metric) => metric.rankingKey),
+    ...CITY_POPULATION_PROJECTION_METRICS.map((metric) => metric.rankingKey),
+  ];
+  const profiles = buildCityProfiles({
+    areaCodes: entities.map((entity) => entity.code),
+    populationMetricKey: CITY_DATABOOK_POPULATION_METRIC_KEY,
+    observations: new Map([
+      [CITY_DATABOOK_POPULATION_METRIC_KEY, population.rows],
+      ...(await Promise.all(
+        profileMetricKeys.map(async (key) => {
+          const payload = (await fetchCitiesPayload(`${sourceBase}/${statsR2Key(key, 'city')}`)) as { rows: CityPopulationHistoryRow[] };
+          return [key, payload.rows] as const;
+        })
+      )),
+    ]),
+  });
+
+  const leadersPath = path.join(outputRoot, ...CITY_INDUSTRY_LEADERS_KEY_PATH.split('/'));
+  await mkdir(path.dirname(leadersPath), { recursive: true });
+  await writeFile(leadersPath, JSON.stringify(parseCityIndustryLeadersSnapshot(buildCityIndustryLeaders(entities, profiles))), 'utf8');
+
   let largest = 0;
   for (const databook of databooks.values()) {
     const body = JSON.stringify(parseCityDatabookSnapshot(databook));
@@ -156,11 +190,17 @@ async function main(): Promise<void> {
     const target = path.join(outputRoot, ...cityDatabookKeyPath(databook.prefectureCode, databook.areaCode).split('/'));
     await mkdir(path.dirname(target), { recursive: true });
     await writeFile(target, body, 'utf8');
+    const profile = parseCityProfileSnapshot(profiles.get(databook.areaCode));
+    await writeFile(
+      path.join(outputRoot, ...cityProfileKeyPath(databook.prefectureCode, databook.areaCode).split('/')),
+      JSON.stringify(profile),
+      'utf8'
+    );
   }
 
   console.log(
     JSON.stringify(
-      { outputRoot, databooks: databooks.size, rankings: rankings.size, wardBreakdowns: wardBreakdowns.size, largestBytes: largest },
+      { outputRoot, databooks: databooks.size, rankings: rankings.size, wardBreakdowns: wardBreakdowns.size, industryProfiles: [...profiles.values()].filter((profile) => profile.industry).length, populationProfiles: [...profiles.values()].filter((profile) => profile.population).length, largestBytes: largest },
       null,
       2
     )

@@ -3,10 +3,12 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**764 件** (最終更新: 2026-12-21)
+**766 件** (最終更新: 2026-12-22)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-22 | 𝕏 X | buzz-map/dec26-onsen-source-count | 大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。 未利用分も含めて1,000か所以上… | [🔗](https://x.com/stats47jp373/status/2135329518529208541) |
+| 2026-12-22 | 𝕏 X | buzz-map/dec26-detached-house-ratio | 住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。 秋田79.4%、山形76.1%、青森75.3%。4位の福… | [🔗](https://x.com/stats47jp373/status/2135212480070840431) |
 | 2026-12-21 | 𝕏 X | buzz-map/dec26-floor-area-per-dwelling-rented | 借家の広さ、1位と2位はわずか0.1㎡差。 1戸当たりの平均は佐賀県53.7㎡、奈良県53.6㎡。東京は39.8㎡でした… | [🔗](https://x.com/stats47jp373/status/2134967139043786918) |
 | 2026-12-21 | 📸 Instagram | ranking/number-of-simple-lodging-facilities | 首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。  2019年度の簡易宿所の施設数です。2017〜202… | [🔗](https://www.instagram.com/reel/DhNQZEsvXP4/) |
 | 2026-12-21 | 𝕏 X | buzz-map/dec26-population-density-per-km2-total-area | 東京の人口密度は北海道の約100倍。 1km²当たり東京は6,444.7人、北海道は64.3人。1,000人以上の7都府… | [🔗](https://x.com/stats47jp373/status/2134850094742601980) |

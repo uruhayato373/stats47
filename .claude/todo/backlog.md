@@ -164,6 +164,21 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [REGION-PROFILE-ROLLOUT-01] RESAS の観点を全市区町村・全都道府県のページへ順に展開する
+タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-24] [領域:サイト]
+
+- **担当工程** [L] 対話のセッション。F1 を本番で確認し、F2 の原表の調査結果から取り込みを実装する。
+- **起点**: オーナー指示 (2026-12-24)「RESAS で使っているデータを、全市区町村・全都道府県へ展開する。フェーズを決めて順に実装し、本番まで出してよい」。仕分けは `data/reviews/analyses/2026-12-24-resas-triage.md`。
+- **F1**: 市区町村ページに、国勢調査の人口と 2050 年までの推計、産業 17 区分の従業者の割合と全国との差を出す (`profile.json`)。1,741 市区町村のうち、人口の推計は 1,728 (福島県浜通りの 13 市町村は市町村別の推計が無い)。
+- **F2**: 通勤と引っ越しの相手先を市区町村単位で出す。原表で相手先の市区町村が取れることを確かめてから取り込む。
+- **F3**: 農業・漁業の経営体など、原表を確かめられた章を足す。
+- **F4**: 産業から市区町村を探すテーマの入口と、全国を横断する記事。市区町村ごとの記事は作らない。
+- **対象外**: 民間データの 9 分析と、地域経済循環の 5 分析 (提供元の許諾が要る。問い合わせの送信はオーナー)。
+- **停止条件**: 原表の総数と内訳が合わない、または秘匿で半数以上の市区町村が欠ける題材は公開しない。
+- **完了条件**: F1〜F4 のそれぞれが本番で 200 を返し、抜き取った市区町村の値が原表と一致する。見送った題材には理由が書かれている。
+- **起票元** オーナー指示 2026-12-24
+- **似たカードとの違い** VIZ-CANDIDATES-01 は 9 案の採否を決めるカードで、こちらは実装と公開の段階を持つ
+
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
 
@@ -1484,8 +1499,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 図の年の更新 (refresh-chart-year) で見つけた穴: (1) 図の source.json の rankingKey が本文・alt の指標と違っても止まらない (中華そばの図が生うどん・そば、労働生産性の図が出荷額の総額。2本とも修正済み)。alt と label の照合を quality-gate に足す。(2) 取り直した値の unit が元の data の unit と違っても元の unit を残す (実収入が 80,398万円 と表示。修正済み)。rebuildChartData で unit の不一致を止める。(3) 本文に残る「[仮説]」「実データ」「data」と、書き手向けの制約文を gate が検出しない
 - **観測 (2026-12-22)** 2026-12-22 本文の機械検査 STATS_TABLE_UNVERIFIED が、e-Gov の法令 URL の番号 (laws.e-gov.go.jp/law/333CO0000000189) の数字10桁を統計表 ID と取り違えて止める。geo-school-distance-children は法令へのリンクを外して回避した。URL の中の番号を対象から外す
 - **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
-- **観測 (2026-12-23)** 2026-12-23 地域の比較ページ (/category/<分野>/compare) の図のうち、停止済み・未登録の指標を旧パラメータで指すものがエラー表示になる: 経済 cmp-econ-gdp-industry・cmp-econ-income-percapita、雇用 cmp-labor-unemployment、エネルギー cmp-energy-water、農林水産 cmp-agri-output・cmp-agri-workers、鉱工業 cmp-mining-gdp・cmp-mining-sales・cmp-mining-land-price・cmp-mining-net-value。1 枚の失敗でページ全体が 500 になっていた点は CompareGridLayout で直した。次: apps/web/scripts/data/page-components/area-category/ の図を今の指標へ付け替えるか外す
-- **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (develop。本番は次の反映と、page-components の sync-snapshots が要る)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる
+- **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (本番反映済み: PR #1487・main 0bc920498・sync-snapshots only=page-components の run 51351961724)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる。本番の確認 (12-23 23:12): 17分野とも200で、図のエラー表示は反映前の19件 (雇用10・経済4・鉱工業2・社会保障2・エネルギー1) から0件。HbA1cのページの注記 (78.5%・青森県56.4%・石川県88.1%) も表示を確認
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1507,10 +1521,11 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19 ISR の保存版を消しても旧版が残る: purge-cdn.yml に isr_routes を足し (d1a5c7358)、県のランキング 2 ページの R2 の保存版を消した (run 50465815966・削除 2・失敗 0)。31 分後に Workers Cache を消し直しても (2 回目の run) 2 ページは x-nextjs-cache: HIT のまま「最新 2022年度」。@opennextjs/cloudflare 1.20.19 の regional-cache.js の putToCache は long-lived の控えの寿命を entry.value.revalidate (ランキングは 86400 秒) にし、控えに当たると store から読み直して控えを更新するだけで、store に無いときは控えを残す。purge-cdn.yml と open-next.config.ts の注記「控えは最大 30 分」は revalidate を持つページには当たらない。即時に出すにはデプロイで buildId を変えるしかない。直す候補: ① 注記の訂正 ② defaultLongLivedTtlSec ではなく revalidate が効くことを踏まえ、データの作り直しの後の反映をデプロイか revalidate の短縮に寄せるかを決める
 - **観測 (2026-12-20)** 2026-12-20 子エージェントの worktree で: metrics:regen-derived の最後の分析パックの段が e-Stat の STATUS=100 (appId が無い) で止まる。新しい worktree には apps/web・apps/admin の node_modules が無く、全体の type-check が環境の理由で落ちる。worktree で動かす子エージェントには、この 2 段を手元の作業ツリーで回す前提を brief に書く
 - **観測 (2026-12-20)** 2026-12-20 worktree で apps/web の tsc が TS2688 で落ちる原因: apps/web/tsconfig.json の typeRoots が ../../node_modules/@types 固定で、.claude/worktrees/* の入れ子では親の node_modules を辿れない (再現: worktree 内で cd apps/web && npx tsc --noEmit)
-- **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性
+- **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性。2026-12-23 PR #1487 のデプロイ run 51347285491 でも同じ (1/33: /ranking が webpack-e1d2102e5e02ab76.js を 404 で参照)。配置は成功し、約4分後の日本からの取得は正常。purge-cdn の urls で2回消し、Post-Deploy Smoke run 51352239060 は79項目合格。この確認が落ちると、後ろの Sitemap の検査・変えた指標の取り込み・ISR の掃除・反映後の自動テストが飛ぶ (今回は手で補い、取り込みの対象は0件)。次: 参照ファイルの404だけのときは、写しを消して確かめ直してから判定する
 - **観測 (2026-12-22)** 2026-12-22 blog-auto-publish の main の run 50433982796 (12-19) が失敗。原因は未確認
 - **観測 (2026-12-22)** 本体の clone で git config core.hooksPath が空で、.husky/pre-commit が動かない (feature/stats47-data-expansion の commit 7db8f8c55 と eb4f8450e は無検査で通り、preflight:pr を手で実行した)。確かめ方: git config --get core.hooksPath。設定は変えていない
 - **観測 (2026-12-23)** ingest-new-metrics を 50 件ずつ回すと、各回の public-data-contract 点検が、まだ取り込んでいない残りの指標を欠落と数えて赤になる。12/22 は 14 回中 13 回が赤 (取り込みの失敗は 0 件)、sync-ranking-keys も飛び、全体も失敗で終わって Issue #1479 が立った。点検の対象を取り込み済みの指標に絞るか、最後の回だけで判定する
+- **観測 (2026-12-23)** 2026-12-23 ingest-new-metrics/data-refresh の複数束取り込みで、全体の公開データ契約監査(data-refresh.yml:555)が後続束の未公開キーに当たり前半束を赤にする。12-22 に Data Refresh 13件失敗。監査を REFRESH_METRIC の範囲に絞るか最終束だけで回す。#1479 は最終run成功後も残る(storedByFailedRunを再判定して自動で閉じる)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

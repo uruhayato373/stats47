@@ -123,6 +123,9 @@ const FIXED_FOOTER_SOURCES: Array<{ file: string; text: string; surveyId: string
   { file: "src/features/finance-flow/components/FinanceSankey.tsx", text: "地方財政状況調査", surveyId: "local-finance" },
   { file: "src/features/medical-workforce/components/ThemeMedicalWorkforceClient.tsx", text: "令和6年医師・歯科医師・薬剤師統計 医師第5表", surveyId: "physician-survey" },
   { file: "src/features/medical-workforce/components/ThemeMedicalWorkforceClient.tsx", text: "令和6年医師・歯科医師・薬剤師統計 医師第21表", surveyId: "physician-survey" },
+  { file: "src/features/area-profile/components/CityProfileSections.tsx", text: "国勢調査・日本の地域別将来推計人口（令和5年推計）", surveyId: "census" },
+  { file: "src/features/area-profile/components/CityProfileSections.tsx", text: "経済センサス-活動調査", surveyId: "economic-census-activity" },
+  { file: "src/features/municipalities/components/CityIndustryLeadersTable.tsx", text: "経済センサス-活動調査", surveyId: "economic-census-activity" },
   { file: "src/features/region-comparison/components/MunicipalityChoroplethSection.tsx", text: "日本の地域別将来推計人口（令和5年推計）", surveyId: null, reason: "市区町村別の推計。マスタの「日本の将来推計人口」(全国) とは別の公表" },
   { file: "src/features/region-comparison/components/MunicipalityChoroplethSection.tsx", text: "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp", surveyId: null, reason: "上の出典の公式ページ" },
 ];
