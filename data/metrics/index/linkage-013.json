@@ -2,6 +2,70 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elementary-school-within-1km-household-ratio",
+      "pageId": null,
+      "title": "小学校まで1km未満の世帯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004025630",
+          "filters": {
+            "cdTab": "13-2023",
+            "cdCat01": "00"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004025630",
+          "filters": {
+            "cdTab": "13-2023",
+            "cdCat01": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004025630",
+          "cdCat01": "00",
+          "cdTab": "13-2023"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "f36a7fc00fae2ce3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elementary-school-within-1km-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:elementary-school-within-1km-household-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary-tutoring-consumption-expenditure",
       "pageId": "ranking:elementary-tutoring-consumption-expenditure",
       "title": "幼児・小学校補習教育消費支出額",
@@ -5189,38 +5253,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-male-age-60-64",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-male-age-65-69",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F211101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F211101"
-        },
-        "derived": false,
-        "configHash": "3d26813f8a3ffe24"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-male-age-65-69",
           "kind": "ranking"
         }
       ],

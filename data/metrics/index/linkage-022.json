@@ -2,6 +2,72 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "gross-prefectural-product-health-social-h23",
+      "pageId": "ranking:gross-prefectural-product-health-social-h23",
+      "title": "県内総生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C111217"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C111217"
+        },
+        "derived": false,
+        "configHash": "97c055d6ccf830f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:gross-prefectural-product-health-social-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gross-prefectural-product-health-social-h27",
+      "pageId": null,
+      "title": "県内総生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C112217"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C112217"
+        },
+        "derived": false,
+        "configHash": "52856f538d689728"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gross-prefectural-product-health-social-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-industry",
       "pageId": "ranking:gross-prefectural-product-industry",
       "title": "県内総生産額",
@@ -9016,82 +9082,6 @@
         },
         {
           "pageId": "ranking:health-physical-education-expense-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "health-physical-education-expenses-prefecture",
-      "pageId": "ranking:health-physical-education-expenses-prefecture",
-      "title": "保健体育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3103118"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3103118"
-        },
-        "derived": false,
-        "configHash": "02970de44210ff87"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:health-physical-education-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "health-supplements-group-consumption-expenditure",
-      "pageId": "ranking:health-supplements-group-consumption-expenditure",
-      "title": "健康保持用摂取品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "060200001",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "060200001",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "b111ca6541e9c23a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:health-supplements-group-consumption-expenditure-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:health-supplements-group-consumption-expenditure",
           "kind": "ranking"
         }
       ],

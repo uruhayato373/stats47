@@ -1043,6 +1043,7 @@ import { divorcedRatioMaleAge5059 } from "../../../data/metrics/divorced-ratio-m
 import { divorcesPerTotalPopulation } from "../../../data/metrics/divorces-per-total-population";
 import { divorces } from "../../../data/metrics/divorces";
 import { doctorAnnualIncome } from "../../../data/metrics/doctor-annual-income";
+import { doctorlessDistrictCount } from "../../../data/metrics/doctorless-district-count";
 import { dogRegistrationCount } from "../../../data/metrics/dog-registration-count";
 import { domesticBankDepositBalance } from "../../../data/metrics/domestic-bank-deposit-balance";
 import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics/domestic-package-tour-consumption-expenditure";
@@ -1480,6 +1481,7 @@ import { employeesNationalLocalGovernmentEstablishmentEnterpriseCensus } from ".
 import { employeesNonAgricultureExclPublic } from "../../../data/metrics/employees-non-agriculture-excl-public";
 import { employeesNonAgriculture } from "../../../data/metrics/employees-non-agriculture";
 import { employeesOtherServices } from "../../../data/metrics/employees-other-services";
+import { employeesPensionAverageMonthlyAmount } from "../../../data/metrics/employees-pension-average-monthly-amount";
 import { employeesPensionBeneficiaryCount } from "../../../data/metrics/employees-pension-beneficiary-count";
 import { employeesPensionCoveredEstablishmentCount } from "../../../data/metrics/employees-pension-covered-establishment-count";
 import { employeesPensionDisabilityBeneficiaryCount } from "../../../data/metrics/employees-pension-disability-beneficiary-count";
@@ -2344,6 +2346,7 @@ import { highSchoolDaytimeCourseEducationCostPerStudent } from "../../../data/me
 import { highSchoolEducationCostFulltimePerStudent } from "../../../data/metrics/high-school-education-cost-fulltime-per-student";
 import { highSchoolExpenseMunicipal } from "../../../data/metrics/high-school-expense-municipal";
 import { highSchoolExpensesPrefecture } from "../../../data/metrics/high-school-expenses-prefecture";
+import { highSchoolGraduateJobPlacementRate } from "../../../data/metrics/high-school-graduate-job-placement-rate";
 import { highSchoolGraduatesAdvancingFemale } from "../../../data/metrics/high-school-graduates-advancing-female";
 import { highSchoolGraduatesAdvancingMale } from "../../../data/metrics/high-school-graduates-advancing-male";
 import { highSchoolGraduatesAdvancingToJuniorCollege } from "../../../data/metrics/high-school-graduates-advancing-to-junior-college";
@@ -3375,6 +3378,7 @@ import { nationalMedicalExpensesGeneralInpatient } from "../../../data/metrics/n
 import { nationalMedicalExpensesGeneralOutpatient } from "../../../data/metrics/national-medical-expenses-general-outpatient";
 import { nationalMedicalExpensesMedicalOutpatient } from "../../../data/metrics/national-medical-expenses-medical-outpatient";
 import { nationalParkArea } from "../../../data/metrics/national-park-area";
+import { nationalPensionAverageMonthlyAmount } from "../../../data/metrics/national-pension-average-monthly-amount";
 import { nationalPensionBeneficiaryCount } from "../../../data/metrics/national-pension-beneficiary-count";
 import { nationalPensionBenefitTotalAmount } from "../../../data/metrics/national-pension-benefit-total-amount";
 import { nationalPensionCategory1InsuredCount } from "../../../data/metrics/national-pension-category1-insured-count";
@@ -6007,6 +6011,7 @@ import { workAvgTimeMaleNonworking } from "../../../data/metrics/work-avg-time-m
 import { workAvgTimeMale } from "../../../data/metrics/work-avg-time-male";
 import { workSeekers } from "../../../data/metrics/work-seekers";
 import { workSuspensionSeekers } from "../../../data/metrics/work-suspension-seekers";
+import { workerHealthCheckupFindingsRate } from "../../../data/metrics/worker-health-checkup-findings-rate";
 import { workersAgricultureForestryFishery } from "../../../data/metrics/workers-agriculture-forestry-fishery";
 import { workersByPlaceOfWork } from "../../../data/metrics/workers-by-place-of-work";
 import { workersCompensationInsuranceBenefitAmount } from "../../../data/metrics/workers-compensation-insurance-benefit-amount";
@@ -7088,6 +7093,7 @@ const METRICS: readonly MetricConfig[] = [
   divorcesPerTotalPopulation,
   divorces,
   doctorAnnualIncome,
+  doctorlessDistrictCount,
   dogRegistrationCount,
   domesticBankDepositBalance,
   domesticPackageTourConsumptionExpenditure,
@@ -7525,6 +7531,7 @@ const METRICS: readonly MetricConfig[] = [
   employeesNonAgricultureExclPublic,
   employeesNonAgriculture,
   employeesOtherServices,
+  employeesPensionAverageMonthlyAmount,
   employeesPensionBeneficiaryCount,
   employeesPensionCoveredEstablishmentCount,
   employeesPensionDisabilityBeneficiaryCount,
@@ -8389,6 +8396,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolEducationCostFulltimePerStudent,
   highSchoolExpenseMunicipal,
   highSchoolExpensesPrefecture,
+  highSchoolGraduateJobPlacementRate,
   highSchoolGraduatesAdvancingFemale,
   highSchoolGraduatesAdvancingMale,
   highSchoolGraduatesAdvancingToJuniorCollege,
@@ -9420,6 +9428,7 @@ const METRICS: readonly MetricConfig[] = [
   nationalMedicalExpensesGeneralOutpatient,
   nationalMedicalExpensesMedicalOutpatient,
   nationalParkArea,
+  nationalPensionAverageMonthlyAmount,
   nationalPensionBeneficiaryCount,
   nationalPensionBenefitTotalAmount,
   nationalPensionCategory1InsuredCount,
@@ -12052,6 +12061,7 @@ const METRICS: readonly MetricConfig[] = [
   workAvgTimeMale,
   workSeekers,
   workSuspensionSeekers,
+  workerHealthCheckupFindingsRate,
   workersAgricultureForestryFishery,
   workersByPlaceOfWork,
   workersCompensationInsuranceBenefitAmount,

@@ -2,6 +2,45 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
+      "title": "いずれも65歳以上高齢夫婦世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6505"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6505"
+        },
+        "derived": false,
+        "configHash": "1281fd56a8d6d441"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-pension",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-couple-both-65plus-households-mainly-remittances",
       "pageId": "ranking:elderly-couple-both-65plus-households-mainly-remittances",
       "title": "いずれも65歳以上高齢夫婦世帯数",
@@ -8342,70 +8381,6 @@
       "consumers": [
         {
           "pageId": "ranking:elementary-school-teachers-school-nurse-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-within-1km-household-ratio",
-      "pageId": null,
-      "title": "小学校まで1km未満の世帯の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004025630",
-          "filters": {
-            "cdTab": "13-2023",
-            "cdCat01": "00"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0004025630",
-          "filters": {
-            "cdTab": "13-2023",
-            "cdCat01": "00"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004025630",
-          "cdCat01": "00",
-          "cdTab": "13-2023"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat02",
-            "numeratorCodes": [
-              "1",
-              "2",
-              "3",
-              "4"
-            ],
-            "denominatorCodes": [
-              "0"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "f36a7fc00fae2ce3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elementary-school-within-1km-household-ratio",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:elementary-school-within-1km-household-ratio",
           "kind": "ranking"
         }
       ],

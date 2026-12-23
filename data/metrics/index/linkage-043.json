@@ -2,6 +2,142 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "postal-life-insurance-in-force-amount",
+      "pageId": "ranking:postal-life-insurance-in-force-amount",
+      "title": "簡易生命保険保有契約保険金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K7204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K7204"
+        },
+        "derived": false,
+        "configHash": "7c62a8ad4aff7786"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:postal-life-insurance-in-force-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "postal-life-insurance-new-contract-count",
+      "pageId": "ranking:postal-life-insurance-new-contract-count",
+      "title": "簡易生命保険新契約件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K7201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K7201"
+        },
+        "derived": false,
+        "configHash": "a5879a9022bb8533"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:postal-life-insurance-new-contract-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "postal-savings-balance",
+      "pageId": "ranking:postal-savings-balance",
+      "title": "郵便貯金残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C360120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C360120"
+        },
+        "derived": false,
+        "configHash": "6a36ac41479cef6a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:postal-savings-balance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "postal-savings-balance-per-capita",
+      "pageId": null,
+      "title": "郵便貯金残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C0460101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C0460101"
+        },
+        "derived": false,
+        "configHash": "7864d0cb995976dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:postal-savings-balance-per-capita",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "postnatal-health-guidance-count-health-center",
       "pageId": "ranking:postnatal-health-guidance-count-health-center",
       "title": "産婦保健指導数",
@@ -7737,194 +7873,6 @@
         },
         {
           "pageId": "ranking:private-employees-non-company-corporation",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-employees-size-1-4",
-      "pageId": "ranking:private-employees-size-1-4",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220801"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220801"
-        },
-        "derived": false,
-        "configHash": "155b4c9452402b87"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:private-employees-size-1-4",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:private-employees-size-1-4",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-employees-size-10-29",
-      "pageId": "ranking:private-employees-size-10-29",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220803"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220803"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220803"
-        },
-        "derived": false,
-        "configHash": "5267c59ebd0dcf6d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:private-employees-size-10-29",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:private-employees-size-10-29",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-employees-size-30-49",
-      "pageId": "ranking:private-employees-size-30-49",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220804"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220804"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220804"
-        },
-        "derived": false,
-        "configHash": "42d481d592103d76"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:private-employees-size-30-49",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:private-employees-size-30-49",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-employees-size-5-9",
-      "pageId": "ranking:private-employees-size-5-9",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220802"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220802"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220802"
-        },
-        "derived": false,
-        "configHash": "1d9bc28b5617a890"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:private-employees-size-5-9",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:private-employees-size-5-9",
           "kind": "ranking"
         }
       ],

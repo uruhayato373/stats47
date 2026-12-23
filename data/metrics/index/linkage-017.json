@@ -2,6 +2,368 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "fiscal-strength-index",
+      "pageId": null,
+      "title": "財政力指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D2201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020204",
+          "cdCat01": "D2201"
+        },
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「市町村決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3e51305999550c18"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:fiscal-strength-index",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-04",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:fiscal-strength-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fiscal-strength-index-prefecture",
+      "pageId": "ranking:fiscal-strength-index-prefecture",
+      "title": "財政力指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D2101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D2101"
+        },
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2023,
+                2024
+              ],
+              "ingest": "local-finance-years",
+              "source": {
+                "name": "総務省「都道府県決算カード」",
+                "url": "https://www.soumu.go.jp/iken/zaisei/card.html"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "020ca698afea71db"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-finance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:assembly-answer-chatgpt-5steps",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:estat-7-techniques-from-unusable-to-usable",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fertility-fiscal-nexus",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fiscal-health-50years-trend",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fiscal-self-reliance-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fiscal-strength-vs-current-balance-municipal",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:future-population-disappearing-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-municipal-finance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-finance-theme-overview",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-tax-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-municipal-finance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-municipal-finance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:settlement-card-five-numbers-municipal",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-municipal-finance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "product:data-p-04",
+          "kind": "product"
+        },
+        {
+          "pageId": "ranking:fiscal-strength-index-prefecture",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-finance",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-finance"
+      ]
+    },
+    {
       "metricKey": "fish-canned-consumption-expenditure",
       "pageId": "ranking:fish-canned-consumption-expenditure",
       "title": "魚介の缶詰消費支出額",
@@ -11589,73 +11951,6 @@
       "consumers": [
         {
           "pageId": "ranking:food-retail-stores-establishment-census",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "food-sanitation-inspection",
-      "pageId": "ranking:food-sanitation-inspection",
-      "title": "食品収去試験数（都道府県別）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004026844",
-          "filters": {
-            "cdTab": "1300"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004026844",
-          "cdTab": "1300"
-        },
-        "derived": false,
-        "configHash": "f1fdd15371ea55b6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:food-sanitation-inspection",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "food-sanitation-inspection-count",
-      "pageId": "ranking:food-sanitation-inspection-count",
-      "title": "食品衛生関係検査件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I2403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I2403"
-        },
-        "derived": false,
-        "configHash": "77d49b58d3861873"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:food-sanitation-inspection-count",
           "kind": "ranking"
         }
       ],

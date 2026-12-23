@@ -2,6 +2,321 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "mothers-age-at-first-birth",
+      "pageId": "ranking:mothers-age-at-first-birth",
+      "title": "第1子出生時の母の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411610",
+          "filters": {
+            "cdCat01": "00110",
+            "cdCat02": "00110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411610",
+          "cdCat01": "00110",
+          "cdCat02": "00110"
+        },
+        "derived": false,
+        "configHash": "9f27172c60bca37f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:birth-death-gap-decline",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mothers-age-at-first-birth-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:mothers-age-at-first-birth",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:aging-society",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "aging-society"
+      ]
+    },
+    {
+      "metricKey": "motorcycle-count",
+      "pageId": "ranking:motorcycle-count",
+      "title": "二輪の小型自動車台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H7208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H7208"
+        },
+        "derived": false,
+        "configHash": "379526d8c8f9e4e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:motorcycle-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:regional-transport",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:motorcycle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "motorcycle-scooter-ownership-multi-person-households",
+      "pageId": "ranking:motorcycle-scooter-ownership-multi-person-households",
+      "title": "オートバイ・スクーター所有数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L5109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L5109"
+        },
+        "derived": false,
+        "configHash": "eaef15a3b41d6864"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:motorcycle-scooter-ownership-multi-person-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:motorcycle-scooter-ownership-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "moved-in-from-other-municipality-5y-ratio",
       "pageId": null,
       "title": "5年前に別の市区町村に住んでいた人の割合",
@@ -7334,6 +7649,30 @@
       ]
     },
     {
+      "metricKey": "national-pension-average-monthly-amount",
+      "pageId": null,
+      "title": "国民年金の平均受給月額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040530208"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c2b1fde24646eaa1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-pension-average-monthly-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-pension-beneficiary-count",
       "pageId": "ranking:national-pension-beneficiary-count",
       "title": "国民年金受給権者数",
@@ -8196,322 +8535,6 @@
       "consumers": [
         {
           "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-transport-communication",
-      "pageId": "ranking:national-price-regional-difference-index-transport-communication",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5211"
-        },
-        "derived": false,
-        "configHash": "2cc67e869b88acdd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-transport-communication",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-utilities",
-      "pageId": "ranking:national-price-regional-difference-index-utilities",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5207"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5207"
-        },
-        "derived": false,
-        "configHash": "496ad5e314f90e0c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-utilities",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-quasi-national-park-visits",
-      "pageId": "ranking:national-quasi-national-park-visits",
-      "title": "国立・国定公園利用者数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.env.go.jp/park/doc/data/natural/naturalpark_06.xlsx"
-        },
-        "fetcherKey": "manual",
-        "configHash": "9024c5478be90698"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:natural-environment",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:national-quasi-national-park-visits",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:natural-environment",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "natural-environment"
-      ]
-    },
-    {
-      "metricKey": "national-tax-assessed-amount",
-      "pageId": "ranking:national-tax-assessed-amount",
-      "title": "国税徴収決定済額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D430101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D430101"
-        },
-        "derived": false,
-        "configHash": "250d918894074beb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:national-tax-assessed-amount",
           "kind": "ranking"
         }
       ],

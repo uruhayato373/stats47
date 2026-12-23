@@ -2,6 +2,175 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "security-workers-upto2005",
+      "pageId": "ranking:security-workers-upto2005",
+      "title": "保安職業従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2609"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2609"
+        },
+        "derived": false,
+        "configHash": "647992de5bf17ad1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:security-workers-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "seismic-retrofit-owner-houses-since-2014",
+      "pageId": "ranking:seismic-retrofit-owner-houses-since-2014",
+      "title": "耐震改修工事をした持ち家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H227005"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H227005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H227005"
+        },
+        "derived": false,
+        "configHash": "a34ffb4bb846ff20"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:seismic-retrofit-owner-houses-since-2014",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:seismic-retrofit-owner-houses-since-2014",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "seismic-retrofit-owner-houses-since-2019",
+      "pageId": "ranking:seismic-retrofit-owner-houses-since-2019",
+      "title": "耐震改修工事をした持ち家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H227006"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H227006"
+        },
+        "derived": false,
+        "configHash": "3c0f4b885df836cb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:seismic-retrofit-owner-houses-since-2019",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:seismic-retrofit-owner-houses-since-2019",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "self-employed-and-family-workers",
+      "pageId": "ranking:self-employed-and-family-workers",
+      "title": "自営業主及び家族従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2406"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F2406"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2406"
+        },
+        "derived": false,
+        "configHash": "4489cd6b4df4eb28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:self-employed-and-family-workers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-wages",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:self-employed-and-family-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "self-employed-count",
       "pageId": "ranking:self-employed-count",
       "title": "自営業主数",
@@ -7494,162 +7663,6 @@
         },
         {
           "pageId": "ranking:single-elderly-60plus-households-mainly-other-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-pension",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-pension",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6305"
-        },
-        "derived": false,
-        "configHash": "edf54284d181ecbf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-pension",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-pension",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-remittances",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-remittances",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6306"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6306"
-        },
-        "derived": false,
-        "configHash": "2fcec99b97e4d108"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-remittances",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-remittances",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-sideline-income",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-sideline-income",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6304"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6304"
-        },
-        "derived": false,
-        "configHash": "9993048d4e4d7542"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-sideline-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-sideline-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "single-elderly-60plus-households-mainly-wages",
-      "pageId": "ranking:single-elderly-60plus-households-mainly-wages",
-      "title": "60歳以上高齢単身世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6301"
-        },
-        "derived": false,
-        "configHash": "7941f620c8723deb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-wages",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:single-elderly-60plus-households-mainly-wages",
           "kind": "ranking"
         }
       ],

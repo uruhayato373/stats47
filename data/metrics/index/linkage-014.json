@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-male-age-65-69",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211101"
+        },
+        "derived": false,
+        "configHash": "3d26813f8a3ffe24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-male-age-65plus",
       "pageId": null,
       "title": "就業者数",
@@ -3367,6 +3399,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-average-monthly-amount",
+      "pageId": null,
+      "title": "厚生年金の平均受給月額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040530202"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f3354cb4a046470f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-monthly-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-pension-beneficiary-count",
       "pageId": "ranking:employees-pension-beneficiary-count",
       "title": "厚生年金保険受給権者数",
@@ -4189,80 +4245,6 @@
         },
         {
           "pageId": "ranking:employees-retail",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-temporary-employment",
-      "pageId": "ranking:employees-temporary-employment",
-      "title": "雇用者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2408"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2408"
-        },
-        "derived": false,
-        "configHash": "b440a6a91d366076"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employees-temporary-employment",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-transport-postal",
-      "pageId": "ranking:employees-transport-postal",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220712"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220712"
-        },
-        "derived": false,
-        "configHash": "557f65b773aba7ec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-transport-postal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-transport-postal",
           "kind": "ranking"
         }
       ],

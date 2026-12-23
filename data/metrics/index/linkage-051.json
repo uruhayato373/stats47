@@ -2,6 +2,162 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "single-elderly-60plus-households-mainly-pension",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-pension",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6305"
+        },
+        "derived": false,
+        "configHash": "edf54284d181ecbf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-pension",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-pension",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-elderly-60plus-households-mainly-remittances",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-remittances",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6306"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6306"
+        },
+        "derived": false,
+        "configHash": "2fcec99b97e4d108"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-remittances",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-remittances",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-elderly-60plus-households-mainly-sideline-income",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-sideline-income",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6304"
+        },
+        "derived": false,
+        "configHash": "9993048d4e4d7542"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-sideline-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-sideline-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-elderly-60plus-households-mainly-wages",
+      "pageId": "ranking:single-elderly-60plus-households-mainly-wages",
+      "title": "60歳以上高齢単身世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6301"
+        },
+        "derived": false,
+        "configHash": "7941f620c8723deb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:single-elderly-60plus-households-mainly-wages",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:single-elderly-60plus-households-mainly-wages",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-elderly-65plus-households-mainly-agricultural-income",
       "pageId": "ranking:single-elderly-65plus-households-mainly-agricultural-income",
       "title": "65歳以上高齢単身世帯数",
@@ -9988,154 +10144,6 @@
       "consumers": [
         {
           "pageId": "ranking:social-sports-staff-full-time",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "social-welfare-expenditure-ratio-pref-finance",
-      "pageId": "ranking:social-welfare-expenditure-ratio-pref-finance",
-      "title": "社会福祉費割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0310401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0310401"
-        },
-        "derived": false,
-        "configHash": "3446f78cbabe2b37"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:social-welfare-expenditure-ratio-pref-finance",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "social-welfare-expense-municipal",
-      "pageId": "ranking:social-welfare-expense-municipal",
-      "title": "社会福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3203031"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020204",
-          "filters": {
-            "cdCat01": "D3203031"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3203031"
-        },
-        "derived": false,
-        "configHash": "d7bb63f7727fb6fa"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:social-welfare-expense-municipal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:social-welfare-expense-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "social-welfare-expenses-prefecture",
-      "pageId": "ranking:social-welfare-expenses-prefecture",
-      "title": "社会福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3103031"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3103031"
-        },
-        "derived": false,
-        "configHash": "e548ead264ef31e5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "per-capita-social-welfare-expenditure-pref-municipal"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:social-welfare-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "social-welfare-facility-count",
-      "pageId": "ranking:social-welfare-facility-count",
-      "title": "社会福祉施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2101"
-        },
-        "derived": false,
-        "configHash": "d4da20627b150bed"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:social-welfare-facility-count",
           "kind": "ranking"
         }
       ],

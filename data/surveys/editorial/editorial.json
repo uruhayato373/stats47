@@ -2,6 +2,42 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "surveyId": "doctorless-district-survey",
+      "summary": "無医地区等調査は、厚生労働省が医療機関を利用しにくい地区の数と住民の状況をまとめたものです。無医地区の数を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "医療機関が無く、近くの医療機関も利用しにくい地区の数の地域差"
+      ],
+      "readerQuestions": [],
+      "caveats": [
+        "無医地区は、中心から半径4キロメートルの範囲に50人以上が住み、医療機関を簡単に利用できない地区です。",
+        "地区の数であり、そこに住む人の数ではありません。"
+      ]
+    },
+    {
+      "surveyId": "high-school-graduate-employment-survey",
+      "summary": "高等学校卒業（予定）者の就職（内定）状況に関する調査は、文部科学省が高校生の就職の状況をまとめたものです。3月末の就職率を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "就職を希望した高校卒業者のうち、就職した人の割合の地域差"
+      ],
+      "readerQuestions": [],
+      "caveats": [
+        "就職を希望した人が分母で、進学した人は含みません。",
+        "県外に就職した人も就職者に数えます。"
+      ]
+    },
+    {
+      "surveyId": "late-elderly-medical-insured-survey",
+      "summary": "後期高齢者医療制度被保険者実態調査は、厚生労働省が制度に加入する人の所得と保険料をまとめたものです。1人当たりの保険料を都道府県別に比較できます。",
+      "whatYouCanLearn": [
+        "後期高齢者医療制度の1人当たり保険料の地域差"
+      ],
+      "readerQuestions": [],
+      "caveats": [
+        "所得や世帯の状況による軽減を反映したあとの保険料です。",
+        "所得の高い人が多い県ほど、1人当たりの保険料は高くなりやすくなります。"
+      ]
+    },
+    {
       "surveyId": "patent-administration-annual-report",
       "summary": "特許行政年次報告書は、特許庁の行政記録から出願・登録などの動向を集計した資料です。都道府県別の特許・意匠・商標を、件数と発明者数の違いに注意して比較できます。",
       "whatYouCanLearn": [

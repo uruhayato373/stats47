@@ -19,12 +19,13 @@ import ExcelJS from 'exceljs';
 import unzipper from 'unzipper';
 import JSZip from 'jszip';
 import { require as requireTs } from 'tsx/cjs/api';
+import { datasetDir, datasetPath } from '../../../../config/datasets.mjs';
 import { PREFECTURES } from '../../../area/mirror/prefectures.cjs';
 import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../r2-storage/mirror/r2-keys.mjs';
 import { writeStatsValues } from '../data/lib/stats-values-writer.mjs';
 import { archiveMemberOf, extractQuestion } from '../themes/ingest-ndb-questionnaire.mjs';
 import { ROOT, sha256, writeJson } from './lib/contracts.mjs';
-import { parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares } from './lib/parse-estat-files.mjs';
+import { parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares, readPrefectureRows } from './lib/parse-estat-files.mjs';
 import { readSchoolHealthTable } from './lib/parse-school-health.mjs';
 import { countSundayRegistered, pearson } from './lib/parse-sunday-hours.mjs';
 import { countTrafficShares } from './lib/parse-traffic-shares.mjs';
@@ -87,6 +88,17 @@ export const FILES = {
   ],
   genericDrug: [{ name: 'share.xlsx', url: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040535761', sha256: '975147031f95d7d9a50aedb0216e25ded7ae9caf319b021ef6d38a637ea96cdf' }],
   usForces: [{ name: 'area.csv', url: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040430775', sha256: '2f43fffbf1699f069c1fd45e4a2d83e8c259d0d8bd0cedda65bf61149b1e5dca' }],
+  pension: [
+    { name: 'employees.xlsx', url: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040530202', sha256: '54bd73a4d7898532d098bd38381e50916c1d51f7815750c171959da0b0fb3518' },
+    { name: 'national.xlsx', url: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040530208', sha256: '24f76c17f67d285893b68b9e7c3d4bf8fd6ad87e94441e765fc30a0bad6218e5' },
+  ],
+  workerCheckup: [{ name: 'result.xlsx', url: `${ESTAT_FILE}000040326429`, sha256: 'af637f72c99eb5b6ecfe9d2711853bf857ce79fac4e295868cb05d2d00a66da7' }],
+  graduateJobs: [{ name: 'placement.xlsx', url: `${ESTAT_FILE}000040456727`, sha256: '993f890d3a201232dfe83b6e7dc773de18117295cc8bdd4e3e5dafe9f945e5c9' }],
+  doctorless: [{ name: 'districts.xlsx', url: `${ESTAT_FILE}000040482528`, sha256: '1be4ada1be51f4893d34f51f83809771214fe0c06b6e7db4e2b8c391053fcf42' }],
+  japaneseInstruction: [
+    { name: 'foreign.xlsx', url: `${ESTAT_FILE}000040478842`, sha256: 'da7c0f8ff511de7d28585619c9b4ca619619f67013d04b3bb4218f9e3a5edc70' },
+    { name: 'japanese.xlsx', url: `${ESTAT_FILE}000040478846`, sha256: '9d5cc0d8b555b2c6cf506b3a20d27ac0d43661bb3dc781eda745c54c6d8eb7e7' },
+  ],
   shuraku: [
     { url: `${SHURAKU}IA0005_2025_2025_01.xlsx`, sha256: '6f032e4acd8c1417710b3d30d20c9ed9f438c0dc4f72793cf6524467f3cead39' },
     { url: `${SHURAKU}IA0005_2025_2025_02.xlsx`, sha256: '8794c46d052dc0b2919f17b66dab83d4239dfb02c8c4c2310a893f8a637900ad' },
@@ -206,6 +218,12 @@ export const DATASETS = {
   'long-term-care-certification-rate': { group: 'careInsurance' },
   'generic-drug-dispensing-share': { group: 'genericDrug' },
   'us-forces-exclusive-facility-area': { group: 'usForces' },
+  'employees-pension-average-monthly-amount': { group: 'pension' },
+  'national-pension-average-monthly-amount': { group: 'pension' },
+  'worker-health-checkup-findings-rate': { group: 'workerCheckup' },
+  'high-school-graduate-job-placement-rate': { group: 'graduateJobs' },
+  'doctorless-district-count': { group: 'doctorless' },
+  'students-requiring-japanese-instruction': { group: 'japaneseInstruction' },
   ...Object.fromEntries(Object.entries(SCHOOL_HEALTH).map(([key, { minPrefectures }]) => [key, { group: 'schoolHealth', minPrefectures }])),
 };
 
@@ -255,7 +273,7 @@ const BUILDERS = {
   },
 
   npa({ srcDir, root }) {
-    const recipes = JSON.parse(fs.readFileSync(path.join(root, 'data/open-data/fetch/recipes.json'), 'utf8')).recipes;
+    const recipes = JSON.parse(fs.readFileSync(path.join(root, datasetPath('open-data.fetch-recipes')), 'utf8')).recipes;
     const mapping = recipes.find((r) => r.datasetId === 'npa-traffic-accident-opendata').normalize.tables[0].areas[0].mapping.values;
     const counts = countTrafficShares(fs.readFileSync(path.join(srcDir, 'npa', 'honhyo_2025.csv')), mapping);
     const pref = PREFECTURES.map(only(counts, 'npa'));
@@ -381,6 +399,50 @@ const BUILDERS = {
     return { series: { 'us-forces-exclusive-facility-area': byPrefecture('2025', (_, i) => areas[i]) }, checks: { total, prefecturesWithFacilities: areas.filter((a) => a > 0).length } };
   },
 
+  /** 年金額は年額 (千円)。人数と 12 で割って 1 人の月額 (円) にする。海外などの「その他」も全国の行に入る */
+  async pension({ srcDir }) {
+    const read = async (name, spec) => readPrefectureRows(await readBook(path.join(srcDir, 'pension', name)), { nameColumn: 1, total: '7月', extra: ['その他'], rounding: 1, ...spec });
+    const employees = await read('employees.xlsx', { sheet: '4-1', columns: [6, 7, 8],
+      headers: [[3, 6, '老齢年金'], [11, 6, '件数'], [11, 7, '年金額'], [11, 8, '(別掲)基礎年金額'], [15, 7, '千円'], [15, 8, '千円']] });
+    const national = await read('national.xlsx', { sheet: '10-1', columns: [7, 8],
+      headers: [[3, 7, '老齢年金・25年以上'], [4, 7, '全部支給・一部支給'], [5, 7, '件数'], [5, 8, '年金額'], [6, 8, '千円']] });
+    const monthly = ([count, ...amounts]) => Math.round((amounts.reduce((a, b) => a + b, 0) * 1000) / count / 12);
+    return { series: {
+      'employees-pension-average-monthly-amount': byPrefecture('2026', (_, i) => monthly(employees.prefectures[i])),
+      'national-pension-average-monthly-amount': byPrefecture('2026', (_, i) => monthly(national.prefectures[i])),
+    }, checks: { employeesNational: monthly(employees.national), nationalNational: monthly(national.national) } };
+  },
+
+  async workerCheckup({ srcDir }) {
+    const { prefectures, national } = readPrefectureRows(await readBook(path.join(srcDir, 'workerCheckup', 'result.xlsx')), {
+      nameColumn: 2, totalColumn: 1, total: '合計', columns: [5, 6], headers: [[4, 5, '受診者数'], [4, 6, '所見のあった者'], [5, 6, '人数']] });
+    const rate = ([examined, found]) => round((found / examined) * 100, 2);
+    return { series: { 'worker-health-checkup-findings-rate': byPrefecture('2024', (_, i) => rate(prefectures[i])) },
+      checks: { examined: national[0], nationalRate: rate(national) } };
+  },
+
+  async graduateJobs({ srcDir }) {
+    const { prefectures, national } = readPrefectureRows(await readBook(path.join(srcDir, 'graduateJobs', 'placement.xlsx')), {
+      nameColumn: 2, total: '計', columns: [6, 9], headers: [[3, 5, '就職希望者数'], [3, 8, '就職者数'], [6, 6, '計'], [6, 9, '計']] });
+    const rate = ([seekers, placed]) => round((placed / seekers) * 100, 2);
+    return { series: { 'high-school-graduate-job-placement-rate': byPrefecture('2025', (_, i) => rate(prefectures[i])) },
+      checks: { seekers: national[0], nationalRate: rate(national) } };
+  },
+
+  async doctorless({ srcDir }) {
+    const { prefectures, national } = readPrefectureRows(await readBook(path.join(srcDir, 'doctorless', 'districts.xlsx')), {
+      nameColumn: 2, total: '全国計', columns: [15], headers: [[3, 3, '無医地区数'], [3, 16, '準無医地区数'], [4, 15, '合計']] });
+    return { series: { 'doctorless-district-count': byPrefecture('2025', (_, i) => prefectures[i][0]) }, checks: { national: national[0] } };
+  },
+
+  async japaneseInstruction({ srcDir }) {
+    const read = async (name) => readPrefectureRows(await readBook(path.join(srcDir, 'japaneseInstruction', name)), {
+      nameColumn: 3, total: '合計', columns: [25], headers: [[6, 4, '令和7年度'], [7, 25, '合計']] });
+    const [foreign, japanese] = [await read('foreign.xlsx'), await read('japanese.xlsx')];
+    return { series: { 'students-requiring-japanese-instruction': byPrefecture('2025', (_, i) => foreign.prefectures[i][0] + japanese.prefectures[i][0]) },
+      checks: { foreign: foreign.national[0], japanese: japanese.national[0] } };
+  },
+
   rice({ srcDir }) {
     const sources = new Map(RICE_MANIFEST.map(({ name, sha256: expected }) => {
       const buffer = fs.readFileSync(path.join(srcDir, 'rice', `${name}.xls`));
@@ -421,7 +483,7 @@ const BUILDERS = {
 
 /** 指標定義を台帳のファイルから直接読む (registry は別の工程が作るので、足した直後の指標は載っていないことがある)。 */
 export function loadMetricConfig(key, root = ROOT) {
-  const module = requireTs(path.join(root, 'data/metrics', `${key}.ts`), import.meta.url);
+  const module = requireTs(path.join(root, datasetDir('metrics.definitions'), `${key}.ts`), import.meta.url);
   const config = Object.values(module).find((value) => value?.key === key);
   assert.ok(config, `${key}: config not found`);
   return config;
@@ -431,7 +493,7 @@ export function resolveFiles(group, root = ROOT) {
   return FILES[group].map((file) => {
     if (!file.snapshot) return { url: file.url, sha256: file.sha256, name: file.name ?? path.basename(file.url) };
     const [datasetId, version] = file.snapshot;
-    const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'data/open-data/snapshots', `${datasetId}.json`), 'utf8'));
+    const snapshot = JSON.parse(fs.readFileSync(path.join(root, datasetDir('open-data.snapshots'), `${datasetId}.json`), 'utf8'));
     const hits = snapshot.versions.find((v) => v.version === version)?.files.filter((f) => file.match.test(f.url)) ?? [];
     assert.equal(hits.length, 1, `${datasetId}@${version}: ${file.match} matched ${hits.length} files`);
     return { url: hits[0].url, sha256: hits[0].sha256, name: path.basename(new URL(hits[0].url).pathname) };

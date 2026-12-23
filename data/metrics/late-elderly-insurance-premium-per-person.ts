@@ -38,5 +38,6 @@ export const lateElderlyInsurancePremiumPerPerson: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
+  "surveyId": "late-elderly-medical-insured-survey",
   "isActive": true,
 };

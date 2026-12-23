@@ -2,6 +2,154 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "social-welfare-expenditure-ratio-pref-finance",
+      "pageId": "ranking:social-welfare-expenditure-ratio-pref-finance",
+      "title": "社会福祉費割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D0310401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D0310401"
+        },
+        "derived": false,
+        "configHash": "3446f78cbabe2b37"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:social-welfare-expenditure-ratio-pref-finance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "social-welfare-expense-municipal",
+      "pageId": "ranking:social-welfare-expense-municipal",
+      "title": "社会福祉費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3203031"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D3203031"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3203031"
+        },
+        "derived": false,
+        "configHash": "d7bb63f7727fb6fa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:social-welfare-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:social-welfare-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "social-welfare-expenses-prefecture",
+      "pageId": "ranking:social-welfare-expenses-prefecture",
+      "title": "社会福祉費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3103031"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3103031"
+        },
+        "derived": false,
+        "configHash": "e548ead264ef31e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "per-capita-social-welfare-expenditure-pref-municipal"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:social-welfare-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "social-welfare-facility-count",
+      "pageId": "ranking:social-welfare-facility-count",
+      "title": "社会福祉施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2101"
+        },
+        "derived": false,
+        "configHash": "d4da20627b150bed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:social-welfare-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "social-welfare-facility-staff-count-fulltime",
       "pageId": "ranking:social-welfare-facility-staff-count-fulltime",
       "title": "社会福祉施設従事者数",
@@ -10081,146 +10229,6 @@
       "consumers": [
         {
           "pageId": "ranking:sportswear-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "spouse-employment-income-worker-households",
-      "pageId": "ranking:spouse-employment-income-worker-households",
-      "title": "世帯主の配偶者の勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L4111012"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L4111012"
-        },
-        "derived": false,
-        "configHash": "4639d764fe1720e7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:spouse-employment-income-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:spouse-employment-income-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "spouse-income",
-      "pageId": "ranking:spouse-income",
-      "title": "配偶者の収入（勤労者世帯）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3111012"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3111012"
-        },
-        "derived": false,
-        "configHash": "dc11fedf37a5c62a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:spouse-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "spouse-income-annual-income",
-      "pageId": "ranking:spouse-income-annual-income",
-      "title": "世帯主の配偶者の収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L761102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L761102"
-        },
-        "derived": false,
-        "configHash": "9ad6ba9f3f23a434"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:spouse-income-annual-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:spouse-income-annual-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "spouse-income-worker-households",
-      "pageId": "ranking:spouse-income-worker-households",
-      "title": "世帯主の配偶者の収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7111012"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7111012"
-        },
-        "derived": false,
-        "configHash": "49343e7328cfebee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:spouse-income-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:spouse-income-worker-households",
           "kind": "ranking"
         }
       ],

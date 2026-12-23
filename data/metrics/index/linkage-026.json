@@ -2,6 +2,111 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "infant-home-capacity",
+      "pageId": "ranking:infant-home-capacity",
+      "title": "乳児院定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2514"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2514"
+        },
+        "derived": false,
+        "configHash": "3ba6f268622f002b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:infant-home-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "infant-home-count",
+      "pageId": "ranking:infant-home-count",
+      "title": "乳児院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2513"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2513"
+        },
+        "derived": false,
+        "configHash": "8409d0dfceed65f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:infant-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "infant-home-residents",
+      "pageId": "ranking:infant-home-residents",
+      "title": "乳児院在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2515"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2515"
+        },
+        "derived": false,
+        "configHash": "2247afa5646d76b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:infant-home-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "infant-home-staff-count-fulltime",
       "pageId": "ranking:infant-home-staff-count-fulltime",
       "title": "乳児院従事者数",
@@ -8410,105 +8515,6 @@
       "consumers": [
         {
           "pageId": "ranking:japan-health-insurance-society-establishment-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "japan-health-insurance-society-insured-count",
-      "pageId": "ranking:japan-health-insurance-society-insured-count",
-      "title": "全国健康保険協会管掌健康保険被保険者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J4202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J4202"
-        },
-        "derived": false,
-        "configHash": "047bbf0c80309827"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:japan-health-insurance-society-insured-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "japan-health-insurance-society-medical-expense-dependents-per-person",
-      "pageId": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
-      "title": "全国保険協会管掌健康保険医療費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I1520502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I1520502"
-        },
-        "derived": false,
-        "configHash": "e161defa29d184ad"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "japan-health-insurance-society-medical-expense-insured-per-person",
-      "pageId": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
-      "title": "全国保険協会管掌健康保険医療費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I1520501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I1520501"
-        },
-        "derived": false,
-        "configHash": "513bac2545ba797e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
           "kind": "ranking"
         }
       ],

@@ -23,26 +23,25 @@ export const studentsRequiringJapaneseInstruction: MetricConfig = {
         "令和7年度の都道府県別集計について、外国籍と日本国籍の「合計」列を都道府県ごとに合算した公立学校在籍者数。",
       provenance: {
         publicationIndexUrl: "https://www.mext.go.jp/b_menu/houdou/31/09/1421569_00007.htm",
-        pdfUrl: "https://www.mext.go.jp/content/20260525-mxt_kyokoku-000049811_03.pdf",
+        url: "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478842",
         table:
           "都道府県別 日本語指導が必要な外国籍の児童生徒の在籍人数 / 日本国籍の児童生徒の在籍人数（公立）",
-        pdfPage: 10,
         valueColumn: "令和7年度 合計（外国籍と日本国籍を合算）",
         dataYear: "令和7年度（2025年5月1日現在）",
-        accessedAt: "2026-08-29",
+        accessedAt: "2026-12-24",
         extraction:
-          "PDF物理ページ10・15をpdftotext -layoutで抽出し、都道府県行の令和7年度合計列を読み、外国籍と日本国籍を合算。抽出スクリプト: packages/ops/src/data/fetch-japanese-instruction-students.mjs",
+          "e-StatのExcel 2ファイル（1-1-3・1-1-7）をSHA-256で照合し、令和7年度の合計列を読む（packages/ops/src/open-data/ingest-source-files.mjs）。",
         verification:
-          "両表を各47都道府県抽出。外国籍全国計73,313人、日本国籍全国計11,446人、合算84,759人が公表合計と一致。PDF SHA-256 c94028f6385bfa735095d796c70adf85804a7e342b64d1d57e1aa84e06f4bedc。",
+          "47都道府県の合計が、外国籍73,313人・日本国籍11,446人の公表合計と一致することを確認。",
         restore:
-          "node packages/ops/src/data/fetch-japanese-instruction-students.mjs --check でPDFのhash、47都道府県、全国計を再検証。--write-localで.local/r2へ生成。",
+          "node --import tsx packages/ops/src/open-data/ingest-source-files.mjs --metric students-requiring-japanese-instruction --download /tmp/stats47-source-files && node --import tsx packages/ops/src/open-data/ingest-source-files.mjs --metric students-requiring-japanese-instruction --src-dir /tmp/stats47-source-files --write-local --out /tmp/students-requiring-japanese-instruction.json",
       },
     },
     displayName: "文部科学省",
     url: "https://www.mext.go.jp/b_menu/houdou/31/09/1421569_00007.htm",
   },
   entities: ["prefecture"],
-  years: { years: [2025] },
+  years: { from: 2025, to: 2025 },
   yearFormat: "fiscal",
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -56,5 +55,5 @@ export const studentsRequiringJapaneseInstruction: MetricConfig = {
   },
   calculation: { isCalculated: false },
   surveyId: "japanese-language-instruction-survey",
-  isActive: false,
+  isActive: true,
 };

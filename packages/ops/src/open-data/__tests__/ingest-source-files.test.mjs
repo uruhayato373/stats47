@@ -198,8 +198,8 @@ test('手元の原本が入れ替わっていたら何も作らない', () => {
   assert.throws(() => assertSources(dir, ['idwr']), /SHA-256 mismatch/);
 });
 
-test('指標定義: 34 指標すべてに定義があり、年の範囲と取り込みの手順がそろう', () => {
-  assert.equal(Object.keys(DATASETS).length, 34);
+test('指標定義: 40 指標すべてに定義があり、年の範囲と取り込みの手順がそろう', () => {
+  assert.equal(Object.keys(DATASETS).length, 40);
   for (const key of Object.keys(DATASETS)) {
     const config = loadMetricConfig(key);
     assert.deepEqual(config.entities, ['prefecture'], key);

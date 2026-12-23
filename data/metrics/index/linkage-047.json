@@ -2,6 +2,706 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "registered-museum-visitors",
+      "pageId": "ranking:registered-museum-visitors",
+      "title": "登録博物館の入館者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040439522&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3b4c4683883b0612"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:cultural-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:education-culture",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:registered-museum-visitors",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:cultural-participation",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:education-culture",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "cultural-participation",
+        "education-culture"
+      ]
+    },
+    {
+      "metricKey": "registered-tangible-cultural-property-building-count",
+      "pageId": "ranking:registered-tangible-cultural-property-building-count",
+      "title": "登録有形文化財（建造物）の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_05.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "05ad88ea3af275f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:registered-tangible-cultural-property-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "regular-cash-salary-female",
+      "pageId": "ranking:regular-cash-salary-female",
+      "title": "きまって支給する現金給与月額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620104"
+        },
+        "derived": false,
+        "configHash": "6c090794d7be8a57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:regular-cash-salary-female",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:labor-wages",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "labor-wages"
+      ]
+    },
+    {
+      "metricKey": "regular-cash-salary-female-pre2019",
+      "pageId": "ranking:regular-cash-salary-female-pre2019",
+      "title": "きまって支給する現金給与月額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620102"
+        },
+        "derived": false,
+        "configHash": "5192644a9b0f2981"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:regular-cash-salary-female-pre2019",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "regular-cash-salary-male",
       "pageId": "ranking:regular-cash-salary-male",
       "title": "きまって支給する現金給与月額",
@@ -8376,371 +9076,6 @@
       "themes": [
         "retail-commerce"
       ]
-    },
-    {
-      "metricKey": "retail-sales-area-by-class",
-      "pageId": "ranking:retail-sales-area-by-class",
-      "title": "小売業売場面積（経済センサス活動調査・小売計）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004003261",
-          "filters": {
-            "cdTab": "704-2021",
-            "cdCat01": "I2",
-            "cdCat02": "00"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004003261",
-          "cdCat01": "I2",
-          "cdCat02": "00",
-          "cdTab": "704-2021"
-        },
-        "derived": false,
-        "configHash": "ec1a2cc0a440bf53"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:retail-commerce",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:retail-establishments-by-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:retail-sales-area-by-class",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:retail-commerce",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "retail-commerce"
-      ]
-    },
-    {
-      "metricKey": "retail-store-count",
-      "pageId": "ranking:retail-store-count",
-      "title": "小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H6130"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H6130"
-        },
-        "derived": false,
-        "configHash": "ffdca0b56fc527ae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "retail-store-count-per-1000",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:retail-store-count-vs-nurses-per-100k-population",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:retail-store-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:retail-store-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "retail-store-count-alt",
-      "pageId": "ranking:retail-store-count-alt",
-      "title": "小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H6130"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H6130"
-        },
-        "derived": false,
-        "configHash": "ffdca0b56fc527ae"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:retail-store-count-alt",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:retail-store-count-alt",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "retail-store-count-per-1000",
-      "pageId": null,
-      "title": "小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06101"
-        },
-        "derived": false,
-        "configHash": "bde1b3c732055d6c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:convenience-store-density-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:retail-store-count-per-1000",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:retail-commerce",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:retail-store-count-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

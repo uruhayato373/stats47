@@ -2,6 +2,73 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "food-sanitation-inspection",
+      "pageId": "ranking:food-sanitation-inspection",
+      "title": "食品収去試験数（都道府県別）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026844",
+          "filters": {
+            "cdTab": "1300"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026844",
+          "cdTab": "1300"
+        },
+        "derived": false,
+        "configHash": "f1fdd15371ea55b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:food-sanitation-inspection",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "food-sanitation-inspection-count",
+      "pageId": "ranking:food-sanitation-inspection-count",
+      "title": "食品衛生関係検査件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I2403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I2403"
+        },
+        "derived": false,
+        "configHash": "77d49b58d3861873"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:food-sanitation-inspection-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-self-sufficiency-rate-calorie",
       "pageId": "ranking:food-self-sufficiency-rate-calorie",
       "title": "食料自給率（カロリーベース）",
@@ -13445,275 +13512,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "game-console-consumption-quantity",
-      "pageId": "ranking:game-console-consumption-quantity",
-      "title": "ゲーム機購入数量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "090203010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "090203010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "71a7991ad0171e09"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:game-console-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "game-meat-utilization",
-      "pageId": "ranking:game-meat-utilization",
-      "title": "ジビエの利用量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004046286",
-          "filters": {
-            "cdCat02": "1008"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004046286",
-          "cdCat02": "1008"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat01",
-            "scheme": "name"
-          }
-        },
-        "derived": true,
-        "configHash": "e556b314507be867"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:agriculture-production",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:game-meat-utilization",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:agriculture-production",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "agriculture-production"
-      ]
     }
   ]
 }

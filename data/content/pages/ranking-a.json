@@ -8306,6 +8306,14 @@
       "published": true
     },
     {
+      "id": "ranking:doctorless-district-count",
+      "kind": "ranking",
+      "key": "doctorless-district-count",
+      "title": "無医地区の数",
+      "href": "/ranking/doctorless-district-count",
+      "published": false
+    },
+    {
       "id": "ranking:dog-registration-count",
       "kind": "ranking",
       "key": "dog-registration-count",
@@ -11800,6 +11808,14 @@
       "title": "従業者数",
       "href": "/ranking/employees-other-services",
       "published": true
+    },
+    {
+      "id": "ranking:employees-pension-average-monthly-amount",
+      "kind": "ranking",
+      "key": "employees-pension-average-monthly-amount",
+      "title": "厚生年金の平均受給月額",
+      "href": "/ranking/employees-pension-average-monthly-amount",
+      "published": false
     },
     {
       "id": "ranking:employees-pension-beneficiary-count",

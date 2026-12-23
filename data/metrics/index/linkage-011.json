@@ -2,6 +2,45 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-built-2011-2013-sep",
+      "pageId": "ranking:dwellings-built-2011-2013-sep",
+      "title": "建築時期別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1623"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1623"
+        },
+        "derived": false,
+        "configHash": "a9128aab5dee5034"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-built-2011-2013-sep",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:dwellings-built-2011-2013-sep",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-2011-2015",
       "pageId": "ranking:dwellings-built-2011-2015",
       "title": "建築時期別住宅数",
@@ -5481,45 +5520,6 @@
         },
         {
           "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
-      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
-      "title": "いずれも65歳以上高齢夫婦世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6505"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6505"
-        },
-        "derived": false,
-        "configHash": "1281fd56a8d6d441"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-pension",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
           "kind": "ranking"
         }
       ],

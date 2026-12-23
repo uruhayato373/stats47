@@ -9,7 +9,8 @@
     "classes",
     "rules",
     "smallArea",
-    "tables"
+    "tables",
+    "files"
   ],
   "additionalProperties": false,
   "properties": {
@@ -258,6 +259,141 @@
             },
             "uniqueItems": true,
             "minItems": 1
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "description": "ファイル提供の調査の採否。区分ごとの統計コードと、1調査ずつ決めたもの。合わせて population と一致する",
+      "required": [
+        "observedAt",
+        "population",
+        "classes",
+        "surveys"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "observedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "population": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "class",
+              "decision",
+              "reason",
+              "statCodes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "class": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decision": {
+                "enum": [
+                  "covered",
+                  "excluded",
+                  "hold",
+                  "implemented"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recheck": {
+                "type": "string",
+                "minLength": 1
+              },
+              "statCodes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^\\d{8}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "decision": {
+                      "const": "hold"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "recheck"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "surveys": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "statCode",
+              "statName",
+              "decision",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "statCode": {
+                "type": "string",
+                "pattern": "^\\d{8}$"
+              },
+              "statName": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decision": {
+                "enum": [
+                  "covered",
+                  "excluded",
+                  "hold",
+                  "implemented"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recheck": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "decision": {
+                      "const": "hold"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "recheck"
+                  ]
+                }
+              }
+            ]
           }
         }
       }

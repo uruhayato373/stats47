@@ -4,7 +4,7 @@
 //   npm run estat:tables -- --work <dir> --write   # 件数を台帳へ書く。判断 (rules・tables・smallArea の採否) は人が書く
 import fs from "node:fs";
 import path from "node:path";
-import { datasetPath } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { fetchMetaInfo, listAllTables } from "../../../packages/ops/src/estat/catalog-api.mjs";
 import { CLASS_REASONS, classifyTables, matchRule, smallAreaBundle } from "../../../packages/ops/src/estat/table-classification.mjs";
 import { asArray, summarizeMeta } from "../../../packages/estat-api/src/catalog/normalize.mjs";
@@ -12,7 +12,7 @@ import { asArray, summarizeMeta } from "../../../packages/estat-api/src/catalog/
 /** getStatsList の searchKind。1 が一般の表、2 が小地域・地域メッシュ */
 const SMALL_AREA_KIND = "2";
 const FETCH_WORKERS = 5;
-const METRICS_DIR = "data/metrics";
+const METRICS_DIR = datasetDir("metrics.definitions");
 const PROBE = /北海道|青森|東京|大阪|沖縄/;
 const args = process.argv.slice(2);
 const work = args[args.indexOf("--work") + 1];
@@ -90,6 +90,8 @@ const smallCounts = count(small, (row) => bundleKey(smallAreaBundle(row)));
 const decidedBundles = new Map(ledger.smallArea.map((b) => [bundleKey(b), b]));
 for (const key of smallCounts.keys()) if (!decidedBundles.has(key)) problems.push(`採否の無い小地域の束: ${key}`);
 for (const key of decidedBundles.keys()) if (!smallCounts.has(key)) problems.push(`実物に無い小地域の束: ${key}`);
+const fileCodes = [...ledger.files.classes.flatMap((c) => c.statCodes), ...ledger.files.surveys.map((s) => s.statCode)];
+if (fileCodes.length !== ledger.files.population || new Set(fileCodes).size !== fileCodes.length) problems.push(`ファイル提供の調査 ${ledger.files.population} 件に、漏れか重複がある (${fileCodes.length} 件)`);
 if ((classCounts.get("unverified") ?? 0) > 0) problems.push(`地域の軸を確かめていない表 ${classCounts.get("unverified")} 件`);
 
 const next = {

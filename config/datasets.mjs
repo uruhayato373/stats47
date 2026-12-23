@@ -940,7 +940,7 @@ export const DATASETS = [
   d("estat.ssds-year-format-decisions", "data/estat/ssds-year-format/decisions.json", "ledger", "data", "data", "SSDS の指標の年の区切り (暦年 / 年度) の判断。期間で決まらない調査の年の呼び方・定義ページの誤りの上書き・都道府県の指標と同じ定義だと確かめた市区町村の指標・判定できない指標の一覧 (理由付き・縮小専用)。検査は npm run estat:ssds-year-format:check", { schema: "data/estat/ssds-year-format/decisions.schema.json", refs: [
       { field: "undetermined[].key", to: "registry:metrics" },
     ] }),
-  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表の全件の採否。区分ごとの件数と理由、県か市区町村を比べられる最新の表への調査ごとの規則 (題の正規表現で対象の表番号を再生できる)、軸を確かめた表ごとの判断を持つ。同じ表を調べ直す前に引く。件数は npm run estat:tables が実物と照合する", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
+  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表の全件の採否。区分ごとの件数と理由、県か市区町村を比べられる最新の表への調査ごとの規則 (題の正規表現で対象の表番号を再生できる)、軸を確かめた表ごとの判断、ファイルだけで提供される調査の採否を持つ。同じ表を調べ直す前に引く。件数は npm run estat:tables が実物と照合する", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
       { field: "tables[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),

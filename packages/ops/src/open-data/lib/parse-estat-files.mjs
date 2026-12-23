@@ -1,5 +1,5 @@
 /**
- * e-Stat のファイル提供の統計表 (介護保険事業状況報告・調剤医療費の動向・在日米軍施設) から県別の値を取り出す読み取り。
+ * e-Stat のファイル提供の統計表 (介護保険・調剤医療費・在日米軍施設・年金・健診・高卒就職・無医地区・日本語指導) から県別の値を取り出す読み取り。
  * 列は見出しの文字で特定し、県の並びは県名で確かめる。形が変わったら止まる。
  */
 import assert from 'node:assert/strict';
@@ -58,4 +58,32 @@ export function parseUsForcesArea(csv) {
   const total = areas.reduce((a, b) => a + b, 0);
   areas.forEach((area, i) => assert.ok(Math.abs((area / total) * 100 - Number.parseFloat(rows[i + 1][2])) <= 0.0101, `US forces: share of ${PREFECTURES[i].prefName}`));
   return { areas, total };
+}
+
+/**
+ * 県名の行を名前で探す表。headers は [行, 列, 見出し] で、列の意味が変わったら止まる。
+ * 47 県 (と extra の行) の合計を、全国の行 total と列ごとに照合する。rounding は、公表値が単位未満を丸めているときの差の上限。
+ */
+export function readPrefectureRows(workbook, { sheet: sheetName, headers, nameColumn, totalColumn = nameColumn, total, columns, extra = [], rounding = 0 }) {
+  const sheet = sheetName ? workbook.getWorksheet(sheetName) : workbook.worksheets[0];
+  assert.ok(sheet, `${sheetName}: sheet missing`);
+  const at = (r, c) => text(cellValue(sheet.getCell(r, c)));
+  for (const [r, c, label] of headers) assert.equal(at(r, c), label, `${sheet.name}: header ${r},${c}`);
+  const read = (names, column = nameColumn) => {
+    const rows = Array.from({ length: sheet.rowCount }, (_, i) => i + 1).filter((r) => names.includes(at(r, column)));
+    assert.equal(rows.length, 1, `${sheet.name}: ${names[0]} matched ${rows.length} rows`);
+    return columns.map((c) => {
+      const value = Number(at(rows[0], c) || NaN);
+      assert.ok(Number.isInteger(value) && value >= 0, `${sheet.name}: ${names[0]} column ${c} ${value}`);
+      return value;
+    });
+  };
+  const prefectures = PREFECTURES.map((p) => read([p.prefName, shortName(p.prefName)]));
+  const national = read([total], totalColumn);
+  const all = [...prefectures, ...extra.map((name) => read([name]))];
+  columns.forEach((c, i) => {
+    const sum = all.reduce((s, row) => s + row[i], 0);
+    assert.ok(Math.abs(sum - national[i]) <= rounding, `${sheet.name}: sum of column ${c} ${sum} != ${national[i]}`);
+  });
+  return { prefectures, national };
 }

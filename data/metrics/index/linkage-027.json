@@ -2,6 +2,105 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "japan-health-insurance-society-insured-count",
+      "pageId": "ranking:japan-health-insurance-society-insured-count",
+      "title": "全国健康保険協会管掌健康保険被保険者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4202"
+        },
+        "derived": false,
+        "configHash": "047bbf0c80309827"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:japan-health-insurance-society-insured-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japan-health-insurance-society-medical-expense-dependents-per-person",
+      "pageId": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
+      "title": "全国保険協会管掌健康保険医療費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I1520502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I1520502"
+        },
+        "derived": false,
+        "configHash": "e161defa29d184ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japan-health-insurance-society-medical-expense-insured-per-person",
+      "pageId": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
+      "title": "全国保険協会管掌健康保険医療費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I1520501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I1520501"
+        },
+        "derived": false,
+        "configHash": "513bac2545ba797e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japan-health-insurance-society-medical-expense-per-person-total",
       "pageId": "ranking:japan-health-insurance-society-medical-expense-per-person-total",
       "title": "全国健康保険協会管掌健康保険1人当たり医療費",
@@ -7510,108 +7609,6 @@
       "themes": [
         "education-culture"
       ]
-    },
-    {
-      "metricKey": "junior-high-school-long-absence-ratio-over-30days-per-1000",
-      "pageId": "ranking:junior-high-school-long-absence-ratio-over-30days-per-1000",
-      "title": "中学校長期欠席生徒比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E09212"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E09212"
-        },
-        "derived": false,
-        "configHash": "e7b0e1f59f3d1c5a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-high-school-long-absence-ratio-over-30days-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-high-school-long-term-absence",
-      "pageId": "ranking:junior-high-school-long-term-absence",
-      "title": "中学校長期欠席生徒数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E3505"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E3505"
-        },
-        "derived": false,
-        "configHash": "23d2c3dc3a925d87"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-high-school-long-term-absence",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-high-school-long-term-absence-school-refusal",
-      "pageId": "ranking:junior-high-school-long-term-absence-school-refusal",
-      "title": "中学校長期欠席生徒数（不登校）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E350502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E350502"
-        },
-        "derived": false,
-        "configHash": "d7934cb634fb5831"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-high-school-long-term-absence-school-refusal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

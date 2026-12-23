@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T03:29:27.631Z",
-  "masterSurveyCount": 175,
+  "masterSurveyCount": 178,
   "ranking": {
-    "metrics": 5967,
-    "activeMetrics": 5820,
-    "applicableMetrics": 5724,
-    "activeApplicableMetrics": 5580,
-    "notApplicable": 243,
-    "activeNotApplicable": 240,
-    "resolved": 5723,
-    "unresolved": 1,
-    "coveragePct": 99.98,
-    "activeResolved": 5579,
-    "activeUnresolved": 1,
-    "activeCoveragePct": 99.98,
+    "metrics": 5972,
+    "activeMetrics": 5826,
+    "applicableMetrics": 5728,
+    "activeApplicableMetrics": 5585,
+    "notApplicable": 244,
+    "activeNotApplicable": 241,
+    "resolved": 5728,
+    "unresolved": 0,
+    "coveragePct": 100,
+    "activeResolved": 5585,
+    "activeUnresolved": 0,
+    "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
       "administrative-case-count",
       "blood-donation-donors-count",
@@ -255,11 +255,10 @@
       "traditional-building-preservation-district-count",
       "tsunami-evacuation-building-count",
       "tsunami-evacuation-tower-count",
-      "us-forces-exclusive-facility-area"
+      "us-forces-exclusive-facility-area",
+      "worker-health-checkup-findings-rate"
     ],
-    "activeUnresolvedKeys": [
-      "late-elderly-insurance-premium-per-person"
-    ],
+    "activeUnresolvedKeys": [],
     "perSurveyActive": {
       "academic-achievement-survey": 21,
       "accommodation-survey": 16,
@@ -286,6 +285,7 @@
       "construction-work-statistics": 17,
       "cpi-annual": 38,
       "crop-statistics": 58,
+      "doctorless-district-survey": 1,
       "dv-consultation-report": 1,
       "economic-census-activity": 194,
       "economic-census-basic": 72,
@@ -314,6 +314,7 @@
       "health-admin-report": 57,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
+      "high-school-graduate-employment-survey": 1,
       "hilly-area-direct-payment-report": 1,
       "hospital-report": 16,
       "household-survey": 85,
@@ -324,6 +325,7 @@
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 39,
       "japan-post-statistics": 10,
+      "japanese-language-instruction-survey": 1,
       "job-placement-statistics": 22,
       "junior-high-athletics-membership-survey": 10,
       "kakei-chousa": 853,
@@ -331,6 +333,7 @@
       "labor-market-annual": 26,
       "labor-union-basic-survey": 2,
       "late-elderly-medical-annual-report": 4,
+      "late-elderly-medical-insured-survey": 1,
       "life-insurance-business-statistics": 9,
       "life-tables": 12,
       "livestock-distribution-survey": 2,
@@ -371,7 +374,7 @@
       "passenger-regional-flow-survey": 4,
       "patent-administration-annual-report": 8,
       "patient-survey": 59,
-      "pension-insurance-annual-report": 16,
+      "pension-insurance-annual-report": 18,
       "petroleum-sales-statistics": 1,
       "physician-survey": 20,
       "police-statistics": 49,
@@ -3029,6 +3032,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "doctorless-district-survey",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "dv-consultation-report",
       "rankingCount": 1,
       "themeKeys": [
@@ -3399,6 +3408,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "high-school-graduate-employment-survey",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "hilly-area-direct-payment-report",
       "rankingCount": 1,
       "themeKeys": [
@@ -3551,7 +3566,7 @@
     },
     {
       "surveyId": "japanese-language-instruction-survey",
-      "rankingCount": 0,
+      "rankingCount": 1,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -4039,6 +4054,12 @@
       "blogSlugs": [
         "late-elderly-medical-expense-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "late-elderly-medical-insured-survey",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "life-insurance-business-statistics",
@@ -4573,7 +4594,7 @@
     },
     {
       "surveyId": "pension-insurance-annual-report",
-      "rankingCount": 16,
+      "rankingCount": 18,
       "themeKeys": [],
       "blogSlugs": [
         "national-pension-full-exemption-rate-prefecture-gap",

@@ -218,6 +218,14 @@
       "published": true
     },
     {
+      "id": "survey:doctorless-district-survey",
+      "kind": "survey",
+      "key": "doctorless-district-survey",
+      "title": "無医地区等調査",
+      "href": "/survey/doctorless-district-survey",
+      "published": false
+    },
+    {
       "id": "survey:dv-consultation-report",
       "kind": "survey",
       "key": "dv-consultation-report",
@@ -450,6 +458,14 @@
       "published": true
     },
     {
+      "id": "survey:high-school-graduate-employment-survey",
+      "kind": "survey",
+      "key": "high-school-graduate-employment-survey",
+      "title": "高等学校卒業（予定）者の就職（内定）状況に関する調査",
+      "href": "/survey/high-school-graduate-employment-survey",
+      "published": false
+    },
+    {
       "id": "survey:hilly-area-direct-payment-report",
       "kind": "survey",
       "key": "hilly-area-direct-payment-report",
@@ -592,6 +608,14 @@
       "title": "後期高齢者医療事業年報",
       "href": "/survey/late-elderly-medical-annual-report",
       "published": true
+    },
+    {
+      "id": "survey:late-elderly-medical-insured-survey",
+      "kind": "survey",
+      "key": "late-elderly-medical-insured-survey",
+      "title": "後期高齢者医療制度被保険者実態調査",
+      "href": "/survey/late-elderly-medical-insured-survey",
+      "published": false
     },
     {
       "id": "survey:life-insurance-business-statistics",

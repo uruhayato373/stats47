@@ -374,7 +374,16 @@
     "気象庁「過去の気象データ」平年値（1991〜2020年）": "weather-statistics",
     "厚生労働省「介護保険事業状況報告（年報）」": "long-term-care-insurance-annual-report",
     "農林水産省「作物統計調査」収穫量累年統計 水稲": "crop-statistics",
-    "農林水産省「農業集落カード（地域指標データ）」生活関連施設までの所要時間": "agriculture-forestry-census"
+    "農林水産省「農業集落カード（地域指標データ）」生活関連施設までの所要時間": "agriculture-forestry-census",
+    "厚生労働省「厚生年金保険・国民年金事業月報（速報）」": "pension-insurance-annual-report",
+    "文部科学省「高等学校卒業（予定）者の就職（内定）状況に関する調査」": "high-school-graduate-employment-survey",
+    "厚生労働省「無医地区等調査」": "doctorless-district-survey",
+    "作物統計調査（市町村別データ）": "crop-statistics",
+    "６次産業化総合調査": "sixth-industry-survey",
+    "特用林産基礎資料": "special-forest-products-statistics",
+    "農林業センサス": "agriculture-forestry-census",
+    "後期高齢者医療制度被保険者実態調査": "late-elderly-medical-insured-survey",
+    "建築着工統計調査": "housing-starts-statistics"
   },
   "statsDataIdToSurveyOverride": {
     "0004008606": {
@@ -793,6 +802,7 @@
     "厚生労働省「調剤医療費（電算処理分）の動向」": "審査支払機関が処理した調剤レセプトを集計した業務の記録で、統計調査を原典としないため",
     "国立健康危機管理研究機構「感染症発生動向調査週報（IDWR）」速報データ": "感染症法に基づき医療機関が届け出た患者数を集計した記録で、統計調査を原典としないため",
     "総務省「財政状況資料集」（令和6年度）": "地方公共団体が公表する財務書類をまとめた資料で、統計調査を原典としないため",
-    "防衛省「在日米軍施設・区域の状況」": "防衛省が管理する施設・区域の面積の記録で、統計調査を原典としないため"
+    "防衛省「在日米軍施設・区域の状況」": "防衛省が管理する施設・区域の面積の記録で、統計調査を原典としないため",
+    "厚生労働省「定期健康診断結果報告」": "事業者が労働基準監督署へ提出した健診結果の報告を集計したもので、統計調査を原典としないため"
   }
 }
