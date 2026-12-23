@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 907,
+    "count": 912,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",

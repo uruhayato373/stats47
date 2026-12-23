@@ -2271,7 +2271,7 @@
     },
     {
       "metricKey": "health-checkup-bmi-25-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-bmi-25-plus-rate",
       "title": "BMIが25以上の人の割合",
       "sources": [],
       "recipe": {
@@ -4249,7 +4249,7 @@
     },
     {
       "metricKey": "health-checkup-glucose-medication-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-glucose-medication-rate",
       "title": "血糖を下げる薬やインスリン注射を使っている人の割合",
       "sources": [],
       "recipe": {
@@ -4273,7 +4273,7 @@
     },
     {
       "metricKey": "health-checkup-hba1c-65-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-hba1c-65-plus-rate",
       "title": "HbA1cが6.5%以上の人の割合",
       "sources": [],
       "recipe": {
@@ -4515,7 +4515,7 @@
     },
     {
       "metricKey": "health-checkup-lipid-medication-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-lipid-medication-rate",
       "title": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
       "sources": [],
       "recipe": {
