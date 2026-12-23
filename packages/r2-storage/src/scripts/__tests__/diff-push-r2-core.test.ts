@@ -189,6 +189,20 @@ describe('(b) 段階導入: CI では既定で警告して続行', () => {
   });
 });
 
+describe('送る順番', () => {
+  it('ランキングの値を item.json より先に送る (item だけ新しい年になるとページが 500 になる)', async () => {
+    const { io, puts } = fakeIo();
+    await run([
+      file('app/ranking/a/item.json', '1'), file('app/ranking/a/values.json', '2'),
+      file('app/geo/x/item.json', '3'), file('app/ranking/b/item.json', '4'), file('app/ranking/b/values.json', '5'),
+    ], io);
+    expect(puts).toEqual([
+      'app/ranking/a/values.json', 'app/geo/x/item.json', 'app/ranking/b/values.json',
+      'app/ranking/a/item.json', 'app/ranking/b/item.json',
+    ]);
+  });
+});
+
 describe('(c) 書いた後の照合', () => {
   it('1 件でも PUT に失敗したら件数不一致で止まる', async () => {
     const { io } = fakeIo({ putFails: (key) => key.endsWith('b.json') });
