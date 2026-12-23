@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { parseCityProfileSnapshot } from '../../repositories/schemas/city-profile.schema';
 import { CITY_INDUSTRY_METRICS, CITY_INDUSTRY_TOTAL_METRIC_KEY, CITY_POPULATION_PROJECTION_METRICS } from '../../types/city-profile';
-import { buildCityProfiles, cityIndustryLead, cityPopulationLead } from '../build-city-profile';
+import { buildCityIndustryLeaders, buildCityProfiles, cityIndustryLead, cityPopulationLead } from '../build-city-profile';
 
 import type { CityPopulationHistoryRow } from '../build-city-databooks';
 
@@ -73,6 +73,16 @@ describe('buildCityProfiles', () => {
   it('作った値は配信の schema を通り、知らない欄が足されても読める', () => {
     const profile = JSON.parse(JSON.stringify(build().get('23211')!));
     expect(parseCityProfileSnapshot({ ...profile, later: 1 })).toEqual(profile);
+  });
+});
+
+describe('buildCityIndustryLeaders', () => {
+  it('従業者が下限に満たない市区町村を順位に入れない (1 事業所で割合が動く町が上位を占めない)', () => {
+    const entities = areaCodes.map((code) => ({ code, name: `市${code}`, prefectureCode: `${code.slice(0, 2)}000` }));
+    const leaders = buildCityIndustryLeaders(entities, build());
+    // 10426 は宿泊・飲食が 80% だが、総数 100 人なので対象外
+    expect(leaders.cityCount).toBe(1);
+    expect(leaders.industries.find((row) => row.rankingKey === LODGING)!.leaders.map((row) => row.areaCode)).toEqual(['23211']);
   });
 });
 

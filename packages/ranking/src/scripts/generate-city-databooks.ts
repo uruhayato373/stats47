@@ -18,9 +18,10 @@ import {
 } from '@stats47/data-configs/geo-scope';
 
 import { buildCityDatabooks, buildWardBreakdowns } from '../municipalities/build-city-databooks';
-import { buildCityProfiles } from '../municipalities/build-city-profile';
+import { buildCityIndustryLeaders, buildCityProfiles } from '../municipalities/build-city-profile';
 import { cityDatabookKeyPath } from '../types/city-databook';
 import {
+  CITY_INDUSTRY_LEADERS_KEY_PATH,
   CITY_INDUSTRY_METRICS,
   CITY_INDUSTRY_TOTAL_METRIC_KEY,
   CITY_POPULATION_PROJECTION_METRICS,
@@ -30,7 +31,7 @@ import {
   municipalityRankingItemKeyPath,
   municipalityRankingValuesKeyPath,
 } from '../types/municipality-snapshot';
-import { parseCityProfileSnapshot } from '../repositories/schemas/city-profile.schema';
+import { parseCityIndustryLeadersSnapshot, parseCityProfileSnapshot } from '../repositories/schemas/city-profile.schema';
 import { parseCityDatabookSnapshot, parseMunicipalityRankingItemSnapshot, parseMunicipalityRankingValuesSnapshot } from '../repositories/schemas/municipality-ranking.schemas';
 import { fetchCitiesPayload } from './generate-municipality-ranking';
 
@@ -42,7 +43,8 @@ import type {
 
 /**
  * 市区町村ページのデータブック (`app/areas/<県>/cities/<市区町村>/databook.json`) と、
- * 人口の見通し・産業の構成 (同じ場所の `profile.json`。`app/stats` の観測値から計算する) を生成する。
+ * 人口の見通し・産業の構成 (同じ場所の `profile.json`)、産業ごとに割合が高い市区町村
+ * (`app/municipalities/industry-leaders.json`) を生成する。後の 2 つは `app/stats` の観測値から計算する。
  *
  * 入力は市区町村ランキングの配信値。`--input-root` (既定 `.local/r2`) に同じ run で生成した版があればそれを、
  * 無ければ配信中の版 (`--source-base`) を読む。どちらを読んでも、反映後に R2 にある版と同じ値になる
@@ -174,6 +176,10 @@ async function main(): Promise<void> {
       )),
     ]),
   });
+
+  const leadersPath = path.join(outputRoot, ...CITY_INDUSTRY_LEADERS_KEY_PATH.split('/'));
+  await mkdir(path.dirname(leadersPath), { recursive: true });
+  await writeFile(leadersPath, JSON.stringify(parseCityIndustryLeadersSnapshot(buildCityIndustryLeaders(entities, profiles))), 'utf8');
 
   let largest = 0;
   for (const databook of databooks.values()) {

@@ -1,4 +1,5 @@
 export * from './components/CityFinanceTrendChart';
+export * from './components/CityIndustryLeadersTable';
 export * from './components/MunicipalityPrefectureLinks';
 export * from './components/MunicipalityRankingCommentary';
 export * from './components/MunicipalityRankingExplorer';

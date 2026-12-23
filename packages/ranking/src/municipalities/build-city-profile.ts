@@ -2,6 +2,7 @@ import {
   CITY_INDUSTRY_METRICS,
   CITY_INDUSTRY_TOTAL_METRIC_KEY,
   CITY_POPULATION_PROJECTION_METRICS,
+  type CityIndustryLeadersSnapshot,
   type CityProfileIndustrySection,
   type CityProfilePopulationSection,
   type CityProfileSnapshot,
@@ -110,6 +111,43 @@ export function buildCityProfiles(input: BuildCityProfilesInput): Map<string, Ci
       { schemaVersion: 1, areaCode, industry: industries.get(areaCode) ?? null, population: populations.get(areaCode) ?? null },
     ])
   );
+}
+
+export const CITY_INDUSTRY_LEADERS_MIN_TOTAL_EMPLOYEES = 1000;
+export const CITY_INDUSTRY_LEADERS_LIMIT = 3;
+
+/** 産業ごとに従業者の割合が高い市区町村を選ぶ。同じ割合は市区町村コード順。 */
+export function buildCityIndustryLeaders(
+  entities: ReadonlyArray<{ code: string; name: string; prefectureCode: string }>,
+  profiles: ReadonlyMap<string, CityProfileSnapshot>
+): CityIndustryLeadersSnapshot {
+  const cities = entities.flatMap((entity) => {
+    const industry = profiles.get(entity.code)?.industry;
+    return industry && industry.totalEmployees >= CITY_INDUSTRY_LEADERS_MIN_TOTAL_EMPLOYEES ? [{ entity, industry }] : [];
+  });
+  if (cities.length === 0) throw new Error('no city has enough employees for industry leaders');
+  return {
+    schemaVersion: 1,
+    yearCode: cities[0]!.industry.yearCode,
+    minTotalEmployees: CITY_INDUSTRY_LEADERS_MIN_TOTAL_EMPLOYEES,
+    cityCount: cities.length,
+    industries: CITY_INDUSTRY_METRICS.map((metric) => {
+      const rows = cities.map(({ entity, industry }) => ({ entity, row: industry.industries.find((row) => row.industryCode === metric.industryCode)! }));
+      return {
+        ...metric,
+        nationalSharePercent: rows[0]!.row.nationalSharePercent,
+        leaders: rows
+          .sort((a, b) => b.row.sharePercent - a.row.sharePercent || a.entity.code.localeCompare(b.entity.code))
+          .slice(0, CITY_INDUSTRY_LEADERS_LIMIT)
+          .map(({ entity, row }) => ({
+            areaCode: entity.code,
+            areaName: entity.name,
+            prefectureCode: entity.prefectureCode,
+            sharePercent: row.sharePercent,
+          })),
+      };
+    }),
+  };
 }
 
 /** 「全国より割合が高い」と書く下限。人数が少ない町では数人の差で倍率が大きく動くので、割合と人数の両方で切る。 */

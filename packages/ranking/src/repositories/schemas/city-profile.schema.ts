@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import type { CityProfileSnapshot } from '../../types/city-profile';
+import type { CityIndustryLeadersSnapshot, CityProfileSnapshot } from '../../types/city-profile';
 
 const PointSchema = z.object({ year: z.number().int(), value: z.number().finite().nonnegative() });
 
@@ -33,4 +33,35 @@ export const CityProfileSnapshotSchema = z.object({
 
 export function parseCityProfileSnapshot(value: unknown): CityProfileSnapshot {
   return CityProfileSnapshotSchema.parse(value);
+}
+
+export const CityIndustryLeadersSnapshotSchema = z.object({
+  schemaVersion: z.literal(1),
+  yearCode: z.string().regex(/^\d{4}$/),
+  minTotalEmployees: z.number().int().positive(),
+  cityCount: z.number().int().positive(),
+  industries: z
+    .array(
+      z.object({
+        industryCode: z.string().min(1),
+        name: z.string().min(1),
+        rankingKey: z.string().min(1),
+        nationalSharePercent: z.number().min(0).max(100),
+        leaders: z
+          .array(
+            z.object({
+              areaCode: z.string().regex(/^\d{5}$/),
+              areaName: z.string().min(1),
+              prefectureCode: z.string().regex(/^\d{5}$/),
+              sharePercent: z.number().min(0).max(100),
+            })
+          )
+          .min(1),
+      })
+    )
+    .min(1),
+});
+
+export function parseCityIndustryLeadersSnapshot(value: unknown): CityIndustryLeadersSnapshot {
+  return CityIndustryLeadersSnapshotSchema.parse(value);
 }

@@ -69,6 +69,25 @@ export interface CityProfileSnapshot {
   population: CityProfilePopulationSection | null;
 }
 
+/** 産業ごとに、従業者の割合が高い市区町村 (`/municipalities/themes/local-economy` の表)。 */
+export interface CityIndustryLeadersSnapshot {
+  schemaVersion: 1;
+  yearCode: string;
+  /** 順位の対象にした市区町村の下限 (民営の従業者の総数)。人数の少ない町は 1 事業所で割合が大きく動く */
+  minTotalEmployees: number;
+  cityCount: number;
+  industries: Array<{
+    industryCode: string;
+    name: string;
+    rankingKey: string;
+    nationalSharePercent: number;
+    /** 割合の高い順 */
+    leaders: Array<{ areaCode: string; areaName: string; prefectureCode: string; sharePercent: number }>;
+  }>;
+}
+
+export const CITY_INDUSTRY_LEADERS_KEY_PATH = 'app/municipalities/industry-leaders.json';
+
 export function cityProfileKeyPath(prefectureCode: string, cityCode: string): string {
   return `app/areas/${prefectureCode}/cities/${cityCode}/profile.json`;
 }
