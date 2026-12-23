@@ -1,0 +1,586 @@
+{
+  "year": "2021",
+  "unit": "％",
+  "data": [
+    {
+      "areaCode": "20521",
+      "name": "坂城町",
+      "industry": "製造業",
+      "employees": 6011,
+      "total": 8256,
+      "value": 72.8,
+      "nationalSharePercent": 15.2
+    },
+    {
+      "areaCode": "07407",
+      "name": "磐梯町",
+      "industry": "製造業",
+      "employees": 1896,
+      "total": 2652,
+      "value": 71.5,
+      "nationalSharePercent": 15.2
+    },
+    {
+      "areaCode": "19424",
+      "name": "忍野村",
+      "industry": "製造業",
+      "employees": 4746,
+      "total": 6644,
+      "value": 71.4,
+      "nationalSharePercent": 15.2
+    },
+    {
+      "areaCode": "07402",
+      "name": "北塩原村",
+      "industry": "宿泊業・飲食業",
+      "employees": 739,
+      "total": 1273,
+      "value": 58.1,
+      "nationalSharePercent": 8.1
+    },
+    {
+      "areaCode": "14382",
+      "name": "箱根町",
+      "industry": "宿泊業・飲食業",
+      "employees": 7134,
+      "total": 12674,
+      "value": 56.3,
+      "nationalSharePercent": 8.1
+    },
+    {
+      "areaCode": "20563",
+      "name": "野沢温泉村",
+      "industry": "宿泊業・飲食業",
+      "employees": 869,
+      "total": 1633,
+      "value": 53.2,
+      "nationalSharePercent": 8.1
+    },
+    {
+      "areaCode": "10426",
+      "name": "草津町",
+      "industry": "宿泊業・飲食業",
+      "employees": 2007,
+      "total": 3899,
+      "value": 51.5,
+      "nationalSharePercent": 8.1
+    },
+    {
+      "areaCode": "47311",
+      "name": "恩納村",
+      "industry": "宿泊業・飲食業",
+      "employees": 3560,
+      "total": 6954,
+      "value": 51.2,
+      "nationalSharePercent": 8.1
+    },
+    {
+      "areaCode": "43423",
+      "name": "南小国町",
+      "industry": "宿泊業・飲食業",
+      "employees": 921,
+      "total": 1836,
+      "value": 50.2,
+      "nationalSharePercent": 8.1
+    }
+  ],
+  "spread": {
+    "製造業": {
+      "p10": 6.5,
+      "median": 19.9,
+      "p90": 39.0,
+      "max": 72.8
+    },
+    "卸売業・小売業": {
+      "p10": 12.7,
+      "median": 18.7,
+      "p90": 23.4,
+      "max": 45.4
+    }
+  },
+  "nationalShares": {
+    "卸売業・小売業": 20.0,
+    "製造業": 15.2,
+    "医療・福祉": 14.1,
+    "宿泊業・飲食業": 8.1
+  },
+  "municipalities": 1741,
+  "atLeast1000": 1575,
+  "under1000": 166,
+  "under500": 69,
+  "totalEmployees": 57937290,
+  "over50": [
+    {
+      "areaCode": "01403",
+      "name": "北海道 泊村",
+      "industry": "電気・ガス・水道",
+      "value": 57.7,
+      "employees": 983,
+      "total": 1703
+    },
+    {
+      "areaCode": "03381",
+      "name": "岩手県 金ケ崎町",
+      "industry": "製造業",
+      "value": 50.7,
+      "employees": 5137,
+      "total": 10134
+    },
+    {
+      "areaCode": "04424",
+      "name": "宮城県 大衡村",
+      "industry": "製造業",
+      "value": 57.1,
+      "employees": 4857,
+      "total": 8505
+    },
+    {
+      "areaCode": "07402",
+      "name": "福島県 北塩原村",
+      "industry": "宿泊業・飲食業",
+      "value": 58.1,
+      "employees": 739,
+      "total": 1273
+    },
+    {
+      "areaCode": "07407",
+      "name": "福島県 磐梯町",
+      "industry": "製造業",
+      "value": 71.5,
+      "employees": 1896,
+      "total": 2652
+    },
+    {
+      "areaCode": "07464",
+      "name": "福島県 泉崎村",
+      "industry": "製造業",
+      "value": 61.2,
+      "employees": 2485,
+      "total": 4060
+    },
+    {
+      "areaCode": "07465",
+      "name": "福島県 中島村",
+      "industry": "製造業",
+      "value": 53.6,
+      "employees": 985,
+      "total": 1838
+    },
+    {
+      "areaCode": "07482",
+      "name": "福島県 矢祭町",
+      "industry": "製造業",
+      "value": 56.9,
+      "employees": 1360,
+      "total": 2391
+    },
+    {
+      "areaCode": "07504",
+      "name": "福島県 浅川町",
+      "industry": "製造業",
+      "value": 54.0,
+      "employees": 1012,
+      "total": 1875
+    },
+    {
+      "areaCode": "08542",
+      "name": "茨城県 五霞町",
+      "industry": "製造業",
+      "value": 63.4,
+      "employees": 5112,
+      "total": 8064
+    },
+    {
+      "areaCode": "09344",
+      "name": "栃木県 市貝町",
+      "industry": "製造業",
+      "value": 53.3,
+      "employees": 2683,
+      "total": 5036
+    },
+    {
+      "areaCode": "10426",
+      "name": "群馬県 草津町",
+      "industry": "宿泊業・飲食業",
+      "value": 51.5,
+      "employees": 2007,
+      "total": 3899
+    },
+    {
+      "areaCode": "10523",
+      "name": "群馬県 千代田町",
+      "industry": "製造業",
+      "value": 55.0,
+      "employees": 3768,
+      "total": 6855
+    },
+    {
+      "areaCode": "11381",
+      "name": "埼玉県 美里町",
+      "industry": "製造業",
+      "value": 53.1,
+      "employees": 3174,
+      "total": 5982
+    },
+    {
+      "areaCode": "14382",
+      "name": "神奈川県 箱根町",
+      "industry": "宿泊業・飲食業",
+      "value": 56.3,
+      "employees": 7134,
+      "total": 12674
+    },
+    {
+      "areaCode": "17324",
+      "name": "石川県 川北町",
+      "industry": "製造業",
+      "value": 55.3,
+      "employees": 1982,
+      "total": 3587
+    },
+    {
+      "areaCode": "19424",
+      "name": "山梨県 忍野村",
+      "industry": "製造業",
+      "value": 71.4,
+      "employees": 4746,
+      "total": 6644
+    },
+    {
+      "areaCode": "20382",
+      "name": "長野県 辰野町",
+      "industry": "製造業",
+      "value": 51.2,
+      "employees": 4105,
+      "total": 8018
+    },
+    {
+      "areaCode": "20383",
+      "name": "長野県 箕輪町",
+      "industry": "製造業",
+      "value": 50.3,
+      "employees": 5650,
+      "total": 11235
+    },
+    {
+      "areaCode": "20388",
+      "name": "長野県 宮田村",
+      "industry": "製造業",
+      "value": 55.8,
+      "employees": 2392,
+      "total": 4289
+    },
+    {
+      "areaCode": "20521",
+      "name": "長野県 坂城町",
+      "industry": "製造業",
+      "value": 72.8,
+      "employees": 6011,
+      "total": 8256
+    },
+    {
+      "areaCode": "20563",
+      "name": "長野県 野沢温泉村",
+      "industry": "宿泊業・飲食業",
+      "value": 53.2,
+      "employees": 869,
+      "total": 1633
+    },
+    {
+      "areaCode": "21207",
+      "name": "岐阜県 美濃市",
+      "industry": "製造業",
+      "value": 51.3,
+      "employees": 5282,
+      "total": 10304
+    },
+    {
+      "areaCode": "21381",
+      "name": "岐阜県 神戸町",
+      "industry": "製造業",
+      "value": 55.3,
+      "employees": 3885,
+      "total": 7020
+    },
+    {
+      "areaCode": "21502",
+      "name": "岐阜県 富加町",
+      "industry": "製造業",
+      "value": 63.4,
+      "employees": 1998,
+      "total": 3149
+    },
+    {
+      "areaCode": "22221",
+      "name": "静岡県 湖西市",
+      "industry": "製造業",
+      "value": 65.0,
+      "employees": 23441,
+      "total": 36046
+    },
+    {
+      "areaCode": "22424",
+      "name": "静岡県 吉田町",
+      "industry": "製造業",
+      "value": 52.3,
+      "employees": 8923,
+      "total": 17056
+    },
+    {
+      "areaCode": "22461",
+      "name": "静岡県 森町",
+      "industry": "製造業",
+      "value": 54.9,
+      "employees": 4833,
+      "total": 8805
+    },
+    {
+      "areaCode": "23227",
+      "name": "愛知県 高浜市",
+      "industry": "製造業",
+      "value": 55.4,
+      "employees": 12152,
+      "total": 21945
+    },
+    {
+      "areaCode": "23361",
+      "name": "愛知県 大口町",
+      "industry": "製造業",
+      "value": 60.2,
+      "employees": 16293,
+      "total": 27086
+    },
+    {
+      "areaCode": "23501",
+      "name": "愛知県 幸田町",
+      "industry": "製造業",
+      "value": 57.6,
+      "employees": 11622,
+      "total": 20163
+    },
+    {
+      "areaCode": "24214",
+      "name": "三重県 いなべ市",
+      "industry": "製造業",
+      "value": 58.0,
+      "employees": 16911,
+      "total": 29157
+    },
+    {
+      "areaCode": "24461",
+      "name": "三重県 玉城町",
+      "industry": "製造業",
+      "value": 51.1,
+      "employees": 3638,
+      "total": 7122
+    },
+    {
+      "areaCode": "25384",
+      "name": "滋賀県 竜王町",
+      "industry": "製造業",
+      "value": 54.5,
+      "employees": 6778,
+      "total": 12432
+    },
+    {
+      "areaCode": "26344",
+      "name": "京都府 宇治田原町",
+      "industry": "製造業",
+      "value": 54.3,
+      "employees": 2882,
+      "total": 5306
+    },
+    {
+      "areaCode": "29343",
+      "name": "奈良県 三郷町",
+      "industry": "医療・福祉",
+      "value": 50.0,
+      "employees": 2183,
+      "total": 4364
+    },
+    {
+      "areaCode": "29361",
+      "name": "奈良県 川西町",
+      "industry": "製造業",
+      "value": 65.5,
+      "employees": 2641,
+      "total": 4029
+    },
+    {
+      "areaCode": "29362",
+      "name": "奈良県 三宅町",
+      "industry": "製造業",
+      "value": 50.8,
+      "employees": 698,
+      "total": 1374
+    },
+    {
+      "areaCode": "33445",
+      "name": "岡山県 里庄町",
+      "industry": "製造業",
+      "value": 59.2,
+      "employees": 2984,
+      "total": 5041
+    },
+    {
+      "areaCode": "40226",
+      "name": "福岡県 宮若市",
+      "industry": "製造業",
+      "value": 53.5,
+      "employees": 11385,
+      "total": 21293
+    },
+    {
+      "areaCode": "43367",
+      "name": "熊本県 南関町",
+      "industry": "製造業",
+      "value": 52.4,
+      "employees": 2221,
+      "total": 4241
+    },
+    {
+      "areaCode": "43368",
+      "name": "熊本県 長洲町",
+      "industry": "製造業",
+      "value": 51.2,
+      "employees": 3870,
+      "total": 7557
+    },
+    {
+      "areaCode": "43423",
+      "name": "熊本県 南小国町",
+      "industry": "宿泊業・飲食業",
+      "value": 50.2,
+      "employees": 921,
+      "total": 1836
+    },
+    {
+      "areaCode": "47311",
+      "name": "沖縄県 恩納村",
+      "industry": "宿泊業・飲食業",
+      "value": 51.2,
+      "employees": 3560,
+      "total": 6954
+    }
+  ],
+  "accommodationAllSizes": [
+    {
+      "areaCode": "01463",
+      "name": "北海道 占冠村",
+      "industry": "宿泊業・飲食業",
+      "value": 66.9,
+      "employees": 539,
+      "total": 806
+    },
+    {
+      "areaCode": "07402",
+      "name": "福島県 北塩原村",
+      "industry": "宿泊業・飲食業",
+      "value": 58.1,
+      "employees": 739,
+      "total": 1273
+    },
+    {
+      "areaCode": "07364",
+      "name": "福島県 檜枝岐村",
+      "industry": "宿泊業・飲食業",
+      "value": 57.1,
+      "employees": 172,
+      "total": 301
+    },
+    {
+      "areaCode": "14382",
+      "name": "神奈川県 箱根町",
+      "industry": "宿泊業・飲食業",
+      "value": 56.3,
+      "employees": 7134,
+      "total": 12674
+    },
+    {
+      "areaCode": "20563",
+      "name": "長野県 野沢温泉村",
+      "industry": "宿泊業・飲食業",
+      "value": 53.2,
+      "employees": 869,
+      "total": 1633
+    },
+    {
+      "areaCode": "10426",
+      "name": "群馬県 草津町",
+      "industry": "宿泊業・飲食業",
+      "value": 51.5,
+      "employees": 2007,
+      "total": 3899
+    },
+    {
+      "areaCode": "47311",
+      "name": "沖縄県 恩納村",
+      "industry": "宿泊業・飲食業",
+      "value": 51.2,
+      "employees": 3560,
+      "total": 6954
+    },
+    {
+      "areaCode": "43423",
+      "name": "熊本県 南小国町",
+      "industry": "宿泊業・飲食業",
+      "value": 50.2,
+      "employees": 921,
+      "total": 1836
+    }
+  ],
+  "weighting": {
+    "top100ShareOfEmployees": 54.7,
+    "top100": {
+      "製造業": 9.7,
+      "卸売業・小売業": 20.8
+    },
+    "rest1641": {
+      "製造業": 21.8,
+      "卸売業・小売業": 19.1
+    },
+    "simpleMeanAll1741": {
+      "製造業": 20.6,
+      "卸売業・小売業": 18.1
+    }
+  },
+  "largestIndustryCountsByPrefecture": {
+    "47": {
+      "医療・福祉": 14,
+      "卸売業・小売業": 12,
+      "宿泊業・飲食業": 9,
+      "建設業": 3,
+      "製造業": 2,
+      "農林漁業": 1
+    },
+    "13": {
+      "卸売業・小売業": 37,
+      "医療・福祉": 13,
+      "製造業": 4,
+      "宿泊業・飲食業": 2,
+      "建設業": 2,
+      "その他のサービス": 2,
+      "情報通信業": 1,
+      "運輸業・郵便業": 1
+    },
+    "39": {
+      "卸売業・小売業": 15,
+      "医療・福祉": 8,
+      "製造業": 6,
+      "建設業": 3,
+      "農林漁業": 2
+    },
+    "01": {
+      "卸売業・小売業": 74,
+      "製造業": 33,
+      "医療・福祉": 32,
+      "農林漁業": 18,
+      "建設業": 8,
+      "宿泊業・飲食業": 8,
+      "その他のサービス": 3,
+      "学術・専門サービス": 1,
+      "運輸業・郵便業": 1,
+      "電気・ガス・水道": 1
+    }
+  }
+}

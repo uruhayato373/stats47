@@ -14,10 +14,13 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
 import {
   CityDatabookView,
+  CityFlowSection,
   CityPageFooter,
+  CityProducersSection,
+  CityProfileSections,
   getCityRouteContext,
 } from "@/features/area-profile";
-import { readCityDatabook } from "@/features/area-profile/server";
+import { readCityDatabook, readCityFlow, readCityProducers, readCityProfile } from "@/features/area-profile/server";
 import { RelatedArticles } from "@/features/content-navigation/RelatedArticles";
 import { readContentRecommendations } from "@/features/content-navigation/server";
 import { MunicipalityWardBreakdownSection } from "@/features/municipalities/server";
@@ -103,6 +106,9 @@ export default async function CityPage({ params }: PageProps) {
   }
 
   const databook = await readDatabook(areaCode, cityCode);
+  const [profile, flow, producers] = databook
+    ? await Promise.all([readCityProfile(areaCode, cityCode), readCityFlow(cityCode), readCityProducers(cityCode)])
+    : [null, null, null];
   const meta = databook ? buildCityPageMeta(databook, context.pref.areaName) : null;
   // 「◯◯市 人口」の問いに本文の文で答える (値はデータブックだけ。MUNI-CITY-PAGE-SNIPPET-01)
   const faq = databook ? buildCityFaq(databook, context.pref.areaName) : [];
@@ -169,6 +175,13 @@ export default async function CityPage({ params }: PageProps) {
             databook={databook}
             cityShortName={context.cityShortName}
             prefName={context.pref.areaName}
+            afterHeadline={
+              <>
+                {profile && <CityProfileSections profile={profile} cityShortName={context.cityShortName} />}
+                {flow && <CityFlowSection flow={flow} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
+                {producers && <CityProducersSection producers={producers} cityShortName={context.cityShortName} prefName={context.pref.areaName} />}
+              </>
+            }
             afterHighlights={<FaqSection title={`${context.cityShortName}のよくある質問`} items={faq} />}
             adBeforeSections={rowSections.length > 0 && <AdRow cells={rowSections} position="city-row-1" trackingCategory={tracking} wide />}
             adBeforeChapter={{

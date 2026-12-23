@@ -1,0 +1,13 @@
+{
+  "kind": "derived",
+  "source": "r2:app/areas/<県コード>/cities/<市区町村コード>/profile.json (元は app/stats/<産業>-private-employees/cities.json・2021年)",
+  "year": "2021",
+  "unit": "％",
+  "formula": "都道府県ごとに、製造業が最多の市区町村数 ÷ 市区町村数 × 100 (政令指定都市は市全体で1、東京都は特別区を含む)",
+  "displaySources": [
+    {
+      "label": "令和3年経済センサス-活動調査（社会・人口統計体系の市区町村データ）",
+      "surveyId": "economic-census-activity"
+    }
+  ]
+}

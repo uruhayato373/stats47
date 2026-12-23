@@ -96,6 +96,11 @@
   },
   "assignments": [
     {
+      "id": "blog:municipality-industry-concentration",
+      "type": "type:reference",
+      "reason": "問いの台帳に結びつかない。全市区町村の産業の偏りを引いて比べる記事"
+    },
+    {
       "id": "blog:academic-achievement-lifestyle-habits",
       "type": "type:reference",
       "reason": "問いの台帳に結びつかない。県の値・相関係数・図の年を引ける形で示し、因果は断定しない。問いを足したら論文型へ戻す"
