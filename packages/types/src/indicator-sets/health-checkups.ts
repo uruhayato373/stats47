@@ -156,6 +156,26 @@ export const HEALTH_CHECKUPS_SET: IndicatorSet = {
       "role": "context"
     },
     {
+      "rankingKey": "health-checkup-glucose-medication-rate",
+      "shortLabel": "血糖の薬を使う人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-lipid-medication-rate",
+      "shortLabel": "脂質の薬を使う人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-bmi-25-plus-rate",
+      "shortLabel": "BMIが25以上の人の割合",
+      "role": "context"
+    },
+    {
+      "rankingKey": "health-checkup-hba1c-65-plus-rate",
+      "shortLabel": "HbA1cが6.5%以上の人の割合",
+      "role": "context"
+    },
+    {
       "rankingKey": "health-checkup-consumption-expenditure",
       "shortLabel": "人間ドック等の受診料支出",
       "role": "context"

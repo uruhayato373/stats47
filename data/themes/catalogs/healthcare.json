@@ -102,6 +102,17 @@
       }
     },
     {
+      "rankingKey": "pharmacy-sunday-opening-registered-per-100k",
+      "shortLabel": "日曜に開く薬局数（人口10万人当たり）",
+      "role": "context",
+      "selection": {
+        "proposedBy": "厚生労働省「医療情報ネット オープンデータ」",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
+        "surveyedAt": "2026-12-23",
+        "rationale": "薬局の総数では分からない、日曜に薬を受け取れる場所の県による違いが分かる。"
+      }
+    },
+    {
       "rankingKey": "national-medical-expense-per-person",
       "shortLabel": "1人当たり国民医療費",
       "role": "context",
