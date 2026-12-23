@@ -459,7 +459,7 @@
       "answerability": "myth",
       "primaryTheme": "theme:foreign-residents",
       "dataNote": "在留外国人統計・都道府県警の市区町村別刑法犯認知件数・警察庁 犯罪統計・人口動態統計",
-      "pitfall": "都市化・若い男性の割合・昼間人口が交絡。重い問い（上の注意）",
+      "pitfall": "都市化・若い男性の割合・昼間人口が交絡。重い問い（上の注意）。書く前に必要な資料: 警察の認知件数と外国人人口の同一期間・人口比の推移、在留外国人の年齢構成、国籍別検挙を一般化しない根拠、他要因(全体の犯罪減)の確認",
       "revenue": [
         "広告",
         "実務"
@@ -723,7 +723,7 @@
       "unit": "municipality",
       "answerability": "caveat",
       "primaryTheme": "theme:population-dynamics",
-      "dataNote": "人口移動報告・子ども医療費助成の対象年齢",
+      "dataNote": "人口移動報告・子ども医療費助成の対象年齢。足りないデータ: 市町村別の子育て支援の内容(医療費助成の対象年齢、給食費など)",
       "pitfall": "支援は転入が増えた後に手厚くなることもある（逆の流れ）",
       "revenue": [
         "実務"
@@ -842,7 +842,7 @@
       "answerability": "myth",
       "primaryTheme": "theme:foreign-residents",
       "dataNote": "在留外国人統計・賃金構造基本統計調査",
-      "pitfall": "人手不足の産業に外国人が集まる逆の因果が混ざる。",
+      "pitfall": "人手不足の産業に外国人が集まる逆の因果が混ざる。書く前に必要な資料: 産業・職種・年齢をそろえた日本人賃金の推移、外国人比率の変化、人手不足の逆の因果を扱う研究の一次資料",
       "revenue": [
         "広告",
         "実務"
@@ -874,7 +874,7 @@
       "answerability": "caveat",
       "primaryTheme": "theme:foreign-residents",
       "dataNote": "在留外国人統計・住宅・土地統計調査",
-      "pitfall": "家賃の安い地域に集まる居住選択の偏りがある。",
+      "pitfall": "家賃の安い地域に集まる居住選択の偏りがある。書く前に必要な資料: 空き家の種類別内訳、外国人居住の住宅形態、人口増減を統制した市町村比較",
       "revenue": [
         "実務"
       ],
@@ -972,7 +972,7 @@
       "answerability": "myth",
       "primaryTheme": "theme:safety",
       "dataNote": "認知件数・課税状況",
-      "pitfall": "都市化が強い交絡。罪種で分ける",
+      "pitfall": "都市化が強い交絡。罪種で分ける。書く前に必要な資料: 市町村の認知件数と所得の同一年、昼夜間人口比、繁華街・人口密度の統制、罪種別の内訳",
       "revenue": [
         "広告"
       ],
@@ -1211,7 +1211,7 @@
       "answerability": "myth",
       "primaryTheme": "theme:safety",
       "dataNote": "児童相談所での虐待相談対応件数（こども家庭庁）",
-      "pitfall": "件数の増加は通告の仕組みの変化（面前DVの計上）が大きい",
+      "pitfall": "件数の増加は通告の仕組みの変化（面前DVの計上）が大きい。書く前に必要な資料: 虐待相談の年次推移(全国)、面前DVなど通告経路・計上基準の変更の一次資料、子ども人口比",
       "revenue": [
         "広告"
       ],
@@ -1565,7 +1565,7 @@
       "unit": "municipality",
       "answerability": "relation",
       "primaryTheme": "theme:real-income",
-      "dataNote": "課税状況（所得の段階別納税義務者数）",
+      "dataNote": "課税状況（所得の段階別納税義務者数）。足りないデータ: 市町村別の所得階級別納税義務者数(課税状況の調)から作る格差指標",
       "pitfall": "平均ではなく分布で見せる。富裕層の多い町の平均は引っ張られる",
       "revenue": [
         "広告",
@@ -2374,7 +2374,7 @@
       "unit": "prefecture",
       "answerability": "caveat",
       "primaryTheme": "theme:education-culture",
-      "dataNote": "学校給食実施状況調査・市町村決算・全国学力・学習状況調査",
+      "dataNote": "学校給食実施状況調査・市町村決算・全国学力・学習状況調査。足りないデータ: 市町村別の給食無償化の実施年と定住指標",
       "pitfall": "財政に余裕があり教育熱心な自治体ほど導入しやすい。",
       "revenue": [
         "広告",
@@ -2980,7 +2980,7 @@
       "unit": "prefecture",
       "answerability": "caveat",
       "primaryTheme": "theme:healthcare",
-      "dataNote": "医師・歯科医師・薬剤師統計",
+      "dataNote": "医師・歯科医師・薬剤師統計。足りないデータ: 地域枠の定員・卒業後の配置実績",
       "pitfall": "義務年限後の流出や診療科の偏りを追えない。",
       "revenue": [
         "実務"
@@ -3294,7 +3294,7 @@
       "answerability": "relation",
       "primaryTheme": "theme:public-assistance",
       "dataNote": "被保護者調査・国勢調査",
-      "pitfall": "年金水準・持ち家・貯蓄の差が効き、県平均から個人は言えない。",
+      "pitfall": "年金水準・持ち家・貯蓄の差が効き、県平均から個人は言えない。書く前に必要な資料: 保護率の年次推移と高齢者世帯の内訳、年金水準・持ち家・貯蓄の差、年齢をそろえた比較",
       "revenue": [
         "広告",
         "実務"
@@ -3424,7 +3424,7 @@
       "unit": "municipality",
       "answerability": "caveat",
       "primaryTheme": "theme:disability-support",
-      "dataNote": "社会福祉施設等調査・障害者白書関連統計",
+      "dataNote": "社会福祉施設等調査・障害者白書関連統計。足りないデータ: 暮らしやすさを表す市町村別の指標(サービス利用・バリアフリー)",
       "pitfall": "施設の数は暮らしやすさそのものではない。",
       "revenue": [
         "実務"
@@ -3552,7 +3552,7 @@
       "unit": "municipality",
       "answerability": "caveat",
       "primaryTheme": "theme:living-housing",
-      "dataNote": "立地適正化計画の策定状況・国勢調査（小地域）",
+      "dataNote": "立地適正化計画の策定状況・国勢調査（小地域）。足りないデータ: コンパクトシティの実施市と開始年、中心部の区域人口",
       "pitfall": "計画の前からの流れと区別する",
       "revenue": [
         "広告",
@@ -3724,12 +3724,10 @@
           "pattern": "compare",
           "data": [
             {
-              "metric": "furusato-donation-amount-prefecture",
-              "grain": "prefecture"
+              "metric": "furusato-donation-amount-city"
             },
             {
-              "metric": "furusato-tax-deduction-municipal-prefecture",
-              "grain": "prefecture"
+              "metric": "furusato-tax-deduction-city"
             }
           ]
         }
@@ -3755,8 +3753,7 @@
           "pattern": "compare",
           "data": [
             {
-              "metric": "furusato-donation-amount-prefecture",
-              "grain": "prefecture"
+              "metric": "furusato-donation-amount-city"
             }
           ]
         },
@@ -3778,7 +3775,7 @@
       "unit": "municipality",
       "answerability": "caveat",
       "primaryTheme": "theme:retail-commerce",
-      "dataNote": "経済センサス（小売の事業所数）・大規模小売店舗の届出",
+      "dataNote": "経済センサス（小売の事業所数）・大規模小売店舗の届出。足りないデータ: 大型商業施設の開業年と立地、商店街の区域の事業所数",
       "pitfall": "時期の前後で比べる",
       "revenue": [
         "広告",
@@ -4249,7 +4246,7 @@
       "unit": "municipality",
       "answerability": "caveat",
       "primaryTheme": "theme:local-finance",
-      "dataNote": "市町村合併の記録・国勢調査（旧市町村の組み替え）",
+      "dataNote": "市町村合併の記録・国勢調査（旧市町村の組み替え）。足りないデータ: 市町村ごとの合併の有無と合併前区域の人口(総務省の合併一覧と国勢調査の組替)",
       "pitfall": "合併を選んだ町そもそもの違い",
       "revenue": [
         "実務"
@@ -4658,7 +4655,7 @@
       "answerability": "caveat",
       "primaryTheme": "theme:public-assistance",
       "dataNote": "被保護者調査・市町村決算",
-      "pitfall": "地域の高齢化や雇用の違いが原因との区別がつかない。",
+      "pitfall": "地域の高齢化や雇用の違いが原因との区別がつかない。書く前に必要な資料: 生活保護費の国庫負担と交付税措置の制度資料、市町村の扶助費の内訳",
       "revenue": [
         "実務"
       ],
@@ -6009,7 +6006,7 @@
       "unit": "prefecture",
       "answerability": "caveat",
       "primaryTheme": "theme:tourism",
-      "dataNote": "自治体税務統計・宿泊旅行統計調査",
+      "dataNote": "自治体税務統計・宿泊旅行統計調査。足りないデータ: 宿泊税の導入自治体と導入年の台帳",
       "pitfall": "為替や感染症などの大きな変化が同じ時期に起きる。",
       "revenue": [
         "広告",
@@ -6656,7 +6653,7 @@
       "unit": "prefecture",
       "answerability": "caveat",
       "dataNote": "被保護者調査（県別の保護率）。受給の理由の県別値があるかは未確認",
-      "pitfall": "保護率の高さは困窮の多さだけでなく、高齢単身世帯の多さや申請のしやすさでも動く",
+      "pitfall": "保護率の高さは困窮の多さだけでなく、高齢単身世帯の多さや申請のしやすさでも動く。書く前に必要な資料: 被保護者調査の世帯類型と保護開始理由の区分、定義と年次",
       "queries": [
         "生活保護 理由 ランキング",
         "北海道 生活保護 多い理由"

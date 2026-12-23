@@ -2,6 +2,843 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "divorced-population-female-age-35-39",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604052"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604052"
+        },
+        "derived": false,
+        "configHash": "3481018de080c688"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-35-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-40-44",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604062"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604062"
+        },
+        "derived": false,
+        "configHash": "468bae18104b9443"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-40-49",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604202"
+        },
+        "derived": false,
+        "configHash": "89c715b87ce269fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-40-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-45-49",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604072"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604072"
+        },
+        "derived": false,
+        "configHash": "ba8c8acf77df558e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-45-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-50-54",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604082"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604082"
+        },
+        "derived": false,
+        "configHash": "be10e9dae4fc0599"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-50-59",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604302"
+        },
+        "derived": false,
+        "configHash": "0cda4439c0353868"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-50-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-55-59",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604092"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604092"
+        },
+        "derived": false,
+        "configHash": "36acafe94b4d5b34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-60-64",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604102"
+        },
+        "derived": false,
+        "configHash": "3e2322b3379aac56"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-65-69",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604112"
+        },
+        "derived": false,
+        "configHash": "5b7adbdcde73c22f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-70-74",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604122"
+        },
+        "derived": false,
+        "configHash": "bf06f1e1c9185f54"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-70-74",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-75-79",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604132"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604132"
+        },
+        "derived": false,
+        "configHash": "c6b1c472e7c316ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-75-79",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-80-84",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604142"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604142"
+        },
+        "derived": false,
+        "configHash": "0552213f2de2ca02"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-80-84",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-female-age-85plus",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604152"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604152"
+        },
+        "derived": false,
+        "configHash": "a6d32b88dd75a49b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-female-age-85plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male",
+      "pageId": "ranking:divorced-population-male",
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604001"
+        },
+        "derived": false,
+        "configHash": "a90ec58155d86d80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "divorced-population-female",
+        "divorced-population-female-age-15-19",
+        "divorced-population-female-age-20-24",
+        "divorced-population-female-age-25-29",
+        "divorced-population-female-age-30-34",
+        "divorced-population-female-age-35-39",
+        "divorced-population-female-age-40-44",
+        "divorced-population-female-age-40-49",
+        "divorced-population-female-age-45-49",
+        "divorced-population-female-age-50-54",
+        "divorced-population-female-age-50-59",
+        "divorced-population-female-age-55-59",
+        "divorced-population-female-age-60-64",
+        "divorced-population-female-age-65-69",
+        "divorced-population-female-age-70-74",
+        "divorced-population-female-age-75-79",
+        "divorced-population-female-age-80-84",
+        "divorced-population-female-age-85plus",
+        "divorced-population-male-age-15-19",
+        "divorced-population-male-age-20-24",
+        "divorced-population-male-age-25-29",
+        "divorced-population-male-age-30-34",
+        "divorced-population-male-age-35-39",
+        "divorced-population-male-age-40-44",
+        "divorced-population-male-age-40-49",
+        "divorced-population-male-age-45-49",
+        "divorced-population-male-age-50-54",
+        "divorced-population-male-age-50-59",
+        "divorced-population-male-age-55-59",
+        "divorced-population-male-age-60-64",
+        "divorced-population-male-age-65-69",
+        "divorced-population-male-age-70-74",
+        "divorced-population-male-age-75-79",
+        "divorced-population-male-age-80-84",
+        "divorced-population-male-age-85plus",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-15-19",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604011"
+        },
+        "derived": false,
+        "configHash": "dd39deb24268b785"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-15-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-20-24",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604021"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604021"
+        },
+        "derived": false,
+        "configHash": "92f7956f6cc4bac6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-20-24",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-25-29",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604031"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604031"
+        },
+        "derived": false,
+        "configHash": "33534be021b0b23b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-25-29",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-30-34",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604041"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604041"
+        },
+        "derived": false,
+        "configHash": "9c781a5d64d22304"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-30-34",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-35-39",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604051"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604051"
+        },
+        "derived": false,
+        "configHash": "db82e17e5e8bcae9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-35-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-40-44",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604061"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604061"
+        },
+        "derived": false,
+        "configHash": "76ad0b5bb5254e5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-40-49",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604201"
+        },
+        "derived": false,
+        "configHash": "6151b97b62d6b8ce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-40-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-45-49",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604071"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604071"
+        },
+        "derived": false,
+        "configHash": "a24b6b8c2d424bcf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-45-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-50-54",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604081"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604081"
+        },
+        "derived": false,
+        "configHash": "4d9c37391c12b398"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-50-59",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604301"
+        },
+        "derived": false,
+        "configHash": "7d4ef6da55e12109"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-50-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-population-male-age-55-59",
+      "pageId": null,
+      "title": "離別人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1604091"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1604091"
+        },
+        "derived": false,
+        "configHash": "75e8814a14441a1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-population-male-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "divorced-population-male-age-60-64",
       "pageId": null,
       "title": "離別人口",
@@ -3061,6 +3898,44 @@
       "themes": []
     },
     {
+      "metricKey": "dried-shiitake-production",
+      "pageId": null,
+      "title": "乾しいたけの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042747",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042747",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "7a255b7d57a9bf76"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-shiitake-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dried-soup-consumption-expenditure",
       "pageId": "ranking:dried-soup-consumption-expenditure",
       "title": "乾燥スープ消費支出額",
@@ -5810,1016 +6685,6 @@
         },
         {
           "pageId": "ranking:dwellings-built-2011-2013-sep",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-built-2011-2015",
-      "pageId": "ranking:dwellings-built-2011-2015",
-      "title": "建築時期別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1624"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1624"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1624"
-        },
-        "derived": false,
-        "configHash": "c0444cec18616aaf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-built-2011-2015",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-built-2011-2015",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-built-2016-2018-sep",
-      "pageId": "ranking:dwellings-built-2016-2018-sep",
-      "title": "建築時期別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1625"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1625"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1625"
-        },
-        "derived": false,
-        "configHash": "00c325a1eb28be7e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-built-2016-2018-sep",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-built-2016-2018-sep",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-built-2016-2020",
-      "pageId": "ranking:dwellings-built-2016-2020",
-      "title": "建築時期別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1626"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1626"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1626"
-        },
-        "derived": false,
-        "configHash": "59c106fa760bd309"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-built-2016-2020",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-built-2016-2020",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-built-2021-2023-sep",
-      "pageId": "ranking:dwellings-built-2021-2023-sep",
-      "title": "建築時期別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1627"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1627"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1627"
-        },
-        "derived": false,
-        "configHash": "7154bb2f93060f70"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-built-2021-2023-sep",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-built-2021-2023-sep",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-by-repair-needed-ratio-ratio-10-20-under",
-      "pageId": "ranking:dwellings-by-repair-needed-ratio-ratio-10-20-under",
-      "title": "要修理住宅割合別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2702"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2702"
-        },
-        "derived": false,
-        "configHash": "c2510ccc3f942e77"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-by-repair-needed-ratio-ratio-10-20-under",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-facing-road-10m-plus",
-      "pageId": "ranking:dwellings-facing-road-10m-plus",
-      "title": "敷地が幅員10ｍ以上の道路に接している住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2804"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2804"
-        },
-        "derived": false,
-        "configHash": "c2502ee1d39f83da"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-facing-road-10m-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-facing-road-2-4m",
-      "pageId": "ranking:dwellings-facing-road-2-4m",
-      "title": "敷地が幅員2～4ｍ未満の道路に接している住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2801"
-        },
-        "derived": false,
-        "configHash": "83d9ce28f43ea2e3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-facing-road-2-4m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-facing-road-4-6m",
-      "pageId": "ranking:dwellings-facing-road-4-6m",
-      "title": "敷地が幅員4～6ｍ未満の道路に接している住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2802"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2802"
-        },
-        "derived": false,
-        "configHash": "acfe3cebbe9756dc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-facing-road-4-6m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-facing-road-6-10m",
-      "pageId": "ranking:dwellings-facing-road-6-10m",
-      "title": "敷地が幅員6～10ｍ未満の道路に接している住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2803"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2803"
-        },
-        "derived": false,
-        "configHash": "cafc1f065a564dc1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-facing-road-6-10m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-facing-road-under-2m",
-      "pageId": "ranking:dwellings-facing-road-under-2m",
-      "title": "敷地が幅員2ｍ未満の道路に接している住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2800"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2800"
-        },
-        "derived": false,
-        "configHash": "d9defdad0e7787e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-facing-road-under-2m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-elderly-day-service-1000-2000m",
-      "pageId": "ranking:dwellings-nearest-elderly-day-service-1000-2000m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2913"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2913"
-        },
-        "derived": false,
-        "configHash": "0a580570b4605803"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-elderly-day-service-1000-2000m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-elderly-day-service-1000-2000m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-elderly-day-service-2000m-plus",
-      "pageId": "ranking:dwellings-nearest-elderly-day-service-2000m-plus",
-      "title": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2914"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2914"
-        },
-        "derived": false,
-        "configHash": "e5175b570b038940"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-elderly-day-service-2000m-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-elderly-day-service-2000m-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-elderly-day-service-250-500m",
-      "pageId": "ranking:dwellings-nearest-elderly-day-service-250-500m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が250～500ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2911"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2911"
-        },
-        "derived": false,
-        "configHash": "a870548e0959b0cd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-elderly-day-service-250-500m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-elderly-day-service-250-500m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-elderly-day-service-500-1000m",
-      "pageId": "ranking:dwellings-nearest-elderly-day-service-500-1000m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が500～1000ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2912"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2912"
-        },
-        "derived": false,
-        "configHash": "c5071cb531abae5a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-elderly-day-service-500-1000m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-elderly-day-service-500-1000m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-elderly-day-service-under-250m",
-      "pageId": "ranking:dwellings-nearest-elderly-day-service-under-250m",
-      "title": "最寄りの老人デイサービスセンターまでの距離が250ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2910"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2910"
-        },
-        "derived": false,
-        "configHash": "97c83cf3a7f1083c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-elderly-day-service-under-250m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-elderly-day-service-under-250m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-nursery-100-200m",
-      "pageId": "ranking:dwellings-nearest-nursery-100-200m",
-      "title": "最寄りの保育所までの距離が100～200ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2901"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2901"
-        },
-        "derived": false,
-        "configHash": "4375c065689c99ee"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-nursery-100-200m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-nursery-100-200m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-nursery-1000m-plus",
-      "pageId": "ranking:dwellings-nearest-nursery-1000m-plus",
-      "title": "最寄りの保育所までの距離が1000ｍ以上の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2904"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2904"
-        },
-        "derived": false,
-        "configHash": "04630d242b1fc9bf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-nursery-1000m-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-nursery-1000m-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-nursery-200-500m",
-      "pageId": "ranking:dwellings-nearest-nursery-200-500m",
-      "title": "最寄りの保育所までの距離が200～500ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2902"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2902"
-        },
-        "derived": false,
-        "configHash": "cd03767ef02d7059"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-nursery-200-500m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-nursery-200-500m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-nursery-500-1000m",
-      "pageId": "ranking:dwellings-nearest-nursery-500-1000m",
-      "title": "最寄りの保育所までの距離が500～1000ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2903"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2903"
-        },
-        "derived": false,
-        "configHash": "756adae3aeebc744"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-nursery-500-1000m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-nursery-500-1000m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-nearest-nursery-under-100m",
-      "pageId": "ranking:dwellings-nearest-nursery-under-100m",
-      "title": "最寄りの保育所までの距離が100ｍ未満の住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2900"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2900"
-        },
-        "derived": false,
-        "configHash": "453ddb20a5e5ab5b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-nearest-nursery-under-100m",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:dwellings-nearest-nursery-under-100m",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-not-facing-road",
-      "pageId": "ranking:dwellings-not-facing-road",
-      "title": "敷地が道路に接していない住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2805"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2805"
-        },
-        "derived": false,
-        "configHash": "930cfc2c85800b07"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-not-facing-road",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-repair-needed-ratio-0pct",
-      "pageId": "ranking:dwellings-repair-needed-ratio-0pct",
-      "title": "要修理住宅割合別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2700"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2700"
-        },
-        "derived": false,
-        "configHash": "d79905da85ee9665"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-repair-needed-ratio-0pct",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-repair-needed-ratio-20pct-plus",
-      "pageId": "ranking:dwellings-repair-needed-ratio-20pct-plus",
-      "title": "要修理住宅割合別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2703"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2703"
-        },
-        "derived": false,
-        "configHash": "10693481e496e24a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-repair-needed-ratio-20pct-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-repair-needed-ratio-under-10pct",
-      "pageId": "ranking:dwellings-repair-needed-ratio-under-10pct",
-      "title": "要修理住宅割合別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2701"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2701"
-        },
-        "derived": false,
-        "configHash": "8d24ed0f462702f0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:dwellings-repair-needed-ratio-under-10pct",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-tatami-12-18",
-      "pageId": "ranking:dwellings-tatami-12-18",
-      "title": "居住室の畳数別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2103"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2103"
-        },
-        "derived": false,
-        "configHash": "168bf25b90ca4edc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-tatami-12-18",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-tatami-12-18",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-tatami-18-24",
-      "pageId": "ranking:dwellings-tatami-18-24",
-      "title": "居住室の畳数別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2104"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2104"
-        },
-        "derived": false,
-        "configHash": "cf7ebbdca1c28087"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-tatami-18-24",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-tatami-18-24",
           "kind": "ranking"
         }
       ],

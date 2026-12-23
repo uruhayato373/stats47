@@ -258,6 +258,14 @@
       "published": true
     },
     {
+      "id": "ranking:onion-harvest-volume",
+      "kind": "ranking",
+      "key": "onion-harvest-volume",
+      "title": "たまねぎの収穫量",
+      "href": "/ranking/onion-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:onsen-annual-overnight-guest-count",
       "kind": "ranking",
       "key": "onsen-annual-overnight-guest-count",
@@ -2666,6 +2674,14 @@
       "published": true
     },
     {
+      "id": "ranking:peach-harvest-volume",
+      "kind": "ranking",
+      "key": "peach-harvest-volume",
+      "title": "桃の収穫量",
+      "href": "/ranking/peach-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:pear-consumption-expenditure",
       "kind": "ranking",
       "key": "pear-consumption-expenditure",
@@ -2680,6 +2696,14 @@
       "title": "梨消費量",
       "href": "/ranking/pear-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:pedestrian-vehicle-traffic-accident-share",
+      "kind": "ranking",
+      "key": "pedestrian-vehicle-traffic-accident-share",
+      "title": "人対車両の交通事故の割合",
+      "href": "/ranking/pedestrian-vehicle-traffic-accident-share",
+      "published": false
     },
     {
       "id": "ranking:penal-code-offense-arrestees",
@@ -2984,6 +3008,14 @@
       "title": "柿消費量",
       "href": "/ranking/persimmon-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:persimmon-harvest-volume",
+      "kind": "ranking",
+      "key": "persimmon-harvest-volume",
+      "title": "柿の収穫量",
+      "href": "/ranking/persimmon-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:personal-care-avg-time-female",
@@ -3656,6 +3688,14 @@
       "title": "ポリ袋・ラップ消費支出額",
       "href": "/ranking/plastic-bags-wrap-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:plum-harvest-volume",
+      "kind": "ranking",
+      "key": "plum-harvest-volume",
+      "title": "すもも（プラム）の収穫量",
+      "href": "/ranking/plum-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:plumbing-construction-consumption-expenditure",
@@ -5434,6 +5474,14 @@
       "published": true
     },
     {
+      "id": "ranking:potato-harvest-volume",
+      "kind": "ranking",
+      "key": "potato-harvest-volume",
+      "title": "じゃがいもの収穫量",
+      "href": "/ranking/potato-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:pots-kettles-consumption-expenditure",
       "kind": "ranking",
       "key": "pots-kettles-consumption-expenditure",
@@ -5688,6 +5736,14 @@
       "title": "都道府県指定等文化財件数",
       "href": "/ranking/prefecture-designated-cultural-property-count",
       "published": true
+    },
+    {
+      "id": "ranking:prefecture-tangible-fixed-asset-depreciation-ratio",
+      "kind": "ranking",
+      "key": "prefecture-tangible-fixed-asset-depreciation-ratio",
+      "title": "有形固定資産減価償却率",
+      "href": "/ranking/prefecture-tangible-fixed-asset-depreciation-ratio",
+      "published": false
     },
     {
       "id": "ranking:pregnancy-notification-count",
@@ -7922,6 +7978,14 @@
       "published": true
     },
     {
+      "id": "ranking:pumpkin-harvest-volume",
+      "kind": "ranking",
+      "key": "pumpkin-harvest-volume",
+      "title": "かぼちゃの収穫量",
+      "href": "/ranking/pumpkin-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:quasi-household-members",
       "kind": "ranking",
       "key": "quasi-household-members",
@@ -8600,6 +8664,14 @@
       "title": "雇用者数",
       "href": "/ranking/regular-employees",
       "published": true
+    },
+    {
+      "id": "ranking:regular-exercise-rate-20plus",
+      "kind": "ranking",
+      "key": "regular-exercise-rate-20plus",
+      "title": "適度に運動をしている人の割合",
+      "href": "/ranking/regular-exercise-rate-20plus",
+      "published": false
     },
     {
       "id": "ranking:regular-income-worker-households",
@@ -9426,6 +9498,14 @@
       "published": true
     },
     {
+      "id": "ranking:rice-crop-yield-index",
+      "kind": "ranking",
+      "key": "rice-crop-yield-index",
+      "title": "水稲の作況単収指数",
+      "href": "/ranking/rice-crop-yield-index",
+      "published": false
+    },
+    {
       "id": "ranking:rice-cultivated-area",
       "kind": "ranking",
       "key": "rice-cultivated-area",
@@ -9440,6 +9520,14 @@
       "title": "水稲収穫量",
       "href": "/ranking/rice-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:rice-staple-food-planted-area",
+      "kind": "ranking",
+      "key": "rice-staple-food-planted-area",
+      "title": "主食用米の作付面積",
+      "href": "/ranking/rice-staple-food-planted-area",
+      "published": false
     },
     {
       "id": "ranking:rice-yield-per-10a",
@@ -9824,6 +9912,14 @@
       "title": "長屋建住宅数",
       "href": "/ranking/row-houses-wooden",
       "published": true
+    },
+    {
+      "id": "ranking:rural-settlement-hospital-transit-30min-share",
+      "kind": "ranking",
+      "key": "rural-settlement-hospital-transit-30min-share",
+      "title": "病院・診療所まで公共交通で30分以上の農業集落の割合",
+      "href": "/ranking/rural-settlement-hospital-transit-30min-share",
+      "published": false
     },
     {
       "id": "ranking:sake-consumption-expenditure",
@@ -10232,6 +10328,22 @@
       "title": "通学用かばん購入数量",
       "href": "/ranking/school-bag-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:school-counselor-regular-placement-rate-elementary",
+      "kind": "ranking",
+      "key": "school-counselor-regular-placement-rate-elementary",
+      "title": "スクールカウンセラーを定期配置する学校の割合",
+      "href": "/ranking/school-counselor-regular-placement-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:school-counselor-regular-placement-rate-junior-high",
+      "kind": "ranking",
+      "key": "school-counselor-regular-placement-rate-junior-high",
+      "title": "スクールカウンセラーを定期配置する学校の割合",
+      "href": "/ranking/school-counselor-regular-placement-rate-junior-high",
+      "published": false
     },
     {
       "id": "ranking:school-education-cost-per-pupil-elementary",
@@ -12354,6 +12466,14 @@
       "published": true
     },
     {
+      "id": "ranking:snow-pea-harvest-volume",
+      "kind": "ranking",
+      "key": "snow-pea-harvest-volume",
+      "title": "さやえんどうの収穫量",
+      "href": "/ranking/snow-pea-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:snow-weather-traffic-accidents-per-100k",
       "kind": "ranking",
       "key": "snow-weather-traffic-accidents-per-100k",
@@ -12368,6 +12488,14 @@
       "title": "石けん類・化粧品消費支出額",
       "href": "/ranking/soap-cosmetics-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:soba-harvest-volume",
+      "kind": "ranking",
+      "key": "soba-harvest-volume",
+      "title": "そばの収穫量",
+      "href": "/ranking/soba-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:soba-udon-dining-consumption-expenditure",
@@ -12656,6 +12784,14 @@
       "title": "しょう油消費量",
       "href": "/ranking/soy-sauce-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:soybean-harvest-volume",
+      "kind": "ranking",
+      "key": "soybean-harvest-volume",
+      "title": "大豆の収穫量",
+      "href": "/ranking/soybean-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:special-income-worker-households",
@@ -12952,6 +13088,14 @@
       "title": "ほうれんそう消費量",
       "href": "/ranking/spinach-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:spinach-harvest-volume",
+      "kind": "ranking",
+      "key": "spinach-harvest-volume",
+      "title": "ほうれんそうの収穫量",
+      "href": "/ranking/spinach-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:sports-annual-participation-rate-10plus",
@@ -13325,7 +13469,7 @@
       "id": "ranking:standard-financial-scale-municipal",
       "kind": "ranking",
       "key": "standard-financial-scale-municipal",
-      "title": "標準財政規模（市町村財政）",
+      "title": "標準財政規模",
       "href": "/ranking/standard-financial-scale-municipal",
       "published": false
     },
@@ -13440,6 +13584,14 @@
       "title": "着工建築物床面積",
       "href": "/ranking/started-building-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:started-building-floor-area-city",
+      "kind": "ranking",
+      "key": "started-building-floor-area-city",
+      "title": "着工建築物の床面積",
+      "href": "/ranking/started-building-floor-area-city",
+      "published": false
     },
     {
       "id": "ranking:starting-salary-highschool",
@@ -13616,6 +13768,14 @@
       "title": "いちご消費量",
       "href": "/ranking/strawberry-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:strawberry-harvest-volume",
+      "kind": "ranking",
+      "key": "strawberry-harvest-volume",
+      "title": "いちごの収穫量",
+      "href": "/ranking/strawberry-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:stress-or-worry-rate-12plus",
@@ -13898,6 +14058,14 @@
       "published": true
     },
     {
+      "id": "ranking:sweet-corn-harvest-volume",
+      "kind": "ranking",
+      "key": "sweet-corn-harvest-volume",
+      "title": "とうもろこし（スイートコーン）の収穫量",
+      "href": "/ranking/sweet-corn-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:sweet-potato-consumption-expenditure",
       "kind": "ranking",
       "key": "sweet-potato-consumption-expenditure",
@@ -13912,6 +14080,14 @@
       "title": "さつまいも消費量",
       "href": "/ranking/sweet-potato-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sweet-potato-harvest-volume",
+      "kind": "ranking",
+      "key": "sweet-potato-harvest-volume",
+      "title": "さつまいもの収穫量",
+      "href": "/ranking/sweet-potato-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:swimming-pool-count-private",
@@ -14008,6 +14184,14 @@
       "title": "さといも消費量",
       "href": "/ranking/taro-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:taro-harvest-volume",
+      "kind": "ranking",
+      "key": "taro-harvest-volume",
+      "title": "さといもの収穫量",
+      "href": "/ranking/taro-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:tatami-per-dwelling",
@@ -15024,6 +15208,14 @@
       "title": "トマト消費量",
       "href": "/ranking/tomato-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:tomato-harvest-volume",
+      "kind": "ranking",
+      "key": "tomato-harvest-volume",
+      "title": "トマトの収穫量",
+      "href": "/ranking/tomato-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:toothbrush-consumption-expenditure",
@@ -16162,6 +16354,14 @@
       "published": true
     },
     {
+      "id": "ranking:tropical-night-days-normal",
+      "kind": "ranking",
+      "key": "tropical-night-days-normal",
+      "title": "日最低気温25℃以上の日数（平年値）",
+      "href": "/ranking/tropical-night-days-normal",
+      "published": false
+    },
+    {
       "id": "ranking:truck-driver-annual-income",
       "kind": "ranking",
       "key": "truck-driver-annual-income",
@@ -16226,6 +16426,14 @@
       "published": true
     },
     {
+      "id": "ranking:turnip-harvest-volume",
+      "kind": "ranking",
+      "key": "turnip-harvest-volume",
+      "title": "かぶの収穫量",
+      "href": "/ranking/turnip-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:turnover-rate",
       "kind": "ranking",
       "key": "turnover-rate",
@@ -16256,6 +16464,14 @@
       "title": "傘購入数量",
       "href": "/ranking/umbrella-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:ume-harvest-volume",
+      "kind": "ranking",
+      "key": "ume-harvest-volume",
+      "title": "梅の収穫量",
+      "href": "/ranking/ume-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:unclassifiable-occupation-workers-from2010",
@@ -16904,6 +17120,14 @@
       "title": "市街化調整区域面積比率",
       "href": "/ranking/urbanization-control-area-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:us-forces-exclusive-facility-area",
+      "kind": "ranking",
+      "key": "us-forces-exclusive-facility-area",
+      "title": "在日米軍専用施設の面積",
+      "href": "/ranking/us-forces-exclusive-facility-area",
+      "published": false
     },
     {
       "id": "ranking:usage-fees-municipal",
@@ -17914,6 +18138,14 @@
       "published": true
     },
     {
+      "id": "ranking:watermelon-harvest-volume",
+      "kind": "ranking",
+      "key": "watermelon-harvest-volume",
+      "title": "すいかの収穫量",
+      "href": "/ranking/watermelon-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:wedding-expense-consumption-expenditure",
       "kind": "ranking",
       "key": "wedding-expense-consumption-expenditure",
@@ -18080,6 +18312,14 @@
       "title": "小麦粉消費量",
       "href": "/ranking/wheat-flour-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:wheat-harvest-volume",
+      "kind": "ranking",
+      "key": "wheat-harvest-volume",
+      "title": "小麦の収穫量",
+      "href": "/ranking/wheat-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:whisky-consumption-expenditure",
@@ -18970,6 +19210,14 @@
       "published": true
     },
     {
+      "id": "ranking:worry-consult-family-rate-12plus",
+      "kind": "ranking",
+      "key": "worry-consult-family-rate-12plus",
+      "title": "悩みやストレスを家族に相談している人の割合",
+      "href": "/ranking/worry-consult-family-rate-12plus",
+      "published": false
+    },
+    {
       "id": "ranking:wristwatch-consumption-expenditure",
       "kind": "ranking",
       "key": "wristwatch-consumption-expenditure",
@@ -19000,6 +19248,14 @@
       "title": "やきとり消費支出額",
       "href": "/ranking/yakitori-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:yam-harvest-volume",
+      "kind": "ranking",
+      "key": "yam-harvest-volume",
+      "title": "やまのいも（長いも・自然薯など）の収穫量",
+      "href": "/ranking/yam-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:yellowtail-consumption-expenditure",

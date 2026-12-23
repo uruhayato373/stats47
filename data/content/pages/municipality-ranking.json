@@ -986,6 +986,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:cultivated-land-area-paddy",
+      "kind": "municipality-ranking",
+      "key": "cultivated-land-area-paddy",
+      "title": "耕地面積の市区町村ランキング",
+      "href": "/municipalities/ranking/cultivated-land-area-paddy",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:culture-recreation-cost-all-households",
       "kind": "municipality-ranking",
       "key": "culture-recreation-cost-all-households",
@@ -2991,6 +2999,22 @@
       "key": "furniture-household-worker-households",
       "title": "家具・家事用品の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-household-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furusato-donation-amount-city",
+      "kind": "municipality-ranking",
+      "key": "furusato-donation-amount-city",
+      "title": "ふるさと納税受入額の市区町村ランキング",
+      "href": "/municipalities/ranking/furusato-donation-amount-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furusato-tax-deduction-city",
+      "kind": "municipality-ranking",
+      "key": "furusato-tax-deduction-city",
+      "title": "ふるさと納税の住民税控除額の市区町村ランキング",
+      "href": "/municipalities/ranking/furusato-tax-deduction-city",
       "published": false
     },
     {
@@ -7346,6 +7370,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:rice-cultivated-area",
+      "kind": "municipality-ranking",
+      "key": "rice-cultivated-area",
+      "title": "水稲作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "rice-harvest-volume",
+      "title": "水稲収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-yield-per-10a",
+      "kind": "municipality-ranking",
+      "key": "rice-yield-per-10a",
+      "title": "水稲10a当たり収量の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-yield-per-10a",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:road-bridge-expense-municipal",
       "kind": "municipality-ranking",
       "key": "road-bridge-expense-municipal",
@@ -7933,7 +7981,7 @@
       "id": "municipality-ranking:standard-financial-scale-municipal",
       "kind": "municipality-ranking",
       "key": "standard-financial-scale-municipal",
-      "title": "標準財政規模（市町村財政）の市区町村ランキング",
+      "title": "標準財政規模の市区町村ランキング",
       "href": "/municipalities/ranking/standard-financial-scale-municipal",
       "published": false
     },
@@ -7967,6 +8015,14 @@
       "key": "standard-land-price-residential",
       "title": "標準価格の市区町村ランキング",
       "href": "/municipalities/ranking/standard-land-price-residential",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:started-building-floor-area-city",
+      "kind": "municipality-ranking",
+      "key": "started-building-floor-area-city",
+      "title": "着工建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/started-building-floor-area-city",
       "published": false
     },
     {

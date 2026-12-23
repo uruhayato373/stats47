@@ -7,12 +7,14 @@
     "observedAt",
     "population",
     "classes",
+    "rules",
+    "smallArea",
     "tables"
   ],
   "additionalProperties": false,
   "properties": {
     "schemaVersion": {
-      "const": 1
+      "const": 2
     },
     "observedAt": {
       "type": "string",
@@ -41,6 +43,7 @@
     },
     "classes": {
       "type": "array",
+      "description": "規則 (packages/ops/src/estat/table-classification.mjs) で付く区分と件数。npm run estat:tables -- --write が書く",
       "items": {
         "type": "object",
         "required": [
@@ -51,8 +54,17 @@
         "additionalProperties": false,
         "properties": {
           "class": {
-            "type": "string",
-            "pattern": "^[A-C]\\d$"
+            "enum": [
+              "decided",
+              "used",
+              "superseded",
+              "sibling",
+              "stale",
+              "no-region",
+              "part-region",
+              "comparable",
+              "unverified"
+            ]
           },
           "count": {
             "type": "integer",
@@ -61,16 +73,154 @@
           "reason": {
             "type": "string",
             "minLength": 1
-          },
-          "statsDataIds": {
-            "type": "array",
-            "items": {
-              "type": "string",
-              "pattern": "^\\d{10}$"
-            },
-            "uniqueItems": true
           }
         }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "description": "区分 comparable (県か市区町村を比べられる最新の表) への採否。調査ごとに上から当て、題の正規表現に最初に合った行を使う",
+      "items": {
+        "type": "object",
+        "required": [
+          "statCode",
+          "statName",
+          "count",
+          "decision",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "statCode": {
+            "type": "string",
+            "pattern": "^\\d{8}$"
+          },
+          "statName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "match": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "decision": {
+            "enum": [
+              "covered",
+              "excluded",
+              "hold",
+              "implemented"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recheck": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metricKeys": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "hold"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "recheck"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "smallArea": {
+      "type": "array",
+      "description": "小地域・地域メッシュの表の採否。調査 × 年 × 区画の束ごと",
+      "items": {
+        "type": "object",
+        "required": [
+          "statCode",
+          "statName",
+          "year",
+          "grid",
+          "count",
+          "decision",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "statCode": {
+            "type": "string",
+            "pattern": "^\\d{8}$"
+          },
+          "statName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer"
+          },
+          "grid": {
+            "enum": [
+              "1km",
+              "500m",
+              "250m",
+              "small-area"
+            ]
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "decision": {
+            "enum": [
+              "covered",
+              "excluded",
+              "hold",
+              "implemented"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recheck": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "hold"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "recheck"
+              ]
+            }
+          }
+        ]
       }
     },
     "tables": {

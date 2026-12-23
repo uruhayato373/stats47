@@ -15,10 +15,84 @@ export const cultivatedLandAreaPaddy: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004039028",
+    "cdCat02": "1002",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "seq-municipality"
+    },
+    "displayName": "作物統計調査（市町村別データ）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004039028"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001994876",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001994876"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2021年産の田の耕地面積。"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111964",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111964"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2022年産の田の耕地面積。"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002112120",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002112120"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2023年産の田の耕地面積。"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

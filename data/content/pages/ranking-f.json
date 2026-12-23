@@ -130,6 +130,14 @@
       "published": true
     },
     {
+      "id": "ranking:farm-business-entity-count",
+      "kind": "ranking",
+      "key": "farm-business-entity-count",
+      "title": "農業経営体の数",
+      "href": "/ranking/farm-business-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:farm-expenditure-avg-propensity-to-consume",
       "kind": "ranking",
       "key": "farm-expenditure-avg-propensity-to-consume",
@@ -160,6 +168,14 @@
       "title": "農家収入",
       "href": "/ranking/farm-income-disposable-income",
       "published": true
+    },
+    {
+      "id": "ranking:farmers-market-sales-amount",
+      "kind": "ranking",
+      "key": "farmers-market-sales-amount",
+      "title": "農産物直売所の販売金額",
+      "href": "/ranking/farmers-market-sales-amount",
+      "published": false
     },
     {
       "id": "ranking:farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
@@ -1714,6 +1730,14 @@
       "published": true
     },
     {
+      "id": "ranking:food-self-sufficiency-rate-production",
+      "kind": "ranking",
+      "key": "food-self-sufficiency-rate-production",
+      "title": "生産額ベースの食料自給率",
+      "href": "/ranking/food-self-sufficiency-rate-production",
+      "published": false
+    },
+    {
       "id": "ranking:food-store-count",
       "kind": "ranking",
       "key": "food-store-count",
@@ -2130,6 +2154,14 @@
       "published": true
     },
     {
+      "id": "ranking:fresh-shiitake-production",
+      "kind": "ranking",
+      "key": "fresh-shiitake-production",
+      "title": "生しいたけの生産量",
+      "href": "/ranking/fresh-shiitake-production",
+      "published": false
+    },
+    {
       "id": "ranking:fresh-udon-soba-consumption-expenditure",
       "kind": "ranking",
       "key": "fresh-udon-soba-consumption-expenditure",
@@ -2346,6 +2378,14 @@
       "published": true
     },
     {
+      "id": "ranking:furusato-donation-amount-city",
+      "kind": "ranking",
+      "key": "furusato-donation-amount-city",
+      "title": "ふるさと納税受入額",
+      "href": "/ranking/furusato-donation-amount-city",
+      "published": false
+    },
+    {
       "id": "ranking:furusato-donation-amount-prefecture",
       "kind": "ranking",
       "key": "furusato-donation-amount-prefecture",
@@ -2384,6 +2424,14 @@
       "title": "ふるさと納税返礼品送付費",
       "href": "/ranking/furusato-return-gift-shipping-cost-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:furusato-tax-deduction-city",
+      "kind": "ranking",
+      "key": "furusato-tax-deduction-city",
+      "title": "ふるさと納税の住民税控除額",
+      "href": "/ranking/furusato-tax-deduction-city",
+      "published": false
     },
     {
       "id": "ranking:furusato-tax-deduction-municipal-prefecture",
@@ -2536,6 +2584,14 @@
       "title": "園芸用品消費支出額",
       "href": "/ranking/gardening-supplies-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:garlic-harvest-volume",
+      "kind": "ranking",
+      "key": "garlic-harvest-volume",
+      "title": "にんにくの収穫量",
+      "href": "/ranking/garlic-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:gas-consumption-expenditure",
@@ -3088,6 +3144,14 @@
       "title": "一般診療所医師数",
       "href": "/ranking/general-clinic-physician-count-fulltime",
       "published": true
+    },
+    {
+      "id": "ranking:general-clinic-sunday-hours-registered-per-100k",
+      "kind": "ranking",
+      "key": "general-clinic-sunday-hours-registered-per-100k",
+      "title": "日曜の診療時間を登録した一般診療所数",
+      "href": "/ranking/general-clinic-sunday-hours-registered-per-100k",
+      "published": false
     },
     {
       "id": "ranking:general-dining-out-group-consumption-expenditure",
@@ -3954,6 +4018,14 @@
       "published": true
     },
     {
+      "id": "ranking:generic-drug-dispensing-share",
+      "kind": "ranking",
+      "key": "generic-drug-dispensing-share",
+      "title": "後発医薬品の使用割合",
+      "href": "/ranking/generic-drug-dispensing-share",
+      "published": false
+    },
+    {
       "id": "ranking:geothermal-power-plant-count",
       "kind": "ranking",
       "key": "geothermal-power-plant-count",
@@ -4330,6 +4402,14 @@
       "published": true
     },
     {
+      "id": "ranking:grape-harvest-volume",
+      "kind": "ranking",
+      "key": "grape-harvest-volume",
+      "title": "ぶどうの収穫量",
+      "href": "/ranking/grape-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:grassland-area-non-forest",
       "kind": "ranking",
       "key": "grassland-area-non-forest",
@@ -4352,6 +4432,14 @@
       "title": "さやまめ消費量",
       "href": "/ranking/green-beans-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:green-onion-harvest-volume",
+      "kind": "ranking",
+      "key": "green-onion-harvest-volume",
+      "title": "ねぎの収穫量",
+      "href": "/ranking/green-onion-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:green-pepper-consumption-expenditure",
@@ -5410,6 +5498,22 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-heart-disease-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-heart-disease-history-rate",
+      "title": "心臓病の既往がある人の割合",
+      "href": "/ranking/health-checkup-heart-disease-history-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:health-checkup-kidney-disease-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-kidney-disease-history-rate",
+      "title": "慢性腎臓病・腎不全の既往がある人の割合",
+      "href": "/ranking/health-checkup-kidney-disease-history-rate",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-late-dinner-rate",
       "kind": "ranking",
       "key": "health-checkup-late-dinner-rate",
@@ -5536,6 +5640,14 @@
       "title": "習慣的に喫煙している人の割合",
       "href": "/ranking/health-checkup-smoking-rate",
       "published": true
+    },
+    {
+      "id": "ranking:health-checkup-stroke-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-stroke-history-rate",
+      "title": "脳卒中の既往がある人の割合",
+      "href": "/ranking/health-checkup-stroke-history-rate",
+      "published": false
     },
     {
       "id": "ranking:health-checkup-sufficient-sleep-rate",
@@ -8082,6 +8194,14 @@
       "published": true
     },
     {
+      "id": "ranking:influenza-cumulative-reports-per-sentinel",
+      "kind": "ranking",
+      "key": "influenza-cumulative-reports-per-sentinel",
+      "title": "インフルエンザの累積報告数",
+      "href": "/ranking/influenza-cumulative-reports-per-sentinel",
+      "published": false
+    },
+    {
       "id": "ranking:information-communication-coefficient",
       "kind": "ranking",
       "key": "information-communication-coefficient",
@@ -8914,6 +9034,14 @@
       "published": false
     },
     {
+      "id": "ranking:japanese-pear-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-harvest-volume",
+      "title": "梨（日本なし）の収穫量",
+      "href": "/ranking/japanese-pear-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-population",
       "kind": "ranking",
       "key": "japanese-population",
@@ -9610,6 +9738,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-students-bullying-disapproval-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-bullying-disapproval-rate",
+      "title": "いじめはいけないと思う中学生の割合",
+      "href": "/ranking/junior-high-school-students-bullying-disapproval-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-consult-adults-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-consult-adults-rate",
+      "title": "学校の大人にいつでも相談できる中学生の割合",
+      "href": "/ranking/junior-high-school-students-consult-adults-rate",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-students-count",
       "kind": "ranking",
       "key": "junior-high-school-students-count",
@@ -10186,6 +10330,22 @@
       "published": true
     },
     {
+      "id": "ranking:kiwifruit-harvest-volume",
+      "kind": "ranking",
+      "key": "kiwifruit-harvest-volume",
+      "title": "キウイフルーツの収穫量",
+      "href": "/ranking/kiwifruit-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-harvest-volume",
+      "kind": "ranking",
+      "key": "komatsuna-harvest-volume",
+      "title": "こまつなの収穫量",
+      "href": "/ranking/komatsuna-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:konbu-consumption-expenditure",
       "kind": "ranking",
       "key": "konbu-consumption-expenditure",
@@ -10530,6 +10690,14 @@
       "published": true
     },
     {
+      "id": "ranking:late-elderly-insurance-premium-per-person",
+      "kind": "ranking",
+      "key": "late-elderly-insurance-premium-per-person",
+      "title": "後期高齢者医療の1人当たり保険料",
+      "href": "/ranking/late-elderly-insurance-premium-per-person",
+      "published": false
+    },
+    {
       "id": "ranking:late-elderly-medical-expense-per-insured",
       "kind": "ranking",
       "key": "late-elderly-medical-expense-per-insured",
@@ -10720,6 +10888,14 @@
       "title": "レタス消費量",
       "href": "/ranking/lettuce-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:lettuce-harvest-volume",
+      "kind": "ranking",
+      "key": "lettuce-harvest-volume",
+      "title": "レタスの収穫量",
+      "href": "/ranking/lettuce-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:liabilities-balance-multi-person-households",
@@ -11144,6 +11320,14 @@
       "title": "病気による小学校長期欠席児童比率",
       "href": "/ranking/long-absence-primary-school-illness-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:long-term-care-certification-rate",
+      "kind": "ranking",
+      "key": "long-term-care-certification-rate",
+      "title": "要介護・要支援の認定率",
+      "href": "/ranking/long-term-care-certification-rate",
+      "published": false
     },
     {
       "id": "ranking:long-term-care-certified-persons",
@@ -11808,6 +11992,14 @@
       "title": "みかん消費量",
       "href": "/ranking/mandarin-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:mandarin-orange-harvest-volume",
+      "kind": "ranking",
+      "key": "mandarin-orange-harvest-volume",
+      "title": "みかんの収穫量",
+      "href": "/ranking/mandarin-orange-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:manju-consumption-expenditure",
@@ -12736,6 +12928,14 @@
       "title": "メロン消費量",
       "href": "/ranking/melon-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:melon-harvest-volume",
+      "kind": "ranking",
+      "key": "melon-harvest-volume",
+      "title": "メロンの収穫量",
+      "href": "/ranking/melon-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:membership-fees-consumption-expenditure",
@@ -13792,6 +13992,14 @@
       "title": "楽器消費支出額",
       "href": "/ranking/musical-instrument-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:napa-cabbage-harvest-volume",
+      "kind": "ranking",
+      "key": "napa-cabbage-harvest-volume",
+      "title": "はくさいの収穫量",
+      "href": "/ranking/napa-cabbage-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:national-assessment-elementary-breakfast-rate",
@@ -15192,6 +15400,14 @@
       "title": "し尿処理量",
       "href": "/ranking/night-soil-treatment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:night-traffic-accident-share",
+      "kind": "ranking",
+      "key": "night-traffic-accident-share",
+      "title": "夜間に起きた交通事故の割合",
+      "href": "/ranking/night-traffic-accident-share",
+      "published": false
     },
     {
       "id": "ranking:noise-regulation-rate",

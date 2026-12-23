@@ -296,6 +296,29 @@
                     },
                     "scheme": {
                       "type": "string",
+                      "const": "seq-municipality"
+                    }
+                  },
+                  "required": [
+                    "axis",
+                    "scheme"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "axis": {
+                      "enum": [
+                        "cat01",
+                        "cat02",
+                        "cat03",
+                        "cat04",
+                        "cat05"
+                      ]
+                    },
+                    "scheme": {
+                      "type": "string",
                       "const": "compound-name"
                     },
                     "separator": {
@@ -694,6 +717,29 @@
                 },
                 "scheme": {
                   "type": "string",
+                  "const": "seq-municipality"
+                }
+              },
+              "required": [
+                "axis",
+                "scheme"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "axis": {
+                  "enum": [
+                    "cat01",
+                    "cat02",
+                    "cat03",
+                    "cat04",
+                    "cat05"
+                  ]
+                },
+                "scheme": {
+                  "type": "string",
                   "const": "compound-name"
                 },
                 "separator": {
@@ -811,6 +857,29 @@
                           "coverage": {
                             "type": "string",
                             "const": "coastal"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "seq-municipality"
                           }
                         },
                         "required": [

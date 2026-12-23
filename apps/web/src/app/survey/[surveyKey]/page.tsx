@@ -145,15 +145,17 @@ export default async function SurveyPage({ params }: PageProps) {
   const failedRankingResult = rankingResults.find((result) => !isOk(result));
   if (failedRankingResult && !isOk(failedRankingResult)) throw failedRankingResult.error;
   const seenRankingKeys = new Set<string>();
-  const rankingItems = rankingResults
+  const surveyRankingItems = rankingResults
     .flatMap((result) => (isOk(result) ? result.data : []))
-    // 終わった系列 (指標の定義の seriesEnd) はハブの一覧に出さない。ランキングページは残す (2026-11-02)
-    .filter((item) => !METRICS_REGISTRY[item.rankingKey]?.seriesEnd)
     .filter((item) => {
       if (seenRankingKeys.has(item.rankingKey)) return false;
       seenRankingKeys.add(item.rankingKey);
       return true;
     });
+  // 終わった系列 (指標の定義の seriesEnd) はハブの一覧に出さない。ランキングページは残す (2026-11-02)。
+  // 調査そのものが終わっていて全部が終わった系列なら、隠すと 404 になるのでそのまま出す (/survey とサイトマップが指している)
+  const currentRankingItems = surveyRankingItems.filter((item) => !METRICS_REGISTRY[item.rankingKey]?.seriesEnd);
+  const rankingItems = currentRankingItems.length > 0 ? currentRankingItems : surveyRankingItems;
   if (rankingItems.length === 0) {
     notFound();
   }

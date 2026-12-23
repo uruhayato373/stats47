@@ -3,18 +3,18 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 175,
   "ranking": {
-    "metrics": 5880,
-    "activeMetrics": 5735,
-    "applicableMetrics": 5646,
-    "activeApplicableMetrics": 5503,
-    "notApplicable": 234,
-    "activeNotApplicable": 232,
-    "resolved": 5646,
-    "unresolved": 0,
-    "coveragePct": 100,
-    "activeResolved": 5503,
-    "activeUnresolved": 0,
-    "activeCoveragePct": 100,
+    "metrics": 5967,
+    "activeMetrics": 5820,
+    "applicableMetrics": 5724,
+    "activeApplicableMetrics": 5580,
+    "notApplicable": 243,
+    "activeNotApplicable": 240,
+    "resolved": 5723,
+    "unresolved": 1,
+    "coveragePct": 99.98,
+    "activeResolved": 5579,
+    "activeUnresolved": 1,
+    "activeCoveragePct": 99.98,
     "activeNotApplicableKeys": [
       "administrative-case-count",
       "blood-donation-donors-count",
@@ -34,6 +34,7 @@
       "civil-case-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
+      "dental-clinic-sunday-hours-registered-per-100k",
       "domestic-violence-consultations",
       "driver-license-holders-class1-large",
       "driver-license-holders-class1-large-75plus",
@@ -94,8 +95,10 @@
       "furusato-tax-deduction-prefectural-prefecture",
       "gas-station-count",
       "gas-station-count-per-100km",
+      "general-clinic-sunday-hours-registered-per-100k",
       "general-passport-issuance-count",
       "general-perinatal-center-count",
+      "generic-drug-dispensing-share",
       "government-managed-health-insurance-benefit-amount-dependents",
       "government-managed-health-insurance-benefit-amount-insured",
       "government-managed-health-insurance-benefit-case-count-dependents",
@@ -113,9 +116,12 @@
       "health-checkup-fast-walking-rate",
       "health-checkup-glucose-medication-rate",
       "health-checkup-hba1c-65-plus-rate",
+      "health-checkup-heart-disease-history-rate",
+      "health-checkup-kidney-disease-history-rate",
       "health-checkup-late-dinner-rate",
       "health-checkup-lipid-medication-rate",
       "health-checkup-smoking-rate",
+      "health-checkup-stroke-history-rate",
       "health-checkup-sufficient-sleep-rate",
       "health-checkup-weight-gain-10kg-rate",
       "healthy-life-expectancy-female",
@@ -201,6 +207,7 @@
       "prefectural-eltax-online-application-rate",
       "prefectural-recruitment-online-application-rate",
       "prefecture-designated-cultural-property-count",
+      "prefecture-tangible-fixed-asset-depreciation-ratio",
       "regional-business-co2-emissions-estimate",
       "regional-co2-emissions-estimate",
       "regional-household-co2-emissions-estimate",
@@ -247,17 +254,20 @@
       "temple-count",
       "traditional-building-preservation-district-count",
       "tsunami-evacuation-building-count",
-      "tsunami-evacuation-tower-count"
+      "tsunami-evacuation-tower-count",
+      "us-forces-exclusive-facility-area"
     ],
-    "activeUnresolvedKeys": [],
+    "activeUnresolvedKeys": [
+      "late-elderly-insurance-premium-per-person"
+    ],
     "perSurveyActive": {
-      "academic-achievement-survey": 17,
+      "academic-achievement-survey": 21,
       "accommodation-survey": 16,
       "administrative-investment-report": 13,
       "after-school-club-status-report": 3,
       "age-adjusted-mortality-statistics": 1,
       "agricultural-income-statistics": 3,
-      "agriculture-forestry-census": 29,
+      "agriculture-forestry-census": 30,
       "agriculture-management-survey": 10,
       "air-pollution-control-law-status": 2,
       "area-survey": 6,
@@ -271,11 +281,11 @@
       "closed-school-facility-survey": 1,
       "commercial-dynamics-survey": 7,
       "commercial-statistics": 11,
-      "comprehensive-living-conditions-survey": 25,
+      "comprehensive-living-conditions-survey": 29,
       "construction-orders-statistics": 2,
       "construction-work-statistics": 17,
       "cpi-annual": 38,
-      "crop-statistics": 13,
+      "crop-statistics": 58,
       "dv-consultation-report": 1,
       "economic-census-activity": 194,
       "economic-census-basic": 72,
@@ -337,7 +347,7 @@
       "local-public-employee-salary": 10,
       "local-public-enterprise-accounts-survey": 5,
       "local-tax": 16,
-      "long-term-care-insurance-annual-report": 10,
+      "long-term-care-insurance-annual-report": 11,
       "medical-facility-survey": 227,
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
@@ -372,7 +382,7 @@
       "poverty-self-reliance-support-status-survey": 1,
       "prefectural-accounts": 94,
       "prefectural-energy-consumption-statistics": 6,
-      "prefectural-food-self-sufficiency": 1,
+      "prefectural-food-self-sufficiency": 2,
       "prefectural-land-price-survey": 7,
       "prefectural-settlement-survey": 127,
       "public-assistance-survey": 41,
@@ -385,21 +395,21 @@
       "retail-price-survey": 16,
       "road-statistics": 25,
       "school-basic-survey": 272,
-      "school-health-survey": 12,
+      "school-health-survey": 23,
       "school-ict-environment-survey": 18,
       "service-industry-dynamics-survey": 9,
       "sewerage-statistics": 6,
-      "sixth-industry-survey": 4,
+      "sixth-industry-survey": 5,
       "social-education-survey": 105,
       "social-life-basic-survey": 274,
       "social-welfare-facility-survey": 136,
       "sole-proprietor-survey": 3,
-      "special-forest-products-statistics": 2,
+      "special-forest-products-statistics": 5,
       "sports-facilities-survey": 3,
       "student-guidance-issues-survey": 15,
       "telecommunications-contract-share-quarterly": 2,
       "telecommunications-service-contract-report": 6,
-      "traffic-accident-statistics": 16,
+      "traffic-accident-statistics": 19,
       "travel-tourism-consumption-survey": 1,
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
@@ -412,7 +422,7 @@
       "water-pollution-control-law-status": 1,
       "water-pollution-survey": 3,
       "waterworks-statistics": 7,
-      "weather-statistics": 17,
+      "weather-statistics": 19,
       "welfare-admin-report": 37,
       "wildlife-resource-use-survey": 2,
       "wind-power-deployment-statistics": 2,
@@ -2602,7 +2612,7 @@
   "surveys": [
     {
       "surveyId": "academic-achievement-survey",
-      "rankingCount": 17,
+      "rankingCount": 21,
       "themeKeys": [
         "education-culture"
       ],
@@ -2677,7 +2687,7 @@
     },
     {
       "surveyId": "agriculture-forestry-census",
-      "rankingCount": 29,
+      "rankingCount": 30,
       "themeKeys": [
         "agriculture-production",
         "forestry-timber",
@@ -2950,7 +2960,7 @@
     },
     {
       "surveyId": "comprehensive-living-conditions-survey",
-      "rankingCount": 25,
+      "rankingCount": 29,
       "themeKeys": [
         "health-checkups",
         "healthcare"
@@ -2999,7 +3009,7 @@
     },
     {
       "surveyId": "crop-statistics",
-      "rankingCount": 13,
+      "rankingCount": 58,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -4258,7 +4268,7 @@
     },
     {
       "surveyId": "long-term-care-insurance-annual-report",
-      "rankingCount": 10,
+      "rankingCount": 11,
       "themeKeys": [
         "long-term-care"
       ],
@@ -4760,7 +4770,7 @@
     },
     {
       "surveyId": "prefectural-food-self-sufficiency",
-      "rankingCount": 1,
+      "rankingCount": 2,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -5009,7 +5019,7 @@
     },
     {
       "surveyId": "school-health-survey",
-      "rankingCount": 12,
+      "rankingCount": 23,
       "themeKeys": [],
       "blogSlugs": [
         "average-height-primary-school-fifth-grade-male-vs-other",
@@ -5053,7 +5063,7 @@
     },
     {
       "surveyId": "sixth-industry-survey",
-      "rankingCount": 4,
+      "rankingCount": 5,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -5168,7 +5178,7 @@
     },
     {
       "surveyId": "special-forest-products-statistics",
-      "rankingCount": 2,
+      "rankingCount": 5,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -5215,7 +5225,7 @@
     },
     {
       "surveyId": "traffic-accident-statistics",
-      "rankingCount": 16,
+      "rankingCount": 19,
       "themeKeys": [
         "roads",
         "safety"
@@ -5439,7 +5449,7 @@
     },
     {
       "surveyId": "weather-statistics",
-      "rankingCount": 17,
+      "rankingCount": 19,
       "themeKeys": [
         "climate"
       ],

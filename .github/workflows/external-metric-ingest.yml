@@ -31,6 +31,8 @@ on:
           - after-school-clubs
           - dv-consultations
           - local-finance-years
+          - furusato-municipalities
+          - source-files
           - rice-crop
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
@@ -84,6 +86,8 @@ jobs:
             culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
             after-school-clubs) script=packages/ops/src/open-data/ingest-after-school-clubs.mjs; report=.local/verification/themes/after-school-clubs-source.json ;;
             dv-consultations) script=packages/ops/src/open-data/ingest-dv-consultations.mjs; report=.local/verification/themes/dv-consultations-source.json ;;
+            source-files) script=packages/ops/src/open-data/ingest-source-files.mjs; report=.local/verification/themes/source-files-source.json; args="--src-dir .local/source-files-src" ;;
+            furusato-municipalities) script=packages/ops/src/open-data/ingest-furusato-municipalities.mjs; report=.local/verification/themes/furusato-municipalities-source.json ;;
             local-finance-years) script=packages/ops/src/open-data/ingest-local-finance-years.mjs; report=.local/verification/themes/local-finance-years-source.json ;;
             rice-crop) script=packages/ops/src/open-data/ingest-rice-crop.mjs; report=.local/verification/themes/rice-crop-source.json; args="--src-dir .local/rice-crop-src" ;;
             flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
@@ -113,6 +117,10 @@ jobs:
       - name: 📥 原典を落とす (米。台本の MANIFEST の SHA-256 と照らす)
         if: inputs.ingest == 'rice-crop'
         run: node --import tsx packages/ops/src/open-data/ingest-rice-crop.mjs --download .local/rice-crop-src
+
+      - name: 📥 原典を落とす (診療所・学力調査・健診など。台本の SHA-256 と照らす)
+        if: inputs.ingest == 'source-files'
+        run: node --import tsx packages/ops/src/open-data/ingest-source-files.mjs --download .local/source-files-src
 
       - name: 📥 原典を取得して値を作る (形が違えば何も書かない)
         run: |

@@ -71,6 +71,8 @@
     "themes:compositions:check": "tsx packages/ops/src/metrics/build-composition-ledger.ts --check",
     "color-policies:build": "tsx packages/ops/src/metrics/build-color-policies.ts",
     "color-policies:check": "tsx .claude/scripts/metrics/check-color-policies.ts",
+    "estat:tables": "node --env-file=apps/web/.env.development .claude/scripts/estat/classify-tables.mjs",
+    "estat:tables:test": "node --test packages/ops/src/estat/__tests__/table-classification.test.mjs",
     "estat:monthly": "node .claude/scripts/estat/build-monthly-ledger.mjs",
     "estat:monthly:check": "node .claude/scripts/estat/build-monthly-ledger.mjs --check",
     "estat:kakei-classification:build": "node .claude/scripts/estat/build-kakei-classification.mjs",
