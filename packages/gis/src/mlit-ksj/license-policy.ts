@@ -36,6 +36,18 @@ export function getKsjLicensePolicy(
   return { ...policy } as KsjLicensePolicy;
 }
 
+export interface KsjAdoptionReview {
+  decision: 'adopt' | 'hold' | 'excluded' | 'covered';
+  reason: string;
+  unlock?: string;
+  coveredBy?: string[];
+  checkedAt: string;
+  url: string;
+}
+
+/** データごとの採否の記録 (台帳の `reviews`)。公開の可否はここではなく license の判定表が決める。 */
+export const KSJ_ADOPTION_REVIEWS = data.reviews as Readonly<Record<string, KsjAdoptionReview>>;
+
 export function assertKsjPublicStructuredOutputAllowed(input: {
   dataId: string;
   license: KsjLicense | null | undefined;

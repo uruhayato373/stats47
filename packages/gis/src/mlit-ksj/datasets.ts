@@ -91,6 +91,21 @@ export const GIS_DATASETS: GisDatasetMeta[] = Object.entries(data.datasets as Re
   ([dataId, meta]) => ({ dataId, ...meta }),
 );
 
+/** 採用を決めて未取得のデータ (台帳の `adopted`)。公開の対象は `GIS_DATASETS` だけで、ここは含めない */
+export interface GisAdoptedDataset
+  extends Pick<
+    GisDatasetMeta,
+    | "dataId" | "name" | "category" | "geometryType" | "coverage" | "license"
+    | "stats47Category" | "latestVersion" | "sourcePageUrl" | "candidateAliases"
+  > {
+  useRestrictions: readonly string[];
+  sourceRedistribution: "allowed" | "hold";
+}
+
+export const GIS_ADOPTED_DATASETS: GisAdoptedDataset[] = Object.entries(
+  data.adopted as Record<string, Omit<GisAdoptedDataset, "dataId">>,
+).map(([dataId, meta]) => ({ dataId, ...meta }));
+
 /** dataId → メタ の索引 */
 export const GIS_DATASETS_BY_ID: Map<string, GisDatasetMeta> = new Map(
   GIS_DATASETS.map((d) => [d.dataId, d]),
