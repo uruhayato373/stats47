@@ -14,7 +14,7 @@ export interface BuildCityProfilesInput {
   /** 公開対象の全市区町村 (全国の合計もこの集合で数えるので、一部だけを渡さない) */
   areaCodes: readonly string[];
   populationMetricKey: string;
-  /** 指標キー → `app/stats/<key>/cities.json` の行 */
+  /** 指標キー → その指標の市区町村の観測値の行 (`statsR2Key(key, "city")`) */
   observations: ReadonlyMap<string, readonly CityPopulationHistoryRow[]>;
 }
 

@@ -78,7 +78,11 @@ describe('buildCityProfiles', () => {
 
 describe('buildCityIndustryLeaders', () => {
   it('従業者が下限に満たない市区町村を順位に入れない (1 事業所で割合が動く町が上位を占めない)', () => {
-    const entities = areaCodes.map((code) => ({ code, name: `市${code}`, prefectureCode: `${code.slice(0, 2)}000` }));
+    const entities = [
+      { code: '23211', name: '愛知県 豊田市', prefectureCode: '23000' },
+      { code: '10426', name: '群馬県 草津町', prefectureCode: '10000' },
+      { code: '07546', name: '福島県 双葉町', prefectureCode: '07000' },
+    ];
     const leaders = buildCityIndustryLeaders(entities, build());
     // 10426 は宿泊・飲食が 80% だが、総数 100 人なので対象外
     expect(leaders.cityCount).toBe(1);
