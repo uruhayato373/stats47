@@ -12,6 +12,7 @@ export { RelatedAreas } from './components/RelatedAreas';
 export { CitiesNavCard } from './components/CitiesNavCard';
 export { CityPageFooter } from './components/CityPageFooter';
 export { CityDatabookView } from './components/CityDatabookView';
+export { CityFlowSection } from './components/CityFlowSection';
 export { CityProfileSections } from './components/CityProfileSections';
 export { AreaRelatedRankingsCard } from './components/AreaRelatedRankingsCard';
 export { AreaRelatedBlogArticles } from './components/AreaRelatedBlogArticles';
