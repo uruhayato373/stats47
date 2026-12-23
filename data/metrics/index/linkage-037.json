@@ -2,6 +2,88 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "other-indoor-furnishing-consumption-expenditure",
+      "pageId": "ranking:other-indoor-furnishing-consumption-expenditure",
+      "title": "他の室内装備品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "040200060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "040200060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "0655aa0e5b9c11c9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-indoor-furnishing-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-japanese-sweets-consumption-expenditure",
+      "pageId": "ranking:other-japanese-sweets-consumption-expenditure",
+      "title": "他の和生菓子消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010800030",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010800030",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "7a39cd445b70d00f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:ishikawa-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:other-japanese-sweets-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:other-japanese-sweets-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-kitchen-supplies-consumption-expenditure",
       "pageId": "ranking:other-kitchen-supplies-consumption-expenditure",
       "title": "他の台所用品消費支出額",
@@ -4501,85 +4583,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "outflow-commuter-student-population",
-      "pageId": "ranking:outflow-commuter-student-population",
-      "title": "流出人口（他県で従業・通学している人口）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A6104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A6104"
-        },
-        "derived": false,
-        "configHash": "114a35c608698885"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:outflow-commuter-student-population",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:outflow-commuter-student-population",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "outflow-population-ratio",
-      "pageId": "ranking:outflow-population-ratio",
-      "title": "流出人口比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010201",
-          "filters": {
-            "cdCat01": "#A05305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010201",
-          "cdCat01": "#A05305"
-        },
-        "derived": false,
-        "configHash": "4274b5b04fc84c6b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:telework-rate-tokyo-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:outflow-population-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

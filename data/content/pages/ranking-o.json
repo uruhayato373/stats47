@@ -8914,6 +8914,30 @@
       "published": true
     },
     {
+      "id": "ranking:residence-20-years-plus-ratio",
+      "kind": "ranking",
+      "key": "residence-20-years-plus-ratio",
+      "title": "同じ場所に20年以上住む人の割合",
+      "href": "/ranking/residence-20-years-plus-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:residence-since-birth-ratio",
+      "kind": "ranking",
+      "key": "residence-since-birth-ratio",
+      "title": "生まれたときから同じ場所に住む人の割合",
+      "href": "/ranking/residence-since-birth-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:residence-under-5-years-ratio",
+      "kind": "ranking",
+      "key": "residence-under-5-years-ratio",
+      "title": "今の場所に住んで5年未満の人の割合",
+      "href": "/ranking/residence-under-5-years-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:resident-foreigner-asia",
       "kind": "ranking",
       "key": "resident-foreigner-asia",

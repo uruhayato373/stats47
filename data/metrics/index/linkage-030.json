@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "main-households-owning-other-dwelling",
+      "pageId": "ranking:main-households-owning-other-dwelling",
+      "title": "現住居以外の住宅所有主世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3805"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3805"
+        },
+        "derived": false,
+        "configHash": "66162c03bfd0d54c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:main-households-owning-other-dwelling",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "main-households-owning-other-residential-land",
       "pageId": "ranking:main-households-owning-other-residential-land",
       "title": "現住居敷地以外の宅地など所有主世帯数",
@@ -3752,6 +3787,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:manufacturing",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:manufacturing-gross-value-added",
           "kind": "ranking"
         }
@@ -6079,6 +6118,10 @@
         {
           "pageId": "municipality-ranking:manufacturing-value-added-ratio",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:manufacturing",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:manufacturing-value-added-ratio",
@@ -11309,38 +11352,6 @@
       "themes": [
         "daily-time-use"
       ]
-    },
-    {
-      "metricKey": "meal-avg-time-female-employed",
-      "pageId": null,
-      "title": "食事の平均時間",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010113",
-          "filters": {
-            "cdCat01": "M130201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010113",
-          "cdCat01": "M130201"
-        },
-        "derived": false,
-        "configHash": "6f670175fcb79f6e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:meal-avg-time-female-employed",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

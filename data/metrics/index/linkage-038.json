@@ -2,6 +2,85 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "outflow-commuter-student-population",
+      "pageId": "ranking:outflow-commuter-student-population",
+      "title": "流出人口（他県で従業・通学している人口）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A6104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A6104"
+        },
+        "derived": false,
+        "configHash": "114a35c608698885"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:outflow-commuter-student-population",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:outflow-commuter-student-population",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "outflow-population-ratio",
+      "pageId": "ranking:outflow-population-ratio",
+      "title": "流出人口比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A05305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A05305"
+        },
+        "derived": false,
+        "configHash": "4274b5b04fc84c6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:telework-rate-tokyo-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:outflow-population-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "outflow-population-within-prefecture",
       "pageId": "ranking:outflow-population-within-prefecture",
       "title": "県内他市区町村への流出人口",
@@ -7790,81 +7869,6 @@
       "themes": [
         "safety"
       ]
-    },
-    {
-      "metricKey": "pension-benefit-total",
-      "pageId": "ranking:pension-benefit-total",
-      "title": "厚生年金受給権者年金総額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J5104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J5104"
-        },
-        "derived": false,
-        "configHash": "0a1d2fbae26e3ae1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:pension-benefit-total-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:pension-benefit-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "per-capita-child-welfare-expenditure-under17-pref-municipal",
-      "pageId": null,
-      "title": "児童福祉費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010204",
-          "filters": {
-            "cdCat01": "#D0330503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010204",
-          "cdCat01": "#D0330503"
-        },
-        "derived": false,
-        "configHash": "94f64329fddb1e9e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:childcare-friendly-prefecture-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:per-capita-child-welfare-expenditure-under17-pref-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

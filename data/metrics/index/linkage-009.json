@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dental-preventive-treatment-person-days-pregnant",
+      "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
+      "title": "歯科予防処置延人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I230201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I230201"
+        },
+        "derived": false,
+        "configHash": "4587b9f7345478a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-technician-rate",
       "pageId": "ranking:dental-technician-rate",
       "title": "歯科技工士率（人口10万対）",
@@ -7777,38 +7812,6 @@
       "consumers": [
         {
           "pageId": "ranking:divorced-population-male-age-55-59",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "divorced-population-male-age-60-64",
-      "pageId": null,
-      "title": "離別人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1604101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1604101"
-        },
-        "derived": false,
-        "configHash": "a44257d02ed138f3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:divorced-population-male-age-60-64",
           "kind": "ranking"
         }
       ],

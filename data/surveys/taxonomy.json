@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 175,
   "ranking": {
-    "metrics": 5875,
-    "activeMetrics": 5730,
-    "applicableMetrics": 5641,
-    "activeApplicableMetrics": 5498,
+    "metrics": 5880,
+    "activeMetrics": 5735,
+    "applicableMetrics": 5646,
+    "activeApplicableMetrics": 5503,
     "notApplicable": 234,
     "activeNotApplicable": 232,
-    "resolved": 5641,
+    "resolved": 5646,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5498,
+    "activeResolved": 5503,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -265,7 +265,7 @@
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 46,
-      "census": 765,
+      "census": 769,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
@@ -308,7 +308,7 @@
       "hospital-report": 16,
       "household-survey": 85,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 279,
+      "housing-land-survey": 280,
       "housing-starts-statistics": 36,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 3,
@@ -2770,7 +2770,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 765,
+      "rankingCount": 769,
       "themeKeys": [
         "aging-society",
         "construction-industry",
@@ -3446,7 +3446,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 279,
+      "rankingCount": 280,
       "themeKeys": [
         "earthquake-exposure",
         "geographic-access",

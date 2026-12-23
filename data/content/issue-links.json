@@ -207,6 +207,16 @@
       "role": "evidence"
     },
     {
+      "issue": "issue:D10",
+      "page": "blog:telework-rate-tokyo-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D11",
+      "page": "blog:gasoline-consumption-quantity-vs-single-mother-employment",
+      "role": "answers"
+    },
+    {
       "issue": "issue:E02",
       "page": "blog:tutoring-cost-university-advancement-gap",
       "role": "answers"
@@ -1402,9 +1412,19 @@
       "role": "evidence"
     },
     {
+      "issue": "issue:G13-1",
+      "page": "blog:physical-disability-certificates-issued-prefecture-gap",
+      "role": "answers"
+    },
+    {
       "issue": "issue:F16-1",
       "page": "ranking:treatment-rate-hypertension-outpatient",
       "role": "evidence"
+    },
+    {
+      "issue": "issue:F16-1",
+      "page": "blog:treatment-rate-hypertension-outpatient-prefecture-gap",
+      "role": "answers"
     },
     {
       "issue": "issue:J13-2",
@@ -1415,6 +1435,11 @@
       "issue": "issue:F01-2",
       "page": "ranking:deaths-lifestyle-diseases",
       "role": "evidence"
+    },
+    {
+      "issue": "issue:F01-2",
+      "page": "blog:deaths-lifestyle-diseases-prefecture-gap",
+      "role": "answers"
     },
     {
       "issue": "issue:F17",
@@ -1435,6 +1460,16 @@
       "issue": "issue:F05-1",
       "page": "ranking:sleep-avg-time-female",
       "role": "evidence"
+    },
+    {
+      "issue": "issue:F05-1",
+      "page": "blog:sleep-avg-time-female-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F05-1",
+      "page": "blog:sleep-avg-time-male-prefecture-gap",
+      "role": "answers"
     },
     {
       "issue": "issue:F01",
@@ -1504,6 +1539,11 @@
     {
       "issue": "issue:E10",
       "page": "blog:library-count-per-million-vs-hobby-participation-rate",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:M12",
+      "page": "blog:forest-coverage-woodland-economy",
       "role": "answers"
     }
   ]

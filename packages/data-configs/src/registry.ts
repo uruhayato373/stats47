@@ -563,6 +563,7 @@ import { communityCenterStaffFullTime } from "../../../data/metrics/community-ce
 import { communityCenterStaff } from "../../../data/metrics/community-center-staff";
 import { communityCenterVenuesHoldingMeetings } from "../../../data/metrics/community-center-venues-holding-meetings";
 import { communitySportsFacilityCountPerMillion } from "../../../data/metrics/community-sports-facility-count-per-million";
+import { commute60minPlusMainHouseholdRatio } from "../../../data/metrics/commute-60min-plus-main-household-ratio";
 import { commuteAvgTimeFemaleEmployed } from "../../../data/metrics/commute-avg-time-female-employed";
 import { commuteAvgTimeFemale } from "../../../data/metrics/commute-avg-time-female";
 import { commuteAvgTimeMaleEmployed } from "../../../data/metrics/commute-avg-time-male-employed";
@@ -3248,6 +3249,7 @@ import { motherFatherWelfareFacilityCountBasic } from "../../../data/metrics/mot
 import { mothersAgeAtFirstBirth } from "../../../data/metrics/mothers-age-at-first-birth";
 import { motorcycleCount } from "../../../data/metrics/motorcycle-count";
 import { motorcycleScooterOwnershipMultiPersonHouseholds } from "../../../data/metrics/motorcycle-scooter-ownership-multi-person-households";
+import { movedInFromOtherMunicipality5yRatio } from "../../../data/metrics/moved-in-from-other-municipality-5y-ratio";
 import { moversInFemale } from "../../../data/metrics/movers-in-female";
 import { moversInMale } from "../../../data/metrics/movers-in-male";
 import { moversIn } from "../../../data/metrics/movers-in";
@@ -4679,6 +4681,9 @@ import { repairMaterialsConsumptionExpenditure } from "../../../data/metrics/rep
 import { researcherAnnualIncome } from "../../../data/metrics/researcher-annual-income";
 import { reserveFundExpenseMunicipal } from "../../../data/metrics/reserve-fund-expense-municipal";
 import { reserveFundsPrefecture } from "../../../data/metrics/reserve-funds-prefecture";
+import { residence20YearsPlusRatio } from "../../../data/metrics/residence-20-years-plus-ratio";
+import { residenceSinceBirthRatio } from "../../../data/metrics/residence-since-birth-ratio";
+import { residenceUnder5YearsRatio } from "../../../data/metrics/residence-under-5-years-ratio";
 import { residentForeignerAsia } from "../../../data/metrics/resident-foreigner-asia";
 import { residentForeignerChina } from "../../../data/metrics/resident-foreigner-china";
 import { residentForeignerEurope } from "../../../data/metrics/resident-foreigner-europe";
@@ -6513,6 +6518,7 @@ const METRICS: readonly MetricConfig[] = [
   communityCenterStaff,
   communityCenterVenuesHoldingMeetings,
   communitySportsFacilityCountPerMillion,
+  commute60minPlusMainHouseholdRatio,
   commuteAvgTimeFemaleEmployed,
   commuteAvgTimeFemale,
   commuteAvgTimeMaleEmployed,
@@ -9198,6 +9204,7 @@ const METRICS: readonly MetricConfig[] = [
   mothersAgeAtFirstBirth,
   motorcycleCount,
   motorcycleScooterOwnershipMultiPersonHouseholds,
+  movedInFromOtherMunicipality5yRatio,
   moversInFemale,
   moversInMale,
   moversIn,
@@ -10629,6 +10636,9 @@ const METRICS: readonly MetricConfig[] = [
   researcherAnnualIncome,
   reserveFundExpenseMunicipal,
   reserveFundsPrefecture,
+  residence20YearsPlusRatio,
+  residenceSinceBirthRatio,
+  residenceUnder5YearsRatio,
   residentForeignerAsia,
   residentForeignerChina,
   residentForeignerEurope,

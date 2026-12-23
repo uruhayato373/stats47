@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "meal-avg-time-female-employed",
+      "pageId": null,
+      "title": "食事の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M130201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M130201"
+        },
+        "derived": false,
+        "configHash": "6f670175fcb79f6e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:meal-avg-time-female-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "meal-avg-time-female-nonworking",
       "pageId": null,
       "title": "食事の平均時間",
@@ -9546,53 +9578,6 @@
       "consumers": [
         {
           "pageId": "ranking:miscellaneous-income-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "miscellaneous-revenue-municipal",
-      "pageId": "ranking:miscellaneous-revenue-municipal",
-      "title": "諸収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D320120"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020204",
-          "filters": {
-            "cdCat01": "D320120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D320120"
-        },
-        "derived": false,
-        "configHash": "5e30cd6384c42f08"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:miscellaneous-revenue-municipal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:miscellaneous-revenue-municipal",
           "kind": "ranking"
         }
       ],

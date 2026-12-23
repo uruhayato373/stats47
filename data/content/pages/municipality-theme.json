@@ -719,7 +719,9 @@
         "manufacturing-establishments",
         "manufacturing-employees",
         "manufacturing-sales-private",
-        "manufacturing-net-value-added-private"
+        "manufacturing-net-value-added-private",
+        "manufacturing-gross-value-added",
+        "manufacturing-value-added-ratio"
       ],
       "published": true
     },
@@ -955,6 +957,8 @@
         "large-retail-store-count-per-100k",
         "number-of-commercial-employees-wholesale-retail",
         "restaurant-count-per-1000",
+        "wholesale-establishments",
+        "retail-employees",
         "retail-annual-sales",
         "commercial-establishments",
         "wholesale-employees",

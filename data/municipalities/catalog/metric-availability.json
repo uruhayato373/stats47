@@ -1640,6 +1640,1414 @@
       "valuePolicy": {
         "minExclusive": 0
       }
+    },
+    "manufacturing-gross-value-added": {
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
+    },
+    "manufacturing-value-added-ratio": {
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
+    },
+    "retail-employees": {
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
+    },
+    "wholesale-establishments": {
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
+    },
+    "arrivals-from-abroad-foreign": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "arrivals-from-abroad": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "departures-abroad-foreign": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "departures-abroad": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-0-14": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-20s-female": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-20s-male": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-20s": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-30s": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "net-migration-aged-65-plus": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "floor-area-per-owner-occupied-dwelling": {
+      "status": "unsupported",
+      "reason": "floor-area-per-dwelling-owner と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "floor-area-per-rented-dwelling": {
+      "status": "unsupported",
+      "reason": "floor-area-per-dwelling-rented と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "main-households-housing-survey": {
+      "status": "unsupported",
+      "reason": "occupied-dwellings と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "primary-industry-employees-economic-census-basic": {
+      "status": "unsupported",
+      "reason": "workers-agriculture-forestry-fishery と市区町村の観測値が完全一致の重複 (2014年の1,695市区町村。2026-12-24 に照合)"
+    },
+    "primary-industry-establishments-economic-census-basic": {
+      "status": "unsupported",
+      "reason": "number-of-establishments-agriculture-forestry-fisheries と市区町村の観測値が完全一致の重複 (2014年の1,695市区町村。2026-12-24 に照合)"
+    },
+    "rooms-per-owner-occupied-dwelling": {
+      "status": "unsupported",
+      "reason": "rooms-per-dwelling-owner と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "rooms-per-rented-dwelling": {
+      "status": "unsupported",
+      "reason": "rooms-per-dwelling-rented と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "tatami-per-owner-occupied-dwelling": {
+      "status": "unsupported",
+      "reason": "tatami-per-dwelling-owner と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "tatami-per-rented-dwelling": {
+      "status": "unsupported",
+      "reason": "tatami-per-dwelling-rented と市区町村の観測値が完全一致の重複 (2023年の1,059市区町村。2026-12-24 に照合)"
+    },
+    "department-general-supermarkets-establishment-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-built-1951-1960": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-built-1960-or-earlier": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-built-1961-1970": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-built-2006-2008-sep": {
+      "status": "candidate",
+      "reason": "保留: 最新が2008年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-built-2011-2013-sep": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-elderly-day-service-1000-2000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-elderly-day-service-2000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-elderly-day-service-250-500m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-elderly-day-service-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-elderly-day-service-under-250m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-nursery-100-200m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-nursery-1000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-nursery-200-500m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-nursery-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-nearest-nursery-under-100m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-with-fire-detection": {
+      "status": "candidate",
+      "reason": "保留: 最新が2008年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "dwellings-with-flush-toilet": {
+      "status": "candidate",
+      "reason": "保留: 最新が2008年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "early-neonatal-deaths": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち1,456で0で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "elderly-care-support-center-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2009年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "elderly-home-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2007年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "elderly-recreation-home-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2009年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-accommodation-food-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-agriculture-forestry": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-compound-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-construction": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-education-learning-support": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-electricity-gas-heat-water": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-establishment-enterprise-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-excl-public": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-finance-insurance": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-fisheries": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-information-communication": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-local-government": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-manufacturing": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-medical-welfare": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-mining-quarrying": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-municipal-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-national-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-national-local-government-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-non-agriculture-excl-public": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-non-agriculture": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-other-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-personal-services-entertainment": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-prefecture-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-professional-scientific-technical": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-public-administration-other": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-real-estate-leasing": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-retail": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-transport-postal": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-wholesale-retail": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "employees-wholesale": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-accommodation-food-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-compound-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-electricity-gas-heat-water": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-excl-public": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-local-government-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-municipal-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-national-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-national-local-government-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2019年の国・地方公共団体の事業所数。庁舎や学校の数で、町の産業の比較に使えない。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-non-agriculture-excl-public": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-non-agriculture": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-other-services": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-personal-services-entertainment": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-prefecture-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-professional-scientific-technical": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-public-administration-other": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-retail": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "establishments-wholesale": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "full-time-farms-commercial-farms": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "infant-deaths": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち1,242で0で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "intellectually-disabled-support-facility-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2011年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "large-retail-stores-establishment-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "low-birth-weight-births-under-2500g": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち179で0、値の種類は188で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "main-households-nearest-elderly-day-service-1000-2000m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-elderly-day-service-2000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-elderly-day-service-250-500m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-elderly-day-service-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-elderly-day-service-under-250m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-nursery-100-200m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-nursery-1000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-nursery-200-500m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-nursery-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-nearest-nursery-under-100m": {
+      "status": "candidate",
+      "reason": "保留: 距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+    },
+    "main-households-with-employee-head-commute-30-60min": {
+      "status": "candidate",
+      "reason": "保留: 通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 通勤1時間以上の世帯の割合として定義するとき"
+    },
+    "main-households-with-employee-head-commute-60-90min": {
+      "status": "candidate",
+      "reason": "保留: 通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 通勤1時間以上の世帯の割合として定義するとき"
+    },
+    "main-households-with-employee-head-commute-90min-plus": {
+      "status": "candidate",
+      "reason": "保留: 通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 通勤1時間以上の世帯の割合として定義するとき"
+    },
+    "main-households-with-employee-head-commute-under-30min": {
+      "status": "candidate",
+      "reason": "保留: 通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 通勤1時間以上の世帯の割合として定義するとき"
+    },
+    "main-households-with-employee-head": {
+      "status": "candidate",
+      "reason": "保留: 通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない。再開: 通勤1時間以上の世帯の割合として定義するとき"
+    },
+    "mentally-disabled-rehabilitation-facility-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2011年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "national-health-insurance-benefit-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "national-health-insurance-consultation-rate": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "national-health-insurance-medical-cost-count-treatment": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "national-health-insurance-medical-cost-treatment": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "national-health-insurance-treatment-cost-per-insured": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "neonatal-deaths": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち1,409で0、値の種類は7で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "ordinary-households-nearest-elderly-day-service-1000-2000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-elderly-day-service-2000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-elderly-day-service-250-500m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-elderly-day-service-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-elderly-day-service-under-250m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-nursery-100-200m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-nursery-1000m-plus": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-nursery-200-500m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-nursery-500-1000m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "ordinary-households-nearest-nursery-under-100m": {
+      "status": "candidate",
+      "reason": "保留: 最新が2018年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "owner-occupied-dwellings-seismic-retrofit-since-2009": {
+      "status": "candidate",
+      "reason": "保留: 最新が2013年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "part-time-farms-commercial-farms": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "physically-disabled-rehabilitation-facility-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2011年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "remote-area-nursery-count": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "remote-area-nursery-enrolled-children": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "restaurants-establishment-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "retail-stores-establishment-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "sales-private-electricity-gas-heat-water": {
+      "status": "candidate",
+      "reason": "保留: 2020年の値があるのは 642 市区町村だけで、秘匿の町が多く順位が偏る。再開: 値のある市区町村が 1,500 を超えたとき"
+    },
+    "secondary-industry-employees-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "secondary-industry-employees-establishment-enterprise-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "secondary-industry-establishments-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "secondary-industry-establishments-establishment-enterprise-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "standard-land-price-commercial": {
+      "status": "candidate",
+      "reason": "保留: 最新が2009年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "standard-land-price-residential": {
+      "status": "candidate",
+      "reason": "保留: 最新が2009年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "stillbirths-after-22-weeks": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち1,147で0、値の種類は15で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "stillbirths": {
+      "status": "candidate",
+      "reason": "保留: 2024年は1,721市区町村のうち495で0、値の種類は74で、件数の順位は人口の大きさと同順位の多さしか表さない。再開: 複数年を合計した率として定義するとき"
+    },
+    "tertiary-industry-employees-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "tertiary-industry-employees-establishment-enterprise-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "tertiary-industry-establishments-economic-census-basic": {
+      "status": "candidate",
+      "reason": "保留: 最新が2014年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "tertiary-industry-establishments-establishment-enterprise-census": {
+      "status": "candidate",
+      "reason": "保留: 最新が2006年で、その後の値が無い。再開: 新しい年の値が収録されたとき"
+    },
+    "unemployment-relief-expenditure-municipal-finance": {
+      "status": "candidate",
+      "reason": "保留: 1,741 市区町村のうち値の種類が 2 で、0 の町が大半を占め順位にならない。再開: 値の種類が 200 を超えたとき"
+    },
+    "actual-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "actual-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "actual-expenditure-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "actual-income-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "actual-income-worker-households-per-household-per-month": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "actual-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-agri-employee-mixed": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-agri-employee": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-agri-owner-mixed": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-agri-owner": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-nonagri-employee-mixed": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agri-forestry-fishery-worker-households-nonagri-owner-mixed": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "bidet-toilet-seat-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "books-printed-matter-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "books-printed-matter-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "books-printed-matter-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "business-sideline-income-annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "business-sideline-income-excl-agri-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "business-sideline-income-incl-agri-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "business-sideline-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "car-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "clothing-footwear-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "consumption-expenditure-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "credit-purchase-borrowing-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "credit-purchase-repayment-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-related-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-related-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-related-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "culture-recreation-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "deposit-withdrawals-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "deposits-liquid-time-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "deposits-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "desktop-pc-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "disposable-income-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-related-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-related-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-related-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "education-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-other-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-pension": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-remittances": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-sideline-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "elderly-couple-both-65plus-households-mainly-wages": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "employment-income-annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "employment-income-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "employment-income-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "employment-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "expenditure-other-than-actual-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "farm-expenditure-avg-propensity-to-consume": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "farm-expenditure-household-expenses": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "farm-income-disposable-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "fax-ownership": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "financial-assets-balance-savings-balance-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "financial-assets-balance-savings-balance-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "floor-heating-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "food-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "food-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "food-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "food-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "furniture-household-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "head-employment-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "healthcare-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "healthcare-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "healthcare-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "healthcare-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "healthcare-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "household-head-income-annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-non-agricultural-business-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-other-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-pension": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-remittances": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-sideline-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "households-mainly-wages": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "housing-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "housing-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "housing-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "housing-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "housing-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "hybrid-electric-car-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "insurance-premiums-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "insurance-proceeds-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "land-house-debt-repayment-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "laptop-pc-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "liabilities-balance-multi-person-households-per-household": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "liabilities-balance-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "liabilities-balance-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "motorcycle-scooter-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-agri-worker-households-head-mainly-employee": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-agri-worker-households-nonagri-employee": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-agri-worker-households-nonagri-owner-employee": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-agri-worker-households-nonagri-owner": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-consumption-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-consumption-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-consumption-expenditure-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "non-working-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-consumption-expenditure-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-member-employment-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-member-income-annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-regular-income-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-regular-income-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "other-regular-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "receipts-other-than-actual-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "reception-set-ownership": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-goods-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-goods-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-goods-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "recreation-services-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "regular-income-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "regular-income-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "regular-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "savings-balance-gini-coefficient-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "savings-balance-gini-coefficient-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "savings-balance-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "savings-balance-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "secondary-job-business-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "securities-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-non-agricultural-business-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-other-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-pension": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-remittances": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-sideline-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-60plus-households-mainly-wages": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-agricultural-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-non-agricultural-business-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-other-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-pension": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-remittances": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-sideline-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "single-elderly-65plus-households-mainly-wages": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "solar-power-system-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "special-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "spouse-employment-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "spouse-income-annual-income": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "spouse-income-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "stereo-ownership-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "transport-communication-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-expenditure-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-expenditure-multi-person-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-expenditure-multi-person-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-expenditure-worker-households-kakei": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-expenditure-worker-households-national-survey": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "utilities-worker-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "vcr-ownership-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "video-camera-ownership-multi-person-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "water-heater-ownership-all-households": {
+      "status": "unsupported",
+      "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
+    },
+    "commute-60min-plus-main-household-ratio": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2023年・1,059市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "residence-since-birth-ratio": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "residence-20-years-plus-ratio": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "residence-under-5-years-ratio": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "moved-in-from-other-municipality-5y-ratio": {
+      "status": "candidate",
+      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
     }
   },
   "batches": [
@@ -1851,6 +3259,395 @@
         "healthcare-cost-all-households",
         "housing-cost-all-households",
         "nursery-waiting-children-rate"
+      ]
+    },
+    {
+      "title": "産業の先行4件 (2026-12-24)",
+      "note": "R2 の cities.json を e-Stat の原表と全市区町村で照合し、不一致0。製造業の粗付加価値額と付加価値率は 0004069480 の製造業計・2023年・1,669市区町村で、秘匿の市区町村は値なし。粗付加価値額が負の3市町村 (大阪府池田市・徳島県上勝町・沖縄県多良間村) は原表どおり。卸売業事業所数 (C350201) と小売業従業者数 (C350302) は2021年・1,741市区町村で、0 (49件・1件) は原表の0。",
+      "metricKeys": [
+        "manufacturing-gross-value-added",
+        "manufacturing-value-added-ratio",
+        "retail-employees",
+        "wholesale-establishments"
+      ]
+    },
+    {
+      "title": "住民基本台帳人口移動報告の取り込み待ち (2026-12-24)",
+      "note": "年齢別の転入超過と国外との転出入。原表に市区町村の行があり、取り込みと読み戻しの後に published へ変える。",
+      "metricKeys": [
+        "arrivals-from-abroad-foreign",
+        "arrivals-from-abroad",
+        "departures-abroad-foreign",
+        "departures-abroad",
+        "net-migration-aged-0-14",
+        "net-migration-aged-20s-female",
+        "net-migration-aged-20s-male",
+        "net-migration-aged-20s",
+        "net-migration-aged-30s",
+        "net-migration-aged-65-plus"
+      ]
+    },
+    {
+      "title": "公開中の指標と値が同じもの (2026-12-24)",
+      "note": "公開中の全指標と同じ年・同じ市区町村で比べ、全件一致したものだけ。",
+      "metricKeys": [
+        "floor-area-per-owner-occupied-dwelling",
+        "floor-area-per-rented-dwelling",
+        "main-households-housing-survey",
+        "primary-industry-employees-economic-census-basic",
+        "primary-industry-establishments-economic-census-basic",
+        "rooms-per-owner-occupied-dwelling",
+        "rooms-per-rented-dwelling",
+        "tatami-per-owner-occupied-dwelling",
+        "tatami-per-rented-dwelling"
+      ]
+    },
+    {
+      "title": "保留 (2026-12-24)",
+      "note": "社会・人口統計体系の分は data/estat/ssds-city-coverage/decisions.json の判断と再開条件を写した。未解決のまま残すもので、対象外ではない。",
+      "metricKeys": [
+        "department-general-supermarkets-establishment-census",
+        "dwellings-built-1951-1960",
+        "dwellings-built-1960-or-earlier",
+        "dwellings-built-1961-1970",
+        "dwellings-built-2006-2008-sep",
+        "dwellings-built-2011-2013-sep",
+        "dwellings-nearest-elderly-day-service-1000-2000m",
+        "dwellings-nearest-elderly-day-service-2000m-plus",
+        "dwellings-nearest-elderly-day-service-250-500m",
+        "dwellings-nearest-elderly-day-service-500-1000m",
+        "dwellings-nearest-elderly-day-service-under-250m",
+        "dwellings-nearest-nursery-100-200m",
+        "dwellings-nearest-nursery-1000m-plus",
+        "dwellings-nearest-nursery-200-500m",
+        "dwellings-nearest-nursery-500-1000m",
+        "dwellings-nearest-nursery-under-100m",
+        "dwellings-with-fire-detection",
+        "dwellings-with-flush-toilet",
+        "early-neonatal-deaths",
+        "elderly-care-support-center-count",
+        "elderly-home-count",
+        "elderly-recreation-home-count",
+        "employees-accommodation-food-services",
+        "employees-agriculture-forestry",
+        "employees-compound-services",
+        "employees-construction",
+        "employees-economic-census-basic",
+        "employees-education-learning-support",
+        "employees-electricity-gas-heat-water",
+        "employees-establishment-enterprise-census",
+        "employees-excl-public",
+        "employees-finance-insurance",
+        "employees-fisheries",
+        "employees-information-communication",
+        "employees-local-government",
+        "employees-manufacturing",
+        "employees-medical-welfare",
+        "employees-mining-quarrying",
+        "employees-municipal-economic-census-basic",
+        "employees-national-economic-census-basic",
+        "employees-national-local-government-economic-census-basic",
+        "employees-non-agriculture-excl-public",
+        "employees-non-agriculture",
+        "employees-other-services",
+        "employees-personal-services-entertainment",
+        "employees-prefecture-economic-census-basic",
+        "employees-professional-scientific-technical",
+        "employees-public-administration-other",
+        "employees-real-estate-leasing",
+        "employees-retail",
+        "employees-transport-postal",
+        "employees-wholesale-retail",
+        "employees-wholesale",
+        "establishments-accommodation-food-services",
+        "establishments-compound-services",
+        "establishments-electricity-gas-heat-water",
+        "establishments-excl-public",
+        "establishments-local-government-economic-census-basic",
+        "establishments-municipal-economic-census-basic",
+        "establishments-national-economic-census-basic",
+        "establishments-national-local-government-economic-census-basic",
+        "establishments-non-agriculture-excl-public",
+        "establishments-non-agriculture",
+        "establishments-other-services",
+        "establishments-personal-services-entertainment",
+        "establishments-prefecture-economic-census-basic",
+        "establishments-professional-scientific-technical",
+        "establishments-public-administration-other",
+        "establishments-retail",
+        "establishments-wholesale",
+        "full-time-farms-commercial-farms",
+        "infant-deaths",
+        "intellectually-disabled-support-facility-count",
+        "large-retail-stores-establishment-census",
+        "low-birth-weight-births-under-2500g",
+        "main-households-nearest-elderly-day-service-1000-2000m",
+        "main-households-nearest-elderly-day-service-2000m-plus",
+        "main-households-nearest-elderly-day-service-250-500m",
+        "main-households-nearest-elderly-day-service-500-1000m",
+        "main-households-nearest-elderly-day-service-under-250m",
+        "main-households-nearest-nursery-100-200m",
+        "main-households-nearest-nursery-1000m-plus",
+        "main-households-nearest-nursery-200-500m",
+        "main-households-nearest-nursery-500-1000m",
+        "main-households-nearest-nursery-under-100m",
+        "main-households-with-employee-head-commute-30-60min",
+        "main-households-with-employee-head-commute-60-90min",
+        "main-households-with-employee-head-commute-90min-plus",
+        "main-households-with-employee-head-commute-under-30min",
+        "main-households-with-employee-head",
+        "mentally-disabled-rehabilitation-facility-count",
+        "national-health-insurance-benefit-count",
+        "national-health-insurance-consultation-rate",
+        "national-health-insurance-medical-cost-count-treatment",
+        "national-health-insurance-medical-cost-treatment",
+        "national-health-insurance-treatment-cost-per-insured",
+        "neonatal-deaths",
+        "ordinary-households-nearest-elderly-day-service-1000-2000m",
+        "ordinary-households-nearest-elderly-day-service-2000m-plus",
+        "ordinary-households-nearest-elderly-day-service-250-500m",
+        "ordinary-households-nearest-elderly-day-service-500-1000m",
+        "ordinary-households-nearest-elderly-day-service-under-250m",
+        "ordinary-households-nearest-nursery-100-200m",
+        "ordinary-households-nearest-nursery-1000m-plus",
+        "ordinary-households-nearest-nursery-200-500m",
+        "ordinary-households-nearest-nursery-500-1000m",
+        "ordinary-households-nearest-nursery-under-100m",
+        "owner-occupied-dwellings-seismic-retrofit-since-2009",
+        "part-time-farms-commercial-farms",
+        "physically-disabled-rehabilitation-facility-count",
+        "remote-area-nursery-count",
+        "remote-area-nursery-enrolled-children",
+        "restaurants-establishment-census",
+        "retail-stores-establishment-census",
+        "sales-private-electricity-gas-heat-water",
+        "secondary-industry-employees-economic-census-basic",
+        "secondary-industry-employees-establishment-enterprise-census",
+        "secondary-industry-establishments-economic-census-basic",
+        "secondary-industry-establishments-establishment-enterprise-census",
+        "standard-land-price-commercial",
+        "standard-land-price-residential",
+        "stillbirths-after-22-weeks",
+        "stillbirths",
+        "tertiary-industry-employees-economic-census-basic",
+        "tertiary-industry-employees-establishment-enterprise-census",
+        "tertiary-industry-establishments-economic-census-basic",
+        "tertiary-industry-establishments-establishment-enterprise-census",
+        "unemployment-relief-expenditure-municipal-finance"
+      ]
+    },
+    {
+      "title": "市区町村の表が無い家計の指標 (2026-12-24)",
+      "note": "取り込み対象外の195件。家計調査の値は都道府県庁所在市のもので、都道府県ランキングで比べる。",
+      "metricKeys": [
+        "actual-expenditure-worker-households-kakei",
+        "actual-expenditure-worker-households-national-survey",
+        "actual-expenditure-worker-households",
+        "actual-income-worker-households-national-survey",
+        "actual-income-worker-households-per-household-per-month",
+        "actual-income-worker-households",
+        "agri-forestry-fishery-worker-households-agri-employee-mixed",
+        "agri-forestry-fishery-worker-households-agri-employee",
+        "agri-forestry-fishery-worker-households-agri-owner-mixed",
+        "agri-forestry-fishery-worker-households-agri-owner",
+        "agri-forestry-fishery-worker-households-nonagri-employee-mixed",
+        "agri-forestry-fishery-worker-households-nonagri-owner-mixed",
+        "agricultural-income",
+        "annual-income",
+        "bidet-toilet-seat-ownership-multi-person-households",
+        "books-printed-matter-expenditure-all-households",
+        "books-printed-matter-expenditure-worker-households-kakei",
+        "books-printed-matter-multi-person-households-kakei",
+        "business-sideline-income-annual-income",
+        "business-sideline-income-excl-agri-worker-households",
+        "business-sideline-income-incl-agri-worker-households",
+        "business-sideline-income-worker-households",
+        "car-ownership-multi-person-households",
+        "clothing-footwear-expenditure-all-households",
+        "clothing-footwear-expenditure-multi-person-households-kakei",
+        "clothing-footwear-expenditure-multi-person-households-national-survey",
+        "clothing-footwear-expenditure-worker-households-kakei",
+        "clothing-footwear-expenditure-worker-households-national-survey",
+        "clothing-footwear-worker-households",
+        "consumption-expenditure-all-households",
+        "consumption-expenditure-multi-person-households-kakei",
+        "consumption-expenditure-multi-person-households-national-survey",
+        "consumption-expenditure-worker-households-kakei",
+        "consumption-expenditure-worker-households-national-survey",
+        "consumption-expenditure-worker-households",
+        "credit-purchase-borrowing-worker-households",
+        "credit-purchase-repayment-worker-households",
+        "culture-recreation-expenditure-multi-person-households-kakei",
+        "culture-recreation-expenditure-multi-person-households-national-survey",
+        "culture-recreation-expenditure-worker-households-kakei",
+        "culture-recreation-expenditure-worker-households-national-survey",
+        "culture-recreation-related-expenditure-multi-person-households-national-survey",
+        "culture-recreation-related-expenditure-worker-households-kakei",
+        "culture-recreation-related-expenditure-worker-households-national-survey",
+        "culture-recreation-worker-households",
+        "deposit-withdrawals-worker-households",
+        "deposits-liquid-time-worker-households",
+        "deposits-multi-person-households",
+        "desktop-pc-ownership-multi-person-households",
+        "disposable-income-worker-households-national-survey",
+        "education-expenditure-multi-person-households-kakei",
+        "education-expenditure-multi-person-households-national-survey",
+        "education-expenditure-worker-households-kakei",
+        "education-expenditure-worker-households-national-survey",
+        "education-related-expenditure-multi-person-households-national-survey",
+        "education-related-expenditure-worker-households-kakei",
+        "education-related-expenditure-worker-households-national-survey",
+        "education-worker-households",
+        "elderly-couple-both-65plus-households-mainly-agricultural-income",
+        "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
+        "elderly-couple-both-65plus-households-mainly-other-income",
+        "elderly-couple-both-65plus-households-mainly-pension",
+        "elderly-couple-both-65plus-households-mainly-remittances",
+        "elderly-couple-both-65plus-households-mainly-sideline-income",
+        "elderly-couple-both-65plus-households-mainly-wages",
+        "employment-income-annual-income",
+        "employment-income-worker-households-kakei",
+        "employment-income-worker-households-national-survey",
+        "employment-income-worker-households",
+        "expenditure-other-than-actual-worker-households",
+        "farm-expenditure-avg-propensity-to-consume",
+        "farm-expenditure-household-expenses",
+        "farm-income-disposable-income",
+        "fax-ownership",
+        "financial-assets-balance-savings-balance-multi-person-households",
+        "financial-assets-balance-savings-balance-worker-households",
+        "floor-heating-ownership-multi-person-households",
+        "food-expenditure-all-households",
+        "food-expenditure-multi-person-households-national-survey",
+        "food-expenditure-worker-households-kakei",
+        "food-worker-households",
+        "furniture-household-expenditure-all-households",
+        "furniture-household-expenditure-multi-person-households-kakei",
+        "furniture-household-expenditure-multi-person-households-national-survey",
+        "furniture-household-expenditure-worker-households-kakei",
+        "furniture-household-expenditure-worker-households-national-survey",
+        "furniture-household-worker-households",
+        "head-employment-income-worker-households",
+        "healthcare-expenditure-multi-person-households-kakei",
+        "healthcare-expenditure-multi-person-households-national-survey",
+        "healthcare-expenditure-worker-households-kakei",
+        "healthcare-expenditure-worker-households-national-survey",
+        "healthcare-worker-households",
+        "household-head-income-annual-income",
+        "households-mainly-agricultural-income",
+        "households-mainly-non-agricultural-business-income",
+        "households-mainly-other-income",
+        "households-mainly-pension",
+        "households-mainly-remittances",
+        "households-mainly-sideline-income",
+        "households-mainly-wages",
+        "housing-expenditure-multi-person-households-kakei",
+        "housing-expenditure-multi-person-households-national-survey",
+        "housing-expenditure-worker-households-kakei",
+        "housing-expenditure-worker-households-national-survey",
+        "housing-worker-households",
+        "hybrid-electric-car-ownership-multi-person-households",
+        "insurance-premiums-worker-households",
+        "insurance-proceeds-worker-households",
+        "land-house-debt-repayment-worker-households",
+        "laptop-pc-ownership-multi-person-households",
+        "liabilities-balance-multi-person-households-per-household",
+        "liabilities-balance-multi-person-households",
+        "liabilities-balance-worker-households",
+        "motorcycle-scooter-ownership-multi-person-households",
+        "non-agri-worker-households-head-mainly-employee",
+        "non-agri-worker-households-nonagri-employee",
+        "non-agri-worker-households-nonagri-owner-employee",
+        "non-agri-worker-households-nonagri-owner",
+        "non-agricultural-income",
+        "non-consumption-expenditure-worker-households-kakei",
+        "non-consumption-expenditure-worker-households-national-survey",
+        "non-consumption-expenditure-worker-households",
+        "non-working-households",
+        "other-consumption-expenditure-all-households",
+        "other-consumption-expenditure-multi-person-households-kakei",
+        "other-consumption-expenditure-multi-person-households-national-survey",
+        "other-consumption-expenditure-worker-households-kakei",
+        "other-consumption-expenditure-worker-households-national-survey",
+        "other-consumption-expenditure-worker-households",
+        "other-member-employment-income-worker-households",
+        "other-member-income-annual-income",
+        "other-regular-income-worker-households-kakei",
+        "other-regular-income-worker-households-national-survey",
+        "other-regular-income-worker-households",
+        "receipts-other-than-actual-income-worker-households",
+        "reception-set-ownership",
+        "recreation-goods-expenditure-all-households",
+        "recreation-goods-expenditure-worker-households-kakei",
+        "recreation-goods-multi-person-households-kakei",
+        "recreation-services-expenditure-all-households",
+        "recreation-services-expenditure-multi-person-households-kakei",
+        "recreation-services-expenditure-multi-person-households-national-survey",
+        "recreation-services-expenditure-worker-households-kakei",
+        "recreation-services-expenditure-worker-households-national-survey",
+        "recreation-services-multi-person-households",
+        "recreation-services-worker-households",
+        "regular-income-worker-households-kakei",
+        "regular-income-worker-households-national-survey",
+        "regular-income-worker-households",
+        "savings-balance-gini-coefficient-multi-person-households",
+        "savings-balance-gini-coefficient-worker-households",
+        "savings-balance-multi-person-households",
+        "savings-balance-worker-households",
+        "secondary-job-business-income-worker-households",
+        "securities-multi-person-households",
+        "single-elderly-60plus-households-mainly-agricultural-income",
+        "single-elderly-60plus-households-mainly-non-agricultural-business-income",
+        "single-elderly-60plus-households-mainly-other-income",
+        "single-elderly-60plus-households-mainly-pension",
+        "single-elderly-60plus-households-mainly-remittances",
+        "single-elderly-60plus-households-mainly-sideline-income",
+        "single-elderly-60plus-households-mainly-wages",
+        "single-elderly-65plus-households-mainly-agricultural-income",
+        "single-elderly-65plus-households-mainly-non-agricultural-business-income",
+        "single-elderly-65plus-households-mainly-other-income",
+        "single-elderly-65plus-households-mainly-pension",
+        "single-elderly-65plus-households-mainly-remittances",
+        "single-elderly-65plus-households-mainly-sideline-income",
+        "single-elderly-65plus-households-mainly-wages",
+        "solar-power-system-ownership-multi-person-households",
+        "special-income-worker-households",
+        "spouse-employment-income-worker-households",
+        "spouse-income-annual-income",
+        "spouse-income-worker-households",
+        "stereo-ownership-all-households",
+        "transport-communication-expenditure-all-households",
+        "transport-communication-expenditure-multi-person-households-kakei",
+        "transport-communication-expenditure-multi-person-households-national-survey",
+        "transport-communication-expenditure-worker-households-kakei",
+        "transport-communication-expenditure-worker-households-national-survey",
+        "transport-communication-worker-households",
+        "utilities-expenditure-all-households",
+        "utilities-expenditure-multi-person-households-kakei",
+        "utilities-expenditure-multi-person-households-national-survey",
+        "utilities-expenditure-worker-households-kakei",
+        "utilities-expenditure-worker-households-national-survey",
+        "utilities-worker-households",
+        "vcr-ownership-all-households",
+        "video-camera-ownership-multi-person-households",
+        "water-heater-ownership-all-households"
+      ]
+    },
+    {
+      "title": "通勤1時間以上の世帯の割合 (2026-12-24)",
+      "note": "data/estat/ssds-city-coverage/decisions.json で保留にした通勤時間の区分別の世帯数を、割合の指標として定義し直したもの。",
+      "metricKeys": [
+        "commute-60min-plus-main-household-ratio"
+      ]
+    },
+    {
+      "title": "令和7年国勢調査の居住期間と5年前の常住地 (2026-12-24)",
+      "note": "原数値は居住期間の不詳が東京都港区で44.9%、47市区町村で20%を超え、分母から除くと偏る。総務省の不詳補完値の表 (0004069907・0004069897) を使う。福島県の帰還が続く町村 (双葉町・大熊町・富岡町など) は極端な値になるが実値。",
+      "metricKeys": [
+        "residence-since-birth-ratio",
+        "residence-20-years-plus-ratio",
+        "residence-under-5-years-ratio",
+        "moved-in-from-other-municipality-5y-ratio"
       ]
     }
   ],

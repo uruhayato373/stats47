@@ -634,6 +634,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:commute-60min-plus-main-household-ratio",
+      "kind": "municipality-ranking",
+      "key": "commute-60min-plus-main-household-ratio",
+      "title": "通勤時間が1時間以上の世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/commute-60min-plus-main-household-ratio",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:commute-by-bicycle",
       "kind": "municipality-ranking",
       "key": "commute-by-bicycle",
@@ -4223,7 +4231,7 @@
       "key": "manufacturing-gross-value-added",
       "title": "製造業の粗付加価値額の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-gross-value-added",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:manufacturing-net-value-added-private",
@@ -4287,7 +4295,7 @@
       "key": "manufacturing-value-added-ratio",
       "title": "製造業の付加価値率の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-value-added-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:marriages",
@@ -4455,6 +4463,14 @@
       "key": "motorcycle-scooter-ownership-multi-person-households",
       "title": "オートバイ・スクーター所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/motorcycle-scooter-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:moved-in-from-other-municipality-5y-ratio",
+      "kind": "municipality-ranking",
+      "key": "moved-in-from-other-municipality-5y-ratio",
+      "title": "5年前に別の市区町村に住んでいた人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/moved-in-from-other-municipality-5y-ratio",
       "published": false
     },
     {
@@ -7122,6 +7138,30 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:residence-20-years-plus-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-20-years-plus-ratio",
+      "title": "同じ場所に20年以上住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-20-years-plus-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:residence-since-birth-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-since-birth-ratio",
+      "title": "生まれたときから同じ場所に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-since-birth-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:residence-under-5-years-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-under-5-years-ratio",
+      "title": "今の場所に住んで5年未満の人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-under-5-years-ratio",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:resident-registry-households-japanese",
       "kind": "municipality-ranking",
       "key": "resident-registry-households-japanese",
@@ -7231,7 +7271,7 @@
       "key": "retail-employees",
       "title": "小売業従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/retail-employees",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:retail-floor-space",
@@ -8671,7 +8711,7 @@
       "key": "wholesale-establishments",
       "title": "卸売業事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wholesale-private-employees",

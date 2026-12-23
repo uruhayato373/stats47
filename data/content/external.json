@@ -5349,6 +5349,28 @@
       ]
     },
     {
+      "id": "sns:1203",
+      "kind": "sns",
+      "key": "1203",
+      "title": "住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。",
+      "href": "https://x.com/stats47jp373/status/2135212480070840431",
+      "published": true,
+      "rankingKeys": [
+        "detached-house-ratio"
+      ]
+    },
+    {
+      "id": "sns:1204",
+      "kind": "sns",
+      "key": "1204",
+      "title": "大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。",
+      "href": "https://x.com/stats47jp373/status/2135329518529208541",
+      "published": true,
+      "rankingKeys": [
+        "onsen-source-count"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14626,6 +14648,16 @@
     {
       "from": "sns:1202",
       "to": "ranking:floor-area-per-dwelling-rented",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1203",
+      "to": "ranking:detached-house-ratio",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1204",
+      "to": "ranking:onsen-source-count",
       "relation": "uses"
     },
     {

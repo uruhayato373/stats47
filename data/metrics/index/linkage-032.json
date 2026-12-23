@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "miscellaneous-revenue-municipal",
+      "pageId": "ranking:miscellaneous-revenue-municipal",
+      "title": "諸収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D320120"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D320120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D320120"
+        },
+        "derived": false,
+        "configHash": "5e30cd6384c42f08"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:miscellaneous-revenue-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:miscellaneous-revenue-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "miscellaneous-school-count",
       "pageId": "ranking:miscellaneous-school-count",
       "title": "各種学校数",
@@ -4014,6 +4061,69 @@
         },
         {
           "pageId": "ranking:motorcycle-scooter-ownership-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "moved-in-from-other-municipality-5y-ratio",
+      "pageId": null,
+      "title": "5年前に別の市区町村に住んでいた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004069897",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004069897",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004069897",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdTab": "2025_01"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "00212",
+              "00213",
+              "0022"
+            ],
+            "denominatorCodes": [
+              "001",
+              "002"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "7593bfd2dc9fa425"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:moved-in-from-other-municipality-5y-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:moved-in-from-other-municipality-5y-ratio",
           "kind": "ranking"
         }
       ],
@@ -10380,76 +10490,6 @@
         },
         {
           "pageId": "ranking:national-health-insurance-medical-cost-treatment",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-health-insurance-medical-expense-per-person",
-      "pageId": "ranking:national-health-insurance-medical-expense-per-person",
-      "title": "国民健康保険診療費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I15103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I15103"
-        },
-        "derived": false,
-        "configHash": "84a6f049fd7410b2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:tuna-consumption-medical-expense-correlation",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:national-health-insurance-medical-expense-per-person",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-health-insurance-medical-treatment-cost-benefits",
-      "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
-      "title": "国民健康保険診療費の給付金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J4105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J4105"
-        },
-        "derived": false,
-        "configHash": "0cc05b7876528cb3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
           "kind": "ranking"
         }
       ],

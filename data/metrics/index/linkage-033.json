@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "national-health-insurance-medical-expense-per-person",
+      "pageId": "ranking:national-health-insurance-medical-expense-per-person",
+      "title": "国民健康保険診療費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I15103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I15103"
+        },
+        "derived": false,
+        "configHash": "84a6f049fd7410b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:tuna-consumption-medical-expense-correlation",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:national-health-insurance-medical-expense-per-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-health-insurance-medical-treatment-cost-benefits",
+      "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
+      "title": "国民健康保険診療費の給付金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4105"
+        },
+        "derived": false,
+        "configHash": "0cc05b7876528cb3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-treatment-cost-per-insured",
       "pageId": "ranking:national-health-insurance-treatment-cost-per-insured",
       "title": "国民健康保険被保険者1人当たり診療費",
@@ -8353,70 +8423,6 @@
       "themes": [
         "population-dynamics"
       ]
-    },
-    {
-      "metricKey": "never-married-population-male-age-15-19",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601011"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601011"
-        },
-        "derived": false,
-        "configHash": "5561fbf5b67096ac"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-male-age-15-19",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-male-age-20-24",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601021"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601021"
-        },
-        "derived": false,
-        "configHash": "c1e2d184295f7187"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-male-age-20-24",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

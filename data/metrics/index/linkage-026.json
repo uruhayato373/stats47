@@ -2,6 +2,49 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "intellectual-disability-support-facility-residents",
+      "pageId": "ranking:intellectual-disability-support-facility-residents",
+      "title": "知的障害者援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2703"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2703"
+        },
+        "derived": false,
+        "configHash": "6c20af76b06099e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:intellectual-disability-support-facility-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:intellectual-disability-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "intellectual-disability-support-facility-residents-per-100k",
       "pageId": null,
       "title": "知的障害者援護施設在所者数",
@@ -6582,43 +6625,6 @@
       "consumers": [
         {
           "pageId": "ranking:junior-college-new-graduates-unemployment-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-students",
-      "pageId": "ranking:junior-college-students",
-      "title": "短期大学学生数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E6301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E6301"
-        },
-        "derived": false,
-        "configHash": "ca375aa9604fc20e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "junior-college-students-female",
-        "junior-college-students-male",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-students",
           "kind": "ranking"
         }
       ],

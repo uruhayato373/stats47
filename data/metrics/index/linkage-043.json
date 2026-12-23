@@ -2,6 +2,70 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "primary-activity-avg-time-male-age-75plus",
+      "pageId": null,
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M100170"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M100170"
+        },
+        "derived": false,
+        "configHash": "1e94fb6584435d6e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-activity-avg-time-male-age-75plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-activity-avg-time-male-employed",
+      "pageId": null,
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M100101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M100101"
+        },
+        "derived": false,
+        "configHash": "708a01ddfe2c9d66"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-activity-avg-time-male-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-activity-avg-time-male-nonworking",
       "pageId": null,
       "title": "1次活動の平均時間",
@@ -6578,82 +6642,6 @@
         },
         {
           "pageId": "ranking:projected-population-2045",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "projected-population-2045-city",
-      "pageId": null,
-      "title": "将来推計人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A191006"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A191006"
-        },
-        "derived": false,
-        "configHash": "0f92516e501dba1d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:projected-population-2045-city",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:projected-population-2045-city",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "projected-population-2050",
-      "pageId": null,
-      "title": "将来推計人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010201",
-          "filters": {
-            "cdCat01": "#A0191007"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010201",
-          "cdCat01": "#A0191007"
-        },
-        "derived": false,
-        "configHash": "f06cbe1fbdf03828"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:projected-population-2050",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:projected-population-2050",
           "kind": "ranking"
         }
       ],

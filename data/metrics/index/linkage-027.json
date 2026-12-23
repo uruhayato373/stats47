@@ -2,6 +2,43 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "junior-college-students",
+      "pageId": "ranking:junior-college-students",
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E6301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E6301"
+        },
+        "derived": false,
+        "configHash": "ca375aa9604fc20e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "junior-college-students-female",
+        "junior-college-students-male",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-college-students-female",
       "pageId": null,
       "title": "短期大学学生数",
@@ -8139,41 +8176,6 @@
       "consumers": [
         {
           "pageId": "ranking:kindergarten-classes-private",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "kindergarten-classes-public",
-      "pageId": "ranking:kindergarten-classes-public",
-      "title": "幼稚園学級数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E120102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E120102"
-        },
-        "derived": false,
-        "configHash": "c37cebfb71b53e48"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:kindergarten-classes-public",
           "kind": "ranking"
         }
       ],

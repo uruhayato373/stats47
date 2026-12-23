@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physically-disabled-rehabilitation-facility-staff-count-dedicated",
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
+      "title": "身体障害者更生援護施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2404"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2404"
+        },
+        "derived": false,
+        "configHash": "4442e4bac02df705"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physically-disabled-rehabilitation-facility-staff-count-fulltime",
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
+      "title": "身体障害者更生援護施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2405"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2405"
+        },
+        "derived": false,
+        "configHash": "c8f79fe71f162198"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physicians-in-medical-facilities",
       "pageId": "ranking:physicians-in-medical-facilities",
       "title": "医師数",
@@ -6606,76 +6676,6 @@
       "consumers": [
         {
           "pageId": "ranking:population-age-45-49",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-5-9",
-      "pageId": "ranking:population-age-5-9",
-      "title": "5～9歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1202"
-        },
-        "derived": false,
-        "configHash": "91b14d920786b92d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-5-9",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-50-54",
-      "pageId": "ranking:population-age-50-54",
-      "title": "50～54歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1211"
-        },
-        "derived": false,
-        "configHash": "61ffd302300d6f89"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-50-54",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,46 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "housing-floor-area",
+      "pageId": null,
+      "title": "1住宅当たり延べ面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020308",
+          "filters": {
+            "cdCat01": "#H02103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020308",
+          "cdCat01": "#H02103"
+        },
+        "derived": false,
+        "configHash": "59235eff7bcae118"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:housing-floor-area",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:housing-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-land-borrowing-worker-households-two-or-more-person",
       "pageId": "ranking:housing-land-borrowing-worker-households-two-or-more-person",
       "title": "土地家屋借入金",
@@ -10574,49 +10614,6 @@
       "themes": [
         "disability-support"
       ]
-    },
-    {
-      "metricKey": "intellectual-disability-support-facility-residents",
-      "pageId": "ranking:intellectual-disability-support-facility-residents",
-      "title": "知的障害者援護施設在所者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2703"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2703"
-        },
-        "derived": false,
-        "configHash": "6c20af76b06099e9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectual-disability-support-facility-residents",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:intellectual-disability-support-facility-residents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }
