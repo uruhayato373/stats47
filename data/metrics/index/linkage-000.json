@@ -1110,6 +1110,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:municipality-industry-concentration",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:accommodation-food-services-private-employees",
           "kind": "municipality-ranking"
         },
