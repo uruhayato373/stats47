@@ -15,8 +15,8 @@
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。
  *                 必ず git commit してからデプロイ。
  *
- * 最終生成日: 2026-12-22
- * 件数: 5147
+ * 最終生成日: 2026-12-23
+ * 件数: 5152
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -2003,6 +2003,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "health-center-environmental-inspection-guidance-count",
   "health-center-expenses-prefecture",
   "health-checkup-blood-pressure-medication-rate",
+  "health-checkup-bmi-25-plus-rate",
   "health-checkup-breakfast-skipping-rate",
   "health-checkup-consumption-expenditure",
   "health-checkup-daily-activity-rate",
@@ -2011,7 +2012,10 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "health-checkup-exercise-habit-rate",
   "health-checkup-fast-eating-rate",
   "health-checkup-fast-walking-rate",
+  "health-checkup-glucose-medication-rate",
+  "health-checkup-hba1c-65-plus-rate",
   "health-checkup-late-dinner-rate",
+  "health-checkup-lipid-medication-rate",
   "health-checkup-rate-20plus",
   "health-checkup-recipients",
   "health-checkup-recipients-health-center",
@@ -3540,6 +3544,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "pharmacy-count-per-100km2",
   "pharmacy-free-municipality-count",
   "pharmacy-pharmacist-count",
+  "pharmacy-sunday-opening-registered-per-100k",
   "photo-printing-consumption-expenditure",
   "physical-disability-certificates-hearing-balance",
   "physical-disability-certificates-internal",

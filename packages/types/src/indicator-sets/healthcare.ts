@@ -41,6 +41,11 @@ export const HEALTHCARE_SET: IndicatorSet = {
       "role": "context"
     },
     {
+      "rankingKey": "pharmacy-sunday-opening-registered-per-100k",
+      "shortLabel": "日曜に開く薬局数（人口10万人当たり）",
+      "role": "context"
+    },
+    {
       "rankingKey": "national-medical-expense-per-person",
       "shortLabel": "1人当たり国民医療費",
       "role": "context"

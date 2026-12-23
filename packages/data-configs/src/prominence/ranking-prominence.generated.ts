@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 907,
+    "count": 912,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",
@@ -1054,6 +1054,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "nature-park-area-ratio": 0.55,
   "owner-occupied-housing-ratio": 0.785,
   "per-capita-prefectural-income-h27": 0.635,
+  "pharmacy-sunday-opening-registered-per-100k": 0.3438,
   "pig-count": 0.6313,
   "population-density-per-km2-total-area": 0.8313,
   "residential-land-price-change-rate": 0.6063,
