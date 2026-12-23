@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-clinic-count-clinical-laboratory",
+      "pageId": "ranking:general-clinic-count-clinical-laboratory",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530249"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530249"
+        },
+        "derived": false,
+        "configHash": "5143d352e8c0cf05"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-clinical-laboratory",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-cosmetic-surgery",
+      "pageId": "ranking:general-clinic-count-cosmetic-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530246"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530246"
+        },
+        "derived": false,
+        "configHash": "03d76c4da059ff6a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-cosmetic-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-dermatology",
       "pageId": "ranking:general-clinic-count-dermatology",
       "title": "診療科目別一般診療所数",
@@ -5078,76 +5148,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-public-interest-medical-institutions",
-      "pageId": "ranking:general-hospital-count-public-interest-medical-institutions",
-      "title": "一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I510122"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I510122"
-        },
-        "derived": false,
-        "configHash": "4368e6ca7bcd263d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-public-interest-medical-institutions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-public-medical-institutions",
-      "pageId": "ranking:general-hospital-count-public-medical-institutions",
-      "title": "一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I510121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I510121"
-        },
-        "derived": false,
-        "configHash": "0399c7b9d1e6b77a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-public-medical-institutions",
           "kind": "ranking"
         }
       ],

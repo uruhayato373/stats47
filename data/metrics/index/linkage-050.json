@@ -2,6 +2,340 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "short-stay-care-capacity",
+      "pageId": "ranking:short-stay-care-capacity",
+      "title": "短期入所生活介護定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230172"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230172"
+        },
+        "derived": false,
+        "configHash": "0731ccafb15f27fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:long-term-care",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:short-stay-care-capacity",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:long-term-care",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "long-term-care"
+      ]
+    },
+    {
+      "metricKey": "short-stay-care-office-count",
+      "pageId": "ranking:short-stay-care-office-count",
+      "title": "短期入所生活介護事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230171"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230171"
+        },
+        "derived": false,
+        "configHash": "2ce31c24d4aa87d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:short-stay-care-office-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "short-stay-care-staff-count",
+      "pageId": "ranking:short-stay-care-staff-count",
+      "title": "短期入所生活介護従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230173"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230173"
+        },
+        "derived": false,
+        "configHash": "ed18bf62bd8d5761"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:short-stay-care-staff-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "short-stay-care-users",
+      "pageId": "ranking:short-stay-care-users",
+      "title": "短期入所生活介護利用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230174"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230174"
+        },
+        "derived": false,
+        "configHash": "ef9228b5414bb90e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:short-stay-care-users",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "short-stay-recuperation-office-count-geriatric-health-facility",
       "pageId": "ranking:short-stay-recuperation-office-count-geriatric-health-facility",
       "title": "短期入所療養介護事業所数",
@@ -9022,939 +9356,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "smoke-emission-facility-count",
-      "pageId": "ranking:smoke-emission-facility-count",
-      "title": "ばい煙発生施設数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K09210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K09210"
-        },
-        "derived": false,
-        "configHash": "801c31743bfe9f07"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:environmental-quality",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:pollution-complaints-regional-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:swimming-pool-public-vs-smoke-emission-facility-count",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:smoke-emission-facility-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:environmental-quality",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "environmental-quality"
-      ]
-    },
-    {
-      "metricKey": "smoking-cessation-outpatient-hospital-count",
-      "pageId": "ranking:smoking-cessation-outpatient-hospital-count",
-      "title": "禁煙外来がある病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004024855",
-          "filters": {
-            "cdTab": "51",
-            "cdCat01": "2",
-            "cdCat02": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004024855",
-          "cdCat01": "2",
-          "cdCat02": "1",
-          "cdTab": "51"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat03",
-            "scheme": "name"
-          }
-        },
-        "derived": true,
-        "configHash": "ed6e94a043990123"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:smoking-cessation-outpatient-hospital-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:health-checkups",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "health-checkups"
-      ]
-    },
-    {
-      "metricKey": "smoking-rate-20plus",
-      "pageId": "ranking:smoking-rate-20plus",
-      "title": "たばこを吸う人の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0002041070",
-          "filters": {
-            "cdTab": "3170",
-            "cdCat02": "110",
-            "cdCat03": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0002041070",
-          "cdCat02": "110",
-          "cdCat03": "1",
-          "cdTab": "3170"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat01",
-            "numeratorCodes": [
-              "120",
-              "130"
-            ],
-            "denominatorCodes": [
-              "110"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "55f0e2790af2f578"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:smoking-rate-20plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:health-checkups",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "health-checkups"
-      ]
-    },
-    {
-      "metricKey": "smoking-rate-male-age-adjusted",
-      "pageId": "ranking:smoking-rate-male-age-adjusted",
-      "title": "男性の習慣的喫煙者の割合（20歳以上・年齢調整値）",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.mhlw.go.jp/content/001675215.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "d3ef74d31d7ce0d6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:health-checkups",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:smoking-rate-male-age-adjusted",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:health-checkups",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "health-checkups"
-      ]
     }
   ]
 }

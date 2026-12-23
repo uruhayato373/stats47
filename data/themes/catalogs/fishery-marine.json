@@ -419,6 +419,39 @@
         "surveyedAt": "2026-12-22",
         "rationale": "工場の数では分からない、水産加工の働き手の規模が分かる。"
       }
+    },
+    {
+      "rankingKey": "marine-fishery-management-entity-count",
+      "shortLabel": "海面漁業の経営体数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "漁業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002144717",
+        "surveyedAt": "2026-12-24",
+        "rationale": "海の漁業を担う経営体がどこに多いかが分かる。"
+      }
+    },
+    {
+      "rankingKey": "inland-fishery-management-entity-count",
+      "shortLabel": "内水面漁業の経営体数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "漁業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002146077",
+        "surveyedAt": "2026-12-24",
+        "rationale": "川や湖の漁業を担う経営体を、海の漁業と分けて比べられる。"
+      }
+    },
+    {
+      "rankingKey": "cold-storage-plant-count",
+      "shortLabel": "冷凍・冷蔵工場の数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "漁業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002146448",
+        "surveyedAt": "2026-12-24",
+        "rationale": "とれた水産物を保存する施設がどこに多いかが分かる。"
+      }
     }
   ],
   "charts": [

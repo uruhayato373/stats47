@@ -61,6 +61,7 @@ import { agriculturalFarmCount } from "../../../data/metrics/agricultural-farm-c
 import { agriculturalIncomeRatio } from "../../../data/metrics/agricultural-income-ratio";
 import { agriculturalIncome } from "../../../data/metrics/agricultural-income";
 import { agriculturalLandConversionArea } from "../../../data/metrics/agricultural-land-conversion-area";
+import { agriculturalManagementEntityCount } from "../../../data/metrics/agricultural-management-entity-count";
 import { agriculturalOutputPerEmployedPerson } from "../../../data/metrics/agricultural-output-per-employed-person";
 import { agriculturalOutputPerWorkerIndividualFarm } from "../../../data/metrics/agricultural-output-per-worker-individual-farm";
 import { agriculturalOutput } from "../../../data/metrics/agricultural-output";
@@ -526,6 +527,7 @@ import { coffeeDrinkConsumptionExpenditure } from "../../../data/metrics/coffee-
 import { coffeeShopConsumptionExpenditure } from "../../../data/metrics/coffee-shop-consumption-expenditure";
 import { cohabitingHouseholdMembers } from "../../../data/metrics/cohabiting-household-members";
 import { coldMedicineConsumptionExpenditure } from "../../../data/metrics/cold-medicine-consumption-expenditure";
+import { coldStoragePlantCount } from "../../../data/metrics/cold-storage-plant-count";
 import { collectedAmount } from "../../../data/metrics/collected-amount";
 import { colorectalCancerScreeningRate40plus } from "../../../data/metrics/colorectal-cancer-screening-rate-40plus";
 import { colorectalCancerScreeningRecipientsWorkplace } from "../../../data/metrics/colorectal-cancer-screening-recipients-workplace";
@@ -2577,6 +2579,7 @@ import { informationPrivateEmployees } from "../../../data/metrics/information-p
 import { informationPrivateEstablishments } from "../../../data/metrics/information-private-establishments";
 import { inlandAquacultureHarvest } from "../../../data/metrics/inland-aquaculture-harvest";
 import { inlandFisheryCatch } from "../../../data/metrics/inland-fishery-catch";
+import { inlandFisheryManagementEntityCount } from "../../../data/metrics/inland-fishery-management-entity-count";
 import { innHotelRooms } from "../../../data/metrics/inn-hotel-rooms";
 import { innsHotels } from "../../../data/metrics/inns-hotels";
 import { inpatientDaysGeneralHospital } from "../../../data/metrics/inpatient-days-general-hospital";
@@ -3057,6 +3060,7 @@ import { marineAquacultureHarvest } from "../../../data/metrics/marine-aquacultu
 import { marineAquacultureOutput } from "../../../data/metrics/marine-aquaculture-output";
 import { marineFisheryAquacultureOutputValue } from "../../../data/metrics/marine-fishery-aquaculture-output-value";
 import { marineFisheryCatch } from "../../../data/metrics/marine-fishery-catch";
+import { marineFisheryManagementEntityCount } from "../../../data/metrics/marine-fishery-management-entity-count";
 import { marineFisheryOutputValue } from "../../../data/metrics/marine-fishery-output-value";
 import { maritimeImportExportCargo } from "../../../data/metrics/maritime-import-export-cargo";
 import { marriageRatePer1000 } from "../../../data/metrics/marriage-rate-per-1000";
@@ -6011,6 +6015,7 @@ const METRICS: readonly MetricConfig[] = [
   agriculturalIncomeRatio,
   agriculturalIncome,
   agriculturalLandConversionArea,
+  agriculturalManagementEntityCount,
   agriculturalOutputPerEmployedPerson,
   agriculturalOutputPerWorkerIndividualFarm,
   agriculturalOutput,
@@ -6476,6 +6481,7 @@ const METRICS: readonly MetricConfig[] = [
   coffeeShopConsumptionExpenditure,
   cohabitingHouseholdMembers,
   coldMedicineConsumptionExpenditure,
+  coldStoragePlantCount,
   collectedAmount,
   colorectalCancerScreeningRate40plus,
   colorectalCancerScreeningRecipientsWorkplace,
@@ -8527,6 +8533,7 @@ const METRICS: readonly MetricConfig[] = [
   informationPrivateEstablishments,
   inlandAquacultureHarvest,
   inlandFisheryCatch,
+  inlandFisheryManagementEntityCount,
   innHotelRooms,
   innsHotels,
   inpatientDaysGeneralHospital,
@@ -9007,6 +9014,7 @@ const METRICS: readonly MetricConfig[] = [
   marineAquacultureOutput,
   marineFisheryAquacultureOutputValue,
   marineFisheryCatch,
+  marineFisheryManagementEntityCount,
   marineFisheryOutputValue,
   maritimeImportExportCargo,
   marriageRatePer1000,

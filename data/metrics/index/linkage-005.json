@@ -2,6 +2,244 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "clothing-footwear-budget-share-kakei",
+      "pageId": "ranking:clothing-footwear-budget-share-kakei",
+      "title": "消費支出に占める被服及び履物の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0002070003",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city",
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "122"
+            ],
+            "denominatorCodes": [
+              "059"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "be6eda404e94a06b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:clothing-footwear-budget-share-kakei",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
       "metricKey": "clothing-footwear-expenditure-all-households",
       "pageId": "ranking:clothing-footwear-expenditure-all-households",
       "title": "被服及び履物費",
@@ -1876,6 +2114,238 @@
       ],
       "themes": [
         "household-food-spending"
+      ]
+    },
+    {
+      "metricKey": "cold-storage-plant-count",
+      "pageId": null,
+      "title": "冷凍・冷蔵工場の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002146448",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002146448",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "9dbd9dd625e05905"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:cold-storage-plant-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
       ]
     },
     {
@@ -7579,282 +8049,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "commuters-to-other-prefecture-two-modes",
-      "pageId": "ranking:commuters-to-other-prefecture-two-modes",
-      "title": "他県への通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H730408"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H730408"
-        },
-        "derived": false,
-        "configHash": "643a85191c19c98e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:commuters-to-other-prefecture-two-modes",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-total",
-      "pageId": "ranking:commuters-total",
-      "title": "自宅外通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7301"
-        },
-        "derived": false,
-        "configHash": "09c81ed8b2dc4213"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:regional-transport",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:commute-car-train-share-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:commuters-total",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-total",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:regional-transport",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "regional-transport"
-      ]
     }
   ]
 }

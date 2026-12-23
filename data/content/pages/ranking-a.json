@@ -450,6 +450,14 @@
       "published": true
     },
     {
+      "id": "ranking:agricultural-management-entity-count",
+      "kind": "ranking",
+      "key": "agricultural-management-entity-count",
+      "title": "農業経営体数",
+      "href": "/ranking/agricultural-management-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:agricultural-output",
       "kind": "ranking",
       "key": "agricultural-output",
@@ -4168,6 +4176,14 @@
       "title": "感冒薬消費支出額",
       "href": "/ranking/cold-medicine-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:cold-storage-plant-count",
+      "kind": "ranking",
+      "key": "cold-storage-plant-count",
+      "title": "冷凍・冷蔵工場の数",
+      "href": "/ranking/cold-storage-plant-count",
+      "published": false
     },
     {
       "id": "ranking:collected-amount",

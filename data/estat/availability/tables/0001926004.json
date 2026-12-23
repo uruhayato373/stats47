@@ -1,0 +1,19 @@
+{
+  "statsDataId": "0001926004",
+  "statName": "農林業センサス",
+  "title": "農業経営体（総数） １　農業経営体数",
+  "updatedDate": "2026-10-30",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-23T23:06:57.764Z",
+      "error": "ENOENT: no such file or directory, open 'data/estat/table-snapshots.json'"
+    }
+  ]
+}

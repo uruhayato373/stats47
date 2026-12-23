@@ -1,0 +1,19 @@
+{
+  "statsDataId": "0002146448",
+  "statName": "漁業センサス",
+  "title": "地域別統計表 冷凍・冷蔵工場に関する統計 形態別工場数 全国・都道府県",
+  "updatedDate": "2026-03-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-23T23:07:14.483Z",
+      "error": "ENOENT: no such file or directory, open 'data/estat/table-snapshots.json'"
+    }
+  ]
+}

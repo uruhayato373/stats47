@@ -352,6 +352,17 @@
         "surveyedAt": "2026-12-22",
         "rationale": "傾斜の多い地域で農業を続ける取り決めのある農地の広さが分かる。"
       }
+    },
+    {
+      "rankingKey": "agricultural-management-entity-count",
+      "shortLabel": "農業経営体数",
+      "role": "context",
+      "selection": {
+        "proposedBy": "農林業センサス（公開中の指標とテーマの照合）",
+        "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0001926004",
+        "surveyedAt": "2026-12-24",
+        "rationale": "世帯の数である農家数と違い、法人などの団体も含めた農業の担い手の数が分かる。"
+      }
     }
   ],
   "charts": [],
