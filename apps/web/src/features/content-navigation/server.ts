@@ -10,6 +10,7 @@ import {
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   selectContentRecommendations,
+  selectNeighborMunicipalityRankings,
   type ContentContext,
 } from '@stats47/data-configs/content/navigation';
 import {
@@ -55,4 +56,15 @@ export async function readContentRecommendations(context: ContentContext) {
     [...CONTENT_ENTITY_LINKS, ...CONTENT_NAVIGATION.links] as ContentLink[],
     context
   );
+}
+
+/** 市区町村ランキングの隣の指標。県別ページでは、その県で公開している指標だけに絞る */
+export async function readNeighborMunicipalityRankings(
+  options: Parameters<typeof selectNeighborMunicipalityRankings>[1]
+) {
+  const groups = CONTENT_PAGE_GROUPS.filter(
+    ({ kind }) => kind === 'municipality-ranking' || kind === 'municipality-theme'
+  );
+  const rows = await Promise.all(groups.map((group) => readGroup(group.key)));
+  return selectNeighborMunicipalityRankings(rows.flat(), options);
 }

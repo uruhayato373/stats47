@@ -29,6 +29,7 @@ import { StatisticsScopeNav } from '@/components/navigation';
 import { SectionHeader } from '@/components/section';
 import { ValueTable } from '@/components/surface';
 
+import { NeighborMunicipalityRankings } from '@/features/content-navigation/NeighborMunicipalityRankings';
 import {
   MunicipalityPrefectureLinks,
   MunicipalityRankingViewTracker,
@@ -246,6 +247,8 @@ export default async function MunicipalityPrefectureRankingPage({
           </div>
         </section>
       )}
+
+      <NeighborMunicipalityRankings rankingKey={item.rankingKey} prefCode={prefecture.prefCode} />
 
       <MunicipalityPrefectureLinks
         rankingKey={item.rankingKey}

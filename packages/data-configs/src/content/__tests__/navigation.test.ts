@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CONTENT_NAVIGATION, contentIdFromHref, contentTagIds, resolveContentTag, type ContentLink, type ContentPage } from '../index';
-import { selectContentRecommendations } from '../navigation';
+import { selectContentRecommendations, selectNeighborMunicipalityRankings } from '../navigation';
 
 const page = (id: string, kind: string, rankingKeys: string[] = [], published = true): ContentPage => ({ id, kind, key: id.split(':')[1]!, title: id, href: `/${kind}/${id.split(':')[1]}`, published, rankingKeys });
 
@@ -103,5 +103,24 @@ describe('content identity and navigation', () => {
     const pages = [page('ranking:sunshine','ranking'),page('blog:z','blog',['sunshine']),page('blog:a','blog',['sunshine'])];
     expect(selectContentRecommendations(pages,[],{sourceId:'ranking:sunshine',kinds:['blog'],limit:1})[0]?.id).toBe('blog:a');
     expect(selectContentRecommendations(pages,[],{sourceId:'missing',kinds:['blog']})).toEqual([]);
+  });
+});
+
+describe('selectNeighborMunicipalityRankings', () => {
+  const rankings = ['shipment', 'employees', 'value-added', 'ratio', 'draft', 'population'].map((key) => page(`municipality-ranking:${key}`, 'municipality-ranking', [], key !== 'draft'));
+  const pages = [
+    ...rankings,
+    page('municipality-theme:manufacturing', 'municipality-theme', ['employees', 'shipment', 'draft', 'value-added', 'ratio']),
+    page('municipality-theme:economy', 'municipality-theme', ['population', 'shipment', 'employees', 'value-added', 'ratio', 'draft']),
+  ];
+  const keys = (options: Parameters<typeof selectNeighborMunicipalityRankings>[1]) => selectNeighborMunicipalityRankings(pages, options).map((row) => row.key);
+
+  it('話題の絞られたテーマの近い指標から並べ、足りない分だけ次のテーマで補う。自分と非公開は出さない', () => {
+    expect(keys({ rankingKey: 'shipment', limit: 2 })).toEqual(['employees', 'value-added']);
+    expect(keys({ rankingKey: 'shipment', limit: 9 })).toEqual(['employees', 'value-added', 'ratio', 'population']);
+  });
+  it('県内ランキングを公開していない指標は出さず、テーマに無い指標には何も出さない', () => {
+    expect(keys({ rankingKey: 'shipment', limit: 2, isAvailable: (key) => key !== 'employees' })).toEqual(['value-added', 'ratio']);
+    expect(keys({ rankingKey: 'unknown', limit: 2 })).toEqual([]);
   });
 });

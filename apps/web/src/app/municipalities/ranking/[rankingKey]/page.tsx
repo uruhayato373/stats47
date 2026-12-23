@@ -37,6 +37,7 @@ import { SectionHeader } from '@/components/section';
 import { STAT_VALUE_CLASS, ValueTable } from '@/components/surface';
 
 import { AdRow, composeAdRows, RailAdSlot } from '@/features/ads';
+import { NeighborMunicipalityRankings } from '@/features/content-navigation/NeighborMunicipalityRankings';
 import { RelatedContentNavigation } from '@/features/content-navigation/RelatedContentNavigation';
 import {
   MunicipalityNationalMap,
@@ -243,6 +244,7 @@ export default async function MunicipalityRankingPage({
         limit={4}
         surface="municipality_related"
       />
+      <NeighborMunicipalityRankings rankingKey={item.rankingKey} />
       <RailAdSlot slot={MUNICIPALITY_RAIL} />
       <RailLinksCard
         title={
