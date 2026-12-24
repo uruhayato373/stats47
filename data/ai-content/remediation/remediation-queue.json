@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:10:39.586Z",
+  "generatedAt": "2026-12-24T10:15:52.863Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4561,
-    "needsRegen": 1270,
+    "done": 4601,
+    "needsRegen": 1230,
     "needsByReason": {
-      "missing": 1266,
+      "missing": 1226,
       "stale-year": 4
     },
     "notEligible": 0,
@@ -61682,60 +61682,85 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:20.556Z"
     },
     {
       "rankingKey": "media-annual-participation-rate-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:20.296Z"
     },
     {
       "rankingKey": "media-annual-participation-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:21.701Z"
     },
     {
       "rankingKey": "media-annual-participation-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:20.928Z"
     },
     {
       "rankingKey": "media-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:20.752Z"
     },
     {
       "rankingKey": "media-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:37.294Z"
     },
     {
       "rankingKey": "media-avg-time-unemployed-female",
@@ -61781,80 +61806,115 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:34 GMT",
+      "updatedAt": "2026-12-24T10:04:58.865Z"
     },
     {
       "rankingKey": "medical-care-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:35 GMT",
+      "updatedAt": "2026-12-24T10:04:58.315Z"
     },
     {
       "rankingKey": "medical-care-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:04:58.621Z"
     },
     {
       "rankingKey": "medical-care-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:04:58.247Z"
     },
     {
       "rankingKey": "medical-care-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:04:58.668Z"
     },
     {
       "rankingKey": "medical-device-seller-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:04:56.834Z"
     },
     {
       "rankingKey": "medical-expenses-per-capita",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:38.007Z"
     },
     {
       "rankingKey": "medical-facility-pharmacist-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:23.147Z"
     },
     {
       "rankingKey": "medical-fee-consumption-expenditure",
@@ -61949,50 +62009,69 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:23.929Z"
     },
     {
       "rankingKey": "mental-disability-certificates-issued-grade2",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:23.550Z"
     },
     {
       "rankingKey": "mental-disability-certificates-issued-grade3",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:23.553Z"
     },
     {
       "rankingKey": "mental-disability-certificates-issued",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:22.831Z"
     },
     {
       "rankingKey": "mental-health-consultation-persons-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:36 GMT",
+      "updatedAt": "2026-12-24T10:05:57.649Z"
     },
     {
       "rankingKey": "mental-health-expenses-prefecture",
@@ -62011,10 +62090,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:06:06.389Z"
     },
     {
       "rankingKey": "microwave-ownership-two-or-more-person-households",
@@ -62071,90 +62155,129 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:06:05.517Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-agriculture",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:05:57.473Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-business-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:05:58.663Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-culture-liberal-arts-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:06:10.139Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-education-social-welfare",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:06:29.953Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-home-economics-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:06:31.048Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-hygiene-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:06:31.332Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-industry-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:06:30.833Z"
     },
     {
       "rankingKey": "miscellaneous-school-students-medical-related",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:02.111Z"
     },
     {
       "rankingKey": "mobile-phone-contract-count-per-1000",
@@ -62173,30 +62296,45 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:06:30.163Z"
     },
     {
       "rankingKey": "monthly-active-job-openings-general-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:21.559Z"
     },
     {
       "rankingKey": "monthly-active-job-seekers-general-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:37 GMT",
+      "updatedAt": "2026-12-24T10:07:21.380Z"
     },
     {
       "rankingKey": "monthly-average-actual-working-hours-female-pre2019",
@@ -62251,80 +62389,113 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:35.099Z"
     },
     {
       "rankingKey": "monthly-working-days-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:22.170Z"
     },
     {
       "rankingKey": "monthly-working-days",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:35.660Z"
     },
     {
       "rankingKey": "moped-count-50-90cc",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:21.173Z"
     },
     {
       "rankingKey": "moped-count-over-90cc",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:56.109Z"
     },
     {
       "rankingKey": "mother-child-households-in-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:38 GMT",
+      "updatedAt": "2026-12-24T10:07:56.456Z"
     },
     {
       "rankingKey": "mother-child-support-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:13:39 GMT",
+      "updatedAt": "2026-12-24T10:08:17.192Z"
     },
     {
       "rankingKey": "mother-child-support-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:13:39 GMT",
+      "updatedAt": "2026-12-24T10:07:56.277Z"
     },
     {
       "rankingKey": "mother-child-support-facility-staff-count-fulltime",
