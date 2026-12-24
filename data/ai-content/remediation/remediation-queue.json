@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:31:01.879Z",
+  "generatedAt": "2026-12-24T12:36:17.209Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5475,
-    "needsRegen": 356,
+    "done": 5513,
+    "needsRegen": 318,
     "needsByReason": {
-      "missing": 353,
+      "missing": 315,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -77797,120 +77797,166 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:26:56.580Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-65-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:26:57.266Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:27:12.058Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:27:12.531Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-15-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:26:56.094Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:26:56.676Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:27:35.900Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:27:36.247Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-55-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:27:37.187Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-65-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:27:36.202Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:27:36.657Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:53 GMT",
+      "updatedAt": "2026-12-24T12:28:09.260Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-unemployed-female",
@@ -77929,70 +77975,99 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:28:31.700Z"
     },
     {
       "rankingKey": "tertiary-industry-employees-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:28:31.878Z"
     },
     {
       "rankingKey": "tertiary-industry-establishments-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:28:31.047Z"
     },
     {
       "rankingKey": "tertiary-industry-establishments-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:54 GMT",
+      "updatedAt": "2026-12-24T12:28:32.032Z"
     },
     {
       "rankingKey": "testing-and-inspection-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:28:32.210Z"
     },
     {
       "rankingKey": "theft-arrestees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:28:43.170Z"
     },
     {
       "rankingKey": "theft-clearance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:20.546Z"
     },
     {
       "rankingKey": "theft-criminal-arrest-rate",
@@ -78105,60 +78180,85 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:02.464Z"
     },
     {
       "rankingKey": "total-guest-nights-city-hotel",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:02.085Z"
     },
     {
       "rankingKey": "total-guest-nights-in-prefecture",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:03.385Z"
     },
     {
       "rankingKey": "total-guest-nights-out-of-prefecture",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:01.847Z"
     },
     {
       "rankingKey": "total-guest-nights-resort-hotel",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:01.927Z"
     },
     {
       "rankingKey": "total-guest-nights-ryokan",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:29:41.395Z"
     },
     {
       "rankingKey": "total-inpatients",
@@ -78189,20 +78289,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:29:56.238Z"
     },
     {
       "rankingKey": "town-and-village-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:29:41.069Z"
     },
     {
       "rankingKey": "traditional-building-preservation-district-count",
@@ -78225,30 +78334,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:29:41.148Z"
     },
     {
       "rankingKey": "traffic-accident-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:58.229Z"
     },
     {
       "rankingKey": "traffic-accident-case-persons",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:55 GMT",
+      "updatedAt": "2026-12-24T12:29:40.306Z"
     },
     {
       "rankingKey": "traffic-accident-casualties-elementary-pupils-7-12",
@@ -78311,10 +78432,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:30:22.585Z"
     },
     {
       "rankingKey": "traffic-accident-injuries-per-100k",
@@ -78333,20 +78456,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:30:36.408Z"
     },
     {
       "rankingKey": "transport-cleaning-packing-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:30:21.711Z"
     },
     {
       "rankingKey": "transport-communication-budget-share-kakei",
@@ -78368,50 +78501,66 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:30:23.514Z"
     },
     {
       "rankingKey": "transport-communication-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:31:00.195Z"
     },
     {
       "rankingKey": "transport-communication-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:30:59.516Z"
     },
     {
       "rankingKey": "transport-communication-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:31:15.735Z"
     },
     {
       "rankingKey": "transport-communication-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:33:56 GMT",
+      "updatedAt": "2026-12-24T12:31:00.391Z"
     },
     {
       "rankingKey": "transport-communication-worker-households",
