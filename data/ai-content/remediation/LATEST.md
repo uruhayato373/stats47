@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T15:35:32.051Z
+- 生成: 2026-12-24T15:40:23.286Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 15:33:22 GMT | physical-disability-rehabilitation-facility-residents-per-100k | 0 |
-| Thu, 24 Dec 2026 15:33:18 GMT | physical-disability-rehabilitation-facility-count-per-1m | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | nurses-general-hospital-per-100beds | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | outpatients-per-fulltime-physician-per-day | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | paid-nursing-home-count-per-100k-65plus | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | personnel-expenditure-ratio-pref-finance | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | persons-on-public-assistance-per-1000 | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | pharmaceutical-sales-count-per-100k | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | pharmaceutical-sales-count-per-100km2 | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | pharmacy-count-per-100km2 | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | pollution-complaints-received-per-100k | 0 |
-| Thu, 24 Dec 2026 15:33:17 GMT | post-office-count-per-100km2 | 0 |
-| Thu, 24 Dec 2026 15:33:16 GMT | national-assessment-junior-high-school-enjoyment-rate | 0 |
-| Thu, 24 Dec 2026 15:33:16 GMT | nursery-children-per-nursery-teacher | 0 |
-| Thu, 24 Dec 2026 15:33:16 GMT | nursery-count-per-100k-0-5 | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | tertiary-activity-avg-time-unemployed-female | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-count-per-1000-km | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-deaths-per-100k | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-injuries-per-100k | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | treatment-rate-arthrosis-outpatient | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | urban-park-count-per-100km2 | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | welfare-commissioner-count-per-100k | 0 |
+| Thu, 24 Dec 2026 15:38:19 GMT | welfare-facility-staff-per-1000-on-assistance | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | specialized-school-count-per-100k | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | sports-park-count-per-100km2 | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | tatami-per-person-owner | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | telephone-subscription-count-per-1000 | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | temple-count | 0 |
+| Thu, 24 Dec 2026 15:38:18 GMT | tertiary-activity-avg-time-employed-female | 0 |
+| Thu, 24 Dec 2026 15:38:17 GMT | residential-telephone-subscription-count-per-1000 | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
