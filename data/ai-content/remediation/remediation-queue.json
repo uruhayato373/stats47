@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T12:41:20.881Z",
+  "generatedAt": "2026-12-24T12:46:27.440Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5553,
-    "needsRegen": 278,
+    "done": 5593,
+    "needsRegen": 238,
     "needsByReason": {
-      "missing": 275,
-      "stale-year": 3
+      "missing": 236,
+      "stale-year": 2
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -79234,245 +79234,335 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:11.095Z"
     },
     {
       "rankingKey": "university-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:09.833Z"
     },
     {
       "rankingKey": "university-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:10.156Z"
     },
     {
       "rankingKey": "university-entrants-from-in-prefecture-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:08.863Z"
     },
     {
       "rankingKey": "university-entrants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:09.838Z"
     },
     {
       "rankingKey": "university-graduate-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:10.048Z"
     },
     {
       "rankingKey": "university-graduates-advancing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:33.459Z"
     },
     {
       "rankingKey": "university-graduates-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:33.714Z"
     },
     {
       "rankingKey": "university-graduates-homemaker-or-undecided",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:35.263Z"
     },
     {
       "rankingKey": "university-pharmacist-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:34.355Z"
     },
     {
       "rankingKey": "university-students-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:32.675Z"
     },
     {
       "rankingKey": "university-students-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:34.027Z"
     },
     {
       "rankingKey": "university-students-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:37:58.097Z"
     },
     {
       "rankingKey": "university-students-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:38:13.899Z"
     },
     {
       "rankingKey": "university-students-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:44 GMT",
+      "updatedAt": "2026-12-24T12:38:10.551Z"
     },
     {
       "rankingKey": "university-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:37:58.046Z"
     },
     {
       "rankingKey": "university-teachers-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:12.284Z"
     },
     {
       "rankingKey": "university-teachers-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:37:58.025Z"
     },
     {
       "rankingKey": "university-teachers-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:34.119Z"
     },
     {
       "rankingKey": "university-teachers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:34.573Z"
     },
     {
       "rankingKey": "unlicensed-nursery-children-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:34.832Z"
     },
     {
       "rankingKey": "unlicensed-nursery-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:34.002Z"
     },
     {
       "rankingKey": "unmarried-ratio-male-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z",
-      "contentYear": "2020",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:34.792Z"
     },
     {
       "rankingKey": "urban-green-space-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:45 GMT",
+      "updatedAt": "2026-12-24T12:38:50.119Z"
     },
     {
       "rankingKey": "urban-park-area-per-person",
@@ -79549,140 +79639,191 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:11.623Z"
     },
     {
       "rankingKey": "usual-workers-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:47 GMT",
+      "updatedAt": "2026-12-24T12:39:11.515Z"
     },
     {
       "rankingKey": "usual-workers-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:11.513Z"
     },
     {
       "rankingKey": "usual-workers-mainly-working",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:11.750Z"
     },
     {
       "rankingKey": "usual-workers-secondary-work",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:24.265Z"
     },
     {
       "rankingKey": "utilities-expenditure-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:10.991Z"
     },
     {
       "rankingKey": "utilities-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:44.353Z"
     },
     {
       "rankingKey": "utilities-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:46 GMT",
+      "updatedAt": "2026-12-24T12:39:44.183Z"
     },
     {
       "rankingKey": "utilities-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:39:45.156Z"
     },
     {
       "rankingKey": "utilities-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:39:44.738Z"
     },
     {
       "rankingKey": "utilities-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:39:45.204Z"
     },
     {
       "rankingKey": "utilities-private-net-value-added",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:40:03.357Z"
     },
     {
       "rankingKey": "utilities-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:40:43.487Z"
     },
     {
       "rankingKey": "vcr-ownership-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:40:24.032Z"
     },
     {
       "rankingKey": "vegetable-seaweed-tsukudani-consumption-expenditure",
@@ -79715,20 +79856,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:40:23.530Z"
     },
     {
       "rankingKey": "video-recorder-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:44:48 GMT",
+      "updatedAt": "2026-12-24T12:40:55.772Z"
     },
     {
       "rankingKey": "violence-incidents",
