@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:47:26.709Z",
+  "generatedAt": "2026-12-24T10:52:17.952Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4840,
-    "needsRegen": 991,
+    "done": 4879,
+    "needsRegen": 952,
     "needsByReason": {
-      "missing": 988,
+      "missing": 949,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -66871,110 +66871,161 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:43:15.491Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-hypertensive-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:43:13.655Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-lifestyle-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:43:14.309Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-lifestyle-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:43:14.517Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-malignant-neoplasm-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:43:14.469Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-malignant-neoplasm-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:02.009Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-total-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:02.180Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-total-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:01.715Z"
     },
     {
       "rankingKey": "paved-road-length-general-prefectural-road",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:00.445Z"
     },
     {
       "rankingKey": "paved-road-length-main-prefectural-road",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:00.866Z"
     },
     {
       "rankingKey": "paved-road-length-national-highway",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:14.866Z"
     },
     {
       "rankingKey": "peach-harvest-volume",
@@ -67001,20 +67052,31 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:35.054Z"
     },
     {
       "rankingKey": "penal-code-offense-clearance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:34.488Z"
     },
     {
       "rankingKey": "per-capita-child-welfare-expenditure-under17-pref-municipal",
@@ -67141,20 +67203,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:34.992Z"
     },
     {
       "rankingKey": "per-student-school-education-cost-technical-colleges",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:33.639Z"
     },
     {
       "rankingKey": "persimmon-harvest-volume",
@@ -67171,90 +67243,130 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:44:35.647Z"
     },
     {
       "rankingKey": "personal-care-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:44:35.975Z"
     },
     {
       "rankingKey": "personal-care-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:34 GMT",
+      "updatedAt": "2026-12-24T10:44:57.252Z"
     },
     {
       "rankingKey": "personal-care-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:58.423Z"
     },
     {
       "rankingKey": "personal-care-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:44:57.511Z"
     },
     {
       "rankingKey": "personal-care-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:45:10.479Z"
     },
     {
       "rankingKey": "personal-computer-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:44:57.113Z"
     },
     {
       "rankingKey": "personal-services-entertainment-private-establishments",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:35 GMT",
+      "updatedAt": "2026-12-24T10:44:57.106Z"
     },
     {
       "rankingKey": "personal-services-entertainment-private-sales",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:36 GMT",
+      "updatedAt": "2026-12-24T10:45:31.071Z"
     },
     {
       "rankingKey": "personnel-expenditure-ratio-pref-finance",
@@ -67311,20 +67423,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:45:31.063Z"
     },
     {
       "rankingKey": "pharmaceutical-company-pharmacist-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:45:45.919Z"
     },
     {
       "rankingKey": "pharmaceutical-sales-count-per-100k",
@@ -67379,10 +67498,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:45:31.961Z"
     },
     {
       "rankingKey": "pharmacy-pharmacist-count",
@@ -67403,60 +67524,82 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:45:31.652Z"
     },
     {
       "rankingKey": "physical-disability-certificates-hearing-balance",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:45:33.135Z"
     },
     {
       "rankingKey": "physical-disability-certificates-internal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:11.823Z"
     },
     {
       "rankingKey": "physical-disability-certificates-limb",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:06.638Z"
     },
     {
       "rankingKey": "physical-disability-certificates-speech-mastication",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:06.003Z"
     },
     {
       "rankingKey": "physical-disability-certificates-visual",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:05.583Z"
     },
     {
       "rankingKey": "physical-disability-rehabilitation-cases-per-1000",
@@ -67549,60 +67692,88 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:05.938Z"
     },
     {
       "rankingKey": "physically-disabled-children-care-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:29.066Z"
     },
     {
       "rankingKey": "physically-disabled-children-care-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:47:01.148Z"
     },
     {
       "rankingKey": "physically-disabled-children-care-guidance-count-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:47.549Z"
     },
     {
       "rankingKey": "physically-disabled-children-day-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:47:04.719Z"
     },
     {
       "rankingKey": "physically-disabled-children-day-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:50:37 GMT",
+      "updatedAt": "2026-12-24T10:46:48.974Z"
     },
     {
       "rankingKey": "physically-disabled-children-facility-count",
