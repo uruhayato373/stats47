@@ -150,6 +150,24 @@
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
+    },
+    "household-survey-food-expenditure": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "junior-high-school-advancement-rate": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "low-birthweight-rate-per-1000-births": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }
