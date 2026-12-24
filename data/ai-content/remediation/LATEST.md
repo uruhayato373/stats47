@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:37:03.620Z
+- 生成: 2026-12-24T07:42:17.746Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3542 件 (60.7% / impressions 計 198505)
-- ⏳ needs-regen: 2251 件 (impressions 計 44)
-  - 内訳: missing 2245 / stale-year 6
+- ✅ done: 3581 件 (61.4% / impressions 計 198505)
+- ⏳ needs-regen: 2212 件 (impressions 計 44)
+  - 内訳: missing 2206 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **22.8 件/日** (2026-07-30 からの平均)
-- 残り 2251 件 → **完了見込み 約 99 日**
+- 消化ペース: **23.0 件/日** (2026-07-30 からの平均)
+- 残り 2212 件 → **完了見込み 約 97 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 07:34:59 GMT | education-expenditure-multi-person-households-national-survey | 0 |
-| Thu, 24 Dec 2026 07:34:59 GMT | education-expenditure-worker-households-national-survey | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | dwellings-with-fire-suppression-non-wooden | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | earmarked-tax-municipal-tax | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | earmarked-tax-prefectural-tax | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | education-aid-recipients-elementary-junior-high | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | education-expenditure-multi-person-households-kakei | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | education-expenditure-worker-households-kakei | 0 |
-| Thu, 24 Dec 2026 07:34:58 GMT | education-learning-support-private-employees | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-owner-occupied | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-rented | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-wooden | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-flush-toilet | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden | 0 |
-| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-seismic-retrofit-owner-occupied-non-wooden | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-single-households-male | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-single-households-not-in-labor-force-female | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-single-households-not-in-labor-force-male | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-single-households-unemployed-female | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-single-households-unemployed-male | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-welfare-center-staff-count-dedicated | 0 |
+| Thu, 24 Dec 2026 07:40:21 GMT | elderly-welfare-center-staff-count-fulltime | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-driver-training-70-74 | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-driver-training-75plus | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-home-capacity | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-home-count | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-home-residents | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-home-staff-count-dedicated | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-home-staff-count-fulltime | 0 |
+| Thu, 24 Dec 2026 07:40:20 GMT | elderly-medical-benefit-case-count-treatment | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

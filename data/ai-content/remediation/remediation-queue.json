@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:37:03.620Z",
+  "generatedAt": "2026-12-24T07:42:17.746Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3542,
-    "needsRegen": 2251,
+    "done": 3581,
+    "needsRegen": 2212,
     "needsByReason": {
-      "missing": 2245,
+      "missing": 2206,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -44823,30 +44823,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:02.063Z"
     },
     {
       "rankingKey": "education-learning-support-private-sales",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:01.279Z"
     },
     {
       "rankingKey": "education-related-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:01.863Z"
     },
     {
       "rankingKey": "education-related-expenditure-worker-households-kakei",
@@ -44865,20 +44877,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:03.095Z"
     },
     {
       "rankingKey": "education-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:17.966Z"
     },
     {
       "rankingKey": "eggplant-harvest-volume",
@@ -44895,140 +44913,191 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:01.636Z"
     },
     {
       "rankingKey": "elderly-class-lecture-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:54.809Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-agricultural-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:18 GMT",
+      "updatedAt": "2026-12-24T07:33:48.749Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:33:38.159Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-other-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:33:38.564Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-pension",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:33:39.068Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-remittances",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:33:36.005Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-sideline-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:34:13.156Z"
     },
     {
       "rankingKey": "elderly-couple-both-65plus-households-mainly-wages",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:34:14.361Z"
     },
     {
       "rankingKey": "elderly-couple-only-households-in-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:34:27.916Z"
     },
     {
       "rankingKey": "elderly-couple-with-unmarried-under18-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:34:14.537Z"
     },
     {
       "rankingKey": "elderly-driver-training-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:14.000Z"
     },
     {
       "rankingKey": "elderly-driver-training-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:13.985Z"
     },
     {
       "rankingKey": "elderly-friendly-apartment-dwellings-non-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:40:19 GMT",
+      "updatedAt": "2026-12-24T07:35:22.207Z"
     },
     {
       "rankingKey": "elderly-general-worker-old-population-ratio-pre2019",
@@ -45050,80 +45119,118 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:46.397Z"
     },
     {
       "rankingKey": "elderly-home-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:45.761Z"
     },
     {
       "rankingKey": "elderly-home-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:46.824Z"
     },
     {
       "rankingKey": "elderly-home-staff-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:46.939Z"
     },
     {
       "rankingKey": "elderly-home-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:34:46.513Z"
     },
     {
       "rankingKey": "elderly-medical-benefit-case-count-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:35:40.766Z"
     },
     {
       "rankingKey": "elderly-medical-benefit-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:35:40.830Z"
     },
     {
       "rankingKey": "elderly-medical-expense-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:36:11.586Z"
     },
     {
       "rankingKey": "elderly-medical-visit-rate",
@@ -45140,120 +45247,177 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:35:58.631Z"
     },
     {
       "rankingKey": "elderly-recreation-home-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:35:41.597Z"
     },
     {
       "rankingKey": "elderly-recreation-home-staff-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:36:48.792Z"
     },
     {
       "rankingKey": "elderly-recreation-home-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:36:31.600Z"
     },
     {
       "rankingKey": "elderly-single-households-in-dwellings-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:20 GMT",
+      "updatedAt": "2026-12-24T07:36:30.914Z"
     },
     {
       "rankingKey": "elderly-single-households-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:36:30.442Z"
     },
     {
       "rankingKey": "elderly-single-households-not-in-labor-force-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:36:31.626Z"
     },
     {
       "rankingKey": "elderly-single-households-not-in-labor-force-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:36:31.328Z"
     },
     {
       "rankingKey": "elderly-single-households-unemployed-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:37:08.117Z"
     },
     {
       "rankingKey": "elderly-single-households-unemployed-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:37:31.106Z"
     },
     {
       "rankingKey": "elderly-welfare-center-staff-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:37:08.426Z"
     },
     {
       "rankingKey": "elderly-welfare-center-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:40:21 GMT",
+      "updatedAt": "2026-12-24T07:37:08.084Z"
     },
     {
       "rankingKey": "elderly-welfare-expenditure-ratio-pref-finance",
