@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:46:02.990Z",
+  "generatedAt": "2026-12-24T15:51:00.399Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -11574,12 +11574,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Mon, 07 Dec 2026 14:42:16 GMT",
-      "updatedAt": "2026-12-07T14:29:31.123Z"
+      "lastModified": "Thu, 24 Dec 2026 15:48:58 GMT",
+      "updatedAt": "2026-12-24T15:41:42.837Z"
     },
     {
       "rankingKey": "beer-consumption-quantity",
@@ -48512,9 +48510,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Thu, 24 Dec 2026 08:06:09 GMT",
-      "updatedAt": "2026-12-24T08:02:27.740Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:48:57 GMT",
+      "updatedAt": "2026-12-24T15:41:22.872Z"
     },
     {
       "rankingKey": "employees-transport-postal",

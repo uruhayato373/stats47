@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T15:46:02.990Z
+- 生成: 2026-12-24T15:51:00.399Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,6 +21,8 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Thu, 24 Dec 2026 15:48:58 GMT | womens-clothing-consumption-expenditure | 37 |
+| Thu, 24 Dec 2026 15:48:57 GMT | employees-temporary-employment | 0 |
 | Thu, 24 Dec 2026 15:43:39 GMT | wind-power-turbine-count | 252 |
 | Thu, 24 Dec 2026 15:43:38 GMT | taxpayer-count-income | 135 |
 | Thu, 24 Dec 2026 15:43:38 GMT | voter-turnout-council-district | 9 |
@@ -34,8 +36,6 @@
 | Thu, 24 Dec 2026 15:43:37 GMT | sex-production-age-population-ratio | 9 |
 | Thu, 24 Dec 2026 15:43:37 GMT | resident-foreigner-south-america | 8 |
 | Thu, 24 Dec 2026 15:43:37 GMT | sex-young-population-ratio | 2 |
-| Thu, 24 Dec 2026 15:43:37 GMT | standard-price-change-rate-commercial | 2 |
-| Thu, 24 Dec 2026 15:43:37 GMT | sex-old-population-ratio | 1 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
