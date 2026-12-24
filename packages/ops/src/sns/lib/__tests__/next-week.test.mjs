@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { assessWeek, choose, draft } from '../next-plan.mjs';
+import { assessWeek, assignOpenings, choose, draft } from '../next-plan.mjs';
 import {
   authorize,
   checked,
@@ -46,6 +46,12 @@ const topic = (ig, i) => {
     content_key,
     caption: ig ? '「食費」' + key : key + '\n' + utm_url,
     input: 'a'.repeat(64),
+    ...(ig
+      ? {
+          openings: { predict: '予想 ' + key, spoiler: '結末 ' + key },
+          props: { food: key, hook: '予想 ' + key },
+        }
+      : {}),
   };
 };
 const candidates = [
@@ -140,6 +146,45 @@ test('7日間の21枠をJSTで割り当て、収益の高い親を優先し重�
     )
   );
   assert.equal(new Set(rest.map((t) => t.key)).size, 20);
+});
+test('リールの冒頭は日付順に予想と結末先出しを交互に置き、見出し以外を変えない', () => {
+  const reels = items.filter((t) => t.ig);
+  assert.deepEqual(
+    reels.map((t) => t.opening),
+    [
+      'predict',
+      'spoiler',
+      'predict',
+      'spoiler',
+      'predict',
+      'spoiler',
+      'predict',
+    ]
+  );
+  for (const t of reels) {
+    const source = candidates.find((c) => c.key === t.key);
+    assert.deepEqual(t.props, { ...source.props, hook: t.openings[t.opening] });
+    assert.equal(t.caption, source.caption);
+  }
+  // 首位が最初の年に戻る題材は、結末先出しの番でも予想にする
+  const same = reels.map((t) => ({
+    ...t,
+    openings: { ...t.openings, spoiler: null },
+  }));
+  assert.ok(assignOpenings(same).every((t) => t.opening === 'predict'));
+});
+test('冒頭の案は審査した版に含め、差し替え・記録漏れ・Xへの付与を拒否', () => {
+  const reel = posts.find((p) => p.next_week.opening === 'spoiler');
+  const x = posts.find((p) => p.platform === 'x');
+  assert.equal(x.next_week.opening, undefined);
+  for (const [p, opening] of [
+    [reel, 'predict'],
+    [reel, undefined],
+    [x, 'predict'],
+  ])
+    assert.throws(() =>
+      checked({ ...p, next_week: { ...p.next_week, opening } })
+    );
 });
 test('本人が選択した版だけ。改変・期限・二重操作・重複枠を拒否', () => {
   for (const p of posts) {

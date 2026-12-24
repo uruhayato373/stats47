@@ -30,6 +30,11 @@ function withFileLock(target, fn) {
       fs.closeSync(fs.openSync(lockPath, 'wx'));
       break;
     } catch (error) {
+      // Windows は、他のプロセスが外している最中のロックを開くと EEXIST でなく EPERM を返す。上限まで待つ
+      if (process.platform === 'win32' && error.code === 'EPERM' && Date.now() <= deadline) {
+        Atomics.wait(sleeper, 0, 0, LOCK_RETRY_MS);
+        continue;
+      }
       if (error.code !== 'EEXIST') throw error;
       let ageMs = 0;
       try {
