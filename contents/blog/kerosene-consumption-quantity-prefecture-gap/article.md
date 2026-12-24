@@ -3,8 +3,8 @@ title: 灯油をたくさん使う県はどこか
 seoTitle: "灯油消費量の都道府県ランキング2025【家計調査】青森県が最多"
 description: 灯油の年間消費量は、最多の青森市と最少の大阪市で大きく開きます。県庁所在市の二人以上世帯の値から、灯油をたくさん使う県の偏りと背景の仮説を読み解きます。
 slug: kerosene-consumption-quantity-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

@@ -3,8 +3,8 @@ title: 沖縄の身長の差は、小5と高2で変わるか？
 seoTitle: "平均身長(小学5年・男子と高校2年・男子)の都道府県比較と相関"
 description: 沖縄県は小5でも高2でも下位に並びます。2023年度の男子の平均身長を小5と高2で比べ、両者の相関と順位の食い違いから、沖縄県の位置を読み解きます。
 slug: average-height-primary-school-fifth-grade-male-vs-avg
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

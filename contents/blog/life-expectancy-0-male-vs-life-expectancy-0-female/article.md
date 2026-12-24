@@ -3,8 +3,8 @@ title: 男性が長生きの県は、女性も長生きか？
 seoTitle: "平均余命（0歳時点・男女別）の都道府県ランキングと相関"
 description: 男性は最大3.46年、女性は最大1.96年という都道府県の開きは、何を映しているのでしょうか。2020年の男女別の平均余命を比べ、県ごとの違いと男女の値の相関を読み解きます。
 slug: life-expectancy-0-male-vs-life-expectancy-0-female
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

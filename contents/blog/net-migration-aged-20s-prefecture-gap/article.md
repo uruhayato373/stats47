@@ -3,8 +3,8 @@ title: 20代の転出超過が多いのはどの県か
 seoTitle: "転入超過数(20〜29歳)の都道府県ランキング【2025年】住民基本台帳人口移動報告"
 description: 20代の移動は東京都に大きく偏り、41道府県で転出が転入を上回っています。2025年の都道府県別の転入超過数から、転出超過が大きい県と、その背景の仮説を読み解きます。
 slug: net-migration-aged-20s-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

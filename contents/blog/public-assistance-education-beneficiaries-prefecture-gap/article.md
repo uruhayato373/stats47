@@ -3,8 +3,8 @@ title: 教育扶助を受ける子どもが多い県はどこか
 seoTitle: "生活保護教育扶助人員の都道府県ランキング【2023年度】"
 description: 北海道と大阪府が0.01人差で並び、最下位の富山県とは11.50倍の開きがあります。生活保護教育扶助人員の都道府県差を、上位と下位の地域の偏りから読み解きます。
 slug: public-assistance-education-beneficiaries-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

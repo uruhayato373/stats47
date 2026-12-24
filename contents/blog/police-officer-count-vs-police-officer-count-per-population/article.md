@@ -3,8 +3,8 @@ title: 警察官が多い県は、人口あたりでも多いか？
 seoTitle: "警察官数の都道府県比較と人口千人当たりの違い(2024年)"
 description: 警察官数で1位の東京都と最下位の鳥取県には35.90倍の開きがあります。この記事は、人数の多さと人口千人当たりの多さがどこまで重なるのかを、2024年の都道府県データで確かめます。
 slug: police-officer-count-vs-police-officer-count-per-population
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

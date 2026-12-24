@@ -3,8 +3,8 @@ title: 家が広い県ほど、子どもは多いか？
 seoTitle: "持ち家住宅の延べ面積と合計特殊出生率の関係を47都道府県で比較"
 description: 家が広い県ほど子どもは多いのか。持ち家住宅の延べ面積と合計特殊出生率を47都道府県で突き合わせ、相関の弱さと、考えられる背景の仮説を整理します。
 slug: floor-area-per-dwelling-owner-vs-total-fertility-rate
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

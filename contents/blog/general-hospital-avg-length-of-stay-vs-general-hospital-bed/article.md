@@ -3,8 +3,8 @@ title: 病床が多い県ほど、入院は長いか？
 seoTitle: "一般病院平均在院日数と一般病院病床数の関係【2023年】都道府県ランキング"
 description: 入院が最も長い県は、人口当たりの病床も突出して多いのでしょうか。一般病院の平均在院日数と病床数を47都道府県で比べ、相関の強さと県ごとのずれ、因果と読み違えない注意点を整理します。
 slug: general-hospital-avg-length-of-stay-vs-general-hospital-bed
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 
