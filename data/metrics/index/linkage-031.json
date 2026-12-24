@@ -2,6 +2,470 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "maximum-snow-depth",
+      "pageId": "ranking:maximum-snow-depth",
+      "title": "最深積雪",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B4110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B4110"
+        },
+        "derived": false,
+        "configHash": "4b579dcde84d6e02"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:precipitation-snow-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:maximum-snow-depth",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:climate",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "climate"
+      ]
+    },
+    {
+      "metricKey": "maximum-temperature",
+      "pageId": "ranking:maximum-temperature",
+      "title": "最高気温",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B4102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B4102"
+        },
+        "derived": false,
+        "configHash": "7192e85c2d860d07"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:climate",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:extreme-heat-days-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:livable-prefecture-composite-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:maximum-temperature",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:climate",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "climate"
+      ]
+    },
+    {
       "metricKey": "mayonnaise-consumption-expenditure",
       "pageId": "ranking:mayonnaise-consumption-expenditure",
       "title": "マヨネーズ・マヨネーズ風調味料消費支出額",
@@ -9676,104 +10140,6 @@
         },
         {
           "pageId": "ranking:mining-private-employees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "mining-private-establishments",
-      "pageId": "ranking:mining-private-establishments",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210835"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C210835"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210835"
-        },
-        "derived": false,
-        "configHash": "80e74852a7139c85"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:mining-private-establishments",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:business-demography",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:mining-private-establishments",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "mining-private-net-value-added",
-      "pageId": "ranking:mining-private-net-value-added",
-      "title": "業種別の純付加価値額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C620105"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C620105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C620105"
-        },
-        "derived": false,
-        "configHash": "1c7463119d40459a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:mining-private-net-value-added",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:mining-private-net-value-added",
           "kind": "ranking"
         }
       ],

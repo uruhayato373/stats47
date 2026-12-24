@@ -1896,10 +1896,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002009172.xlsx"
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx"
         },
         "fetcherKey": "manual",
-        "configHash": "ce913c751bc59bcc"
+        "configHash": "8764a85ab5376c81"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2108,6 +2108,30 @@
       "themes": [
         "tourism"
       ]
+    },
+    {
+      "metricKey": "domestic-travel-spending-per-visitor-by-destination",
+      "pageId": null,
+      "title": "日本人旅行者1人の県内消費額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8764a85ab5376c81"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-travel-spending-per-visitor-by-destination",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "domestic-violence-consultations",
@@ -6758,53 +6782,6 @@
       "consumers": [
         {
           "pageId": "ranking:dwellings-repair-needed-ratio-under-10pct",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "dwellings-tatami-12-18",
-      "pageId": "ranking:dwellings-tatami-12-18",
-      "title": "居住室の畳数別住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2103"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2103"
-        },
-        "derived": false,
-        "configHash": "168bf25b90ca4edc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:dwellings-tatami-12-18",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:dwellings-tatami-12-18",
           "kind": "ranking"
         }
       ],

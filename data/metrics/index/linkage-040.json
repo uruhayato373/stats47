@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physically-disabled-children-day-facility-count",
+      "pageId": "ranking:physically-disabled-children-day-facility-count",
+      "title": "肢体不自由児通園施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J252508"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J252508"
+        },
+        "derived": false,
+        "configHash": "8a52baf414cb4f7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-children-day-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physically-disabled-children-facility-count",
+      "pageId": "ranking:physically-disabled-children-facility-count",
+      "title": "肢体不自由児施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J252507"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J252507"
+        },
+        "derived": false,
+        "configHash": "66a3961b5ef32d68"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-children-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physically-disabled-job-placement-count",
       "pageId": "ranking:physically-disabled-job-placement-count",
       "title": "身体障害者就職件数",
@@ -6610,76 +6680,6 @@
       "consumers": [
         {
           "pageId": "ranking:population-age-25-29",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-30-34",
-      "pageId": "ranking:population-age-30-34",
-      "title": "30～34歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1207"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1207"
-        },
-        "derived": false,
-        "configHash": "10cce4df0fa7abd4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-30-34",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-35-39",
-      "pageId": "ranking:population-age-35-39",
-      "title": "35～39歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1208"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1208"
-        },
-        "derived": false,
-        "configHash": "0dd164a01f1cfa1b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-35-39",
           "kind": "ranking"
         }
       ],

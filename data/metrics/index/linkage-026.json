@@ -2,6 +2,81 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "intellectual-disability-rehabilitation-center-cases-per-100k",
+      "pageId": null,
+      "title": "知的障害者更生相談所取扱実人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J05207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J05207"
+        },
+        "derived": false,
+        "configHash": "4a2ba13c0d876a97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intellectual-disability-rehabilitation-center-cases-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intellectual-disability-support-facility-capacity",
+      "pageId": "ranking:intellectual-disability-support-facility-capacity",
+      "title": "知的障害者援護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2702"
+        },
+        "derived": false,
+        "configHash": "b72cc5631f973a7c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:intellectual-disability-support-facility-capacity",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:intellectual-disability-support-facility-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "intellectual-disability-support-facility-capacity-per-100k",
       "pageId": null,
       "title": "知的障害者援護施設定員数",
@@ -6940,76 +7015,6 @@
       "consumers": [
         {
           "pageId": "ranking:junior-college-graduates",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-graduates-advancing",
-      "pageId": "ranking:junior-college-graduates-advancing",
-      "title": "短期大学卒業者のうち進学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E650110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E650110"
-        },
-        "derived": false,
-        "configHash": "6402abc47f0ff04f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-graduates-advancing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-graduates-employed",
-      "pageId": "ranking:junior-college-graduates-employed",
-      "title": "短期大学卒業者のうち就職者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E650120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E650120"
-        },
-        "derived": false,
-        "configHash": "7dbe1c1d39a8f69e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-graduates-employed",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-hospital-count-psychosomatic-medicine",
+      "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
+      "title": "診療科目別一般病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530109"
+        },
+        "derived": false,
+        "configHash": "b0e5d4959d879e7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-hospital-count-public-interest-medical-institutions",
       "pageId": "ranking:general-hospital-count-public-interest-medical-institutions",
       "title": "一般病院数",
@@ -6722,51 +6757,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "green-pepper-consumption-expenditure",
-      "pageId": "ranking:green-pepper-consumption-expenditure",
-      "title": "ピーマン消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010513060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010513060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "a86c48086f83a813"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:saitama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:shiga-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:green-pepper-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

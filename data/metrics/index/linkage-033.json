@@ -2,6 +2,74 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "national-health-insurance-consultation-rate",
+      "pageId": "ranking:national-health-insurance-consultation-rate",
+      "title": "国民健康保険被保険者受診率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4106"
+        },
+        "derived": false,
+        "configHash": "1e048af37a4228a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:national-health-insurance-consultation-rate",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:national-health-insurance-consultation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-health-insurance-enrollees-per-1000",
+      "pageId": "ranking:national-health-insurance-enrollees-per-1000",
+      "title": "国民健康保険被保険者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I15101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I15101"
+        },
+        "derived": false,
+        "configHash": "e2bf0707665073d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-enrollees-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-medical-cost-count-treatment",
       "pageId": "ranking:national-health-insurance-medical-cost-count-treatment",
       "title": "国民健康保険医療費件数",
@@ -8141,70 +8209,6 @@
       "consumers": [
         {
           "pageId": "ranking:never-married-population-female-age-70-74",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-female-age-75-79",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601132"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601132"
-        },
-        "derived": false,
-        "configHash": "5fd27e190fc868f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-female-age-75-79",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-female-age-80-84",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601142"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601142"
-        },
-        "derived": false,
-        "configHash": "6a09a780d6e125fb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-female-age-80-84",
           "kind": "ranking"
         }
       ],

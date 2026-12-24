@@ -2,6 +2,70 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "never-married-population-female-age-75-79",
+      "pageId": null,
+      "title": "未婚人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1601132"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1601132"
+        },
+        "derived": false,
+        "configHash": "5fd27e190fc868f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:never-married-population-female-age-75-79",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "never-married-population-female-age-80-84",
+      "pageId": null,
+      "title": "未婚人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A1601142"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A1601142"
+        },
+        "derived": false,
+        "configHash": "6a09a780d6e125fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:never-married-population-female-age-80-84",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "never-married-population-female-age-85plus",
       "pageId": null,
       "title": "未婚人口",
@@ -7421,488 +7485,6 @@
       ],
       "themes": [
         "business-demography"
-      ]
-    },
-    {
-      "metricKey": "nonprimary-enterprises-under5-employees",
-      "pageId": "ranking:nonprimary-enterprises-under5-employees",
-      "title": "常用雇用者0〜4人企業の従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004006264",
-          "filters": {
-            "cdTab": "211-2021",
-            "cdCat01": "CR",
-            "cdCat02": "01"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004006264",
-          "cdCat01": "CR",
-          "cdCat02": "01",
-          "cdTab": "211-2021"
-        },
-        "ops": {
-          "axisSum": {
-            "axis": "cat03",
-            "codes": [
-              "11",
-              "2"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "ad79fe5d9b5d067e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:business-demography",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:nonprimary-enterprises-under5-employees",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:business-demography",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "business-demography"
-      ]
-    },
-    {
-      "metricKey": "nonregular-continuation-wish-rate",
-      "pageId": "ranking:nonregular-continuation-wish-rate",
-      "title": "非正規雇用者の継続就業希望割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008518",
-          "filters": {
-            "cdTab": "001-2022",
-            "cdCat01": "0",
-            "cdCat02": "00",
-            "cdCat04": "222"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008518",
-          "cdCat01": "0",
-          "cdCat02": "00",
-          "cdCat04": "222",
-          "cdTab": "001-2022"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat03",
-            "numeratorCodes": [
-              "1"
-            ],
-            "denominatorCodes": [
-              "0"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "07d75b540ebf78cf"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:nonregular-continuation-wish-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:labor-mobility",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "labor-mobility"
       ]
     }
   ]

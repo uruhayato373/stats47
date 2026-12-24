@@ -2,6 +2,48 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "habitable-area",
+      "pageId": "ranking:habitable-area",
+      "title": "可住地面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B1103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B1103"
+        },
+        "derived": false,
+        "configHash": "e13ceec21f497971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:habitable-area",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:land-property-market",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:habitable-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "habitable-area-ratio",
       "pageId": "ranking:habitable-area-ratio",
       "title": "可住地面積割合",
@@ -12185,41 +12227,6 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-graduates-advancing-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "high-school-graduates-advancing-to-junior-college",
-      "pageId": "ranking:high-school-graduates-advancing-to-junior-college",
-      "title": "高等学校卒業者のうち短期大学進学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E460210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E460210"
-        },
-        "derived": false,
-        "configHash": "2486a632f0b801e5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-graduates-advancing-to-junior-college",
           "kind": "ranking"
         }
       ],

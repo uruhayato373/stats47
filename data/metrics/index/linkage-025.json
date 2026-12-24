@@ -2,6 +2,53 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "housing-expense-municipal",
+      "pageId": "ranking:housing-expense-municipal",
+      "title": "住宅費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3203086"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D3203086"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3203086"
+        },
+        "derived": false,
+        "configHash": "5860c5d544799224"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:housing-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:housing-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-expenses-prefecture",
       "pageId": "ranking:housing-expenses-prefecture",
       "title": "住宅費",
@@ -2346,10 +2393,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/001992606.xlsx"
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002020056.xlsx"
         },
         "fetcherKey": "manual",
-        "configHash": "1e2e8613037ce3a2"
+        "configHash": "96c9360b915507de"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2560,6 +2607,30 @@
       ]
     },
     {
+      "metricKey": "inbound-travel-spending-per-visitor-by-destination",
+      "pageId": null,
+      "title": "訪日外国人1人の県内消費額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002020056.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96c9360b915507de"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inbound-travel-spending-per-visitor-by-destination",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "inbound-visit-sample-by-destination",
       "pageId": "ranking:inbound-visit-sample-by-destination",
       "title": "訪日外国人の県別訪問回答数",
@@ -2568,10 +2639,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/001992606.xlsx"
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002020056.xlsx"
         },
         "fetcherKey": "manual",
-        "configHash": "1e2e8613037ce3a2"
+        "configHash": "96c9360b915507de"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2786,10 +2857,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/001992606.xlsx"
+          "sourceUrl": "https://www.mlit.go.jp/kankocho/content/002020056.xlsx"
         },
         "fetcherKey": "manual",
-        "configHash": "1e2e8613037ce3a2"
+        "configHash": "96c9360b915507de"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10350,81 +10421,6 @@
       "consumers": [
         {
           "pageId": "ranking:intellectual-disability-rehabilitation-center-cases",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "intellectual-disability-rehabilitation-center-cases-per-100k",
-      "pageId": null,
-      "title": "知的障害者更生相談所取扱実人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J05207"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J05207"
-        },
-        "derived": false,
-        "configHash": "4a2ba13c0d876a97"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:intellectual-disability-rehabilitation-center-cases-per-100k",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "intellectual-disability-support-facility-capacity",
-      "pageId": "ranking:intellectual-disability-support-facility-capacity",
-      "title": "知的障害者援護施設定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2702"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2702"
-        },
-        "derived": false,
-        "configHash": "b72cc5631f973a7c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:intellectual-disability-support-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:intellectual-disability-support-facility-capacity",
           "kind": "ranking"
         }
       ],
