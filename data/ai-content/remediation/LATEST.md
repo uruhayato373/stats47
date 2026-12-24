@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:15:57.637Z
+- 生成: 2026-12-24T12:20:36.562Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5356 件 (91.9% / impressions 計 198505)
-- ⏳ needs-regen: 475 件 (impressions 計 44)
-  - 内訳: missing 472 / stale-year 3
+- ✅ done: 5396 件 (92.5% / impressions 計 198505)
+- ⏳ needs-regen: 435 件 (impressions 計 44)
+  - 内訳: missing 432 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **35.1 件/日** (2026-07-30 からの平均)
-- 残り 475 件 → **完了見込み 約 14 日**
+- 消化ペース: **35.4 件/日** (2026-07-30 からの平均)
+- 残り 435 件 → **完了見込み 約 13 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-60plus-households-mainly-other-income | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-60plus-households-mainly-pension | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-60plus-households-mainly-remittances | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-60plus-households-mainly-sideline-income | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-60plus-households-mainly-wages | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-65plus-households-mainly-agricultural-income | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-65plus-households-mainly-non-agricultural-business-income | 0 |
-| Thu, 24 Dec 2026 12:13:42 GMT | single-elderly-65plus-households-mainly-other-income | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | shopping-avg-time-male-employed | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | short-stay-recuperation-office-count-medical-facility | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | short-stay-recuperation-users-geriatric-health-facility | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | short-stay-recuperation-users-medical-facility | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | side-job-workers-commercial-farms | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | side-job-workers-mainly-seasonal-work-commercial-farms | 0 |
-| Thu, 24 Dec 2026 12:13:41 GMT | side-job-workers-mainly-self-employed-commercial-farms | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | sleep-avg-time-female-employed | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | sleep-under-6hours-rate-12plus | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | small-scale-nursery-count | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | smartphone-ownership-two-or-more-person-households | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | smoking-cessation-outpatient-hospital-count | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | smoking-rate-20plus | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | social-education-staff-full-time | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | social-education-staff | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | social-education-supervisors-full-time | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | social-education-supervisors | 0 |
+| Thu, 24 Dec 2026 12:18:39 GMT | social-sports-staff-full-time | 0 |
+| Thu, 24 Dec 2026 12:18:38 GMT | single-mother-households-not-in-labor-force | 0 |
+| Thu, 24 Dec 2026 12:18:38 GMT | single-mother-households-unemployed | 0 |
+| Thu, 24 Dec 2026 12:18:38 GMT | site-area-per-dwelling-detached-owner-occupied | 0 |
+| Thu, 24 Dec 2026 12:18:38 GMT | site-area-per-dwelling-detached | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

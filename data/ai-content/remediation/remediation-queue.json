@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:15:57.637Z",
+  "generatedAt": "2026-12-24T12:20:36.562Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5356,
-    "needsRegen": 475,
+    "done": 5396,
+    "needsRegen": 435,
     "needsByReason": {
-      "missing": 472,
+      "missing": 432,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -75665,160 +75665,216 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:11:49.548Z"
     },
     {
       "rankingKey": "single-elderly-65plus-households-mainly-remittances",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:11:49.921Z"
     },
     {
       "rankingKey": "single-elderly-65plus-households-mainly-sideline-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:12:02.715Z"
     },
     {
       "rankingKey": "single-elderly-65plus-households-mainly-wages",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:11:50.119Z"
     },
     {
       "rankingKey": "single-father-households-age-15-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:11:49.868Z"
     },
     {
       "rankingKey": "single-father-households-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:11:49.346Z"
     },
     {
       "rankingKey": "single-father-households-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:12:24.798Z"
     },
     {
       "rankingKey": "single-father-households-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:36 GMT",
+      "updatedAt": "2026-12-24T12:12:23.205Z"
     },
     {
       "rankingKey": "single-father-households-age-55plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:12:23.700Z"
     },
     {
       "rankingKey": "single-household-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:12:23.149Z"
     },
     {
       "rankingKey": "single-households-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:12:24.385Z"
     },
     {
       "rankingKey": "single-mother-households-age-15-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:12:43.536Z"
     },
     {
       "rankingKey": "single-mother-households-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:13:03.341Z"
     },
     {
       "rankingKey": "single-mother-households-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:13:03.922Z"
     },
     {
       "rankingKey": "single-mother-households-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:13:20.591Z"
     },
     {
       "rankingKey": "single-mother-households-age-55plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:37 GMT",
+      "updatedAt": "2026-12-24T12:13:03.538Z"
     },
     {
       "rankingKey": "single-mother-households-income-300to399",
@@ -75840,60 +75896,86 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:16.225Z"
     },
     {
       "rankingKey": "single-mother-households-unemployed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:04.205Z"
     },
     {
       "rankingKey": "site-area-per-dwelling-detached-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:40.900Z"
     },
     {
       "rankingKey": "site-area-per-dwelling-detached",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:41.471Z"
     },
     {
       "rankingKey": "site-area-per-dwelling-row-house-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:41.446Z"
     },
     {
       "rankingKey": "site-area-per-dwelling-row-house",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:40.663Z"
     },
     {
       "rankingKey": "site-area-per-dwelling",
@@ -75912,20 +75994,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:54.615Z"
     },
     {
       "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:13:50.638Z"
     },
     {
       "rankingKey": "skin-medicine-consumption-expenditure",
@@ -75948,110 +76038,146 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:17.589Z"
     },
     {
       "rankingKey": "sleep-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:14:16.826Z"
     },
     {
       "rankingKey": "sleep-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:14:16.775Z"
     },
     {
       "rankingKey": "sleep-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:14:15.501Z"
     },
     {
       "rankingKey": "sleep-under-6hours-rate-12plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:18.844Z"
     },
     {
       "rankingKey": "small-scale-nursery-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:16.292Z"
     },
     {
       "rankingKey": "small-scale-nursery-enrolled-children",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:14:42.069Z"
     },
     {
       "rankingKey": "small-waterworks-served-population",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:38 GMT",
+      "updatedAt": "2026-12-24T12:14:40.726Z"
     },
     {
       "rankingKey": "smartphone-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:39.724Z"
     },
     {
       "rankingKey": "smoking-cessation-outpatient-hospital-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:41.634Z"
     },
     {
       "rankingKey": "smoking-rate-20plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:41.987Z"
     },
     {
       "rankingKey": "snow-pea-harvest-volume",
@@ -76078,50 +76204,74 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:14:40.380Z"
     },
     {
       "rankingKey": "social-education-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:15:04.929Z"
     },
     {
       "rankingKey": "social-education-supervisors-full-time",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:15:05.665Z"
     },
     {
       "rankingKey": "social-education-supervisors",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:15:05.145Z"
     },
     {
       "rankingKey": "social-sports-staff-full-time",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:18:39 GMT",
+      "updatedAt": "2026-12-24T12:15:19.206Z"
     },
     {
       "rankingKey": "social-sports-staff",
