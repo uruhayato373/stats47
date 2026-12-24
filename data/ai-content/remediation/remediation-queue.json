@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:41:32.366Z",
+  "generatedAt": "2026-12-24T09:47:07.357Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4362,
-    "needsRegen": 1431,
+    "done": 4402,
+    "needsRegen": 1391,
     "needsByReason": {
-      "missing": 1426,
+      "missing": 1386,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -58524,190 +58524,265 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:04.589Z"
     },
     {
       "rankingKey": "junior-college-graduates",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:03.217Z"
     },
     {
       "rankingKey": "junior-college-students-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:14.459Z"
     },
     {
       "rankingKey": "junior-college-students-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:03.286Z"
     },
     {
       "rankingKey": "junior-college-students-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:02.980Z"
     },
     {
       "rankingKey": "junior-college-students-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:17.515Z"
     },
     {
       "rankingKey": "junior-college-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:39.958Z"
     },
     {
       "rankingKey": "junior-college-teachers-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:37:37.256Z"
     },
     {
       "rankingKey": "junior-college-teachers-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:37:54.383Z"
     },
     {
       "rankingKey": "junior-college-teachers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:53.685Z"
     },
     {
       "rankingKey": "junior-high-school-advancement-rate-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:40.801Z"
     },
     {
       "rankingKey": "junior-high-school-advancement-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:11 GMT",
+      "updatedAt": "2026-12-24T09:37:38.684Z"
     },
     {
       "rankingKey": "junior-high-school-classes-multi-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:27.716Z"
     },
     {
       "rankingKey": "junior-high-school-classes-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:14.952Z"
     },
     {
       "rankingKey": "junior-high-school-classes-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:14.453Z"
     },
     {
       "rankingKey": "junior-high-school-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:14.710Z"
     },
     {
       "rankingKey": "junior-high-school-classes-single-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:38:14.705Z"
     },
     {
       "rankingKey": "junior-high-school-classes-special-needs-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:38:14.192Z"
     },
     {
       "rankingKey": "junior-high-school-count-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:49.200Z"
     },
     {
       "rankingKey": "junior-high-school-count-per-100k-12-14",
@@ -58726,30 +58801,43 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:48.856Z"
     },
     {
       "rankingKey": "junior-high-school-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:47.275Z"
     },
     {
       "rankingKey": "junior-high-school-deferred-schooling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:38:49.663Z"
     },
     {
       "rankingKey": "junior-high-school-education-cost-per-student",
@@ -58768,100 +58856,139 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:39:05.293Z"
     },
     {
       "rankingKey": "junior-high-school-graduate-count-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:38:49.479Z"
     },
     {
       "rankingKey": "junior-high-school-graduate-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:39:26.913Z"
     },
     {
       "rankingKey": "junior-high-school-graduate-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:12 GMT",
+      "updatedAt": "2026-12-24T09:39:27.252Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-advancing-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:39:27.758Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-advancing-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:39:44.219Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-advancing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:39:27.899Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:39:28.393Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-entering-vocational-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:13 GMT",
+      "updatedAt": "2026-12-24T09:40:04.601Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-wishing-to-advance",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:04.273Z"
     },
     {
       "rankingKey": "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
@@ -58880,40 +59007,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:03.752Z"
     },
     {
       "rankingKey": "junior-high-school-long-term-absence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:05.292Z"
     },
     {
       "rankingKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:15 GMT",
+      "updatedAt": "2026-12-24T09:40:04.830Z"
     },
     {
       "rankingKey": "junior-high-school-returnee-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:33.055Z"
     },
     {
       "rankingKey": "junior-high-school-students-bullying-disapproval-rate",
@@ -58948,30 +59094,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:41:19.506Z"
     },
     {
       "rankingKey": "junior-high-school-students-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:51.372Z"
     },
     {
       "rankingKey": "junior-high-school-students-multi-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:52.763Z"
     },
     {
       "rankingKey": "junior-high-school-students-per-teacher",
@@ -58990,10 +59145,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
+      "updatedAt": "2026-12-24T09:40:52.496Z"
     },
     {
       "rankingKey": "junior-high-school-students-single-grade-public",
