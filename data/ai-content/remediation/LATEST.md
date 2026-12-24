@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:44:50.480Z
+- 生成: 2026-12-24T09:03:41.497Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4045 件 (69.4% / impressions 計 198505)
-- ⏳ needs-regen: 1748 件 (impressions 計 44)
-  - 内訳: missing 1743 / stale-year 5
+- ✅ done: 4084 件 (70.0% / impressions 計 198505)
+- ⏳ needs-regen: 1709 件 (impressions 計 44)
+  - 内訳: missing 1704 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **26.2 件/日** (2026-07-30 からの平均)
-- 残り 1748 件 → **完了見込み 約 67 日**
+- 消化ペース: **26.4 件/日** (2026-07-30 からの平均)
+- 残り 1709 件 → **完了見込み 約 65 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:42:38 GMT | general-hospital-dentist-count-fulltime | 0 |
-| Thu, 24 Dec 2026 08:42:38 GMT | general-hospital-full-time-doctors-per-100-beds | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-rehabilitation | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-respiratory | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-rheumatology | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-surgery | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-venereology | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-dentists-full-time-hospital-report | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-inpatients-per-doctor-per-day | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-inpatients-per-nurse-per-day | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurse-count | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurses-hospital-report | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurses-per-100-beds | 0 |
-| Thu, 24 Dec 2026 08:42:36 GMT | general-hospital-count-pediatrics | 0 |
-| Thu, 24 Dec 2026 08:42:36 GMT | general-hospital-count-plastic-surgery | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-nominal-h17 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-nominal-h23 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-real-h17 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-real-h23 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-nominal-h17 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-nominal-h23 | 0 |
+| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-real-h17 | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | government-final-consumption-expenditure-real-h17 | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-amount-dependents | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-amount-insured | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-case-count-dependents | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-case-count-insured | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | grade-separated-crossing-count | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | greenhouse-gas-calculated-emissions-share | 0 |
+| Thu, 24 Dec 2026 09:01:44 GMT | greenhouse-gas-calculated-emissions | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

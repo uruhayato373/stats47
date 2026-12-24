@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T08:44:50.480Z",
+  "generatedAt": "2026-12-24T09:03:41.497Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4045,
-    "needsRegen": 1748,
+    "done": 4084,
+    "needsRegen": 1709,
     "needsByReason": {
-      "missing": 1743,
+      "missing": 1704,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -53059,80 +53059,109 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:40:45.512Z"
     },
     {
       "rankingKey": "general-hospital-pharmacist-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:40:43.467Z"
     },
     {
       "rankingKey": "general-hospital-physician-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:40:44.499Z"
     },
     {
       "rankingKey": "general-hospital-physicians-full-time-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:40:45.603Z"
     },
     {
       "rankingKey": "general-household-members-outside-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:39 GMT",
+      "updatedAt": "2026-12-24T08:40:43.310Z"
     },
     {
       "rankingKey": "general-households-outside-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:40:44.633Z"
     },
     {
       "rankingKey": "general-merchandise-retail-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:41:08.745Z"
     },
     {
       "rankingKey": "general-passport-issuance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:40 GMT",
+      "updatedAt": "2026-12-24T08:41:08.520Z"
     },
     {
       "rankingKey": "general-project-investment-agriculture-forestry-fisheries",
@@ -53264,30 +53293,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:08.173Z"
     },
     {
       "rankingKey": "general-ward-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:09.433Z"
     },
     {
       "rankingKey": "general-warehouse-annual-inbound",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:28.976Z"
     },
     {
       "rankingKey": "generic-drug-dispensing-share",
@@ -53308,70 +53347,101 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:09.180Z"
     },
     {
       "rankingKey": "geriatric-health-facility-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:52.529Z"
     },
     {
       "rankingKey": "geriatric-health-facility-physician-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:51.817Z"
     },
     {
       "rankingKey": "geriatric-health-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:42:08.546Z"
     },
     {
       "rankingKey": "geriatric-health-facility-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:41 GMT",
+      "updatedAt": "2026-12-24T08:41:52.248Z"
     },
     {
       "rankingKey": "golf-course-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:41:52.758Z"
     },
     {
       "rankingKey": "golf-driving-range-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:41:51.917Z"
     },
     {
       "rankingKey": "golf-driving-range-count-public",
@@ -53403,100 +53473,136 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:42:46.814Z"
     },
     {
       "rankingKey": "goods-services-net-exports-imports-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:42:31.488Z"
     },
     {
       "rankingKey": "government-final-consumption-expenditure-nominal-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:42:30.337Z"
     },
     {
       "rankingKey": "government-final-consumption-expenditure-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:43 GMT",
+      "updatedAt": "2026-12-24T08:42:31.049Z"
     },
     {
       "rankingKey": "government-final-consumption-expenditure-real-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:42:31.581Z"
     },
     {
       "rankingKey": "government-final-consumption-expenditure-real-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:42 GMT",
+      "updatedAt": "2026-12-24T08:43:24.953Z"
     },
     {
       "rankingKey": "government-managed-health-insurance-benefit-amount-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:43:23.274Z"
     },
     {
       "rankingKey": "government-managed-health-insurance-benefit-amount-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:43:41.880Z"
     },
     {
       "rankingKey": "government-managed-health-insurance-benefit-case-count-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:43:25.811Z"
     },
     {
       "rankingKey": "government-managed-health-insurance-benefit-case-count-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:43:25.052Z"
     },
     {
       "rankingKey": "govt-health-insurance-visit-expense-dependents-per-person",
@@ -53527,10 +53633,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:43:24.686Z"
     },
     {
       "rankingKey": "grade-separated-pedestrian-crossings-per-1000-km",
@@ -53569,100 +53680,138 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:44:19.858Z"
     },
     {
       "rankingKey": "greenhouse-gas-calculated-emissions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:44:04.640Z"
     },
     {
       "rankingKey": "greenway-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:44 GMT",
+      "updatedAt": "2026-12-24T08:44:18.988Z"
     },
     {
       "rankingKey": "gross-capital-formation-nominal-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:15.111Z"
     },
     {
       "rankingKey": "gross-capital-formation-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:03.317Z"
     },
     {
       "rankingKey": "gross-capital-formation-real-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:03.225Z"
     },
     {
       "rankingKey": "gross-capital-formation-real-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:45:13.531Z"
     },
     {
       "rankingKey": "gross-fixed-capital-formation-nominal-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:40.806Z"
     },
     {
       "rankingKey": "gross-fixed-capital-formation-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:41.998Z"
     },
     {
       "rankingKey": "gross-fixed-capital-formation-real-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:01:45 GMT",
+      "updatedAt": "2026-12-24T08:44:41.965Z"
     },
     {
       "rankingKey": "gross-fixed-capital-formation-real-h23",
