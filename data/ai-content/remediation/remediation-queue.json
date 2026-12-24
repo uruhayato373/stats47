@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:30:07.937Z",
+  "generatedAt": "2026-12-24T15:35:32.051Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -57169,11 +57169,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "pref-count"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:13:06 GMT",
-      "updatedAt": "2026-11-22T23:59:56.946Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:12 GMT",
+      "updatedAt": "2026-12-24T15:18:37.906Z"
     },
     {
       "rankingKey": "housing-worker-households",
@@ -57758,9 +57757,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:09 GMT",
-      "updatedAt": "2026-11-22T23:59:56.952Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:13 GMT",
+      "updatedAt": "2026-12-24T15:18:24.676Z"
     },
     {
       "rankingKey": "inpatients-per-nurse-per-day",
@@ -57770,9 +57772,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:09 GMT",
-      "updatedAt": "2026-11-22T23:59:56.952Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:13 GMT",
+      "updatedAt": "2026-12-24T15:18:47.384Z"
     },
     {
       "rankingKey": "inpatients-treated-outside-prefecture-rate",
@@ -57844,9 +57848,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:10 GMT",
-      "updatedAt": "2026-11-22T23:59:56.955Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:12 GMT",
+      "updatedAt": "2026-12-24T15:18:25.162Z"
     },
     {
       "rankingKey": "intellectual-disability-support-facility-staff-per-100k",
@@ -57856,9 +57862,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:11 GMT",
-      "updatedAt": "2026-11-22T23:59:56.956Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:12 GMT",
+      "updatedAt": "2026-12-24T15:18:25.496Z"
     },
     {
       "rankingKey": "intellectual-disability-teachers-public",
@@ -59031,9 +59039,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.966Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:13 GMT",
+      "updatedAt": "2026-12-24T15:18:38.177Z"
     },
     {
       "rankingKey": "junior-high-school-count-private",
@@ -59086,9 +59096,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.968Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:13 GMT",
+      "updatedAt": "2026-12-24T15:19:22.986Z"
     },
     {
       "rankingKey": "junior-high-school-exempted-from-schooling",
@@ -59238,8 +59250,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.968Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:13 GMT",
+      "updatedAt": "2026-12-24T15:19:09.359Z"
     },
     {
       "rankingKey": "junior-high-school-long-term-absence-school-refusal",
@@ -59367,9 +59379,13 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:16 GMT",
-      "updatedAt": "2026-11-22T23:59:56.969Z"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:06.813Z"
     },
     {
       "rankingKey": "junior-high-school-students-public",
@@ -59495,9 +59511,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:16 GMT",
-      "updatedAt": "2026-11-22T23:59:56.970Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:19:07.581Z"
     },
     {
       "rankingKey": "juvenile-criminal-arrest-person",
@@ -60603,9 +60621,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:22 GMT",
-      "updatedAt": "2026-11-22T23:59:56.990Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:07.949Z"
     },
     {
       "rankingKey": "long-term-care-medical-facility-count",
@@ -61288,8 +61308,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:24 GMT",
-      "updatedAt": "2026-11-22T23:59:56.994Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:07.966Z"
     },
     {
       "rankingKey": "male-parttime-wage-upto2019",
@@ -61943,9 +61963,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:27 GMT",
-      "updatedAt": "2026-11-22T23:59:57.002Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:44.276Z"
     },
     {
       "rankingKey": "maternity-facility-count",
@@ -62124,9 +62146,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.004Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:43.622Z"
     },
     {
       "rankingKey": "media-avg-time-unemployed-male",
@@ -62137,8 +62162,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.004Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:44.127Z"
     },
     {
       "rankingKey": "media-production-net-value-added",
@@ -62648,9 +62673,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:33 GMT",
-      "updatedAt": "2026-11-22T23:59:57.018Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:14 GMT",
+      "updatedAt": "2026-12-24T15:19:43.154Z"
     },
     {
       "rankingKey": "mobile-phone-phs-contract-count",
@@ -62717,9 +62745,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.020Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:19:43.384Z"
     },
     {
       "rankingKey": "monthly-average-actual-working-hours-male-pre2019",
@@ -62729,9 +62760,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.020Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:21:13.471Z"
     },
     {
       "rankingKey": "monthly-average-actual-working-hours-male",
@@ -62741,9 +62774,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.020Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:20:19.494Z"
     },
     {
       "rankingKey": "monthly-working-days-female",
@@ -63089,11 +63124,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Tue, 08 Dec 2026 03:53:20 GMT",
-      "updatedAt": "2026-12-08T03:21:27.501Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:20:42.865Z"
     },
     {
       "rankingKey": "national-assessment-junior-high-school-enjoyment-rate",
@@ -63104,10 +63138,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Tue, 08 Dec 2026 04:17:17 GMT",
-      "updatedAt": "2026-12-08T03:58:05.091Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:16 GMT",
+      "updatedAt": "2026-12-24T15:20:43.386Z"
     },
     {
       "rankingKey": "national-assessment-junior-high-self-esteem-rate",
@@ -63118,11 +63152,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Tue, 08 Dec 2026 03:53:20 GMT",
-      "updatedAt": "2026-12-08T03:23:20.619Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:20:43.270Z"
     },
     {
       "rankingKey": "national-health-insurance-benefit-count",
@@ -63743,9 +63776,13 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:41 GMT",
-      "updatedAt": "2026-11-22T23:59:57.034Z"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:15 GMT",
+      "updatedAt": "2026-12-24T15:20:42.951Z"
     },
     {
       "rankingKey": "neonatal-deaths",
@@ -65158,8 +65195,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:49 GMT",
-      "updatedAt": "2026-11-22T23:59:57.052Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:16 GMT",
+      "updatedAt": "2026-12-24T15:21:36.069Z"
     },
     {
       "rankingKey": "nursery-count-per-100k-0-5",
@@ -65169,9 +65206,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:49 GMT",
-      "updatedAt": "2026-11-22T23:59:57.052Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:16 GMT",
+      "updatedAt": "2026-12-24T15:21:35.556Z"
     },
     {
       "rankingKey": "nursery-enrolled-children",
@@ -65221,9 +65261,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:50 GMT",
-      "updatedAt": "2026-11-22T23:59:57.053Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:21:35.918Z"
     },
     {
       "rankingKey": "nurses-in-medical-facilities-per-100k",
@@ -65233,9 +65276,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:50 GMT",
-      "updatedAt": "2026-11-22T23:59:57.053Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:16 GMT",
+      "updatedAt": "2026-12-24T15:21:35.977Z"
     },
     {
       "rankingKey": "nursing-care-consumption-expenditure",
@@ -66700,9 +66746,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:06 GMT",
-      "updatedAt": "2026-11-22T23:59:57.091Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:13.728Z"
     },
     {
       "rankingKey": "outpatients-treated-outside-prefecture-rate",
@@ -66784,9 +66832,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:07 GMT",
-      "updatedAt": "2026-11-22T23:59:57.094Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:21:35.919Z"
     },
     {
       "rankingKey": "paid-nursing-home-staff",
@@ -67507,8 +67557,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:08 GMT",
-      "updatedAt": "2026-11-22T23:59:57.100Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:16 GMT",
+      "updatedAt": "2026-12-24T15:23:01.648Z"
     },
     {
       "rankingKey": "per-capita-inhabitant-tax-pref-municipal",
@@ -67788,10 +67838,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "length-short",
+        "length-short"
       ],
-      "lastModified": "Mon, 23 Nov 2026 01:52:33 GMT",
-      "updatedAt": "2026-11-22T23:59:57.108Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:34.034Z"
     },
     {
       "rankingKey": "personnel-expenses-prefecture",
@@ -67817,8 +67868,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:12 GMT",
-      "updatedAt": "2026-11-22T23:59:57.109Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:35.109Z"
     },
     {
       "rankingKey": "persons-on-public-assistance",
@@ -67867,9 +67918,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:13 GMT",
-      "updatedAt": "2026-11-22T23:59:57.110Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:49.461Z"
     },
     {
       "rankingKey": "pharmaceutical-sales-count-per-100km2",
@@ -67879,9 +67932,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:13 GMT",
-      "updatedAt": "2026-11-22T23:59:57.110Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:33.383Z"
     },
     {
       "rankingKey": "pharmacy-count-per-100km2",
@@ -67891,9 +67947,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:13 GMT",
-      "updatedAt": "2026-11-22T23:59:57.111Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:22:34.655Z"
     },
     {
       "rankingKey": "pharmacy-count",
@@ -68077,8 +68135,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:14 GMT",
-      "updatedAt": "2026-11-22T23:59:57.114Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:18 GMT",
+      "updatedAt": "2026-12-24T15:23:42.737Z"
     },
     {
       "rankingKey": "physical-disability-rehabilitation-facility-residents-per-100k",
@@ -68089,8 +68147,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:15 GMT",
-      "updatedAt": "2026-11-22T23:59:57.114Z"
+      "lastModified": "Thu, 24 Dec 2026 15:33:22 GMT",
+      "updatedAt": "2026-12-24T15:23:43.919Z"
     },
     {
       "rankingKey": "physical-disability-rehabilitation-facility-residents",
@@ -68597,9 +68655,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:18 GMT",
-      "updatedAt": "2026-11-22T23:59:57.121Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:23:24.149Z"
     },
     {
       "rankingKey": "population-15plus-employment-structure-survey-female",
@@ -70023,9 +70084,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:19 GMT",
-      "updatedAt": "2026-11-22T23:59:57.124Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:33:17 GMT",
+      "updatedAt": "2026-12-24T15:23:24.148Z"
     },
     {
       "rankingKey": "postal-life-insurance-in-force-amount",
