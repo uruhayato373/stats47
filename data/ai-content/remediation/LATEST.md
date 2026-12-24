@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:31:48.809Z
+- 生成: 2026-12-24T07:37:03.620Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3502 件 (60.1% / impressions 計 198505)
-- ⏳ needs-regen: 2291 件 (impressions 計 44)
-  - 内訳: missing 2285 / stale-year 6
+- ✅ done: 3542 件 (60.7% / impressions 計 198505)
+- ⏳ needs-regen: 2251 件 (impressions 計 44)
+  - 内訳: missing 2245 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **22.5 件/日** (2026-07-30 からの平均)
-- 残り 2291 件 → **完了見込み 約 102 日**
+- 消化ペース: **22.8 件/日** (2026-07-30 からの平均)
+- 残り 2251 件 → **完了見込み 約 99 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-facing-road-10m-plus | 0 |
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-nearest-elderly-day-service-1000-2000m | 0 |
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-nearest-elderly-day-service-2000m-plus | 0 |
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-nearest-elderly-day-service-250-500m | 0 |
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-nearest-elderly-day-service-500-1000m | 0 |
-| Thu, 24 Dec 2026 07:29:48 GMT | dwellings-nearest-elderly-day-service-under-250m | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-built-1960-or-earlier | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-built-2006-2008-sep | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-built-2011-2013-sep | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-by-repair-needed-ratio-ratio-10-20-under | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-facing-road-2-4m | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-facing-road-4-6m | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-facing-road-6-10m | 0 |
-| Thu, 24 Dec 2026 07:29:47 GMT | dwellings-facing-road-under-2m | 0 |
-| Thu, 24 Dec 2026 07:29:46 GMT | driver-license-holders-class1-ordinary-75plus | 0 |
+| Thu, 24 Dec 2026 07:34:59 GMT | education-expenditure-multi-person-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:34:59 GMT | education-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | dwellings-with-fire-suppression-non-wooden | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | earmarked-tax-municipal-tax | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | earmarked-tax-prefectural-tax | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | education-aid-recipients-elementary-junior-high | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | education-expenditure-multi-person-households-kakei | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | education-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 07:34:58 GMT | education-learning-support-private-employees | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-owner-occupied | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-rented | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-fire-suppression-wooden | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-flush-toilet | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden | 0 |
+| Thu, 24 Dec 2026 07:34:57 GMT | dwellings-with-seismic-retrofit-owner-occupied-non-wooden | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

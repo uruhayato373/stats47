@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:31:48.809Z",
+  "generatedAt": "2026-12-24T07:37:03.620Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3502,
-    "needsRegen": 2291,
+    "done": 3542,
+    "needsRegen": 2251,
     "needsByReason": {
-      "missing": 2285,
+      "missing": 2245,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -44210,340 +44210,482 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:27:57.066Z"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-1000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:27:58.938Z"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-200-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:27:57.456Z"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:27:58.430Z"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-under-100m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:27:58.021Z"
     },
     {
       "rankingKey": "dwellings-not-facing-road",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:27:58.105Z"
     },
     {
       "rankingKey": "dwellings-repair-needed-ratio-0pct",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:28:22.275Z"
     },
     {
       "rankingKey": "dwellings-repair-needed-ratio-20pct-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:53 GMT",
+      "updatedAt": "2026-12-24T07:28:21.704Z"
     },
     {
       "rankingKey": "dwellings-repair-needed-ratio-under-10pct",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:28:21.743Z"
     },
     {
       "rankingKey": "dwellings-tatami-24-30",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:28:41.320Z"
     },
     {
       "rankingKey": "dwellings-tatami-30-36",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:28:21.147Z"
     },
     {
       "rankingKey": "dwellings-with-bathroom",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:28:22.354Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-bathroom-heater-dryer",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:29:01.138Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-handrail",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:55 GMT",
+      "updatedAt": "2026-12-24T07:29:00.145Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-low-bathtub",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:28:59.835Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-step-free-interior",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:54 GMT",
+      "updatedAt": "2026-12-24T07:29:14.983Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:00.299Z"
     },
     {
       "rankingKey": "dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:01.299Z"
     },
     {
       "rankingKey": "dwellings-with-fire-detection-non-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:35.075Z"
     },
     {
       "rankingKey": "dwellings-with-fire-detection-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:33.994Z"
     },
     {
       "rankingKey": "dwellings-with-fire-detection-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:34.639Z"
     },
     {
       "rankingKey": "dwellings-with-fire-detection-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:29:33.453Z"
     },
     {
       "rankingKey": "dwellings-with-fire-detection",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:30:09.345Z"
     },
     {
       "rankingKey": "dwellings-with-fire-suppression-non-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:29:34.599Z"
     },
     {
       "rankingKey": "dwellings-with-fire-suppression-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:30:45.587Z"
     },
     {
       "rankingKey": "dwellings-with-fire-suppression-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:30:41.121Z"
     },
     {
       "rankingKey": "dwellings-with-fire-suppression-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:30:28.281Z"
     },
     {
       "rankingKey": "dwellings-with-fire-suppression",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:56 GMT",
+      "updatedAt": "2026-12-24T07:30:28.902Z"
     },
     {
       "rankingKey": "dwellings-with-flush-toilet",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:30:42.951Z"
     },
     {
       "rankingKey": "dwellings-with-seismic-retrofit-owner-occupied-fire-resistant-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:30:42.211Z"
     },
     {
       "rankingKey": "dwellings-with-seismic-retrofit-owner-occupied-non-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:31:07.769Z"
     },
     {
       "rankingKey": "dwellings-with-seismic-retrofit-owner-occupied-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:57 GMT",
+      "updatedAt": "2026-12-24T07:31:06.666Z"
     },
     {
       "rankingKey": "earmarked-tax-municipal-tax",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:31:21.683Z"
     },
     {
       "rankingKey": "earmarked-tax-prefectural-tax",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:31:06.068Z"
     },
     {
       "rankingKey": "earthquake-retrofit-housing",
@@ -44565,17 +44707,22 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "education-aid-recipients-elementary-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:31:06.171Z"
     },
     {
       "rankingKey": "education-department-staff",
@@ -44597,20 +44744,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:31:40.640Z"
     },
     {
       "rankingKey": "education-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:59 GMT",
+      "updatedAt": "2026-12-24T07:32:00.571Z"
     },
     {
       "rankingKey": "education-expenditure-ratio-pref-finance",
@@ -44629,30 +44782,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:32:31.719Z"
     },
     {
       "rankingKey": "education-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:59 GMT",
+      "updatedAt": "2026-12-24T07:32:15.495Z"
     },
     {
       "rankingKey": "education-learning-support-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:34:58 GMT",
+      "updatedAt": "2026-12-24T07:31:59.667Z"
     },
     {
       "rankingKey": "education-learning-support-private-net-value-added",
