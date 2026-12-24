@@ -669,7 +669,12 @@ async function processOne(
     if (opts.revisePublished) {
       const published = await fetchFromR2AsJson<AiContentSnapshotRow>(aiContentKeyPath(rankingKey));
       // 県別解説は生成しないので、検査にもかけない
-      const base = published && { ...published, prefectureCommentary: null };
+      const base = published && {
+        ...published,
+        prefectureCommentary: null,
+        // 古い版には FAQ を文字列でなくオブジェクトのまま持つものがある
+        faq: published.faq && typeof published.faq !== "string" ? JSON.stringify(published.faq) : published.faq,
+      };
       const issues = base ? claimIssuesOf(base, meta.input) : [];
       const gate = base ? await runAuditGate(base) : { ok: true };
       if (!base || (gate.ok && issues.length === 0)) {
