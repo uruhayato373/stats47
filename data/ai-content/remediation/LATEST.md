@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:21:53.763Z
+- 生成: 2026-12-24T07:26:53.119Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3427 件 (58.8% / impressions 計 198505)
-- ⏳ needs-regen: 2366 件 (impressions 計 44)
-  - 内訳: missing 2360 / stale-year 6
+- ✅ done: 3465 件 (59.4% / impressions 計 198505)
+- ⏳ needs-regen: 2328 件 (impressions 計 44)
+  - 内訳: missing 2322 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **22.0 件/日** (2026-07-30 からの平均)
-- 残り 2366 件 → **完了見込み 約 108 日**
+- 消化ペース: **22.2 件/日** (2026-07-30 からの平均)
+- 残り 2328 件 → **完了見込み 約 105 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 07:19:45 GMT | disabled-children-facility-staff-count-fulltime | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | disabled-job-placement-count | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | disaster-housing-loss-count | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | discharged-patients-general-hospital | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | discharged-patients-psychiatric-hospital | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | disposable-income-worker-households-national-household-survey | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | disposable-income-worker-households-national-survey | 0 |
-| Thu, 24 Dec 2026 07:19:45 GMT | district-park-count | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | departures-abroad-foreign | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | departures-abroad | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | deposit-withdrawals-worker-households | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | deposits-liquid-time-worker-households | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | deposits-multi-person-households | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | deposits-worker-households-household-survey | 0 |
-| Thu, 24 Dec 2026 07:19:44 GMT | deposits-worker-households-national-household-survey | 0 |
+| Thu, 24 Dec 2026 07:24:48 GMT | divorced-population-male-age-80-84 | 0 |
+| Thu, 24 Dec 2026 07:24:48 GMT | divorced-ratio-female-age-40-49 | 0 |
+| Thu, 24 Dec 2026 07:24:48 GMT | divorced-ratio-female-age-50-59 | 0 |
+| Thu, 24 Dec 2026 07:24:48 GMT | divorced-ratio-male-age-40-49 | 0 |
+| Thu, 24 Dec 2026 07:24:48 GMT | divorced-ratio-male-age-50-59 | 0 |
+| Thu, 24 Dec 2026 07:24:47 GMT | divorced-population-male-age-70-74 | 0 |
+| Thu, 24 Dec 2026 07:24:47 GMT | divorced-population-male-age-85plus | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-40-49 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-45-49 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-50-59 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-55-59 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-60-64 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-65-69 | 0 |
+| Thu, 24 Dec 2026 07:24:46 GMT | divorced-population-male-age-75-79 | 0 |
+| Thu, 24 Dec 2026 07:24:45 GMT | divorced-population-female-age-85plus | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

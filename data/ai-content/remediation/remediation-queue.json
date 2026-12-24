@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:21:53.763Z",
+  "generatedAt": "2026-12-24T07:26:53.119Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3427,
-    "needsRegen": 2366,
+    "done": 3465,
+    "needsRegen": 2328,
     "needsByReason": {
-      "missing": 2360,
+      "missing": 2322,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -42991,100 +42991,146 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:17:41.074Z"
     },
     {
       "rankingKey": "divorced-population-female-age-15-19",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:42 GMT",
+      "updatedAt": "2026-12-24T07:17:24.665Z"
     },
     {
       "rankingKey": "divorced-population-female-age-20-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:17:24.717Z"
     },
     {
       "rankingKey": "divorced-population-female-age-25-29",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:17:24.343Z"
     },
     {
       "rankingKey": "divorced-population-female-age-30-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:42 GMT",
+      "updatedAt": "2026-12-24T07:17:24.219Z"
     },
     {
       "rankingKey": "divorced-population-female-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:17:24.288Z"
     },
     {
       "rankingKey": "divorced-population-female-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:18:03.295Z"
     },
     {
       "rankingKey": "divorced-population-female-age-40-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:02.477Z"
     },
     {
       "rankingKey": "divorced-population-female-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:03.423Z"
     },
     {
       "rankingKey": "divorced-population-female-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:02.871Z"
     },
     {
       "rankingKey": "divorced-population-female-age-50-59",
@@ -43094,57 +43140,82 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "divorced-population-female-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:04.068Z"
     },
     {
       "rankingKey": "divorced-population-female-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:19:10.936Z"
     },
     {
       "rankingKey": "divorced-population-female-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:54.095Z"
     },
     {
       "rankingKey": "divorced-population-female-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:19:04.019Z"
     },
     {
       "rankingKey": "divorced-population-female-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:44 GMT",
+      "updatedAt": "2026-12-24T07:18:54.327Z"
     },
     {
       "rankingKey": "divorced-population-female-age-80-84",
@@ -43154,107 +43225,157 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "divorced-population-female-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:18:54.753Z"
     },
     {
       "rankingKey": "divorced-population-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:43 GMT",
+      "updatedAt": "2026-12-24T07:19:43.367Z"
     },
     {
       "rankingKey": "divorced-population-male-age-15-19",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:19:42.020Z"
     },
     {
       "rankingKey": "divorced-population-male-age-20-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:19:43.020Z"
     },
     {
       "rankingKey": "divorced-population-male-age-25-29",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:19:41.635Z"
     },
     {
       "rankingKey": "divorced-population-male-age-30-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:19:43.320Z"
     },
     {
       "rankingKey": "divorced-population-male-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:19:42.012Z"
     },
     {
       "rankingKey": "divorced-population-male-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:20:22.787Z"
     },
     {
       "rankingKey": "divorced-population-male-age-40-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:06.535Z"
     },
     {
       "rankingKey": "divorced-population-male-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:06.521Z"
     },
     {
       "rankingKey": "divorced-population-male-age-50-54",
@@ -43276,130 +43397,184 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:05.986Z"
     },
     {
       "rankingKey": "divorced-population-male-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:06.934Z"
     },
     {
       "rankingKey": "divorced-population-male-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:05.940Z"
     },
     {
       "rankingKey": "divorced-population-male-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:45.747Z"
     },
     {
       "rankingKey": "divorced-population-male-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:47 GMT",
+      "updatedAt": "2026-12-24T07:20:45.661Z"
     },
     {
       "rankingKey": "divorced-population-male-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:46 GMT",
+      "updatedAt": "2026-12-24T07:20:52.162Z"
     },
     {
       "rankingKey": "divorced-population-male-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:48 GMT",
+      "updatedAt": "2026-12-24T07:20:44.779Z"
     },
     {
       "rankingKey": "divorced-population-male-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:47 GMT",
+      "updatedAt": "2026-12-24T07:20:44.032Z"
     },
     {
       "rankingKey": "divorced-population-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:45 GMT",
+      "updatedAt": "2026-12-24T07:20:44.736Z"
     },
     {
       "rankingKey": "divorced-ratio-female-age-40-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:48 GMT",
+      "updatedAt": "2026-12-24T07:21:15.192Z"
     },
     {
       "rankingKey": "divorced-ratio-female-age-50-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:48 GMT",
+      "updatedAt": "2026-12-24T07:21:15.046Z"
     },
     {
       "rankingKey": "divorced-ratio-male-age-40-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:24:48 GMT",
+      "updatedAt": "2026-12-24T07:21:16.266Z"
     },
     {
       "rankingKey": "divorced-ratio-male-age-50-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:24:48 GMT",
+      "updatedAt": "2026-12-24T07:21:15.052Z"
     },
     {
       "rankingKey": "divorces-per-total-population",
@@ -43462,7 +43637,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "domestic-violence-consultations",
@@ -43472,7 +43647,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dried-shiitake-production",
@@ -43482,7 +43657,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "drinking-3plus-days-rate-20plus",
@@ -43492,7 +43667,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "drinking-water-quality-test-count",
@@ -43502,7 +43677,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "driver-license-holders-class1-large-75plus",
