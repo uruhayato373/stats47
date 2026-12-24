@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:31:32.347Z",
+  "generatedAt": "2026-12-24T16:37:57.813Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -30157,9 +30157,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.968Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:35:45 GMT",
+      "updatedAt": "2026-12-24T16:33:18.131Z"
     },
     {
       "rankingKey": "laundry-beauty-bath-industry-net-value-added",
@@ -62968,9 +62970,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.019Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:35:45 GMT",
+      "updatedAt": "2026-12-24T16:33:31.815Z"
     },
     {
       "rankingKey": "monthly-average-actual-working-hours-female",
