@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:06:05.895Z",
+  "generatedAt": "2026-12-24T15:11:47.324Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -68004,9 +68004,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:14 GMT",
-      "updatedAt": "2026-11-22T23:59:57.114Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:01:45.000Z"
     },
     {
       "rankingKey": "physical-disability-rehabilitation-facility-capacity",
@@ -68303,9 +68306,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:17 GMT",
-      "updatedAt": "2026-11-22T23:59:57.120Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:01:37.581Z"
     },
     {
       "rankingKey": "pollution-complaint-handled-count",
@@ -70014,9 +70019,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:20 GMT",
-      "updatedAt": "2026-11-22T23:59:57.125Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:01:44.923Z"
     },
     {
       "rankingKey": "postal-savings-balance",
@@ -70026,9 +70034,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:20 GMT",
-      "updatedAt": "2026-11-22T23:59:57.126Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:01:45.607Z"
     },
     {
       "rankingKey": "postnatal-health-guidance-count-health-center",
@@ -70770,9 +70780,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:24 GMT",
-      "updatedAt": "2026-11-22T23:59:57.131Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:01:44.762Z"
     },
     {
       "rankingKey": "private-auto-insurance-penetration-rate-person",
@@ -70782,9 +70795,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:24 GMT",
-      "updatedAt": "2026-11-22T23:59:57.131Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:01:46.243Z"
     },
     {
       "rankingKey": "private-auto-insurance-penetration-rate-vehicle",
@@ -70795,8 +70810,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:24 GMT",
-      "updatedAt": "2026-11-22T23:59:57.131Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:02:08.440Z"
     },
     {
       "rankingKey": "private-elementary-school-consumption-expenditure",
@@ -70922,9 +70937,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:25 GMT",
-      "updatedAt": "2026-11-22T23:59:57.134Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:19 GMT",
+      "updatedAt": "2026-12-24T15:02:18.015Z"
     },
     {
       "rankingKey": "private-life-insurance-contract-amount-per-household",
@@ -70934,9 +70951,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:25 GMT",
-      "updatedAt": "2026-11-22T23:59:57.134Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:27.764Z"
     },
     {
       "rankingKey": "private-life-insurance-contracts-per-1000",
@@ -71024,9 +71043,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:25 GMT",
-      "updatedAt": "2026-11-22T23:59:57.135Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:20.684Z"
     },
     {
       "rankingKey": "private-rent-consumption-expenditure",
@@ -71066,9 +71087,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:26 GMT",
-      "updatedAt": "2026-11-22T23:59:57.137Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:02.488Z"
     },
     {
       "rankingKey": "private-waterworks-served-population",
@@ -71888,9 +71911,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.141Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:02.693Z"
     },
     {
       "rankingKey": "public-assistance-housing-beneficiaries-per-1000",
@@ -72034,8 +72059,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.145Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:40.552Z"
     },
     {
       "rankingKey": "public-elementary-school-gymnasium-count",
@@ -72089,8 +72114,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.145Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:40.925Z"
     },
     {
       "rankingKey": "public-elementary-school-wooden-building-floor-area",
@@ -72115,8 +72140,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.146Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:20 GMT",
+      "updatedAt": "2026-12-24T15:02:54.164Z"
     },
     {
       "rankingKey": "public-gymnasium-count-per-million",
@@ -72220,9 +72245,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.149Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:21 GMT",
+      "updatedAt": "2026-12-24T15:02:56.075Z"
     },
     {
       "rankingKey": "public-high-school-student-ratio",
@@ -72232,9 +72259,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.149Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:02:41.092Z"
     },
     {
       "rankingKey": "public-junior-high-school-building-floor-area",
@@ -72258,9 +72287,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.149Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:30.592Z"
     },
     {
       "rankingKey": "public-junior-high-school-gymnasium-count",
@@ -72311,9 +72342,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.150Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:31.329Z"
     },
     {
       "rankingKey": "public-junior-high-school-wooden-building-floor-area",
@@ -72361,9 +72394,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.151Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:30.627Z"
     },
     {
       "rankingKey": "public-rent-consumption-expenditure",
@@ -72428,9 +72463,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.153Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:30.742Z"
     },
     {
       "rankingKey": "public-ur-corporation-rented-dwellings",
@@ -72455,8 +72492,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.153Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:30.446Z"
     },
     {
       "rankingKey": "pumpkin-harvest-volume",
@@ -72616,8 +72653,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:35 GMT",
-      "updatedAt": "2026-11-22T23:59:57.156Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:03:32.622Z"
     },
     {
       "rankingKey": "real-gross-prefectural-income-h17",
@@ -73013,9 +73050,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:37 GMT",
-      "updatedAt": "2026-11-22T23:59:57.160Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:04:25.045Z"
     },
     {
       "rankingKey": "regular-cash-salary-female",
@@ -73385,8 +73425,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:38 GMT",
-      "updatedAt": "2026-11-22T23:59:57.162Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:03:48.702Z"
     },
     {
       "rankingKey": "reserve-funds-prefecture",
@@ -73396,9 +73436,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:39 GMT",
-      "updatedAt": "2026-11-22T23:59:57.163Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:04:10.964Z"
     },
     {
       "rankingKey": "residence-20-years-plus-ratio",
@@ -73469,8 +73511,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:40 GMT",
-      "updatedAt": "2026-11-22T23:59:57.165Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:03:49.293Z"
     },
     {
       "rankingKey": "residential-area-ratio",
@@ -73480,9 +73522,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:40 GMT",
-      "updatedAt": "2026-11-22T23:59:57.166Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:03:49.656Z"
     },
     {
       "rankingKey": "residential-building-starts-concrete-block",
@@ -73732,9 +73776,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:43 GMT",
-      "updatedAt": "2026-11-22T23:59:57.171Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:04:22.299Z"
     },
     {
       "rankingKey": "road-traffic-act-violation-clearance-count",
@@ -73771,8 +73818,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:44 GMT",
-      "updatedAt": "2026-11-22T23:59:57.174Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:04:48.082Z"
     },
     {
       "rankingKey": "rooms-per-household-ordinary-households-in-non-dwelling-building",
@@ -74783,9 +74830,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:50 GMT",
-      "updatedAt": "2026-11-22T23:59:57.187Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:22 GMT",
+      "updatedAt": "2026-12-24T15:05:02.610Z"
     },
     {
       "rankingKey": "secondary-education-school-count",
@@ -75096,9 +75146,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:51 GMT",
-      "updatedAt": "2026-11-22T23:59:57.189Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:02.761Z"
     },
     {
       "rankingKey": "self-service-store-count-per-100k",
@@ -75258,8 +75310,8 @@
       "warns": [
         "causal-insights"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:14:51 GMT",
-      "updatedAt": "2026-11-22T23:59:57.190Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:04:48.555Z"
     },
     {
       "rankingKey": "senior-recreation-home-staff-per-100k-65plus",
@@ -75498,8 +75550,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:52 GMT",
-      "updatedAt": "2026-11-22T23:59:57.193Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:06.492Z"
     },
     {
       "rankingKey": "sewerage-penetration-rate-pre2011",
@@ -75509,9 +75561,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:52 GMT",
-      "updatedAt": "2026-11-22T23:59:57.193Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:04:47.758Z"
     },
     {
       "rankingKey": "sewerage-treatment-area-population",
@@ -75879,9 +75934,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:54 GMT",
-      "updatedAt": "2026-11-22T23:59:57.198Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:44.132Z"
     },
     {
       "rankingKey": "simple-life-insurance-contract-count-per-population",
@@ -76360,8 +76418,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:55 GMT",
-      "updatedAt": "2026-11-22T23:59:57.200Z"
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:28.791Z"
     },
     {
       "rankingKey": "sixth-industry-entities-farm-direct-sales-outlets",
@@ -76669,9 +76727,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:59 GMT",
-      "updatedAt": "2026-11-22T23:59:57.206Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:39.071Z"
     },
     {
       "rankingKey": "social-welfare-facility-count",
@@ -77162,9 +77223,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:00 GMT",
-      "updatedAt": "2026-11-22T23:59:57.210Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:09:23 GMT",
+      "updatedAt": "2026-12-24T15:05:40.492Z"
     },
     {
       "rankingKey": "specialized-school-count-per-100k",

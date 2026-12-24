@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T15:06:05.895Z
+- 生成: 2026-12-24T15:11:47.324Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-inhabitant-tax-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-sanitation-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-social-education-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-social-welfare-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-total-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-capita-welfare-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | per-child-student-special-support-school-expenditure-pref-municipal | 0 |
-| Thu, 24 Dec 2026 15:03:38 GMT | personnel-expenses-prefecture | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | new-graduate-starting-salary-university-male | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | new-owner-occupied-housing-ratio | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | new-rented-housing-ratio | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | non-agricultural-income-ratio | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | ordinary-construction-expenditure-ratio-pref-finance | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | part-time-employment-rate-regular | 0 |
-| Thu, 24 Dec 2026 15:03:37 GMT | per-capita-child-welfare-expenditure-under17-pref-municipal | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | rented-housing-ratio | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | reserve-funds-prefecture | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | residential-and-mixed-area-ratio | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | residential-area-ratio | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | road-bridge-expenses-prefecture | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | self-financing-ratio | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | senior-recreation-home-count-per-100k-65plus | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | sewerage-penetration-rate-2012on | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | sewerage-penetration-rate-pre2011 | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | simple-life-insurance-contract-amount-per-contract | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | site-area-per-dwelling | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | social-welfare-expenses-prefecture | 0 |
+| Thu, 24 Dec 2026 15:09:23 GMT | special-support-school-expenses-prefecture | 0 |
+| Thu, 24 Dec 2026 15:09:22 GMT | public-high-school-student-ratio | 0 |
+| Thu, 24 Dec 2026 15:09:22 GMT | public-junior-high-school-gym-installation-rate | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
