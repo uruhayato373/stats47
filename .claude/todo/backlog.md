@@ -762,6 +762,7 @@ updated: 2026-12-15
 - **[仮説]** 同時に 24 本がロックを取り合い、待ちの上限で諦めたプロセスが 1 で終わる。負荷の高い push 前の検査で落ちやすい。**検証**: 失敗したプロセスの stderr を残すよう `stdio` を変えて再現し、理由を読む。
 - **次**: 理由を確かめてから、ロックの待ち方 (record-backlog-outcome.mjs) かテストの並列数のどちらを直すかを決める。テストを消したり並列数を 1 にしたりして通すのは禁止 (同時書き込みで欠けないことを守るテストのため)。
 - **完了条件**: 単独で 20 回続けて通り、push の前の検査でも落ちない。
+- **観測 (2026-12-24)** push の前の検査で再発。stderr を残して単独で 6 回走らせ、2 回落ちた。どちらも `ledger.json.lock` を開くときの `EPERM: operation not permitted`。`packages/ops/src/management/file-lock.cjs` の `withFileLock` は `EEXIST` だけを待ちの対象にし、`EPERM` ではその場で終了する。次の案: Windows の `EPERM` も上限まで待つ対象にする。
 
 ### [NSM-REVENUE-INPUTS-01] 収益を日 × 商品の明細で持ち、土曜の週次レビューをスケジュール済みタスクで自動実行する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中] [期日:2026-12-26]
