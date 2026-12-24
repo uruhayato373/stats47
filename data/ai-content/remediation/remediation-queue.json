@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T08:39:22.658Z",
+  "generatedAt": "2026-12-24T08:44:50.480Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4005,
-    "needsRegen": 1788,
+    "done": 4045,
+    "needsRegen": 1748,
     "needsByReason": {
-      "missing": 1783,
+      "missing": 1743,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -52477,30 +52477,44 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:47.084Z"
     },
     {
       "rankingKey": "general-hospital-count-infectious-disease-medicine",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:20.636Z"
     },
     {
       "rankingKey": "general-hospital-count-internal-medicine",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:19.692Z"
     },
     {
       "rankingKey": "general-hospital-count-nephrology",
@@ -52522,140 +52536,189 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:19.648Z"
     },
     {
       "rankingKey": "general-hospital-count-neurology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:19.886Z"
     },
     {
       "rankingKey": "general-hospital-count-neurosurgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:35:19.399Z"
     },
     {
       "rankingKey": "general-hospital-count-obstetrics-gynecology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:36:04.143Z"
     },
     {
       "rankingKey": "general-hospital-count-obstetrics",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:34 GMT",
+      "updatedAt": "2026-12-24T08:36:22.516Z"
     },
     {
       "rankingKey": "general-hospital-count-ophthalmology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:20.880Z"
     },
     {
       "rankingKey": "general-hospital-count-oral-surgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:22.017Z"
     },
     {
       "rankingKey": "general-hospital-count-orthodontics",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:06.536Z"
     },
     {
       "rankingKey": "general-hospital-count-orthopedics",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:06.180Z"
     },
     {
       "rankingKey": "general-hospital-count-otolaryngology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:44.289Z"
     },
     {
       "rankingKey": "general-hospital-count-pathology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:57.412Z"
     },
     {
       "rankingKey": "general-hospital-count-pediatric-dentistry",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:43.892Z"
     },
     {
       "rankingKey": "general-hospital-count-pediatric-surgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:35 GMT",
+      "updatedAt": "2026-12-24T08:36:43.762Z"
     },
     {
       "rankingKey": "general-hospital-count-pediatrics",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:36:44.072Z"
     },
     {
       "rankingKey": "general-hospital-count-per-100k",
@@ -52674,230 +52737,322 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:36:43.354Z"
     },
     {
       "rankingKey": "general-hospital-count-proctology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:33.254Z"
     },
     {
       "rankingKey": "general-hospital-count-psychiatry",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:33.335Z"
     },
     {
       "rankingKey": "general-hospital-count-psychosomatic-medicine",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:15.515Z"
     },
     {
       "rankingKey": "general-hospital-count-public-interest-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:15.788Z"
     },
     {
       "rankingKey": "general-hospital-count-public-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:32.281Z"
     },
     {
       "rankingKey": "general-hospital-count-radiology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:15.766Z"
     },
     {
       "rankingKey": "general-hospital-count-rehabilitation",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:38:00.311Z"
     },
     {
       "rankingKey": "general-hospital-count-respiratory-medicine",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:38:10.110Z"
     },
     {
       "rankingKey": "general-hospital-count-respiratory-surgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:37:53.090Z"
     },
     {
       "rankingKey": "general-hospital-count-respiratory",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:37:53.422Z"
     },
     {
       "rankingKey": "general-hospital-count-rheumatology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:37:53.685Z"
     },
     {
       "rankingKey": "general-hospital-count-surgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:38:08.145Z"
     },
     {
       "rankingKey": "general-hospital-count-urology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:36 GMT",
+      "updatedAt": "2026-12-24T08:38:27.939Z"
     },
     {
       "rankingKey": "general-hospital-count-venereology",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:39:11.690Z"
     },
     {
       "rankingKey": "general-hospital-dentist-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:38 GMT",
+      "updatedAt": "2026-12-24T08:38:28.728Z"
     },
     {
       "rankingKey": "general-hospital-dentists-full-time-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:38:29.383Z"
     },
     {
       "rankingKey": "general-hospital-full-time-doctors-per-100-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:38 GMT",
+      "updatedAt": "2026-12-24T08:38:28.960Z"
     },
     {
       "rankingKey": "general-hospital-inpatients-per-doctor-per-day",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:38:29.905Z"
     },
     {
       "rankingKey": "general-hospital-inpatients-per-nurse-per-day",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:40:11.096Z"
     },
     {
       "rankingKey": "general-hospital-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:39:36.927Z"
     },
     {
       "rankingKey": "general-hospital-nurses-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:40:10.213Z"
     },
     {
       "rankingKey": "general-hospital-nurses-per-100-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:42:37 GMT",
+      "updatedAt": "2026-12-24T08:39:36.935Z"
     },
     {
       "rankingKey": "general-hospital-outpatients-per-doctor-per-day",
