@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:00:05.481Z",
+  "generatedAt": "2026-12-24T12:05:03.717Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5237,
-    "needsRegen": 594,
+    "done": 5276,
+    "needsRegen": 555,
     "needsByReason": {
-      "missing": 591,
+      "missing": 552,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -73765,120 +73765,163 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:53:48.688Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:54:01.780Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:53:49.407Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:53:48.279Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:53:49.425Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:53:49.939Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:54:38.422Z"
     },
     {
       "rankingKey": "seafood-processing-plant-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:54:22.431Z"
     },
     {
       "rankingKey": "seafood-processing-workers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:45 GMT",
+      "updatedAt": "2026-12-24T11:54:21.940Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:54:21.687Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:45 GMT",
+      "updatedAt": "2026-12-24T11:54:45.919Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount-treatment-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:54:21.215Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount-treatment-insured",
@@ -73900,50 +73943,71 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:55:06.862Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:44 GMT",
+      "updatedAt": "2026-12-24T11:55:21.516Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-case-count-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:45 GMT",
+      "updatedAt": "2026-12-24T11:55:07.144Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-case-count-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:55:06.880Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-case-count-treatment-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:55:07.076Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-case-count-treatment-insured",
@@ -73960,90 +74024,123 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:55:59.012Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:45 GMT",
+      "updatedAt": "2026-12-24T11:55:58.693Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-dependents-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:23.009Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:00.778Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-shipowner-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:55:59.890Z"
     },
     {
       "rankingKey": "seamen-insurance-unemployment-benefit-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:55:59.421Z"
     },
     {
       "rankingKey": "seamen-insurance-unemployment-benefit-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:46.479Z"
     },
     {
       "rankingKey": "seamen-insurance-unemployment-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:46.080Z"
     },
     {
       "rankingKey": "seamen-insurance-unemployment-shipowner-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:50.641Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-employed-female",
@@ -74074,130 +74171,179 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:57:12.570Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:44.427Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:56:45.349Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:57:48.076Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-55-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:57:35.857Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-65-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:58:06.618Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:57:34.205Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:46 GMT",
+      "updatedAt": "2026-12-24T11:57:35.428Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-15-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:57:36.485Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:58:27.269Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:58:28.446Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:58:29.046Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-55-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:02:47 GMT",
+      "updatedAt": "2026-12-24T11:58:28.020Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-65-74",

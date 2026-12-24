@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:00:05.481Z
+- 生成: 2026-12-24T12:05:03.717Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5237 件 (89.8% / impressions 計 198505)
-- ⏳ needs-regen: 594 件 (impressions 計 44)
-  - 内訳: missing 591 / stale-year 3
+- ✅ done: 5276 件 (90.5% / impressions 計 198505)
+- ⏳ needs-regen: 555 件 (impressions 計 44)
+  - 内訳: missing 552 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **34.3 件/日** (2026-07-30 からの平均)
-- 残り 594 件 → **完了見込み 約 18 日**
+- 消化ペース: **34.6 件/日** (2026-07-30 からの平均)
+- 残り 555 件 → **完了見込み 約 17 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 11:55:49 GMT | savings-balance-multi-person-households | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | savings-balance-worker-households | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | scenic-park-count | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | scheduled-salary-male-female | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | scheduled-working-hours-female | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | scheduled-working-hours-male | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | school-education-cost-per-pupil-elementary | 0 |
-| Thu, 24 Dec 2026 11:55:49 GMT | school-education-cost-per-pupil-junior-high | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | rooms-per-rented-dwelling | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | sales-private-electricity-gas-heat-water | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | sales-private-retail | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | sales-private-wholesale | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | sales-workers-from2010 | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | sales-workers-upto2005 | 0 |
-| Thu, 24 Dec 2026 11:55:48 GMT | savings-balance-gini-coefficient-multi-person-households | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-female-age-65-74 | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-female-age-75plus | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-male-age-15-24 | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-male-age-25-34 | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-male-age-35-44 | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-male-age-45-54 | 0 |
+| Thu, 24 Dec 2026 12:02:47 GMT | secondary-activity-avg-time-male-age-55-64 | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-benefit-case-count-insured | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-benefit-case-count-treatment-dependents | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-benefit-case-count-treatment | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-dependents-count | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-insured-count | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-sickness-shipowner-count | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-unemployment-benefit-amount | 0 |
+| Thu, 24 Dec 2026 12:02:46 GMT | seamen-insurance-unemployment-benefit-case-count | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
