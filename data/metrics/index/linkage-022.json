@@ -7143,7 +7143,7 @@
     },
     {
       "metricKey": "health-checkup-heart-disease-history-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-heart-disease-history-rate",
       "title": "心臓病の既往がある人の割合",
       "sources": [],
       "recipe": {
@@ -7167,7 +7167,7 @@
     },
     {
       "metricKey": "health-checkup-kidney-disease-history-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-kidney-disease-history-rate",
       "title": "慢性腎臓病・腎不全の既往がある人の割合",
       "sources": [],
       "recipe": {
@@ -8504,7 +8504,7 @@
     },
     {
       "metricKey": "health-checkup-stroke-history-rate",
-      "pageId": null,
+      "pageId": "ranking:health-checkup-stroke-history-rate",
       "title": "脳卒中の既往がある人の割合",
       "sources": [],
       "recipe": {
