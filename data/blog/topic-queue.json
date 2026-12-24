@@ -9,11 +9,11 @@
     "done": 204,
     "mustWritePending": 1,
     "byArchetype": {
-      "A": 49,
-      "G": 15,
+      "A": 54,
+      "G": 16,
       "F": 15,
       "D2": 4,
-      "B": 72
+      "B": 66
     }
   },
   "correlationExclusions": {
@@ -8994,7 +8994,7 @@
     },
     {
       "topicKey": "issue-b06",
-      "archetype": "B",
+      "archetype": "G",
       "metricKeys": [
         "interprefecture-net-migration-age15to24",
         "net-migration-aged-20s"
@@ -9020,9 +9020,9 @@
       "topicKey": "issue-b06-1",
       "archetype": "B",
       "metricKeys": [
-        "interprefecture-net-migration-age15to24",
         "net-migration-aged-20s-female",
-        "active-job-opening-ratio"
+        "active-job-opening-ratio",
+        "interprefecture-net-migration-age15to24"
       ],
       "label": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
       "source": "manual",
@@ -9093,7 +9093,7 @@
       "topicKey": "issue-b11",
       "archetype": "B",
       "metricKeys": [
-        "projected-population-2050-city",
+        "future-population-change-rate-2050",
         "net-migration-aged-20s"
       ],
       "label": "20代が地元に残る町は将来も人口が減りにくいのか",
@@ -9332,8 +9332,9 @@
     },
     {
       "topicKey": "issue-e08",
-      "archetype": "B",
+      "archetype": "A",
       "metricKeys": [
+        "public-assistance-education-beneficiaries-per-1000",
         "single-mother-households",
         "education-aid-recipients-elementary-junior-high"
       ],
@@ -9346,7 +9347,7 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:E08 に答える記事が無い (2026-12-24 に公開記事を照合)。子どもの貧困の地域差を扱う記事がない 先に要るもの: 就学援助の定義(指標の中身と分母)の確認が必要"
+        "manualReason": "問いの台帳 issue:E08 に答える記事が無い (2026-12-24 に公開記事を照合)。子どもの貧困の地域差を扱う記事がない 先に要るもの: 就学援助の定義(指標の中身と分母)の確認が必要。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない"
       },
       "suggestedTitle": "子どもの貧困が多い地域はどこか",
       "combinedScore": 0,
@@ -9380,8 +9381,9 @@
     },
     {
       "topicKey": "issue-e13",
-      "archetype": "B",
+      "archetype": "A",
       "metricKeys": [
+        "elementary-school-students-per-teacher",
         "elementary-school-children-count",
         "elementary-school-teachers"
       ],
@@ -9394,7 +9396,7 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:E13 に答える記事が無い (2026-12-24 に公開記事を照合)。教員数と児童数の県別順位の記事はあるが、推移を比べていない"
+        "manualReason": "問いの台帳 issue:E13 に答える記事が無い (2026-12-24 に公開記事を照合)。教員数と児童数の県別順位の記事はあるが、推移を比べていない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない"
       },
       "suggestedTitle": "子どもが減っても学校の先生は減らないのか",
       "combinedScore": 0,
@@ -9476,7 +9478,7 @@
     },
     {
       "topicKey": "issue-f11",
-      "archetype": "B",
+      "archetype": "A",
       "metricKeys": [
         "delivery-hospital-count",
         "births"
@@ -9490,7 +9492,7 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:F11 に答える記事が無い (2026-12-24 に公開記事を照合)。分娩取扱病院の記事は1時点の数で、出生の変化を扱わない"
+        "manualReason": "問いの台帳 issue:F11 に答える記事が無い (2026-12-24 に公開記事を照合)。分娩取扱病院の記事は1時点の数で、出生の変化を扱わない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。施設数と出生数はそれぞれの推移で比べる"
       },
       "suggestedTitle": "産婦人科が減った地域で、出産はどうなったか",
       "combinedScore": 0,
@@ -9839,7 +9841,7 @@
     },
     {
       "topicKey": "issue-m03",
-      "archetype": "B",
+      "archetype": "A",
       "metricKeys": [
         "construction-employed-residents",
         "public-construction-contract-amount"
@@ -9853,7 +9855,7 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:M03 に答える記事が無い (2026-12-24 に公開記事を照合)。建設業就業者と公共工事を比べた記事がない"
+        "manualReason": "問いの台帳 issue:M03 に答える記事が無い (2026-12-24 に公開記事を照合)。建設業就業者と公共工事を比べた記事がない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。就業者に占める割合と人口1人当たりの額に直して比べる"
       },
       "suggestedTitle": "建設業で働く人が多い県は公共工事も多いのか",
       "combinedScore": 0,
@@ -10135,7 +10137,7 @@
     },
     {
       "topicKey": "issue-b10-1",
-      "archetype": "B",
+      "archetype": "A",
       "metricKeys": [
         "total-overnight-guests",
         "total-overnight-guests-foreign",
@@ -10150,7 +10152,7 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:B10-1 に答える記事が無い (2026-12-24 に公開記事を照合)。宿泊の記事は若年の移動を扱わない"
+        "manualReason": "問いの台帳 issue:B10-1 に答える記事が無い (2026-12-24 に公開記事を照合)。宿泊の記事は若年の移動を扱わない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。宿泊者数の増え方と20代の転入超過を人口当たりに直して比べる"
       },
       "suggestedTitle": "宿泊客が増えた地域で、若い人は残るようになったか",
       "combinedScore": 0,
