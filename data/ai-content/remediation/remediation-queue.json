@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T22:02:59.529Z",
+  "generatedAt": "2026-12-24T05:05:16.309Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
-    "total": 5725,
-    "done": 2812,
-    "needsRegen": 2913,
+    "total": 5736,
+    "done": 2808,
+    "needsRegen": 2928,
     "needsByReason": {
       "blocker": 7,
-      "stale-year": 13,
-      "missing": 2893
+      "stale-year": 23,
+      "missing": 2898
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 196336,
-    "needsImpressions": 2213,
+    "doneImpressions": 196261,
+    "needsImpressions": 2288,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -14000,8 +14000,8 @@
       "impressions": 27,
       "clicks": 0,
       "position": 7.07,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [
         "length-short",
@@ -14009,7 +14009,10 @@
         "pref-len"
       ],
       "lastModified": "Sun, 06 Dec 2026 03:15:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.276Z"
+      "updatedAt": "2026-11-22T23:59:57.276Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "vacuum-cleaner-consumption-expenditure",
@@ -15983,14 +15986,17 @@
       "impressions": 20,
       "clicks": 0,
       "position": 7.05,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [
         "length-long"
       ],
       "lastModified": "Sun, 06 Dec 2026 03:15:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.276Z"
+      "updatedAt": "2026-11-22T23:59:57.276Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "water-pollution-control-law-facility-count",
@@ -22081,8 +22087,8 @@
       "impressions": 10,
       "clicks": 0,
       "position": 8.8,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [
         "length-short",
@@ -22090,7 +22096,10 @@
         "pref-len"
       ],
       "lastModified": "Sun, 06 Dec 2026 03:15:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.276Z"
+      "updatedAt": "2026-11-22T23:59:57.276Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "unoccupied-dwellings",
@@ -22698,7 +22707,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "professional-services-private-net-value-added",
@@ -23426,7 +23435,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "occupation-manual-labor-workers",
@@ -23436,7 +23445,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "occupation-professional-workers",
@@ -25000,12 +25009,15 @@
       "impressions": 7,
       "clicks": 0,
       "position": 13.43,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.276Z"
+      "updatedAt": "2026-11-22T23:59:57.276Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "utilities-private-establishments",
@@ -28982,12 +28994,15 @@
       "impressions": 4,
       "clicks": 0,
       "position": 10.25,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.278Z"
+      "updatedAt": "2026-11-22T23:59:57.278Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "utilities-budget-share-kakei",
@@ -32624,8 +32639,8 @@
       "impressions": 2,
       "clicks": 0,
       "position": 5,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [
         "length-short",
@@ -32633,31 +32648,40 @@
         "pref-len"
       ],
       "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z"
+      "updatedAt": "2026-11-22T23:59:57.277Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "unmarried-ratio-male-30-34",
       "impressions": 2,
       "clicks": 0,
       "position": 6.5,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z"
+      "updatedAt": "2026-11-22T23:59:57.277Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "unmarried-ratio-male-45-49",
       "impressions": 2,
       "clicks": 0,
       "position": 8,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.278Z"
+      "updatedAt": "2026-11-22T23:59:57.278Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "usage-fees-prefecture",
@@ -35589,12 +35613,15 @@
       "impressions": 1,
       "clicks": 0,
       "position": 9,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Mon, 23 Nov 2026 01:21:44 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z"
+      "updatedAt": "2026-11-22T23:59:57.277Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "usage-fees-municipal",
@@ -35982,6 +36009,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "agricultural-management-entity-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:57:21.384Z"
     },
     {
       "rankingKey": "agriculture-forestry-fisheries-private-employees",
@@ -37883,6 +37924,18 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "cold-storage-plant-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:57:44.551Z"
     },
     {
       "rankingKey": "collected-amount",
@@ -40842,6 +40895,21 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:12:11 GMT",
       "updatedAt": "2026-11-22T23:59:56.829Z"
+    },
+    {
+      "rankingKey": "domestic-travel-spending-per-visitor-by-destination",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:58:23.364Z"
     },
     {
       "rankingKey": "domestic-violence-consultations-per-100k",
@@ -48960,6 +49028,46 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "health-checkup-bmi-25-plus-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "health-checkup-glucose-medication-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "health-checkup-hba1c-65-plus-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "health-checkup-lipid-medication-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "health-checkup-rate-20plus",
       "impressions": 0,
       "clicks": 0,
@@ -50728,6 +50836,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "inbound-travel-spending-per-visitor-by-destination",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:58:08.160Z"
+    },
+    {
       "rankingKey": "income-from-outside-prefecture-nominal-h17",
       "impressions": 0,
       "clicks": 0,
@@ -50985,6 +51107,21 @@
       ],
       "lastModified": "Sun, 06 Dec 2026 03:13:09 GMT",
       "updatedAt": "2026-11-22T23:59:56.952Z"
+    },
+    {
+      "rankingKey": "inland-fishery-management-entity-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:57:44.332Z"
     },
     {
       "rankingKey": "inn-hotel-rooms",
@@ -53727,6 +53864,23 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "marine-fishery-management-entity-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:02:34 GMT",
+      "updatedAt": "2026-12-24T04:57:13.055Z",
+      "dataWarns": [
+        "thin-coverage"
+      ]
     },
     {
       "rankingKey": "marine-fishery-output-value",
@@ -58646,6 +58800,16 @@
     },
     {
       "rankingKey": "pharmacy-pharmacist-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "pharmacy-sunday-opening-registered-per-100k",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -67543,12 +67707,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z"
+      "updatedAt": "2026-11-22T23:59:57.277Z",
+      "contentYear": "2020",
+      "dataYear": "2025",
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "urban-green-space-area",
