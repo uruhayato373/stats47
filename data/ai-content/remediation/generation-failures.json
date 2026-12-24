@@ -49,36 +49,6 @@
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
     },
-    "part-time-workers": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
-    "minicar-count": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
-    "avg-savings-rate-worker-households": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
-    "gender-wage-gap": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
-    "urbanization-control-area-city": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
     "population-aged-85-plus": {
       "failCount": 1,
       "lastReason": "claude-local",
@@ -86,6 +56,24 @@
       "firstFailedAt": "2026-12-24"
     },
     "deaf-children-facility-count": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "population-aged-14-19": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "population-not-working-or-studying": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "population-aged-14-19-male": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
