@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T10:21:26.868Z
+- 生成: 2026-12-24T10:26:10.219Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4641 件 (79.6% / impressions 計 198505)
-- ⏳ needs-regen: 1190 件 (impressions 計 44)
-  - 内訳: missing 1186 / stale-year 4
+- ✅ done: 4681 件 (80.3% / impressions 計 198505)
+- ⏳ needs-regen: 1150 件 (impressions 計 44)
+  - 内訳: missing 1146 / stale-year 4
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **30.2 件/日** (2026-07-30 からの平均)
-- 残り 1190 件 → **完了見込み 約 40 日**
+- 消化ペース: **30.5 件/日** (2026-07-30 からの平均)
+- 残り 1150 件 → **完了見込み 約 38 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 10:19:13 GMT | national-price-regional-difference-index-clothing-footwear | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-pension-survivor-beneficiary-count | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-pension-transitional-old-age-beneficiary-count | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-price-regional-difference-index-culture-recreation | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-price-regional-difference-index-education | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-price-regional-difference-index-food | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-price-regional-difference-index-furniture-household | 0 |
-| Thu, 24 Dec 2026 10:19:12 GMT | national-price-regional-difference-index-health-medical | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-medical-expenses-medical-outpatient | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-beneficiary-count | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-benefit-total-amount | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-category1-insured-count | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-category3-insured-count | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-disability-beneficiary-count | 0 |
-| Thu, 24 Dec 2026 10:19:11 GMT | national-pension-insured-count | 0 |
+| Thu, 24 Dec 2026 10:24:30 GMT | never-married-population-female-age-70-74 | 0 |
+| Thu, 24 Dec 2026 10:24:30 GMT | never-married-population-male-age-30-34 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-30-34 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-35-39 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-45-49 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-50-54 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-60-64 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-75-79 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-80-84 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-85plus | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-20-24 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-25-29 | 0 |
+| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-35-39 | 0 |
+| Thu, 24 Dec 2026 10:24:28 GMT | net-migration-aged-65-plus | 0 |
+| Thu, 24 Dec 2026 10:24:28 GMT | net-value-added-private-non-agriculture-excl-public | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
