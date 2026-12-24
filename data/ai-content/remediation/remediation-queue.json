@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:38:05.232Z",
+  "generatedAt": "2026-12-24T14:43:14.514Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -31376,11 +31376,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Mon, 07 Dec 2026 19:46:39 GMT",
-      "updatedAt": "2026-12-07T19:20:28.875Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:35:08.634Z"
     },
     {
       "rankingKey": "clinics-with-beds",
@@ -31465,8 +31464,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:54 GMT",
-      "updatedAt": "2026-11-22T23:59:56.789Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:35:09.256Z"
     },
     {
       "rankingKey": "convenience-store-sales-yoy",
@@ -31488,9 +31487,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:56 GMT",
-      "updatedAt": "2026-11-22T23:59:56.793Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:34:01.671Z"
     },
     {
       "rankingKey": "cpi-change-rate-excl-food-energy",
@@ -31515,9 +31516,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:12:01 GMT",
-      "updatedAt": "2026-11-22T23:59:56.806Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:35:25.881Z"
     },
     {
       "rankingKey": "current-savings-balance-multi-person-households",
@@ -31528,11 +31531,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
+        "length-short",
         "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:02 GMT",
-      "updatedAt": "2026-11-22T23:59:56.806Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:35:08.516Z"
     },
     {
       "rankingKey": "dental-checkup-persons-per-1000",
@@ -31543,12 +31546,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "length-short",
         "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:06 GMT",
-      "updatedAt": "2026-11-22T23:59:56.816Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:35:21.054Z"
     },
     {
       "rankingKey": "dental-clinic-count-per-100k",
@@ -31644,12 +31645,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "length-short",
-        "pref-len"
+        "causal-insights"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:13 GMT",
-      "updatedAt": "2026-11-22T23:59:56.836Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:34:11.736Z"
     },
     {
       "rankingKey": "elderly-care-employment-rate",
@@ -31662,8 +31661,8 @@
       "warns": [
         "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.839Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:36:01.350Z"
     },
     {
       "rankingKey": "elderly-class-lecture-count-per-million",
@@ -31673,9 +31672,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:12:15 GMT",
-      "updatedAt": "2026-11-22T23:59:56.839Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:35:48.182Z"
     },
     {
       "rankingKey": "elderly-single-households-female",
@@ -31744,9 +31745,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:12:23 GMT",
-      "updatedAt": "2026-11-22T23:59:56.854Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:33:54.300Z"
     },
     {
       "rankingKey": "exterior-construction-consumption-expenditure",
@@ -31773,10 +31776,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "causal-insights",
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:26 GMT",
-      "updatedAt": "2026-11-22T23:59:56.861Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:35:48.373Z"
     },
     {
       "rankingKey": "fire-dispatch-for-building-fire-count-per-100k",
@@ -31787,10 +31791,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "causal-insights",
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:30 GMT",
-      "updatedAt": "2026-11-22T23:59:56.865Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:36:03.848Z"
     },
     {
       "rankingKey": "fisheries-private-establishments",
@@ -31842,9 +31847,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:12:37 GMT",
-      "updatedAt": "2026-11-22T23:59:56.883Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:00.844Z"
     },
     {
       "rankingKey": "general-households-in-dwellings",
@@ -31899,12 +31907,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "length-short",
-        "pref-len"
-      ],
-      "lastModified": "Tue, 08 Dec 2026 02:50:06 GMT",
-      "updatedAt": "2026-12-08T02:39:22.309Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:02.362Z"
     },
     {
       "rankingKey": "health-checkup-late-dinner-rate",
@@ -31971,11 +31976,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "pref-len"
+        "causal-insights",
+        "length-short"
       ],
-      "lastModified": "Tue, 08 Dec 2026 02:50:07 GMT",
-      "updatedAt": "2026-12-08T02:41:52.881Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:26.316Z"
     },
     {
       "rankingKey": "household-survey-healthcare-expenditure",
@@ -31986,13 +31991,11 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
         "length-short",
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Tue, 08 Dec 2026 02:50:06 GMT",
-      "updatedAt": "2026-12-08T02:41:50.630Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:36.720Z"
     },
     {
       "rankingKey": "household-utensils-group-consumption-expenditure",
@@ -32017,9 +32020,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:06 GMT",
-      "updatedAt": "2026-11-22T23:59:56.946Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:34:14.068Z"
     },
     {
       "rankingKey": "information-communication-industry-annual-income",
@@ -32085,9 +32090,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:13 GMT",
-      "updatedAt": "2026-11-22T23:59:56.961Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:33:57.030Z"
     },
     {
       "rankingKey": "labor-expense-municipal",
@@ -32218,8 +32225,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:33 GMT",
-      "updatedAt": "2026-11-22T23:59:57.019Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:36:26.476Z"
     },
     {
       "rankingKey": "municipal-road-paving-rate",
@@ -32230,8 +32237,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:36 GMT",
-      "updatedAt": "2026-11-22T23:59:57.025Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:34:29.046Z"
     },
     {
       "rankingKey": "natural-disaster-partially-damaged-houses",
@@ -32268,9 +32275,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:43 GMT",
-      "updatedAt": "2026-11-22T23:59:57.040Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:34:47.328Z"
     },
     {
       "rankingKey": "newspaper-consumption-expenditure",
@@ -32311,9 +32320,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:47 GMT",
-      "updatedAt": "2026-11-22T23:59:57.049Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:41.199Z"
     },
     {
       "rankingKey": "number-of-hotel-facilities",
@@ -32336,8 +32348,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:49 GMT",
-      "updatedAt": "2026-11-22T23:59:57.053Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:34:29.518Z"
     },
     {
       "rankingKey": "nursing-home-capacity-per-1000-65plus",
@@ -32348,10 +32360,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:13:50 GMT",
-      "updatedAt": "2026-11-22T23:59:57.054Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:27.009Z"
     },
     {
       "rankingKey": "occupation-sales-workers",
@@ -32683,10 +32695,11 @@
       "blockers": [],
       "warns": [
         "causal-insights",
+        "length-short",
         "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:14:06 GMT",
-      "updatedAt": "2026-11-22T23:59:57.092Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:36:25.950Z"
     },
     {
       "rankingKey": "owner-housing-floor-area-starts",
@@ -32711,8 +32724,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.104Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:37:04.508Z"
     },
     {
       "rankingKey": "personal-computer-consumption-expenditure",
@@ -33051,9 +33064,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:47 GMT",
-      "updatedAt": "2026-11-22T23:59:57.181Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:34:37.314Z"
     },
     {
       "rankingKey": "school-bag-consumption-quantity",
@@ -33082,11 +33097,10 @@
       "blockers": [],
       "warns": [
         "length-short",
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:14:51 GMT",
-      "updatedAt": "2026-11-22T23:59:57.189Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:37:00.945Z"
     },
     {
       "rankingKey": "self-service-store-count",
@@ -33150,9 +33164,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:01 GMT",
-      "updatedAt": "2026-11-22T23:59:57.211Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:37:02.434Z"
     },
     {
       "rankingKey": "standard-price-change-rate-commercial",
@@ -33221,10 +33237,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:15:14 GMT",
-      "updatedAt": "2026-11-22T23:59:57.244Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:37:02.680Z"
     },
     {
       "rankingKey": "three-wheeled-light-vehicle-count",
@@ -33312,8 +33328,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:22 GMT",
-      "updatedAt": "2026-11-22T23:59:57.262Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:34:37.466Z"
     },
     {
       "rankingKey": "unemployed-persons-female",
@@ -33457,12 +33473,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Mon, 23 Nov 2026 01:16:33 GMT",
-      "updatedAt": "2026-11-22T23:59:57.285Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:34:46.296Z"
     },
     {
       "rankingKey": "voter-turnout-house-single",
@@ -33473,8 +33487,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:34 GMT",
-      "updatedAt": "2026-11-22T23:59:57.288Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:35:10.279Z"
     },
     {
       "rankingKey": "washing-machine-consumption-expenditure",
@@ -33589,8 +33603,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:42 GMT",
-      "updatedAt": "2026-11-22T23:59:57.309Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:37:02.566Z"
     },
     {
       "rankingKey": "workers-in-other-municipality-same-prefecture",
@@ -33615,12 +33629,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
-        "length-short",
-        "pref-len"
+        "causal-insights"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:15:44 GMT",
-      "updatedAt": "2026-11-22T23:59:57.312Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:14 GMT",
+      "updatedAt": "2026-12-24T14:34:03.031Z"
     },
     {
       "rankingKey": "accident-death-30day",
@@ -33684,8 +33696,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:24 GMT",
-      "updatedAt": "2026-11-22T23:59:56.709Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:37:35.898Z"
     },
     {
       "rankingKey": "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
@@ -33843,8 +33855,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:44 GMT",
-      "updatedAt": "2026-11-22T23:59:56.761Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:36:56.694Z"
     },
     {
       "rankingKey": "chest-consumption-expenditure",
@@ -33875,8 +33887,8 @@
         "length-short",
         "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:46 GMT",
-      "updatedAt": "2026-11-22T23:59:56.765Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:11 GMT",
+      "updatedAt": "2026-12-24T14:37:24.770Z"
     },
     {
       "rankingKey": "childrens-clothes-consumption-quantity",
@@ -34148,11 +34160,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights"
-      ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:21 GMT",
-      "updatedAt": "2026-11-22T23:59:56.849Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 14:41:12 GMT",
+      "updatedAt": "2026-12-24T14:37:34.196Z"
     },
     {
       "rankingKey": "employee-ratio-10-29-employee-establishments-private",
@@ -35655,11 +35665,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "length-short"
+        "causal-insights"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:14:15 GMT",
-      "updatedAt": "2026-11-22T23:59:57.115Z"
+      "lastModified": "Thu, 24 Dec 2026 14:41:13 GMT",
+      "updatedAt": "2026-12-24T14:37:40.465Z"
     },
     {
       "rankingKey": "population-aged-0-15-male",

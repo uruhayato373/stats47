@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:38:05.232Z
+- 生成: 2026-12-24T14:43:14.514Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:36:03 GMT | pc-ownership-multi-person-households-per-1000 | 4 |
-| Thu, 24 Dec 2026 14:36:03 GMT | secondary-industry-employees-per-establishment | 4 |
-| Thu, 24 Dec 2026 14:36:03 GMT | welfare-office-intellectual-disability-consultations-per-100k | 4 |
-| Thu, 24 Dec 2026 14:36:03 GMT | standardized-mortality-japanese | 3 |
-| Thu, 24 Dec 2026 14:36:03 GMT | treatment-rate-arthrosis-inpatient | 3 |
-| Thu, 24 Dec 2026 14:36:03 GMT | university-new-graduates-unemployment-rate | 3 |
-| Thu, 24 Dec 2026 14:36:03 GMT | workers-agriculture-forestry-fishery | 3 |
-| Thu, 24 Dec 2026 14:36:02 GMT | national-health-insurance-visit-rate-per-1000 | 4 |
-| Thu, 24 Dec 2026 14:36:02 GMT | occupational-accident-frequency-rate | 4 |
-| Thu, 24 Dec 2026 14:36:02 GMT | per-child-public-elementary-school-expenditure-pref-municipal | 4 |
-| Thu, 24 Dec 2026 14:36:02 GMT | primary-activity-avg-time-female | 4 |
-| Thu, 24 Dec 2026 14:36:02 GMT | nursing-home-residents-per-1000-65plus | 3 |
-| Thu, 24 Dec 2026 14:36:02 GMT | nursing-home-staff-per-100k-65plus | 3 |
-| Thu, 24 Dec 2026 14:36:02 GMT | recreational-fishing-count | 3 |
-| Thu, 24 Dec 2026 14:36:02 GMT | secondary-activity-avg-time-unemployed-female | 3 |
+| Thu, 24 Dec 2026 14:41:14 GMT | securities-balance | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | specialized-school-students-per-1000 | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | tertiary-activity-avg-time-unemployed-male | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | travel-leisure-annual-participation-rate-15plus | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | vocational-training-expenses-prefecture | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | voter-turnout-house-single | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | work-avg-time-employed-female | 2 |
+| Thu, 24 Dec 2026 14:41:14 GMT | youth-class-lecture-count-per-million | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | foreign-resident-count-china-per-100k | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | health-checkup-exercise-habit-rate | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | household-survey-education-expenditure | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | household-survey-healthcare-expenditure | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | housing-expenses-prefecture | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | municipal-road-paving-rate | 2 |
+| Thu, 24 Dec 2026 14:41:13 GMT | new-housing-construction-ratio | 2 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
