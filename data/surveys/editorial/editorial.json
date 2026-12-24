@@ -37,7 +37,12 @@
         "保険料が高い都道府県と低い都道府県",
         "2016年度から2020年度までの保険料の変化"
       ],
-      "readerQuestions": [],
+      "readerQuestions": [
+        {
+          "question": "75歳以上の人の医療保険料が高い都道府県は？",
+          "rankingKey": "late-elderly-insurance-premium-per-person"
+        }
+      ],
       "caveats": [
         "所得や世帯の状況による軽減を反映したあとの保険料です。",
         "所得の高い人が多い県ほど、1人当たりの保険料は高くなりやすくなります。"
@@ -5094,7 +5099,7 @@
     },
     {
       "surveyId": "special-forest-products-statistics",
-      "summary": "特用林産基礎資料は、林野庁が木材以外の林産物の生産をまとめる資料です。このページでは、竹材と木炭の生産量の過去の地域差を確認できます。",
+      "summary": "特用林産基礎資料は、林野庁が木材以外の林産物の生産をまとめる資料です。しいたけ・たけのこの2024年の生産量と、竹材・木炭の過去の生産量を都道府県別に確認できます。",
       "whatYouCanLearn": [
         "竹材の生産量の地域差",
         "木炭の生産量の地域差",
@@ -5108,10 +5113,22 @@
         {
           "question": "木炭の生産が盛んなのはどこ？",
           "rankingKey": "charcoal-production"
+        },
+        {
+          "question": "乾しいたけの生産量が多い都道府県は？",
+          "rankingKey": "dried-shiitake-production"
+        },
+        {
+          "question": "生しいたけの生産が盛んなのはどこ？",
+          "rankingKey": "fresh-shiitake-production"
+        },
+        {
+          "question": "たけのこの生産量が多い都道府県は？",
+          "rankingKey": "bamboo-shoot-production"
         }
       ],
       "caveats": [
-        "収録は2007年までです。現在の産地の状況とは異なる可能性があります。",
+        "竹材と木炭の収録は2007年までです。現在の産地の状況とは異なる可能性があります。",
         "竹材は束、木炭はトンで単位が異なるため、量を直接比べられません。"
       ]
     },
