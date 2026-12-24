@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T06:52:27.728Z",
+  "generatedAt": "2026-12-24T06:56:57.773Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3229,
-    "needsRegen": 2564,
+    "done": 3269,
+    "needsRegen": 2524,
     "needsByReason": {
-      "missing": 2557,
+      "missing": 2517,
       "stale-year": 7
     },
     "notEligible": 38,
@@ -39574,10 +39574,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:32.463Z"
     },
     {
       "rankingKey": "cold-storage-plant-count",
@@ -39596,30 +39601,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:48:33.240Z"
     },
     {
       "rankingKey": "colorectal-cancer-screening-rate-40plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:33.503Z"
     },
     {
       "rankingKey": "colorectal-cancer-screening-recipients-workplace",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:34.944Z"
     },
     {
       "rankingKey": "commerce-industry-expenditure-ratio-pref-finance",
@@ -39653,220 +39668,314 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:32.748Z"
     },
     {
       "rankingKey": "community-center-cultural-events-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:33.422Z"
     },
     {
       "rankingKey": "community-center-lecture-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:49:10.763Z"
     },
     {
       "rankingKey": "community-center-lectures-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:06 GMT",
+      "updatedAt": "2026-12-24T06:48:55.988Z"
     },
     {
       "rankingKey": "community-center-like-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:49:21.031Z"
     },
     {
       "rankingKey": "community-center-like-facility-cultural-event-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:48:55.902Z"
     },
     {
       "rankingKey": "community-center-like-facility-cultural-events-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:48:56.127Z"
     },
     {
       "rankingKey": "community-center-like-facility-facilities-holding-meetings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:48:56.733Z"
     },
     {
       "rankingKey": "community-center-like-facility-lecture-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:49:43.585Z"
     },
     {
       "rankingKey": "community-center-like-facility-lectures-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:49:42.192Z"
     },
     {
       "rankingKey": "community-center-like-facility-meeting-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:49:44.282Z"
     },
     {
       "rankingKey": "community-center-like-facility-meetings-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:07 GMT",
+      "updatedAt": "2026-12-24T06:49:43.533Z"
     },
     {
       "rankingKey": "community-center-like-facility-sports-event-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:04.811Z"
     },
     {
       "rankingKey": "community-center-like-facility-sports-events-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:49:42.711Z"
     },
     {
       "rankingKey": "community-center-like-facility-staff-full-time",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:26.430Z"
     },
     {
       "rankingKey": "community-center-meeting-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:26.039Z"
     },
     {
       "rankingKey": "community-center-meetings-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:43.588Z"
     },
     {
       "rankingKey": "community-center-sports-event-participants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:26.149Z"
     },
     {
       "rankingKey": "community-center-sports-events-held",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:50:26.507Z"
     },
     {
       "rankingKey": "community-center-staff-full-time",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:50:26.289Z"
     },
     {
       "rankingKey": "community-center-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:08 GMT",
+      "updatedAt": "2026-12-24T06:51:05.094Z"
     },
     {
       "rankingKey": "community-center-venues-holding-meetings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:03.795Z"
     },
     {
       "rankingKey": "community-sports-facility-count-per-million",
@@ -39888,47 +39997,62 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commute-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:05.982Z"
     },
     {
       "rankingKey": "commute-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:05.204Z"
     },
     {
       "rankingKey": "commute-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:04.519Z"
     },
     {
       "rankingKey": "commute-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:05.267Z"
     },
     {
       "rankingKey": "commute-by-train",
@@ -39947,40 +40071,57 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:28.579Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-bus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:29.626Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-company-school-bus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:28.574Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-motorcycle",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:28.419Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-on-foot-only",
@@ -40001,60 +40142,82 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:28.727Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-private-car",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:29.522Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-taxi",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:49.105Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-three-plus-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:49.530Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-train",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:50.320Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-two-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:55:09 GMT",
+      "updatedAt": "2026-12-24T06:51:50.800Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-bicycle",
@@ -40064,7 +40227,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-bus",
@@ -40074,7 +40237,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-company-school-bus",
@@ -40084,7 +40247,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-motorcycle",
@@ -40094,7 +40257,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-other",
@@ -40104,7 +40267,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-taxi",
@@ -40114,7 +40277,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-three-plus-modes",
@@ -40124,7 +40287,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-train",
@@ -40134,7 +40297,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-two-modes",
@@ -40144,7 +40307,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-within-own-municipality-bicycle",
@@ -40154,7 +40317,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-within-own-municipality-motorcycle",
@@ -40164,7 +40327,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-within-own-municipality-other",
@@ -40174,7 +40337,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "commuters-within-own-municipality-taxi",
