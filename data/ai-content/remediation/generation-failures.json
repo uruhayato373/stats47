@@ -37,26 +37,14 @@
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
     },
-    "junior-high-school-expenses-prefecture": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
     "vehicle-kilometers-traveled": {
-      "failCount": 2,
+      "failCount": 3,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
     },
     "high-school-new-graduates-job-opening-ratio": {
       "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "monthly-average-actual-working-hours-female-pre2019": {
-      "failCount": 2,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
