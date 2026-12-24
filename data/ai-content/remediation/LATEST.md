@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:06:17.848Z
+- 生成: 2026-12-24T07:11:39.218Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3309 件 (56.7% / impressions 計 198505)
-- ⏳ needs-regen: 2484 件 (impressions 計 44)
-  - 内訳: missing 2477 / stale-year 7
+- ✅ done: 3347 件 (57.4% / impressions 計 198505)
+- ⏳ needs-regen: 2446 件 (impressions 計 44)
+  - 内訳: missing 2440 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **21.2 件/日** (2026-07-30 からの平均)
-- 残り 2484 件 → **完了見込み 約 118 日**
+- 消化ペース: **21.4 件/日** (2026-07-30 からの平均)
+- 残り 2446 件 → **完了見込み 約 115 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 06:59:33 GMT | construction-mining-workers-from2010 | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | construction-private-net-value-added | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-clothing-footwear | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-culture-recreation | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-education | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-food | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-furniture-household | 0 |
-| Thu, 24 Dec 2026 06:59:33 GMT | consumer-price-index-healthcare | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-auto-insurance-private-car-new-contract-premiums | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-auto-insurance-private-car-new-contract-vehicles | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-education-school-count | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-education-school-teachers | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-school-first-stage-classes | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-school-first-stage-pupils | 0 |
-| Thu, 24 Dec 2026 06:59:32 GMT | compulsory-school-second-stage-classes | 0 |
+| Thu, 24 Dec 2026 07:09:23 GMT | cut-flower-shipment | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | cultivated-land-area-field | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | cultivated-land-area-orchard | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | cultivated-land-area-ordinary-field | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | cultivated-land-area-paddy | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | cultivated-land-area-pasture | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-expenditure-multi-person-households-kakei | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-expenditure-multi-person-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-related-expenditure-multi-person-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-related-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-related-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:09:22 GMT | culture-recreation-worker-households | 0 |
+| Thu, 24 Dec 2026 07:09:21 GMT | core-agricultural-workers-individual-farms | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -105,8 +105,8 @@
 | 0 | cauliflower-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | chestnut-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | commute-60min-plus-main-household-ratio | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-index-housing-incl-owner-rent | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-index-miscellaneous | missing | 🟠手動是正候補 | - |
+| 0 | consumer-price-regional-difference-index-food-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
+| 0 | consumer-price-regional-difference-index-total-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
