@@ -222,6 +222,24 @@
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
+    },
+    "suicide-rate-per-100k": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "vehicle-kilometers-traveled": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "high-school-new-graduates-job-opening-ratio": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }
