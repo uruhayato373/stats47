@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T10:31:17.082Z",
+  "generatedAt": "2026-12-24T10:36:43.392Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4721,
-    "needsRegen": 1110,
+    "done": 4760,
+    "needsRegen": 1071,
     "needsByReason": {
-      "missing": 1106,
-      "stale-year": 4
+      "missing": 1068,
+      "stale-year": 3
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -64597,70 +64597,99 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:26:54.489Z"
     },
     {
       "rankingKey": "non-workers-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:26:54.552Z"
     },
     {
       "rankingKey": "non-workers-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:27 GMT",
+      "updatedAt": "2026-12-24T10:26:56.609Z"
     },
     {
       "rankingKey": "non-workers-housework",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:27 GMT",
+      "updatedAt": "2026-12-24T10:26:54.269Z"
     },
     {
       "rankingKey": "non-workers-other-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:27 GMT",
+      "updatedAt": "2026-12-24T10:26:53.767Z"
     },
     {
       "rankingKey": "non-workers-seeking-work",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:26:54.015Z"
     },
     {
       "rankingKey": "non-working-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:27 GMT",
+      "updatedAt": "2026-12-24T10:27:19.222Z"
     },
     {
       "rankingKey": "nonprimary-enterprises-count",
@@ -64696,20 +64725,24 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:27:20.413Z"
     },
     {
       "rankingKey": "nuclear-family-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:27:21.456Z"
     },
     {
       "rankingKey": "number-of-constructed-buildings",
@@ -64762,30 +64795,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:27:41.528Z"
     },
     {
       "rankingKey": "nursery-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:27:35.474Z"
     },
     {
       "rankingKey": "nursery-teacher-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:28:12.960Z"
     },
     {
       "rankingKey": "nurses-general-hospital-per-100beds",
@@ -64831,65 +64874,84 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:29 GMT",
+      "updatedAt": "2026-12-24T10:28:12.322Z"
     },
     {
       "rankingKey": "oak-wilt-damage-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:28:12.118Z"
     },
     {
       "rankingKey": "obstetrician-count-medical-facilities",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:28:12.959Z"
     },
     {
       "rankingKey": "obstetrician-gynecologist-count-medical-facilities",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:28 GMT",
+      "updatedAt": "2026-12-24T10:28:11.793Z"
     },
     {
       "rankingKey": "occupation-shop-owner-workers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:12.152Z"
     },
     {
       "rankingKey": "old-population-index",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:51 GMT",
-      "updatedAt": "2026-11-22T23:59:57.057Z",
-      "contentYear": "2022",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:46.346Z"
     },
     {
       "rankingKey": "onion-harvest-volume",
@@ -64966,210 +65028,299 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:33.943Z"
     },
     {
       "rankingKey": "ordinary-households-in-non-dwelling-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:50.314Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-elderly-day-service-1000-2000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:57.093Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-elderly-day-service-2000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:33.983Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-elderly-day-service-250-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:28:34.352Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-elderly-day-service-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:30 GMT",
+      "updatedAt": "2026-12-24T10:29:17.597Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-elderly-day-service-under-250m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:17.428Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-nursery-100-200m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:17.707Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-nursery-1000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:16.476Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-nursery-200-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:17.573Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-nursery-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:17.262Z"
     },
     {
       "rankingKey": "ordinary-households-nearest-nursery-under-100m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:30:10.927Z"
     },
     {
       "rankingKey": "ordinary-households-owning-current-site",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:36.711Z"
     },
     {
       "rankingKey": "ordinary-households-owning-other-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:29:51.347Z"
     },
     {
       "rankingKey": "ordinary-households-owning-other-residential-land-non-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:32 GMT",
+      "updatedAt": "2026-12-24T10:29:39.857Z"
     },
     {
       "rankingKey": "ordinary-households-owning-other-residential-land-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:32 GMT",
+      "updatedAt": "2026-12-24T10:29:38.929Z"
     },
     {
       "rankingKey": "ordinary-households-owning-other-residential-land",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:34:32 GMT",
+      "updatedAt": "2026-12-24T10:29:40.292Z"
     },
     {
       "rankingKey": "ordinary-households-sharing-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:30:31.136Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:30:32.121Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:30:45.978Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:34:31 GMT",
+      "updatedAt": "2026-12-24T10:30:31.544Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-non-owner-occupied-commute-under-30min",

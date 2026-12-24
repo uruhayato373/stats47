@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T10:31:17.082Z
+- 生成: 2026-12-24T10:36:43.392Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4721 件 (81.0% / impressions 計 198505)
-- ⏳ needs-regen: 1110 件 (impressions 計 44)
-  - 内訳: missing 1106 / stale-year 4
+- ✅ done: 4760 件 (81.6% / impressions 計 198505)
+- ⏳ needs-regen: 1071 件 (impressions 計 44)
+  - 内訳: missing 1068 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **30.8 件/日** (2026-07-30 からの平均)
-- 残り 1110 件 → **完了見込み 約 37 日**
+- 消化ペース: **31.0 件/日** (2026-07-30 からの平均)
+- 残り 1071 件 → **完了見込み 約 35 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 10:29:02 GMT | non-consumption-expenditure-worker-households-kakei | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-enrolled-children-other | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-other | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-population-female | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-population-male | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-nuclear-family-households | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-relative-household-members-with-65plus | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-relative-households-with-65plus | 0 |
-| Thu, 24 Dec 2026 10:29:02 GMT | non-workers-attending-school | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-agricultural-income | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-agriculture-excl-public-private-employees | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-agriculture-excl-public-private-establishments | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-consumption-expenditure-worker-households-national-survey | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-consumption-expenditure-worker-households | 0 |
-| Thu, 24 Dec 2026 10:29:01 GMT | non-enrolled-children-kindergarten | 0 |
+| Thu, 24 Dec 2026 10:34:32 GMT | ordinary-households-owning-other-residential-land-non-owner-occupied | 0 |
+| Thu, 24 Dec 2026 10:34:32 GMT | ordinary-households-owning-other-residential-land-owner-occupied | 0 |
+| Thu, 24 Dec 2026 10:34:32 GMT | ordinary-households-owning-other-residential-land | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-elderly-day-service-under-250m | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-nursery-100-200m | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-nursery-1000m-plus | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-nursery-200-500m | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-nursery-500-1000m | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-nearest-nursery-under-100m | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-owning-current-site | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-owning-other-dwelling | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-sharing-dwelling | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-with-employee-head-non-owner-occupied-commute-30-59min | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-with-employee-head-non-owner-occupied-commute-60-89min | 0 |
+| Thu, 24 Dec 2026 10:34:31 GMT | ordinary-households-with-employee-head-non-owner-occupied-commute-90min-plus | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
