@@ -2,6 +2,435 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "private-employees",
+      "pageId": "ranking:private-employees",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C2208"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C2208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C2208"
+        },
+        "derived": false,
+        "configHash": "970f2db1384a4cd2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-economy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "municipality-ranking:private-employees",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:private-employees",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-economy",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-economy"
+      ]
+    },
+    {
+      "metricKey": "private-employees-company",
+      "pageId": "ranking:private-employees-company",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220822"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220822"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220822"
+        },
+        "derived": false,
+        "configHash": "4003b4f15b86e3ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:private-employees-company",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:private-employees-company",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-employees-corporate",
+      "pageId": "ranking:private-employees-corporate",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220821"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220821"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220821"
+        },
+        "derived": false,
+        "configHash": "047b98869efb98c5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:private-employees-corporate",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:private-employees-corporate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-employees-individual",
+      "pageId": "ranking:private-employees-individual",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220820"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220820"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220820"
+        },
+        "derived": false,
+        "configHash": "db190b130a09e844"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:private-employees-individual",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:private-employees-individual",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-employees-non-company-corporation",
+      "pageId": "ranking:private-employees-non-company-corporation",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220823"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220823"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220823"
+        },
+        "derived": false,
+        "configHash": "d291423c4732c22f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:private-employees-non-company-corporation",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:private-employees-non-company-corporation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-employees-size-1-4",
       "pageId": "ranking:private-employees-size-1-4",
       "title": "従業者数",
@@ -6469,229 +6898,6 @@
       "consumers": [
         {
           "pageId": "ranking:psychiatric-hospital-assistant-nurses-hospital-report",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-avg-length-of-stay",
-      "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
-      "title": "精神科病院平均在院日数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I10205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I10205"
-        },
-        "derived": false,
-        "configHash": "54690563cc8ac7f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:psychiatric-hospital-avg-length-of-stay-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-count",
-      "pageId": "ranking:psychiatric-hospital-bed-count",
-      "title": "精神科病院病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521120"
-        },
-        "derived": false,
-        "configHash": "8e49de4819fc4143"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-count-public-medical-institutions",
-      "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
-      "title": "精神科病院病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I521121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I521121"
-        },
-        "derived": false,
-        "configHash": "f4033581523f618e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-bed-occupancy-rate",
-      "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
-      "title": "精神科病院病床利用率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I10204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I10204"
-        },
-        "derived": false,
-        "configHash": "927e8ccaaec882f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:psychiatric-hospital-bed-occupancy-rate-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "psychiatric-hospital-count",
-      "pageId": "ranking:psychiatric-hospital-count",
-      "title": "精神科病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I510110"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004048408",
-          "filters": {
-            "cdCat01": "1",
-            "cdCat03": "2"
-          },
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I510110"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2024
-              ],
-              "estatParams": {
-                "statsDataId": "0004048408",
-                "cdCat01": "1",
-                "cdCat03": "2"
-              },
-              "areaAxis": {
-                "axis": "cat02",
-                "scheme": "name"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "ffb17fbffc68347a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "psychiatric-hospital-count-per-100k",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:fewest-hospitals-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:psychiatric-hospital-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:psychiatric-hospital-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:healthcare",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:psychiatric-hospital-count",
           "kind": "ranking"
         }
       ],

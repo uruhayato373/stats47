@@ -2,6 +2,123 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-couple-both-65plus-households-mainly-agricultural-income",
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
+      "title": "いずれも65歳以上高齢夫婦世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6502"
+        },
+        "derived": false,
+        "configHash": "e2b990fd35ff09f2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
+      "title": "いずれも65歳以上高齢夫婦世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6503"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6503"
+        },
+        "derived": false,
+        "configHash": "76306df4b8d7ceef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-couple-both-65plus-households-mainly-other-income",
+      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
+      "title": "いずれも65歳以上高齢夫婦世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L6507"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L6507"
+        },
+        "derived": false,
+        "configHash": "67c433d061b4dd7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-other-income",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
       "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
       "title": "いずれも65歳以上高齢夫婦世帯数",
@@ -8281,106 +8398,6 @@
       "consumers": [
         {
           "pageId": "ranking:elementary-school-teachers-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-teachers-ratio-female",
-      "pageId": "ranking:elementary-school-teachers-ratio-female",
-      "title": "小学校教員割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E0410201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E0410201"
-        },
-        "derived": false,
-        "configHash": "5e1bfd73741ed1f4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-teachers-ratio-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-teachers-school-nurse",
-      "pageId": "ranking:elementary-school-teachers-school-nurse",
-      "title": "小学校教員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E2402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E2402"
-        },
-        "derived": false,
-        "configHash": "a004281940228b36"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "elementary-school-teachers-school-nurse-female",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-teachers-school-nurse",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elementary-school-teachers-school-nurse-female",
-      "pageId": null,
-      "title": "小学校教員数（養護教諭・養護助教諭）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E240202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E240202"
-        },
-        "derived": false,
-        "configHash": "3170b46307ee17e4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:elementary-school-teachers-school-nurse-female",
           "kind": "ranking"
         }
       ],

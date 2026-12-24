@@ -2,6 +2,102 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-male-age-50-54",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F210801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F210801"
+        },
+        "derived": false,
+        "configHash": "abff29b531b40a32"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-55-59",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F210901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F210901"
+        },
+        "derived": false,
+        "configHash": "9bdda8f4a5dd28df"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-60-64",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211001"
+        },
+        "derived": false,
+        "configHash": "9842c78e1765972d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-male-age-65-69",
       "pageId": null,
       "title": "就業者数",
@@ -4128,123 +4224,6 @@
         },
         {
           "pageId": "ranking:employees-professional-scientific-technical",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-public-administration-other",
-      "pageId": "ranking:employees-public-administration-other",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220725"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220725"
-        },
-        "derived": false,
-        "configHash": "8be031b53d30a79a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-public-administration-other",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-public-administration-other",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-real-estate-leasing",
-      "pageId": "ranking:employees-real-estate-leasing",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220717"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220717"
-        },
-        "derived": false,
-        "configHash": "3215a60e97f51f41"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-real-estate-leasing",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-real-estate-leasing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-retail",
-      "pageId": "ranking:employees-retail",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220715"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220715"
-        },
-        "derived": false,
-        "configHash": "47e65904f39b6a2f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-retail",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-retail",
           "kind": "ranking"
         }
       ],

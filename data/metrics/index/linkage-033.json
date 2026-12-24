@@ -2,6 +2,181 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "mother-child-households-in-dwellings",
+      "pageId": "ranking:mother-child-households-in-dwellings",
+      "title": "住宅に住む母子世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3230"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3230"
+        },
+        "derived": false,
+        "configHash": "767452953a8a3512"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mother-child-households-in-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mother-child-support-facility-count",
+      "pageId": "ranking:mother-child-support-facility-count",
+      "title": "母子生活支援施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2517"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2517"
+        },
+        "derived": false,
+        "configHash": "28e790a399d5a6b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mother-child-support-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mother-child-support-facility-residents",
+      "pageId": "ranking:mother-child-support-facility-residents",
+      "title": "母子生活支援施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2519"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2519"
+        },
+        "derived": false,
+        "configHash": "7e9b1579679c8ca6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mother-child-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mother-child-support-facility-staff-count-fulltime",
+      "pageId": "ranking:mother-child-support-facility-staff-count-fulltime",
+      "title": "母子生活支援施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2529"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2529"
+        },
+        "derived": false,
+        "configHash": "ff77c5f8956e2f4b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mother-child-support-facility-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mother-father-welfare-facility-count-basic",
+      "pageId": "ranking:mother-father-welfare-facility-count-basic",
+      "title": "母子・父子福祉施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2804"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2804"
+        },
+        "derived": false,
+        "configHash": "dfa3bca62968ded9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mother-father-welfare-facility-count-basic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mothers-age-at-first-birth",
       "pageId": "ranking:mothers-age-at-first-birth",
       "title": "第1子出生時の母の平均年齢",
@@ -8375,166 +8550,6 @@
       "consumers": [
         {
           "pageId": "ranking:national-price-regional-difference-index-health-medical",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-housing",
-      "pageId": "ranking:national-price-regional-difference-index-housing",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5206"
-        },
-        "derived": false,
-        "configHash": "fb36da962d8a8681"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-housing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-miscellaneous",
-      "pageId": "ranking:national-price-regional-difference-index-miscellaneous",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5214"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5214"
-        },
-        "derived": false,
-        "configHash": "c1af034f00798ba8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-miscellaneous",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-overall",
-      "pageId": "ranking:national-price-regional-difference-index-overall",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5201"
-        },
-        "derived": false,
-        "configHash": "bfb6d9ad55c8b35e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-overall",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-overall-excl-fresh-food",
-      "pageId": "ranking:national-price-regional-difference-index-overall-excl-fresh-food",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5202"
-        },
-        "derived": false,
-        "configHash": "a96891f22994f705"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-overall-excl-fresh-food",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "national-price-regional-difference-index-overall-excl-rent",
-      "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
-      "title": "全国物価地域差指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5203"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5203"
-        },
-        "derived": false,
-        "configHash": "9570dd1fb905f640"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
           "kind": "ranking"
         }
       ],

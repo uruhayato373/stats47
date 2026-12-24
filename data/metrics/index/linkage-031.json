@@ -2,6 +2,184 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "manufacturing-private-employees",
+      "pageId": "ranking:manufacturing-private-employees",
+      "title": "従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C220837"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C220837"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C220837"
+        },
+        "derived": false,
+        "configHash": "211fefe3ba87cea4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-private-employees",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:manufacturing-private-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "manufacturing-private-establishments",
+      "pageId": "ranking:manufacturing-private-establishments",
+      "title": "事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C210837"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C210837"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C210837"
+        },
+        "derived": false,
+        "configHash": "727f4c2805af402b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-private-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:business-demography",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "municipality-theme:local-economy",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:manufacturing-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "manufacturing-sales-private",
+      "pageId": null,
+      "title": "売上金額（製造業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C610107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C610107"
+        },
+        "derived": false,
+        "configHash": "a0a9d15c4995fa7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-sales-private",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:manufacturing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:manufacturing-sales-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "manufacturing-shipment",
+      "pageId": null,
+      "title": "製造品出荷額等",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020203",
+          "filters": {
+            "cdCat01": "C3401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020203",
+          "cdCat01": "C3401"
+        },
+        "derived": false,
+        "configHash": "4f1cd9a904af3dd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-shipment",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:manufacturing-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "manufacturing-shipment-amount",
       "pageId": "ranking:manufacturing-shipment-amount",
       "title": "製造品出荷額等",
@@ -3032,6 +3210,239 @@
         },
         {
           "pageId": "ranking:marine-fishery-catch",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
+      ]
+    },
+    {
+      "metricKey": "marine-fishery-management-entity-count",
+      "pageId": "ranking:marine-fishery-management-entity-count",
+      "title": "海面漁業の経営体数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002144717",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002144717",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "a109442e50978f61"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:marine-fishery-management-entity-count",
           "kind": "ranking"
         },
         {
@@ -10634,437 +11045,6 @@
         },
         {
           "pageId": "ranking:medical-services-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "medical-supplies-group-consumption-expenditure",
-      "pageId": "ranking:medical-supplies-group-consumption-expenditure",
-      "title": "保健医療用品・器具消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "060300000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "060300000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "ce1e8d83298e225c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:medical-supplies-group-consumption-expenditure-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:medical-supplies-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "medical-welfare-industry-annual-income",
-      "pageId": "ranking:medical-welfare-industry-annual-income",
-      "title": "医療・福祉で働く人の平均年収",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003426933",
-          "filters": {
-            "cdCat01": "01",
-            "cdCat02": "01",
-            "cdCat03": "01",
-            "cdCat04": "94"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003426933",
-          "cdCat01": "01",
-          "cdCat02": "01",
-          "cdCat03": "01",
-          "cdCat04": "94"
-        },
-        "ops": {
-          "tabCombination": [
-            {
-              "cdTab": "08,40",
-              "factor": 12
-            },
-            {
-              "cdTab": "12,44",
-              "factor": 1
-            }
-          ],
-          "valueScale": 0.1
-        },
-        "derived": true,
-        "configHash": "091428093477c92e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:medical-welfare-industry-annual-income",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:labor-wages",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "labor-wages"
-      ]
-    },
-    {
-      "metricKey": "medical-welfare-private-employees",
-      "pageId": "ranking:medical-welfare-private-employees",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220850"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220850"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220850"
-        },
-        "derived": false,
-        "configHash": "7723d762f51e1695"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:medical-welfare-private-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:medical-welfare-private-employees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "medical-welfare-private-establishments",
-      "pageId": "ranking:medical-welfare-private-establishments",
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C210850"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C210850"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C210850"
-        },
-        "derived": false,
-        "configHash": "a4369bbdc3a2a3ca"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:medical-welfare-private-establishments",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:business-demography",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:medical-welfare-private-establishments",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "medical-welfare-private-net-value-added",
-      "pageId": "ranking:medical-welfare-private-net-value-added",
-      "title": "業種別の純付加価値額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C620120"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C620120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C620120"
-        },
-        "derived": false,
-        "configHash": "792bacbe95898535"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:medical-welfare-private-net-value-added",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:medical-welfare-private-net-value-added",
           "kind": "ranking"
         }
       ],

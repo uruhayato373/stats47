@@ -2,6 +2,89 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "firefighting-expenses-prefecture",
+      "pageId": "ranking:firefighting-expenses-prefecture",
+      "title": "消防費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D310310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D310310"
+        },
+        "derived": false,
+        "configHash": "5f52452fcbc6ee88"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "per-capita-firefighting-expenditure-tokyo-municipal",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:firefighting-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fireproof-wooden-dwellings",
+      "pageId": "ranking:fireproof-wooden-dwellings",
+      "title": "防火木造住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H150102"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H150102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H150102"
+        },
+        "derived": false,
+        "configHash": "bca5a5de054d6445"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:fireproof-wooden-dwellings",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:fireproof-wooden-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fiscal-strength-index",
       "pageId": null,
       "title": "財政力指数",
@@ -11884,73 +11967,6 @@
         },
         {
           "pageId": "ranking:food-retail-store-count-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "food-retail-store-count-per-1000-alt",
-      "pageId": null,
-      "title": "飲食料品小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H06129"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H06129"
-        },
-        "derived": false,
-        "configHash": "cdede111a91a5f56"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:food-retail-store-count-per-1000-alt",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "food-retail-stores-establishment-census",
-      "pageId": "ranking:food-retail-stores-establishment-census",
-      "title": "飲食料品小売店数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H610103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H610103"
-        },
-        "derived": false,
-        "configHash": "9db3a0aa0b6fe8ad"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:food-retail-stores-establishment-census",
           "kind": "ranking"
         }
       ],

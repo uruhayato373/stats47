@@ -61,6 +61,7 @@ import { agriculturalFarmCount } from "../../../data/metrics/agricultural-farm-c
 import { agriculturalIncomeRatio } from "../../../data/metrics/agricultural-income-ratio";
 import { agriculturalIncome } from "../../../data/metrics/agricultural-income";
 import { agriculturalLandConversionArea } from "../../../data/metrics/agricultural-land-conversion-area";
+import { agriculturalManagementEntityCount } from "../../../data/metrics/agricultural-management-entity-count";
 import { agriculturalOutputPerEmployedPerson } from "../../../data/metrics/agricultural-output-per-employed-person";
 import { agriculturalOutputPerWorkerIndividualFarm } from "../../../data/metrics/agricultural-output-per-worker-individual-farm";
 import { agriculturalOutput } from "../../../data/metrics/agricultural-output";
@@ -547,6 +548,7 @@ import { coffeeDrinkConsumptionExpenditure } from "../../../data/metrics/coffee-
 import { coffeeShopConsumptionExpenditure } from "../../../data/metrics/coffee-shop-consumption-expenditure";
 import { cohabitingHouseholdMembers } from "../../../data/metrics/cohabiting-household-members";
 import { coldMedicineConsumptionExpenditure } from "../../../data/metrics/cold-medicine-consumption-expenditure";
+import { coldStoragePlantCount } from "../../../data/metrics/cold-storage-plant-count";
 import { collectedAmount } from "../../../data/metrics/collected-amount";
 import { colorectalCancerScreeningRate40plus } from "../../../data/metrics/colorectal-cancer-screening-rate-40plus";
 import { colorectalCancerScreeningRecipientsWorkplace } from "../../../data/metrics/colorectal-cancer-screening-recipients-workplace";
@@ -1050,6 +1052,7 @@ import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics
 import { domesticServicesGroupConsumptionExpenditure } from "../../../data/metrics/domestic-services-group-consumption-expenditure";
 import { domesticStudentRemittanceConsumptionExpenditure } from "../../../data/metrics/domestic-student-remittance-consumption-expenditure";
 import { domesticTravelConsumptionByDestination } from "../../../data/metrics/domestic-travel-consumption-by-destination";
+import { domesticTravelSpendingPerVisitorByDestination } from "../../../data/metrics/domestic-travel-spending-per-visitor-by-destination";
 import { domesticViolenceConsultationsPer100k } from "../../../data/metrics/domestic-violence-consultations-per-100k";
 import { domesticViolenceConsultations } from "../../../data/metrics/domestic-violence-consultations";
 import { donationsConsumptionExpenditure } from "../../../data/metrics/donations-consumption-expenditure";
@@ -1608,7 +1611,6 @@ import { familyCaseCountMediation } from "../../../data/metrics/family-case-coun
 import { familyCaseCountTotal } from "../../../data/metrics/family-case-count-total";
 import { familyWorkersEmploymentStatusSurvey } from "../../../data/metrics/family-workers-employment-status-survey";
 import { familyWorkers } from "../../../data/metrics/family-workers";
-import { farmBusinessEntityCount } from "../../../data/metrics/farm-business-entity-count";
 import { farmExpenditureAvgPropensityToConsume } from "../../../data/metrics/farm-expenditure-avg-propensity-to-consume";
 import { farmExpenditureHouseholdExpenses } from "../../../data/metrics/farm-expenditure-household-expenses";
 import { farmHouseholdExpenditurePerMonth } from "../../../data/metrics/farm-household-expenditure-per-month";
@@ -2580,6 +2582,7 @@ import { inPrefectureGraduatesEnteringInPrefectureUniversity } from "../../../da
 import { inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-junior-college";
 import { inPrefectureGraduatesEnteringOtherPrefectureUniversity } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-university";
 import { inboundTravelConsumptionByDestination } from "../../../data/metrics/inbound-travel-consumption-by-destination";
+import { inboundTravelSpendingPerVisitorByDestination } from "../../../data/metrics/inbound-travel-spending-per-visitor-by-destination";
 import { inboundVisitSampleByDestination } from "../../../data/metrics/inbound-visit-sample-by-destination";
 import { inboundVisitorsByDestination } from "../../../data/metrics/inbound-visitors-by-destination";
 import { incomeFromOutsidePrefectureNominalH17 } from "../../../data/metrics/income-from-outside-prefecture-nominal-h17";
@@ -2627,6 +2630,7 @@ import { informationPrivateEmployees } from "../../../data/metrics/information-p
 import { informationPrivateEstablishments } from "../../../data/metrics/information-private-establishments";
 import { inlandAquacultureHarvest } from "../../../data/metrics/inland-aquaculture-harvest";
 import { inlandFisheryCatch } from "../../../data/metrics/inland-fishery-catch";
+import { inlandFisheryManagementEntityCount } from "../../../data/metrics/inland-fishery-management-entity-count";
 import { innHotelRooms } from "../../../data/metrics/inn-hotel-rooms";
 import { innsHotels } from "../../../data/metrics/inns-hotels";
 import { inpatientDaysGeneralHospital } from "../../../data/metrics/inpatient-days-general-hospital";
@@ -3116,6 +3120,7 @@ import { marineAquacultureHarvest } from "../../../data/metrics/marine-aquacultu
 import { marineAquacultureOutput } from "../../../data/metrics/marine-aquaculture-output";
 import { marineFisheryAquacultureOutputValue } from "../../../data/metrics/marine-fishery-aquaculture-output-value";
 import { marineFisheryCatch } from "../../../data/metrics/marine-fishery-catch";
+import { marineFisheryManagementEntityCount } from "../../../data/metrics/marine-fishery-management-entity-count";
 import { marineFisheryOutputValue } from "../../../data/metrics/marine-fishery-output-value";
 import { maritimeImportExportCargo } from "../../../data/metrics/maritime-import-export-cargo";
 import { marriageRatePer1000 } from "../../../data/metrics/marriage-rate-per-1000";
@@ -6111,6 +6116,7 @@ const METRICS: readonly MetricConfig[] = [
   agriculturalIncomeRatio,
   agriculturalIncome,
   agriculturalLandConversionArea,
+  agriculturalManagementEntityCount,
   agriculturalOutputPerEmployedPerson,
   agriculturalOutputPerWorkerIndividualFarm,
   agriculturalOutput,
@@ -6597,6 +6603,7 @@ const METRICS: readonly MetricConfig[] = [
   coffeeShopConsumptionExpenditure,
   cohabitingHouseholdMembers,
   coldMedicineConsumptionExpenditure,
+  coldStoragePlantCount,
   collectedAmount,
   colorectalCancerScreeningRate40plus,
   colorectalCancerScreeningRecipientsWorkplace,
@@ -7100,6 +7107,7 @@ const METRICS: readonly MetricConfig[] = [
   domesticServicesGroupConsumptionExpenditure,
   domesticStudentRemittanceConsumptionExpenditure,
   domesticTravelConsumptionByDestination,
+  domesticTravelSpendingPerVisitorByDestination,
   domesticViolenceConsultationsPer100k,
   domesticViolenceConsultations,
   donationsConsumptionExpenditure,
@@ -7658,7 +7666,6 @@ const METRICS: readonly MetricConfig[] = [
   familyCaseCountTotal,
   familyWorkersEmploymentStatusSurvey,
   familyWorkers,
-  farmBusinessEntityCount,
   farmExpenditureAvgPropensityToConsume,
   farmExpenditureHouseholdExpenses,
   farmHouseholdExpenditurePerMonth,
@@ -8630,6 +8637,7 @@ const METRICS: readonly MetricConfig[] = [
   inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege,
   inPrefectureGraduatesEnteringOtherPrefectureUniversity,
   inboundTravelConsumptionByDestination,
+  inboundTravelSpendingPerVisitorByDestination,
   inboundVisitSampleByDestination,
   inboundVisitorsByDestination,
   incomeFromOutsidePrefectureNominalH17,
@@ -8677,6 +8685,7 @@ const METRICS: readonly MetricConfig[] = [
   informationPrivateEstablishments,
   inlandAquacultureHarvest,
   inlandFisheryCatch,
+  inlandFisheryManagementEntityCount,
   innHotelRooms,
   innsHotels,
   inpatientDaysGeneralHospital,
@@ -9166,6 +9175,7 @@ const METRICS: readonly MetricConfig[] = [
   marineAquacultureOutput,
   marineFisheryAquacultureOutputValue,
   marineFisheryCatch,
+  marineFisheryManagementEntityCount,
   marineFisheryOutputValue,
   maritimeImportExportCargo,
   marriageRatePer1000,

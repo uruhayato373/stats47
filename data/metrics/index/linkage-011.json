@@ -2,6 +2,139 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-built-2001-2005",
+      "pageId": "ranking:dwellings-built-2001-2005",
+      "title": "建築時期別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1620"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1620"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1620"
+        },
+        "derived": false,
+        "configHash": "599f5fe8c3e49ac3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-built-2001-2005",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-built-2001-2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-built-2006-2008-sep",
+      "pageId": "ranking:dwellings-built-2006-2008-sep",
+      "title": "建築時期別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1621"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1621"
+        },
+        "derived": false,
+        "configHash": "5892d66d332a36a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-built-2006-2008-sep",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:dwellings-built-2006-2008-sep",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-built-2006-2010",
+      "pageId": "ranking:dwellings-built-2006-2010",
+      "title": "建築時期別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1622"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1622"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H1622"
+        },
+        "derived": false,
+        "configHash": "9ca5a7c6d84f0f1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-built-2006-2010",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-built-2006-2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-2011-2013-sep",
       "pageId": "ranking:dwellings-built-2011-2013-sep",
       "title": "建築時期別住宅数",
@@ -5403,123 +5536,6 @@
       "consumers": [
         {
           "pageId": "ranking:elderly-class-lecture-count-per-million",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-couple-both-65plus-households-mainly-agricultural-income",
-      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
-      "title": "いずれも65歳以上高齢夫婦世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6502"
-        },
-        "derived": false,
-        "configHash": "e2b990fd35ff09f2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-agricultural-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-      "title": "いずれも65歳以上高齢夫婦世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6503"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6503"
-        },
-        "derived": false,
-        "configHash": "76306df4b8d7ceef"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-non-agricultural-business-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-couple-both-65plus-households-mainly-other-income",
-      "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
-      "title": "いずれも65歳以上高齢夫婦世帯数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L6507"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L6507"
-        },
-        "derived": false,
-        "configHash": "67c433d061b4dd7b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-couple-both-65plus-households-mainly-other-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:elderly-couple-both-65plus-households-mainly-other-income",
           "kind": "ranking"
         }
       ],

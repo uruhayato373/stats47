@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 178,
   "ranking": {
-    "metrics": 5972,
-    "activeMetrics": 5826,
-    "applicableMetrics": 5728,
-    "activeApplicableMetrics": 5585,
+    "metrics": 5977,
+    "activeMetrics": 5831,
+    "applicableMetrics": 5733,
+    "activeApplicableMetrics": 5590,
     "notApplicable": 244,
     "activeNotApplicable": 241,
-    "resolved": 5728,
+    "resolved": 5733,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5585,
+    "activeResolved": 5590,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -301,7 +301,7 @@
       "financial-literacy-survey": 1,
       "fire-annual-report": 25,
       "fishery-aquaculture-production": 21,
-      "fishery-census": 12,
+      "fishery-census": 15,
       "fixed-asset-tax-land-statistics": 12,
       "flood-statistics": 9,
       "food-poisoning-statistics": 1,
@@ -321,7 +321,7 @@
       "housing-finance-user-survey": 1,
       "housing-land-survey": 280,
       "housing-starts-statistics": 36,
-      "inbound-consumption-survey": 3,
+      "inbound-consumption-survey": 4,
       "industrial-statistics": 3,
       "insurance-rate-org-statistics": 39,
       "japan-post-statistics": 10,
@@ -413,7 +413,7 @@
       "telecommunications-contract-share-quarterly": 2,
       "telecommunications-service-contract-report": 6,
       "traffic-accident-statistics": 19,
-      "travel-tourism-consumption-survey": 1,
+      "travel-tourism-consumption-survey": 2,
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
       "vehicle-registration-statistics": 1,
@@ -3284,7 +3284,7 @@
     },
     {
       "surveyId": "fishery-census",
-      "rankingCount": 12,
+      "rankingCount": 15,
       "themeKeys": [
         "fishery-marine"
       ],
@@ -3526,7 +3526,7 @@
     },
     {
       "surveyId": "inbound-consumption-survey",
-      "rankingCount": 3,
+      "rankingCount": 4,
       "themeKeys": [
         "tourism"
       ],
@@ -5258,7 +5258,7 @@
     },
     {
       "surveyId": "travel-tourism-consumption-survey",
-      "rankingCount": 1,
+      "rankingCount": 2,
       "themeKeys": [
         "tourism"
       ],

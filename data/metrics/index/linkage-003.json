@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "block-park-count",
+      "pageId": "ranking:block-park-count",
+      "title": "街区公園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H9102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H9102"
+        },
+        "derived": false,
+        "configHash": "cd53f55787b2a54c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "block-park-count-per-100km2",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:block-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "block-park-count-per-100km2",
       "pageId": null,
       "title": "街区公園数",
@@ -11994,41 +12030,6 @@
         "construction-industry",
         "occupation-salary"
       ]
-    },
-    {
-      "metricKey": "carried-forward-income-prefecture",
-      "pageId": "ranking:carried-forward-income-prefecture",
-      "title": "繰越金",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D310113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D310113"
-        },
-        "derived": false,
-        "configHash": "6bb2e1362c10a8c9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:carried-forward-income-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

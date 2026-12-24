@@ -2,6 +2,100 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "commuters-to-other-municipalities-male",
+      "pageId": "ranking:commuters-to-other-municipalities-male",
+      "title": "他市区町村への通勤者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F270501"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F270501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F270501"
+        },
+        "derived": false,
+        "configHash": "dc0a52ea0d68e535"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:commuters-to-other-municipalities-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-mobility",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:commuters-to-other-municipalities-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "commuters-to-other-municipality-same-prefecture",
+      "pageId": "ranking:commuters-to-other-municipality-same-prefecture",
+      "title": "県内他市区町村への通勤・通学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H7303"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H7303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H7303"
+        },
+        "derived": false,
+        "configHash": "acbf7236fe22908d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:commuters-to-other-municipality-same-prefecture",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-mobility",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:commuters-to-other-municipality-same-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "commuters-to-other-municipality-same-prefecture-bicycle",
       "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bicycle",
       "title": "県内他市区町村への通勤・通学者数",
@@ -9611,70 +9705,6 @@
       "consumers": [
         {
           "pageId": "ranking:consumer-price-index-housing-incl-owner-rent",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "consumer-price-index-miscellaneous",
-      "pageId": "ranking:consumer-price-index-miscellaneous",
-      "title": "消費者物価指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5113"
-        },
-        "derived": false,
-        "configHash": "14a1864321c7d73c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:consumer-price-index-miscellaneous",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "consumer-price-index-total-excl-fresh-food-incl-owner-rent",
-      "pageId": "ranking:consumer-price-index-total-excl-fresh-food-incl-owner-rent",
-      "title": "消費者物価指数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C5103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C5103"
-        },
-        "derived": false,
-        "configHash": "ff8955a0ab5e2913"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:consumer-price-index-total-excl-fresh-food-incl-owner-rent",
           "kind": "ranking"
         }
       ],

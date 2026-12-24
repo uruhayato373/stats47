@@ -2,6 +2,106 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elementary-school-teachers-ratio-female",
+      "pageId": "ranking:elementary-school-teachers-ratio-female",
+      "title": "小学校教員割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E0410201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E0410201"
+        },
+        "derived": false,
+        "configHash": "5e1bfd73741ed1f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-teachers-ratio-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elementary-school-teachers-school-nurse",
+      "pageId": "ranking:elementary-school-teachers-school-nurse",
+      "title": "小学校教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2402"
+        },
+        "derived": false,
+        "configHash": "a004281940228b36"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "elementary-school-teachers-school-nurse-female",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-teachers-school-nurse",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elementary-school-teachers-school-nurse-female",
+      "pageId": null,
+      "title": "小学校教員数（養護教諭・養護助教諭）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E240202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E240202"
+        },
+        "derived": false,
+        "configHash": "3170b46307ee17e4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-teachers-school-nurse-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary-school-within-1km-household-ratio",
       "pageId": null,
       "title": "小学校まで1km未満の世帯の割合",
@@ -5157,102 +5257,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-male-age-45-49",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-male-age-50-54",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F210801"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F210801"
-        },
-        "derived": false,
-        "configHash": "abff29b531b40a32"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-male-age-50-54",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-male-age-55-59",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F210901"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F210901"
-        },
-        "derived": false,
-        "configHash": "9bdda8f4a5dd28df"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-male-age-55-59",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-male-age-60-64",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F211001"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F211001"
-        },
-        "derived": false,
-        "configHash": "9842c78e1765972d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-male-age-60-64",
           "kind": "ranking"
         }
       ],

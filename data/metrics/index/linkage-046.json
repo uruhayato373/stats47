@@ -2,6 +2,215 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "public-nursery-enrolled-children",
+      "pageId": "ranking:public-nursery-enrolled-children",
+      "title": "公営保育所等在所児数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250604"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J250604"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250604"
+        },
+        "derived": false,
+        "configHash": "22a5b62db1d0aa06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:public-nursery-enrolled-children",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:childcare-services",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:public-nursery-enrolled-children",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-nursery-facility-count",
+      "pageId": "ranking:public-nursery-facility-count",
+      "title": "公営保育所等数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250303"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020210",
+          "filters": {
+            "cdCat01": "J250303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250303"
+        },
+        "derived": false,
+        "configHash": "e5d07a430af37274"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:public-nursery-facility-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:childcare-services",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:public-nursery-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-nursery-ratio",
+      "pageId": "ranking:public-nursery-ratio",
+      "title": "公営保育所等割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E01305"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E01305"
+        },
+        "derived": false,
+        "configHash": "13a4a9b41ed5c3af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-nursery-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-nursery-student-ratio",
+      "pageId": "ranking:public-nursery-student-ratio",
+      "title": "公営保育所等在所児比率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E05205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E05205"
+        },
+        "derived": false,
+        "configHash": "25992be18dfd877a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-nursery-student-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-phone-count",
+      "pageId": "ranking:public-phone-count",
+      "title": "公衆電話設置台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H7602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H7602"
+        },
+        "derived": false,
+        "configHash": "ac563ee22b6b3211"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:public-phone-count",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-count-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-prefecture-vanishing",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:public-phone-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-phone-count-per-1000",
       "pageId": null,
       "title": "公衆電話設置台数",
@@ -10805,181 +11014,6 @@
       "consumers": [
         {
           "pageId": "ranking:registered-foreign-population-philippines",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "registered-foreign-population-south-america",
-      "pageId": "ranking:registered-foreign-population-south-america",
-      "title": "外国人登録人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A3104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A3104"
-        },
-        "derived": false,
-        "configHash": "1b9fbd5164fb3f5a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:registered-foreign-population-south-america",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "registered-foreign-population-thailand",
-      "pageId": "ranking:registered-foreign-population-thailand",
-      "title": "外国人登録人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A310105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A310105"
-        },
-        "derived": false,
-        "configHash": "7347cdd1984acad2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:registered-foreign-population-thailand",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "registered-foreign-population-uk",
-      "pageId": "ranking:registered-foreign-population-uk",
-      "title": "外国人登録人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A310201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A310201"
-        },
-        "derived": false,
-        "configHash": "2fac6feee61eb571"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:registered-foreign-population-uk",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "registered-foreign-population-usa",
-      "pageId": "ranking:registered-foreign-population-usa",
-      "title": "外国人登録人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A310301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A310301"
-        },
-        "derived": false,
-        "configHash": "408ce9ef2f17fa98"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:registered-foreign-population-usa",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "registered-foreigner-population",
-      "pageId": "ranking:registered-foreigner-population",
-      "title": "外国人登録人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A3100"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A3100"
-        },
-        "derived": false,
-        "configHash": "9560a5859fd34366"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:registered-foreigner-population",
           "kind": "ranking"
         }
       ],

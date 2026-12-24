@@ -2,6 +2,74 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "gross-prefectural-product-government-service-producers-public-administration",
+      "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
+      "title": "県内総生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C110303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C110303"
+        },
+        "derived": false,
+        "configHash": "a2c27193f0daaf24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:gross-prefectural-product-government-service-producers-public-administration",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gross-prefectural-product-government-service-producers-services",
+      "pageId": "ranking:gross-prefectural-product-government-service-producers-services",
+      "title": "県内総生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C110302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C110302"
+        },
+        "derived": false,
+        "configHash": "cc24ff06faaba3b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:gross-prefectural-product-government-service-producers-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-health-social-h23",
       "pageId": "ranking:gross-prefectural-product-health-social-h23",
       "title": "県内総生産額",
@@ -8998,90 +9066,6 @@
       "consumers": [
         {
           "pageId": "ranking:health-insurance-premium-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "health-medical-expenditure-total",
-      "pageId": "ranking:health-medical-expenditure-total",
-      "title": "保健医療費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "060000000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "060000000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "0a8b9f58c21e31d3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:health-medical-expenditure-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "health-physical-education-expense-municipal",
-      "pageId": "ranking:health-physical-education-expense-municipal",
-      "title": "保健体育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3203108"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020204",
-          "filters": {
-            "cdCat01": "D3203108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3203108"
-        },
-        "derived": false,
-        "configHash": "8b31c0a29283db65"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:health-physical-education-expense-municipal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:health-physical-education-expense-municipal",
           "kind": "ranking"
         }
       ],

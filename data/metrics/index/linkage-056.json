@@ -2,6 +2,213 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "train-fare-consumption-expenditure",
+      "pageId": "ranking:train-fare-consumption-expenditure",
+      "title": "鉄道運賃消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "070100010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "070100010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "c77be491bd686a32"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:train-fare-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:train-fare-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:railway",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "railway"
+      ]
+    },
+    {
+      "metricKey": "train-student-pass-consumption-expenditure",
+      "pageId": "ranking:train-student-pass-consumption-expenditure",
+      "title": "鉄道通学定期代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "070100020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "070100020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "03c643da8f3f5ed5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:train-student-pass-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:railway",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "railway"
+      ]
+    },
+    {
+      "metricKey": "training-gym-count-private",
+      "pageId": "ranking:training-gym-count-private",
+      "title": "トレーニング場数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G320109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G320109"
+        },
+        "derived": false,
+        "configHash": "4d6fe52a2c7dca2d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:training-gym-count-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "training-gym-public",
+      "pageId": "ranking:training-gym-public",
+      "title": "トレーニング場数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G310209"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G310209"
+        },
+        "derived": false,
+        "configHash": "ad379ed24fd0c335"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:training-gym-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "transfers-in-municipal",
+      "pageId": "ranking:transfers-in-municipal",
+      "title": "繰入金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D320118"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D320118"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D320118"
+        },
+        "derived": false,
+        "configHash": "0dd946565c029501"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:transfers-in-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:transfers-in-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "transport-cleaning-packing-workers-from2010",
       "pageId": "ranking:transport-cleaning-packing-workers-from2010",
       "title": "運搬・清掃・包装等従事者数",
@@ -9039,181 +9246,6 @@
       "consumers": [
         {
           "pageId": "ranking:unemployment-rate-woman",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "unemployment-relief-expenditure-municipal-finance",
-      "pageId": "ranking:unemployment-relief-expenditure-municipal-finance",
-      "title": "失業対策事業費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D320408"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D320408"
-        },
-        "derived": false,
-        "configHash": "dcad7c483fe4c2e3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:unemployment-relief-expenditure-municipal-finance",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:unemployment-relief-expenditure-municipal-finance",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "union-health-insurance-association-count",
-      "pageId": "ranking:union-health-insurance-association-count",
-      "title": "組合管掌健康保険組合数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J4301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J4301"
-        },
-        "derived": false,
-        "configHash": "4ed1f7b23090770d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:union-health-insurance-association-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "union-health-insurance-benefit-amount",
-      "pageId": "ranking:union-health-insurance-benefit-amount",
-      "title": "組合管掌健康保険給付金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J4305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J4305"
-        },
-        "derived": false,
-        "configHash": "90c68996829a1481"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:union-health-insurance-benefit-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "union-health-insurance-benefit-amount-dependents",
-      "pageId": "ranking:union-health-insurance-benefit-amount-dependents",
-      "title": "組合管掌健康保険給付金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J430502"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J430502"
-        },
-        "derived": false,
-        "configHash": "f9936fc8b6ba1dc3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:union-health-insurance-benefit-amount-dependents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "union-health-insurance-benefit-amount-insured",
-      "pageId": "ranking:union-health-insurance-benefit-amount-insured",
-      "title": "組合管掌健康保険給付金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J430501"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J430501"
-        },
-        "derived": false,
-        "configHash": "3a9a5703156889a8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:union-health-insurance-benefit-amount-insured",
           "kind": "ranking"
         }
       ],

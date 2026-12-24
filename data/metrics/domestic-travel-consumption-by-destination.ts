@@ -13,15 +13,15 @@ export const domesticTravelConsumptionByDestination: MetricConfig = {
     "kind": "external",
     "fetcherKey": "manual",
     "displayName": "観光庁「旅行・観光消費動向調査」都道府県別集計",
-    "url": "https://www.mlit.go.jp/kankocho/content/002009172.xlsx",
+    "url": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx",
     "config": {
       "source": {
         "name": "観光庁「旅行・観光消費動向調査」都道府県別集計",
-        "url": "https://www.mlit.go.jp/kankocho/content/002009172.xlsx"
+        "url": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx"
       },
       "provenance": {
         "publicationIndexUrl": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shohidoko.html",
-        "url": "https://www.mlit.go.jp/kankocho/content/002009172.xlsx",
+        "url": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx",
         "table": "表1-3「都道府県（47区分）別，費目（7区分）別 旅行消費額【全目的】」",
         "valueColumn": "C9:C55（訪問地B列、7費目D:J列。県間交通費の56行を除外）",
         "dataYear": "2025年（暦年）",

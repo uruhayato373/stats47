@@ -39,6 +39,14 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-24 旅行消費単価 2 指標。
+  "domestic-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
+  "inbound-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
+  // 2026-12-24 農林業・漁業センサスの経営体数と施設数 4 指標。
+  "agricultural-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "marine-fishery-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "inland-fishery-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "cold-storage-plant-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
   // 2026-12-20 SSDS の拡充 43 指標。量・件数・金額・分布の位置で、どれも高低で良し悪しが決まらないため neutral にした。
   "annual-income-decile-1-2-all-households": { polarity: "neutral", evidence: "十分位の階級値は所得分布の位置を示す量で、高いことの良し悪しは決まらない" },
   "annual-income-decile-1-2-worker-households": { polarity: "neutral", evidence: "十分位の階級値は所得分布の位置を示す量で、高いことの良し悪しは決まらない" },
@@ -379,7 +387,6 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "long-term-care-certification-rate": { polarity: "neutral", evidence: "高齢の人が多いほど高くなり、必要な人が認定を受けている結果でもあるので、低いほど望ましいとは言えない。" },
   "generic-drug-dispensing-share": { polarity: "higher-is-better", evidence: "国が使用割合の目標を定めて引き上げを進めている。" },
   "us-forces-exclusive-facility-area": { polarity: "neutral", evidence: "面積の多少を良し悪しとして扱わない。" },
-  "farm-business-entity-count": { polarity: "neutral", evidence: "農地の広さと経営の規模で決まる数で、多いほど望ましいとは言えない。" },
   "farmers-market-sales-amount": { polarity: "neutral", evidence: "県の人口や農地の規模で変わる合計額で、多いほど望ましいとは言えない。" },
   "late-elderly-insurance-premium-per-person": { polarity: "neutral", evidence: "所得の水準と医療費の両方で決まり、低いほど望ましいとは言えない。" },
   "employees-pension-average-monthly-amount": { polarity: "higher-is-better", evidence: "受け取る年金の額が多いほど、老後の収入が多い。" },

@@ -2,6 +2,229 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "psychiatric-hospital-avg-length-of-stay",
+      "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
+      "title": "精神科病院平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10205"
+        },
+        "derived": false,
+        "configHash": "54690563cc8ac7f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:psychiatric-hospital-avg-length-of-stay-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:psychiatric-hospital-avg-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-bed-count",
+      "pageId": "ranking:psychiatric-hospital-bed-count",
+      "title": "精神科病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521120"
+        },
+        "derived": false,
+        "configHash": "8e49de4819fc4143"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-bed-count-public-medical-institutions",
+      "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
+      "title": "精神科病院病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521121"
+        },
+        "derived": false,
+        "configHash": "f4033581523f618e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-hospital-bed-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-bed-occupancy-rate",
+      "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
+      "title": "精神科病院病床利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I10204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I10204"
+        },
+        "derived": false,
+        "configHash": "927e8ccaaec882f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:psychiatric-hospital-bed-occupancy-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:psychiatric-hospital-bed-occupancy-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "psychiatric-hospital-count",
+      "pageId": "ranking:psychiatric-hospital-count",
+      "title": "精神科病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I510110"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004048408",
+          "filters": {
+            "cdCat01": "1",
+            "cdCat03": "2"
+          },
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I510110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004048408",
+                "cdCat01": "1",
+                "cdCat03": "2"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ffb17fbffc68347a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "psychiatric-hospital-count-per-100k",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:psychiatric-hospital-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:psychiatric-hospital-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:psychiatric-hospital-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "psychiatric-hospital-count-per-100k",
       "pageId": null,
       "title": "精神科病院数",
@@ -6626,215 +6849,6 @@
       "consumers": [
         {
           "pageId": "ranking:public-museum-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-enrolled-children",
-      "pageId": "ranking:public-nursery-enrolled-children",
-      "title": "公営保育所等在所児数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J250604"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J250604"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J250604"
-        },
-        "derived": false,
-        "configHash": "22a5b62db1d0aa06"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:public-nursery-enrolled-children",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:public-nursery-enrolled-children",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-facility-count",
-      "pageId": "ranking:public-nursery-facility-count",
-      "title": "公営保育所等数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J250303"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020210",
-          "filters": {
-            "cdCat01": "J250303"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J250303"
-        },
-        "derived": false,
-        "configHash": "e5d07a430af37274"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:public-nursery-facility-count",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:public-nursery-facility-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-ratio",
-      "pageId": "ranking:public-nursery-ratio",
-      "title": "公営保育所等割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E01305"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E01305"
-        },
-        "derived": false,
-        "configHash": "13a4a9b41ed5c3af"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-nursery-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-nursery-student-ratio",
-      "pageId": "ranking:public-nursery-student-ratio",
-      "title": "公営保育所等在所児比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010205",
-          "filters": {
-            "cdCat01": "#E05205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010205",
-          "cdCat01": "#E05205"
-        },
-        "derived": false,
-        "configHash": "25992be18dfd877a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-nursery-student-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-phone-count",
-      "pageId": "ranking:public-phone-count",
-      "title": "公衆電話設置台数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7602"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7602"
-        },
-        "derived": false,
-        "configHash": "ac563ee22b6b3211"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:public-phone-count",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-count-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-prefecture-vanishing",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:public-phone-count",
           "kind": "ranking"
         }
       ],

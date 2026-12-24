@@ -1,12 +1,12 @@
 import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
 import type { MetricConfig } from "../../packages/data-configs/src/types";
 
-export const farmBusinessEntityCount: MetricConfig = {
-  "key": "farm-business-entity-count",
-  "title": "農業経営体の数",
-  "subtitle": "2020年",
-  "description": "農産物の生産や農作業の受託を、決められた規模以上で行う個人や法人の数。",
-  "note": "農林水産省「農林業センサス」の2020年の値。自家用だけを作る小さな農家は含まない。",
+export const agriculturalManagementEntityCount: MetricConfig = {
+  "key": "agricultural-management-entity-count",
+  "title": "農業経営体数",
+  "subtitle": "個人経営体と団体経営体の合計",
+  "description": "農産物の生産や農作業の受託を一定の規模以上で行う経営体の数。経営耕地が30a以上の世帯や法人などを数える。",
+  "note": "2020年2月1日現在（農林業センサス）。",
   "unit": "経営体",
   "category": "agriculture",
   "source": {
@@ -28,16 +28,12 @@ export const farmBusinessEntityCount: MetricConfig = {
     "to": 2020
   },
   "yearFormat": "calendar",
-  "visualization": {
+  visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateGreens",
     "colorSchemeType": "sequential",
-    "domain": { "mode": "zero" },
   },
-  "display": {
-    "conversionFactor": 1,
-    "decimalPlaces": 0
-  },
+  "display": { "conversionFactor": 1, "decimalPlaces": 0 },
   "calculation": {
     "isCalculated": false
   },

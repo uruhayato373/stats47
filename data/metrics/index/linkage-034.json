@@ -2,6 +2,166 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "national-price-regional-difference-index-housing",
+      "pageId": "ranking:national-price-regional-difference-index-housing",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5206"
+        },
+        "derived": false,
+        "configHash": "fb36da962d8a8681"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-housing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-miscellaneous",
+      "pageId": "ranking:national-price-regional-difference-index-miscellaneous",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5214"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5214"
+        },
+        "derived": false,
+        "configHash": "c1af034f00798ba8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-miscellaneous",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-overall",
+      "pageId": "ranking:national-price-regional-difference-index-overall",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5201"
+        },
+        "derived": false,
+        "configHash": "bfb6d9ad55c8b35e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-overall",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-overall-excl-fresh-food",
+      "pageId": "ranking:national-price-regional-difference-index-overall-excl-fresh-food",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5202"
+        },
+        "derived": false,
+        "configHash": "a96891f22994f705"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-overall-excl-fresh-food",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-price-regional-difference-index-overall-excl-rent",
+      "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
+      "title": "全国物価地域差指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5203"
+        },
+        "derived": false,
+        "configHash": "9570dd1fb905f640"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-price-regional-difference-index-transport-communication",
       "pageId": "ranking:national-price-regional-difference-index-transport-communication",
       "title": "全国物価地域差指数",
@@ -9599,178 +9759,6 @@
         "construction-industry",
         "living-housing"
       ]
-    },
-    {
-      "metricKey": "new-inpatients",
-      "pageId": "ranking:new-inpatients",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821002"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821002"
-        },
-        "derived": false,
-        "configHash": "999b2d26829ee5f9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-inpatients-general-hospital",
-      "pageId": "ranking:new-inpatients-general-hospital",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821102"
-        },
-        "derived": false,
-        "configHash": "092157673237e32c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients-general-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-inpatients-psychiatric-hospital",
-      "pageId": "ranking:new-inpatients-psychiatric-hospital",
-      "title": "新入院患者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I821202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I821202"
-        },
-        "derived": false,
-        "configHash": "96e442ac25bb16f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-inpatients-psychiatric-hospital",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-job-applications-general",
-      "pageId": "ranking:new-job-applications-general",
-      "title": "新規求職申込件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F3101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F3101"
-        },
-        "derived": false,
-        "configHash": "f25de822ac476241"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:new-job-applications-general",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "new-owner-occupied-housing-ratio",
-      "pageId": "ranking:new-owner-occupied-housing-ratio",
-      "title": "着工新設持ち家比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H01601"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H01601"
-        },
-        "derived": false,
-        "configHash": "2ef595c58530e45e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:new-owner-occupied-housing-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

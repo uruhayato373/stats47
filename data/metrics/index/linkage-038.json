@@ -2,6 +2,193 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "other-pet-service-consumption-expenditure",
+      "pageId": "ranking:other-pet-service-consumption-expenditure",
+      "title": "他のペット関連サービス消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090205020",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090205020",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "27950c8a80b24cc5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-pet-service-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prefecture-job-placements-general",
+      "pageId": "ranking:other-prefecture-job-placements-general",
+      "title": "他県への就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F310603"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F310603"
+        },
+        "derived": false,
+        "configHash": "1377f746fb8ba2cd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prefecture-job-placements-general",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prepared-food-consumption-expenditure",
+      "pageId": "ranking:other-prepared-food-consumption-expenditure",
+      "title": "他の調理食品のその他消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010920120",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010920120",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "b094c46d5ca2e8c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prepared-food-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-prepared-foods-group-consumption-expenditure",
+      "pageId": "ranking:other-prepared-foods-group-consumption-expenditure",
+      "title": "他の調理食品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010920000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010920000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "003c1bbc95ddd897"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-prepared-foods-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-processed-fish-ext-consumption-expenditure",
+      "pageId": "ranking:other-processed-fish-ext-consumption-expenditure",
+      "title": "他の魚介加工品のその他消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010240050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010240050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "cb5a36ac4ae4c387"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-other",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:other-processed-fish-ext-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-processed-meat-consumption-expenditure",
       "pageId": "ranking:other-processed-meat-consumption-expenditure",
       "title": "他の加工肉消費支出額",
@@ -5914,780 +6101,6 @@
         },
         {
           "pageId": "ranking:paid-nursing-home-residents",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paid-nursing-home-residents-per-1000-65plus",
-      "pageId": "ranking:paid-nursing-home-residents-per-1000-65plus",
-      "title": "有料老人ホーム在所者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J04204"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J04204"
-        },
-        "derived": false,
-        "configHash": "02aacee05822e6e3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:paid-nursing-home-residents-per-1000-65plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "paid-nursing-home-staff",
-      "pageId": "ranking:paid-nursing-home-staff",
-      "title": "有料老人ホーム従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230225"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230225"
-        },
-        "derived": false,
-        "configHash": "31624f0800dee45b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:paid-nursing-home-staff",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "painless-delivery-hospital-count",
-      "pageId": "ranking:painless-delivery-hospital-count",
-      "title": "無痛分娩を行った病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004024871",
-          "filters": {
-            "cdTab": "54",
-            "cdCat01": "200",
-            "cdCat03": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004024871",
-          "cdCat01": "200",
-          "cdCat03": "1",
-          "cdTab": "54"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat02",
-            "scheme": "name"
-          }
-        },
-        "derived": true,
-        "configHash": "8b05e8db1398ebb4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:painless-delivery-hospital-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "palliative-care-ward-bed-count",
-      "pageId": "ranking:palliative-care-ward-bed-count",
-      "title": "緩和ケア病棟の病床数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004024870",
-          "filters": {
-            "cdTab": "51",
-            "cdCat01": "120",
-            "cdCat03": "1"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004024870",
-          "cdCat01": "120",
-          "cdCat03": "1",
-          "cdTab": "51"
-        },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat02",
-            "scheme": "name"
-          }
-        },
-        "derived": true,
-        "configHash": "3f1f0e2200f81ec1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:palliative-care-ward-bed-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "paper-diapers-consumption-expenditure",
-      "pageId": "ranking:paper-diapers-consumption-expenditure",
-      "title": "紙おむつ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "060300010",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "060300010",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "ad0b2c7280835c8d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:paper-diapers-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:paper-diapers-consumption-expenditure",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,20 @@
+{
+  "statsDataId": "0002144717",
+  "statName": "漁業センサス",
+  "title": "地域等別統計表 漁業経営体統計 漁業経営体の基本構成 総括 全国・都道府県・大海区-漁業経営体数・漁船",
+  "updatedDate": "2026-03-11",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        }
+      },
+      "fetchedAt": "2026-12-23T23:07:02.784Z",
+      "error": "ENOENT: no such file or directory, open 'data/estat/table-snapshots.json'"
+    }
+  ]
+}

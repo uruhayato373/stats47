@@ -15,8 +15,8 @@
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。
  *                 必ず git commit してからデプロイ。
  *
- * 最終生成日: 2026-12-23
- * 件数: 5152
+ * 最終生成日: 2026-12-24
+ * 件数: 5158
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -69,6 +69,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "agricultural-income",
   "agricultural-income-ratio",
   "agricultural-land-conversion-area",
+  "agricultural-management-entity-count",
   "agricultural-output",
   "agricultural-output-per-employed-person",
   "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
@@ -514,6 +515,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "coffee-shop-consumption-expenditure",
   "cohabiting-household-members",
   "cold-medicine-consumption-expenditure",
+  "cold-storage-plant-count",
   "collected-amount",
   "colorectal-cancer-screening-rate-40plus",
   "colorectal-cancer-screening-recipients-workplace",
@@ -930,6 +932,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "domestic-services-group-consumption-expenditure",
   "domestic-student-remittance-consumption-expenditure",
   "domestic-travel-consumption-by-destination",
+  "domestic-travel-spending-per-visitor-by-destination",
   "domestic-violence-consultations",
   "domestic-violence-consultations-per-100k",
   "donations-consumption-expenditure",
@@ -2285,6 +2288,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "in-prefecture-graduates-entering-other-prefecture-junior-college",
   "in-prefecture-graduates-entering-other-prefecture-university",
   "inbound-travel-consumption-by-destination",
+  "inbound-travel-spending-per-visitor-by-destination",
   "inbound-visit-sample-by-destination",
   "inbound-visitors-by-destination",
   "income-from-outside-prefecture-nominal-h17",
@@ -2330,6 +2334,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "information-private-establishments",
   "inland-aquaculture-harvest",
   "inland-fishery-catch",
+  "inland-fishery-management-entity-count",
   "inn-hotel-rooms",
   "inns-hotels",
   "inpatient-days-general-hospital",
@@ -2753,6 +2758,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "marine-aquaculture-harvest",
   "marine-fishery-aquaculture-output-value",
   "marine-fishery-catch",
+  "marine-fishery-management-entity-count",
   "marine-fishery-output-value",
   "maritime-import-export-cargo",
   "marriage-rate-per-1000",

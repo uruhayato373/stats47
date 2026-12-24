@@ -450,6 +450,14 @@
       "published": true
     },
     {
+      "id": "ranking:agricultural-management-entity-count",
+      "kind": "ranking",
+      "key": "agricultural-management-entity-count",
+      "title": "農業経営体数",
+      "href": "/ranking/agricultural-management-entity-count",
+      "published": true
+    },
+    {
       "id": "ranking:agricultural-output",
       "kind": "ranking",
       "key": "agricultural-output",
@@ -4335,6 +4343,14 @@
       "key": "cold-medicine-consumption-expenditure",
       "title": "感冒薬消費支出額",
       "href": "/ranking/cold-medicine-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:cold-storage-plant-count",
+      "kind": "ranking",
+      "key": "cold-storage-plant-count",
+      "title": "冷凍・冷蔵工場の数",
+      "href": "/ranking/cold-storage-plant-count",
       "published": true
     },
     {
@@ -8359,6 +8375,14 @@
       "key": "domestic-travel-consumption-by-destination",
       "title": "日本人旅行者の県内消費額",
       "href": "/ranking/domestic-travel-consumption-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:domestic-travel-spending-per-visitor-by-destination",
+      "kind": "ranking",
+      "key": "domestic-travel-spending-per-visitor-by-destination",
+      "title": "日本人旅行者1人の県内消費額",
+      "href": "/ranking/domestic-travel-spending-per-visitor-by-destination",
       "published": true
     },
     {
