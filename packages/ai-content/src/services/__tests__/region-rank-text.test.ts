@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildRegionRankText, regionPositionLabel } from "../prompts/region-rank-text";
+import { buildRegionAverageText, buildRegionRankText, regionPositionLabel } from "../prompts/region-rank-text";
 
 // 2026-12-08 の一括生成で「7 県中 4 番目」を「中ほどより上」と書いた解説が約 15 件差し戻された。
 // 地方の中の位置はモデルに数えさせず、言葉で渡す。
@@ -57,5 +57,28 @@ describe("同値の県", () => {
     const text = buildRegionRankText([...rows, ...others]);
     expect(text).toContain("香川県 5位 4県中2〜3番目に同値2県 ちょうど真ん中");
     expect(text).toContain("愛媛県 5位 4県中2〜3番目に同値2県 ちょうど真ん中");
+  });
+});
+
+// 2026-12-24: 5 県すべてが平均を下回る中国地方を「下回る県が多い」、3 対 3 の東北を「下回る県が目立つ」と書いた
+// 解説が審査を通った。件数を数えさせず、どちらの県かまで表で渡す。
+describe("buildRegionAverageText", () => {
+  const rows = [
+    { areaName: "鳥取県", value: 36 },
+    { areaName: "島根県", value: 63 },
+    { areaName: "愛媛県", value: 101 },
+    { areaName: "香川県", value: 86 },
+  ];
+
+  it("全部が下回る地方は上回る側を「なし」にし、分かれる地方は県名を分ける", () => {
+    const text = buildRegionAverageText(rows, 86.1);
+    expect(text).toContain("中国 全2: 上回る=なし / 下回る=鳥取県・島根県の2");
+    expect(text).toContain("四国 全2: 上回る=愛媛県の1 / 下回る=香川県の1");
+  });
+
+  it("平均と同値の県はどちらにも入れず、値の無い地方は出さない", () => {
+    const text = buildRegionAverageText(rows, 86);
+    expect(text).toContain("四国 全2: 上回る=愛媛県の1 / 下回る=なし");
+    expect(text).not.toContain("関東");
   });
 });
