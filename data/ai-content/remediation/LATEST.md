@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:54:54.721Z
+- 生成: 2026-12-24T14:00:49.340Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:53:11 GMT | voluntary-car-insurance-rate-property | 43 |
-| Thu, 24 Dec 2026 13:53:11 GMT | welfare-expenditure | 40 |
-| Thu, 24 Dec 2026 13:53:11 GMT | workers-in-other-prefecture | 38 |
-| Thu, 24 Dec 2026 13:53:11 GMT | volunteer-activity-annual-participation-rate-10plus | 34 |
-| Thu, 24 Dec 2026 13:53:10 GMT | treatment-rate-hypertension-outpatient | 727 |
-| Thu, 24 Dec 2026 13:53:10 GMT | retail-store-count-per-1000 | 46 |
-| Thu, 24 Dec 2026 13:53:10 GMT | number-of-establishments-wholesale-retail | 45 |
-| Thu, 24 Dec 2026 13:53:10 GMT | tertiary-industry-establishment-ratio | 44 |
-| Thu, 24 Dec 2026 13:53:10 GMT | treatment-rate-osteoporosis-outpatient | 43 |
-| Thu, 24 Dec 2026 13:53:10 GMT | number-of-establishments-establishment-corporate-statistics | 35 |
-| Thu, 24 Dec 2026 13:53:10 GMT | public-bath-consumption-expenditure | 34 |
-| Thu, 24 Dec 2026 13:53:10 GMT | penal-code-offenses-recognized-per-1000 | 33 |
-| Thu, 24 Dec 2026 13:53:09 GMT | nuclear-family-households-ratio | 45 |
-| Thu, 24 Dec 2026 13:53:09 GMT | flush-toilet-population-ratio | 42 |
-| Thu, 24 Dec 2026 13:53:09 GMT | general-hospital-count-per-100km2 | 39 |
+| Thu, 24 Dec 2026 13:58:28 GMT | sports-participation-rate-hiking | 29 |
+| Thu, 24 Dec 2026 13:58:28 GMT | standard-fiscal-revenue-municipality | 28 |
+| Thu, 24 Dec 2026 13:58:28 GMT | vacant-housing-excluding-rental-sale-secondary | 25 |
+| Thu, 24 Dec 2026 13:58:27 GMT | standard-fiscal-expenditure | 31 |
+| Thu, 24 Dec 2026 13:58:27 GMT | travel-leisure-annual-participation-rate-10plus | 28 |
+| Thu, 24 Dec 2026 13:58:27 GMT | public-assistance-facility-residents-per-1000 | 27 |
+| Thu, 24 Dec 2026 13:58:27 GMT | treatment-rate-cancer-inpatient | 27 |
+| Thu, 24 Dec 2026 13:58:27 GMT | vacant-housing-for-sale | 24 |
+| Thu, 24 Dec 2026 13:58:25 GMT | public-assistance-facility-capacity-per-1000 | 28 |
+| Thu, 24 Dec 2026 13:58:25 GMT | sanitation-expenses-prefecture | 28 |
+| Thu, 24 Dec 2026 13:58:25 GMT | solar-panel-housing-rate | 28 |
+| Thu, 24 Dec 2026 13:58:25 GMT | sports-participation-rate-ground-golf | 28 |
+| Thu, 24 Dec 2026 13:58:25 GMT | rice-yield-per-10a | 26 |
+| Thu, 24 Dec 2026 13:58:25 GMT | school-lunch-consumption-expenditure | 25 |
+| Thu, 24 Dec 2026 13:58:25 GMT | renovation-rate | 24 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
