@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:25:50.820Z",
+  "generatedAt": "2026-12-24T12:31:01.879Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5435,
-    "needsRegen": 396,
+    "done": 5475,
+    "needsRegen": 356,
     "needsByReason": {
-      "missing": 393,
+      "missing": 353,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -76940,40 +76940,55 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:21:40.059Z"
     },
     {
       "rankingKey": "spouse-income-annual-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:21:38.528Z"
     },
     {
       "rankingKey": "spouse-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:21:47.540Z"
     },
     {
       "rankingKey": "standard-land-price-commercial",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:21:40.361Z"
     },
     {
       "rankingKey": "standard-land-price-residential",
@@ -77007,50 +77022,71 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:21:38.815Z"
     },
     {
       "rankingKey": "started-building-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:21:54.813Z"
     },
     {
       "rankingKey": "statistical-discrepancy-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:22:17.158Z"
     },
     {
       "rankingKey": "stereo-cd-radio-cassette-ownership",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:55 GMT",
+      "updatedAt": "2026-12-24T12:22:33.720Z"
     },
     {
       "rankingKey": "stereo-ownership-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:17.606Z"
     },
     {
       "rankingKey": "stillbirths",
@@ -77069,30 +77105,44 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:17.002Z"
     },
     {
       "rankingKey": "stomach-cancer-screening-rate-40plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:17.219Z"
     },
     {
       "rankingKey": "stomach-cancer-screening-recipients-workplace",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:22:16.348Z"
     },
     {
       "rankingKey": "strawberry-harvest-volume",
@@ -77109,40 +77159,57 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:23:09.919Z"
     },
     {
       "rankingKey": "students-per-educational-computer-elementary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:57.746Z"
     },
     {
       "rankingKey": "students-per-educational-computer-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:55.332Z"
     },
     {
       "rankingKey": "students-per-educational-computer-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:56 GMT",
+      "updatedAt": "2026-12-24T12:22:55.580Z"
     },
     {
       "rankingKey": "students-requiring-japanese-instruction",
@@ -77227,30 +77294,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:22:57.144Z"
     },
     {
       "rankingKey": "subcontractor-completed-work-civil-engineering",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:22:58.333Z"
     },
     {
       "rankingKey": "subcontractor-completed-work-machinery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:29.367Z"
     },
     {
       "rankingKey": "suicide-count-65plus",
@@ -77305,10 +77381,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:30.871Z"
     },
     {
       "rankingKey": "sweet-corn-harvest-volume",
@@ -77335,10 +77413,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:27.896Z"
     },
     {
       "rankingKey": "system-consultant-annual-income",
@@ -77360,10 +77443,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:29.321Z"
     },
     {
       "rankingKey": "taro-harvest-volume",
@@ -77380,110 +77467,151 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:28.714Z"
     },
     {
       "rankingKey": "tatami-per-household-member-households-in-non-dwelling-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:57 GMT",
+      "updatedAt": "2026-12-24T12:23:31.305Z"
     },
     {
       "rankingKey": "tatami-per-household-ordinary-households-in-non-dwelling-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:23:53.555Z"
     },
     {
       "rankingKey": "tatami-per-household-ordinary-households-sharing-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:23:55.866Z"
     },
     {
       "rankingKey": "tatami-per-household-sharing-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:23:55.241Z"
     },
     {
       "rankingKey": "tatami-per-main-household-owner",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:24:08.689Z"
     },
     {
       "rankingKey": "tatami-per-main-household-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:24:06.147Z"
     },
     {
       "rankingKey": "tatami-per-main-household",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:23:54.774Z"
     },
     {
       "rankingKey": "tatami-per-owner-occupied-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:24:32.113Z"
     },
     {
       "rankingKey": "tatami-per-person-main-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:58 GMT",
+      "updatedAt": "2026-12-24T12:24:46.763Z"
     },
     {
       "rankingKey": "tatami-per-person-owner-occupied-main-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:24:30.922Z"
     },
     {
       "rankingKey": "tatami-per-person-owner",
@@ -77502,10 +77630,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:24:50.495Z"
     },
     {
       "rankingKey": "tatami-per-person-rented",
@@ -77524,10 +77654,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:24:30.341Z"
     },
     {
       "rankingKey": "taxpayer-ratio-per-pref-resident",
@@ -77570,10 +77704,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:24:30.503Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-employed-female",
@@ -77604,40 +77743,54 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:25:14.601Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:25:14.272Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:25:25.123Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:28:59 GMT",
+      "updatedAt": "2026-12-24T12:25:14.598Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-female-age-55-64",

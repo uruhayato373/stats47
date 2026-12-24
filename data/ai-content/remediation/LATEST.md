@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:25:50.820Z
+- 生成: 2026-12-24T12:31:01.879Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5435 件 (93.2% / impressions 計 198505)
-- ⏳ needs-regen: 396 件 (impressions 計 44)
-  - 内訳: missing 393 / stale-year 3
+- ✅ done: 5475 件 (93.9% / impressions 計 198505)
+- ⏳ needs-regen: 356 件 (impressions 計 44)
+  - 内訳: missing 353 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **35.6 件/日** (2026-07-30 からの平均)
-- 残り 396 件 → **完了見込み 約 12 日**
+- 消化ペース: **35.9 件/日** (2026-07-30 からの平均)
+- 残り 356 件 → **完了見込み 約 10 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-annual-participation-rate-10plus-female | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-annual-participation-rate-10plus-male | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-female-nonworking | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male-employed | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male-nonworking | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male | 0 |
-| Thu, 24 Dec 2026 12:23:42 GMT | sports-park-area | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-education-cost-per-student | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-high-school-division-public | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-junior-high-division-public | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-kindergarten-division-public | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-public | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-teachers-public | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-nursing-home-residents | 0 |
-| Thu, 24 Dec 2026 12:23:41 GMT | special-nursing-home-staff | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tatami-per-person-owner-occupied-main-households | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tatami-per-person-rented-main-households | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tatami-per-rented-dwelling | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tennis-court-count-private | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tertiary-activity-avg-time-female-age-15-24 | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tertiary-activity-avg-time-female-age-25-34 | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tertiary-activity-avg-time-female-age-35-44 | 0 |
+| Thu, 24 Dec 2026 12:28:59 GMT | tertiary-activity-avg-time-female-age-45-54 | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-household-ordinary-households-in-non-dwelling-building | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-household-ordinary-households-sharing-dwelling | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-household-sharing-households | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-main-household-owner | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-main-household-rented | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-main-household | 0 |
+| Thu, 24 Dec 2026 12:28:58 GMT | tatami-per-owner-occupied-dwelling | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
