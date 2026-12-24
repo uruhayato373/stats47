@@ -101,6 +101,10 @@
         {
           "question": "日本人の旅行消費額が多い訪問先の都道府県は？",
           "rankingKey": "domestic-travel-consumption-by-destination"
+        },
+        {
+          "question": "日本人旅行者が1人1回当たりに使う金額が大きい都道府県は？",
+          "rankingKey": "domestic-travel-spending-per-visitor-by-destination"
         }
       ],
       "caveats": [
