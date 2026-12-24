@@ -19,6 +19,7 @@
 #   bash .claude/scripts/ai-content/run-claude-batch.sh                      # 既定 35 件 / sonnet / concurrency 1
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --limit 10 --model claude-haiku --retries 2   # パイロット
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --keys total-population --no-push          # 1 件だけ試す
+#   bash .claude/scripts/ai-content/run-claude-batch.sh --revise-published --keys a,b              # 公開中の地域別の誤りだけ直す
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --dry-run                                  # LLM を呼ばない
 #
 # 正典: .claude/rules/ranking-content-standards.md §生成パイプライン / skill /generate-ai-content
@@ -57,6 +58,7 @@ while [ $# -gt 0 ]; do
     --dry-run) DRY_RUN=1; shift ;;
     --no-push) NO_PUSH=1; shift ;;
     --cli-json-schema) EXTRA_GEN+=(--cli-json-schema); shift ;;
+    --revise-published) EXTRA_GEN+=(--revise-published); shift ;;
     --cli-max-thinking) EXTRA_GEN+=(--cli-max-thinking "$2"); shift 2 ;;
     --cli-effort) EXTRA_GEN+=(--cli-effort "$2"); shift 2 ;;
     -h|--help) usage; exit 0 ;;
