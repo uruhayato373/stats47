@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:28:48.860Z
+- 生成: 2026-12-24T13:33:42.794Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:26:48 GMT | wholesale-annual-sales-amount | 641 |
-| Thu, 24 Dec 2026 13:26:48 GMT | treatment-rate-schizophrenia-inpatient | 491 |
-| Thu, 24 Dec 2026 13:26:48 GMT | turnover-rate | 362 |
-| Thu, 24 Dec 2026 13:26:48 GMT | waste-recycling-rate | 334 |
-| Thu, 24 Dec 2026 13:26:48 GMT | voluntary-car-insurance-rate-bodily-injury | 319 |
-| Thu, 24 Dec 2026 13:26:47 GMT | manufacturing-shipment-amount | 6749 |
-| Thu, 24 Dec 2026 13:26:47 GMT | treatment-rate-mood-disorder-outpatient | 3945 |
-| Thu, 24 Dec 2026 13:26:47 GMT | manufacturing-establishments | 1451 |
-| Thu, 24 Dec 2026 13:26:47 GMT | per-taxpayer-taxable-income | 1352 |
-| Thu, 24 Dec 2026 13:26:47 GMT | pachinko-shop-density-per-10k | 1198 |
-| Thu, 24 Dec 2026 13:26:47 GMT | public-assistance-purpose-expense-municipal | 917 |
-| Thu, 24 Dec 2026 13:26:47 GMT | retail-store-count | 888 |
-| Thu, 24 Dec 2026 13:26:47 GMT | specific-health-checkup-participation-rate | 681 |
-| Thu, 24 Dec 2026 13:26:47 GMT | raw-milk-production | 668 |
-| Thu, 24 Dec 2026 13:26:47 GMT | road-expressway-length | 560 |
+| Thu, 24 Dec 2026 13:31:21 GMT | treatment-rate-mental-disorder-outpatient | 247 |
+| Thu, 24 Dec 2026 13:31:21 GMT | waste-per-capita-per-day | 240 |
+| Thu, 24 Dec 2026 13:31:21 GMT | unemployment-rate | 224 |
+| Thu, 24 Dec 2026 13:31:21 GMT | wholesale-retail-private-sales | 177 |
+| Thu, 24 Dec 2026 13:31:21 GMT | treatment-rate-diabetes-outpatient | 176 |
+| Thu, 24 Dec 2026 13:31:20 GMT | public-bath-count-per-100k | 243 |
+| Thu, 24 Dec 2026 13:31:20 GMT | retail-annual-sales | 216 |
+| Thu, 24 Dec 2026 13:31:20 GMT | resident-registry-population-japanese | 203 |
+| Thu, 24 Dec 2026 13:31:20 GMT | sugar-consumption-quantity | 203 |
+| Thu, 24 Dec 2026 13:31:20 GMT | museum-count-per-million | 173 |
+| Thu, 24 Dec 2026 13:31:20 GMT | noodles-group-consumption-quantity | 164 |
+| Thu, 24 Dec 2026 13:31:20 GMT | real-public-debt-service-ratio | 163 |
+| Thu, 24 Dec 2026 13:31:20 GMT | regional-industry-co2-emissions-estimate | 158 |
+| Thu, 24 Dec 2026 13:31:19 GMT | metabolic-syndrome-prevalence-among-checkup-recipients | 260 |
+| Thu, 24 Dec 2026 13:31:19 GMT | local-tax-revenue-municipal | 244 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
