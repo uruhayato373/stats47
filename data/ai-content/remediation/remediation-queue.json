@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:30:55.673Z",
+  "generatedAt": "2026-12-24T09:35:56.263Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4283,
-    "needsRegen": 1510,
+    "done": 4322,
+    "needsRegen": 1471,
     "needsByReason": {
-      "missing": 1505,
+      "missing": 1466,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -57140,10 +57140,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:48 GMT",
+      "updatedAt": "2026-12-24T09:26:46.631Z"
     },
     {
       "rankingKey": "industrial-and-semi-industrial-area-ratio",
@@ -57174,20 +57178,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:48 GMT",
+      "updatedAt": "2026-12-24T09:26:52.583Z"
     },
     {
       "rankingKey": "industrial-water-volume-seawater",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:49 GMT",
+      "updatedAt": "2026-12-24T09:26:40.123Z"
     },
     {
       "rankingKey": "infant-clothes-consumption-expenditure",
@@ -57225,80 +57235,109 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:48 GMT",
+      "updatedAt": "2026-12-24T09:26:41.684Z"
     },
     {
       "rankingKey": "infant-health-guidance-count-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:49 GMT",
+      "updatedAt": "2026-12-24T09:26:40.384Z"
     },
     {
       "rankingKey": "infant-health-guidance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:49 GMT",
+      "updatedAt": "2026-12-24T09:26:40.078Z"
     },
     {
       "rankingKey": "infant-home-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:48 GMT",
+      "updatedAt": "2026-12-24T09:27:14.778Z"
     },
     {
       "rankingKey": "infant-home-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:48 GMT",
+      "updatedAt": "2026-12-24T09:27:16.000Z"
     },
     {
       "rankingKey": "infant-home-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:16.485Z"
     },
     {
       "rankingKey": "infant-home-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:13.589Z"
     },
     {
       "rankingKey": "infant-home-visit-count-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:29.849Z"
     },
     {
       "rankingKey": "infant-home-visit-count-municipality",
@@ -57319,20 +57358,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:13.484Z"
     },
     {
       "rankingKey": "infectious-disease-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:51.138Z"
     },
     {
       "rankingKey": "information-communication-coefficient",
@@ -57398,50 +57446,74 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:50.512Z"
     },
     {
       "rankingKey": "inns-hotels",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:51.384Z"
     },
     {
       "rankingKey": "inpatient-days-general-hospital",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:50.953Z"
     },
     {
       "rankingKey": "inpatient-days-psychiatric-hospital",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:27:49.686Z"
     },
     {
       "rankingKey": "inpatients-from-outside-prefecture-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:27:50.754Z"
     },
     {
       "rankingKey": "inpatients-per-fulltime-physician-per-day",
@@ -57472,10 +57544,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:28:12.465Z"
     },
     {
       "rankingKey": "insurance-premiums-worker-households",
@@ -57492,30 +57566,38 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:28:12.865Z"
     },
     {
       "rankingKey": "integrated-childcare-center-education-cost-per-student",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:28:25.661Z"
     },
     {
       "rankingKey": "intellectual-disability-certificates-issued",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:28:11.961Z"
     },
     {
       "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
@@ -57546,170 +57628,230 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:50 GMT",
+      "updatedAt": "2026-12-24T09:28:12.411Z"
     },
     {
       "rankingKey": "intellectually-disabled-children-day-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:32.293Z"
     },
     {
       "rankingKey": "intellectually-disabled-children-day-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:27.759Z"
     },
     {
       "rankingKey": "intellectually-disabled-children-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:12.933Z"
     },
     {
       "rankingKey": "intellectually-disabled-children-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:30.737Z"
     },
     {
       "rankingKey": "intellectually-disabled-children-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:12.611Z"
     },
     {
       "rankingKey": "intellectually-disabled-etc-job-placement-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:11.952Z"
     },
     {
       "rankingKey": "intellectually-disabled-job-placement-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:51.050Z"
     },
     {
       "rankingKey": "intellectually-disabled-support-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:50.256Z"
     },
     {
       "rankingKey": "intellectually-disabled-support-facility-staff-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:51 GMT",
+      "updatedAt": "2026-12-24T09:29:50.852Z"
     },
     {
       "rankingKey": "intellectually-disabled-support-facility-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:53 GMT",
+      "updatedAt": "2026-12-24T09:29:50.613Z"
     },
     {
       "rankingKey": "interactive-whiteboard-classroom-rate-elementary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:52 GMT",
+      "updatedAt": "2026-12-24T09:29:51.559Z"
     },
     {
       "rankingKey": "interactive-whiteboard-classroom-rate-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:52 GMT",
+      "updatedAt": "2026-12-24T09:29:50.588Z"
     },
     {
       "rankingKey": "interactive-whiteboard-classroom-rate-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:52 GMT",
+      "updatedAt": "2026-12-24T09:30:13.371Z"
     },
     {
       "rankingKey": "interactive-whiteboards-per-school-elementary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:52 GMT",
+      "updatedAt": "2026-12-24T09:30:12.059Z"
     },
     {
       "rankingKey": "interactive-whiteboards-per-school-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:33:52 GMT",
+      "updatedAt": "2026-12-24T09:30:15.953Z"
     },
     {
       "rankingKey": "interactive-whiteboards-per-school-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:33:53 GMT",
+      "updatedAt": "2026-12-24T09:30:12.619Z"
     },
     {
       "rankingKey": "interprefecture-net-migration-age25to34",
