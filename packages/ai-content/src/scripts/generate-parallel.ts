@@ -98,6 +98,7 @@ import {
 } from "../services/claude-cli-output";
 import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
 import { fixNationalAverageWording } from "../services/national-average-fix";
+import { fixRowPrefCountUnit } from "@stats47/ops/ai-content/lib/pref-count-unit.mjs";
 import {
   buildFullRevisionPrompt,
   buildSectionRevisionPrompt,
@@ -452,7 +453,7 @@ function stripCodeFence(text: string): string {
 // blocker 0 → true / 1 件でもあれば false
 // ============================================================
 
-function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail: string }> {
+function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail: string; messages: string[] }> {
   return new Promise((resolve) => {
     const dir = mkdtempSync(path.join(tmpdir(), "ai-content-audit-"));
     const file = path.join(dir, `${row.rankingKey}.json`);
@@ -469,17 +470,19 @@ function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail:
       rmSync(dir, { recursive: true, force: true });
       // exit 0 = blocker なし / exit 1 = blocker あり / exit 2 = audit 自体のエラー
       let detail = "";
+      let messages: string[] = [];
       try {
         const j = JSON.parse(out);
+        messages = (j.blockers ?? []).map((b: { msg: string }) => b.msg);
         detail = (j.blockers ?? []).map((b: { code: string }) => b.code).join(",");
       } catch {
         detail = out.slice(0, 120);
       }
-      resolve({ ok: code === 0, detail });
+      resolve({ ok: code === 0, detail, messages });
     });
     proc.on("error", (e) => {
       rmSync(dir, { recursive: true, force: true });
-      resolve({ ok: false, detail: `audit spawn error: ${e.message}` });
+      resolve({ ok: false, detail: `audit spawn error: ${e.message}`, messages: [] });
     });
   });
 }
@@ -735,7 +738,8 @@ async function processOne(
       }
       parsed = fixed.parsed;
       const now = new Date().toISOString();
-      const row: AiContentSnapshotRow = {
+      // 東京都を含む集合を「33県」と数えた表記は、数を変えずに数え方の字だけを直す
+      const { row }: { row: AiContentSnapshotRow } = fixRowPrefCountUnit({
         rankingKey,
         yearCode: meta.yearCode,
         faq: parsed.faq ? JSON.stringify(parsed.faq) : null,
@@ -745,7 +749,10 @@ async function processOne(
         prefectureCommentary: null,
         createdAt: now,
         updatedAt: now,
-      };
+      }, meta.input.allPrefectures);
+      if (row.faq) parsed.faq = JSON.parse(row.faq);
+      if (row.insights) parsed.insights = row.insights;
+      if (row.regionalAnalysis) parsed.regionalAnalysis = row.regionalAnalysis;
       lastRow = row;
 
       const gate = await runAuditGate(row);
@@ -756,11 +763,12 @@ async function processOne(
             `[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: audit blocker (${gate.detail})\n`,
           );
         }
-        // 公開中の節が今の監査に落ちるなら、地域別だけ直しても通らない
-        if (opts.revisePublished) {
-          revision = null;
-          authorPrompt = prompt;
-        }
+        // 落ちた理由を渡して全体を作り直す (残した節が原因のこともあるので、節だけの書き直しにはしない)
+        revision = null;
+        authorPrompt = buildFullRevisionPrompt(
+          prompt,
+          gate.messages.map((message) => ({ section: "overall", severity: "BLOCK", message })),
+        );
         continue;
       }
 
