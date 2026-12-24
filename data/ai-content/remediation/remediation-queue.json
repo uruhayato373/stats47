@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:12:10.954Z",
+  "generatedAt": "2026-12-24T11:17:44.264Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4999,
-    "needsRegen": 832,
+    "done": 5038,
+    "needsRegen": 793,
     "needsByReason": {
-      "missing": 829,
+      "missing": 790,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -69559,30 +69559,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:07:39.373Z"
     },
     {
       "rankingKey": "population-aged-75-plus-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:07:40.439Z"
     },
     {
       "rankingKey": "population-aged-85-plus-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:07:57.376Z"
     },
     {
       "rankingKey": "post-office-count-per-100km2",
@@ -69601,20 +69613,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:07:40.358Z"
     },
     {
       "rankingKey": "postal-life-insurance-new-contract-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:07:39.322Z"
     },
     {
       "rankingKey": "postal-savings-balance-per-capita",
@@ -69645,20 +69666,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:07:40.792Z"
     },
     {
       "rankingKey": "postnatal-health-guidance-count-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:08:35.697Z"
     },
     {
       "rankingKey": "potato-harvest-volume",
@@ -69675,20 +69702,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:02 GMT",
+      "updatedAt": "2026-12-24T11:08:17.707Z"
     },
     {
       "rankingKey": "precipitation-days-annual",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:18.952Z"
     },
     {
       "rankingKey": "prefectural-assembly-members",
@@ -69707,30 +69740,44 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:16.840Z"
     },
     {
       "rankingKey": "prefectural-tax-assessed-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:04 GMT",
+      "updatedAt": "2026-12-24T11:08:17.792Z"
     },
     {
       "rankingKey": "prefectural-tax-collected-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:17.756Z"
     },
     {
       "rankingKey": "prefecture-tangible-fixed-asset-depreciation-ratio",
@@ -69747,160 +69794,227 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:56.754Z"
     },
     {
       "rankingKey": "prenatal-health-guidance-count-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:54.995Z"
     },
     {
       "rankingKey": "prenatal-postnatal-health-guidance-count-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:09:01.279Z"
     },
     {
       "rankingKey": "prenatal-postnatal-health-guidance-count-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:08:55.087Z"
     },
     {
       "rankingKey": "prenatal-postnatal-health-guidance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:03 GMT",
+      "updatedAt": "2026-12-24T11:08:54.956Z"
     },
     {
       "rankingKey": "prenatal-postnatal-home-visit-count-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:29.226Z"
     },
     {
       "rankingKey": "prenatal-postnatal-home-visit-count-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:49.282Z"
     },
     {
       "rankingKey": "prenatal-postnatal-home-visit-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:50.229Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-15-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:50.270Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:49.872Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:50.836Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:09:50.833Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-55-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:06 GMT",
+      "updatedAt": "2026-12-24T11:10:11.692Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-65-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:10:32.097Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:10:46.674Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:10:12.772Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-female-nonworking",
@@ -69917,90 +70031,126 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:10:13.074Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-25-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:11:09.754Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-35-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:05 GMT",
+      "updatedAt": "2026-12-24T11:11:24.945Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-45-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:06 GMT",
+      "updatedAt": "2026-12-24T11:11:09.050Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-55-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:22.852Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-65-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:10.688Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:08.607Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:43.857Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:45.786Z"
     },
     {
       "rankingKey": "primary-activity-avg-time-male",
@@ -70019,20 +70169,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:45.245Z"
     },
     {
       "rankingKey": "primary-industry-employees-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:15:07 GMT",
+      "updatedAt": "2026-12-24T11:11:44.744Z"
     },
     {
       "rankingKey": "primary-industry-employees-establishment-enterprise-census",
