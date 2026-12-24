@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:55:03.112Z
+- 生成: 2026-12-24T15:00:32.496Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:52:33 GMT | rooms-per-dwelling | 1 |
-| Thu, 24 Dec 2026 14:52:33 GMT | senior-welfare-center-count-per-100k-65plus | 1 |
-| Thu, 24 Dec 2026 14:52:33 GMT | senior-welfare-center-staff-per-100k-65plus | 1 |
-| Thu, 24 Dec 2026 14:52:33 GMT | tatami-per-dwelling-owner | 1 |
-| Thu, 24 Dec 2026 14:52:33 GMT | general-dust-emission-facility-count | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | important-cultural-property-count | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | inbound-travel-spending-per-visitor-by-destination | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | prime-contractor-completed-construction | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | private-elementary-school-consumption-expenditure | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | public-rent-consumption-expenditure | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | registered-tangible-cultural-property-building-count | 0 |
-| Thu, 24 Dec 2026 14:52:33 GMT | traditional-building-preservation-district-count | 0 |
-| Thu, 24 Dec 2026 14:52:32 GMT | divorces-per-total-population | 0 |
-| Thu, 24 Dec 2026 14:52:32 GMT | domestic-bank-deposit-balance | 0 |
-| Thu, 24 Dec 2026 14:52:32 GMT | education-expenditure-ratio-pref-finance | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | gross-prefectural-income-growth-rate-nominal-h17 | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | gross-prefectural-income-growth-rate-nominal-h23 | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | high-school-graduates-job-ratio | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | household-ratio-with-65plus | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | housing-land-liabilities-ratio-multi-person-households | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | in-prefecture-employed-people-ratio | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | industrial-and-semi-industrial-area-ratio | 0 |
+| Thu, 24 Dec 2026 14:58:25 GMT | industrial-water-usage | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-agriculture-forestry-fisheries | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-educational-facilities | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-environmental-sanitation | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-housing | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-railway | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-road | 0 |
+| Thu, 24 Dec 2026 14:58:24 GMT | general-project-investment-urban-planning | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
