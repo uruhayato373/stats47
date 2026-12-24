@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T10:58:27.044Z
+- 生成: 2026-12-24T11:06:53.421Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4919 件 (84.4% / impressions 計 198505)
-- ⏳ needs-regen: 912 件 (impressions 計 44)
-  - 内訳: missing 909 / stale-year 3
+- ✅ done: 4959 件 (85.0% / impressions 計 198505)
+- ⏳ needs-regen: 872 件 (impressions 計 44)
+  - 内訳: missing 869 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **32.1 件/日** (2026-07-30 からの平均)
-- 残り 912 件 → **完了見込み 約 29 日**
+- 消化ペース: **32.4 件/日** (2026-07-30 からの平均)
+- 残り 872 件 → **完了見込み 約 27 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-1-female | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-1-male | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-10-14 | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-10-female | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-10-male | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-10 | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-100plus-female | 0 |
-| Thu, 24 Dec 2026 10:56:29 GMT | population-age-100plus-male | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-15plus-employment-structure-survey-female | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-15plus-employment-structure-survey-male | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-15plus-employment-structure-survey | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-age-0-4 | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-age-0-female | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-age-0-male | 0 |
-| Thu, 24 Dec 2026 10:56:28 GMT | population-age-0 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-35-39 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-40-44 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-45-49 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-5-9 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-50-54 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-55-59 | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-6-female | 0 |
+| Thu, 24 Dec 2026 11:02:26 GMT | population-age-6-male | 0 |
+| Thu, 24 Dec 2026 11:02:25 GMT | population-age-18-male | 0 |
+| Thu, 24 Dec 2026 11:02:25 GMT | population-age-2-male | 0 |
+| Thu, 24 Dec 2026 11:02:25 GMT | population-age-25-29 | 0 |
+| Thu, 24 Dec 2026 11:02:25 GMT | population-age-30-34 | 0 |
+| Thu, 24 Dec 2026 11:02:24 GMT | population-age-17 | 0 |
+| Thu, 24 Dec 2026 11:02:24 GMT | population-age-18-female | 0 |
+| Thu, 24 Dec 2026 11:02:24 GMT | population-age-2-female | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
