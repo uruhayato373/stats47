@@ -7,12 +7,6 @@
       "lastFailedAt": "2026-08-20",
       "firstFailedAt": "2026-08-20"
     },
-    "number-of-hotel-rooms": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "public-kindergarten-ratio": {
       "failCount": 3,
       "lastReason": "claude-local",
@@ -122,6 +116,12 @@
       "firstFailedAt": "2026-12-24"
     },
     "healthy-life-expectancy-male": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "active-job-opening-ratio": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
