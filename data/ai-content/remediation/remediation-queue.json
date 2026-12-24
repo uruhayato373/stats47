@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:35:56.263Z",
+  "generatedAt": "2026-12-24T09:41:32.366Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4322,
-    "needsRegen": 1471,
+    "done": 4362,
+    "needsRegen": 1431,
     "needsByReason": {
-      "missing": 1466,
+      "missing": 1426,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -57875,50 +57875,68 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:31:47.240Z"
     },
     {
       "rankingKey": "inventory-change-real-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:08 GMT",
+      "updatedAt": "2026-12-24T09:31:47.404Z"
     },
     {
       "rankingKey": "inventory-change-real-h27",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:32:06.541Z"
     },
     {
       "rankingKey": "inventory-increase-nominal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:31:48.672Z"
     },
     {
       "rankingKey": "inventory-increase-real",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:31:49.114Z"
     },
     {
       "rankingKey": "investment-expenditure-ratio-pref-finance",
@@ -57951,140 +57969,201 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:32:17.419Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-amount-medical-fee-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:36.602Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-amount-medical-fee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:32:36.866Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:07 GMT",
+      "updatedAt": "2026-12-24T09:32:35.997Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-count-medical-fee-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:37.834Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-count-medical-fee-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:36.752Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-count-medical-fee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:36.708Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-benefit-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:33:01.367Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-dependents-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:33:00.510Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-establishment-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:33:00.187Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:59.419Z"
     },
     {
       "rankingKey": "japan-health-insurance-society-medical-expense-per-person-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:59.150Z"
     },
     {
       "rankingKey": "japanese-entries-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:32:58.792Z"
     },
     {
       "rankingKey": "japanese-entries-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:10 GMT",
+      "updatedAt": "2026-12-24T09:33:20.183Z"
     },
     {
       "rankingKey": "japanese-entries",
@@ -58103,40 +58182,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:33:36.977Z"
     },
     {
       "rankingKey": "japanese-movers-in-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:10 GMT",
+      "updatedAt": "2026-12-24T09:33:19.863Z"
     },
     {
       "rankingKey": "japanese-movers-out-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:10 GMT",
+      "updatedAt": "2026-12-24T09:33:21.226Z"
     },
     {
       "rankingKey": "japanese-movers-out-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:10 GMT",
+      "updatedAt": "2026-12-24T09:33:20.121Z"
     },
     {
       "rankingKey": "japanese-pear-harvest-volume",
@@ -58153,100 +58251,140 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:33:20.303Z"
     },
     {
       "rankingKey": "job-change-seekers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:09 GMT",
+      "updatedAt": "2026-12-24T09:34:14.740Z"
     },
     {
       "rankingKey": "job-changer-ratio",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:33:58.836Z"
     },
     {
       "rankingKey": "job-changers-employment-structure-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:33:57.267Z"
     },
     {
       "rankingKey": "job-leavers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:34:12.373Z"
     },
     {
       "rankingKey": "job-placement-fulfilled-count-general",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:33:58.412Z"
     },
     {
       "rankingKey": "job-placements-general-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:12 GMT",
+      "updatedAt": "2026-12-24T09:33:58.847Z"
     },
     {
       "rankingKey": "jr-freight-shipped-excl-container",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:35:01.714Z"
     },
     {
       "rankingKey": "judo-kendo-hall-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:11 GMT",
+      "updatedAt": "2026-12-24T09:34:35.121Z"
     },
     {
       "rankingKey": "judo-kendo-hall-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:34:36.893Z"
     },
     {
       "rankingKey": "judo-therapist-count",
@@ -58265,10 +58403,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:34:36.153Z"
     },
     {
       "rankingKey": "junior-college-capacity-index",
@@ -58299,60 +58439,85 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:34:36.298Z"
     },
     {
       "rankingKey": "junior-college-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:14 GMT",
+      "updatedAt": "2026-12-24T09:35:07.265Z"
     },
     {
       "rankingKey": "junior-college-entrants-from-in-prefecture-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:35:29.592Z"
     },
     {
       "rankingKey": "junior-college-entrants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:35:31.142Z"
     },
     {
       "rankingKey": "junior-college-graduates-advancing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:35:31.211Z"
     },
     {
       "rankingKey": "junior-college-graduates-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:39:13 GMT",
+      "updatedAt": "2026-12-24T09:35:29.761Z"
     },
     {
       "rankingKey": "junior-college-graduates-homemaker-or-undecided",

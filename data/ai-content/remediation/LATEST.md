@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T09:35:56.263Z
+- 生成: 2026-12-24T09:41:32.366Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4322 件 (74.1% / impressions 計 198505)
-- ⏳ needs-regen: 1471 件 (impressions 計 44)
-  - 内訳: missing 1466 / stale-year 5
+- ✅ done: 4362 件 (74.8% / impressions 計 198505)
+- ⏳ needs-regen: 1431 件 (impressions 計 44)
+  - 内訳: missing 1426 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **28.1 件/日** (2026-07-30 からの平均)
-- 残り 1471 件 → **完了見込み 約 53 日**
+- 消化ペース: **28.3 件/日** (2026-07-30 からの平均)
+- 残り 1431 件 → **完了見込み 約 51 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 09:33:53 GMT | intellectually-disabled-support-facility-staff-count-fulltime | 0 |
-| Thu, 24 Dec 2026 09:33:53 GMT | interactive-whiteboards-per-school-junior-high | 0 |
-| Thu, 24 Dec 2026 09:33:52 GMT | interactive-whiteboard-classroom-rate-elementary | 0 |
-| Thu, 24 Dec 2026 09:33:52 GMT | interactive-whiteboard-classroom-rate-high-school | 0 |
-| Thu, 24 Dec 2026 09:33:52 GMT | interactive-whiteboard-classroom-rate-junior-high | 0 |
-| Thu, 24 Dec 2026 09:33:52 GMT | interactive-whiteboards-per-school-elementary | 0 |
-| Thu, 24 Dec 2026 09:33:52 GMT | interactive-whiteboards-per-school-high-school | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | inpatient-days-psychiatric-hospital | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | insurance-proceeds-worker-households | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectual-disability-certificates-issued | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectually-disabled-children-day-facility-capacity | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectually-disabled-children-day-facility-count | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectually-disabled-children-facility-capacity | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectually-disabled-children-facility-count | 0 |
-| Thu, 24 Dec 2026 09:33:51 GMT | intellectually-disabled-children-facility-residents | 0 |
+| Thu, 24 Dec 2026 09:39:14 GMT | junior-college-count-public | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | judo-kendo-hall-count-public | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-and-university-entrants | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-count-private | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-entrants-from-in-prefecture-high-school | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-entrants | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-graduates-advancing | 0 |
+| Thu, 24 Dec 2026 09:39:13 GMT | junior-college-graduates-employed | 0 |
+| Thu, 24 Dec 2026 09:39:12 GMT | job-placements-general-annual-total | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | job-change-seekers-job-hunting | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | job-changer-ratio | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | job-changers-employment-structure-survey | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | job-leavers | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | job-placement-fulfilled-count-general | 0 |
+| Thu, 24 Dec 2026 09:39:11 GMT | jr-freight-shipped-excl-container | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
