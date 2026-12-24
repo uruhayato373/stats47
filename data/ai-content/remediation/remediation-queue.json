@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:42:17.746Z",
+  "generatedAt": "2026-12-24T07:46:41.214Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3581,
-    "needsRegen": 2212,
+    "done": 3621,
+    "needsRegen": 2172,
     "needsByReason": {
-      "missing": 2206,
+      "missing": 2166,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -45436,100 +45436,141 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:05.579Z"
     },
     {
       "rankingKey": "elementary-school-children-count-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:06.769Z"
     },
     {
       "rankingKey": "elementary-school-children-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:17.437Z"
     },
     {
       "rankingKey": "elementary-school-classes-multi-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:07.390Z"
     },
     {
       "rankingKey": "elementary-school-classes-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:34.224Z"
     },
     {
       "rankingKey": "elementary-school-classes-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:06.216Z"
     },
     {
       "rankingKey": "elementary-school-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:57.222Z"
     },
     {
       "rankingKey": "elementary-school-classes-single-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:54 GMT",
+      "updatedAt": "2026-12-24T07:38:56.674Z"
     },
     {
       "rankingKey": "elementary-school-classes-special-needs-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:38:56.159Z"
     },
     {
       "rankingKey": "elementary-school-count-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:39:08.758Z"
     },
     {
       "rankingKey": "elementary-school-count-per-100k-6-11",
@@ -45548,40 +45589,55 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:38:57.330Z"
     },
     {
       "rankingKey": "elementary-school-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:38:55.845Z"
     },
     {
       "rankingKey": "elementary-school-deferred-schooling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:40:03.617Z"
     },
     {
       "rankingKey": "elementary-school-exempted-from-schooling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:39:29.603Z"
     },
     {
       "rankingKey": "elementary-school-expenses-prefecture",
@@ -45600,10 +45656,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:39:45.266Z"
     },
     {
       "rankingKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
@@ -45634,20 +45694,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:55 GMT",
+      "updatedAt": "2026-12-24T07:39:29.920Z"
     },
     {
       "rankingKey": "elementary-school-long-term-absent-pupils-illness-30-days-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:39:28.925Z"
     },
     {
       "rankingKey": "elementary-school-pupils-bullying-disapproval-rate",
@@ -45682,70 +45750,96 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:39:28.923Z"
     },
     {
       "rankingKey": "elementary-school-pupils-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:25.996Z"
     },
     {
       "rankingKey": "elementary-school-pupils-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:27.767Z"
     },
     {
       "rankingKey": "elementary-school-pupils-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:25.454Z"
     },
     {
       "rankingKey": "elementary-school-pupils-single-grade-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:25.110Z"
     },
     {
       "rankingKey": "elementary-school-pupils-special-needs-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:44.711Z"
     },
     {
       "rankingKey": "elementary-school-returnee-pupils",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:56 GMT",
+      "updatedAt": "2026-12-24T07:40:26.696Z"
     },
     {
       "rankingKey": "elementary-school-students-per-teacher",
@@ -45764,20 +45858,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:06.514Z"
     },
     {
       "rankingKey": "elementary-school-teachers-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:06.332Z"
     },
     {
       "rankingKey": "elementary-school-teachers-ratio-female",
@@ -45796,70 +45896,97 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:06.917Z"
     },
     {
       "rankingKey": "elementary-school-teachers-school-nurse",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:05.510Z"
     },
     {
       "rankingKey": "emergency-medical-system-hospital-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:06.042Z"
     },
     {
       "rankingKey": "emigrants-japanese-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:06.573Z"
     },
     {
       "rankingKey": "emigrants-japanese-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:28.914Z"
     },
     {
       "rankingKey": "emigrants-japanese",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:57 GMT",
+      "updatedAt": "2026-12-24T07:41:45.040Z"
     },
     {
       "rankingKey": "emotionally-disturbed-children-short-term-treatment-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:41:27.451Z"
     },
     {
       "rankingKey": "employed-outside-the-prefecture-pre2018",
@@ -45890,70 +46017,95 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:41:53.540Z"
     },
     {
       "rankingKey": "employed-persons-age-15-19",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:41:27.272Z"
     },
     {
       "rankingKey": "employed-persons-age-20-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:41:27.759Z"
     },
     {
       "rankingKey": "employed-persons-age-25-29",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:42:29.875Z"
     },
     {
       "rankingKey": "employed-persons-age-30-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:42:14.277Z"
     },
     {
       "rankingKey": "employed-persons-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:42:13.346Z"
     },
     {
       "rankingKey": "employed-persons-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:44:58 GMT",
+      "updatedAt": "2026-12-24T07:42:15.425Z"
     },
     {
       "rankingKey": "employed-persons-age-45-49",
