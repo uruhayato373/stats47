@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:18:25.953Z",
+  "generatedAt": "2026-12-24T09:25:37.680Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4203,
-    "needsRegen": 1590,
+    "done": 4243,
+    "needsRegen": 1550,
     "needsByReason": {
-      "missing": 1585,
+      "missing": 1545,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -55725,10 +55725,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:14:07.922Z"
     },
     {
       "rankingKey": "hire-taxi-operators",
@@ -55761,10 +55765,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:14:45.255Z"
     },
     {
       "rankingKey": "hobby-activity-by-couple",
@@ -55785,30 +55793,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:14:09.402Z"
     },
     {
       "rankingKey": "hobby-leisure-annual-participation-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:14:09.099Z"
     },
     {
       "rankingKey": "hobby-leisure-annual-participation-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:14:08.716Z"
     },
     {
       "rankingKey": "hobby-leisure-avg-time-employed-male",
@@ -55827,90 +55845,128 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:14:08.618Z"
     },
     {
       "rankingKey": "hobby-leisure-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:15:06.731Z"
     },
     {
       "rankingKey": "home-care-service-benefit-cost",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:27 GMT",
+      "updatedAt": "2026-12-24T09:15:06.444Z"
     },
     {
       "rankingKey": "home-care-service-benefit-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:28.577Z"
     },
     {
       "rankingKey": "home-care-service-benefit-payment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:05.746Z"
     },
     {
       "rankingKey": "home-care-support-clinic-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:29 GMT",
+      "updatedAt": "2026-12-24T09:15:05.445Z"
     },
     {
       "rankingKey": "home-care-support-office-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:05.144Z"
     },
     {
       "rankingKey": "home-care-support-users",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:50.541Z"
     },
     {
       "rankingKey": "home-helper-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:52.865Z"
     },
     {
       "rankingKey": "home-helper-users-per-office",
@@ -55929,70 +55985,104 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:50.008Z"
     },
     {
       "rankingKey": "home-visit-bathing-users",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:28 GMT",
+      "updatedAt": "2026-12-24T09:15:50.059Z"
     },
     {
       "rankingKey": "home-visit-care-office-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:15:51.691Z"
     },
     {
       "rankingKey": "home-visit-care-users",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:15:51.621Z"
     },
     {
       "rankingKey": "home-visit-medical-clinic-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:25.105Z"
     },
     {
       "rankingKey": "home-visit-nursing-station-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:14.262Z"
     },
     {
       "rankingKey": "home-visit-nursing-station-users",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:14.340Z"
     },
     {
       "rankingKey": "homemaking-lesson-consumption-expenditure",
@@ -56014,190 +56104,268 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:14.136Z"
     },
     {
       "rankingKey": "hospital-assistant-nurses-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:13.801Z"
     },
     {
       "rankingKey": "hospital-bed-count-public-interest-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:30 GMT",
+      "updatedAt": "2026-12-24T09:16:41.814Z"
     },
     {
       "rankingKey": "hospital-bed-count-public-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:16:58.847Z"
     },
     {
       "rankingKey": "hospital-count-100-199-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:17:13.582Z"
     },
     {
       "rankingKey": "hospital-count-20-49-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:16:59.975Z"
     },
     {
       "rankingKey": "hospital-count-200-299-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:16:59.239Z"
     },
     {
       "rankingKey": "hospital-count-300plus-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:17:00.217Z"
     },
     {
       "rankingKey": "hospital-count-50-99-beds",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:32 GMT",
+      "updatedAt": "2026-12-24T09:16:59.013Z"
     },
     {
       "rankingKey": "hospital-count-public-interest-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:17:35.117Z"
     },
     {
       "rankingKey": "hospital-count-public-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:31 GMT",
+      "updatedAt": "2026-12-24T09:17:33.165Z"
     },
     {
       "rankingKey": "hospital-delivery-cases",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:33 GMT",
+      "updatedAt": "2026-12-24T09:17:46.558Z"
     },
     {
       "rankingKey": "hospital-dentist-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:32 GMT",
+      "updatedAt": "2026-12-24T09:17:51.905Z"
     },
     {
       "rankingKey": "hospital-dentists-full-time-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:32 GMT",
+      "updatedAt": "2026-12-24T09:17:34.152Z"
     },
     {
       "rankingKey": "hospital-dialysis-machine-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:21:33 GMT",
+      "updatedAt": "2026-12-24T09:17:50.254Z"
     },
     {
       "rankingKey": "hospital-home-dental-acceptance-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:33 GMT",
+      "updatedAt": "2026-12-24T09:18:11.793Z"
     },
     {
       "rankingKey": "hospital-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:32 GMT",
+      "updatedAt": "2026-12-24T09:18:12.330Z"
     },
     {
       "rankingKey": "hospital-nurses-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:32 GMT",
+      "updatedAt": "2026-12-24T09:18:10.947Z"
     },
     {
       "rankingKey": "hospital-pharmacist-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:21:33 GMT",
+      "updatedAt": "2026-12-24T09:18:12.503Z"
     },
     {
       "rankingKey": "hospital-physician-count-fulltime",
