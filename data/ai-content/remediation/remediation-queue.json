@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T09:57:06.743Z",
+  "generatedAt": "2026-12-24T10:02:48.513Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4482,
-    "needsRegen": 1349,
+    "done": 4521,
+    "needsRegen": 1310,
     "needsByReason": {
-      "missing": 1344,
-      "stale-year": 5
+      "missing": 1306,
+      "stale-year": 4
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -60355,40 +60355,53 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:53:28.804Z"
     },
     {
       "rankingKey": "lung-cancer-screening-rate-40plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:52:55.381Z"
     },
     {
       "rankingKey": "lung-cancer-screening-recipients-workplace",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:52:54.773Z"
     },
     {
       "rankingKey": "machinery-store-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:52:55.289Z"
     },
     {
       "rankingKey": "magazines-consumption-expenditure",
@@ -60448,280 +60461,395 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:52:55.868Z"
     },
     {
       "rankingKey": "main-households-meeting-guided-housing-standard-couple-only",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:52:55.921Z"
     },
     {
       "rankingKey": "main-households-meeting-guided-housing-standard-couple-with-minor-and-elderly",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:53:50.312Z"
     },
     {
       "rankingKey": "main-households-meeting-guided-housing-standard-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:53:51.176Z"
     },
     {
       "rankingKey": "main-households-meeting-guided-housing-standard-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:53:50.013Z"
     },
     {
       "rankingKey": "main-households-meeting-guided-housing-standard",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:11 GMT",
+      "updatedAt": "2026-12-24T09:53:50.380Z"
     },
     {
       "rankingKey": "main-households-meeting-minimum-housing-standard-couple-only",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:53:50.495Z"
     },
     {
       "rankingKey": "main-households-meeting-minimum-housing-standard-couple-with-minor-and-elderly",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:53:50.050Z"
     },
     {
       "rankingKey": "main-households-meeting-minimum-housing-standard-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:24.988Z"
     },
     {
       "rankingKey": "main-households-meeting-minimum-housing-standard-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:13.022Z"
     },
     {
       "rankingKey": "main-households-meeting-minimum-housing-standard",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:12.582Z"
     },
     {
       "rankingKey": "main-households-nearest-elderly-day-service-1000-2000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:13.069Z"
     },
     {
       "rankingKey": "main-households-nearest-elderly-day-service-2000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:29.287Z"
     },
     {
       "rankingKey": "main-households-nearest-elderly-day-service-250-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:12.785Z"
     },
     {
       "rankingKey": "main-households-nearest-elderly-day-service-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:50.491Z"
     },
     {
       "rankingKey": "main-households-nearest-elderly-day-service-under-250m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:50.538Z"
     },
     {
       "rankingKey": "main-households-nearest-nursery-100-200m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:51.901Z"
     },
     {
       "rankingKey": "main-households-nearest-nursery-1000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:50.476Z"
     },
     {
       "rankingKey": "main-households-nearest-nursery-200-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:12 GMT",
+      "updatedAt": "2026-12-24T09:54:51.097Z"
     },
     {
       "rankingKey": "main-households-nearest-nursery-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:54:53.769Z"
     },
     {
       "rankingKey": "main-households-nearest-nursery-under-100m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:14.826Z"
     },
     {
       "rankingKey": "main-households-owning-current-site",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:14.612Z"
     },
     {
       "rankingKey": "main-households-owning-other-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:28.630Z"
     },
     {
       "rankingKey": "main-households-owning-other-residential-land-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:13.996Z"
     },
     {
       "rankingKey": "main-households-owning-other-residential-land-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:13.922Z"
     },
     {
       "rankingKey": "main-households-owning-other-residential-land",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:14.756Z"
     },
     {
       "rankingKey": "main-households-with-employee-head-commute-30-60min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:48.748Z"
     },
     {
       "rankingKey": "main-households-with-employee-head-commute-60-90min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:55:47.940Z"
     },
     {
       "rankingKey": "main-households-with-employee-head-commute-90min-plus",
@@ -60738,20 +60866,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:55:49.036Z"
     },
     {
       "rankingKey": "main-households-with-employee-head",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:00:13 GMT",
+      "updatedAt": "2026-12-24T09:55:49.518Z"
     },
     {
       "rankingKey": "main-road-length-per-km2",
@@ -60770,20 +60904,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:55:48.444Z"
     },
     {
       "rankingKey": "maintenance-operators",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:56:24.364Z"
     },
     {
       "rankingKey": "male-part-time-hourly-wage",
@@ -60802,35 +60945,45 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:56:24.178Z"
     },
     {
       "rankingKey": "male-parttime-workers-count-upto2019",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:56:43.280Z"
     },
     {
       "rankingKey": "male-scheduled-earnings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:24 GMT",
-      "updatedAt": "2026-11-22T23:59:56.995Z",
-      "contentYear": "2022",
-      "dataYear": "2023",
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:00:14 GMT",
+      "updatedAt": "2026-12-24T09:56:24.238Z"
     },
     {
       "rankingKey": "mammography-hospital-count",
