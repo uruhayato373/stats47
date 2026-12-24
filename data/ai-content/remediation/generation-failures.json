@@ -108,6 +108,24 @@
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
+    },
+    "driver-license-holders-class1-ordinary-under-3-5t-75plus": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "driver-license-holders-class1-medium-under-11t": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "dual-income-households-without-children": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }
