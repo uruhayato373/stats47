@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:15:52.863Z",
+  "generatedAt": "2026-12-24T10:21:26.868Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4601,
-    "needsRegen": 1230,
+    "done": 4641,
+    "needsRegen": 1190,
     "needsByReason": {
-      "missing": 1226,
+      "missing": 1186,
       "stale-year": 4
     },
     "notEligible": 0,
@@ -62502,30 +62502,43 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:11:50.638Z"
     },
     {
       "rankingKey": "mother-father-welfare-facility-count-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:12:05.501Z"
     },
     {
       "rankingKey": "motorcycle-scooter-ownership-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:11:50.679Z"
     },
     {
       "rankingKey": "moved-in-from-other-municipality-5y-ratio",
@@ -62542,40 +62555,57 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:11:50.839Z"
     },
     {
       "rankingKey": "movers-in-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:11:49.893Z"
     },
     {
       "rankingKey": "movers-out-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:11:51.729Z"
     },
     {
       "rankingKey": "movers-out-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:12:26.464Z"
     },
     {
       "rankingKey": "moving-in-excess-rate",
@@ -62594,20 +62624,24 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:08 GMT",
+      "updatedAt": "2026-12-24T10:12:29.057Z"
     },
     {
       "rankingKey": "multipurpose-sports-ground-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:12:44.373Z"
     },
     {
       "rankingKey": "municipality-count",
@@ -62626,40 +62660,54 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:12:26.732Z"
     },
     {
       "rankingKey": "museum-like-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:12:26.735Z"
     },
     {
       "rankingKey": "museum-staff-full-time",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:12:43.932Z"
     },
     {
       "rankingKey": "museum-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:13:06.079Z"
     },
     {
       "rankingKey": "napa-cabbage-harvest-volume",
@@ -62720,110 +62768,157 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:13:06.367Z"
     },
     {
       "rankingKey": "national-health-insurance-consultation-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:13:05.923Z"
     },
     {
       "rankingKey": "national-health-insurance-medical-cost-count-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:09 GMT",
+      "updatedAt": "2026-12-24T10:13:05.915Z"
     },
     {
       "rankingKey": "national-health-insurance-medical-cost-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:20.638Z"
     },
     {
       "rankingKey": "national-health-insurance-medical-treatment-cost-benefits",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:05.718Z"
     },
     {
       "rankingKey": "national-health-insurance-treatment-cost-per-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:41.205Z"
     },
     {
       "rankingKey": "national-junior-college-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:41.155Z"
     },
     {
       "rankingKey": "national-junior-college-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:40.495Z"
     },
     {
       "rankingKey": "national-medical-expenses-general-inpatient",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:41.796Z"
     },
     {
       "rankingKey": "national-medical-expenses-general-outpatient",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:10 GMT",
+      "updatedAt": "2026-12-24T10:13:41.798Z"
     },
     {
       "rankingKey": "national-medical-expenses-medical-outpatient",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:13:41.690Z"
     },
     {
       "rankingKey": "national-pension-average-monthly-amount",
@@ -62840,160 +62935,220 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:04.649Z"
     },
     {
       "rankingKey": "national-pension-benefit-total-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:04.162Z"
     },
     {
       "rankingKey": "national-pension-category1-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:04.611Z"
     },
     {
       "rankingKey": "national-pension-category3-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:04.477Z"
     },
     {
       "rankingKey": "national-pension-disability-beneficiary-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:10.778Z"
     },
     {
       "rankingKey": "national-pension-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:03.669Z"
     },
     {
       "rankingKey": "national-pension-old-age-beneficiary-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:32.103Z"
     },
     {
       "rankingKey": "national-pension-old-age-benefit-total-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:11 GMT",
+      "updatedAt": "2026-12-24T10:14:46.553Z"
     },
     {
       "rankingKey": "national-pension-survivor-beneficiary-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:14:31.030Z"
     },
     {
       "rankingKey": "national-pension-transitional-old-age-beneficiary-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:14:44.867Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-clothing-footwear",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:13 GMT",
+      "updatedAt": "2026-12-24T10:14:50.010Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-culture-recreation",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:14:32.404Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-education",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:15:08.756Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-food",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:15:08.532Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-furniture-household",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:15:39.448Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-health-medical",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:19:12 GMT",
+      "updatedAt": "2026-12-24T10:15:10.088Z"
     },
     {
       "rankingKey": "national-price-regional-difference-index-housing",
