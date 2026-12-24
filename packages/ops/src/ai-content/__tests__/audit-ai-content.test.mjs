@@ -142,3 +142,10 @@ test("指標名にある括弧は数値の挿入とみなさず、値の括弧�
   assert.equal(has("9,500g未満で生まれた子の率です。", birth, "out-of-range-number"), false);
   assert.equal(has("東京都は9,600人です。", birth, "out-of-range-number"), true);
 });
+
+test("観測値を渡さない監査 (是正キュー) でも、渡した指標名の括弧は止めない", () => {
+  const row = { ...rowWithCommentary(47), insights: "小学生（7～12歳）の死傷者数です。" };
+  const has = (options) => auditRow(row, options).blockers.some((f) => f.code === "paren-number");
+  assert.equal(has({ names: { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" } }), false);
+  assert.equal(has({}), true);
+});

@@ -124,7 +124,8 @@ export function auditRow(row, options = {}) {
 
   // 指標名・副題そのものにある表記 (「7～12歳」「2,500g未満」など) は数値の挿入ではない
   const nameKey = (t) => String(t ?? "").normalize("NFKC").replace(/〜/g, "~").replace(/\s/g, "");
-  const ownName = nameKey(`${valueContext?.claims?.title ?? ""}|${valueContext?.claims?.subtitle ?? ""}`);
+  const names = options.names ?? valueContext?.claims;
+  const ownName = nameKey(`${names?.title ?? ""}|${names?.subtitle ?? ""}`);
   const checkParenNumbers = (label, text) => {
     if (!text) return;
     const bad = [];
